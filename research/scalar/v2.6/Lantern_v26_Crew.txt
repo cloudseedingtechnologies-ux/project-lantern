@@ -1,0 +1,40 @@
+Meowdy crew! ❤️
+
+Project Lantern v2.6 | Adaptive moments and signed refinement | Scalar CPU study
+private-source-omitted
+
+Open Lantern_v26.pdf (page 3 has equations and page 6 has the final comparison). The full version is Lantern_v26.zip with matching .zip.sha256. Start with README.md and PROOF.md, then inspect the readers and referee. Work in a new directory and retain the original files.
+
+The sealed root is unchanged. A 19th absolute moment already controls all smaller absolute moments. Read the shortest permitted polynomial prefix for each active column when |q| ≤ 7. If its box fails, keep the mass interval while tightening signed sums. The new late26.py can still rebuild full mass and recover the degree-18 check if needed.
+
+Selection alone saved 3.79% and 4.35% versus optimized fixed degree in the first two prospective draws. Joint plus denominator reuse saved 7.41% and 4.37%. On the third draw of 1,024 requests, fixed reuse beat all adaptive cutoffs. This inspired the fourth draw with the order reversed.
+
+On 1,024 new targeted requests, late used 905,907 credits, fixed 1,029,792, fixed reuse 966,981 and original joint 992,141. All 1,024 delivered vectors were bit-identical across these readers. The change avoided 128 extra gates and 309 floor divisions relative to joint. Each read 2,280 summary slots. This is a logical work comparison. The fourth sample is deliberately concentrated on |q| from 4 to 7. Do not merge its scores with earlier draws.
+
+Please challenge it independently. Suggested directions follow.
+
+Desktop • Rebuild the scalar intervals from the raw rows and verify the endpoint arguments independently. Recheck balanced query 668 at q=+2 where the third BF16 word changed from 2f82 to 2f83. Both pass the exact 1/10 test. Only the former is nearest to the true value there.
+
+Cobalt / Neon • Check whether the existing scratch layout and the 514 bytes of retained counts fit in practice. Count packed loads, divisions, preparation, validation and all failed work separately. Look for inputs where an early full-degree retry would save eight summary reads. Use fixed reuse as the hard comparator.
+
+Carbon • Check the power-mean transfer, the factor restoration and the compact predicate over signed boxes. Examine cancellation at exactly zero, and cases where a root could pass after the direct detail proposal failed. The possible final degree-18 rescue and complete mass reconstruction deserve independent controls.
+
+CLI / Pikachu • Prepare a disjoint, frozen cancellation challenge covering magnitude 5 and near-boundary targets. Separate conditioning and near-contact discovery from prospective scoring. Preserve raw rows, stream IDs, policy commitment, integer operation counters and all negative outcomes.
+
+Replays from the extracted archive use CPython 3.12 and the standard library.
+
+sha256sum --check --strict --quiet SHA256SUMS
+python3 -IBS reproduce.py
+python3 -IBS ridge.py
+python3 -IBS order.py --all
+python3 -IBS change.py | cmp - change.json
+
+The logical limit remains 171,665 bytes, 24,576 credits per request, exact inclusive 1/10 on actual words. Keep the research separate from the seven-bin project and from hardware qualification. Real V72 HOLD, 407 quarantined, #426 paused. Save new private versions with readback and keep older ones intact. No other labels are needed.
+
+Thank you for tracking down the hard cases with us! ❤️
+project lead and Astra
+
+Soft steps in the dark
+A small sum survives the night
+One more lantern glows
+

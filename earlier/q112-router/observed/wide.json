@@ -1,0 +1,24 @@
+{
+  "argv": [
+    "g++",
+    "-std=c++23",
+    "-O3",
+    "-march=haswell",
+    "-ffp-contract=off",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-I.",
+    "408_w142_v72_lantern_certified_arithmetic_eight_stars_and_geometry_cli_profiler.cpp",
+    "-o",
+    "driver"
+  ],
+  "inputs_and_driver": {
+    "397_w140_v68_zero_libm_project_lantern_causal_second_read_exact_four_page_window_and_incremental_delta_engine.hpp": "80be5ba20b96c94893e75bad2e6c359c9b72a6a3ec6dc970195ff2143eb60c3a",
+    "402_w141_v71_zero_libm_scale_free_certification_spectral_split_padding_gram_and_matched_ledger_engine.hpp": "95aae1a02be5ff72c6d9e707bf22a3db2a7b8f2c926e4920376aa8db2f03f62b",
+    "407_w142_v72_zero_libm_certified_arithmetic_kulisch_rounded_centroid_and_hidden_geometry_engine.hpp": "576494effce8fe4e5521959d86b0b3562a4edcf59d068a10dac38cc6f3a778ee",
+    "408_w142_v72_lantern_certified_arithmetic_eight_stars_and_geometry_cli_profiler.cpp": "fbee715c695d8aa402388d9aad59a9e164696e899fe9eca77ee419909a577d11",
+    "driver": "4336b9c2e1f2efd30a8c872e8e1ab1dcc04ec678f054b921ab453969a7abb062"
+  },
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0"
+}

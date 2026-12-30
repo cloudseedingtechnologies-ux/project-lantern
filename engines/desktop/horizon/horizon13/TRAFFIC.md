@@ -1,0 +1,5 @@
+# Predeclared secondary comparison • base-64 blocks
+
+Treat Ripple as an additional reader, never as a per-answer oracle or substitute primary. Its smaller block size uses existing 63-byte factors for the medium path and a new 129-entry image for the homogeneous high path. It charges the actual number of occupied high blocks for up to 800 scores, paying for the additional count and any failures. Above 800 scores it unconditionally chooses the universal medium calculation. This can trade away a strong high-precision plan for a shorter bank.
+
+Run on all earlier panels as development analysis. Compare Shore and Ripple on every new summit_blind wire with declarations, exact references, cap behavior and charges as in PROTOCOL.md. Report every gain and loss and the cost under both startup conventions. Keep all pressures separate. Primary conclusions are about Shore. A future adaptive policy that chooses individual readers or changes routing in response to these results must undergo another independent freeze.

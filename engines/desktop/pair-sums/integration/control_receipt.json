@@ -1,0 +1,107 @@
+{
+  "demo": {
+    "arm": "weighted4",
+    "corrected": 2,
+    "records": 3,
+    "refused": 0,
+    "retained": 1,
+    "sha256_normalized_transcript": "e5994ffbfa59eed7107f7e2e4096cafe69061ef017a4fe43c29ab7c929937914",
+    "status": "verified"
+  },
+  "failures_accepted": 0,
+  "physical_reorder_with_new_input_pin": "same state, witnesses and words",
+  "rejected": [
+    [
+      "last returned word",
+      "ValueError"
+    ],
+    [
+      "change last coordinate by one bit",
+      "ValueError"
+    ],
+    [
+      "swap an input identity",
+      "ValueError"
+    ],
+    [
+      "alter verdict",
+      "ValueError"
+    ],
+    [
+      "invented bound",
+      "ValueError"
+    ],
+    [
+      "missing evidence",
+      "ValueError"
+    ],
+    [
+      "missing prefix",
+      "ValueError"
+    ],
+    [
+      "cross-paired proofs",
+      "ValueError"
+    ],
+    [
+      "trailing trace",
+      "ValueError"
+    ],
+    [
+      "change integer coefficient",
+      "ValueError"
+    ],
+    [
+      "duplicate column",
+      "ValueError"
+    ],
+    [
+      "boolean column",
+      "ValueError"
+    ],
+    [
+      "hidden extra term",
+      "ValueError"
+    ],
+    [
+      "missing matrix",
+      "ValueError"
+    ],
+    [
+      "relax tolerance",
+      "ValueError"
+    ],
+    [
+      "misreported cost",
+      "ValueError"
+    ],
+    [
+      "dropped returned coordinate",
+      "ValueError"
+    ],
+    [
+      "alter mass",
+      "ValueError"
+    ],
+    [
+      "wrong vector length",
+      "ValueError"
+    ],
+    [
+      "float input",
+      "ValueError"
+    ],
+    [
+      "unsupported gain",
+      "ValueError"
+    ],
+    [
+      "unknown question field",
+      "ValueError"
+    ],
+    [
+      "noncanonical row order",
+      "ValueError"
+    ]
+  ]
+}

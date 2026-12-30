@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "lantern61",
+  "claimText": "V60 streaming regression and joint attention routing on six supplied snapshots",
+  "cutoffDate": "2026-12-26",
+  "resultKind": "BENCHMARK",
+  "scope": "FINITE_INSTANCE",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source",
+    "private-source",
+    "private-source"
+  ],
+  "statement": {
+    "informal": "Report modelled reads and scoped local error checks on fixed stored inputs. No full model or deployed speed claim.",
+    "formalArtifact": null,
+    "statementHash": null,
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Designed, implemented, tested and reviewed on a shared substrate with Carbon fixtures",
+    "humanInputs": [
+      "user goals and prior materials"
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Finite controls and empirical benchmark only",
+  "unresolvedGates": [
+    "independent replay",
+    "end-to-end model traces",
+    "native outward arithmetic",
+    "hardware counters",
+    "novelty review"
+  ],
+  "decision": "HOLD"
+}

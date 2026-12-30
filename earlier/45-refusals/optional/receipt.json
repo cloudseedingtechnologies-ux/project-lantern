@@ -1,0 +1,327 @@
+{
+  "by_mode": {
+    "BF16": 14,
+    "FP32": 14,
+    "FP64": 2
+  },
+  "contract": "optional_scaled_vector_v1",
+  "exponent_bytes": 60,
+  "format": "i16le shared exponent followed by 64 little-endian mode words",
+  "negative_controls": {
+    "copied_coordinate": 30,
+    "ignored_scale": 30,
+    "omitted_scale_wrong_length": 30,
+    "scale_plus_one": 30
+  },
+  "original_contract_recoveries": 0,
+  "passed": 30,
+  "raw_vector_bytes": 6400,
+  "reference_sha256": "294ecbbc462821428ae84155c2a0c3d459b22394ffcb61aa6ea287dac771d77a",
+  "rows": [
+    {
+      "bytes": 258,
+      "case": "positive_tail",
+      "fallback": true,
+      "mode": "FP32",
+      "offset": 0,
+      "relative_upper_ppb": 25,
+      "scale_exponent": -1015,
+      "word0": "3fd9ed93"
+    },
+    {
+      "bytes": 258,
+      "case": "positive_tail",
+      "fallback": false,
+      "mode": "FP32",
+      "offset": 258,
+      "relative_upper_ppb": 25,
+      "scale_exponent": -1015,
+      "word0": "3fd9ed93"
+    },
+    {
+      "bytes": 130,
+      "case": "positive_tail",
+      "fallback": true,
+      "mode": "BF16",
+      "offset": 516,
+      "relative_upper_ppb": 330298,
+      "scale_exponent": -1015,
+      "word0": "3fda"
+    },
+    {
+      "bytes": 130,
+      "case": "positive_tail",
+      "fallback": false,
+      "mode": "BF16",
+      "offset": 646,
+      "relative_upper_ppb": 330298,
+      "scale_exponent": -1015,
+      "word0": "3fda"
+    },
+    {
+      "bytes": 258,
+      "case": "unit_tail",
+      "fallback": true,
+      "mode": "FP32",
+      "offset": 776,
+      "relative_upper_ppb": 25,
+      "scale_exponent": -1035,
+      "word0": "3fd9ed93"
+    },
+    {
+      "bytes": 258,
+      "case": "unit_tail",
+      "fallback": false,
+      "mode": "FP32",
+      "offset": 1034,
+      "relative_upper_ppb": 25,
+      "scale_exponent": -1035,
+      "word0": "3fd9ed93"
+    },
+    {
+      "bytes": 130,
+      "case": "unit_tail",
+      "fallback": true,
+      "mode": "BF16",
+      "offset": 1292,
+      "relative_upper_ppb": 330298,
+      "scale_exponent": -1035,
+      "word0": "3fda"
+    },
+    {
+      "bytes": 130,
+      "case": "unit_tail",
+      "fallback": false,
+      "mode": "BF16",
+      "offset": 1422,
+      "relative_upper_ppb": 330298,
+      "scale_exponent": -1035,
+      "word0": "3fda"
+    },
+    {
+      "bytes": 258,
+      "case": "tail_708_threequarters",
+      "fallback": true,
+      "mode": "FP32",
+      "offset": 1552,
+      "relative_upper_ppb": 34,
+      "scale_exponent": -1010,
+      "word0": "3fafa380"
+    },
+    {
+      "bytes": 258,
+      "case": "tail_708_threequarters",
+      "fallback": false,
+      "mode": "FP32",
+      "offset": 1810,
+      "relative_upper_ppb": 34,
+      "scale_exponent": -1010,
+      "word0": "3fafa380"
+    },
+    {
+      "bytes": 130,
+      "case": "tail_708_threequarters",
+      "fallback": true,
+      "mode": "BF16",
+      "offset": 2068,
+      "relative_upper_ppb": 2057191,
+      "scale_exponent": -1010,
+      "word0": "3fb0"
+    },
+    {
+      "bytes": 130,
+      "case": "tail_708_threequarters",
+      "fallback": false,
+      "mode": "BF16",
+      "offset": 2198,
+      "relative_upper_ppb": 2057191,
+      "scale_exponent": -1010,
+      "word0": "3fb0"
+    },
+    {
+      "bytes": 258,
+      "case": "tail_709",
+      "fallback": true,
+      "mode": "FP32",
+      "offset": 2328,
+      "relative_upper_ppb": 23,
+      "scale_exponent": -1010,
+      "word0": "3f88c99c"
+    },
+    {
+      "bytes": 258,
+      "case": "tail_709",
+      "fallback": false,
+      "mode": "FP32",
+      "offset": 2586,
+      "relative_upper_ppb": 23,
+      "scale_exponent": -1010,
+      "word0": "3f88c99c"
+    },
+    {
+      "bytes": 130,
+      "case": "tail_709",
+      "fallback": true,
+      "mode": "BF16",
+      "offset": 2844,
+      "relative_upper_ppb": 1553214,
+      "scale_exponent": -1010,
+      "word0": "3f89"
+    },
+    {
+      "bytes": 130,
+      "case": "tail_709",
+      "fallback": false,
+      "mode": "BF16",
+      "offset": 2974,
+      "relative_upper_ppb": 1553214,
+      "scale_exponent": -1010,
+      "word0": "3f89"
+    },
+    {
+      "bytes": 258,
+      "case": "tail_720",
+      "fallback": true,
+      "mode": "FP32",
+      "offset": 3104,
+      "relative_upper_ppb": 3,
+      "scale_exponent": -1026,
+      "word0": "3f95b8f8"
+    },
+    {
+      "bytes": 258,
+      "case": "tail_720",
+      "fallback": false,
+      "mode": "FP32",
+      "offset": 3362,
+      "relative_upper_ppb": 3,
+      "scale_exponent": -1026,
+      "word0": "3f95b8f8"
+    },
+    {
+      "bytes": 130,
+      "case": "tail_720",
+      "fallback": true,
+      "mode": "BF16",
+      "offset": 3620,
+      "relative_upper_ppb": 1853203,
+      "scale_exponent": -1026,
+      "word0": "3f96"
+    },
+    {
+      "bytes": 130,
+      "case": "tail_720",
+      "fallback": false,
+      "mode": "BF16",
+      "offset": 3750,
+      "relative_upper_ppb": 1853203,
+      "scale_exponent": -1026,
+      "word0": "3f96"
+    },
+    {
+      "bytes": 258,
+      "case": "tail_744",
+      "fallback": true,
+      "mode": "FP32",
+      "offset": 3880,
+      "relative_upper_ppb": 7,
+      "scale_exponent": -1061,
+      "word0": "3fc23584"
+    },
+    {
+      "bytes": 258,
+      "case": "tail_744",
+      "fallback": false,
+      "mode": "FP32",
+      "offset": 4138,
+      "relative_upper_ppb": 7,
+      "scale_exponent": -1061,
+      "word0": "3fc23584"
+    },
+    {
+      "bytes": 130,
+      "case": "tail_744",
+      "fallback": true,
+      "mode": "BF16",
+      "offset": 4396,
+      "relative_upper_ppb": 1076388,
+      "scale_exponent": -1061,
+      "word0": "3fc2"
+    },
+    {
+      "bytes": 130,
+      "case": "tail_744",
+      "fallback": false,
+      "mode": "BF16",
+      "offset": 4526,
+      "relative_upper_ppb": 1076388,
+      "scale_exponent": -1061,
+      "word0": "3fc2"
+    },
+    {
+      "bytes": 514,
+      "case": "tail_768",
+      "fallback": true,
+      "mode": "FP64",
+      "offset": 4656,
+      "relative_upper_ppb": 1,
+      "scale_exponent": -1096,
+      "word0": "3fff7d3cc6d779b0"
+    },
+    {
+      "bytes": 514,
+      "case": "tail_768",
+      "fallback": false,
+      "mode": "FP64",
+      "offset": 5170,
+      "relative_upper_ppb": 1,
+      "scale_exponent": -1096,
+      "word0": "3fff7d3cc6d779b0"
+    },
+    {
+      "bytes": 258,
+      "case": "tail_768",
+      "fallback": true,
+      "mode": "FP32",
+      "offset": 5684,
+      "relative_upper_ppb": 13,
+      "scale_exponent": -1096,
+      "word0": "3ffbe9e6"
+    },
+    {
+      "bytes": 258,
+      "case": "tail_768",
+      "fallback": false,
+      "mode": "FP32",
+      "offset": 5942,
+      "relative_upper_ppb": 13,
+      "scale_exponent": -1096,
+      "word0": "3ffbe9e6"
+    },
+    {
+      "bytes": 130,
+      "case": "tail_768",
+      "fallback": true,
+      "mode": "BF16",
+      "offset": 6200,
+      "relative_upper_ppb": 342701,
+      "scale_exponent": -1096,
+      "word0": "3ffc"
+    },
+    {
+      "bytes": 130,
+      "case": "tail_768",
+      "fallback": false,
+      "mode": "BF16",
+      "offset": 6330,
+      "relative_upper_ppb": 342701,
+      "scale_exponent": -1096,
+      "word0": "3ffc"
+    }
+  ],
+  "scope": "independent offline coding experiment using precomputed reference targets",
+  "stream_bytes": 6460,
+  "stream_sha256": "9e5950125a20ba32f2d1e53c7e531a3fa20f6f9541654dfd3c81be124db89ecf",
+  "tolerance": "1/10",
+  "worst_relative_upper_ppb": 2057191
+}

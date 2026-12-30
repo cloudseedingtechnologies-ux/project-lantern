@@ -1,0 +1,78 @@
+{
+  "schema": "qforge.wave142_1r2.formal_handoff_and_palomar_6kernel_preflight_receipt.v1",
+  "wave": "142.1r2_formal_handoff",
+  "gate": "Gate V72.1r2 Unified Formal Handoff (435_-437_)",
+  "guardrails": {
+    "real_V72_qualification": "HOLD",
+    "qpu": false,
+    "clay_proof": 0,
+    "archived_407_permanently_quarantined": true,
+    "issue_426_paused_and_prefix_unused": true,
+    "external_observer_custody": "UNRESOLVED",
+    "artifacts_397_to_434_untouched_count": 26,
+    "artifacts_397_to_434_all_sha256_verified": true,
+    "current_nr09_epistemic_status": "SOURCE_STATIC_AUDIT_ONLY_AWAITING_COBALT_LEAN436_KERNEL",
+    "target_post_cobalt_epistemic_status": "PALOMAR_6KERNEL_VERIFIED_ZERO_CHOICE"
+  },
+  "handoff_note_435": {
+    "file": "435_START_HERE_WAVE142_1R2_FORMAL_LEAN_427_431_HANDOFF_AND_COBALT_PALOMAR_6KERNEL_REPLAY_CHECKLIST.md",
+    "bytes": 22151,
+    "sha256": "7bb4a8891f5d0000816bdd1fd399ffed4eac8b85637b3a568ce6c121161d2276",
+    "zero_dollar_zero_hr_zero_h4": true
+  },
+  "palomar_6kernel_ci_preflight": {
+    "combined_pure_init_theorems": 80,
+    "combined_print_axioms_1to1": 80,
+    "combined_mutants_killed_across_429_and_433": 20,
+    "combined_rational_and_interval_oracle_cases": 5285,
+    "strict_permitted_axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "classical_choice_permitted": false,
+    "mandatory_blocking_6kernels": [
+      "nanoda_bin 0.4.33 + NdjsonProjTypeGuardV50",
+      "leanchecker-paranoid (lean_paranoid)",
+      "lean4lean --import",
+      "con-leche --verified",
+      "con-ron --verified",
+      "lean_default"
+    ],
+    "module_427_joint_centroid": {
+      "file": "427_Wave142_1R2_PureInit_Lean436_JointCentroidDualDropStrictness_TwoRowCounterexample_FourRow11Over4_And_IntervalSimplexSeparation_DraftV72_1R2.lean",
+      "namespace": "QForgeWave142_1R2JointCentroid",
+      "raw_bytes": 46583,
+      "raw_sha256": "ec5c14096b1c83e4fb313f68cfc397f9077d9029a0536ab76ecd16bfa84ec971",
+      "theorem_count": 40,
+      "print_axioms_1to1_count": 40,
+      "top_level_defs_inductives_ends_preserved": 26,
+      "zero_structure_declarations": true,
+      "collimator_v43_pass": true,
+      "generated_solution_lean_bytes": 43627,
+      "generated_solution_lean_sha256": "de192a6cf84e968fa3f0866e5d07570fcd75f6b8ae5676f7c170d5d1c0d98fbb",
+      "generated_challenge_lean_bytes": 17700,
+      "generated_challenge_lean_sha256": "7708fb083cbc4cd1e7fcbb724f9ed45708cd48a2390e36ca5bde0e07c1537973",
+      "generated_neg_cheat_solution_sha256": "54a2e7fdd656eca36a5277d5ed4ec493d5b05353cb5a30d565cf87b42eae5eba",
+      "generated_comparator_default_sha256": "6067067d9f249ed01a4e2349fc8b00f4c745b316c086360537e1273bd4b1bcef",
+      "generated_comparator_strict_zero_choice_sha256": "0d52d40fef537695b565cfd80341ae86084734bf44e205587c8334c46be9a8e0"
+    },
+    "module_431_interval_vertex": {
+      "file": "431_Wave142_1R2_PureInit_Lean436_IntervalBoxSupportConvexity_PairwiseEndpointPush_AtMostOneFractionalSliceVertex_And_SortedGainTopQ_DraftV72_1R2.lean",
+      "namespace": "QForgeWave142_1R2IntervalVertex",
+      "raw_bytes": 71157,
+      "raw_sha256": "c8ed4cd7251797295002a064b6f1b423dc18da674298573c7c82b8774282fd94",
+      "theorem_count": 40,
+      "print_axioms_1to1_count": 40,
+      "top_level_defs_inductives_ends_preserved": 68,
+      "zero_structure_declarations": true,
+      "collimator_v43_pass": true,
+      "generated_solution_lean_bytes": 68056,
+      "generated_solution_lean_sha256": "9b27a7577a859a09813486a6a2e3ca2d7f9ef56d88f1bc5bb879550442deb31b",
+      "generated_challenge_lean_bytes": 18963,
+      "generated_challenge_lean_sha256": "dbc13c3fb469e5e3c450f050b77a3bcb46f8975d51450ab611a19382c13d652d",
+      "generated_neg_cheat_solution_sha256": "f492911e41459b4769bd23db93ebee2f40e730ea1da34095e16a5485b5e29b76",
+      "generated_comparator_default_sha256": "3065dd0e66e0e3ce9ba07a6e894f40bc47f1653c487221fdbf010b0235ec973b",
+      "generated_comparator_strict_zero_choice_sha256": "ce05927b1d177e7621d004701b68a1c3e8e9a61f94f23d7dcc3c530960879cf8"
+    }
+  }
+}

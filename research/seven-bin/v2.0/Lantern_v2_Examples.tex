@@ -1,0 +1,108 @@
+% Project Lantern | Constellation Crew | 2026-12-27 | v2
+% Standalone pdfLaTeX. All statement variables refer to one causal head.
+% k, v are stored inputs. All uncertainty radii are nonnegative.
+% The page and slope partitions are disjoint. Select groups before testing.
+% Unit-cost real operations include exp, sqrt and final format rounding.
+% E and E_D cover all center errors. Use outward enclosures for every bound.
+% Integer widths below apply only to already formed, exactly scaled corners.
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\DD}{\overline D}
+\newcommand{\NN}{\overline N}
+\newcommand{\cp}{\mathcal C}
+\newcommand{\RN}{\operatorname{RN}}
+\newcommand{\V}{\mathcal V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\bit}{\operatorname{bitlen}}
+\newcommand{\gapline}{\vfil{\color[gray]{.71}\hrule height .38pt}\vfil}
+\newcommand{\row}[1]{\setbox0=\hbox{$\displaystyle #1$}\ifdim\wd0>\linewidth\errmessage{Equation too wide}\fi\hbox to\linewidth{\hfil\box0\hfil}\vfil}
+\newcommand{\hero}[1]{{\fontsize{14.4}{17}\selectfont\row{#1}}}
+% eval_RN64 rounds each elementary operation to binary64 ties-to-even.
+% Divisions are short-circuited. No division by zero and no remainder products.
+% A grouped projection uses unit support directions and a chord on [-1,1].
+% The last panel before the table gives sufficient conditions for every prefix.
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-2pt\relax{\offinterlineskip
+\fontsize{12}{14}\selectfont\vfil
+\hero{\DD=1,\quad \NN=z=\tfrac12,\quad (v_1,v_2)=(\tfrac38,\tfrac58),\quad
+ D_i=\tfrac12+s_i,\quad |s_i|\le\tfrac16,\qquad (D,N)=\sum_{i=1}^2D_i(1,v_i)}
+\hero{\mathcal U_1(c)=\big\{(1+s,\tfrac12+sc+f): |s|\le\tfrac13,\ |f|\le r(c)\big\},\qquad
+ r(c)=\tfrac16\big(|v_1-c|+|v_2-c|\big)\ge\tfrac1{24}}
+\hero{D=\tfrac23:\quad |N-Dz|\le\tfrac1{10}|N|\quad\Longleftrightarrow\quad
+ N\in[\tfrac{10}{33},\tfrac{10}{27}],\qquad \tfrac{20}{297}<\tfrac1{12}\le2r(c)\quad\Longrightarrow\quad\forall c\in\RR:\ \neg\mathsf C_{8,1}(z;c)}
+\hero{\max_{(D,N)\in\mathcal U_1(1/2)}\frac{|N-Dz|}{|N|}
+ =\frac17>\frac1{10}>\frac1{11}
+ =\max_{|s_1|,|s_2|\le1/6}\frac{|D_1v_1+D_2v_2-(D_1+D_2)z|}{|D_1v_1+D_2v_2|},\qquad \mathsf C_{8,2}(z)}
+\gapline
+\row{G=1,\quad r=E_D=0,\quad y(s)=\frac{\NN+sc}{\DD+s},\quad 0\le h<\DD,\quad
+ y_\pm=y(\pm h),\quad b_\pm=\n{y_\pm}>0,\qquad R(u)=\max_{|s|\le h}\frac{\n{u-y(s)}}{\n{y(s)}}}
+\row{z_*=\frac{b_-y_++b_+y_-}{b_-+b_+},\qquad
+ t_*=\frac{\n{y_+-y_-}}{b_-+b_+}<1\qquad\Longrightarrow\qquad
+ R(z_*)=t_*=\min_{u\in\RR^d}R(u)}
+\row{\NN=z_0=(\tfrac12,\tfrac12),\quad \DD=1,\quad c=(0,1),\quad h=\tfrac1{11},\qquad
+ y_-=(\tfrac{11}{20},\tfrac9{20}),\qquad y_+=(\tfrac{11}{24},\tfrac{13}{24})}
+\row{\mathcal B_8(z_0)=\frac{h\n{c-z_0}}{\n{\NN}-h\n c}=\frac1{11-\sqrt2}>\frac1{10}>R(z_0)=\frac1{\sqrt{101}}>
+ \min_{u\in\FF_{\rm BF16}^2}R(u)=R(z_{\rm BF16})=\frac{59}{64\sqrt{101}}}
+\row{z_{\rm BF16}=\RN_{\rm BF16}(z_*)=(\tfrac{129}{256},\tfrac{127}{256}),\quad
+ \{u\in\FF_{\rm BF16}^2:R(u)\le\tfrac1{10}\}\subseteq
+ \mathcal L=\FF_{\rm BF16}^2\cap[\tfrac38,\tfrac58]^2,\quad |\mathcal L|=97^2,\quad
+ \underset{u\in\mathcal L}{\arg\min}\ R(u)=\{z_{\rm BF16}\}}
+\gapline
+\row{(v_1,v_2)=(1,1-2^{-52}),\quad Q_v=2^{52},\quad J_P(v)=1,\qquad
+ \sigma_P^2(v)=2^{-106},\qquad
+ \operatorname{eval}_{\mathrm{RN}_{64}}\!\left(\tfrac{v_1^2+v_2^2}2-\big(\tfrac{v_1+v_2}2\big)^2\right)=0}
+\row{\max_i\n{U_i}_\infty\le M,\quad
+ \n{A_P}_\infty\le n_P M,\quad 0\le\n{A_P}^2\le n_PC_P\le n_P^2d_u M^2,\quad
+ (n_P,d_u,M)=(2^{17},64,2^{112})\quad\Longrightarrow\quad\bit(n_P^2d_u M^2)=265}
+\row{H=W-X-Y,\quad X,Y,W\in\mathbb Z_{\ge0},\qquad
+ [H\ge0\land H^2\ge4XY]\quad\Longleftrightarrow\quad
+ [H\ge0]\land\left[X=0\ \lor\ Y=0\ \lor\ \left(H,X,Y>0\ \land\ \frac H{2X}\ge\frac{2Y}H\right)\right]}
+\row{p,q\in\mathbb Z,\quad a=qb+u,\quad c=pd+v,\quad 0\le u<b,\quad 0\le v<d,\qquad
+ \frac ab\ge\frac cd\quad\Longleftrightarrow\quad
+ q>p\ \lor\ \left[q=p\land\left(v=0\ \lor\ \left(u,v>0\land\frac dv\ge\frac bu\right)\right)\right]}
+\row{0\le H,\quad\max\{W,X+Y\}<2^L,\quad L\le470\quad\Longrightarrow\quad
+ \max\{H^2,4XY\}<2^{940},\qquad\max\{H,2X,2Y\}<2^{471}}
+\row{D=N=\DD=\NN=1,\quad r=H_1=E_D=0,\quad z=\tfrac{29}{32},\qquad
+ \Delta=\tfrac3{32}<\tfrac1{10},\qquad 11\Delta=\tfrac{33}{32}>\n z,\qquad
+ \mathsf C_{8,1}(z)\ \not\!\!\Longrightarrow\ 11\Delta\le\n z}
+\gapline
+\row{D_->0,\quad z\ne0,\quad u=\frac{z}{\n z},\quad P_\perp=I-uu^\top,\quad \tau=10\n z,\quad A=99\NN-100\DD z,\quad a_g=99c_g-100z}
+\row{R_\perp=\n{P_\perp A}+\sum_gH_g\n{P_\perp a_g},\qquad
+ B_\pm=\pm u^\top A+\sum_g H_g\big|\pm u^\top a_g-\tau\big|+E_D\big|\pm100\n z+\tau\big|}
+\row{K=99r+\frac{B_++B_-}2+\sqrt{\left(\frac{B_+-B_-}2\right)^2+R_\perp^2},\qquad K\le\tau\DD\ \Longrightarrow\ \mathsf C_{8,G}(z),\qquad
+ R_\perp=0\ \Longrightarrow\ [K\le\tau\DD\ \Longleftrightarrow\ \mathsf C_{8,G}(z)],\quad T_{\rm proj}=O(Gd)}
+\gapline
+\row{\forall n\ge1:\qquad G=1,\quad c_1=z_n,\qquad
+ A_n=\sum_{P\in\Pi_n} a_P,\quad
+ \theta_n=\frac{\n{\NN-\DD z_n}+E+E_D\n{z_n}}{A_n},\qquad
+ \delta_n=E_D/A_n}
+\row{\forall P\in\Pi_n:\quad
+ \max\{\ell_P,b_P\}\le\ln 2,\quad \sigma_P(v)\le\tfrac1{32},\quad
+ \n{\bar v_P-z_n}\le\tfrac18\qquad\Longrightarrow\qquad
+ L_{1,P}\ge1,\quad U_{1,P}\le\tfrac54,\quad h_P\le a_P/8,\quad \omega_P\le\tfrac34}
+\row{\theta_n\le\tfrac1{256},\quad\delta_n\le\tfrac1{64},\quad \n{z_n}\ge\tfrac12,\quad
+ D_-\ge A_n(1-2\delta_n)>0,\qquad
+ \frac{11\Delta D_-}{A_n}\le11\left(\frac1{256}+\frac3{128}+\frac1{64}\right)=\frac{121}{256}<\frac{124}{256}\le\frac{D_-}{A_n}\n{z_n}}
+\row{\left[\forall n\ge1:\ 11\Delta_n\le\n{z_n},\ D_{-,n}>0\right]\ \land\ [B,d=\Theta(1),\ G=1]
+ \qquad\Longrightarrow\qquad
+ \forall n:\ \mathsf C_{8,1}(z_n),\qquad \sup_{n\ge1}T_{\rm dec}^{\mathsf{RAM}_{\RR}}(n)<\infty}
+\gapline
+\row{\renewcommand{\arraystretch}{1.24}
+\begin{array}{c|rrrrr}
+\mathcal T_{\rm synthetic}&|\mathcal T|&|\mathcal A_{\rm old}|&|\mathcal A_{\rm new}|&
+ |\mathcal A_{\rm new}\setminus\mathcal A_{\rm old}|&|\mathcal A_{\rm old}\setminus\mathcal A_{\rm new}|\\ \hline
+ [1,\cosh b],\ \sinh b\ \to\ [L_1,U_1],\ \omega_P&4096&512&1351&839&0\\
+ (c_1)=(\tfrac12)\ \to\ (\tfrac12-a,\tfrac12+a)&992&200&287&87&0\\
+ \Gamma_1\ \to\ (\Gamma_1\setminus\{P_1\},\{P_1\})&2250&306&430&124&0
+\end{array}\qquad
+ \mathcal A=\{\tau\in\mathcal T:\mathsf C_{8,G}(z_\tau)\},\quad\varepsilon=\tfrac1{10}}
+\vfil}
+\end{document}

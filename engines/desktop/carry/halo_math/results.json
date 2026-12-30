@@ -1,0 +1,518 @@
+{
+  "Prism": {
+    "high_no": {
+      "all_F": "IMPOSSIBLE",
+      "true_zero_mu": null
+    },
+    "high_yes": {
+      "all_F": "YES",
+      "true_zero_mu": -1
+    },
+    "low_no": {
+      "all_F": "IMPOSSIBLE",
+      "true_zero_mu": -1
+    },
+    "low_yes": {
+      "all_F": "YES",
+      "true_zero_mu": -1
+    }
+  },
+  "Q480": {
+    "max_loss_tick": 2047,
+    "max_loss_times_2pow64": [
+      8291605816993946560867,
+      8291605816993946560869
+    ],
+    "order": [
+      -2048,
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "rom_sha256": "001882eab5f76507dbb15cb9bfada678542a3b3ce28b03b5e71562d8aa103042"
+  },
+  "all_F_max_upper_in_billionths": 7261550904,
+  "bits_N_clip_g_gap_exclusion": {
+    "deep": [
+      340,
+      594,
+      473,
+      948,
+      943
+    ],
+    "first": [
+      145,
+      272,
+      278,
+      558,
+      553
+    ],
+    "optional_10": [
+      145,
+      272,
+      278,
+      558,
+      553
+    ]
+  },
+  "checks": {
+    "BF16 span": 1,
+    "Prism accumulation": 4,
+    "Prism field": 303,
+    "Prism fit and box": 1212,
+    "Prism ratio": 1,
+    "Prism rows": 4,
+    "Prism screen": 1,
+    "Prism screen code": 4,
+    "Prism sums": 1,
+    "Prism true zero, mu": 909,
+    "Prism true zero, negative floor": 3,
+    "Prism verdict": 1212,
+    "Quartz jam widths": 1,
+    "Quartz to clipped": 1,
+    "ROM": 1,
+    "Taylor tail": 1,
+    "both signs around every midpoint 10 bits": 97536,
+    "both signs around every midpoint 12 bits": 97536,
+    "canonical zero": 1,
+    "clipped to jam": 1,
+    "code bound": 10,
+    "collision deep box": 32,
+    "collision deep result": 32,
+    "collision first box": 132,
+    "collision first proposal": 132,
+    "collision full grid": 4,
+    "collision legal rows": 4,
+    "collision logical equality": 2,
+    "collision optimizer": 8,
+    "collision outcomes": 132,
+    "collision screen": 132,
+    "collision separation": 8,
+    "collision totals": 2,
+    "collision unmasked radius": 16,
+    "common step control": 10,
+    "deep box": 24,
+    "deep fit": 24,
+    "deep widths": 1,
+    "distinct tie policies": 1,
+    "exp(4)": 1,
+    "first box": 10,
+    "first result": 10,
+    "first with unmasked zero coordinates": 6,
+    "first words": 10,
+    "gap": 303,
+    "gate widths": 3,
+    "lower edge": 1,
+    "no optimum equality": 1,
+    "old active ball": 1,
+    "old certified gap": 1,
+    "optional 10 bits": 10,
+    "positive magnitudes": 2,
+    "prefix product": 22529,
+    "relative loss": 1,
+    "rows": 10,
+    "screen cap": 1,
+    "second result": 24,
+    "signed code capacity": 2,
+    "signed field": 4,
+    "simultaneous zero collision": 1,
+    "step recovery": 326144,
+    "true delivery": 846,
+    "true impossibility": 676,
+    "unique Q480 floor": 4097,
+    "unique endpoint vote": 2704,
+    "unique worst": 1,
+    "upper edge": 1,
+    "upper gate": 1,
+    "weight loss": 4097,
+    "zero and clip": 5
+  },
+  "controls": {
+    "common_step": {
+      "H": 85070591730234615865843651857942052864,
+      "J": [
+        174224571863520493293247799005065324265472,
+        312502488667103183144847671296,
+        0,
+        0
+      ],
+      "code": 133,
+      "deep_all_tiers": null,
+      "first": "YES",
+      "local_miss": [
+        1
+      ],
+      "words": [
+        16256,
+        11260,
+        0,
+        0
+      ]
+    },
+    "high_edge": {
+      "H": 1,
+      "J": [
+        265,
+        9,
+        9,
+        9
+      ],
+      "code": 5,
+      "deep_all_tiers": "YES",
+      "first": "YES",
+      "local_miss": [],
+      "words": [
+        17,
+        1,
+        1,
+        1
+      ]
+    },
+    "high_no": {
+      "H": 1,
+      "J": [
+        135,
+        9,
+        9,
+        9
+      ],
+      "code": 4,
+      "deep_all_tiers": "IMPOSSIBLE",
+      "first": "HOLD",
+      "local_miss": [],
+      "words": [
+        8,
+        1,
+        1,
+        1
+      ]
+    },
+    "high_yes": {
+      "H": 1,
+      "J": [
+        135,
+        9,
+        9,
+        0
+      ],
+      "code": 4,
+      "deep_all_tiers": "YES",
+      "first": "HOLD",
+      "local_miss": [],
+      "words": [
+        8,
+        1,
+        1,
+        0
+      ]
+    },
+    "low_edge": {
+      "H": 1,
+      "J": [
+        7,
+        0,
+        0,
+        0
+      ],
+      "code": -2,
+      "deep_all_tiers": "IMPOSSIBLE",
+      "first": "IMPOSSIBLE",
+      "local_miss": [],
+      "words": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "low_no": {
+      "H": 1,
+      "J": [
+        15,
+        0,
+        0,
+        0
+      ],
+      "code": -1,
+      "deep_all_tiers": "IMPOSSIBLE",
+      "first": "HOLD",
+      "local_miss": [],
+      "words": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "low_yes": {
+      "H": 1,
+      "J": [
+        -15,
+        0,
+        0,
+        0
+      ],
+      "code": -1,
+      "deep_all_tiers": "YES",
+      "first": "HOLD",
+      "local_miss": [],
+      "words": [
+        32769,
+        0,
+        0,
+        0
+      ]
+    },
+    "tiny": {
+      "H": 1,
+      "J": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "code": -3,
+      "deep_all_tiers": null,
+      "first": "IMPOSSIBLE",
+      "local_miss": [],
+      "words": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "true_ties": {
+      "H": 83076749736557242056487941267521536,
+      "J": [
+        170888874208098246910195695187291799552,
+        -172051948704410048298986526365037101056,
+        0,
+        0
+      ],
+      "code": 123,
+      "deep_all_tiers": null,
+      "first": "YES",
+      "local_miss": [],
+      "words": [
+        14977,
+        47745,
+        0,
+        0
+      ]
+    },
+    "zero": {
+      "H": 1,
+      "J": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "code": -191,
+      "deep_all_tiers": null,
+      "first": "YES",
+      "local_miss": [],
+      "words": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "count": 560942,
+  "environment": [
+    "3.12.14",
+    "linux",
+    [
+      4
+    ],
+    19
+  ],
+  "gap_coefficient_upper_in_billionths": {
+    "24": 7260002857,
+    "192": 7260000001,
+    "248": 7260000001,
+    "326": 7261550904
+  },
+  "logical_collisions": {
+    "both_screens": {
+      "A": {
+        "active_rows": 1690,
+        "at_abs4": "YES",
+        "fills": [
+          35,
+          17,
+          59,
+          68
+        ],
+        "gap_times_10pow24": [
+          -242752316831266,
+          -242752316831265
+        ]
+      },
+      "B": {
+        "active_rows": 1690,
+        "at_abs4": "IMPOSSIBLE",
+        "fills": [
+          30,
+          32,
+          44,
+          73
+        ],
+        "gap_times_10pow24": [
+          269020756088563,
+          269020756088564
+        ]
+      },
+      "at_positive_4_5": [
+        [
+          4,
+          0,
+          316,
+          190,
+          -1,
+          14,
+          15,
+          1,
+          15252014,
+          "HOLD"
+        ],
+        [
+          5,
+          0,
+          316,
+          195,
+          4,
+          14,
+          425,
+          1,
+          444780974,
+          "YES"
+        ]
+      ],
+      "codes": [
+        [
+          -1,
+          50
+        ],
+        [
+          4,
+          46
+        ]
+      ],
+      "final_24": {
+        "HOLD": 50,
+        "IMPOSSIBLE": 174,
+        "YES": 320
+      },
+      "logical_sha256": "693bc3635e91ba497eb6e14ace319e8011ab7e135d76415e69f586b21de47e8f",
+      "start": 26,
+      "tight_count": 96,
+      "translates": [
+        [
+          0,
+          7
+        ],
+        [
+          90,
+          -2
+        ],
+        [
+          -90,
+          -2
+        ]
+      ]
+    },
+    "original": {
+      "A": {
+        "active_rows": 314,
+        "at_abs4": "YES",
+        "fills": [
+          143,
+          53,
+          667,
+          4
+        ],
+        "gap_times_10pow24": [
+          -159347995753074,
+          -159347995753073
+        ]
+      },
+      "B": {
+        "active_rows": 314,
+        "at_abs4": "IMPOSSIBLE",
+        "fills": [
+          142,
+          56,
+          664,
+          5
+        ],
+        "gap_times_10pow24": [
+          73082252887680,
+          73082252887681
+        ]
+      },
+      "at_positive_4_5": [
+        [
+          4,
+          0,
+          316,
+          191,
+          0,
+          14,
+          15,
+          1,
+          15252014,
+          "HOLD"
+        ],
+        [
+          5,
+          0,
+          316,
+          196,
+          5,
+          14,
+          613,
+          1,
+          643432173,
+          "YES"
+        ]
+      ],
+      "codes": [
+        [
+          0,
+          50
+        ],
+        [
+          5,
+          46
+        ]
+      ],
+      "final_24": {
+        "HOLD": 50,
+        "IMPOSSIBLE": 174,
+        "YES": 320
+      },
+      "logical_sha256": "970dce838e9bf40a84467937319750cffeda4b8067c372f5920d30c063c9192c",
+      "start": 60,
+      "tight_count": 50,
+      "translates": [
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "attempted": 2048,
+  "by_family": {
+    "row/active": {
+      "bit_model_PASS": 1024,
+      "exact_FAIL": 1024,
+      "finite": 1024,
+      "fp_match_inaccurate": 1024,
+      "reference_FAIL": 640,
+      "reference_NOT APPLICABLE": 128,
+      "reference_PASS": 256
+    },
+    "row/dense": {
+      "bit_model_PASS": 1024,
+      "exact_PASS": 1024,
+      "finite": 1024,
+      "reference_FAIL": 640,
+      "reference_NOT APPLICABLE": 128,
+      "reference_PASS": 256
+    }
+  },
+  "complete": false,
+  "counts": {
+    "bit_model_PASS": 2048,
+    "exact_FAIL": 1024,
+    "exact_PASS": 1024,
+    "finite": 2048,
+    "fp_match_inaccurate": 1024,
+    "reference_FAIL": 1280,
+    "reference_NOT APPLICABLE": 256,
+    "reference_PASS": 512
+  },
+  "expected_shards": 3072,
+  "experiment": "4c0b8ebdcbe38a3a5835147c6db1c298107468aa9686661c078f098cf5b9f157",
+  "first_diagnostic_disagreements": {},
+  "scope": "synthetic finite design only",
+  "shard_root": "ac20c6976b1e27469c22ab75022b327a0e3f79bc9ec24d92f8f0d736eeea8cc2",
+  "shards": 2
+}

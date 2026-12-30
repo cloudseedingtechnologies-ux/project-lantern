@@ -1,0 +1,1517 @@
+{
+  "original_status": {
+    "evaluated": 12,
+    "rejected": 40
+  },
+  "pass": true,
+  "rows": [
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "bad_precision",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: nonnegative integer required",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "bad_slot_peak",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: over budget slots_per_worker",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "bad_traffic_split",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: operation byte/block reconciliation",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "block_lie",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: counter mismatch physical_blocks",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "byte_lie",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: counter mismatch V_bytes",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "cache_no_proof",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: cache provenance missing",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "changed_schedule",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: unmatched scheduled workload or arrivals",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": true,
+        "status": "evaluated"
+      },
+      "case": "colluding_observer",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": true,
+        "status": "evaluated"
+      },
+      "historical_false_accept": true,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "conceal_fallback",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: unreported fallback",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "drain_cut",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: uncounted drain",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "duplicate",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "duplicate query 0-Dense q0",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "extra_query",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: missing or hidden queries",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "case": "failed_cert",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "historical_false_accept": false,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "false_cert",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: certification mismatch",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "false_success",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: fabricated correctness flag",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "case": "fp_gate",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "historical_false_accept": false,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "case": "fp_vs_exact",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "historical_false_accept": false,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "case": "growing",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "historical_false_accept": false,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "hidden_failure",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: independent record mismatch status",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "case": "high_precision_gate",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "historical_false_accept": false,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "case": "hybrid",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "historical_false_accept": false,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "impossible_bound",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: bound conflicts with reference",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "case": "inconclusive",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "historical_false_accept": false,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "late_finish",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: finish timestamp",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "case": "legitimate_failures",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "historical_false_accept": false,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "memory_swap",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-V71.1: mismatched budget",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "missing",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: missing or hidden queries",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "no_meta",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "'metadata_bytes'",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "no_stage0",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: counter mismatch K_bytes",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "observer_changed",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "observer anchor mismatch",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "omit_repeat",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "selective or missing repetition",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "over_cpu",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: over budget cpu_budget_milli",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "over_memory",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: over budget memory_bytes",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "partial_trace",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: missing or hidden queries",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "queue_cut",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: independent record mismatch arrival_ns",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "rescue_lie",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: counter mismatch rescues",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "case": "resident",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "historical_false_accept": false,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "same_run_twice",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "reused repetition cluster_id",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "seed_swap",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-V71.1: mismatched seed",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "slow_drop",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: missing or hidden queries",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "status_omission",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "'status'",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "time_reversal",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: incorrect timestamp order",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "timer_sum",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: double-counted or incorrect busy time",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "case": "too_few",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "evaluated"
+      },
+      "historical_false_accept": false,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "two_contracts",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: observer contract mismatch",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "unbounded_cert",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: insufficient certificate",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": true,
+        "status": "evaluated"
+      },
+      "case": "valid",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": true,
+        "status": "evaluated"
+      },
+      "historical_false_accept": false,
+      "historical_reason": null,
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "warm_as_cold",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: mismatched cache_mode",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "weaker_contract",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-V72: changed numerical contract",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "witness_metadata_gap",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: missing metadata",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "witness_stage0_gap",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: missing Stage-0 traffic",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "case": "wrong_total",
+      "exact_result_match": true,
+      "expected": {
+        "certificate": "HOLD",
+        "point": false,
+        "status": "rejected"
+      },
+      "historical_false_accept": false,
+      "historical_reason": "0-Dense: incorrect run totals physical_blocks",
+      "pass": true,
+      "v11": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    }
+  ]
+}

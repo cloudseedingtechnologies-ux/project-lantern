@@ -1,0 +1,85 @@
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\DD}{\overline D}
+\newcommand{\NN}{\overline N}
+\newcommand{\cp}{\mathcal C}
+\newcommand{\RN}{\operatorname{RN}}
+\newcommand{\V}{\mathcal V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\bit}{\operatorname{bitlen}}
+\newcommand{\gapline}{\vfil{\color[gray]{.71}\hrule height .38pt}\vfil}
+\newcommand{\row}[1]{\setbox0=\hbox{$\displaystyle #1$}\ifdim\wd0>\linewidth\errmessage{Equation too wide}\fi\hbox to\linewidth{\hfil\box0\hfil}\vfil}
+\newcommand{\hero}[1]{{\fontsize{14.4}{17}\selectfont\row{#1}}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-2pt\relax{\offinterlineskip
+\fontsize{11.8}{14}\selectfont\vfil
+\hero{w_i=e^{t_i+\delta_i},\quad y=\frac{\sum_iw_iv_i}{\sum_iw_i},\quad Q=\sum_i q_i,\quad
+ \mu=\frac{\sum_i q_i v_i}{Q},\quad z=\RN_{\rm BF16}(\mu),\quad\varepsilon=\frac1{10}}
+\hero{Q>B_1,\qquad \n{99\mu-100z}+99\,\frac{\sqrt{H B_2}}{Q-B_1}\le 10\n z
+ \quad\Longrightarrow\quad 100\n{z-y}^2\le\n y^2}
+\gapline
+\row{t_i=x^\top a_i,\quad a_i\in\RR^3,\quad |t_i|\le T,\quad
+ b_i,d\in\RR^{61},\quad\n{b_i}_1\le4,\quad\n d_\infty\le h\le1,\quad\delta_i=d^\top b_i/4}
+\row{j=(k,\sigma),\quad\sigma\in\{-1,1\},\quad
+ \lambda_{ij}=(\sigma b_{ik})_+/4,\quad d_j=\sigma d_k,\quad
+ \sum_j\lambda_{ij}\le1,\quad\delta_i=\sum_j\lambda_{ij}d_j}
+\row{A(s)=e^s-1-s,\quad
+ 0\le A(\delta_i)\le J_i=\sum_j\lambda_{ij}A(d_j),\quad
+ \chi_i=\mathbf1_{\{b_i\notin\{0,\pm4e_1,\ldots,\pm4e_{61}\}\}},\quad\theta_i=1-\chi_i/2}
+\row{L_m=1-e_m\le p_m(t)e^{-t}\le1+e_m=U_m\quad(|t|\le T),\quad
+ 0\le A(d_j)-\widetilde A_j\le\omega=2^{-19}}
+\hero{p_i=p_6(t_i),\qquad q_i=p_i+p_\ell(t_i)\bigg(\delta_i+\theta_i\sum_j\lambda_{ij}\widetilde A_j\bigg)}
+\row{T\in\{1,2\},\quad 10^8(e_4,e_6)=
+ \begin{cases}(50305,302)&T=1\\(1449613,35563)&T=2\end{cases},\qquad
+ a=\frac{e_6+e_\ell(e^h-1)+U_\ell\omega}{L_6},\qquad b=\frac{A(h)}{8L_6}}
+\gapline
+\row{m_{ij}=\chi_i\lambda_{ij},\quad k_i=4\sum_jm_{ij},\quad
+ u_j=\min\left\{4b,\frac{\widetilde A_j+\omega}{2L_6}\right\},\quad
+ |w_i-q_i|\le p_i\Big(a+\sum_jm_{ij}u_j\Big)\le p_i(a+bk_i)}
+\row{B_1=\sum_i p_i\Big(a+\sum_jm_{ij}u_j\Big),\qquad
+ B_2=\min\left\{\sum_i p_i^2(a+bk_i)^2,\quad
+ \sum_i p_i^2\Big(a^2+\sum_jm_{ij}u_j(2a+u_j)\Big)\right\}}
+\row{G=n\sum_i v_iv_i^\top-\Big(\sum_i v_i\Big)\Big(\sum_i v_i\Big)^\top,\quad
+ \Lambda=\min\big\{\mathrm{tr}\,G,\n{G^8}_\infty^{1/8}\big\},\qquad
+ H=\Lambda/n+n\n{\bar v-\mu}^2,\quad\bar v=n^{-1}\sum_i v_i}
+\row{Q>B_1\quad\Longrightarrow\quad
+ \n{y-\mu}^2=\frac{\n{\sum_i(w_i-q_i)(v_i-\mu)}^2}{(\sum_i w_i)^2}
+ \le R^2=\frac{H B_2}{(Q-B_1)^2}}
+\row{X=\n{99\mu-100z}^2,\quad Y=99^2R^2,\quad F=100\n z^2-X-Y,\quad
+ \sqrt X+\sqrt Y\le10\n z\iff (F\ge0\ \land\ F^2\ge4XY)}
+\gapline
+\row{W_i=(1,v_i),\quad f_i=(b_i,(\theta_i\lambda_{ij})_j),\quad
+ S_\nu=\sum_i a_i^\nu W_i,\quad T_\nu=\sum_i a_i^\nu f_i\otimes W_i,\quad
+ C_\nu=\sum_i a_i^\nu(1,k_i,k_i^2,(m_{ij})_j)}
+\row{|\nu|_S\le6,\quad|\nu|_T\le\ell,\quad|\nu|_C\le12,\quad
+ M_s=\binom{3+s}{s},\quad
+ S_{\rm D}(\ell)=65(M_6+183M_\ell)+2080+125M_{12}-M_6}
+\row{S_{\rm D}(4)=480656,\qquad 65\binom{64+6}{6}=8522539025,\qquad
+ (r,\ell,d_{\rm key},d_{\rm val})=(3,4,64,64)}
+\gapline
+\row{c=U_6e^h(a+bK)<1,\quad k_i\le K,\quad\n{v_i}\le V,\quad
+ \n{z-\mu}\le\rho\n\mu,\quad\rho=1/128,\quad
+ \n{\mu-y}^2\le\frac{c^2V^2}{1-c^2}}
+\hero{99^2 c^2 V^2\le(9-110\rho)^2(1-c^2)\n\mu^2
+ \quad\Longrightarrow\quad\n{y-z}\le\tfrac1{10}\n y}
+\row{\ell=4,\quad T=2,\quad K=4,\quad h\le\tfrac18,\quad\n\mu\ge\tfrac9{100}V
+ \quad\Longrightarrow\quad \n{y-z}\le\tfrac1{10}\n y}
+\row{\mathrm{RAM}_{\RR}^{+,-,\times,/,\sqrt{\phantom{x}},\,\exp,\,\RN},\quad
+ \sup_n (T_{\rm append}+T_{\rm try})<\infty,\qquad
+ T_{\rm dense}=\Theta(n),\quad \mathbb E T_{\rm dec}=\Theta(1+np_{\rm fallback})}
+\gapline
+\row{s,t,\zeta\in\{-1,1\},\quad a_{st}=0,\quad b_{st}=2se_1+2te_2,\quad
+ d=e_1+e_2,\quad v_{st}=\zeta st\,e_1}
+\row{\mathcal S_\zeta=(S_\nu,T_\nu,C_\nu,G)_\zeta,\quad
+ \mathcal S_{+}=\mathcal S_{-},\qquad y_\zeta=\zeta\tanh^2(1/2)e_1,\qquad
+ \sum_{s,t} b_{st,1}b_{st,2}v_{st}=16\zeta e_1}
+\vfil}
+\end{document}

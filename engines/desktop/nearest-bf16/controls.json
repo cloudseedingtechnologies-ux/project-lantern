@@ -1,0 +1,30 @@
+{
+  "correctly_held": [
+    "missing proof",
+    "unpaired example"
+  ],
+  "matched_receipt": 1644,
+  "matched_words": 64,
+  "rejected": {
+    "beyond support": "bad coefficient or feature ID",
+    "boolean": "bad coefficient or feature ID",
+    "duplicate feature": "bad coefficient or feature ID",
+    "input change": "identity",
+    "lost proof": "output mismatch",
+    "missing slot": "coverage",
+    "omitted row": "output mismatch",
+    "query mismatch": "wrong question",
+    "unsupported claim": "schema",
+    "width": "bad coefficient or feature ID",
+    "word 64": "output mismatch",
+    "wrong charge": "output mismatch",
+    "wrong coefficient": "output mismatch",
+    "wrong contract": "identity",
+    "wrong terms": "output mismatch",
+    "zero coefficient": "bad coefficient or feature ID"
+  },
+  "valid": [
+    "kept",
+    "replaced"
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "association": {
+    "PUBLIC_STORE": {
+      "association_test": "PASS",
+      "bound_fixtures": 618,
+      "expected": 3708,
+      "invalid_observations": 0,
+      "invalid_proofs": 0,
+      "missing": 0,
+      "missing_proof_or_route": 0,
+      "observed": 3708
+    },
+    "WIRE": {
+      "association_test": "PASS",
+      "bound_fixtures": 618,
+      "expected": 3708,
+      "invalid_observations": 0,
+      "invalid_proofs": 0,
+      "missing": 0,
+      "missing_proof_or_route": 0,
+      "observed": 3708
+    }
+  },
+  "paired_synthetic": {
+    "BF16/OFF": {
+      "n": 618,
+      "transitions": {
+        "A->A": 1,
+        "A->R": 1,
+        "A->W": 1,
+        "R->A": 1,
+        "R->R": 1,
+        "R->W": 1,
+        "W->A": 1,
+        "W->R": 1,
+        "W->W": 1
+      },
+      "unpaired": 609
+    },
+    "BF16/ON": {
+      "n": 618,
+      "transitions": {
+        "A->A": 1,
+        "A->R": 1,
+        "A->W": 1,
+        "R->A": 1,
+        "R->R": 1,
+        "R->W": 1,
+        "W->A": 1,
+        "W->R": 1,
+        "W->W": 1
+      },
+      "unpaired": 609
+    },
+    "FP32/OFF": {
+      "n": 618,
+      "transitions": {
+        "A->A": 1,
+        "A->R": 1,
+        "A->W": 1,
+        "R->A": 1,
+        "R->R": 1,
+        "R->W": 1,
+        "W->A": 1,
+        "W->R": 1,
+        "W->W": 1
+      },
+      "unpaired": 609
+    },
+    "FP32/ON": {
+      "n": 618,
+      "transitions": {
+        "A->A": 1,
+        "A->R": 1,
+        "A->W": 1,
+        "R->A": 1,
+        "R->R": 1,
+        "R->W": 1,
+        "W->A": 1,
+        "W->R": 1,
+        "W->W": 1
+      },
+      "unpaired": 609
+    },
+    "FP64/OFF": {
+      "n": 618,
+      "transitions": {
+        "A->A": 1,
+        "A->R": 1,
+        "A->W": 1,
+        "R->A": 1,
+        "R->R": 1,
+        "R->W": 1,
+        "W->A": 1,
+        "W->R": 1,
+        "W->W": 1
+      },
+      "unpaired": 609
+    },
+    "FP64/ON": {
+      "n": 618,
+      "transitions": {
+        "A->A": 1,
+        "A->R": 1,
+        "A->W": 1,
+        "R->A": 1,
+        "R->R": 1,
+        "R->W": 1,
+        "W->A": 1,
+        "W->R": 1,
+        "W->W": 1
+      },
+      "unpaired": 609
+    },
+    "all": {
+      "n": 3708,
+      "transitions": {
+        "A->A": 6,
+        "A->R": 6,
+        "A->W": 6,
+        "R->A": 6,
+        "R->R": 6,
+        "R->W": 6,
+        "W->A": 6,
+        "W->R": 6,
+        "W->W": 6
+      },
+      "unpaired": 3654
+    }
+  },
+  "passed": [
+    "complete reverse-order WIRE",
+    "observation absent WIRE",
+    "duplicate observation WIRE",
+    "other route receipt WIRE",
+    "unbound proof WIRE",
+    "absent proof WIRE",
+    "wrong proof scope WIRE",
+    "same-index replay WIRE",
+    "no observation lock WIRE",
+    "altered proof WIRE",
+    "full failure survives missing proof WIRE",
+    "valid only with complete evidence WIRE",
+    "same tensor distinct indices WIRE",
+    "incomplete switch list WIRE",
+    "shared proof explicitly scoped WIRE",
+    "complete reverse-order PUBLIC_STORE",
+    "observation absent PUBLIC_STORE",
+    "duplicate observation PUBLIC_STORE",
+    "other route receipt PUBLIC_STORE",
+    "unbound proof PUBLIC_STORE",
+    "absent proof PUBLIC_STORE",
+    "wrong proof scope PUBLIC_STORE",
+    "same-index replay PUBLIC_STORE",
+    "no observation lock PUBLIC_STORE",
+    "altered proof PUBLIC_STORE",
+    "full failure survives missing proof PUBLIC_STORE",
+    "valid only with complete evidence PUBLIC_STORE",
+    "same tensor distinct indices PUBLIC_STORE",
+    "incomplete switch list PUBLIC_STORE",
+    "shared proof explicitly scoped PUBLIC_STORE",
+    "paired gains and losses FP64/ON",
+    "paired gains and losses FP64/OFF",
+    "paired gains and losses FP32/ON",
+    "paired gains and losses FP32/OFF",
+    "paired gains and losses BF16/ON",
+    "paired gains and losses BF16/OFF",
+    "paired gains and losses all",
+    "missing is never refused"
+  ],
+  "scope": "Synthetic checks of association and accounting only. No measured WIRE or PUBLIC_STORE records. No numerical or provenance credit.",
+  "test_count": 38
+}

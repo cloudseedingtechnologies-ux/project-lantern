@@ -1,0 +1,86 @@
+{
+  "pins": {
+    "series.bin": "b6eb810dae68c3a1f0e2d6a3afc500aa2a03ff6ea3969ad1f970d7bda4eac5d6",
+    "series.py": "25fb26fb57f7c69eb67262e1f7d2cdd76b8cfee37a392c16c8f817686905856f"
+  },
+  "positive_ticks": 72,
+  "python": "3.12.14",
+  "ranges": {
+    "1": {
+      "margin": {
+        "count": 35,
+        "first": 115,
+        "maximum_ratio_ppm_ceiling": 175158
+      },
+      "midpoint": {
+        "count": 48,
+        "first": 102,
+        "maximum_ratio_ppm_ceiling": 228673
+      }
+    },
+    "3": {
+      "margin": {
+        "count": 21,
+        "first": 129,
+        "maximum_ratio_ppm_ceiling": 58509
+      },
+      "midpoint": {
+        "count": 40,
+        "first": 110,
+        "maximum_ratio_ppm_ceiling": 195575
+      }
+    },
+    "5": {
+      "margin": {
+        "count": 11,
+        "first": 139,
+        "maximum_ratio_ppm_ceiling": 170315
+      },
+      "midpoint": {
+        "count": 35,
+        "first": 115,
+        "maximum_ratio_ppm_ceiling": 317347
+      }
+    },
+    "7": {
+      "margin": {
+        "count": 4,
+        "first": 146,
+        "maximum_ratio_ppm_ceiling": 106739
+      },
+      "midpoint": {
+        "count": 30,
+        "first": 120,
+        "maximum_ratio_ppm_ceiling": 144697
+      }
+    },
+    "9": {
+      "margin": {
+        "count": 1,
+        "first": 149,
+        "maximum_ratio_ppm_ceiling": 722893
+      },
+      "midpoint": {
+        "count": 29,
+        "first": 121,
+        "maximum_ratio_ppm_ceiling": 238161
+      }
+    }
+  },
+  "scope": "proof inequalities and pins only",
+  "signed_ticks_including_zero": 145,
+  "status": "PASS",
+  "uniform_p_margin_criterion": {
+    "5": {
+      "1": 135,
+      "3": 148
+    },
+    "6": {
+      "1": 115,
+      "3": 129,
+      "5": 139,
+      "7": 146,
+      "9": 149
+    }
+  }
+}

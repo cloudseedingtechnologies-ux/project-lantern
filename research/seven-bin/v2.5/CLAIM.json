@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v2.5-Five-Anchors-20261227",
+  "cutoffDate": "2026-12-27",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "For the three designated synthetic streams and prefix ranges, five continuous anchor regions per prefix meet the exact relative Euclidean tolerance of 1/10 with the specified contraction and BF16 rounding. Separately, two centers cover all 343 BF16-feasible inputs in a 603-case cancellation panel. A constructive sign family and a mandatory-output lower bound delimit these claims.",
+  "statement": {
+    "informal": "Hash covers Lantern_v2_5.tex. Sections 2–6 specify the bounded experiment. Sections 7–10 give separate constructions with different stream promises.",
+    "formalArtifact": null,
+    "statementHash": "dcb6eeb5be9724087009b23a06debab0b93a56b5fb6e1d88bcfa395b4a6f1dfa",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra with separate same-session readers for dense word, signed cancellation and memory checks. The compressed routes were selected on development evidence. No external referee.",
+    "humanInputs": [
+      "project lead set the exact tolerance and experiment and supplied research handoffs."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": false
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Proof draft and exact checks of finite synthetic experiments. No general flat inference, real data performance, outside review or production qualification.",
+  "unresolvedGates": [
+    "Check the analytical bridge in an external implementation or formal kernel",
+    "Freeze and challenge anchors on unseen real heads including mixed-sign regimes",
+    "Charge query encoding, construction, all proof work, fallback and memory on a real system",
+    "External custody and separate V72 evidence obligations"
+  ],
+  "decision": "HOLD"
+}

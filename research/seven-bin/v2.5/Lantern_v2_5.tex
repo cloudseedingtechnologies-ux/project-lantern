@@ -1,0 +1,266 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.7in,paperheight=10.45in,top=.87in,bottom=.86in,left=.72in,right=.72in,headheight=16pt,headsep=15pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{navy}{HTML}{162B3A}
+\definecolor{dim}{HTML}{496271}
+\definecolor{light}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Multiple anchors and bounded precision},pdfauthor={Constellation Crew}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{teal}PROJECT LANTERN\enspace / \enspace V2.5}
+\fancyhead[R]{\sffamily\footnotesize\color{dim}THEORY NOTE\enspace / \enspace 27 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{dim}CONSTELLATION CREW\enspace / \enspace Research draft\enspace / \enspace Real V72 HOLD}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.38pt}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries #1}\par\vspace{1pt}{\color{navy}\sffamily\fontsize{22}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sshead}[1]{\par\vspace{5pt}{\color{teal}\sffamily\large\bfseries #1}\par\nobreak}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\R}{\mathbb R}\newcommand{\F}{\mathcal F}
+\newcommand{\haty}{\widehat y}\newcommand{\hatN}{\widehat N}\newcommand{\hatD}{\widehat D}
+\newcommand{\Prob}{\mathbb P}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\smin}{\operatorname{dist}}
+\newcommand{\bfmt}{\mathrm{BF16}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{navy}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\bs}{\bar\sigma}
+\newcommand{\bt}{\mathbf{1}}
+\newcommand{\rn}{\operatorname{RN}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Rerr}{\mathcal E}
+\newcommand{\nn}[1]{\left\|#1\right\|_2}
+\newcommand{\limc}{\frac{1}{10}}
+\hd{01 \quad RESULT}{Five anchors and a cancellation test}
+\textbf{We can preserve a tiny residual with finite memory when the stream tells us what may cancel.} Five overlapping regions let one bank of signed moments handle a wider set of queries. A separate construction shows exactly which information the bank can lose and how to preserve it.
+\highlight{For the full softmax target $y$ and the actual BF16 answer $z$ we always require
+$\ 100\norm{z-y}_2^2\le\norm y_2^2$. Equality counts. A zero target requires zero. A refusal earns no delivery credit.}
+\begin{center}\small
+\begin{tabular}{@{}p{.27\linewidth}p{.63\linewidth}@{}}
+\toprule
+\textbf{Evidence family} & \textbf{What the result establishes}\\\midrule
+Five anchors & 476,175 prefix--anchor combinations on three synthetic streams, all covered. The maximum continuous-region error bound is 9.494\%, including rounding.\\[4pt]
+Actual words & 770 sampled compressed answers, 49,280 words matched by a dense reader. Maximum error below 2.333\%.\\[4pt]
+Cancellation stress & 343 of 603 requests have a verified BF16 answer. The other 260 have proofs excluding every BF16 answer.\\[4pt]
+Missing signs & $2^{64}$ possible true vectors give the same truncated state. Exactly 64 bits of distinguishing information are necessary and sufficient for the sign pattern in this family.\\[4pt]
+Unbounded streams & A separate balanced-pair rule uses 67 persistent bits even at odd prefixes. A lower bound rules out fixed state in general, even for a positive alphabet.\\\bottomrule
+\end{tabular}
+\end{center}
+\sshead{Read the claims separately}
+The five-anchor experiment covers one attention head over three bounded streams. Each region contains infinitely many real queries. The sampled queries and ledger entries overlap and cannot be added as independent observations. The cancellation tests use their own structured inputs.
+ 
+Operation counts at fixed dimension are distinct from bit widths. The proof checks use wide integers. Setup, maintenance and route selection carry real costs. No hardware speed or end-to-end model claim follows. All branches are research drafts, with separate numerical readers operating in the same research session.
+\newpage
+\hd{02 \quad GEOMETRY}{Five overlapping neighborhoods}
+Let $k_i=(j_i,b_i)$, $j_i\in[-60,60]\cap\mathbb Z$, and $b_i\in\{-1,0,1\}^{63}$ with four nonzero entries. Let $v_i=V_i/16$ with $V_i\in\{-16,\ldots,16\}^{64}$. Write $h_i=\bt^\top b_i/2\in\{-2,-1,0,1,2\}$. With $\ell=-2,\ldots,2$ set
+\[
+ q_\ell=(\log2,\tfrac{\ell\log2}{2}\bt),\quad
+ q=q_\ell+\delta,\quad 60|\delta_1|+4\norm{\delta_{2:64}}_\infty\le1 .
+\]
+Then $t_i=\delta^\top k_i$ lies in $[-1,1]$. The exact weight is
+$2^{j_i+\ell h_i}e^{t_i}$. Any certified overlapping region may answer a query. The region guard and the head's state must both pass. A missed guard sends the query to an independently certified alternative or to abstention.
+
+\sshead{How much wider is the range?}
+On the line $q=(\log 2,u\bt)$, each interval has half-width $1/4$. Neighboring centers are only $\log(2)/2$ apart. The intervals overlap without gaps. Their union is
+\[
+ [-\log2-1/4,\ \log2+1/4].
+\]
+Relative to the single v2.4 anchor, this line segment is $1+4\log 2\simeq3.773$ times as long. In 64 dimensions each adjacent intersection scales by $1-\log2$ in every direction about its midpoint. This follows by intersecting two equal boxes at fixed first coordinate. Nonadjacent cells are disjoint. The ratio of volumes is $5-4(1-\log 2)^{64}$. Neither ratio predicts the distribution of real queries.
+
+\sshead{One write per row to a shared bank}
+Set $p_i=60-j_i$. Keep rows with $p_i\le14$ at integer weight $w_i=2^{14-p_i}$. Only the bin indexed by $h_i$ changes. Store
+\[
+ B_h=\sum w_i(1,j_i-60,b_i^\top)^\top(1,V_i^\top),\qquad
+ T_h=\sum w_iV_iV_i^\top .
+\]
+The sums here run over retained rows in bin $h$. Record a separate debit $t_h=\sum_{p_i>14} 2^{\max(0,38-p_i)}$ within the bin. This rounds each discarded weight \emph{up} in units $2^{-24}$. For anchor $\ell$, multiply bin $h$ by $2^{\ell h+2|\ell|}$ before adding. The common factor cancels. Restore $j_i$ by adding 60 times the first row to the second. The query contracts the resulting matrix with $(1,(38309/50000)\delta^\top)$, then divides the value coordinates by 16 times the mass and rounds once.
+\newpage
+\hd{03 \quad ERROR ACCOUNTING}{Make every missing weight count}
+Use the retained anchor law $P$. Write $f=e^t$, $g=1+(38309/50000)t$, $c=\E_P v$, $\bs\ge0$ with $\bs^2\ge\lambda_{\max}(\operatorname{Cov}_P v)$. For true retained output $y_R$ and unrounded affine output $\haty$, define
+\[
+ \alpha=\norm{f/\E_P f-g/\E_Pg}_{L^2(P)}\!,\qquad
+ \beta=\norm{f/\E_P f-1}_{L^2(P)} .
+\]
+Here the scalar norms use $P$. The v2.4 joint certificate gives
+\[
+ \alpha^2+\beta^2/32\le J=(37973/100000)^2-1/32,\qquad\beta<6/5.
+\]
+For completeness, set $r=\E f/\E g$ and $w=f-rg$. Each of 401 rational subintervals of $[7/8,13/8]$ supplies $a>0,b$ with
+\[
+ a(w^2+f^2/32)+1/(4a)\le(37973/100000)rg+bw .
+\]
+A rational Taylor enclosure of $e^t$, the interpolation error $3h^2/8$ for mesh width $h$, and convexity in each block reduce the proof to 3,286,596 integer checks. Take expectations, use $\E w=0$ and the arithmetic--geometric mean. The range bound on $f$ gives $\beta\le\sinh 1$.
+
+Directional Cauchy--Schwarz gives $\norm{\haty-y_R}\le\alpha\bs$ and $\norm{y_R-c}\le\beta\bs$. Let $\norm c\ge K\bs$, $K\ge4.2$, and $\norm c\ge3$. Then
+\[
+ \eta=\sqrt{\frac{J}{K^2-32J}}<0.09,\quad
+ (\alpha/\eta+\beta)^2\le K^2,\quad
+ \norm{\haty-y_R}\le\eta\norm{y_R}.
+\]
+\sshead{Return to the full target}
+If retained mass is $m$, require omitted anchor mass at most $\rho m$. The omitted fraction after tilting is at most $e^2\rho$. The value box has diameter 16. Thus $\norm{y-y_R}\le121\rho$ using $e<11/4$. Set $d=121\rho/[\norm c(1-6/(5K))]$. Direct BF16 rounding of the convex estimate costs at most $\norm{\haty}/256+8\cdot2^{-134}$. Hence
+\[
+ \frac{\norm{z-y}}{\norm y}\le
+ \frac{\eta+(1+\eta)/256+2^{-30}+d}{1-d}.
+\]
+At $\rho\le 2^{-14}$ the coarse cap is $7868186699/80253091840<1/10$. Actual block bounds use the tighter measured premises. No missing term receives zero cost.
+\newpage
+\hd{04 \quad CAUSALITY}{A test that uses only the current prefix}
+In integer value units let $m$ be retained weight, $U=\sum w_iV_i$, $T=\sum w_iV_iV_i^\top$, $G=mT-UU^\top$ and $H=\operatorname{tr}(G^8)$. These include the anchor shifts. The positive semidefinite matrix $G$ satisfies $\lambda_{\max}(G)^8\le H$. With $t$ the shifted sum of tail debits, require
+\highlight{\centering$\displaystyle
+ m>0,\quad21^{16}H\le5^{16}(\norm U^2)^8,\quad
+ \norm U^2\ge(48m)^2,\quad t\le1024m.$}
+These tests imply $K\ge21/5$, $\norm c\ge3$ and $\rho\le2^{-14}$ on page 3. They can be evaluated with integer arithmetic. The implementation also computes a tighter diagnostic using conservative rational limits. It declines on a failed guard.
+\sshead{A proof for every intermediate time}
+$S_n=G_n/m_n$ is the weighted scatter at time $n$. Appending weight $a>0$ and vector $V$ adds the positive semidefinite matrix
+\[
+ \frac{m_n a}{m_n+a}(V-U_n/m_n)(V-U_n/m_n)^\top.
+\]
+An omitted row leaves $S_n$ unchanged. Ordered eigenvalues are therefore nondecreasing. For any block ending at $R$,
+\[
+ \frac{H_n}{m_n^8}\le\frac{H_R}{m_R^8},\qquad
+ K^{16}m_n^8 H_R\le(\norm{U_n}^2 m_R)^8
+ \ \Longrightarrow\ K^{16}H_n\le(\norm{U_n}^2)^8 .
+\]
+The second inequality is verified separately at each $n$ in the block. This checks a present-time rule using offline evidence. It needs no future input in the actual reader. No assertion of monotonicity of normalized covariance or general matrix powers is required.
+\sshead{What was covered}
+From 4,096 rows onward, 479 blocks cover 430,095 prefix--anchor combinations. The smallest certified $K$ was 4.218309, the smallest center norm was 3.913382 and the largest tail fraction bound was $53754044/2^{40}$. Using each block's own numbers gave a maximum error cap of $9.4939353\%$. The different, wider 24-bit fractional bank also passed these later prefixes.
+\newpage
+\hd{05 \quad SHORT PREFIXES}{A second route for the first 3,072 steps}
+The first version of the five-anchor gate could not certify all early cells. At a short prefix a few high-score rows can dominate the distribution, making a global covariance cap expensive. Keep a shared list of the rows with $j_i\ge48$ until the 4,096th append. A list exceeding 512 rows disables this route. No more than 440 rows were used in these tests.
+\sshead{A positive projection provides the denominator}
+Write $a_i=2^{j_i-60+\ell h_i-2|\ell|}$, and let $M$ be the sum over the list and $T_0$ an upper bound on its complement. The omitted $a_i$ are rounded up to multiples of $2^{-32}$. For the alternating unit direction $u=(-1,1,\ldots,-1,1)/8$ put $s_i=128u^\top v_i$. Since $4/11\le f_i=e^{t_i}\le11/4$, test
+\[
+ \sum_{\rm list}a_i\min\{16(s_i-128),121(s_i-128)\}
+ \ \ge\ 121\cdot1152\,T_0 .
+\]
+Indeed $|s_i|\le1024$. This is a lower certificate for $\sum a_if_i(s_i-128)\ge0$ after scaling by 44. Thus $\norm y\ge u^\top y\ge1$ for the full target over the entire cell.
+\sshead{Pay for each omitted or approximated weight}
+On the list, use a positive approximation with absolute error at most $2^{-16}$. For grid queries we store $1+\lfloor2^{17}\sum_{j=0}^{18} t^j/j!\rfloor$ and divide by $2^{17}$. The remainder is at most $3/19!$. Normalize these approximate weights on the list. Writing $\haty$ for that average, the exact unnormalized residual $\sum a_i f_i(v_i-\haty)$ can be bounded because the corresponding approximate residual vanishes. Since $\norm{v_i-\haty}\le16$ and the true mass is at least $4M/11$,
+\[
+ \norm{y-\haty}\le 44\cdot 2^{-16}+121\,T_0/M .
+\]
+Include BF16 rounding as on page 3. The 46,080 early prefix--anchor cases pass, with an upper error of $5.1727018\%$. A first exploratory cutoff $j_i\ge50$ failed some checks. Retaining two more exponent levels closed those gaps.
+
+\highlight{The short-prefix rule is conditional on the count, projection and error guards. The 32-bit bank is maintained in parallel from the first row. The switch at 4,096 is causal. No early row list is needed after the switch.}
+\newpage
+\hd{06 \quad REPLAY}{Two ways to close 140 holds}
+The original v2.4 generator produces signed values with a deliberately strong mean and occasional reversed rows. We fixed three seeds, five anchor indices, a primary 24-bit fraction budget and 14 queries per anchor before the first run. The first stream repeats v2.4. The other two use the same generator with new random seeds. Subsequent methods were developed after viewing results.
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Seed & Prefix range & Prefix count & Five cells each\\\midrule
+2412036 & 1,024--65,536 & 64,513 & 322,565\\
+2512211 & 1,024--16,384 & 15,361 & 76,805\\
+2512212 & 1,024--16,384 & 15,361 & 76,805\\\midrule
+Total & & 95,235 & 476,175\\\bottomrule
+\end{tabular}
+\end{center}
+\sshead{Route A \quad Keep the first answer}
+Truncate each anchor separately at 24 fractional bits. Its first whole-cell test certified 630 of 770 grid proposals. All 140 holds were at 1,024. The independent dense check found that all 770 proposals were accurate and all words matched the untruncated affine proposals. Accuracy alone never authorizes delivery.
+
+We then used the 48 largest $j_i$ rows in a shared list. Substitute their tightly enclosed exponentials in a separate affine residual proof, keep the chord error on all remaining retained rows and charge every discarded weight. The resulting inequality certifies all 140 original proposals at the actual grid queries. Lists of 16, 32 and 40 rows certified 14, 92 and 132 respectively. See \texttt{dense/READER.md} for the integer proof. This recovers discrete answers only.
+\sshead{Route B \quad Recompute from the shared bank}
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}\toprule
+Final sample & Correct & Changed vectors & Worst error at most\\\midrule
+Early list & 210/210 & 199 & 0.211\%\\
+Shared moments & 560/560 & 13 & 2.333\%\\\midrule
+Combined & 770/770 & 212 & 2.333\%\\\bottomrule
+\end{tabular}
+\end{center}
+A separate reader reproduced all 49,280 BF16 words directly from raw rows. Full softmax truth uses outward 512-bit intervals. The 14 probes include opposing seam offsets. The continuous proof assumes exact residual coordinates with exact contraction, or an explicitly enclosed exponential on the early route. The executable uses a grid of step $1/64$. A rounded physical query needs its own input-error budget.
+\newpage
+\hd{07 \quad INFORMATION LOSS}{The 64 missing signs}
+Here is a case where no additional effort spent reading the same five bins can recover the answer. Use a 4,096-row block with a common $b$. At $j=56$ take 2,047 copies of the all-ones vector and 2,047 copies of its negative. At $j=45$ take two copies of an arbitrary $s\in\{-1,1\}^{64}$.
+\[
+ \text{high numerator}=0,\qquad
+ y=\frac{s}{2047\cdot 2048\,e^\tau+1},\qquad
+ \tau=11(q_1-\log 2).
+\]
+The low rows are both outside the 14-bit cutoff. They contribute a mass debit independent of $s$. After the early list expires, the stored matrices, counters and debits are identical for all $2^{64}$ choices. The general gate correctly declines because the retained center is zero.
+\sshead{Why every bit is necessary}
+Write $y=\alpha s$, $\alpha>0$. Its norm is $8\alpha$, so the allowed radius is $0.8\alpha$. A wrong sign or zero in any coordinate already costs at least $\alpha$. Any valid answer reveals every sign. A deterministic summary without access to old rows therefore needs at least $2^{64}$ distinct states on this family. Given the grammar, the 64-bit sign mask is sufficient to encode the missing information.
+\sshead{A finite checker for an unbounded number of blocks}
+Allow a new high key $(J,b)$ in each block and a low key $(J-11,b)$. Require $-49\le J\le60$, a high first row, the same counts as above and the same sign mask in every block. The common factor cancels within and across completed blocks. Incomplete blocks decline. A malformed block permanently disables this branch. Counts, flags, current key and sign mask together require 126 logical bits.
+
+For $|e_1^\top q-\log2|\le1/60$, round that residual to the nearest $2^{-16}$ before multiplying by 11. Write $x$ for this rounded product and $P(x)=1-x+x^2/2-x^3/6$. Deliver $\rn_{\bfmt}(2^{-22}P(x)s)$. Put $a=3/16$. Since $|x|,|\tau|\le a$, $|x-\tau|\le11/2^{17}$ and $e^a\le16/13$, the pre-rounding relative error is at most
+\[
+ E=2^{-11}+(16/13)^2(a^4/24+11/2^{17})+(5/4)2^{-22}.
+\]
+\highlight{Including BF16 rounding gives $E+(1+E)/256<0.461\%$. We checked all 2,185 quantization cells and explicitly compared four masks. The count of $2^{64}$ indistinguishable possibilities follows algebraically.}
+\newpage
+\hd{08 \quad NEAR A ROOT}{Two centers for signed cancellation}
+A separate panel uses scores $j\log 2+bt$, $-144\le j\le0$, $b\in\{0,\ldots,6\}$, and $|t|\le1$. Values are exact BF16 vectors with coordinates in $[-1,1]$. Accumulate signed values and masses exactly in seven bins indexed by $b$. Their ratio is a quotient of polynomials of degree at most six in $X=e^t$. For negative $t$, reverse the bins and use $X=e^{|t|}$.
+\sshead{Make the error shrink near the cancellation point}
+For a center $a\in\{0,\log2\}$, factor
+\[
+ X=e^a[1+u\phi(u)],\qquad u=|t|-a,\qquad
+ \phi(u)=\int_0^1 e^{ru}\,dr .
+\]
+A degree-six Taylor calculation for $\phi$ rounds intermediate steps to seven fractional bits. Its certified error is below $1/128$. At the first center this costs at most $|u|/128$ in $X$. At the second use $u^\prime=|t|-\lfloor A\log 2\rfloor/A$ with $A=2^{149}$. A radius of $2(|u^\prime|/128+2/A)$ covers the factor and logarithm errors. The multiplication by $u$ protects the residual as a root approaches.
+
+For $l\le X\le h$ substitute $X=(l+hw)/(1+w)$ with $w\ge0$ and clear $(1+w)^6$. Positive denominator coefficients make the target a convex combination of seven coefficient ratios. Test each ratio against the same rounded output using the convex predicate $\norm{99y-100z}\le10\norm z$.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Panel & Cases & Absolute Q32 & Both centers & Impossible\\\midrule
+Alternating signs & 402 & 130 & 188 & 214\\
+Tail after cancellation & 161 & 123 & 123 & 38\\
+Exact zero & 7 & 7 & 7 & 0\\
+Crossing at $\log 2$ & 33 & 5 & 25 & 8\\\midrule
+Total & 603 & 265 & 343 & 260\\\bottomrule
+\end{tabular}
+\end{center}
+Center zero alone certified 321. Adding $\log 2$ brought that to 343. A separate 1,024-bit interval oracle ruled out \emph{every} BF16 output for the other 260 using distances to representable neighbors. All 603 shuffled copies matched. The observed error on deliveries was below 6.315\%.
+ 
+The seven fractional bits apply only to $\phi$. The branch uses a 149-fractional-bit query, a 19-byte log constant, exact grouped sums and proof intermediates up to 2,560 bits. The finite grouped state takes 16,727 logical bytes. See \texttt{cancellation/RESCUE.md} for the two unbounded completed-block subclasses.
+\newpage
+\hd{09 \quad A SEPARATION}{When fixed memory is enough}
+\sshead{An unbounded stream with a 67-bit observer}
+Take keys and values $\pm e_1$ in aligned pairs, one of each sign in either order. Let $N=2^{60}$. A query label $(s,u)$ has $s=\pm1$ and integer $1\le u\le N$, encoding $q=(s/2)\log(1+u/N)e_1$. The favored row has weight $N+u$ and the other $N$ up to a common factor. These are exact labels.
+
+For $m$ complete pairs, the oriented scalar $x=s y_1$ is
+\[
+ x=\frac{mu+A}{m(2N+u)+B},\qquad
+ (A,B)\in\{(0,0),(N+u,N+u),(-N,N)\},
+\]
+according as the prefix is complete, has a favored extra row or has an unfavored extra row. Keep a saturated count $\min(m,16N)$ in 65 bits and a two-bit phase. Below saturation the ratio rounds directly. A nonzero magnitude exceeds $2^{-126}$ because the denominator is below $2^{126}$. The case $mu=N$ with an unfavored extra row gives exact zero.
+
+At saturation return the rounded limit $u/(2N+u)$ with the orientation restored. A complete pair is exact before rounding. Otherwise the pre-round relative error is
+\[
+ \frac{2N(N+u)}{(2N+u)|mu+A|}\le\frac{N+1}{15N}<\frac1{14}.
+\]
+Including BF16 rounding gives at most $271/3584$. All 8,134 test requests passed, including 122 zero triples. This family allows a request after every row. The limit relies on the bounded imbalance and the positive gap in the permitted query labels.
+\sshead{A lower bound even with a strong mean}
+Consider instead unrestricted equal-logit inputs from $\{a,1\}$, $a=21/32$. Every prefix has $c^2/\sigma^2\ge4a/(1-a)^2=2688/121$ when the variance is positive. Yet a deterministic streaming algorithm with mandatory delivery, no rereading and no uncounted data channels requires more than $(361/2662)n$ states at some layer. A free clock and known horizon are allowed.
+ 
+For each state let $l_s,u_s$ bound the reachable counts of ones. Set $F_t(j)=\max_{l_s\le j}u_s$. By appending the same symbol, $F_{t+1}(j)\ge F_t(j)$ and $F_{t+1}(j)\ge 1+F_t(j-1)$ for $j\ge1$. Continue on the next page.
+\newpage
+\hd{10 \quad COST AND SCOPE}{What a flat query still costs}
+If at most $W$ states occur at a layer, the deficit $t-F_t(j)$ increases by at most one and only at $j=0$ or a strict jump. There are at most $W$ such positions. Its final sum over nonnegative integers is at most $nW$. At the final layer a common valid output requires
+\[
+ 9(an+(1-a)u_s)\le11(an+(1-a)l_s).
+\]
+Thus $n-F_n(j)\ge\max(0,19n/33-11j/9)$. Summing strictly exceeds the triangular integral $(361/2662)n^2$. This proves the stated lower bound. Counting ones exactly gives matching $\Theta(\log n)$ storage in bits. No cancellation is needed for the obstruction.
+\sshead{Logical state for the five-anchor reader}
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+Item & Calculation & Bytes\\\midrule
+Shared first moments & $5\cdot65^2\cdot4$ & 84,500\\
+Symmetric scatter inputs & $5\cdot(64\cdot65/2)\cdot4$ & 41,600\\
+Upper tail counters & $5\cdot8$ & 40\\\midrule
+Serialized mature payload & & 126,140\\
+Optional early row list, capacity & $512\cdot69$ & 35,328\\
+Dense BF16 reference at 65,536 & $65{,}536\cdot128\cdot2$ & 16,777,216\\\bottomrule
+\end{tabular}
+\end{center}
+This counts logical arrays. Flags, counters, projection guards, the small exponential table, temporary exact products, any fallback KV and Python object overhead are separate. The early row uses one signed key exponent, four signed positions and 64 signed value bytes. The largest bin mass was 6,551,455. The scatter bound $256m_h$ never exceeded 1,677,172,480. A pre-add guard disables the branch before signed 32-bit overflow.
+
+Reweighting and restoring the key offset need wider lanes. Query contraction on the grid fits signed 128-bit sums. The sufficient power test can require 829-bit unsigned comparisons and three matrix squarings. It remains expensive. Integer widths concern the logical arithmetic. Python simulates the operations with arbitrary precision.
+
+\highlight{\textbf{Decision \quad Real V72 HOLD.} Test fixed anchors on disjoint real heads, including prefix failures, fallback reads, updates and sealing cost. No native, GPU, external custody or general flat-inference claim is made.}
+\end{document}

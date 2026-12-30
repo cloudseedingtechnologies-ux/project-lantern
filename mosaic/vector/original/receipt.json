@@ -1,0 +1,92 @@
+{
+  "sha256": "d30ffaf1d4e557d32a05903433f072a631153c5965c69843d8ecd279e58fb37e",
+  "verified_members": 54,
+  "files": 40,
+  "order": [
+    "v72_12_1_control",
+    "v72_13_slayer",
+    "dense_gqa"
+  ],
+  "by_layer": {
+    "00": {
+      "medians_ms": [
+        14.903296,
+        9.094144,
+        2.782208
+      ],
+      "tier2": [
+        4,
+        0
+      ],
+      "reported_max_relative": 0.0487353,
+      "final_KV_skip": 0.048112170087976525
+    },
+    "07": {
+      "medians_ms": [
+        3.825664,
+        3.908608,
+        2.784256
+      ],
+      "tier2": [
+        0,
+        0
+      ],
+      "reported_max_relative": 0.0438496,
+      "final_KV_skip": 0.7821053274682307
+    },
+    "14": {
+      "medians_ms": [
+        6.315008,
+        6.270976,
+        2.92864
+      ],
+      "tier2": [
+        0,
+        0
+      ],
+      "reported_max_relative": 0.0452904,
+      "final_KV_skip": 0.1206928152492669
+    },
+    "21": {
+      "medians_ms": [
+        4.128768,
+        4.250624,
+        2.782208
+      ],
+      "tier2": [
+        0,
+        0
+      ],
+      "reported_max_relative": 0.0529557,
+      "final_KV_skip": 0.6044415933528837
+    },
+    "27": {
+      "medians_ms": [
+        18.083839,
+        5.541888,
+        2.857984
+      ],
+      "tier2": [
+        13,
+        0
+      ],
+      "reported_max_relative": 0.0391412,
+      "final_KV_skip": 0.31173631476050834
+    }
+  },
+  "mean_of_layer_medians_ms": [
+    9.451315,
+    5.813248,
+    2.8270592
+  ],
+  "tier2": [
+    17,
+    0
+  ],
+  "b8_head_instances": 1120,
+  "b8_reported_max_relative": 0.0529557,
+  "dumped_rows": 812,
+  "distinct_file_layer_head_keys": 728,
+  "max_dumped_reported_relative": 0.04873529964189812,
+  "scope": "Receipt arithmetic only. No dense recomputation or trial of the proposed certificate."
+}

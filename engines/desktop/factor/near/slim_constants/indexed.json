@@ -1,0 +1,25 @@
+{
+  "digest": "5f84139fd2eb06b678c2b52c5fda0b343f68d9b93b260a991bc1955a0b6779ef",
+  "nominal_indexed_bytes": 64954,
+  "peak": 303,
+  "setup": {
+    "counts": {
+      "Add": 1067,
+      "BitAnd": 16,
+      "FloorDiv": 66,
+      "LShift": 50,
+      "Mult": 1970,
+      "RShift": 3900,
+      "Sub": 956,
+      "wide": 4135
+    },
+    "credits": 18727,
+    "max_operand_bits": [
+      335,
+      335
+    ],
+    "max_output_bits": 669
+  },
+  "spare": 582,
+  "status": "PASS"
+}

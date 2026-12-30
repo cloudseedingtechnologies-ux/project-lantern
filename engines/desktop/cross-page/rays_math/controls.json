@@ -1,0 +1,499 @@
+{
+  "checks": {
+    "analytic_eta": 26,
+    "bankbox": 152,
+    "beyond_cutoff": 1,
+    "decoding": 152,
+    "directed_weight": 4097,
+    "fails_93": 1,
+    "false_candidate": 1,
+    "honest_hold": 20,
+    "negative_rule": 23,
+    "norm1_margin": 2,
+    "opposite_identical": 1,
+    "proposal": 152,
+    "record": 152,
+    "root_count": 2,
+    "row_domain": 4,
+    "selected": 152,
+    "seven_capacity": 2,
+    "simple_ray": 26,
+    "source_stable": 29,
+    "traffic": 152,
+    "true_box": 152,
+    "true_delivery": 129,
+    "true_exclusion": 3
+  },
+  "events": {
+    "HOLD": 20,
+    "IMPOSSIBLE": 3,
+    "YES": 129
+  },
+  "headers": [
+    {
+      "candidates": 7,
+      "degree": 7,
+      "directions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "entries": 126,
+      "stored": 7,
+      "unselected": []
+    },
+    {
+      "candidates": 8,
+      "degree": 8,
+      "directions": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "entries": 126,
+      "stored": 7,
+      "unselected": [
+        [
+          2,
+          1
+        ]
+      ]
+    }
+  ],
+  "near": [
+    {
+      "credits": 330,
+      "hash": "3befe1ea1d9aad81d443bdf93adc303ca8088ba240587bf3b72c907f38668e2b",
+      "lower": -1000000259252,
+      "offset": "-1e-26",
+      "outcome": "YES",
+      "raw_sha256": "fb1d1106f7a03df8f87143cfb8b9579bc40c0e30d9a8b13fd9ff6309e2af079e",
+      "reason": "bank",
+      "shift": 131,
+      "translation": 0,
+      "truth": "POSSIBLE",
+      "upper": -1000000259251
+    },
+    {
+      "credits": 330,
+      "hash": "ba46c3321b4a9f3b64c49ca215de52344b747282a8a09b0bfaa403671656dc69",
+      "lower": -10000470811,
+      "offset": "-1e-28",
+      "outcome": "YES",
+      "raw_sha256": "b34d04f4ed965810cf802927c129abc63c79bb521e04d0841ff0688ec577a149",
+      "reason": "bank",
+      "shift": 131,
+      "translation": 0,
+      "truth": "POSSIBLE",
+      "upper": -10000470810
+    },
+    {
+      "credits": 330,
+      "hash": "ba46c3321b4a9f3b64c49ca215de52344b747282a8a09b0bfaa403671656dc69",
+      "lower": -6000036206,
+      "offset": "-6e-29",
+      "outcome": "YES",
+      "raw_sha256": "15c210a4a9c8c0c08473f381bacc76cf28e1e78f6904f7429c51d295b987b9de",
+      "reason": "bank",
+      "shift": 131,
+      "translation": 0,
+      "truth": "POSSIBLE",
+      "upper": -6000036205
+    },
+    {
+      "credits": 536,
+      "hash": "d7dcbcdf4602ba8f8bdb6665b7ce0e7066d4c5d334f24e85401eacb55e021e70",
+      "lower": -4001662893,
+      "offset": "-4e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "6d334ab3a1f06cae47260e4b18ff23836a09bbb8d7a8f5ba2e2d34e78a328631",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "POSSIBLE",
+      "upper": -4001662892
+    },
+    {
+      "credits": 536,
+      "hash": "d7dcbcdf4602ba8f8bdb6665b7ce0e7066d4c5d334f24e85401eacb55e021e70",
+      "lower": -2000917191,
+      "offset": "-2e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "afeb265a8ddcdf7ad66e9a304ca1399ecde65140cf0fce305d99586cb0c330d1",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "POSSIBLE",
+      "upper": -2000917190
+    },
+    {
+      "credits": 536,
+      "hash": "d7dcbcdf4602ba8f8bdb6665b7ce0e7066d4c5d334f24e85401eacb55e021e70",
+      "lower": -1001794704,
+      "offset": "-1e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "43efd22b483e0b469596d74c3799dbbe1cca9aff2c240bdc37d43dc30d772dee",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "POSSIBLE",
+      "upper": -1001794703
+    },
+    {
+      "credits": 536,
+      "hash": "33ca6051c69129a305d1fa999905597c68c78a833e941786be741f181fc9343e",
+      "lower": -101336402,
+      "offset": "-1e-30",
+      "outcome": "HOLD",
+      "raw_sha256": "159785053c94084be80543cfecbcdb4204b206abb5ac744c5252892fb8f845fb",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "POSSIBLE",
+      "upper": -101336401
+    },
+    {
+      "credits": 536,
+      "hash": "33ca6051c69129a305d1fa999905597c68c78a833e941786be741f181fc9343e",
+      "lower": -1694906,
+      "offset": "0",
+      "outcome": "HOLD",
+      "raw_sha256": "deefad37e108ca936c6a3299e6df13b9480a2d6b37c7bb732ebde9d31178834e",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "POSSIBLE",
+      "upper": -1694905
+    },
+    {
+      "credits": 536,
+      "hash": "33ca6051c69129a305d1fa999905597c68c78a833e941786be741f181fc9343e",
+      "lower": 98615133,
+      "offset": "1e-30",
+      "outcome": "HOLD",
+      "raw_sha256": "dea094c079e621b274288a2cf4ea4f0495bd5ed741c3907667684a8fc20b7b8d",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 98615134
+    },
+    {
+      "credits": 536,
+      "hash": "33ca6051c69129a305d1fa999905597c68c78a833e941786be741f181fc9343e",
+      "lower": 997715166,
+      "offset": "1e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "a918c9f5924b2c60d29a839c01d58aa32c6a232f105ca1be0f61bb830524f103",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 997715167
+    },
+    {
+      "credits": 536,
+      "hash": "33ca6051c69129a305d1fa999905597c68c78a833e941786be741f181fc9343e",
+      "lower": 1998606859,
+      "offset": "2e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "7a1328f9fb5069c7ecf4692a0404cbf6b50f89b18acf50d7ce982a19b0169b5e",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 1998606860
+    },
+    {
+      "credits": 536,
+      "hash": "33ca6051c69129a305d1fa999905597c68c78a833e941786be741f181fc9343e",
+      "lower": 2997671360,
+      "offset": "3e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "6cb50a8073c80979ea2080c0f56331564e25c07fb79cdfe5ff7092622148fc81",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 2997671361
+    },
+    {
+      "credits": 536,
+      "hash": "33ca6051c69129a305d1fa999905597c68c78a833e941786be741f181fc9343e",
+      "lower": 3999980303,
+      "offset": "4e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "0cf8a18faba0ad8e85577458d254b969eeebf4a1461f4507b43e552d86e38787",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 3999980304
+    },
+    {
+      "credits": 455,
+      "hash": "8bce95f5736652e3755e15a8821e739afb7e66890ecbb78cef0f22e4ca782233",
+      "lower": 5197634688,
+      "offset": "5.2e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "e488e4046e0c102fa18f5c39d91e02f2870cdb1e0ec0652a4dafcb73ff0aa0cb",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 5197634689
+    },
+    {
+      "credits": 455,
+      "hash": "8bce95f5736652e3755e15a8821e739afb7e66890ecbb78cef0f22e4ca782233",
+      "lower": 5997768910,
+      "offset": "6e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "1b5e3ae10125c1594546cc059c3a5a1761a52668ea16b2c2e7765e448c9b41d2",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 5997768911
+    },
+    {
+      "credits": 455,
+      "hash": "8bce95f5736652e3755e15a8821e739afb7e66890ecbb78cef0f22e4ca782233",
+      "lower": 6998345003,
+      "offset": "7e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "834d8d95f7ce8f261c5ec706e3891e7429004d5c9cb5cdfb6745284177d8bc3c",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 6998345004
+    },
+    {
+      "credits": 455,
+      "hash": "8bce95f5736652e3755e15a8821e739afb7e66890ecbb78cef0f22e4ca782233",
+      "lower": 7999239583,
+      "offset": "8e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "dc52c983c387c388546ec1e186b500faa5fa0679cc0a5bb83d994ff6b6716b21",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 7999239584
+    },
+    {
+      "credits": 455,
+      "hash": "8bce95f5736652e3755e15a8821e739afb7e66890ecbb78cef0f22e4ca782233",
+      "lower": 8998902307,
+      "offset": "9e-29",
+      "outcome": "HOLD",
+      "raw_sha256": "520f75e887ff346d4c11d423b1d4649f0c4e5863d92868ed66480c566cc95ccf",
+      "reason": "box",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 8998902308
+    },
+    {
+      "credits": 455,
+      "hash": "dc37027ae1ee5a11598a9cc680bc9ddd9aa6a3700e1dc4b28441d131026de3a3",
+      "lower": 9998204938,
+      "offset": "1e-28",
+      "outcome": "IMPOSSIBLE",
+      "raw_sha256": "2d7d6e8449a3b6d7a0cad15885fdd35d5a4954c95d94fe5a83a570469106159a",
+      "reason": "strict",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 9998204939
+    },
+    {
+      "credits": 455,
+      "hash": "0ae376a36893b588399709792b3ff82f578309c5bdd5501eba91879e925e8bb2",
+      "lower": 999999011391,
+      "offset": "1e-26",
+      "outcome": "IMPOSSIBLE",
+      "raw_sha256": "2115efbd54b6c5a57d63a91d34b613c93eed70a4f2e9bc2b6c3ab07505d763f1",
+      "reason": "strict",
+      "shift": 131,
+      "translation": 0,
+      "truth": "IMPOSSIBLE",
+      "upper": 999999011392
+    },
+    {
+      "credits": 455,
+      "hash": "2bdd3333a1290bf17eb1abf6ecf7059709078f3172c63d9683cf5ba1154ea0f7",
+      "lower": 10498327095,
+      "offset": "1.05e-28",
+      "outcome": "HOLD",
+      "raw_sha256": "f779a111bcb22e427aeb85b137fe54a22f75eb13f1842d73114fb624d0a483a9",
+      "reason": "box",
+      "shift": 130,
+      "translation": -122,
+      "truth": "IMPOSSIBLE",
+      "upper": 10498327096
+    },
+    {
+      "credits": 455,
+      "hash": "2bdd3333a1290bf17eb1abf6ecf7059709078f3172c63d9683cf5ba1154ea0f7",
+      "lower": 10999525089,
+      "offset": "1.1e-28",
+      "outcome": "HOLD",
+      "raw_sha256": "45902d3107691d02500d8c558d7b04f8a1f520d3de993b6ddc80cb34c6463068",
+      "reason": "box",
+      "shift": 130,
+      "translation": -122,
+      "truth": "IMPOSSIBLE",
+      "upper": 10999525090
+    },
+    {
+      "credits": 455,
+      "hash": "2bdd3333a1290bf17eb1abf6ecf7059709078f3172c63d9683cf5ba1154ea0f7",
+      "lower": 11498336710,
+      "offset": "1.15e-28",
+      "outcome": "HOLD",
+      "raw_sha256": "123decd21d2ea88f8c51a422d89c0b48798e3ecc7a27f839f0a746a13563de84",
+      "reason": "box",
+      "shift": 130,
+      "translation": -122,
+      "truth": "IMPOSSIBLE",
+      "upper": 11498336711
+    },
+    {
+      "credits": 455,
+      "hash": "2bdd3333a1290bf17eb1abf6ecf7059709078f3172c63d9683cf5ba1154ea0f7",
+      "lower": 11997714808,
+      "offset": "1.2e-28",
+      "outcome": "HOLD",
+      "raw_sha256": "7ef46c885c607413e45f7b950fbb27f17abc4e144af02d4edac21ce3a4a677dc",
+      "reason": "box",
+      "shift": 130,
+      "translation": -122,
+      "truth": "IMPOSSIBLE",
+      "upper": 11997714809
+    },
+    {
+      "credits": 455,
+      "hash": "2bdd3333a1290bf17eb1abf6ecf7059709078f3172c63d9683cf5ba1154ea0f7",
+      "lower": 12498617413,
+      "offset": "1.25e-28",
+      "outcome": "HOLD",
+      "raw_sha256": "85d6a0b1c2d6030d5a9deaa9e0014564d410da9a173c5611e32f49d7d1d5217c",
+      "reason": "box",
+      "shift": 130,
+      "translation": -122,
+      "truth": "IMPOSSIBLE",
+      "upper": 12498617414
+    },
+    {
+      "credits": 455,
+      "hash": "599e99a821179bdd288296d780964e377452c17f677a1df4806d6fde27752d61",
+      "lower": 12999207611,
+      "offset": "1.3e-28",
+      "outcome": "IMPOSSIBLE",
+      "raw_sha256": "cc947c0ef59b3f658ca24cf558bde6c66e76003e7aafca2dedaee7b1d7d364e1",
+      "reason": "strict",
+      "shift": 130,
+      "translation": -122,
+      "truth": "IMPOSSIBLE",
+      "upper": 12999207612
+    }
+  ],
+  "offset_units": 100000000000000000000000000000000000000,
+  "result": "PASS",
+  "rom_sha256": "81c7fb756628c963ddadc347b6785808805864e37f04e2fc0b6eb13631cde395",
+  "runtime": {
+    "cpu_affinity": [
+      0
+    ],
+    "cpu_seconds": 2.417325,
+    "wall_seconds": 4.832646
+  },
+  "scope": "fixed 64-byte selected branch, synthetic mode-3 prefix",
+  "source_sha256": {
+    "input/old/meter.py": "4551aaff3d4667e1cd2ee20c8a8ff7d193887dca8c29e80fce2e0ab286a54c8a",
+    "input/old/numeric.py": "5d5cd5fa8597b8fc3f1cd49deca266f45fd78f445eef6be33dd7522fa8c464e4",
+    "oblique/candidate.py": "a1fe2080bb44b4de3ecc85391f6f079981699a2653795489e041196b5853695d",
+    "oblique/factors.py": "41be1b3a2d642b977309f87cf2720d6b74efc5c74100cf4611e62f305f74c40d",
+    "oblique/kernel.py": "efcccda0e15f26444f77686bc19abce23b723c0a38d6b7ee9394c724ab338d35",
+    "oblique/seal.py": "b4107de66ff578350f00305a776fbcfa76c500e12c3efc436a98b7f03d48756a",
+    "oblique/weights.py": "e9c5c5f95410ad084de4bc732bcb4929c88eb6176ac48ca33a8bb052715c0d5f",
+    "plane/bank.py": "f35f80b4274f3c706d3485dfa920f74308de78d86dcf95fd5a1a1fa2b90c14bd",
+    "plane/project.py": "2ccdff5373225e0799b6bced80244265226baf289384e346d77b56f39925a0c6",
+    "plane/reader.py": "34494bcf498ee57b2f0ce0240d4f1e6943e7d60436fd37ae9110237169d1efd6",
+    "plane_math/audit.py": "7c333015033b24240d83f52d1837fa66c78d2192737f1b1f5cf08683369a1b37",
+    "plane_truth/oracle.py": "be3a21709711ca9f2ebd06ea9d5a4dce30d1f8817e2856906d8cd353a17200eb",
+    "rays/bank.py": "fa617d7433483abf1e7fa76be28784d79a3da4dd8f8cfffab98780325d1e7b35",
+    "rays/extension.py": "69594fb7453f4f8fdc413aab0f6845dbb6fd7f76e2656e254c5649dd6be006c3",
+    "rays/kernel.py": "02d1cf6370db880b10f86d0787f2a703607ab33e012ca14f3a2f360519e942c4",
+    "rays_math/close.py": "9b035114e178da25cc83bc917045a6c4cd93d4e5a79b4d3b33b643f6b3b91897",
+    "rays_math/controls.py": "7a0466c15af1566a25012bb887be353ea90d3f012bf8b8ba55c009542a042eae",
+    "rays_math/explore.json": "d2f2c27e93f6a47eba77bcb33b300fc57992fad910d78aba683cd6376bb1a025",
+    "rays_math/explore.py": "dd4c075dd2cc76b920552d1ac539c5611ade2d7dd08e4f9493f4797fb5163ab1",
+    "rays_math/harness.py": "613785603ad697194d121d921c196bd9c3d631f772432c4afe1215c4b4ec6326",
+    "referee/truth.py": "f241e44e6ad646aa6822a0669454df0148212101ce11066a2261cedf6416b516",
+    "stride/divide.py": "39136fb99e0c0ef7c041e2e00025ae7e51484a605826e71e39d621b30201e126",
+    "stride/numeric.py": "cc962cf4c07abee951a2d85c4f0017607de131028b7b8fde3d238cad8756884f",
+    "stride/receiver.py": "713cdb3be4e3807295257d2a8eb7930d930c3f6b27fc5e593324ed40e26dbe1e",
+    "stride_proof/harness.py": "c92bf98813ec468be0c14e8d45ff699e393f366a86dd031d132076c7721365a6",
+    "study/arc_math.py": "fc37e31a4a2fd6ce2ebb742dba10ebbb148e5b2b238ff37db2e483c1146c10a7",
+    "study/device.py": "337ec99322c0f21e11083630c4d6043234a10f5b9c0f65e871fba72f52dee689",
+    "study/fast.py": "c3d5b98233fcf72d6ce73edfadbafe4b8fb36b36889ecd7d0d0c1ded58289083",
+    "study/rom.py": "f12af21f0cc515ddd27d2785ff3c0b672dbb9d17700539b55fe8117f6685d22a"
+  }
+}

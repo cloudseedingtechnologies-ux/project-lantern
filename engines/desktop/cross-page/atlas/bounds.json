@@ -1,0 +1,49 @@
+{
+  "bounds": {
+    "denominator_error": 3328001,
+    "max_gate_sum_bits": 1006,
+    "max_penalty_product_bits": 819,
+    "max_shift_D": 321,
+    "max_shift_N": 329,
+    "max_square_input_bits": 502,
+    "no_margin_approx": 5.529727786800579e-11,
+    "no_margin_exact": "348457014799993938992076498056025454971644581150179697071698816505176762045756814062304193095206207320733078028845651/6301522032092761044496395873052462962355538807672310398114726319578684790467330961454487286600317222948612696516666965161410560",
+    "numerator_error": 425984001,
+    "seal_widest_accumulator_bits": 718,
+    "seal_widest_product_operand_bits": 368,
+    "sufficient_separation": "1/10000000000",
+    "yes_margin_approx": 6.402842700481415e-11,
+    "yes_margin_exact": "11/171798691840"
+  },
+  "cpu_affinity": [
+    1
+  ],
+  "result": "PASS",
+  "source_sha256": {
+    "bench.py": "5f39fdbf8c76c09786b094876d085848c2be8e6ea1e01e91dbf57ea69f965353",
+    "bounds.py": "0c535c1d3e1a9edb25f63e45bcff338bee1d3882cfcb240cdf14db510f06438f",
+    "kernel.py": "0dff9f821d5d3bd131659d34932e9d8e1a11a472fedd0d18439e555e7c242058"
+  },
+  "tariff": {
+    "gate_including_address_and_decode": 472,
+    "total_including_exclusion": 726,
+    "upper_units": {
+      "Add": 69,
+      "BitAnd": 24,
+      "Compare": 66,
+      "FloorDiv": 8,
+      "LShift": 42,
+      "Mult": 92,
+      "RShift": 8,
+      "Sub": 67,
+      "USub": 16,
+      "abs": 20,
+      "bit_length": 8,
+      "isqrt": 0,
+      "max": 24,
+      "min": 4,
+      "rom": 1,
+      "wide": 63
+    }
+  }
+}

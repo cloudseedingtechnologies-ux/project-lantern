@@ -1,0 +1,11 @@
+Equal positive costs at pages 1 and 16, winner 16
+G1 3 target 0 BF16 example 0 relative error undefined (exact zero)
+G1 10 target 1/4683743612465315840 BF16 example 63/295147905179352825856 relative error 1/4096
+G1 13 target 256/33 BF16 example 31/4 relative error 1/1024
+G1 19 target 64/641 BF16 example 51/512 relative error 77/32768
+L00 nominal_group_pages=2343 four_head_tranches=2768 untouched=0 max_picks=657 total_picks=5971
+L07 nominal_group_pages=769 four_head_tranches=769 untouched=3323 max_picks=438 total_picks=785
+L07 B=8 payload bytes, dense KV 2147549184 K8 536346624 Stage1 KV 403177472
+L14 nominal_group_pages=3243 four_head_tranches=3868 untouched=187 max_picks=771 total_picks=10227
+L21 nominal_group_pages=2331 four_head_tranches=2592 untouched=1761 max_picks=536 total_picks=4985
+L27 nominal_group_pages=2146 four_head_tranches=3597 untouched=566 max_picks=635 total_picks=10952

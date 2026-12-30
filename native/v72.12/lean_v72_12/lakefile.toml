@@ -1,0 +1,22 @@
+name = "LanternChecks"
+version = "0.1.0"
+keywords = ["math", "formal-verification", "lantern", "audit-gates"]
+
+# Keep defaultTargets on one line so Checks.Roots `#roots_guard` verifies
+# exact parity between [[lean_lib]], defaultTargets, and Checks.Roots.projectRoots.
+defaultTargets = ["LanternCore", "Checks"]
+
+# Hardening Upgrade #3: warningAsError closes the `example` + `sorry` blind spot
+# (where `example` never enters env.constants), and relaxedAutoImplicit=false
+# prevents accidental unbound implicit variables in theorem statements!
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[lean_lib]]
+name = "LanternCore"
+
+[[lean_lib]]
+name = "Checks"

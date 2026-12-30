@@ -1,0 +1,3 @@
+# Optional alternate output contract
+
+An exploratory question raised after the joint test. Its real-valued lower limit was three blocks better than BF16 across 66 jobs, all at 5%. At the same query groups, tolerances and radius prefixes, would ordinary whole-vector scaling work if the receiving operation could consume IEEE binary16 or binary32 directly? Test both formats across every prefix, with an explicit separate BF16 recast control. Use standard nearest-even and scale first. Charge an extra output byte cost for binary32. No changes to the BF16 verdict. No performance prediction. Compare each to the same ball oracle without the coordinate caps, and retain any failures, including overflow. The format of any downstream consumer would need separate validation.

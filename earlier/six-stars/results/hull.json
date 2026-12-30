@@ -1,0 +1,205 @@
+{
+  "controls": {
+    "provable": 119,
+    "triples": 500,
+    "unproved": 381
+  },
+  "separation": {
+    "exact": 0,
+    "paid256": 12,
+    "states": 512,
+    "suffixes": 128,
+    "two_extremes": 0
+  },
+  "supplement": [
+    {
+      "dfs": 1273,
+      "direct": {
+        "best": 1273,
+        "bits": 7168,
+        "id": "direct-636",
+        "vertices": 65536
+      },
+      "guard": 636,
+      "id": "direct-636",
+      "maximum": 1273,
+      "peak": 6,
+      "peak_batch": 4,
+      "prefix_transitions": 38,
+      "removed": 18,
+      "retained": 2,
+      "scale": 1,
+      "terminal_evaluations": 128,
+      "verdict": "FAIL",
+      "visits": 13
+    },
+    {
+      "dfs": 0,
+      "direct": {
+        "best": 0,
+        "bits": 7168,
+        "id": "direct-637",
+        "vertices": 65536
+      },
+      "guard": 637,
+      "id": "direct-637",
+      "maximum": 0,
+      "peak": 6,
+      "peak_batch": 4,
+      "prefix_transitions": 38,
+      "removed": 18,
+      "retained": 2,
+      "scale": 1,
+      "terminal_evaluations": 128,
+      "verdict": "PASS",
+      "visits": 13
+    },
+    {
+      "dfs": -1275,
+      "direct": {
+        "best": -1275,
+        "bits": 7168,
+        "id": "direct-638",
+        "vertices": 65536
+      },
+      "guard": 638,
+      "id": "direct-638",
+      "maximum": -1275,
+      "peak": 6,
+      "peak_batch": 4,
+      "prefix_transitions": 38,
+      "removed": 18,
+      "retained": 2,
+      "scale": 1,
+      "terminal_evaluations": 128,
+      "verdict": "PASS",
+      "visits": 13
+    },
+    {
+      "dfs": 81472,
+      "direct": {
+        "best": 81472,
+        "bits": 7168,
+        "id": "walsh-5088",
+        "vertices": 65536
+      },
+      "guard": 5088,
+      "id": "walsh-5088",
+      "maximum": 81472,
+      "peak": 6,
+      "peak_batch": 4,
+      "prefix_transitions": 38,
+      "removed": 18,
+      "retained": 2,
+      "scale": 8,
+      "terminal_evaluations": 128,
+      "verdict": "FAIL",
+      "visits": 13
+    },
+    {
+      "dfs": 0,
+      "direct": {
+        "best": 0,
+        "bits": 7168,
+        "id": "walsh-5096",
+        "vertices": 65536
+      },
+      "guard": 5096,
+      "id": "walsh-5096",
+      "maximum": 0,
+      "peak": 6,
+      "peak_batch": 4,
+      "prefix_transitions": 38,
+      "removed": 18,
+      "retained": 2,
+      "scale": 8,
+      "terminal_evaluations": 128,
+      "verdict": "PASS",
+      "visits": 13
+    },
+    {
+      "dfs": -81600,
+      "direct": {
+        "best": -81600,
+        "bits": 7168,
+        "id": "walsh-5104",
+        "vertices": 65536
+      },
+      "guard": 5104,
+      "id": "walsh-5104",
+      "maximum": -81600,
+      "peak": 6,
+      "peak_batch": 4,
+      "prefix_transitions": 38,
+      "removed": 18,
+      "retained": 2,
+      "scale": 8,
+      "terminal_evaluations": 128,
+      "verdict": "PASS",
+      "visits": 13
+    },
+    {
+      "dfs": 622079838665073,
+      "direct": {
+        "best": 622079838665073,
+        "bits": 7168,
+        "id": "positive-636",
+        "vertices": 65536
+      },
+      "guard": 866135852,
+      "id": "positive-636",
+      "maximum": 622079838665073,
+      "peak": 6,
+      "peak_batch": 4,
+      "prefix_transitions": 38,
+      "removed": 18,
+      "retained": 2,
+      "scale": 699051,
+      "terminal_evaluations": 128,
+      "verdict": "FAIL",
+      "visits": 13
+    },
+    {
+      "dfs": 0,
+      "direct": {
+        "best": 0,
+        "bits": 7168,
+        "id": "positive-637",
+        "vertices": 65536
+      },
+      "guard": 867533953,
+      "id": "positive-637",
+      "maximum": 0,
+      "peak": 6,
+      "peak_batch": 4,
+      "prefix_transitions": 38,
+      "removed": 18,
+      "retained": 2,
+      "scale": 699051,
+      "terminal_evaluations": 128,
+      "verdict": "PASS",
+      "visits": 13
+    },
+    {
+      "dfs": -623057183266275,
+      "direct": {
+        "best": -623057183266275,
+        "bits": 7168,
+        "id": "positive-638",
+        "vertices": 65536
+      },
+      "guard": 868932054,
+      "id": "positive-638",
+      "maximum": -623057183266275,
+      "peak": 6,
+      "peak_batch": 4,
+      "prefix_transitions": 38,
+      "removed": 18,
+      "retained": 2,
+      "scale": 699051,
+      "terminal_evaluations": 128,
+      "verdict": "PASS",
+      "visits": 13
+    }
+  ]
+}

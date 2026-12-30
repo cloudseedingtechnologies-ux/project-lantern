@@ -1,0 +1,647 @@
+{
+  "altered_packets_rejected": 36,
+  "cases": 9,
+  "exact_caps": 36,
+  "full_checks": 36,
+  "rows": {
+    "count_A": {
+      "cap": 24576,
+      "offline_reference": {
+        "nearest": "0001 0000 0000 0000",
+        "relative_error_minus_tenth_in_units_of_1e_minus232": [
+          -163761029038381079101713941827634318090271674920222779952367020914072224428056681861568325036768173384141616680818332563006882895799156101221580329438,
+          -163761029038381079101713941827634318090271674920222779952367020914072224428056681861568325036768173384141616680818332563006882895799156101221580329437
+        ],
+        "tie_count": 0,
+        "truth": "YES"
+      },
+      "q": 1,
+      "raw": "f38ba25fb38a8b5991078bdc1221d6949802290a75150f24a2db5e861647b443",
+      "readers": {
+        "Branch102": {
+          "charge": 23383,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "1a10ceb7cb11f05c458344d955350284b7ce971e488e09ebce17397efde52ced",
+          "pages": 8,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "factor",
+          "setup": 32224,
+          "stage": "marked",
+          "startup": 1316,
+          "words": "0001 0000 0000 0000"
+        },
+        "Fold": {
+          "charge": 17113,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "acb12fbc6dc2e2fb90f70f5150db14d1b2be22021fb2e7b051334bff91cd7425",
+          "pages": 11,
+          "public_bytes": 8435,
+          "result": "YES",
+          "route": "factor",
+          "setup": 34515,
+          "stage": "marked",
+          "startup": 16616,
+          "words": "0001 0000 0000 0000"
+        },
+        "Strand": {
+          "charge": 18678,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "80f5d64a1eddbf28e4baa7bc1b6daf2eac53ea98aed835e2760a0b1cb8cf9658",
+          "pages": 6,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "factor",
+          "setup": 37293,
+          "stage": "marked",
+          "startup": 1316,
+          "words": "0001 0000 0000 0000"
+        },
+        "StrandGrid": {
+          "charge": 17149,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "7bb80a36771d11bf98d9cca7e630fefb4c34552ae12c1fede6b8db3fea6b2cc7",
+          "pages": 6,
+          "public_bytes": 8435,
+          "result": "YES",
+          "route": "factor",
+          "setup": 34778,
+          "stage": "marked",
+          "startup": 16616,
+          "words": "0001 0000 0000 0000"
+        }
+      }
+    },
+    "count_B": {
+      "cap": 24576,
+      "offline_reference": {
+        "nearest": "0001 0000 0000 0000",
+        "relative_error_minus_tenth_in_units_of_1e_minus232": [
+          111063943967476870859875270661195039005608468871956009512433774395306254645798508903636723849490552090573332926258519007309626188076035697452208584146,
+          111063943967476870859875270661195039005608468871956009512433774395306254645798508903636723849490552090573332926258519007309626188076035697452208584147
+        ],
+        "tie_count": 0,
+        "truth": "IMPOSSIBLE"
+      },
+      "q": 1,
+      "raw": "4091920e7708fc6fd5fb3629325d2d4a33cfd0eebfad149f62dae5036b5e929e",
+      "readers": {
+        "Branch102": {
+          "charge": 23379,
+          "denied": null,
+          "packet_sha256": "e0f96d2866aac47bedc320cda4b2048f17f0ceb7dc158604abb724c1e6471152",
+          "pages": 8,
+          "public_bytes": 83,
+          "result": "IMPOSSIBLE",
+          "route": "factor",
+          "setup": 32224,
+          "stage": "marked",
+          "startup": 1316,
+          "words": ""
+        },
+        "Fold": {
+          "charge": 17109,
+          "denied": null,
+          "packet_sha256": "5db6a64e583716c0dd752a3818080542ca8e53ecb9bd509119c2f0a9a47608eb",
+          "pages": 11,
+          "public_bytes": 8435,
+          "result": "IMPOSSIBLE",
+          "route": "factor",
+          "setup": 34515,
+          "stage": "marked",
+          "startup": 16616,
+          "words": ""
+        },
+        "Strand": {
+          "charge": 18674,
+          "denied": null,
+          "packet_sha256": "b8b4d8a39baa992444336fa4c7c05bf54fed0021629aac3e5fba66b670524de9",
+          "pages": 6,
+          "public_bytes": 83,
+          "result": "IMPOSSIBLE",
+          "route": "factor",
+          "setup": 37293,
+          "stage": "marked",
+          "startup": 1316,
+          "words": ""
+        },
+        "StrandGrid": {
+          "charge": 17145,
+          "denied": null,
+          "packet_sha256": "89f8beaf341bfaf27ea236d9baebae8f57868802e3280d6c96c4ffcfb31fe423",
+          "pages": 6,
+          "public_bytes": 8435,
+          "result": "IMPOSSIBLE",
+          "route": "factor",
+          "setup": 34778,
+          "stage": "marked",
+          "startup": 16616,
+          "words": ""
+        }
+      }
+    },
+    "edit_A": {
+      "cap": 24576,
+      "offline_reference": {
+        "nearest": "34ad 3e13 3f01 bad7",
+        "relative_error_minus_tenth_in_units_of_1e_minus232": [
+          -962007731385555542652040804561894330874797353660253796596859251064306045424451997494697999868436872760734234917414747958451238607654434226323265513427416343707063703595562597958379445355357326156273628934414527954508568299453480793,
+          -962007731385555542652040804561894330874797353660253796596859251064306045424451997494697999868436872760734234917414747958451238607654434226323265513427416343707063703595562597958379445355357326156273628934414527954508568299453480792
+        ],
+        "tie_count": 0,
+        "truth": "YES"
+      },
+      "q": 1,
+      "raw": "b80c6266a108b08e2658fd7efef6d4d5bc23cd1166e0cea8d93c1064262b35e9",
+      "readers": {
+        "Branch102": {
+          "charge": 490,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "8c4a02d5c5dfbddd76b9e95781725ef91ab5daa044c338e83091978c57ef2de5",
+          "pages": 1,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31339,
+          "stage": "ordinary",
+          "startup": 1316,
+          "words": "34ad 3e13 3f01 bad7"
+        },
+        "Fold": {
+          "charge": 303,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "42d57cd87cb16d5e163ac835a9925690943025a14876bf66fe7fb715b325018a",
+          "pages": 1,
+          "public_bytes": 499,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31230,
+          "stage": "ordinary",
+          "startup": 16616,
+          "words": "34ad 3e13 3f01 bad7"
+        },
+        "Strand": {
+          "charge": 490,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "7e07d0d205280f367d89a909ee0174702ecc10a1ab8d57d76671debafc3db3e3",
+          "pages": 1,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31428,
+          "stage": "ordinary",
+          "startup": 1316,
+          "words": "34ad 3e13 3f01 bad7"
+        },
+        "StrandGrid": {
+          "charge": 313,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "55b79542364f4a44b39402f68527d5ad43ce0a0b644cac67c85c3d02b309be97",
+          "pages": 1,
+          "public_bytes": 499,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31174,
+          "stage": "ordinary",
+          "startup": 16616,
+          "words": "34ad 3e13 3f01 bad7"
+        }
+      }
+    },
+    "edit_B": {
+      "cap": 24576,
+      "offline_reference": {
+        "nearest": "34ad 3e13 3f02 bad7",
+        "relative_error_minus_tenth_in_units_of_1e_minus232": [
+          -962008238200100178154409595661928810593085482203722027838930334161074728213460469481705795551058905133914798163058239178954192672138500922439936702059778474734555033332112470113815618637450642538018758446659362945055603663034094385,
+          -962008238200100178154409595661928810593085482203722027838930334161074728213460469481705795551058905133914798163058239178954192672138500922439936702059778474734555033332112470113815618637450642538018758446659362945055603663034094384
+        ],
+        "tie_count": 0,
+        "truth": "YES"
+      },
+      "q": 1,
+      "raw": "91d53cd5c60b00f4d1e1134297df4410db62e50d586a54127cb2abaa924cb6e9",
+      "readers": {
+        "Branch102": {
+          "charge": 490,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "6e5883783084f804cef51c3b1934005406a16f8dd91c484eadad9a16bae483af",
+          "pages": 1,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31339,
+          "stage": "ordinary",
+          "startup": 1316,
+          "words": "34ad 3e13 3f02 bad7"
+        },
+        "Fold": {
+          "charge": 303,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "c68c60929484a248128886715fff923a0b0f3cc35dea1d78139a78d4a9f3e116",
+          "pages": 1,
+          "public_bytes": 499,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31230,
+          "stage": "ordinary",
+          "startup": 16616,
+          "words": "34ad 3e13 3f02 bad7"
+        },
+        "Strand": {
+          "charge": 490,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "94667a1473f8aeed12854b021e0c65b6742ad79870266ed5d1c911e2cbd9f774",
+          "pages": 1,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31428,
+          "stage": "ordinary",
+          "startup": 1316,
+          "words": "34ad 3e13 3f02 bad7"
+        },
+        "StrandGrid": {
+          "charge": 313,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "7ca91867ecae5df1b1be0e1d45d61c619eb059dcfe7c19d05bf1a52fb0c3092b",
+          "pages": 1,
+          "public_bytes": 499,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31174,
+          "stage": "ordinary",
+          "startup": 16616,
+          "words": "34ad 3e13 3f02 bad7"
+        }
+      }
+    },
+    "offset_A": {
+      "cap": 24576,
+      "offline_reference": {
+        "nearest": "8002 8001 0000 0001",
+        "relative_error_minus_tenth_in_units_of_1e_minus232": [
+          -1331835009748309694558957354922174024330798962880181735295974711799176424910716728658855578408741080952589258758616823423871351224094233041466786509784306522037214400632656493183880319243605308448270299624256521383457486637095506,
+          -1331835009748309694558957354922174024330798962880181735295974711799176424910716728658855578408741080952589258758616823423871351224094233041466786509784306522037214400632656493183880319243605308448270299624256521383457486637095505
+        ],
+        "tie_count": 0,
+        "truth": "YES"
+      },
+      "q": 1,
+      "raw": "5aef4fca4d14f22d602cd9f5635f2b158bfbb821464f46407f86fec38e69cccd",
+      "readers": {
+        "Branch102": {
+          "charge": 11830,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "ac0927a3f23f4b20a1966402adc37585c02fe17fa7e16776d0fc6da6bac8dffc",
+          "pages": 2,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "factor",
+          "setup": 31564,
+          "stage": "marked",
+          "startup": 1316,
+          "words": "8002 8001 0000 0001"
+        },
+        "Fold": {
+          "charge": 7019,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "b9b8f5f642d984b1341459327793f687a000ba1d02428d472e7b6e27d25dedb1",
+          "pages": 2,
+          "public_bytes": 2291,
+          "result": "YES",
+          "route": "factor",
+          "setup": 31627,
+          "stage": "marked",
+          "startup": 16616,
+          "words": "8002 8001 0000 0001"
+        },
+        "Strand": {
+          "charge": 7365,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "519ff4cf58e09e1e851da975b70c46ed746ac2931973b5a70e7ec5727611ad22",
+          "pages": 1,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "factor",
+          "setup": 32295,
+          "stage": "marked",
+          "startup": 1316,
+          "words": "8002 8001 0000 0001"
+        },
+        "StrandGrid": {
+          "charge": 7055,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "afb437f1d3412144107d5c0e040dfbfc4f02c1c8668e9dba7eeba4206363d0b8",
+          "pages": 1,
+          "public_bytes": 2291,
+          "result": "YES",
+          "route": "factor",
+          "setup": 31782,
+          "stage": "marked",
+          "startup": 16616,
+          "words": "8002 8001 0000 0001"
+        }
+      }
+    },
+    "offset_B": {
+      "cap": 24576,
+      "offline_reference": {
+        "nearest": "8002 8001 0000 0001",
+        "relative_error_minus_tenth_in_units_of_1e_minus232": [
+          17775954098287061837185134977168450835331988914991212253252235729216263509181056583740654244720362796929450343918121319189655299172106501323321288620059447528989219223372091062042011600230186687170811423866768070489531064378856382,
+          17775954098287061837185134977168450835331988914991212253252235729216263509181056583740654244720362796929450343918121319189655299172106501323321288620059447528989219223372091062042011600230186687170811423866768070489531064378856383
+        ],
+        "tie_count": 0,
+        "truth": "IMPOSSIBLE"
+      },
+      "q": 1,
+      "raw": "066e21e64f9ed51eefe87f4f8b02a6260cae558c41958dffbd5cf9013f77972a",
+      "readers": {
+        "Branch102": {
+          "charge": 11835,
+          "denied": null,
+          "packet_sha256": "b91115c73ec7278f699a8db18bc6e7530f925d7cb8860605b220f8cdb08876fd",
+          "pages": 2,
+          "public_bytes": 83,
+          "result": "IMPOSSIBLE",
+          "route": "factor",
+          "setup": 31566,
+          "stage": "marked",
+          "startup": 1316,
+          "words": ""
+        },
+        "Fold": {
+          "charge": 7054,
+          "denied": null,
+          "packet_sha256": "499ea96bdb3f2810ebe4e7aefaa5b4d49492038be14a0da5a7a8d5c3dfc6f5ae",
+          "pages": 2,
+          "public_bytes": 2291,
+          "result": "IMPOSSIBLE",
+          "route": "factor",
+          "setup": 31627,
+          "stage": "marked",
+          "startup": 16616,
+          "words": ""
+        },
+        "Strand": {
+          "charge": 7407,
+          "denied": null,
+          "packet_sha256": "afa565026b8b7553217e0486ce99c7ad58d159a8564ced77fbb3d6dbcf05505c",
+          "pages": 1,
+          "public_bytes": 83,
+          "result": "IMPOSSIBLE",
+          "route": "factor",
+          "setup": 32300,
+          "stage": "marked",
+          "startup": 1316,
+          "words": ""
+        },
+        "StrandGrid": {
+          "charge": 7090,
+          "denied": null,
+          "packet_sha256": "5e8d02241294b9e74ab10d7dec80ffb9f85b9d631d72647a9319a88304539082",
+          "pages": 1,
+          "public_bytes": 2291,
+          "result": "IMPOSSIBLE",
+          "route": "factor",
+          "setup": 31782,
+          "stage": "marked",
+          "startup": 16616,
+          "words": ""
+        }
+      }
+    },
+    "signs": {
+      "cap": 24576,
+      "offline_reference": {
+        "nearest": "3f03 be08 8000 0000",
+        "relative_error_minus_tenth_in_units_of_1e_minus232": [
+          -989549740175760304202791356964395385524998653135653890005691932848974796180262400721141164512657012399974378884545832511352100712932130363454117530267006486770737810500350903505909804167602342628185514339575201400708041139854127393,
+          -989549740175760304202791356964395385524998653135653890005691932848974796180262400721141164512657012399974378884545832511352100712932130363454117530267006486770737810500350903505909804167602342628185514339575201400708041139854127392
+        ],
+        "tie_count": 0,
+        "truth": "YES"
+      },
+      "q": 1,
+      "raw": "40af34def249412e41189fc268919a04b59cade952943fcb407cdfc1a74652f7",
+      "readers": {
+        "Branch102": {
+          "charge": 23344,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "2bcb45a28a15e15c8bc2cfb39e5d0342ac75402bcd2064d9bc881527eb6e4259",
+          "pages": 8,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 33454,
+          "stage": "refined",
+          "startup": 1316,
+          "words": "3f03 be08 8000 0000"
+        },
+        "Fold": {
+          "charge": 16681,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "f67c0641d1e3e76ac3307aa4937475bd53ac142c32c31245a4c72c7bc5fcc67d",
+          "pages": 10,
+          "public_bytes": 8435,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 35658,
+          "stage": "refined",
+          "startup": 16616,
+          "words": "3f03 be08 8000 0000"
+        },
+        "Strand": {
+          "charge": 17313,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "be961c795b2c60e3b3c66c5d6197de6ec5c0b3d778a4454b0da9fe05c4e3e27c",
+          "pages": 5,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 39456,
+          "stage": "refined",
+          "startup": 1316,
+          "words": "3f03 be08 8000 0000"
+        },
+        "StrandGrid": {
+          "charge": 15784,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "3a9e525f4a4da16a101ac40b463d5db12107c4ae9aa952ce371a35480a0cd1f6",
+          "pages": 5,
+          "public_bytes": 8435,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 36941,
+          "stage": "refined",
+          "startup": 16616,
+          "words": "3f03 be08 8000 0000"
+        }
+      }
+    },
+    "wide": {
+      "cap": 24576,
+      "offline_reference": {
+        "nearest": "0000 bf80 3f80 bf7e",
+        "relative_error_minus_tenth_in_units_of_1e_minus232": [
+          -988701603558564111864673498167188081990471948516091336713841765274594300383029143445868026643609504831437782074718489620337556761657710947604497037750392886095576083501298015346109744783880247337041304978110578746537523468612284267,
+          -988701603558564111864673498167188081990471948516091336713841765274594300383029143445868026643609504831437782074718489620337556761657710947604497037750392886095576083501298015346109744783880247337041304978110578746537523468612284266
+        ],
+        "tie_count": 1,
+        "truth": "YES"
+      },
+      "q": 1,
+      "raw": "48c1be2d5d56103a39dbe2b6345b5cee41cc050457876f5a81211862e50d53c4",
+      "readers": {
+        "Branch102": {
+          "charge": 289,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "71f141c54caba85971ecb02178648938494f447fbdddefd5c4455586a1231d19",
+          "pages": 1,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31286,
+          "stage": "ordinary",
+          "startup": 1316,
+          "words": "0000 bf80 3f80 bf7e"
+        },
+        "Fold": {
+          "charge": 234,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "d1a6925ac7d1fa008dddae436ff20b9fd4b3a01771d9fc9bcc14ad26e4c0f094",
+          "pages": 1,
+          "public_bytes": 307,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31160,
+          "stage": "ordinary",
+          "startup": 16616,
+          "words": "0000 bf80 3f80 bf7e"
+        },
+        "Strand": {
+          "charge": 289,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "afbfd291aa1a1cc6f07188f346f1b6703a04a2abddc89e2519aad531ac600014",
+          "pages": 1,
+          "public_bytes": 83,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31339,
+          "stage": "ordinary",
+          "startup": 1316,
+          "words": "0000 bf80 3f80 bf7e"
+        },
+        "StrandGrid": {
+          "charge": 237,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "485eb2334e7086b142eb8116a4da1b4fcb52542c2ae98ddfcb2f4ab6b0459822",
+          "pages": 1,
+          "public_bytes": 307,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 31153,
+          "stage": "ordinary",
+          "startup": 16616,
+          "words": "0000 bf80 3f80 bf7e"
+        }
+      }
+    },
+    "zero": {
+      "cap": 24576,
+      "offline_reference": {
+        "nearest": "0000 0000 0000 0000",
+        "relative_error_minus_tenth_in_units_of_1e_minus232": null,
+        "tie_count": 0,
+        "truth": "YES"
+      },
+      "q": 1,
+      "raw": "80ba6d64c4bc441c49e533e63bb4e4b7f9477355c4fc14e6c0296ae1f05ee7ea",
+      "readers": {
+        "Branch102": {
+          "charge": 10,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "34b354fad96ca136475c610d4a1f2e657a4f19ab910fb40b569cb68fdc53419c",
+          "pages": 1,
+          "public_bytes": 0,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 38316,
+          "stage": "mask",
+          "startup": 1316,
+          "words": "0000 0000 0000 0000"
+        },
+        "Fold": {
+          "charge": 10,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "ddf8d2b3a9d2375369d71a9e6f7807d71842da422e3924885ef8480513b221e7",
+          "pages": 1,
+          "public_bytes": 0,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 39108,
+          "stage": "mask",
+          "startup": 16616,
+          "words": "0000 0000 0000 0000"
+        },
+        "Strand": {
+          "charge": 10,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "21216a0f783aabf30c3abfaab132edacbda57dcc1f2d67d710b38ba8d0249653",
+          "pages": 1,
+          "public_bytes": 0,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 41878,
+          "stage": "mask",
+          "startup": 1316,
+          "words": "0000 0000 0000 0000"
+        },
+        "StrandGrid": {
+          "charge": 10,
+          "denied": null,
+          "exact_nearest_observed": true,
+          "packet_sha256": "704e765b958dffc4119283b4238a81fe7ac950ae386769f39bdce1497b745276",
+          "pages": 1,
+          "public_bytes": 0,
+          "result": "YES",
+          "route": "ordinary",
+          "setup": 39363,
+          "stage": "mask",
+          "startup": 16616,
+          "words": "0000 0000 0000 0000"
+        }
+      }
+    }
+  },
+  "short_denials": 72,
+  "status": "PASS"
+}

@@ -1,0 +1,319 @@
+{
+  "all_screen_and_fold_setup_ops": {
+    "Add": 81920,
+    "Compare": 126572,
+    "abs": 40960
+  },
+  "bank": {
+    "constants": 151,
+    "credits": 14042,
+    "mult": 486,
+    "ops": {
+      "Add": 948,
+      "BitAnd": 287,
+      "FloorDiv": 192,
+      "LShift": 198,
+      "Mult": 1136,
+      "RShift": 1128,
+      "Sub": 98,
+      "USub": 1,
+      "wide": 3787
+    },
+    "rom_bytes": 28119,
+    "sha256": "5cd1be3fcc19663e585ff6d7b4039433eb3d0be2345f3c0c7e106bbd27f300e2",
+    "width": 966
+  },
+  "changed_prior_answers": [
+    [
+      "break01",
+      1
+    ],
+    [
+      "break01",
+      2
+    ],
+    [
+      "break01",
+      3
+    ],
+    [
+      "break01",
+      4
+    ],
+    [
+      "break01",
+      5
+    ],
+    [
+      "break01",
+      6
+    ],
+    [
+      "break01",
+      8
+    ],
+    [
+      "break01",
+      9
+    ],
+    [
+      "break01",
+      12
+    ],
+    [
+      "break01",
+      13
+    ],
+    [
+      "break01",
+      14
+    ],
+    [
+      "break01",
+      16
+    ],
+    [
+      "break07",
+      1
+    ],
+    [
+      "break07",
+      2
+    ],
+    [
+      "break07",
+      3
+    ],
+    [
+      "break07",
+      4
+    ],
+    [
+      "break07",
+      6
+    ],
+    [
+      "break07",
+      7
+    ],
+    [
+      "break07",
+      9
+    ],
+    [
+      "break07",
+      10
+    ],
+    [
+      "break07",
+      11
+    ],
+    [
+      "break07",
+      12
+    ],
+    [
+      "break07",
+      13
+    ],
+    [
+      "break07",
+      14
+    ],
+    [
+      "break07",
+      15
+    ],
+    [
+      "break07",
+      16
+    ],
+    [
+      "break15",
+      1
+    ],
+    [
+      "break15",
+      2
+    ],
+    [
+      "break15",
+      4
+    ],
+    [
+      "break15",
+      5
+    ],
+    [
+      "break15",
+      6
+    ],
+    [
+      "break15",
+      7
+    ],
+    [
+      "break15",
+      8
+    ],
+    [
+      "break15",
+      10
+    ],
+    [
+      "break15",
+      11
+    ],
+    [
+      "break15",
+      12
+    ],
+    [
+      "break15",
+      13
+    ],
+    [
+      "break15",
+      14
+    ],
+    [
+      "break15",
+      15
+    ],
+    [
+      "break15",
+      16
+    ],
+    [
+      "break20",
+      1
+    ],
+    [
+      "break20",
+      2
+    ],
+    [
+      "break20",
+      3
+    ],
+    [
+      "break20",
+      4
+    ],
+    [
+      "break20",
+      5
+    ],
+    [
+      "break20",
+      6
+    ],
+    [
+      "break20",
+      7
+    ],
+    [
+      "break20",
+      8
+    ],
+    [
+      "break20",
+      10
+    ],
+    [
+      "break20",
+      11
+    ],
+    [
+      "break20",
+      12
+    ],
+    [
+      "break20",
+      13
+    ],
+    [
+      "break20",
+      14
+    ],
+    [
+      "break20",
+      15
+    ],
+    [
+      "break20",
+      16
+    ]
+  ],
+  "cohort_totals": {
+    "fold_bytes": 36352,
+    "fold_prepare": 249452,
+    "init": 738880,
+    "old_reads": 13663804,
+    "old_total": 10369137,
+    "query": 6671161,
+    "query_reads": 12081174,
+    "reads": 13032470,
+    "setup": 1360118,
+    "setup_reads": 951296,
+    "total": 8770159
+  },
+  "counts": {
+    "IMPOSSIBLE": 71,
+    "YES": 313,
+    "fold_accurate": 92,
+    "fold_calls": 128,
+    "fold_strict": 36,
+    "gained_signed": 83,
+    "gained_strict": 36,
+    "gained_yes": 24,
+    "lost_decision": 0,
+    "lost_signed": 0,
+    "nearest": 307,
+    "signed": 307
+  },
+  "fold_cohort_totals": {
+    "fold_bytes": 36352,
+    "fold_prepare": 230736,
+    "init": 112336,
+    "old_reads": 5153534,
+    "old_total": 4247450,
+    "query": 2286684,
+    "query_reads": 4030680,
+    "reads": 4194520,
+    "setup": 230736,
+    "setup_reads": 163840,
+    "total": 2629756
+  },
+  "fold_py": "9fee8eea3e981d9ac6c261ceecbf486c619402aa6d125c6448379c97f36e1579",
+  "fold_query_ops": {
+    "Add": 597973,
+    "BitAnd": 36992,
+    "Compare": 35183,
+    "FloorDiv": 512,
+    "LShift": 3712,
+    "Mult": 630528,
+    "RShift": 48640,
+    "Sub": 2176,
+    "abs": 1024,
+    "bit_length": 512,
+    "max": 1024,
+    "rom": 41863,
+    "wide": 63422
+  },
+  "inputs": {
+    "controls/panel15.csv": "cbdbfc3914dd8fdcf683ddd91c8b04c5591a2587c59893442cc5534ac69e1552",
+    "records/fbreakwater/streams.jsonl": "3cab0775b8b71dfac644fa286982edd48c8a92c328e992e40eeb3eeb9f680660",
+    "records/fbreakwater/wires.xz": "f424d138090331a25d9cefe4764018daaaf3a6141dfd13d7a9ed514b1ee30266",
+    "tables/board/streams.csv": "b724a39c2bceb76bfbad2f10fc2563b673fe5b42d7eb727adfc5fe7fac342d3d"
+  },
+  "paid_zero_short_per_control": 128,
+  "peak_fold_query": {
+    "cost": 18373,
+    "mult": 426,
+    "reads": 27186,
+    "visits": 10,
+    "width": 850
+  },
+  "streams_more_expensive": 16
+}

@@ -1,0 +1,52 @@
+{
+  "conditional_width": [
+    3,
+    68
+  ],
+  "ordered_pairs": 144,
+  "stress": {
+    "changed_upper_ppq": 2374191673445,
+    "direct": 108,
+    "hold": [
+      [
+        8,
+        56,
+        68
+      ],
+      [
+        8,
+        64,
+        66
+      ]
+    ],
+    "latest": {
+      "HOLD": 6,
+      "replaced": 102
+    },
+    "n": 108,
+    "old": {
+      "FAIL": 108
+    },
+    "prior": {
+      "HOLD": 72,
+      "replaced": 36
+    },
+    "unreturned_accurate": 0
+  },
+  "zeros": {
+    "changed_upper_ppq": null,
+    "direct": 36,
+    "hold": [],
+    "latest": {
+      "prior": 36
+    },
+    "n": 36,
+    "old": {
+      "PASS": 36
+    },
+    "prior": {
+      "prior": 36
+    },
+    "unreturned_accurate": 0
+  }
+}

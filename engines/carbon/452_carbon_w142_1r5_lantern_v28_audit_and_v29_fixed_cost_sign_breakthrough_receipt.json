@@ -1,0 +1,339 @@
+{
+  "campaign_totals": {
+    "cpp23_line_by_line_parity_cases": 176,
+    "overall_max_v29_proof_lane_bits": 2462,
+    "parent_8036_and_768_replayed": true,
+    "total_feasible": 6413,
+    "total_infeasible": 2567,
+    "total_requests_verified": 8980,
+    "zero_false_accepts_across_all_policies": true
+  },
+  "cohorts": {
+    "curve_72": {
+      "atlas_feas": 24,
+      "feas": 48,
+      "infeas": 24,
+      "max_lane_bits": 1924,
+      "max_referee_p": 192,
+      "n": 72,
+      "v27_feas": 24,
+      "v28poly_feas": 48,
+      "v29_cert_infeas": 24,
+      "v29_feas": 48
+    },
+    "lll_7bin_obstruction_2": {
+      "atlas_feas": 0,
+      "feas": 1,
+      "infeas": 1,
+      "max_lane_bits": 2326,
+      "max_referee_p": 3072,
+      "n": 2,
+      "v27_feas": 0,
+      "v28poly_feas": 0,
+      "v29_cert_infeas": 0,
+      "v29_feas": 0
+    },
+    "main_8036": {
+      "atlas_feas": 6056,
+      "feas": 6056,
+      "infeas": 1980,
+      "max_lane_bits": 2462,
+      "n": 8036,
+      "v27_feas": 6056,
+      "v28poly_feas": 6056,
+      "v29_cert_infeas": 1980,
+      "v29_feas": 6056
+    },
+    "page8_contact_4": {
+      "atlas_feas": 0,
+      "feas": 3,
+      "infeas": 1,
+      "max_lane_bits": 1927,
+      "max_referee_p": 1536,
+      "n": 4,
+      "v27_feas": 0,
+      "v28poly_feas": 3,
+      "v29_cert_infeas": 1,
+      "v29_feas": 3
+    },
+    "pair_2": {
+      "atlas_feas": 1,
+      "feas": 1,
+      "infeas": 1,
+      "max_lane_bits": 2303,
+      "max_referee_p": 384,
+      "n": 2,
+      "v27_feas": 0,
+      "v28poly_feas": 1,
+      "v29_cert_infeas": 1,
+      "v29_feas": 1
+    },
+    "rotated_768": {
+      "atlas_feas": 256,
+      "feas": 256,
+      "infeas": 512,
+      "max_lane_bits": 2029,
+      "n": 768,
+      "v27_feas": 256,
+      "v28poly_feas": 256,
+      "v29_cert_infeas": 512,
+      "v29_feas": 256
+    },
+    "unseen_nonradial_96": {
+      "atlas_feas": 0,
+      "feas": 48,
+      "infeas": 48,
+      "max_lane_bits": 2061,
+      "max_referee_p": 1536,
+      "n": 96,
+      "v27_feas": 0,
+      "v28poly_feas": 0,
+      "v29_cert_infeas": 48,
+      "v29_feas": 48
+    }
+  },
+  "compiler_and_runtime_gates": {
+    "cpp23_O0_sha256": "e8bf893f3dff70d3f72af5028ec774d3374f0664f87b865ddd7f809fdbfbb017",
+    "cpp23_O1_asan_ubsan_sha256": "e8bf893f3dff70d3f72af5028ec774d3374f0664f87b865ddd7f809fdbfbb017",
+    "cpp23_O3_sha256": "e8bf893f3dff70d3f72af5028ec774d3374f0664f87b865ddd7f809fdbfbb017",
+    "cpp23_mxcsr_4mode_RN_RD_RU_RZ_invariant": true,
+    "cpp23_transcript_fnv1a64": "af7368457ef925f6",
+    "cpp23_vs_python3_shared_176_cases_exact_match": true,
+    "cpp23_zero_forbidden_includes": true,
+    "cpp23_zero_libm_cfenv_cassert_gmp_elf_symbols": true,
+    "python3_IPB_sha256": "ab65acf6fd66d54bd734287622dc3275480d9ac4b9d79ac0334dbecc8ff1fdfe",
+    "python3_PBO_sha256": "ab65acf6fd66d54bd734287622dc3275480d9ac4b9d79ac0334dbecc8ff1fdfe",
+    "python3_PB_sha256": "ab65acf6fd66d54bd734287622dc3275480d9ac4b9d79ac0334dbecc8ff1fdfe",
+    "python3_zero_bare_asserts": true,
+    "shared_176_transcript_sha256": "ca88b5015e9bc4014600d564cfcef0b1249766fa0f88bf1d900817d3702ecd97"
+  },
+  "deliverables_449_450_451_453": [
+    {
+      "bytes": 83994,
+      "filename": "449_w142_1r5_v29_zero_libm_fixed_cost_squarefree_localized_mobius_horner_and_v28_verifier.hpp",
+      "sha256": "e7914998e5f469b9d0bbc8a7b6f15478c9271ec303463bfeb86fd598c2392100"
+    },
+    {
+      "bytes": 2610,
+      "filename": "450_w142_1r5_v28_audit_nonradial_contacts_lll_7bin_cell_and_v29_cli_driver.cpp",
+      "sha256": "d91c877e0016c652f1d9c48cd580b443c4a4bb9b96e38560d9b0d993666d81fa"
+    },
+    {
+      "bytes": 51595,
+      "filename": "451_w142_1r5_cleanroom_v28_replay_lll_7bin_witness_mahler_bound_and_v29_verifier.py",
+      "sha256": "5104b394468ae51066ff897d64982548aced6dce00c90a9f8f4ba5ffad91aad6"
+    },
+    {
+      "bytes": 22583,
+      "filename": "453_START_HERE_WAVE142_1R5_LANTERN_V2_8_INDEPENDENT_AUDIT_LLL_7BIN_OBSTRUCTION_MAHLER_BOUND_AND_V2_9_FIXED_COST_SIGN_REPORT.md",
+      "sha256": "89c73a4552190e5af212839757c730377e8702634fa69c270c6e43f79c01c48f"
+    }
+  ],
+  "generated_at_utc": "2026-12-28T08:35:00Z",
+  "hermite_type2_simultaneous_determinant_zero_gap_bounds": {
+    "bounds_by_query_tick": {
+      "T_eq_1_page8_tick": {
+        "deg_1": {
+          "n_order": 4,
+          "zero_gap_p_max_bits": 1241
+        },
+        "deg_12": {
+          "n_order": 5,
+          "zero_gap_p_max_bits": 10029
+        },
+        "deg_6": {
+          "n_order": 5,
+          "zero_gap_p_max_bits": 5288
+        }
+      },
+      "T_eq_2pow149_X_eq_e": {
+        "deg_1": {
+          "n_order": 87,
+          "zero_gap_p_max_bits": 1331
+        },
+        "deg_12": {
+          "n_order": 325515777,
+          "zero_gap_p_max_bits": 131074493786
+        },
+        "deg_6": {
+          "n_order": 823,
+          "zero_gap_p_max_bits": 67634
+        }
+      },
+      "anchor_t_1_2": {
+        "deg_1": {
+          "n_order": 78,
+          "zero_gap_p_max_bits": 1325
+        },
+        "deg_12": {
+          "n_order": 162758103,
+          "zero_gap_p_max_bits": 65537337307
+        },
+        "deg_6": {
+          "n_order": 539,
+          "zero_gap_p_max_bits": 45774
+        }
+      },
+      "anchor_t_1_4": {
+        "deg_1": {
+          "n_order": 70,
+          "zero_gap_p_max_bits": 1313
+        },
+        "deg_12": {
+          "n_order": 81379266,
+          "zero_gap_p_max_bits": 32768759067
+        },
+        "deg_6": {
+          "n_order": 377,
+          "zero_gap_p_max_bits": 33304
+        }
+      },
+      "anchor_t_3_4": {
+        "deg_1": {
+          "n_order": 101,
+          "zero_gap_p_max_bits": 1667
+        },
+        "deg_12": {
+          "n_order": 129744146867723,
+          "zero_gap_p_max_bits": 84323474766290355
+        },
+        "deg_6": {
+          "n_order": 267949,
+          "zero_gap_p_max_bits": 38447073
+        }
+      }
+    },
+    "full_md_lindemann_baseline_bits": "2^2010",
+    "rational_determinant_systems_verified": 32
+  },
+  "intake_transparency": {
+    "lantern_v2_8_files_downloaded_in_full": 10,
+    "lantern_v2_8_folder_id": "PRIVATE-REFERENCE",
+    "lantern_v2_8_portable_zip_note": "Lantern_v2_8_Portable.zip (12,156,765 B, pinned SHA-256 28d5a9b62f82896f57f367db64c2e6f476598bc02107e6ad179714a0dfdb87e1) exceeded the 10,485,760 B drive:download_file_content tool limit and is explicitly reported as not directly downloaded; all 10 companion v2.8 theory/equation/CSV/sidecar files (<10 MB) and the full parent Lantern_v2_7_Portable.zip (5,784,600 B, SHA-256 10753de076d69693f6161f67d5f3b5f06c064d274c897f772d508d214e228679, 68/68 SHA256SUMS verified) were downloaded and verified in full."
+  },
+  "lll_7bin_same_cell_obstruction": {
+    "max_coeff_bits": 213,
+    "pinned_coeffs_a0_to_a6": [
+      "8048106174130158653035580629729908057630882638670751234728494656",
+      "-6607574673277453531065591247294509162316072031246638978695228069",
+      "8666374385007878640877888070665081082239581490791845836454521140",
+      "2533403350888980644797368277814525562349533461600422797933756005",
+      "5356367344136499821962208581755452959575226425216083631508877413",
+      "7358732150489851857256036068015717008360641879672858840339724326",
+      "-3692320445191178279814725668945551083898776437506601687655931407"
+    ],
+    "query_tick_T": "2^149 (X = e)",
+    "requests": {
+      "LLL_MINUS_IMPOSSIBLE": {
+        "proposed_word63": 1,
+        "referee_feasible": false,
+        "referee_grid_exponent_p": 3072,
+        "tokens": 12826,
+        "v27_certified": false,
+        "v28_atlas_certified": false,
+        "v28_poly_certified": false,
+        "v29_948bit_verdict": "HOLD"
+      },
+      "LLL_PLUS_FEASIBLE": {
+        "proposed_word63": 1,
+        "referee_feasible": true,
+        "referee_grid_exponent_p": 3072,
+        "tokens": 12826,
+        "v27_certified": false,
+        "v28_atlas_certified": false,
+        "v28_poly_certified": false,
+        "v29_948bit_verdict": "HOLD"
+      }
+    },
+    "verified_2048bit_interval_neg_log2_residual": 1275
+  },
+  "standing_guardrails": {
+    "archived_407_hpp": "PERMANENTLY_QUARANTINED",
+    "blind_unshared_folders_untouched": true,
+    "campaign_426": "PAUSED_AND_UNUSED",
+    "clay_proof": 0,
+    "external_observer_custody": "UNRESOLVED",
+    "qpu": false,
+    "real_v72": "HOLD",
+    "slot_438": "RESERVED_FOR_COBALT_PALOMAR_PROMOTION_RECEIPT"
+  },
+  "status": "PASS",
+  "title": "Carbon Independent Audit of Project Lantern v2.8, Constructive 7-Bin LLL Obstruction, Hermite Type-II Zero-Gap Bound, and Lantern v2.9 Fixed-Cost Polynomial Sign Certifier",
+  "unseen_nonradial_96_subfamilies": {
+    "FamilyA_8th_Order_Interior_Rational": {
+      "atlas_feas": 0,
+      "feas": 16,
+      "infeas": 16,
+      "max_lane_bits": 1957,
+      "n": 32,
+      "v27_feas": 0,
+      "v28poly_feas": 0,
+      "v29_cert_infeas": 16,
+      "v29_feas": 16
+    },
+    "FamilyB_7th_Order_SignChanging_Interior": {
+      "atlas_feas": 0,
+      "feas": 16,
+      "infeas": 16,
+      "max_lane_bits": 1957,
+      "n": 32,
+      "v27_feas": 0,
+      "v28poly_feas": 0,
+      "v29_cert_infeas": 16,
+      "v29_feas": 16
+    },
+    "FamilyC_Irrational_Cubic_4th_Order": {
+      "atlas_feas": 0,
+      "feas": 16,
+      "infeas": 16,
+      "max_lane_bits": 2061,
+      "n": 32,
+      "v27_feas": 0,
+      "v28poly_feas": 0,
+      "v29_cert_infeas": 16,
+      "v29_feas": 16
+    }
+  },
+  "v2_8_analytic_audit": {
+    "atlas_logical_total_bytes": 46862,
+    "atlas_rom_bytes": 8183,
+    "atlas_rom_cap_bytes": 8192,
+    "dyadic_first_split_bit_at_t1": 315,
+    "dyadic_settled_through_bit_at_t1": 314,
+    "farey_2pow160_anchors": {
+      "t_1_4": {
+        "neg_log2_width_bits": 314,
+        "p": "47136840532195788647627535342697412014766637417",
+        "q": "36710208317986016795769877433585627891285647769",
+        "r": "1861973713264144556005008258169902325315778168816",
+        "s": "1450106585948487253713484466926227677471332916759"
+      },
+      "t_2_4": {
+        "neg_log2_width_bits": 315,
+        "p": "2406353721000923256199870954529789004803568822479",
+        "q": "1459527309900640212789963749756586218685890426822",
+        "r": "84425907180115079786922932867673128262876670901",
+        "s": "51206901178792754313621956393477590771311862899"
+      },
+      "t_3_4": {
+        "neg_log2_width_bits": 313,
+        "p": "46045574366092636096815763278078200007335016469",
+        "q": "21750389232291212029536878478494411209707080949",
+        "r": "3068792037015577703704351986309686340796602487409",
+        "s": "1449594715604124842763569997985836801112300007060"
+      },
+      "t_4_4": {
+        "neg_log2_width_bits": 316,
+        "p": "3719380331305866286216058739108733446369618362050",
+        "q": "1368283557784856088289715768754670004710413315681",
+        "r": "437348504594245859633526280153270150891066129171",
+        "s": "160891523467297141632514216552248655879527569849"
+      }
+    },
+    "logical_cap_bytes": 49495,
+    "page7_sufficient_threshold_inequality": "6400 > 5797 (eta <= 1/10 - 2^-792)",
+    "proof_lane_cap_bits": 2549,
+    "proof_lane_hardware_bits": 2560
+  },
+  "wave": "142.1r5"
+}

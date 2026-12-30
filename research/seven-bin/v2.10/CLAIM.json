@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v2.10-Midpoints-20261228",
+  "cutoffDate": "2026-12-28",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "For the seven-bin synthetic contract Wide, Split and Zoom certify nearest-even rounding at every absolute tick up to 32. Both Split and Zoom proved all 104448 nearest words and classified all 1632 cases on draw III, with up to 65 divmods each and exact inclusive relative threshold 1/10.",
+  "statement": {
+    "informal": "Lantern_v2_10.tex pages 2\u20138 for assumptions, proof and budget, pages 1 and 9 for prospective scores. Page 10 is supplemental.",
+    "formalArtifact": null,
+    "statementHash": "20da124ff883abe183562819db0557b160e9a73adee31f3d42bc71007a8e77c7",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra and separate same-session generator, theory and arithmetic reviewers. Two independent numerical readers. Three sequential commitments and post-study algebra.",
+    "humanInputs": [
+      "project lead requested the repair freeze, fresh midpoint stress, division accounting and unchanged 1/10 error limit."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": false
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Mathematical draft and reproducible synthetic results under logical arithmetic ceilings. No physical performance, formal kernel or general attention claim.",
+  "unresolvedGates": [
+    "Independent external proof and resource review",
+    "Universal fixed-cost decision beyond the proved range",
+    "Fresh, structurally different test for the supplemental cofactor checker",
+    "Physical implementation and timing at matched division widths"
+  ],
+  "decision": "HOLD"
+}

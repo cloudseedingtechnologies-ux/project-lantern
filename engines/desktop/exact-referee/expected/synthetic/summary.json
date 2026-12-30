@@ -1,0 +1,60 @@
+{
+  "cases": 21,
+  "held_checks": [
+    "limited precision",
+    "distinct-score cap"
+  ],
+  "independent_runtime": "HOLD",
+  "modes": 3,
+  "native_calls": 0,
+  "orders_and_shifts": 12,
+  "rejections": [
+    [
+      "trailing",
+      "RKV1 length"
+    ],
+    [
+      "truncated",
+      "RKV1 length"
+    ],
+    [
+      "bad page count",
+      "RKV1 page scope"
+    ],
+    [
+      "unmapped query",
+      "RKV1 geometry"
+    ],
+    [
+      "nonfinite key even at zero Q",
+      "nonfinite BF16 input"
+    ],
+    [
+      "missing word",
+      "format or vector length"
+    ],
+    [
+      "nonfinite answer",
+      "nonfinite returned value"
+    ],
+    [
+      "BF16 mismatch",
+      "wrong requested precision"
+    ],
+    [
+      "FP32 mismatch",
+      "wrong requested precision"
+    ],
+    [
+      "unknown format",
+      "format or vector length"
+    ]
+  ],
+  "scope": "synthetic proposed returns only",
+  "uniform_exact_then_host": {
+    "FAIL / FAIL": 2,
+    "FAIL / PASS": 6,
+    "PASS / FAIL": 1,
+    "PASS / PASS": 7
+  }
+}

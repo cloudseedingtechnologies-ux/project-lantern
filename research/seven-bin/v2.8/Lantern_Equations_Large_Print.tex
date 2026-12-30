@@ -1,0 +1,102 @@
+\documentclass[12pt]{article}
+\usepackage[paperwidth=5.65in,paperheight=7.9in,margin=.42in,top=.44in,bottom=.60in,footskip=22pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,xcolor,amsmath,amssymb,fancyhdr}
+\definecolor{pine}{HTML}{00675F}
+\definecolor{ink}{HTML}{122D3E}
+\definecolor{fog}{HTML}{EAF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyfoot[L]{\color{pine}\sffamily\fontsize{10}{11}\selectfont PROJECT LANTERN\enspace / \enspace EQUATIONS}
+\fancyfoot[R]{\color{pine}\sffamily\bfseries\thepage\quad/ 6}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\topic}[2]{{\color{pine}\sffamily\fontsize{12}{14}\selectfont\bfseries #1\par}\vspace{6pt}{\color{ink}\sffamily\fontsize{22}{25}\selectfont\bfseries #2\par}\vspace{7pt}}
+\newcommand{\eq}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering$\displaystyle #1$}}\endgroup\par}
+\newcommand{\nn}[1]{\lVert#1\rVert_2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+\raggedbottom
+\begin{document}
+\color{ink}\fontsize{14}{18}\selectfont
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\topic{V2.7\quad / \quad THE RULE}{What counts as correct?}
+Let $Y$ be the true vector and $Z$ the actual BF16 output. Measure both in units of the smallest positive BF16 number, $2^{-133}$.
+\eq{10\nn{Y-Z}\le\nn Y}
+The threshold includes equality. When the true vector is zero, only zero can pass.
+
+Write $Y=N/D$, with $D>0$. Squaring and clearing the denominator gives
+\[
+ P_Z=\nn{N}^2-100\nn{N-DZ}^2.
+\]
+\eq{P_Z\ge0\quad\Longleftrightarrow\quad\text{pass}}
+The closest BF16 vector minimizes squared distance. If that vector fails, every other BF16 vector fails too.
+\newpage
+\topic{V2.7\quad / \quad SIGNED CORRECTION}{Which way did it move?}
+A short interval can still straddle the accuracy boundary. Let $g$ be a polynomial whose sign decides the margin. The true argument is $u_0+d/Q$, with $a\le d\le b$.
+\[
+ Q=2^{184},\qquad R=\max(|a|,|b|).
+\]
+Evaluate $g$ and its slope at $u_0$, both scaled by $Q^2$. Call the rounded results $V$ and $W$. If each rounding error is at most six ticks and $|g''|/2\le M$, set
+\[
+ E=6+\lceil6R/Q\rceil+MR^2.
+\]
+A lower bound for the scaled result is
+\eq{V+\left\lfloor\frac{\min(Wa,Wb)}{Q}\right\rfloor-E.}
+This keeps the direction of the movement. A positive lower bound proves a pass.
+\newpage
+\topic{V2.7\quad / \quad THE LAST CELL}{One cell, two answers}
+The disputed requests both have $X=e$. Define
+\[
+ K=\lfloor 2^{200}e\rfloor,\qquad m=\lfloor 2^{184}e\rfloor .
+\]
+Both cutoffs fall inside the same old interval.
+\eq{\frac m{2^{184}}<\frac K{2^{200}}<e}
+\eq{e<\frac{K+1}{2^{200}}<\frac{m+1}{2^{184}}}
+For the relevant output word, both requests reduce to one comparison.
+\[
+ 2^{200}X\ge k.
+\]
+For $k=K$ it passes. For $k=K+1$ it fails. Approving the entire old interval cannot distinguish them.
+\newpage
+\topic{V2.8\quad / \quad THE SOLUTION}{Two closer fractions}
+The Pad\'e formula uses integer coefficients.
+\[
+ A_n=\sum_{j=0}^n\frac{(2n-j)!}{j!(n-j)!},
+\]
+\[
+ B_n=\sum_{j=0}^n(-1)^j\frac{(2n-j)!}{j!(n-j)!}.
+\]
+Choose $(r,s)=(A_{29},B_{29})$ and
+\[
+ (p,q)=\frac{(A_{30},B_{30})-101(r,s)}{2}.
+\]
+These integers satisfy $rq-ps=1$.
+\eq{\frac pq<e<\frac rs,\quad \frac rs-\frac pq<2^{-316}}
+Both fractions lie strictly between the two cutoffs on page 3. The seven original checks now distinguish the two requests.
+\newpage
+\topic{V2.8\quad / \quad WIDER POLYNOMIALS}{Seven weights, seven tests}
+In a separate experiment, let $S=2^{963}$. A fixed polynomial and downward rounding give a lower vector $L$ for the seven weights.
+\[
+ a=S(1,X,X^2,\ldots,X^6).
+\]
+The first component is exact. If each deficit is nonnegative and their sum is at most $d$, then $a$ is a convex combination of
+\eq{L,\quad L+d e_1,\quad\ldots,\quad L+d e_6.}
+For the proposed output, write the accuracy margin as $a^\top Ga$. With $v=GL$ and $m=L^\top v$, check
+\[
+ m\ge0,\qquad m+2dv_i+d^2G_{ii}\ge0
+\]
+for $i=1,\ldots,6$. Passing all seven proves the answer because the allowed target region is a ball.
+\newpage
+\topic{V2.8\quad / \quad EXACT CONTACT}{When the margin is tiny}
+A second way to certify the same output uses the exact coefficients of the margin.
+\[
+ P_Z(1+u)=\sum_{j=0}^{12} b_j u^j.
+\]
+Define the weighted running totals and a scaled displacement.
+\[
+ s_j=\sum_{i=0}^j 2^i b_i,\qquad r=\frac{X-1}{2}.
+\]
+For these queries, $0\le r<1$. The polynomial equals
+\eq{(1-r)\sum_{j=0}^{11}s_j r^j+s_{12}r^{12}.}
+If every $s_j$ is nonnegative, the answer passes. All zero coefficients prove exact equality. If the test is inconclusive, the same proposal goes to the seven checks on page 5.
+\end{document}

@@ -1,0 +1,77 @@
+[
+  {
+    "actual": [
+      1000,
+      true,
+      true,
+      0,
+      900000
+    ],
+    "expected": [
+      1000,
+      true,
+      true,
+      0,
+      900000
+    ],
+    "fields": [
+      "changed_events",
+      "original_point",
+      "same_ranking",
+      "producer_fallback_ns",
+      "witness_fallback_ns"
+    ],
+    "id": "v1_fallback_0",
+    "pass": true
+  },
+  {
+    "actual": [
+      1000,
+      true,
+      true,
+      250000000,
+      900000
+    ],
+    "expected": [
+      1000,
+      true,
+      true,
+      250000000,
+      900000
+    ],
+    "fields": [
+      "changed_events",
+      "original_point",
+      "same_ranking",
+      "producer_fallback_ns",
+      "witness_fallback_ns"
+    ],
+    "id": "v1_fallback_250",
+    "pass": true
+  },
+  {
+    "actual": [
+      1000,
+      true,
+      true,
+      1550000000,
+      900000
+    ],
+    "expected": [
+      1000,
+      true,
+      true,
+      1550000000,
+      900000
+    ],
+    "fields": [
+      "changed_events",
+      "original_point",
+      "same_ranking",
+      "producer_fallback_ns",
+      "witness_fallback_ns"
+    ],
+    "id": "v1_fallback_1550",
+    "pass": true
+  }
+]

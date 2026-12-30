@@ -1,0 +1,41 @@
+{
+  "raw": {
+    "classes_v32": 96,
+    "classes_v33": 96,
+    "common_classes": 0,
+    "overlapping_v33": []
+  },
+  "grouped": {
+    "classes_v32": 96,
+    "classes_v33": 96,
+    "common_classes": 0,
+    "overlapping_v33": []
+  },
+  "symmetry": {
+    "classes_v32": 92,
+    "classes_v33": 92,
+    "common_classes": 8,
+    "overlapping_v33": [
+      "threshold00",
+      "threshold01",
+      "threshold02",
+      "threshold03",
+      "threshold04",
+      "threshold05",
+      "threshold06",
+      "threshold07"
+    ]
+  },
+  "words_decisions": {
+    "classes_v32": 93,
+    "classes_v33": 93,
+    "common_classes": 2,
+    "overlapping_v33": [
+      "null00",
+      "null02",
+      "null04",
+      "null06",
+      "threshold02"
+    ]
+  }
+}

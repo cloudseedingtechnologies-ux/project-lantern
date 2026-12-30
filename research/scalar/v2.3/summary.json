@@ -1,0 +1,2693 @@
+{
+  "by_target": {
+    "signal_split": 18,
+    "zero_split": 32
+  },
+  "events_uncompressed_sha256": "eb2c2943adc0b6b3dcf6a5e943887691f36c26aab72edc177280b84d587d3d41",
+  "panels": {
+    "all": {
+      "G": {
+        "bytes": [
+          1831936,
+          10240
+        ],
+        "completed": [
+          2357,
+          10
+        ],
+        "condition": {
+          "outside_or_unknown": 4,
+          "sufficient": 972,
+          "zero": 176
+        },
+        "cost": [
+          3455009,
+          20150
+        ],
+        "div": [
+          46057,
+          190
+        ],
+        "gates": [
+          2357,
+          10
+        ],
+        "max_error_bound": 0.06249661781571998,
+        "n": 1152,
+        "pages": [
+          32,
+          2
+        ],
+        "rom": [
+          15144,
+          272
+        ],
+        "stage": {
+          "open": 16,
+          "root": 981,
+          "structural_cap": 155
+        },
+        "visits": [
+          3498,
+          15
+        ],
+        "yes": 997
+      },
+      "GP": {
+        "changed": 4,
+        "gained": 155,
+        "kept": 993
+      },
+      "GP_credit_compare": {
+        "dearer": 1152
+      },
+      "GX": {
+        "changed": 49,
+        "gained": 155,
+        "kept": 948
+      },
+      "GX_credit_compare": {
+        "cheaper": 886,
+        "dearer": 265,
+        "same": 1
+      },
+      "P": {
+        "bytes": [
+          806912,
+          4608
+        ],
+        "completed": [
+          1205,
+          2
+        ],
+        "condition": {
+          "outside_or_unknown": 4,
+          "sufficient": 972,
+          "zero": 176
+        },
+        "cost": [
+          1698434,
+          9208
+        ],
+        "div": [
+          22293,
+          26
+        ],
+        "gates": [
+          1205,
+          2
+        ],
+        "max_error_bound": 0.06249661781571998,
+        "n": 1152,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          11520,
+          177
+        ],
+        "stage": {
+          "detail": 53,
+          "root": 1099
+        },
+        "visits": [
+          1576,
+          9
+        ],
+        "yes": 1152
+      },
+      "PX": {
+        "changed": 70,
+        "kept": 1082
+      },
+      "PX_credit_compare": {
+        "cheaper": 911,
+        "dearer": 241
+      },
+      "X": {
+        "bytes": [
+          4718592,
+          4096
+        ],
+        "completed": [
+          1152,
+          1
+        ],
+        "condition": {
+          "outside_or_unknown": 4,
+          "sufficient": 972,
+          "zero": 176
+        },
+        "cost": [
+          7397569,
+          11829
+        ],
+        "div": [
+          2384,
+          4
+        ],
+        "gates": [
+          1152,
+          1
+        ],
+        "max_error_bound": 0.003663979020242097,
+        "n": 1152,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          153916,
+          257
+        ],
+        "stage": {
+          "detail": 1152
+        },
+        "visits": [
+          9216,
+          8
+        ],
+        "yes": 1152
+      }
+    },
+    "confirm": {
+      "G": {
+        "bytes": [
+          423936,
+          7680
+        ],
+        "completed": [
+          478,
+          8
+        ],
+        "condition": {
+          "sufficient": 64,
+          "zero": 64
+        },
+        "cost": [
+          659889,
+          11658
+        ],
+        "div": [
+          9430,
+          166
+        ],
+        "gates": [
+          478,
+          8
+        ],
+        "max_error_bound": 0.06249661781571998,
+        "n": 128,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          1216,
+          10
+        ],
+        "stage": {
+          "root": 78,
+          "structural_cap": 50
+        },
+        "visits": [
+          828,
+          15
+        ],
+        "yes": 78
+      },
+      "GP": {
+        "gained": 50,
+        "kept": 78
+      },
+      "GP_credit_compare": {
+        "dearer": 128
+      },
+      "GX": {
+        "changed": 6,
+        "gained": 50,
+        "kept": 72
+      },
+      "GX_credit_compare": {
+        "cheaper": 120,
+        "dearer": 8
+      },
+      "P": {
+        "bytes": [
+          65536,
+          512
+        ],
+        "completed": [
+          128,
+          1
+        ],
+        "condition": {
+          "sufficient": 64,
+          "zero": 64
+        },
+        "cost": [
+          173278,
+          1448
+        ],
+        "div": [
+          2304,
+          19
+        ],
+        "gates": [
+          128,
+          1
+        ],
+        "max_error_bound": 0.06249661781571998,
+        "n": 128,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          1216,
+          10
+        ],
+        "stage": {
+          "root": 128
+        },
+        "visits": [
+          128,
+          1
+        ],
+        "yes": 128
+      },
+      "PX": {
+        "changed": 12,
+        "kept": 116
+      },
+      "PX_credit_compare": {
+        "cheaper": 128
+      },
+      "X": {
+        "bytes": [
+          524288,
+          4096
+        ],
+        "completed": [
+          128,
+          1
+        ],
+        "condition": {
+          "sufficient": 64,
+          "zero": 64
+        },
+        "cost": [
+          1464670,
+          11561
+        ],
+        "div": [
+          64,
+          1
+        ],
+        "gates": [
+          128,
+          1
+        ],
+        "max_error_bound": 0.0034191806705771697,
+        "n": 128,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          32296,
+          254
+        ],
+        "stage": {
+          "detail": 128
+        },
+        "visits": [
+          1024,
+          8
+        ],
+        "yes": 128
+      },
+      "families": {
+        "signal_same": {
+          "G": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              45183,
+              1473
+            ],
+            "div": [
+              592,
+              19
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.06249661781571998,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "GP": {
+            "kept": 32
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "changed": 6,
+            "kept": 26
+          },
+          "GX_credit_compare": {
+            "cheaper": 32
+          },
+          "P": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              44383,
+              1448
+            ],
+            "div": [
+              592,
+              19
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.06249661781571998,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "changed": 6,
+            "kept": 26
+          },
+          "PX_credit_compare": {
+            "cheaper": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              367319,
+              11561
+            ],
+            "div": [
+              32,
+              1
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0034191806705771697,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              8076,
+              254
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        },
+        "signal_split": {
+          "G": {
+            "bytes": [
+              145408,
+              7680
+            ],
+            "completed": [
+              158,
+              8
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              223474,
+              11658
+            ],
+            "div": [
+              3238,
+              166
+            ],
+            "gates": [
+              158,
+              8
+            ],
+            "max_error_bound": 0.0022561425652869184,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 14,
+              "structural_cap": 18
+            },
+            "visits": [
+              284,
+              15
+            ],
+            "yes": 14
+          },
+          "GP": {
+            "gained": 18,
+            "kept": 14
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "gained": 18,
+            "kept": 14
+          },
+          "GX_credit_compare": {
+            "cheaper": 24,
+            "dearer": 8
+          },
+          "P": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              44383,
+              1448
+            ],
+            "div": [
+              592,
+              19
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.06249661781571998,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "changed": 6,
+            "kept": 26
+          },
+          "PX_credit_compare": {
+            "cheaper": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              367319,
+              11561
+            ],
+            "div": [
+              32,
+              1
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0034191806705771697,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              8076,
+              254
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        },
+        "zero_same": {
+          "G": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              43056,
+              1402
+            ],
+            "div": [
+              560,
+              18
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "GP": {
+            "kept": 32
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "kept": 32
+          },
+          "GX_credit_compare": {
+            "cheaper": 32
+          },
+          "P": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              42256,
+              1377
+            ],
+            "div": [
+              560,
+              18
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "kept": 32
+          },
+          "PX_credit_compare": {
+            "cheaper": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              365016,
+              11482
+            ],
+            "div": [
+              0,
+              0
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              8072,
+              254
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        },
+        "zero_split": {
+          "G": {
+            "bytes": [
+              245760,
+              7680
+            ],
+            "completed": [
+              256,
+              8
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              348176,
+              11254
+            ],
+            "div": [
+              5040,
+              158
+            ],
+            "gates": [
+              256,
+              8
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "structural_cap": 32
+            },
+            "visits": [
+              480,
+              15
+            ],
+            "yes": 0
+          },
+          "GP": {
+            "gained": 32
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "gained": 32
+          },
+          "GX_credit_compare": {
+            "cheaper": 32
+          },
+          "P": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              42256,
+              1377
+            ],
+            "div": [
+              560,
+              18
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "kept": 32
+          },
+          "PX_credit_compare": {
+            "cheaper": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              365016,
+              11482
+            ],
+            "div": [
+              0,
+              0
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              8072,
+              254
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        }
+      },
+      "repeat_requests": 64,
+      "repeat_roots": 16,
+      "streams": 32,
+      "tighter": 16
+    },
+    "fresh": {
+      "G": {
+        "bytes": [
+          950272,
+          10240
+        ],
+        "completed": [
+          1048,
+          10
+        ],
+        "condition": {
+          "outside_or_unknown": 4,
+          "sufficient": 188,
+          "zero": 64
+        },
+        "cost": [
+          1566535,
+          20150
+        ],
+        "div": [
+          19992,
+          190
+        ],
+        "gates": [
+          1048,
+          10
+        ],
+        "max_error_bound": 0.010320270303767087,
+        "n": 256,
+        "pages": [
+          32,
+          2
+        ],
+        "rom": [
+          6632,
+          272
+        ],
+        "stage": {
+          "open": 16,
+          "root": 144,
+          "structural_cap": 96
+        },
+        "visits": [
+          1776,
+          15
+        ],
+        "yes": 160
+      },
+      "GP": {
+        "changed": 4,
+        "gained": 96,
+        "kept": 156
+      },
+      "GP_credit_compare": {
+        "dearer": 256
+      },
+      "GX": {
+        "changed": 4,
+        "gained": 96,
+        "kept": 156
+      },
+      "GX_credit_compare": {
+        "cheaper": 143,
+        "dearer": 112,
+        "same": 1
+      },
+      "P": {
+        "bytes": [
+          311296,
+          4608
+        ],
+        "completed": [
+          300,
+          2
+        ],
+        "condition": {
+          "outside_or_unknown": 4,
+          "sufficient": 188,
+          "zero": 64
+        },
+        "cost": [
+          390695,
+          2648
+        ],
+        "div": [
+          4668,
+          26
+        ],
+        "gates": [
+          300,
+          2
+        ],
+        "max_error_bound": 0.043784182311804726,
+        "n": 256,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          2824,
+          22
+        ],
+        "stage": {
+          "detail": 44,
+          "root": 212
+        },
+        "visits": [
+          608,
+          9
+        ],
+        "yes": 256
+      },
+      "PX": {
+        "changed": 19,
+        "kept": 237
+      },
+      "PX_credit_compare": {
+        "cheaper": 160,
+        "dearer": 96
+      },
+      "X": {
+        "bytes": [
+          1048576,
+          4096
+        ],
+        "completed": [
+          256,
+          1
+        ],
+        "condition": {
+          "outside_or_unknown": 4,
+          "sufficient": 188,
+          "zero": 64
+        },
+        "cost": [
+          1953269,
+          11829
+        ],
+        "div": [
+          448,
+          4
+        ],
+        "gates": [
+          256,
+          1
+        ],
+        "max_error_bound": 0.0030614551307198957,
+        "n": 256,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          41552,
+          257
+        ],
+        "stage": {
+          "detail": 256
+        },
+        "visits": [
+          2048,
+          8
+        ],
+        "yes": 256
+      },
+      "families": {
+        "cold": {
+          "G": {
+            "bytes": [
+              147456,
+              10240
+            ],
+            "completed": [
+              152,
+              10
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              315345,
+              20150
+            ],
+            "div": [
+              1944,
+              126
+            ],
+            "gates": [
+              152,
+              10
+            ],
+            "max_error_bound": 0.0017499042447760018,
+            "n": 32,
+            "pages": [
+              32,
+              2
+            ],
+            "rom": [
+              4472,
+              272
+            ],
+            "stage": {
+              "open": 16,
+              "root": 16
+            },
+            "visits": [
+              208,
+              15
+            ],
+            "yes": 32
+          },
+          "GP": {
+            "changed": 4,
+            "kept": 28
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "kept": 32
+          },
+          "GX_credit_compare": {
+            "dearer": 32
+          },
+          "P": {
+            "bytes": [
+              65536,
+              4608
+            ],
+            "completed": [
+              44,
+              2
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              52934,
+              2158
+            ],
+            "div": [
+              604,
+              20
+            ],
+            "gates": [
+              44,
+              2
+            ],
+            "max_error_bound": 0.043784182311804726,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              328,
+              12
+            ],
+            "stage": {
+              "detail": 12,
+              "root": 20
+            },
+            "visits": [
+              128,
+              9
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "changed": 4,
+            "kept": 28
+          },
+          "PX_credit_compare": {
+            "dearer": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              22760,
+              727
+            ],
+            "div": [
+              32,
+              1
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0017499042447760018,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              64,
+              2
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        },
+        "difference": {
+          "G": {
+            "bytes": [
+              245760,
+              7680
+            ],
+            "completed": [
+              256,
+              8
+            ],
+            "condition": {
+              "outside_or_unknown": 4,
+              "sufficient": 28
+            },
+            "cost": [
+              352652,
+              12401
+            ],
+            "div": [
+              5168,
+              190
+            ],
+            "gates": [
+              256,
+              8
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "structural_cap": 32
+            },
+            "visits": [
+              480,
+              15
+            ],
+            "yes": 0
+          },
+          "GP": {
+            "gained": 32
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "gained": 32
+          },
+          "GX_credit_compare": {
+            "dearer": 32
+          },
+          "P": {
+            "bytes": [
+              147456,
+              4608
+            ],
+            "completed": [
+              64,
+              2
+            ],
+            "condition": {
+              "outside_or_unknown": 4,
+              "sufficient": 28
+            },
+            "cost": [
+              80644,
+              2648
+            ],
+            "div": [
+              704,
+              26
+            ],
+            "gates": [
+              64,
+              2
+            ],
+            "max_error_bound": 0.0022887854834030027,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              640,
+              22
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              288,
+              9
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "kept": 32
+          },
+          "PX_credit_compare": {
+            "dearer": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "outside_or_unknown": 4,
+              "sufficient": 28
+            },
+            "cost": [
+              36948,
+              1223
+            ],
+            "div": [
+              128,
+              4
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0022887854834030027,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              336,
+              12
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        },
+        "mass": {
+          "G": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              35520,
+              1149
+            ],
+            "div": [
+              368,
+              12
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              336,
+              11
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "GP": {
+            "kept": 32
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "kept": 32
+          },
+          "GX_credit_compare": {
+            "dearer": 32
+          },
+          "P": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              34720,
+              1124
+            ],
+            "div": [
+              368,
+              12
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              336,
+              11
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "kept": 32
+          },
+          "PX_credit_compare": {
+            "dearer": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              24672,
+              771
+            ],
+            "div": [
+              96,
+              3
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              32,
+              1
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        },
+        "neighbor": {
+          "G": {
+            "bytes": [
+              131072,
+              7680
+            ],
+            "completed": [
+              144,
+              8
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              222591,
+              12675
+            ],
+            "div": [
+              3376,
+              190
+            ],
+            "gates": [
+              144,
+              8
+            ],
+            "max_error_bound": 0.002339337497119638,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 16,
+              "structural_cap": 16
+            },
+            "visits": [
+              256,
+              15
+            ],
+            "yes": 16
+          },
+          "GP": {
+            "gained": 16,
+            "kept": 16
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "gained": 16,
+            "kept": 16
+          },
+          "GX_credit_compare": {
+            "cheaper": 16,
+            "dearer": 16
+          },
+          "P": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              49029,
+              1593
+            ],
+            "div": [
+              688,
+              22
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.006661648495822918,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "changed": 7,
+            "kept": 25
+          },
+          "PX_credit_compare": {
+            "cheaper": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              378327,
+              11829
+            ],
+            "div": [
+              128,
+              4
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0030057325140241953,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              8224,
+              257
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        },
+        "signal_same": {
+          "G": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              45228,
+              1476
+            ],
+            "div": [
+              592,
+              19
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.010320270303767087,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "GP": {
+            "kept": 32
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "changed": 4,
+            "kept": 28
+          },
+          "GX_credit_compare": {
+            "cheaper": 32
+          },
+          "P": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              44428,
+              1451
+            ],
+            "div": [
+              592,
+              19
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.010320270303767087,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "changed": 4,
+            "kept": 28
+          },
+          "PX_credit_compare": {
+            "cheaper": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              373729,
+              11693
+            ],
+            "div": [
+              32,
+              1
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0030614551307198957,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              8224,
+              257
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        },
+        "signal_split": {
+          "G": {
+            "bytes": [
+              131072,
+              7680
+            ],
+            "completed": [
+              144,
+              8
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              204335,
+              11685
+            ],
+            "div": [
+              2944,
+              166
+            ],
+            "gates": [
+              144,
+              8
+            ],
+            "max_error_bound": 0.0017475754933612372,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 16,
+              "structural_cap": 16
+            },
+            "visits": [
+              256,
+              15
+            ],
+            "yes": 16
+          },
+          "GP": {
+            "gained": 16,
+            "kept": 16
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "gained": 16,
+            "kept": 16
+          },
+          "GX_credit_compare": {
+            "cheaper": 31,
+            "same": 1
+          },
+          "P": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              44428,
+              1451
+            ],
+            "div": [
+              592,
+              19
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.010320270303767087,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "changed": 4,
+            "kept": 28
+          },
+          "PX_credit_compare": {
+            "cheaper": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "sufficient": 32
+            },
+            "cost": [
+              373729,
+              11693
+            ],
+            "div": [
+              32,
+              1
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0030614551307198957,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              8224,
+              257
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        },
+        "zero_same": {
+          "G": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              43056,
+              1402
+            ],
+            "div": [
+              560,
+              18
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "GP": {
+            "kept": 32
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "kept": 32
+          },
+          "GX_credit_compare": {
+            "cheaper": 32
+          },
+          "P": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              42256,
+              1377
+            ],
+            "div": [
+              560,
+              18
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "kept": 32
+          },
+          "PX_credit_compare": {
+            "cheaper": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              371552,
+              11611
+            ],
+            "div": [
+              0,
+              0
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              8224,
+              257
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        },
+        "zero_split": {
+          "G": {
+            "bytes": [
+              245760,
+              7680
+            ],
+            "completed": [
+              256,
+              8
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              347808,
+              11254
+            ],
+            "div": [
+              5040,
+              158
+            ],
+            "gates": [
+              256,
+              8
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "structural_cap": 32
+            },
+            "visits": [
+              480,
+              15
+            ],
+            "yes": 0
+          },
+          "GP": {
+            "gained": 32
+          },
+          "GP_credit_compare": {
+            "dearer": 32
+          },
+          "GX": {
+            "gained": 32
+          },
+          "GX_credit_compare": {
+            "cheaper": 32
+          },
+          "P": {
+            "bytes": [
+              16384,
+              512
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              42256,
+              1377
+            ],
+            "div": [
+              560,
+              18
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              304,
+              10
+            ],
+            "stage": {
+              "root": 32
+            },
+            "visits": [
+              32,
+              1
+            ],
+            "yes": 32
+          },
+          "PX": {
+            "kept": 32
+          },
+          "PX_credit_compare": {
+            "cheaper": 32
+          },
+          "X": {
+            "bytes": [
+              131072,
+              4096
+            ],
+            "completed": [
+              32,
+              1
+            ],
+            "condition": {
+              "zero": 32
+            },
+            "cost": [
+              371552,
+              11611
+            ],
+            "div": [
+              0,
+              0
+            ],
+            "gates": [
+              32,
+              1
+            ],
+            "max_error_bound": 0.0,
+            "n": 32,
+            "pages": [
+              0,
+              0
+            ],
+            "rom": [
+              8224,
+              257
+            ],
+            "stage": {
+              "detail": 32
+            },
+            "visits": [
+              256,
+              8
+            ],
+            "yes": 32
+          }
+        }
+      },
+      "repeat_requests": 64,
+      "repeat_roots": 16,
+      "streams": 64,
+      "tighter": 39
+    },
+    "primary": {
+      "G": {
+        "bytes": [
+          196608,
+          512
+        ],
+        "completed": [
+          384,
+          1
+        ],
+        "condition": {
+          "sufficient": 384
+        },
+        "cost": [
+          596933,
+          1621
+        ],
+        "div": [
+          8256,
+          22
+        ],
+        "gates": [
+          384,
+          1
+        ],
+        "max_error_bound": 0.016878156562571335,
+        "n": 384,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          3648,
+          10
+        ],
+        "stage": {
+          "root": 384
+        },
+        "visits": [
+          384,
+          1
+        ],
+        "yes": 384
+      },
+      "GP": {
+        "kept": 384
+      },
+      "GP_credit_compare": {
+        "dearer": 384
+      },
+      "GX": {
+        "changed": 33,
+        "kept": 351
+      },
+      "GX_credit_compare": {
+        "cheaper": 288,
+        "dearer": 96
+      },
+      "P": {
+        "bytes": [
+          196608,
+          512
+        ],
+        "completed": [
+          384,
+          1
+        ],
+        "condition": {
+          "sufficient": 384
+        },
+        "cost": [
+          587333,
+          1596
+        ],
+        "div": [
+          8256,
+          22
+        ],
+        "gates": [
+          384,
+          1
+        ],
+        "max_error_bound": 0.016878156562571335,
+        "n": 384,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          3648,
+          10
+        ],
+        "stage": {
+          "root": 384
+        },
+        "visits": [
+          384,
+          1
+        ],
+        "yes": 384
+      },
+      "PX": {
+        "changed": 33,
+        "kept": 351
+      },
+      "PX_credit_compare": {
+        "cheaper": 288,
+        "dearer": 96
+      },
+      "X": {
+        "bytes": [
+          1572864,
+          4096
+        ],
+        "completed": [
+          384,
+          1
+        ],
+        "condition": {
+          "sufficient": 384
+        },
+        "cost": [
+          2312495,
+          11829
+        ],
+        "div": [
+          1536,
+          4
+        ],
+        "gates": [
+          384,
+          1
+        ],
+        "max_error_bound": 0.003467800852071411,
+        "n": 384,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          46912,
+          257
+        ],
+        "stage": {
+          "detail": 384
+        },
+        "visits": [
+          3072,
+          8
+        ],
+        "yes": 384
+      },
+      "streams": 96,
+      "tighter": 68
+    },
+    "stress": {
+      "G": {
+        "bytes": [
+          261120,
+          7680
+        ],
+        "completed": [
+          447,
+          8
+        ],
+        "condition": {
+          "sufficient": 336,
+          "zero": 48
+        },
+        "cost": [
+          631652,
+          11594
+        ],
+        "div": [
+          8379,
+          166
+        ],
+        "gates": [
+          447,
+          8
+        ],
+        "max_error_bound": 0.053730190569315994,
+        "n": 384,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          3648,
+          10
+        ],
+        "stage": {
+          "root": 375,
+          "structural_cap": 9
+        },
+        "visits": [
+          510,
+          15
+        ],
+        "yes": 375
+      },
+      "GP": {
+        "gained": 9,
+        "kept": 375
+      },
+      "GP_credit_compare": {
+        "dearer": 384
+      },
+      "GX": {
+        "changed": 6,
+        "gained": 9,
+        "kept": 369
+      },
+      "GX_credit_compare": {
+        "cheaper": 335,
+        "dearer": 49
+      },
+      "P": {
+        "bytes": [
+          233472,
+          4608
+        ],
+        "completed": [
+          393,
+          2
+        ],
+        "condition": {
+          "sufficient": 336,
+          "zero": 48
+        },
+        "cost": [
+          547128,
+          9208
+        ],
+        "div": [
+          7065,
+          20
+        ],
+        "gates": [
+          393,
+          2
+        ],
+        "max_error_bound": 0.053730190569315994,
+        "n": 384,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          3832,
+          177
+        ],
+        "stage": {
+          "detail": 9,
+          "root": 375
+        },
+        "visits": [
+          456,
+          9
+        ],
+        "yes": 384
+      },
+      "PX": {
+        "changed": 6,
+        "kept": 378
+      },
+      "PX_credit_compare": {
+        "cheaper": 335,
+        "dearer": 49
+      },
+      "X": {
+        "bytes": [
+          1572864,
+          4096
+        ],
+        "completed": [
+          384,
+          1
+        ],
+        "condition": {
+          "sufficient": 336,
+          "zero": 48
+        },
+        "cost": [
+          1667135,
+          8895
+        ],
+        "div": [
+          336,
+          1
+        ],
+        "gates": [
+          384,
+          1
+        ],
+        "max_error_bound": 0.003663979020242097,
+        "n": 384,
+        "pages": [
+          0,
+          0
+        ],
+        "rom": [
+          33156,
+          192
+        ],
+        "stage": {
+          "detail": 384
+        },
+        "visits": [
+          3072,
+          8
+        ],
+        "yes": 384
+      },
+      "streams": 96,
+      "tighter": 0
+    }
+  },
+  "proofs": {
+    "G_hold": 1360,
+    "G_yes": 997,
+    "P_hold": 53,
+    "P_yes": 1152,
+    "X_yes": 1152
+  },
+  "target": {
+    "bytes": [
+      25600,
+      512
+    ],
+    "completed": [
+      50,
+      1
+    ],
+    "condition": {
+      "sufficient": 18,
+      "zero": 32
+    },
+    "cost": [
+      67116,
+      1448
+    ],
+    "div": [
+      892,
+      19
+    ],
+    "gates": [
+      50,
+      1
+    ],
+    "max_error_bound": 0.06249661781571998,
+    "n": 50,
+    "pages": [
+      0,
+      0
+    ],
+    "rom": [
+      474,
+      10
+    ],
+    "stage": {
+      "root": 50
+    },
+    "visits": [
+      50,
+      1
+    ],
+    "yes": 50
+  }
+}

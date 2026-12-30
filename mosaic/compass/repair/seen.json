@@ -1,0 +1,226 @@
+{
+  "break00": {
+    "bill": {
+      "mul": 0,
+      "packet": "906fa5be28917eddeda351fe7a929e648b8da0eec653fcff46f8f38c7119318e",
+      "probes": 1,
+      "reads": 81920,
+      "setup": 41124,
+      "width": 9,
+      "wire": "26eec8be431c353e0a98338c11fa9c376e32d0c84d4ba1db2dda2c8ec2298aae"
+    },
+    "change": {
+      "index": 1,
+      "new": [
+        -116,
+        115
+      ],
+      "old": [
+        -123,
+        116
+      ],
+      "original": "a3f31928d5bf3dd6eac33e4bffe166fb1d86c386e7789bd085374a7e8906ade4",
+      "rows": [
+        0,
+        338
+      ]
+    },
+    "packet_bytes": 4708
+  },
+  "break01": {
+    "bill": {
+      "mul": 0,
+      "packet": "dfe69ed634601418db4e394d1e9fc3ec18d3babcd3bf8c76304ed8cdf8525a45",
+      "probes": 1,
+      "reads": 81920,
+      "setup": 41407,
+      "width": 9,
+      "wire": "dbc51cb4b63bf5aee0a3295da732e28d109af441dc1e41e5f82659dd9d5f30df"
+    },
+    "change": {
+      "index": 1,
+      "new": [
+        48,
+        -9
+      ],
+      "old": [
+        47,
+        6
+      ],
+      "original": "b66ca11bca99789f2c268ecb905d72574d7c566eae07767dd49f5ad95fe5b732",
+      "rows": [
+        0,
+        305
+      ]
+    },
+    "packet_bytes": 4708
+  },
+  "break02": {
+    "bill": {
+      "mul": 0,
+      "packet": "cd76db085c703c8812adef7e4bca92477208e6232e610b76ed56ca8d94f69869",
+      "probes": 1,
+      "reads": 81920,
+      "setup": 41758,
+      "width": 9,
+      "wire": "8fe6ff05a61465f2b54eb1605e7b28532982aa9b9b4f99c7e25c5fa4223e53b1"
+    },
+    "change": {
+      "index": 1,
+      "new": [
+        -21,
+        27
+      ],
+      "old": [
+        -28,
+        26
+      ],
+      "original": "a11af45a21b03db504bbd1e59ca21a9976c099d5874d49a37399454e84be8d39",
+      "rows": [
+        0,
+        97
+      ]
+    },
+    "packet_bytes": 4196
+  },
+  "break05": {
+    "bill": {
+      "mul": 0,
+      "packet": "a04c81ffbc772d3f51ccfb7576bec5f6efe0378fbd383e608ebcad454ab91ebe",
+      "probes": 1,
+      "reads": 81920,
+      "setup": 41571,
+      "width": 9,
+      "wire": "dee9e1ba167d295635a13c50661120705a7a9aa27668610888e6855715ea6f0b"
+    },
+    "change": {
+      "index": 1,
+      "new": [
+        110,
+        -40
+      ],
+      "old": [
+        104,
+        -39
+      ],
+      "original": "ecaded0fc25b5061efd30181a7c201e997cc13445758abe1bc5578fdeaa5ec19",
+      "rows": [
+        0,
+        220
+      ]
+    },
+    "packet_bytes": 4196
+  },
+  "break06": {
+    "bill": {
+      "mul": 0,
+      "packet": "f15635211218e0384f74af83bc217a78709076fcbc5525a42caca0a1709312c4",
+      "probes": 1,
+      "reads": 81920,
+      "setup": 41637,
+      "width": 9,
+      "wire": "ed923cba818882d4b8967505ed6d87e2659aa18a2f0015236156b24e94a93503"
+    },
+    "change": {
+      "index": 1,
+      "new": [
+        -98,
+        53
+      ],
+      "old": [
+        -97,
+        41
+      ],
+      "original": "0a0ae0e25c8574e63a768fb4871f00a01333bbd5fde0bf7337d02ca658f40cce",
+      "rows": [
+        0,
+        1420
+      ]
+    },
+    "packet_bytes": 4708
+  },
+  "break07": {
+    "bill": {
+      "mul": 0,
+      "packet": "59fda1d9aad337ac2500b459eca4ad06cc8f282f8aa370831320f7bd1add4474",
+      "probes": 1,
+      "reads": 81920,
+      "setup": 41124,
+      "width": 9,
+      "wire": "eaac30b4195af54c6a1e227dfe67f07ed7901f6e62255ddb810d206f862e4aa5"
+    },
+    "change": {
+      "index": 1,
+      "new": [
+        110,
+        -10
+      ],
+      "old": [
+        125,
+        -9
+      ],
+      "original": "6adc7bd20851a2c1c135773c289c20cee9660ff9cb3f9f09a0d277caa832fdb6",
+      "rows": [
+        0,
+        1217
+      ]
+    },
+    "packet_bytes": 4708
+  },
+  "break08": {
+    "bill": {
+      "mul": 0,
+      "packet": "a98f7e8b96093551c1f53d1bfb36eeebed29654efd75b8625c52142ca3765147",
+      "probes": 1,
+      "reads": 81920,
+      "setup": 41675,
+      "width": 9,
+      "wire": "1a3403fdb823806b9fc33dc18f120754df41b16b04168ff7a8ed878b9b9bc62d"
+    },
+    "change": {
+      "index": 1,
+      "new": [
+        120,
+        -44
+      ],
+      "old": [
+        120,
+        -45
+      ],
+      "original": "1782126080f93a3176a9f06c0999f987631690bded5f8f7bc5a3d6f14b7dcaa1",
+      "rows": [
+        0,
+        907
+      ]
+    },
+    "packet_bytes": 4708
+  },
+  "break14": {
+    "bill": {
+      "mul": 0,
+      "packet": "12507eaa664a7f42165587bd5117ae1d6fe855eeaf02a11161f3b71e9c638ab5",
+      "probes": 1,
+      "reads": 81920,
+      "setup": 41332,
+      "width": 9,
+      "wire": "97296b3be2435aeef942c333a026421ea4a81988bf698f5c8d97fda5f4ae72a9"
+    },
+    "change": {
+      "index": 1,
+      "new": [
+        122,
+        -67
+      ],
+      "old": [
+        121,
+        -69
+      ],
+      "original": "5d55519cc7aa4e1076eb2c00347a220c85aa019413aa3b7c65ec33d9c47c24da",
+      "rows": [
+        0,
+        229
+      ]
+    },
+    "packet_bytes": 4708
+  }
+}

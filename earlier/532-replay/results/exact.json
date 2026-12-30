@@ -1,0 +1,18 @@
+{
+  "cap64": "HOLD",
+  "simplex16": {
+    "endpoint": 255,
+    "peak": 0,
+    "states": 65536,
+    "updates": 65519,
+    "verdict": "PASS"
+  },
+  "verified": {
+    "extra": 15,
+    "many": 2087,
+    "sign_holds": 0,
+    "stress": 72,
+    "stress_hold": 36,
+    "stress_pass": 36
+  }
+}

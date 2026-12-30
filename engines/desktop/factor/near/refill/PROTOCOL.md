@@ -1,0 +1,19 @@
+# Locked synthetic comparison for colder extra precision
+
+## Scope and outcome criteria
+
+Use the Port32 1.0.0 scalar contract. Exactly 2,048 five-column signed tick rows in [−128,128]. The 32 allowed nonzero integer queries are ±1 through ±16. Four BF16 words including subnormals. Inclusive 100 times squared error at most squared norm of the exact weighted target, with zero requiring numerical zero. No cached answers, labels or future accesses during seal. Correct construction must be verified. Per method keep the 171,665 logical bytes including 69,649 public table, 15,872 summary and 65,536 working bytes. Respect all tariff, width, 24,576 numerical credit, 15-record, two-page and ten-attempt limits. Report actual raw openings, bytes, attempts, setups and changes. No GPU, compiled router, archived 407, #426 work or real-model testing.
+
+The primary test is Refill498 versus Guarded and Reserve. Check whether switching the last stage to on-demand exact grouped data preserves all conclusive outcomes. Test preservation of every delivered word, and report any differences separately from numerical accuracy. All four attempted votes, including any denials, count. Charge all four grouped records on any fallback regardless of payload size. Additional hypotheses in PEAK.md. The one-record Peak354 and Quick99 readers, with and without deferred refinement, are predefined comparisons. Include the same 23 earlier readers. Score by accepted true deliveries first and correct impossibilities separately, then charged query cost and visits. A HOLD is never a result. Any false claim, missing event, changed identity, containment failure or budget breach invalidates the relevant comparison. Keep failures.
+
+## Sampling
+
+Before seeing the independently designed panel, bind the generator identified by the other worker, its data, all candidate reader specifications and implementations, this file and the two raw-row references. Use one 32-byte OS draw only, recorded locally. Read the generator before execution. Run all 80 streams with all four selected queries each. Order as supplied. Use panel label newfour and structural legacy order m = 7. No retries of the seed or exclusions. Retain duplicate, reordered or correlated cases and report exact byte/query overlap with earlier panels. Dates and commits are local evidence only. The designer knows the general project and earlier releases. Reveal the panel for grading after freeze. Separate verification, evidence collation, timing acquisition and documentation can follow the freeze. Do not change the algorithms.
+
+A separate stress test uses all 32 addresses on these same streams, the first four repeated at the beginning and the rest in ascending order. This is not a second unseen sample. Compare results over all 6,496 distinct prior raw-query identities using the ten existing panels. Retain the overlap. On historical panels the new methods are retrospective.
+
+## Independent checks and cost
+
+Use referee/truth.py integer enclosures and near/price_audit/physical.py raw references, compare actual words, exclusions, all intervals, mask, exact corner votes, debit equality and physical packet construction. Use independent decoders for all new packets. Test at exact credit cost, at zero and one below cost. Charge failed stages. Do not treat a zero denial as a legitimate exclusion.
+
+Time the five new methods and paired-byte variants of Guarded, Reserve and Shelf32, plus Swift, in five rotating rounds on the 80 streams, after warmup. Check recorded packets, costs and answers outside the timer. Report paired setup and query CPU totals, ranges across rounds and shared ROM initialization separately. Retain every panel. Additional diagnostics are descriptive. Credits are a mathematical instruction tariff and no interpreter timing implies hardware throughput.

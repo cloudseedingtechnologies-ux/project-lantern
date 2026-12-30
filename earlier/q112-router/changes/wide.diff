@@ -1,0 +1,104 @@
+--- a/407_w142_v72_zero_libm_certified_arithmetic_kulisch_rounded_centroid_and_hidden_geometry_engine.hpp
++++ b/407_w142_v72_zero_libm_certified_arithmetic_kulisch_rounded_centroid_and_hidden_geometry_engine.hpp
+@@ -1006,28 +1006,40 @@
+   if (out_hi_q112 > kOneQ112) out_hi_q112 = kOneQ112;
+ }
+ 
+-// Divides (num_q112 * 2^112) by den_q112 (with num_q112 <= den_q112 < 2^132) -> Q112 result!
+-inline U128 div_q112_ratio_floor_v72(U128 num_q112, U128 den_q112, bool& exact_div) noexcept {
+-  if (num_q112 == 0U) {
+-    exact_div = true;
+-    return 0U;
+-  }
+-  if (num_q112 == den_q112) {
+-    exact_div = true;
+-    return (U128(1ULL) << 112U);
+-  }
+-  // Long binary division for 112 fractional bits (112 iterations, completely overflow-free since den < 2^126!)
+-  U128 rem = num_q112;
+-  U128 quo = 0U;
+-  for (int b = 111; b >= 0; --b) {
+-    rem <<= 1U;
+-    if (rem >= den_q112) {
+-      rem -= den_q112;
+-      quo |= (U128(1ULL) << static_cast<unsigned>(b));
+-    }
+-  }
+-  exact_div = (rem == 0U);
+-  return quo;
++// Candidate for the normalization subproblem only. T is a positive int,
++// 0 <= e <= 2^112, so sum < 2^143 and 2*remainder < 2^144.
++// The upper limb counts carries of the low 128-bit word.
++struct Q112Sum {
++  U128 lo = 0;
++  uint64_t hi = 0;
++  bool add_exp(U128 term) noexcept {
++    if (term > (U128(1) << 112) || hi >= (1u << 15)) return false;
++    const U128 previous = lo;
++    lo += term;
++    hi += (lo < previous);
++    return hi < (1u << 15);
++  }
++  bool below(Q112Sum d) const noexcept {
++    return hi < d.hi || (hi == d.hi && lo < d.lo);
++  }
++};
++inline bool q112_div_checked(U128 num, Q112Sum den, U128& q, bool& exact) noexcept {
++  const U128 S = U128(1) << 112;
++  if (den.hi >= (1u << 15) || (den.hi==0 && den.lo<S) || num>S) return false;
++  if (!den.hi && num==den.lo) { q=S; exact=true; return true; }
++  Q112Sum rem{num,0};
++  q=0;
++  for (int bit=111; bit>=0; --bit) {
++    rem.hi = (rem.hi<<1) | static_cast<uint64_t>(rem.lo>>127);
++    rem.lo <<= 1;
++    if (!rem.below(den)) {
++      rem.hi -= den.hi + (rem.lo < den.lo);
++      rem.lo -= den.lo;
++      q |= U128(1) << bit;
++    }
++  }
++  exact=(rem.lo==0 && rem.hi==0);
++  return true;
+ }
+ 
+ // Full Tier-1B Exact Dot-Product (Kulisch) + Q112 Interval Softmax + Kulisch Value Superaccumulation!
+@@ -1077,7 +1089,7 @@
+   constexpr U128 kOneQ112 = (U128(1ULL) << 112U);
+   std::vector<U128> e_lo(static_cast<size_t>(T), 0U);
+   std::vector<U128> e_hi(static_cast<size_t>(T), 0U);
+-  U128 sum_lo = 0U, sum_hi = 0U;
++  Q112Sum sum_lo{}, sum_hi{};
+ 
+   const auto& l_max = l_acc[static_cast<size_t>(argmax_t)];
+   for (int t = 0; t < T; ++t) {
+@@ -1121,10 +1133,11 @@
+         exp_neg_q112_interval_v72(gap_q112_lo, dummy_lo, e_hi[static_cast<size_t>(t)]);
+       }
+     }
+-    sum_lo += e_lo[static_cast<size_t>(t)];
+-    sum_hi += e_hi[static_cast<size_t>(t)];
+-  }
+-  if (sum_lo < kOneQ112) sum_lo = kOneQ112;
++    const size_t row_ix = static_cast<size_t>(t);
++    if (e_lo[row_ix] > e_hi[row_ix] || !sum_lo.add_exp(e_lo[row_ix]) ||
++        !sum_hi.add_exp(e_hi[row_ix])) return false;
++  }
++  if (sum_lo.below(Q112Sum{kOneQ112,0}) || sum_hi.below(sum_lo)) return false;
+ 
+   // 3. Form Q112 weights w_q112[t] and certified weight radii delta_w[t], and accumulate
+   //    sum_t w_q112[t] * V_t(s) EXACTLY in 24-word Kulisch superaccumulators!
+@@ -1136,8 +1149,11 @@
+ 
+   for (int t = 0; t < T; ++t) {
+     bool ex_lo = false, ex_hi = false;
+-    const U128 w_lo_q = div_q112_ratio_floor_v72(e_lo[static_cast<size_t>(t)], sum_hi, ex_lo);
+-    const U128 w_hi_q = div_q112_ratio_floor_v72(e_hi[static_cast<size_t>(t)], sum_lo, ex_hi) + (ex_hi ? 0U : 1U);
++    U128 w_lo_q=0, w_hi_q=0;
++    if (!q112_div_checked(e_lo[static_cast<size_t>(t)],sum_hi,w_lo_q,ex_lo) ||
++        !q112_div_checked(e_hi[static_cast<size_t>(t)],sum_lo,w_hi_q,ex_hi)) return false;
++    if (!ex_hi) ++w_hi_q;
++    if (w_lo_q > w_hi_q || w_hi_q > kOneQ112) return false;
+     const U128 w_mid_q = (w_lo_q >> 1U) + (w_hi_q >> 1U) + ((w_lo_q & w_hi_q) & 1U);
+     const U128 rad_q = ((w_hi_q > w_mid_q) ? (w_hi_q - w_mid_q) : 0U) >
+                        ((w_mid_q > w_lo_q) ? (w_mid_q - w_lo_q) : 0U)

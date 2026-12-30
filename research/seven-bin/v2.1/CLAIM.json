@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v2.1-flat-20261227",
+  "cutoffDate": "2026-12-27",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "https://doi.org/10.48550/arXiv.2607.29267",
+    "https://proceedings.mlr.press/v119/katharopoulos20a.html",
+    "https://arxiv.org/abs/2403.02920",
+    "https://arxiv.org/abs/2606.07205",
+    "https://doi.org/10.3390/math14234345",
+    "https://arxiv.org/abs/2609.37261"
+  ],
+  "claimText": "Length-independent one-head certificates at exact 1/10 under specified deterministic or distributional hypotheses, with counterexamples for frozen v2 and the stated comparison model.",
+  "statement": {
+    "informal": "Theorems 1 through 5 and two supporting appendices of the attached mathematical note. The statement hash covers the full LaTeX source.",
+    "formalArtifact": null,
+    "statementHash": "10b6f08a10e3cb8009d6f14f84acff78712b58f749c537b2f9325215deda09a8",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Codex parent and three same-context reasoning roles. Derived and challenged formulas and wrote the note, constructions, and executable checks. Two quadratics, three main positive routes, sign alternation, raw probes and linear data paths explored. A tensor compression idea was not promoted. Full search history and training overlap unmeasured.",
+    "humanInputs": [
+      "project lead supplied the project, predecessor artifacts, objective, exact limit and preservation constraints."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": false
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Proof drafts plus exact checks of specified finite witnesses. No blanket inference claim or hardware result.",
+  "unresolvedGates": [
+    "Expert review of the formal model and proofs",
+    "Independent implementation and formalization",
+    "Numerical enclosures and cost on real high-dimensional inputs",
+    "No novelty review beyond selected related work"
+  ],
+  "decision": "HOLD"
+}

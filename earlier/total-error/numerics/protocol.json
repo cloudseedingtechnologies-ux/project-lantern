@@ -1,0 +1,91 @@
+{
+  "ledger": {
+    "absent": "reject",
+    "missing_terminal": "hold",
+    "open_child": "hold",
+    "ordered": "complete",
+    "permuted": "complete",
+    "wrong_parent": "reject",
+    "wrong_retry": "reject"
+  },
+  "proof_cases": {
+    "changed_return_original_witness": {
+      "accept": false,
+      "identity": "disagree",
+      "numeric": "fail",
+      "proof": "reject",
+      "transport_sha256": "0a17b0b4e204f4cf8fb825347ceca0ae64ebc5d3280b1a4a377c5840baa489a1"
+    },
+    "clean": {
+      "accept": true,
+      "identity": "match",
+      "numeric": "pass",
+      "proof": "replayed",
+      "transport_sha256": "cfa353d3741ae1e2ac480c82fd75d7da5b324647b1d7171f1b6173e0a7ac021a"
+    },
+    "honest_but_wrong": {
+      "accept": false,
+      "identity": "match",
+      "numeric": "fail",
+      "proof": "replayed",
+      "transport_sha256": "bcf10d9fcf077d3bc424cf7edab0b458b843b7e979cc7c09dfc8082926246534"
+    },
+    "missing_proof": {
+      "accept": false,
+      "identity": "match",
+      "numeric": "pass",
+      "proof": "hold",
+      "transport_sha256": "fa90800cdac9e69abad9942a59e80e6265d4ca8458aa5a1b9863dc5564eec3c3"
+    },
+    "missing_return": {
+      "accept": false,
+      "identity": "missing",
+      "numeric": "hold",
+      "proof": "hold",
+      "transport_sha256": "d44e57575b6a4d96a5bcae7141c10aa866ca1608e9c573c66ade05cdc28d8651"
+    },
+    "nonfinite": {
+      "accept": false,
+      "identity": "disagree",
+      "numeric": "invalid",
+      "proof": "reject",
+      "transport_sha256": "1748cc572e2f8a0261e297b9f22a5382654acc22dd95599e56623e76beba04ea"
+    },
+    "stale_proof_matching_observer": {
+      "accept": false,
+      "identity": "match",
+      "numeric": "fail",
+      "proof": "reject",
+      "transport_sha256": "0a17b0b4e204f4cf8fb825347ceca0ae64ebc5d3280b1a4a377c5840baa489a1"
+    },
+    "truncated_return": {
+      "accept": false,
+      "identity": "disagree",
+      "numeric": "invalid",
+      "proof": "reject",
+      "transport_sha256": "fecbd3e7e64724b3b582816cc4b8c162d29ba9e1a602f20aa57e2b3e784f95b2"
+    },
+    "updated_id_stale_contents": {
+      "accept": false,
+      "identity": "match",
+      "numeric": "fail",
+      "proof": "reject",
+      "transport_sha256": "9ef74b99c329e192b28f178df14d38888ac51801ae23f46ea790c3766bdf8ff7"
+    },
+    "wrong_query": {
+      "accept": false,
+      "identity": "match",
+      "numeric": "pass",
+      "proof": "reject",
+      "transport_sha256": "0ffc08dfce23cf673cc9f466a3b145da13963431d6a2fc80d37c7dc2cd62915b"
+    },
+    "zero_rho": {
+      "accept": false,
+      "identity": "match",
+      "numeric": "pass",
+      "proof": "reject",
+      "transport_sha256": "8922be437c916e6f8eb8de7f6ba8ccaf8d9d21eaa82a5bd1fcbbdaf0c35e473d"
+    }
+  },
+  "synthetic": true
+}

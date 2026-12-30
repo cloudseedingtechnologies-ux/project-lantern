@@ -1,0 +1,75 @@
+{
+  "bad": {
+    "changed packet": 51,
+    "invalid packet": 255
+  },
+  "controls": {
+    "cost_range": [
+      5,
+      27
+    ],
+    "latest": {
+      "prior": 6,
+      "replaced": 28
+    },
+    "lost_correct": 0,
+    "max_changed_ppq": 1295068717896,
+    "n": 34,
+    "previous": {
+      "prior": 6,
+      "replaced": 28
+    },
+    "uncapped_answers": 34
+  },
+  "directions": {
+    "cost_range": [
+      7,
+      58
+    ],
+    "latest": {
+      "replaced": 36
+    },
+    "lost_correct": 0,
+    "max_changed_ppq": 2455078207222,
+    "n": 36,
+    "previous": {
+      "HOLD": 15,
+      "replaced": 21
+    },
+    "uncapped_answers": 36
+  },
+  "final": {
+    "cost_range": [
+      8,
+      170
+    ],
+    "latest": {
+      "HOLD": 12,
+      "replaced": 24
+    },
+    "lost_correct": 0,
+    "max_changed_ppq": 2249475292102,
+    "n": 36,
+    "previous": {
+      "HOLD": 21,
+      "replaced": 15
+    },
+    "uncapped_answers": 36
+  },
+  "width": {
+    "cost_range": [
+      7,
+      18
+    ],
+    "latest": {
+      "replaced": 36
+    },
+    "lost_correct": 0,
+    "max_changed_ppq": 2385443366378,
+    "n": 36,
+    "previous": {
+      "replaced": 36
+    },
+    "uncapped_answers": 36
+  }
+}

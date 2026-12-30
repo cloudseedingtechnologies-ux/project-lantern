@@ -1,0 +1,574 @@
+[
+  {
+    "exact": {
+      "margin_Q160": [
+        -20449037671315103,
+        -20449037671315102
+      ],
+      "verdict": "YES"
+    },
+    "order": 32,
+    "original": {
+      "attempts": 1,
+      "binding": {
+        "length": 1,
+        "packet": "11d582c308dd384a92b51fc26f31cae1e7799f27963aa2d8fc822929fafe6400",
+        "policy": "Horizon12",
+        "raw": "0f314f86878e841fa1b1c12166ac6d32cbfaa06584b5446a1cfd38bce377a939",
+        "route": "Arc12",
+        "version": "Horizon1.2.0"
+      },
+      "bins": 900,
+      "can_prove": false,
+      "cap": 24576,
+      "classes": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "credits": 11223,
+      "decision": "HOLD",
+      "deferred": false,
+      "denied": null,
+      "direct": false,
+      "extra": 0,
+      "fixes": [],
+      "loads": 55,
+      "mult": 498,
+      "plan": [
+        105
+      ],
+      "prefix": 2,
+      "proved_contact": false,
+      "public_reads": 3620,
+      "query": [
+        15,
+        1
+      ],
+      "reserve": 20000,
+      "stages": [
+        [
+          105,
+          [
+            434438785904184407109716001608139847089894906633688176570425393165229624805972045738456628997062636868468020496160224045725499750229639929903626001640,
+            5674225984538466650463180578637068838728672205724128478899007886637183447239808965270857254511884653572993184052,
+            0,
+            0,
+            0
+          ],
+          [
+            45072021341448156497660558413369,
+            0,
+            0,
+            0
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          "HOLD",
+          [],
+          "overlap",
+          false
+        ]
+      ],
+      "uncertain": 0,
+      "units": {
+        "Add": 2703,
+        "BitAnd": 901,
+        "Compare": 964,
+        "FloorDiv": 4,
+        "LShift": 22,
+        "Mult": 2715,
+        "RShift": 904,
+        "Sub": 21,
+        "USub": 0,
+        "abs": 13,
+        "bit_length": 0,
+        "isqrt": 0,
+        "max": 7,
+        "min": 0,
+        "rom": 55,
+        "wide": 3
+      },
+      "visits": 13,
+      "width": 603,
+      "words": [],
+      "zero_prefix": false
+    },
+    "sign": -1,
+    "standalone_F348": {
+      "center": 637082948886130975447450248695023258827588513660342725705077108329843886462579141266285851170652944732499,
+      "credits": 15843,
+      "loads": 94,
+      "mask": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "method": "small",
+      "mult": 498,
+      "public_reads": 6068,
+      "units": {
+        "Add": 2691,
+        "BitAnd": 901,
+        "Compare": 968,
+        "FloorDiv": 4,
+        "LShift": 22,
+        "Mult": 2703,
+        "RShift": 1804,
+        "Sub": 13,
+        "USub": 0,
+        "abs": 9,
+        "bit_length": 0,
+        "isqrt": 0,
+        "max": 3,
+        "min": 0,
+        "rom": 94,
+        "wide": 1809
+      },
+      "verdict": "YES",
+      "width": 994,
+      "words": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "wire": "0f314f86878e841fa1b1c12166ac6d32cbfaa06584b5446a1cfd38bce377a939"
+  },
+  {
+    "exact": {
+      "margin_Q160": [
+        20438521536937557,
+        20438521536937558
+      ],
+      "verdict": "IMPOSSIBLE"
+    },
+    "order": 32,
+    "original": {
+      "attempts": 1,
+      "binding": {
+        "length": 1,
+        "packet": "4eb871b561dbc50ce2613a206264f882963378c9438309daf69f379b80345472",
+        "policy": "Horizon12",
+        "raw": "4218edba019834b323acd607ee483eb0f5a6560b2f081c307846b02396421972",
+        "route": "Arc12",
+        "version": "Horizon1.2.0"
+      },
+      "bins": 900,
+      "can_prove": false,
+      "cap": 24576,
+      "classes": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "credits": 11223,
+      "decision": "HOLD",
+      "deferred": false,
+      "denied": null,
+      "direct": false,
+      "extra": 0,
+      "fixes": [],
+      "loads": 55,
+      "mult": 498,
+      "plan": [
+        105
+      ],
+      "prefix": 2,
+      "proved_contact": false,
+      "public_reads": 3620,
+      "query": [
+        15,
+        1
+      ],
+      "reserve": 20000,
+      "stages": [
+        [
+          105,
+          [
+            434438785904184407109716001608139847089894906633688176570425393165229624805972045738456628997062636868468020496160224045725499750229639929903626001640,
+            5674225984538466650463180578637084703016314596990536104565071921172984632314137060171195768206401257954405491780,
+            0,
+            0,
+            0
+          ],
+          [
+            45072021341448156497660558413369,
+            0,
+            0,
+            0
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          "HOLD",
+          [],
+          "overlap",
+          false
+        ]
+      ],
+      "uncertain": 0,
+      "units": {
+        "Add": 2703,
+        "BitAnd": 901,
+        "Compare": 964,
+        "FloorDiv": 4,
+        "LShift": 22,
+        "Mult": 2715,
+        "RShift": 904,
+        "Sub": 21,
+        "USub": 0,
+        "abs": 13,
+        "bit_length": 0,
+        "isqrt": 0,
+        "max": 7,
+        "min": 0,
+        "rom": 55,
+        "wide": 3
+      },
+      "visits": 13,
+      "width": 603,
+      "words": [],
+      "zero_prefix": false
+    },
+    "sign": 1,
+    "standalone_F348": {
+      "center": 637082948886130975447450248695025041156538943163347255707300845924373683756330790116758187301300060219703,
+      "credits": 15919,
+      "loads": 94,
+      "mask": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "method": "strict",
+      "mult": 498,
+      "public_reads": 6068,
+      "units": {
+        "Add": 2704,
+        "BitAnd": 901,
+        "Compare": 969,
+        "FloorDiv": 4,
+        "LShift": 22,
+        "Mult": 2715,
+        "RShift": 1804,
+        "Sub": 21,
+        "USub": 0,
+        "abs": 13,
+        "bit_length": 0,
+        "isqrt": 0,
+        "max": 7,
+        "min": 0,
+        "rom": 94,
+        "wide": 1820
+      },
+      "verdict": "IMPOSSIBLE",
+      "width": 994,
+      "words": []
+    },
+    "wire": "4218edba019834b323acd607ee483eb0f5a6560b2f081c307846b02396421972"
+  },
+  {
+    "exact": {
+      "margin_Q160": [
+        -10477445632619808021,
+        -10477445632619808020
+      ],
+      "verdict": "YES"
+    },
+    "order": 31,
+    "original": {
+      "attempts": 1,
+      "binding": {
+        "length": 1,
+        "packet": "a5a419314c0c57474813b53d70405d2b700faf90e42ebda21b61ed404e557b7c",
+        "policy": "Horizon12",
+        "raw": "29675576da3a207932f3e020106b15895d207ef38c4ea8110e29ca21bcea01ea",
+        "route": "Arc12",
+        "version": "Horizon1.2.0"
+      },
+      "bins": 900,
+      "can_prove": false,
+      "cap": 24576,
+      "classes": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "credits": 11170,
+      "decision": "YES",
+      "deferred": false,
+      "denied": null,
+      "direct": false,
+      "extra": 0,
+      "fixes": [],
+      "loads": 55,
+      "mult": 498,
+      "plan": [
+        105
+      ],
+      "prefix": 2,
+      "proved_contact": false,
+      "public_reads": 3620,
+      "query": [
+        15,
+        1
+      ],
+      "reserve": 20000,
+      "stages": [
+        [
+          105,
+          [
+            434438785904184407109716001608139847089894906633688176570425393165229624805972045738456628997062636868468020496160224045725499750229639929903626001640,
+            5674225984538466650463180578633008942568408126661393534644418374061426542160565989357261580594628185987689580406,
+            0,
+            0,
+            0
+          ],
+          [
+            45072021341448156497660558413337,
+            0,
+            0,
+            0
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          "YES",
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          "small",
+          0
+        ]
+      ],
+      "uncertain": 0,
+      "units": {
+        "Add": 2691,
+        "BitAnd": 901,
+        "Compare": 963,
+        "FloorDiv": 4,
+        "LShift": 22,
+        "Mult": 2703,
+        "RShift": 904,
+        "Sub": 13,
+        "USub": 0,
+        "abs": 9,
+        "bit_length": 0,
+        "isqrt": 0,
+        "max": 3,
+        "min": 0,
+        "rom": 55,
+        "wide": 3
+      },
+      "visits": 13,
+      "width": 603,
+      "words": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "zero_prefix": false
+    },
+    "sign": -1,
+    "standalone_F348": {
+      "center": 637082948886130975447450248694567428053469876184244528988640998550322351910514393543522157678140955726167,
+      "credits": 15844,
+      "loads": 94,
+      "mask": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "method": "small",
+      "mult": 498,
+      "public_reads": 6068,
+      "units": {
+        "Add": 2692,
+        "BitAnd": 901,
+        "Compare": 968,
+        "FloorDiv": 4,
+        "LShift": 22,
+        "Mult": 2703,
+        "RShift": 1804,
+        "Sub": 13,
+        "USub": 0,
+        "abs": 9,
+        "bit_length": 0,
+        "isqrt": 0,
+        "max": 3,
+        "min": 0,
+        "rom": 94,
+        "wide": 1809
+      },
+      "verdict": "YES",
+      "width": 994,
+      "words": [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "wire": "29675576da3a207932f3e020106b15895d207ef38c4ea8110e29ca21bcea01ea"
+  },
+  {
+    "exact": {
+      "margin_Q160": [
+        10477435116485430474,
+        10477435116485430475
+      ],
+      "verdict": "IMPOSSIBLE"
+    },
+    "order": 31,
+    "original": {
+      "attempts": 1,
+      "binding": {
+        "length": 1,
+        "packet": "7eb71b907129f41f948fede702e828669ac44935abfe01fa77cd11fd0e1cc941",
+        "policy": "Horizon12",
+        "raw": "4785d4d338d865d0c173fd88542e0f36477a7123b2debab4302805a87cf957bc",
+        "route": "Arc12",
+        "version": "Horizon1.2.0"
+      },
+      "bins": 900,
+      "can_prove": false,
+      "cap": 24576,
+      "classes": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "credits": 11222,
+      "decision": "IMPOSSIBLE",
+      "deferred": false,
+      "denied": null,
+      "direct": false,
+      "extra": 0,
+      "fixes": [],
+      "loads": 55,
+      "mult": 498,
+      "plan": [
+        105
+      ],
+      "prefix": 2,
+      "proved_contact": false,
+      "public_reads": 3620,
+      "query": [
+        15,
+        1
+      ],
+      "reserve": 20000,
+      "stages": [
+        [
+          105,
+          [
+            434438785904184407109716001608139847089894906633688176570425393165229624805972045738456628997062636868468020496160224045725499750229639929903626001640,
+            5674225984538466650463180578641144599176578676053271048819661433748741537393380036084791442123657725539709095426,
+            0,
+            0,
+            0
+          ],
+          [
+            45072021341448156497660558413401,
+            0,
+            0,
+            0
+          ],
+          [
+            true,
+            false,
+            false,
+            false
+          ],
+          "IMPOSSIBLE",
+          [],
+          "strict",
+          false
+        ]
+      ],
+      "uncertain": 0,
+      "units": {
+        "Add": 2702,
+        "BitAnd": 901,
+        "Compare": 964,
+        "FloorDiv": 4,
+        "LShift": 22,
+        "Mult": 2715,
+        "RShift": 904,
+        "Sub": 21,
+        "USub": 0,
+        "abs": 13,
+        "bit_length": 0,
+        "isqrt": 0,
+        "max": 7,
+        "min": 0,
+        "rom": 55,
+        "wide": 3
+      },
+      "visits": 13,
+      "width": 603,
+      "words": [],
+      "zero_prefix": false
+    },
+    "sign": 1,
+    "standalone_F348": {
+      "center": 637082948886130975447450248695480871930657580639445452423736955703895218308395537839521880793812049226035,
+      "credits": 15919,
+      "loads": 94,
+      "mask": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "method": "strict",
+      "mult": 498,
+      "public_reads": 6068,
+      "units": {
+        "Add": 2704,
+        "BitAnd": 901,
+        "Compare": 969,
+        "FloorDiv": 4,
+        "LShift": 22,
+        "Mult": 2715,
+        "RShift": 1804,
+        "Sub": 21,
+        "USub": 0,
+        "abs": 13,
+        "bit_length": 0,
+        "isqrt": 0,
+        "max": 7,
+        "min": 0,
+        "rom": 94,
+        "wide": 1820
+      },
+      "verdict": "IMPOSSIBLE",
+      "width": 994,
+      "words": []
+    },
+    "wire": "4785d4d338d865d0c173fd88542e0f36477a7123b2debab4302805a87cf957bc"
+  }
+]

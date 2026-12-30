@@ -1,0 +1,80 @@
+{
+  "operand_contracts": {
+    "bf16_exact_q45": "checked against 190-digit Decimal on BF16 words",
+    "fp32_dense": "measured separately"
+  },
+  "planner_thresholds": {
+    "stage0_margin": 0.96,
+    "stage_uncert_thresh_reqaware_pagemajor": 0.2,
+    "stage_uncert_thresh_staged": 0.15
+  },
+  "schema": "lantern.v68.frozen_policy.v1",
+  "variants": {
+    "v66_orig": {
+      "extra_bytes": 0,
+      "key_mode": 1,
+      "plan_mode": 0,
+      "wire": "L66\\x01"
+    },
+    "v67_0B": {
+      "extra_bytes": 0,
+      "key_mode": 1,
+      "plan_mode": 0,
+      "wire": "V67\\x00"
+    },
+    "v67_24B_orig": {
+      "extra_bytes": 24,
+      "key_mode": 1,
+      "plan_mode": 0,
+      "wire": "V67\\x03"
+    },
+    "v67_24B_staged": {
+      "extra_bytes": 24,
+      "key_mode": 1,
+      "plan_mode": 1,
+      "wire": "V67\\x03"
+    },
+    "v67_6B": {
+      "extra_bytes": 6,
+      "key_mode": 1,
+      "plan_mode": 0,
+      "wire": "V67\\x02"
+    },
+    "v67_full_orig": {
+      "extra_bytes": 216,
+      "key_mode": 1,
+      "plan_mode": 0,
+      "wire": "V67\\x04"
+    },
+    "v68_24B_orig": {
+      "extra_bytes": 24,
+      "key_mode": 1,
+      "plan_mode": 0,
+      "wire": "V68\\x05"
+    },
+    "v68_24B_pal_stg": {
+      "extra_bytes": 24,
+      "key_mode": 2,
+      "plan_mode": 1,
+      "wire": "P68\\x05"
+    },
+    "v68_24B_reqaware": {
+      "extra_bytes": 24,
+      "key_mode": 1,
+      "plan_mode": 2,
+      "wire": "V68\\x05"
+    },
+    "v68_24B_staged": {
+      "extra_bytes": 24,
+      "key_mode": 1,
+      "plan_mode": 1,
+      "wire": "V68\\x05"
+    },
+    "v68_36B_staged": {
+      "extra_bytes": 36,
+      "key_mode": 1,
+      "plan_mode": 1,
+      "wire": "V68\\x06"
+    }
+  }
+}

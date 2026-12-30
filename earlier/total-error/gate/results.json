@@ -1,0 +1,44 @@
+{
+  "edge_cases": {
+    "candidate_error": "577/5776",
+    "equality_error": "1/10",
+    "mass_rounded_down_error": "36028797018963970/360287970189639689",
+    "returned_bf16_error": "37/361"
+  },
+  "needle": {
+    "error_squared": "1/18497",
+    "exact_contrast": "1/68",
+    "passes_vector_gate": true,
+    "returned_contrast": "0",
+    "same_threshold_decision": false,
+    "threshold": "1/128"
+  },
+  "orthogonal_omitted_axes": {
+    "all_safe": 20046,
+    "cases": 32805,
+    "extra_pass": 2225,
+    "midpoint_pass": 18514,
+    "optimized_pass": 19514,
+    "reported_rule_pass": 17289,
+    "safe_held": 532,
+    "signed_pass": 17541,
+    "unsafe_pass": 0
+  },
+  "page_pair": {
+    "debt": "158/25",
+    "max_relative_error": "1/11",
+    "slack": "18/5",
+    "split_margin": "-9/25"
+  },
+  "same_axis": {
+    "all_safe": 20518,
+    "cases": 32805,
+    "extra_pass": 3229,
+    "midpoint_pass": 19512,
+    "optimized_pass": 20518,
+    "reported_rule_pass": 17289,
+    "safe_held": 0,
+    "signed_pass": 17541,
+    "unsafe_pass": 0
+  }
+}

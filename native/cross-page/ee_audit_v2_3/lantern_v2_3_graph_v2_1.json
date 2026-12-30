@@ -1,0 +1,314 @@
+{
+  "nodes": [
+    {
+      "area": "Formal",
+      "bind": [
+        {
+          "file": "formal_checks_graph_55.json",
+          "path": [
+            "flagship_count"
+          ],
+          "sha256": "749cb1fc793a5c7d2b2fe5d619d620bfd9532c85b4dc89d7df0d7a3db47d03fc",
+          "value": 55
+        },
+        {
+          "file": "formal_checks_graph_55.json",
+          "path": [
+            "gates"
+          ],
+          "sha256": "749cb1fc793a5c7d2b2fe5d619d620bfd9532c85b4dc89d7df0d7a3db47d03fc",
+          "value": {
+            "axiom_scan_constructive_modules_clean": true,
+            "axiom_scan_standard_clean": true,
+            "core_path_guard_clean": true,
+            "no_project_axioms_clean": true,
+            "roots_guard_init_only_clean": true,
+            "trust_escape_scan_clean": true
+          }
+        }
+      ],
+      "built_from": [
+        "toolchain:lean_4_36_0"
+      ],
+      "detail": "Zero-Mathlib Init-only lake build with -DwarningAsError=true, 0 sorryAx, 0 trust escapes, 4/4 GateTests.",
+      "evidence_tier": "recheck",
+      "id": "lean.checks.55flagships",
+      "kind": "observed",
+      "title": "Hardened Lean v4.36.0 LanternChecks (55 public flagships, 49 constructive incl. 4/4 V729CrossPageCancellation)"
+    },
+    {
+      "area": "Verification",
+      "bind": [
+        {
+          "file": "astra_v2_2_verification_receipt.json",
+          "path": [
+            "zip_sha256"
+          ],
+          "sha256": "899cd0183db5475b3c320507604d281a87d51bbcc46a9dad512b555df7716d62",
+          "value": "b68767a8f29d929af09953d5f925602977edc4cf0d32589dce42ee230a572a78"
+        },
+        {
+          "file": "astra_v2_2_verification_receipt.json",
+          "path": [
+            "internal_files_verified"
+          ],
+          "sha256": "899cd0183db5475b3c320507604d281a87d51bbcc46a9dad512b555df7716d62",
+          "value": 85
+        },
+        {
+          "file": "astra_v2_2_verification_receipt.json",
+          "path": [
+            "internal_sha256sums_ok"
+          ],
+          "sha256": "899cd0183db5475b3c320507604d281a87d51bbcc46a9dad512b555df7716d62",
+          "value": true
+        }
+      ],
+      "built_from": [
+        "astra:Lantern_v2_2"
+      ],
+      "detail": "Verified Lantern_v2_2.zip SHA-256, sidecar, 85 internal hashes, and exact baseline G scores across all 896 requests.",
+      "evidence_tier": "recheck",
+      "id": "astra.v2_2.verified",
+      "kind": "observed",
+      "title": "Independent verification of Astra Lantern_v2_2.zip (85/85 SHA256SUMS, exact G parity 384/375/78)"
+    },
+    {
+      "area": "CrossPageCancellation",
+      "bind": [
+        {
+          "file": "v2_3_crosspage_ablation_and_prospective_receipt.json",
+          "path": [
+            "total_metered_referee_checks"
+          ],
+          "sha256": "d4c562965161abab55386202d57eb3c8adaac8db97e5e89d1e6735dc64a5156a",
+          "value": 4608
+        },
+        {
+          "file": "v2_3_crosspage_ablation_and_prospective_receipt.json",
+          "path": [
+            "total_violations"
+          ],
+          "sha256": "d4c562965161abab55386202d57eb3c8adaac8db97e5e89d1e6735dc64a5156a",
+          "value": 0
+        },
+        {
+          "file": "v2_3_crosspage_ablation_and_prospective_receipt.json",
+          "path": [
+            "panels",
+            "confirm",
+            "H-Stack",
+            "certified"
+          ],
+          "sha256": "d4c562965161abab55386202d57eb3c8adaac8db97e5e89d1e6735dc64a5156a",
+          "value": 128
+        },
+        {
+          "file": "v2_3_crosspage_ablation_and_prospective_receipt.json",
+          "path": [
+            "panels",
+            "stress",
+            "H-Tight",
+            "certified"
+          ],
+          "sha256": "d4c562965161abab55386202d57eb3c8adaac8db97e5e89d1e6735dc64a5156a",
+          "value": 384
+        },
+        {
+          "file": "v2_3_crosspage_ablation_and_prospective_receipt.json",
+          "path": [
+            "panels",
+            "confirm",
+            "H-Tight",
+            "certified"
+          ],
+          "sha256": "d4c562965161abab55386202d57eb3c8adaac8db97e5e89d1e6735dc64a5156a",
+          "value": 128
+        },
+        {
+          "file": "v2_3_crosspage_ablation_and_prospective_receipt.json",
+          "path": [
+            "panels",
+            "prospective_256",
+            "H-Tight",
+            "certified"
+          ],
+          "sha256": "d4c562965161abab55386202d57eb3c8adaac8db97e5e89d1e6735dc64a5156a",
+          "value": 222
+        }
+      ],
+      "built_from": [
+        "python:run_v2_3_crosspage",
+        "astra:meter_py_and_referee_py"
+      ],
+      "detail": "H-Stack recovers 50/50 confirm refusals (128/128, unchanged 500B B layout); H-Tight recovers ALL 896/896 v2.2 at root (0 opens, 508B <= 512B) + 222/256 prospective (64/64 dist_zero, 64/64 extreme_sig, 64/64 knot_hit, 30/64 honest adj_noncancel); -P -B == -P -B -O byte-exact.",
+      "evidence_tier": "recheck",
+      "id": "v2_3.metered.ablation_896_and_prospective_256",
+      "kind": "observed",
+      "title": "AST-metered 4-way ablation (G, G-Tight, H-Stack, H-Tight) over 896 Astra v2.2 + 256 prospective (4,608 checks, 0 sv)"
+    },
+    {
+      "area": "Scaling",
+      "bind": [
+        {
+          "file": "v2_3_crosspage_ablation_and_prospective_receipt.json",
+          "path": [
+            "streaming_1m_scale_test",
+            "zero_1M_sep4096",
+            "queries_certified_at_root"
+          ],
+          "sha256": "d4c562965161abab55386202d57eb3c8adaac8db97e5e89d1e6735dc64a5156a",
+          "value": "4/4"
+        },
+        {
+          "file": "v2_3_crosspage_ablation_and_prospective_receipt.json",
+          "path": [
+            "streaming_1m_scale_test",
+            "signal_1M_sep4096",
+            "queries_certified_at_root"
+          ],
+          "sha256": "d4c562965161abab55386202d57eb3c8adaac8db97e5e89d1e6735dc64a5156a",
+          "value": "4/4"
+        },
+        {
+          "file": "v2_3_crosspage_ablation_and_prospective_receipt.json",
+          "path": [
+            "streaming_1m_scale_test",
+            "zero_1M_sep4096",
+            "max_mmr_stack_depth"
+          ],
+          "sha256": "d4c562965161abab55386202d57eb3c8adaac8db97e5e89d1e6735dc64a5156a",
+          "value": 13
+        }
+      ],
+      "built_from": [
+        "python:run_v2_3_crosspage"
+      ],
+      "detail": "Both separated exact-zero and single-token +-1 signal out of 1,048,576 tokens certify at root (0 raw opens, 999 / 1,586 credits <= 24,576) with 66,820 B peak MMR stack.",
+      "evidence_tier": "recheck",
+      "id": "v2_3.streaming_1m.mmr_scale",
+      "kind": "observed",
+      "title": "1,048,576-token (P=8,192) streaming MMR scale test (sep=4,096 pages, depth=13, 508B root, 8/8 certified at root)"
+    },
+    {
+      "area": "Continuity",
+      "bind": [
+        {
+          "file": "astralis_000001_000019_chain_audit.json",
+          "path": [
+            "all_sha256sums_ok"
+          ],
+          "sha256": "a262513628da5012d0542d323704d83a4606537cc1e82947dc643122cd73ceaf",
+          "value": true
+        },
+        {
+          "file": "astralis_000001_000019_chain_audit.json",
+          "path": [
+            "checkpoint_count"
+          ],
+          "sha256": "a262513628da5012d0542d323704d83a4606537cc1e82947dc643122cd73ceaf",
+          "value": 19
+        }
+      ],
+      "built_from": [
+        "astralis:lantern-v72-closure"
+      ],
+      "detail": "19/19 checkpoints and all Base manifest SHA-256 links verified.",
+      "evidence_tier": "recheck",
+      "id": "astralis.chain.000001_000019",
+      "kind": "observed",
+      "title": "Astralis lantern-v72-closure 000001..000019 unbroken chain"
+    },
+    {
+      "area": "Governance",
+      "detail": "Unresolved external custody; Real V72 remains strictly HOLD.",
+      "id": "external.observer.custody",
+      "kind": "missing",
+      "title": "Independent external observer custody vouch for Real V72 production gate"
+    },
+    {
+      "area": "Formal",
+      "detail": "49/55 constructive (4/4 V729 zero Classical.choice), 0 sorryAx, 0 trust escapes, 7/7 gates + 4/4 GateTests.",
+      "falsifiers": [
+        "Checks.GateTests",
+        "constructive_axiom_ceiling_gate"
+      ],
+      "id": "claim.v2_3_lean_55_flagships_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "lean.checks.55flagships"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "All 55 Lantern flagships (incl. 4/4 constructive V729CrossPageCancellation proofs) pass Lean 4.36 Checks"
+    },
+    {
+      "area": "Research",
+      "corroboration_arms": [
+        [
+          "astra.v2_2.verified"
+        ],
+        [
+          "v2_3.metered.ablation_896_and_prospective_256"
+        ],
+        [
+          "v2_3.streaming_1m.mmr_scale"
+        ]
+      ],
+      "detail": "4,608/4,608 AST-metered Astra referee checks pass with 0 violations; 222/256 prospective adversarial + 8/8 1M-token root certifications; closed-node 512B pigeonhole obstruction formally proved.",
+      "falsifiers": [
+        "astra_referee_4608_checks",
+        "prospective_adj_noncancel_64",
+        "lean_512B_pigeonhole_obstruction"
+      ],
+      "id": "claim.v2_3_crosspage_cancellation_and_tight_hull_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "astra.v2_2.verified",
+          "v2_3.metered.ablation_896_and_prospective_256",
+          "v2_3.streaming_1m.mmr_scale"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "Lantern v2.3 H-Stack & H-Tight recover 50/50 confirm + 9/9 stress (896/896 root-only) & scale to 1M tokens with 0 violations"
+    },
+    {
+      "area": "Continuity",
+      "detail": "All 19 checkpoints, hashed artifacts, and Base manifest SHA-256 links verified.",
+      "falsifiers": [
+        "NC_EE12_astralis_tamper_control"
+      ],
+      "id": "claim.astralis_chain_000019_intact",
+      "kind": "claim",
+      "routes": [
+        [
+          "astralis.chain.000001_000019"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "Astralis lantern-v72-closure chain 000001..000019 is intact"
+    },
+    {
+      "area": "Governance",
+      "detail": "Held strictly in HOLD_OPEN pending external observer custody vouch.",
+      "falsifiers": [
+        "external_observer_blinded_challenge"
+      ],
+      "id": "claim.real_v72_production_gate",
+      "kind": "claim",
+      "requires_vouch": true,
+      "routes": [
+        [
+          "claim.v2_3_lean_55_flagships_verified",
+          "claim.v2_3_crosspage_cancellation_and_tight_hull_verified",
+          "external.observer.custody"
+        ]
+      ],
+      "scope": "stronger",
+      "title": "Real V72 external production qualification gate"
+    }
+  ],
+  "version": "2.1"
+}

@@ -1,0 +1,437 @@
+{
+  "cases": {
+    "all_masked": {
+      "Beam32": {
+        "packet_sha256": "d605a5aac5f8beb52df3e30baa0a200996d71679075a56914c35199cd0cf5943",
+        "q1_status": "YES",
+        "q1_words": [
+          "0000",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Round32": {
+        "packet_sha256": "d605a5aac5f8beb52df3e30baa0a200996d71679075a56914c35199cd0cf5943",
+        "q1_status": "YES",
+        "q1_words": [
+          "0000",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Shelf32": {
+        "packet_sha256": "720e2017eb98e486043e1ad0fda093cbdfb33c62ec09b67452927e1842081be4",
+        "q1_status": "YES",
+        "q1_words": [
+          "0000",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "raw_sha256": "702b605f1e93eaad2d2750eaabd9becda9592efde997d7a4b4ab2e5f79f1f431"
+    },
+    "carry": {
+      "Beam32": {
+        "packet_sha256": "af5df07f4c401a335aecfeed90772a2178b3c10e35afcbd4a0a540ee542af9db",
+        "q1_status": "YES",
+        "q1_words": [
+          "3f7f",
+          "bf7f",
+          "3efe",
+          "befe"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Round32": {
+        "packet_sha256": "765ffc6a01529082305bb0f3751a613d9483e19010136ab56a5461c008f93617",
+        "q1_status": "YES",
+        "q1_words": [
+          "3f80",
+          "bf80",
+          "3f00",
+          "bf00"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Shelf32": {
+        "packet_sha256": "0879651a9de3baa58963a9a458ca5ce2e56b2512bc5eb7c2a0056b5b38d19a41",
+        "q1_status": "YES",
+        "q1_words": [
+          "3f7f",
+          "bf7f",
+          "3efc",
+          "befc"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "raw_sha256": "d064873f06a77147cb96be2400473d22065e44c899804e0537a4012a370e6dec"
+    },
+    "endpoint": {
+      "Beam32": {
+        "packet_sha256": "9536da3510c578aaf3000ccce6f6a57f1a7048c78a09567735d966581053826f",
+        "q1_status": "YES",
+        "q1_words": [
+          "3f81",
+          "bf81",
+          "3c00",
+          "bc00"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Round32": {
+        "packet_sha256": "07e22929ca2d317a203565a6ceb307e605b02412fcadf2170963f898d0854e3e",
+        "q1_status": "YES",
+        "q1_words": [
+          "3f80",
+          "bf80",
+          "3c80",
+          "bc80"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Shelf32": {
+        "packet_sha256": "1f5965e6b079ab1437f3097904f4332001e6cd9ab14c80054503757dbda2905b",
+        "q1_status": "YES",
+        "q1_words": [
+          "3f80",
+          "bf80",
+          "3c00",
+          "bc00"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "raw_sha256": "5c7e3235510277832bf2982d448a1bc52912aa30526fd52bcd2c6707c8fa3839"
+    },
+    "fixed_pair_0": {
+      "Beam32": {
+        "packet_sha256": "0bf703e8d2ffb3bd296763f4e0a793fef7bbf2922ef28e3e5cc621ae46b69125",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 1,
+          "YES": 31
+        }
+      },
+      "Round32": {
+        "packet_sha256": "8431caa51fe077cf05ce7d289645e12cfa209408541933963bed0fdb5105bc90",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 1,
+          "YES": 31
+        }
+      },
+      "Shelf32": {
+        "packet_sha256": "6173b8e7c9c7802e9ea9d312b805a261364033442238d354ab73802b95952277",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 1,
+          "YES": 31
+        }
+      },
+      "raw_sha256": "e6e2195245b40396c69ee591b97a7769082d325fee7731ba76a47728adc47d03"
+    },
+    "fixed_pair_1": {
+      "Beam32": {
+        "packet_sha256": "f18397f9917caf4a0384ce2552ec98a4c2e5f5c215b96a455c3ac6a0720ebb9e",
+        "q1_status": "YES",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Round32": {
+        "packet_sha256": "3101b9e7d66ea4dd69a8390fb7eef4cfa4cc811b10a4cc5495b9faf069e0ac77",
+        "q1_status": "YES",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Shelf32": {
+        "packet_sha256": "a51031befc829fe5bda560e300bd36b9cf86d258b7323814f68d5473eb1dd928",
+        "q1_status": "YES",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "raw_sha256": "72021bc584e641d93feaa94e8317243585759d40a84c9debaabbe9497d5b0568"
+    },
+    "four_marks": {
+      "Beam32": {
+        "packet_sha256": "6313554fc8acd0f0cceb6f6088136697008ca26ada649e0d7cc1229e9143ce90",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0000",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 16,
+          "YES": 16
+        }
+      },
+      "Round32": {
+        "packet_sha256": "91575a24c008a41377bbb8e222bf482b07418594bedc569a6c0155d2d24efba0",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0000",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 16,
+          "YES": 16
+        }
+      },
+      "Shelf32": {
+        "packet_sha256": "158b36f5924c61aa794af85504e1ed74aebfd52310f5fab7dbfcd476f18d80bd",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0000",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 16,
+          "YES": 16
+        }
+      },
+      "raw_sha256": "6c86524675c9ea71e1efce9db8815fca7beef403cfc13d1796956412a5bf7462"
+    },
+    "lens_pair_0": {
+      "Beam32": {
+        "packet_sha256": "d9a963f1b0bfca49095e40a61b847e9093be53c8cea60827b0cfd709497fb70f",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 1,
+          "YES": 31
+        }
+      },
+      "Round32": {
+        "packet_sha256": "404ffdb8dd85a4ddf7a1e11229de836ee009da3dc1d816043d22d574cfbbf814",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 1,
+          "YES": 31
+        }
+      },
+      "Shelf32": {
+        "packet_sha256": "688216ba3de1ed041818db63352f5c7bc538053001986410aefce296d9cc27b5",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 1,
+          "YES": 31
+        }
+      },
+      "raw_sha256": "f3a0fb0dc2fbc35d59c06e60db9e8a78c9e9b0ffa0592d2f419990ac5c80d0fd"
+    },
+    "lens_pair_1": {
+      "Beam32": {
+        "packet_sha256": "52467214c0e3a2bcaab7ee7eacd7baf1f273ccb9cc8a77e475211343bad128a0",
+        "q1_status": "YES",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Round32": {
+        "packet_sha256": "1711ac52b3742801940e79fce140198d65316f72d9685b97635d56c776a3492f",
+        "q1_status": "YES",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Shelf32": {
+        "packet_sha256": "50b1e87e38448e1471a21e018484ea3183296b08e702d3b30f438e49074d692f",
+        "q1_status": "YES",
+        "q1_words": [
+          "0001",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "raw_sha256": "46b5a46469da9970737d19ed17cee94cec6cf2f6d28be03841534203ef379c8e"
+    },
+    "seeded": {
+      "Beam32": {
+        "packet_sha256": "94d84742233bc44e55e65e93297cb071bde2699068469f84cf885f6e64ccc8af",
+        "q1_status": "YES",
+        "q1_words": [
+          "0000",
+          "3b9e",
+          "3b8a",
+          "3c73"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Round32": {
+        "packet_sha256": "8491192d7774a7eccb12c5c4f89f3c5eb24eb8b8812bc153495f276ecd44c636",
+        "q1_status": "YES",
+        "q1_words": [
+          "0000",
+          "3ba0",
+          "3b88",
+          "3c72"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "Shelf32": {
+        "packet_sha256": "2b0c7b0b5be0fc9b30c7ae6116c4a823deca1b7c2cd948d50b2193d0dccb2fdc",
+        "q1_status": "YES",
+        "q1_words": [
+          "0000",
+          "3ba0",
+          "3b8a",
+          "3c72"
+        ],
+        "verdicts": {
+          "YES": 32
+        }
+      },
+      "raw_sha256": "de092eb4b8d93b57d2f944fb96e726a3d1cfd3be1c44bd43dc40d509a02740e0"
+    },
+    "signed_zero": {
+      "Beam32": {
+        "packet_sha256": "e1f614720b986ef42f8ae6d70b785aaa8b84855effd1c88b71ccf308ac45e82c",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0000",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 9,
+          "YES": 23
+        }
+      },
+      "Round32": {
+        "packet_sha256": "dffbc557eea0d93ed71e42dea8adda23fb36c36c60f442477bf733c979509249",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0000",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 9,
+          "YES": 23
+        }
+      },
+      "Shelf32": {
+        "packet_sha256": "4cde470b6001917f332bf9873ec22bea1a6007abde7d179211177c40d7eae94e",
+        "q1_status": "IMPOSSIBLE",
+        "q1_words": [
+          "0000",
+          "0000",
+          "0000",
+          "0000"
+        ],
+        "verdicts": {
+          "IMPOSSIBLE": 9,
+          "YES": 23
+        }
+      },
+      "raw_sha256": "a3b85171fedc7745bb6519c3cbdca634c21c2200340e6fe4f2eb40d21f81025b"
+    }
+  },
+  "rom_sha256": "2f0935e103089d3eaf54a7c1a6303b0d0658f716ca7786799bcdfbd725f237a0"
+}

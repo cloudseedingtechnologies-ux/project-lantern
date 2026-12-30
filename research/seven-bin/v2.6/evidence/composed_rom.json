@@ -1,0 +1,197 @@
+[
+  {
+    "anchors": 0,
+    "arm": "single",
+    "budget": 8,
+    "bytes": 5504,
+    "certified_fraction_bits": 67,
+    "local_terms": 0,
+    "phi_terms": 7,
+    "rom_sha256": "06183bd1d6fa98606801e960173f8a7eb968d5615788a97a28238fb0fdd7a00c",
+    "segments": 32,
+    "single_radius": 6036431429658235245222396234,
+    "slots_lookup": 0,
+    "squares": 1
+  },
+  {
+    "arm": "radix",
+    "budget": 8,
+    "bytes": 7808,
+    "centers": 1048576,
+    "certified_fraction_bits": 110,
+    "radius_ticks": 825662293916802,
+    "records": 320,
+    "residual_ticks": "27692315935623072912751695014920187/92233676388082647040",
+    "rom_sha256": "ae27949f4cc78dbab82a268623000c3b30ab903bd2805ee1271ac0b057fbc3d8",
+    "slots": 8,
+    "widths": [
+      7,
+      7,
+      6
+    ]
+  },
+  {
+    "anchors": 0,
+    "arm": "single",
+    "budget": 9,
+    "bytes": 6272,
+    "certified_fraction_bits": 78,
+    "local_terms": 0,
+    "phi_terms": 8,
+    "rom_sha256": "cd4a91992faef5fa7ce9f884a5704756a1ffbe7cd786e73899cdfc4ea5abbb6c",
+    "segments": 32,
+    "single_radius": 2619978919122497936294460,
+    "slots_lookup": 0,
+    "squares": 1
+  },
+  {
+    "arm": "radix",
+    "budget": 9,
+    "bytes": 7808,
+    "centers": 33554432,
+    "certified_fraction_bits": 135,
+    "radius_ticks": 24666671,
+    "records": 320,
+    "residual_ticks": "81327713351412687042838741909489/9066943512001729989181440",
+    "rom_sha256": "67d193495ccc87e3ba60f10e9a6d7c6e80c42a6a6ac1c046a8b11bdb9eef5168",
+    "slots": 9,
+    "widths": [
+      7,
+      6,
+      6,
+      6
+    ]
+  },
+  {
+    "anchors": 0,
+    "arm": "single",
+    "budget": 10,
+    "bytes": 7040,
+    "certified_fraction_bits": 90,
+    "local_terms": 0,
+    "phi_terms": 9,
+    "rom_sha256": "9a9661d2d6667aff6b30bd5c8558db01173ba97c4cb1de451d2c32a634a65e4b",
+    "segments": 32,
+    "single_radius": 1023429265282225756383,
+    "slots_lookup": 0,
+    "squares": 1
+  },
+  {
+    "arm": "radix",
+    "budget": 10,
+    "bytes": 7808,
+    "centers": 1073741824,
+    "certified_fraction_bits": 155,
+    "radius_ticks": 18,
+    "records": 320,
+    "residual_ticks": "141950457807312364732250324987/99035203096713561807656058880",
+    "rom_sha256": "8026b17635ac5e3b74d3f59284fbf93b059208136621d225fd717ee695ca88ac",
+    "slots": 10,
+    "widths": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  {
+    "anchors": 0,
+    "arm": "single",
+    "budget": 12,
+    "bytes": 7808,
+    "certified_fraction_bits": 111,
+    "local_terms": 0,
+    "phi_terms": 10,
+    "rom_sha256": "05c6dde2ef4ac8702609159ad3f7fbc5b8a54403aff0b19bbdc9c90f744e9378",
+    "segments": 32,
+    "single_radius": 354915710893905,
+    "slots_lookup": 0,
+    "squares": 2
+  },
+  {
+    "arm": "radix",
+    "budget": 12,
+    "bytes": 7808,
+    "centers": 1073741824,
+    "certified_fraction_bits": 155,
+    "radius_ticks": 18,
+    "records": 320,
+    "residual_ticks": "141950457807312364732250324987/99035203096713561807656058880",
+    "rom_sha256": "8026b17635ac5e3b74d3f59284fbf93b059208136621d225fd717ee695ca88ac",
+    "slots": 10,
+    "widths": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  {
+    "anchors": 0,
+    "arm": "single",
+    "budget": 16,
+    "bytes": 7808,
+    "certified_fraction_bits": 150,
+    "local_terms": 0,
+    "phi_terms": 10,
+    "rom_sha256": "2f0a873bf6fcbd65f1cb20b0c3cf6023516c878fe15ff1b4ea8c52926e901d13",
+    "segments": 32,
+    "single_radius": 525,
+    "slots_lookup": 0,
+    "squares": 6
+  },
+  {
+    "arm": "radix",
+    "budget": 16,
+    "bytes": 7808,
+    "centers": 1073741824,
+    "certified_fraction_bits": 155,
+    "radius_ticks": 18,
+    "records": 320,
+    "residual_ticks": "141950457807312364732250324987/99035203096713561807656058880",
+    "rom_sha256": "8026b17635ac5e3b74d3f59284fbf93b059208136621d225fd717ee695ca88ac",
+    "slots": 10,
+    "widths": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ]
+  },
+  {
+    "anchors": 0,
+    "arm": "single",
+    "budget": 22,
+    "bytes": 2144,
+    "certified_fraction_bits": 155,
+    "local_terms": 0,
+    "phi_terms": 21,
+    "rom_sha256": "dce9ef991753bd00ffcfb15abb51754c2b7b7cb1ed073e20256c1df6554a9803",
+    "segments": 4,
+    "single_radius": 18,
+    "slots_lookup": 0,
+    "squares": 1
+  },
+  {
+    "arm": "radix",
+    "budget": 22,
+    "bytes": 7808,
+    "centers": 1073741824,
+    "certified_fraction_bits": 155,
+    "radius_ticks": 18,
+    "records": 320,
+    "residual_ticks": "141950457807312364732250324987/99035203096713561807656058880",
+    "rom_sha256": "8026b17635ac5e3b74d3f59284fbf93b059208136621d225fd717ee695ca88ac",
+    "slots": 10,
+    "widths": [
+      6,
+      6,
+      6,
+      6,
+      6
+    ]
+  }
+]

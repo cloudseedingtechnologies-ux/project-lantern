@@ -1,0 +1,172 @@
+{
+  "counts": {
+    "edge": {
+      "n": 696,
+      "rank": 619,
+      "with_g0": 688,
+      "with_g2": 695
+    },
+    "edge_12": {
+      "n": 96,
+      "rank": 65,
+      "with_g0": 92,
+      "with_g2": 95
+    },
+    "edge_16": {
+      "n": 24,
+      "rank": 14,
+      "with_g0": 22,
+      "with_g2": 24
+    },
+    "edge_3": {
+      "n": 192,
+      "rank": 192,
+      "with_g0": 192,
+      "with_g2": 192
+    },
+    "edge_4": {
+      "n": 192,
+      "rank": 188,
+      "with_g0": 192,
+      "with_g2": 192
+    },
+    "edge_8": {
+      "n": 192,
+      "rank": 160,
+      "with_g0": 190,
+      "with_g2": 192
+    },
+    "outside": {
+      "n": 695,
+      "rank": 0,
+      "with_g0": 0,
+      "with_g2": 0
+    },
+    "outside_12": {
+      "n": 96,
+      "rank": 0,
+      "with_g0": 0,
+      "with_g2": 0
+    },
+    "outside_16": {
+      "n": 24,
+      "rank": 0,
+      "with_g0": 0,
+      "with_g2": 0
+    },
+    "outside_3": {
+      "n": 192,
+      "rank": 0,
+      "with_g0": 0,
+      "with_g2": 0
+    },
+    "outside_4": {
+      "n": 191,
+      "rank": 0,
+      "with_g0": 0,
+      "with_g2": 0
+    },
+    "outside_8": {
+      "n": 192,
+      "rank": 0,
+      "with_g0": 0,
+      "with_g2": 0
+    },
+    "room": {
+      "n": 696,
+      "rank": 696,
+      "with_g0": 696,
+      "with_g2": 696
+    },
+    "room_12": {
+      "n": 96,
+      "rank": 96,
+      "with_g0": 96,
+      "with_g2": 96
+    },
+    "room_16": {
+      "n": 24,
+      "rank": 24,
+      "with_g0": 24,
+      "with_g2": 24
+    },
+    "room_3": {
+      "n": 192,
+      "rank": 192,
+      "with_g0": 192,
+      "with_g2": 192
+    },
+    "room_4": {
+      "n": 192,
+      "rank": 192,
+      "with_g0": 192,
+      "with_g2": 192
+    },
+    "room_8": {
+      "n": 192,
+      "rank": 192,
+      "with_g0": 192,
+      "with_g2": 192
+    }
+  },
+  "orth": [
+    {
+      "A": 5,
+      "n": 8,
+      "old": false,
+      "previous": 831488,
+      "totals": 45,
+      "upper": -941056
+    },
+    {
+      "A": 13,
+      "n": 16,
+      "old": false,
+      "previous": 523264,
+      "totals": 72,
+      "upper": -2809856
+    },
+    {
+      "A": 12,
+      "n": 32,
+      "old": false,
+      "previous": 1692672,
+      "totals": 162,
+      "upper": -2277376
+    },
+    {
+      "A": 16,
+      "n": 63,
+      "old": false,
+      "previous": 3964928,
+      "totals": 273,
+      "upper": -1205248
+    }
+  ],
+  "simplex": {
+    "16": {
+      "below": 252,
+      "count": 0,
+      "depth4": {
+        "guard": 64,
+        "log": {
+          "charged_stars": 214,
+          "dominant": 13,
+          "largest_core": 16,
+          "low_degree": 148,
+          "nodes": 31
+        },
+        "raw": 3584,
+        "upper": 1472,
+        "verdict": "HOLD"
+      },
+      "old": false
+    },
+    "64": {
+      "below": 2044,
+      "count": 0,
+      "depth4": null,
+      "old": false
+    }
+  }
+}

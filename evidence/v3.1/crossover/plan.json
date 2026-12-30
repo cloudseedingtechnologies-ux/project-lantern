@@ -1,0 +1,27 @@
+{
+  "source": {
+    "create.py": "8df489731ac988f5444b073c9e7e8015748167c720bcdfc6f9dad935f41b522f",
+    "../engine.py": "991efab17e15c72815c2c951b6b7e35b7b2c52d3fe442ff0c1e9658ef968ffe9",
+    "../charges.csv": "afd17221eeb1b3bfa6334cb9f4042d377df00f9b0c7350955075e006f5620b40",
+    "../desktop/arithmetic.py": "378d31ca476b9977621dfb178adc5dcefda8eae55bdc00ffc2149abbafe3eb37",
+    "../desktop/bill.py": "d3468f3aae46acd2c8bd91b6c2503cde6c7e2e1f4ba783390134bb533181876d",
+    "../desktop/branch.py": "686592416bfaddd91ec72e171e7bfa6539e3c85983c4989f4aeaf54d4751eb3d",
+    "../desktop/charge_gate.py": "adb77d169b8234faecee1ed91d7c33cdc39b6101ce92c46ae1cda0c985b40b66",
+    "../desktop/compact.py": "cf9b39d7ec2a4af9d8dd0d9cc0088d628529357e48a848dba5113e8fdebdb2b9",
+    "../desktop/eager.py": "8d11a7aa47faa8bd2212a94b83c634a212a239265b28b9517b3f62c7c55ff16c",
+    "../desktop/eager_bill.py": "8730eaf4db58adca65269fe129aaac0438911d97d53623db7e21f559df03363b",
+    "../desktop/eager_meter.py": "34f31efe13782ce67a1e60cac6977b3f1e56445549cb29f56137cb70e8051a51",
+    "../desktop/kernels.py": "2bab34ec52ecfaec16ac4d91555c79a8218bf5321d76f627d7185593b4783e6a",
+    "../desktop/ledger.csv": "3ff4b985e43ce5e7e29e488530a93687815575d937497e06507d95607f97ac33",
+    "../desktop/relay.py": "376c2195e68a3d88798bf30710f8e9f1384f06eae822020b2554241078a69947",
+    "../desktop/setup.csv": "d507f8e6fdde211f074b59fb34cfff0cd2680a01edfa15f837ea36133213a1c1",
+    "../desktop/side.py": "e183bba07c43f2d4f77d5772ef467af1ed7061bee14585cddb988d490d5e6e54",
+    "../ref/inputs.py": "a7361f398b3430accbbd15edec517132d03aa5e58afebf1a95a47aff2f921c92",
+    "../ref/truth.csv": "b0b778e20dcbf9f10ded8b918f74b8a415c289adfbae120d7ad30ebe2a150447",
+    "../ref/oracle.py": "41ff501aad680150dd0424213a3f44cc613ee00bf3266c017f80d5b0ae624c3d",
+    "../ref/second.py": "7e1e1aa955b55c65f41705cc1040b4c4e88cb089574d022100b3efead5ec405e"
+  },
+  "population": "24,60..68,128 occupied keys, three families, each 2048 signed rows and 32 distinct queries. Include all 33. One local 32-byte draw, no filtering or tuning. Selector learned on previous receipts.",
+  "decision": "If J>=64 choose EagerReuse else Branch102. Add 515 to selected setup plus sum(total) over 32. Compare both fixed baselines. Report choices, strict defeats and worst regret against hindsight minimum. Same physical bytes for both.",
+  "failure": "Preserve numerical, meter or other exceptions. No credit for failures, do not impute. Require agreement on status and 4 signed nearest words under exact inclusive 1/10."
+}

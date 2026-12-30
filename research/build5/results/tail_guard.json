@@ -1,0 +1,43 @@
+{
+  "fp64_gap712_amp_2m38_units": {
+    "band_hi": "46137344/11890215",
+    "band_lo": "84609/28160",
+    "first": "4",
+    "hi": "8388608/2378043",
+    "k": "1027",
+    "last": "3",
+    "lo": "9401/2816",
+    "r_hi": "4565/32768",
+    "r_lo": "1769/16384"
+  },
+  "implementation": "Keep scale as an exponent. Skip decisions require exact structure or rigorous equivalent bounds.",
+  "ln2_scaled": [
+    22713,
+    22714,
+    32768
+  ],
+  "new_exclusions_vs_first_guard": [
+    73,
+    74,
+    176,
+    177,
+    279,
+    280,
+    382,
+    383,
+    485,
+    486,
+    588,
+    589
+  ],
+  "positive_tail_settings": 648,
+  "result": {
+    "BF16_excluded": 216,
+    "FP32_excluded": 216,
+    "FP64_continue": 168,
+    "FP64_excluded": 48
+  },
+  "scope": "One setting per fixture and format, independent of fallback. Offline only.",
+  "unrepresentable_per_switch": 480,
+  "unresolved_refinements_if_all_witnesses_fast": 0
+}

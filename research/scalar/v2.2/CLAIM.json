@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v22-Adaptive-Moment-Tree-20261228",
+  "cutoffDate": "2026-12-28",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "Under equal stored-node, work and read limits, B certified 384/384 primary and 237/384 stress synthetic scalar-key requests at exact 1/10. A separate per-page grouping change kept 26 and added 52 on a fresh 128-query confirmation.",
+  "statement": {
+    "informal": "METHOD.md and its referenced bounds and report specify the conditional argument. The digest binds METHOD.md.",
+    "formalArtifact": null,
+    "statementHash": "223b43925de1f83ce526aa75dcda4468991a6b9a31318be6b985092bb2f74e6d",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra wrote the numerical readers, experiment driver and report. Separate contributors wrote the generator, numerical referee, width review and alternate summary reconstruction.",
+    "humanInputs": [
+      "project lead requested a certified adaptive moment tree comparison with matched resources and exact 10% accuracy."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Proof draft and reproducible synthetic benchmark with logical resource limits.",
+  "unresolvedGates": [
+    "External observation",
+    "Independent proof and budget review",
+    "Multidimensional realistic keys, update costs, physical measurements and production validation"
+  ],
+  "decision": "HOLD"
+}

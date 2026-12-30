@@ -1,0 +1,649 @@
+{
+  "analytic": [
+    {
+      "U": "4/3",
+      "order_cap": 12,
+      "q_abs": [
+        1,
+        1
+      ],
+      "relative_bound": "35577390330423428304376666830201647953759109908459158577562382305994817/2353843279583170703381203517802935940745979727506508148810970818412544000",
+      "upper_trillionths": 15114596048
+    },
+    {
+      "U": "2",
+      "order_cap": 13,
+      "q_abs": [
+        2,
+        2
+      ],
+      "relative_bound": "264834946164178929205302165978727065736260174181604381576303904315011839/44126932529656016235618080726034695755090863191068880754059789510010470400",
+      "upper_trillionths": 6001662273
+    },
+    {
+      "U": "55",
+      "order_cap": 13,
+      "q_abs": [
+        3,
+        16
+      ],
+      "relative_bound": "101882960778041921981054706619716169803676429454805678470635012873358880497619/22532169113692687110074238693612334143847013545237446724829251983955679525208064",
+      "upper_trillionths": 4521666790
+    }
+  ],
+  "calls": [
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_00",
+      "nearest": [
+        "149c",
+        "1316",
+        "1496",
+        "9479"
+      ],
+      "order": 8,
+      "q": 1,
+      "raw": "95e69ee99982cee3a0016222d7587f57914874b6b60b7cd90527f55cf743c6eb",
+      "relative_trillionths": [
+        1651201667,
+        1651201668
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_00",
+      "nearest": [
+        "191a",
+        "1794",
+        "1914",
+        "98f6"
+      ],
+      "order": 8,
+      "q": -2,
+      "raw": "95e69ee99982cee3a0016222d7587f57914874b6b60b7cd90527f55cf743c6eb",
+      "relative_trillionths": [
+        1636060972,
+        1636060973
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_00",
+      "nearest": [
+        "1e7b",
+        "1cf1",
+        "1e71",
+        "9e49"
+      ],
+      "order": 8,
+      "q": 7,
+      "raw": "95e69ee99982cee3a0016222d7587f57914874b6b60b7cd90527f55cf743c6eb",
+      "relative_trillionths": [
+        404397261,
+        404397262
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_00",
+      "nearest": [
+        "2616",
+        "2490",
+        "2610",
+        "a5ef"
+      ],
+      "order": 8,
+      "q": -16,
+      "raw": "95e69ee99982cee3a0016222d7587f57914874b6b60b7cd90527f55cf743c6eb",
+      "relative_trillionths": [
+        2892978642,
+        2892978643
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_01",
+      "nearest": [
+        "1079",
+        "1047",
+        "0e1f",
+        "9079"
+      ],
+      "order": 9,
+      "q": 1,
+      "raw": "ab583fafe0c774bfd9fa845215c51e35fcd26eab0852ccb1b61f39b820725407",
+      "relative_trillionths": [
+        1203536732,
+        1203536733
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_01",
+      "nearest": [
+        "9472",
+        "9441",
+        "921b",
+        "1472"
+      ],
+      "order": 9,
+      "q": -2,
+      "raw": "ab583fafe0c774bfd9fa845215c51e35fcd26eab0852ccb1b61f39b820725407",
+      "relative_trillionths": [
+        1386958567,
+        1386958568
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_01",
+      "nearest": [
+        "1db5",
+        "1d91",
+        "1b68",
+        "9db5"
+      ],
+      "order": 9,
+      "q": 7,
+      "raw": "ab583fafe0c774bfd9fa845215c51e35fcd26eab0852ccb1b61f39b820725407",
+      "relative_trillionths": [
+        1164718231,
+        1164718232
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_01",
+      "nearest": [
+        "9e23",
+        "9e02",
+        "9bd0",
+        "1e23"
+      ],
+      "order": 9,
+      "q": -16,
+      "raw": "ab583fafe0c774bfd9fa845215c51e35fcd26eab0852ccb1b61f39b820725407",
+      "relative_trillionths": [
+        2170890074,
+        2170890075
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_02",
+      "nearest": [
+        "0ba0",
+        "0a7f",
+        "0b8c",
+        "0ae6"
+      ],
+      "order": 10,
+      "q": 1,
+      "raw": "4380a3f062e7d9a23afd8c5fd0138a67d356bed494016e6c8767efbb17615a93",
+      "relative_trillionths": [
+        2713359069,
+        2713359070
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_02",
+      "nearest": [
+        "1112",
+        "0fea",
+        "1101",
+        "1053"
+      ],
+      "order": 10,
+      "q": -2,
+      "raw": "4380a3f062e7d9a23afd8c5fd0138a67d356bed494016e6c8767efbb17615a93",
+      "relative_trillionths": [
+        2420834171,
+        2420834172
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_02",
+      "nearest": [
+        "185e",
+        "1731",
+        "1843",
+        "17a0"
+      ],
+      "order": 10,
+      "q": 7,
+      "raw": "4380a3f062e7d9a23afd8c5fd0138a67d356bed494016e6c8767efbb17615a93",
+      "relative_trillionths": [
+        1660458657,
+        1660458658
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_02",
+      "nearest": [
+        "20d6",
+        "1fab",
+        "20bc",
+        "201a"
+      ],
+      "order": 10,
+      "q": -16,
+      "raw": "4380a3f062e7d9a23afd8c5fd0138a67d356bed494016e6c8767efbb17615a93",
+      "relative_trillionths": [
+        940932310,
+        940932311
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_03",
+      "nearest": [
+        "0770",
+        "0706",
+        "06d3",
+        "06c0"
+      ],
+      "order": 11,
+      "q": 1,
+      "raw": "75e30b0dc3e23670144ba3f1d00be56b6e0e6b1de15c622883e3bd5c25dbd3a9",
+      "relative_trillionths": [
+        1254981812,
+        1254981813
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_03",
+      "nearest": [
+        "8c80",
+        "8c10",
+        "8be2",
+        "8bcd"
+      ],
+      "order": 11,
+      "q": -2,
+      "raw": "75e30b0dc3e23670144ba3f1d00be56b6e0e6b1de15c622883e3bd5c25dbd3a9",
+      "relative_trillionths": [
+        2335958611,
+        2335958612
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_03",
+      "nearest": [
+        "1755",
+        "16ee",
+        "16bb",
+        "16aa"
+      ],
+      "order": 11,
+      "q": 7,
+      "raw": "75e30b0dc3e23670144ba3f1d00be56b6e0e6b1de15c622883e3bd5c25dbd3a9",
+      "relative_trillionths": [
+        1284986860,
+        1284986861
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_03",
+      "nearest": [
+        "993f",
+        "98d6",
+        "98a8",
+        "9899"
+      ],
+      "order": 11,
+      "q": -16,
+      "raw": "75e30b0dc3e23670144ba3f1d00be56b6e0e6b1de15c622883e3bd5c25dbd3a9",
+      "relative_trillionths": [
+        1765598021,
+        1765598022
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_04",
+      "nearest": [
+        "02e4",
+        "015b",
+        "8249",
+        "8200"
+      ],
+      "order": 12,
+      "q": -1,
+      "raw": "2ffb3959a3de3d7345afb98d03ae2bd1dbfdd22a0fc6ce69c1de4cb1fd1e4812",
+      "relative_trillionths": [
+        1153245875,
+        1153245876
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_04",
+      "nearest": [
+        "088d",
+        "0708",
+        "87f9",
+        "879e"
+      ],
+      "order": 12,
+      "q": 2,
+      "raw": "2ffb3959a3de3d7345afb98d03ae2bd1dbfdd22a0fc6ce69c1de4cb1fd1e4812",
+      "relative_trillionths": [
+        1952258471,
+        1952258472
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_04",
+      "nearest": [
+        "140c",
+        "1286",
+        "9376",
+        "931c"
+      ],
+      "order": 12,
+      "q": -7,
+      "raw": "2ffb3959a3de3d7345afb98d03ae2bd1dbfdd22a0fc6ce69c1de4cb1fd1e4812",
+      "relative_trillionths": [
+        3271255562,
+        3271255563
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_04",
+      "nearest": [
+        "16fd",
+        "1573",
+        "965f",
+        "960e"
+      ],
+      "order": 12,
+      "q": 16,
+      "raw": "2ffb3959a3de3d7345afb98d03ae2bd1dbfdd22a0fc6ce69c1de4cb1fd1e4812",
+      "relative_trillionths": [
+        1049834635,
+        1049834636
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": false,
+      "decision": "FEASIBLE",
+      "name": "high_order_05",
+      "nearest": [
+        "8006",
+        "8003",
+        "8002",
+        "8004"
+      ],
+      "order": 13,
+      "q": -1,
+      "raw": "f25960b4791192ef173980f0bb493daa1249d72cc480d5cc687e3e906272f1fd",
+      "relative_trillionths": [
+        58320855879,
+        58320855880
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_05",
+      "nearest": [
+        "04d8",
+        "0472",
+        "042d",
+        "0493"
+      ],
+      "order": 13,
+      "q": 2,
+      "raw": "f25960b4791192ef173980f0bb493daa1249d72cc480d5cc687e3e906272f1fd",
+      "relative_trillionths": [
+        1830722629,
+        1830722630
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_05",
+      "nearest": [
+        "8fd9",
+        "8f73",
+        "8f2e",
+        "8f94"
+      ],
+      "order": 13,
+      "q": -7,
+      "raw": "f25960b4791192ef173980f0bb493daa1249d72cc480d5cc687e3e906272f1fd",
+      "relative_trillionths": [
+        1451980671,
+        1451980672
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_05",
+      "nearest": [
+        "1874",
+        "1809",
+        "17c4",
+        "1826"
+      ],
+      "order": 13,
+      "q": 16,
+      "raw": "f25960b4791192ef173980f0bb493daa1249d72cc480d5cc687e3e906272f1fd",
+      "relative_trillionths": [
+        1591588395,
+        1591588396
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": false,
+      "decision": "FEASIBLE",
+      "name": "high_order_06",
+      "nearest": [
+        "8007",
+        "8004",
+        "8001",
+        "0004"
+      ],
+      "order": 13,
+      "q": -1,
+      "raw": "cf5168e2baf40f75e987b7f1773cbb9c79bd0bb4e06415305fb7197163707cac",
+      "relative_trillionths": [
+        79573306949,
+        79573306950
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_06",
+      "nearest": [
+        "04ae",
+        "045f",
+        "02df",
+        "8451"
+      ],
+      "order": 13,
+      "q": 2,
+      "raw": "cf5168e2baf40f75e987b7f1773cbb9c79bd0bb4e06415305fb7197163707cac",
+      "relative_trillionths": [
+        2186241748,
+        2186241749
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_06",
+      "nearest": [
+        "90a6",
+        "9055",
+        "8ed5",
+        "1047"
+      ],
+      "order": 13,
+      "q": -7,
+      "raw": "cf5168e2baf40f75e987b7f1773cbb9c79bd0bb4e06415305fb7197163707cac",
+      "relative_trillionths": [
+        1378289715,
+        1378289716
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_06",
+      "nearest": [
+        "153e",
+        "14f3",
+        "1373",
+        "94e4"
+      ],
+      "order": 13,
+      "q": 16,
+      "raw": "cf5168e2baf40f75e987b7f1773cbb9c79bd0bb4e06415305fb7197163707cac",
+      "relative_trillionths": [
+        1031843532,
+        1031843533
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_07",
+      "nearest": [
+        "02aa",
+        "006d",
+        "01bf",
+        "015a"
+      ],
+      "order": 12,
+      "q": -1,
+      "raw": "67a7faefd6f50f749e5dbd0251e75758d793389cc616fe1389dc144ca06501aa",
+      "relative_trillionths": [
+        1289502293,
+        1289502294
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_07",
+      "nearest": [
+        "0900",
+        "06a4",
+        "080f",
+        "07a4"
+      ],
+      "order": 12,
+      "q": 2,
+      "raw": "67a7faefd6f50f749e5dbd0251e75758d793389cc616fe1389dc144ca06501aa",
+      "relative_trillionths": [
+        1115144372,
+        1115144373
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_07",
+      "nearest": [
+        "1263",
+        "1011",
+        "117e",
+        "1111"
+      ],
+      "order": 12,
+      "q": -7,
+      "raw": "67a7faefd6f50f749e5dbd0251e75758d793389cc616fe1389dc144ca06501aa",
+      "relative_trillionths": [
+        506473912,
+        506473913
+      ]
+    },
+    {
+      "bits": 192,
+      "covered": true,
+      "decision": "FEASIBLE",
+      "name": "high_order_07",
+      "nearest": [
+        "1b51",
+        "1906",
+        "1a6a",
+        "1a06"
+      ],
+      "order": 12,
+      "q": 16,
+      "raw": "67a7faefd6f50f749e5dbd0251e75758d793389cc616fe1389dc144ca06501aa",
+      "relative_trillionths": [
+        484555779,
+        484555780
+      ]
+    }
+  ],
+  "controls": 82,
+  "counts": {
+    "FEASIBLE": 32
+  },
+  "seed": "c9608fa2b920be089daff13596d0c7c72815c8b734e9b44c0ddae1f8221f3004"
+}

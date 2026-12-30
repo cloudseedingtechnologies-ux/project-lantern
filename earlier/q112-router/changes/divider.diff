@@ -1,0 +1,17 @@
+--- a/407_w142_v72_zero_libm_certified_arithmetic_kulisch_rounded_centroid_and_hidden_geometry_engine.hpp
++++ b/407_w142_v72_zero_libm_certified_arithmetic_kulisch_rounded_centroid_and_hidden_geometry_engine.hpp
+@@ -1020,11 +1020,10 @@
+   U128 rem = num_q112;
+   U128 quo = 0U;
+   for (int b = 111; b >= 0; --b) {
+-    rem <<= 1U;
+-    if (rem >= den_q112) {
+-      rem -= den_q112;
++    if (rem >= den_q112 - rem) {
++      rem -= den_q112 - rem;
+       quo |= (U128(1ULL) << static_cast<unsigned>(b));
+-    }
++    } else { rem += rem; }
+   }
+   exact_div = (rem == 0U);
+   return quo;

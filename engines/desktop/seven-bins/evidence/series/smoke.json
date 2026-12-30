@@ -1,0 +1,208 @@
+{
+  "cases": [
+    {
+      "T": 134217728,
+      "bits": 6144,
+      "interval": "POS",
+      "key": "3fb7272d322af318f7c9a46ea147f1029e45138a901da37b8b63c5384d42b897",
+      "new": "YES",
+      "old": "YES",
+      "rule": "margin"
+    },
+    {
+      "T": 134217728,
+      "bits": 6144,
+      "interval": "NEG",
+      "key": "e2d141ad1a0e3148d657bd2d77b7de759e0c7d51026d255e6cda12f4b12b95f2",
+      "new": "NO",
+      "old": "NO",
+      "rule": "nearest"
+    },
+    {
+      "T": 67108864,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "8555889959281190f68c5d97192acce532b8f1f2b370233589d489fff5e1c6bf",
+      "new": "YES",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 67108864,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "731786dd8499ef4440a6b65a3b5b3de72d0752cc04fbb3e8b5e33880167ab6be",
+      "new": "NO",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 16777216,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "2dbab81f5d04d1eb00e3642227ee2c14a12e496be55b756bff860c954ae1b3bb",
+      "new": "YES",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 16777216,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "031cfb3f5d08f1bbf47f14d4d782d76c514ef065434ff9b1e5bd96195c660418",
+      "new": "NO",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 4194304,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "fb02b170e04a0321a8c024fa700043b43e717f75686520e28994bdc30c528464",
+      "new": "YES",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 4194304,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "9c1283c88671185b2a078cc2a87d1a31c838609efb035d4eaa59212f60678ab2",
+      "new": "NO",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 2097152,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "af31f69a09dcae82528127ddcdb9ba90c639324b1bb39604ffb4e52778372f5f",
+      "new": "YES",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 2097152,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "0b1abaa0f170251b870a094f04d2ca2865cb3e883b6105e90f84bc72d5e7ae22",
+      "new": "NO",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 1048576,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "b497560029a099ec311b70990f65b8901edeb7ddb11351d0afb481d9da7638f1",
+      "new": "YES",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 1048576,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "f0468187341c40708c2fc9e9131136a2f203199f51c37b616cd4d9970db5d884",
+      "new": "NO",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 524288,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "694fc1e9b61f1eee087329ee071e377450a8d5c0fc50e8f0880647590779e9df",
+      "new": "NO",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 8192,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "e76baf916de3cb111344d1746dd30d5aca4fa01423293bb5088f287179e2a539",
+      "new": "NO",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 131072,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "3de6ca144b91226dd03c73cf464fd3fecb0fd2cefe5deb4377da9dd74e98a506",
+      "new": "NO",
+      "old": "NO",
+      "rule": "series"
+    },
+    {
+      "T": 131072,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "328c1dbf38fdcd921624848ecdf5d3f5e7ea666d53089eee1ccead22270ba9b6",
+      "new": "NO",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 131072,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "59b8e58cb26e7e1ba74713031d11ceebd090ceae69a69f584c20f7dadf54284e",
+      "new": "NO",
+      "old": "NO",
+      "rule": "series"
+    },
+    {
+      "T": 131072,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "648429bde866b323ed49a01cc2fb5fecbdaf5ed59a2ab52bb2259abcfb3c5fc9",
+      "new": "NO",
+      "old": "HOLD",
+      "rule": "series"
+    },
+    {
+      "T": 131072,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "7e141e7534085ff39e4d3ea763b814d1ae67ba869e374572dfd8be74b9eec2c7",
+      "new": "NO",
+      "old": "NO",
+      "rule": "series"
+    },
+    {
+      "T": 131072,
+      "bits": 6144,
+      "interval": "OPEN",
+      "key": "6a1bda8f23bc96324ada417f4ffcb8f27af4c9b6659f675549c464028abae225",
+      "new": "NO",
+      "old": "HOLD",
+      "rule": "series"
+    }
+  ],
+  "edits_caught": {
+    "clipped_sum": 1,
+    "denom_bits": 1,
+    "numerator": 1,
+    "tail": 1,
+    "verdict": 1
+  },
+  "series": {
+    "NO": 14,
+    "YES": 6
+  },
+  "signed_records": "0abc65349f0a3f98fd3e3f6bfcd6bf866f4016b1afa1f7c3e8748791cf7c4e9a",
+  "transitions": {
+    "HOLD:NO": 10,
+    "HOLD:YES": 5,
+    "NO:NO": 4,
+    "YES:YES": 1
+  },
+  "wide": {
+    "HOLD": 15,
+    "NO": 4,
+    "YES": 1
+  },
+  "word_matches": 1280
+}

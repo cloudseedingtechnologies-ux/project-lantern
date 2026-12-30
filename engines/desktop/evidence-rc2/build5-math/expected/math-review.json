@@ -1,0 +1,164 @@
+{
+  "build5_sha256": "8eea433ccb50058707c926f0caf407773152554623e68b6525f7800ee5391a3b",
+  "cli": {
+    "axis_within_tenth_of_approx_only": 44,
+    "cases": 24,
+    "changed_last_coordinates_rejected": 24,
+    "delivered": 44,
+    "format_and_code": {
+      "('BF16', 0)": 1,
+      "('BF16', 2)": 3,
+      "('FP32', 0)": 1,
+      "('FP32', 2)": 3,
+      "('FP64', 0)": 13,
+      "('FP64', 2)": 19,
+      "('FP64', 3)": 1,
+      "('unspecified_as_F64_payload', 0)": 2,
+      "('unspecified_as_F64_payload', 2)": 2
+    },
+    "heads": 45,
+    "limitation": "CLI bytes reconstructed under positive-zero off-axis hypothesis. No native input, nominal, weight, or custody proof. Short outputs use the adapter binary64 payload, requested format unknown.",
+    "necessary_budget_condition": 44,
+    "output_digests_matched": 24,
+    "refused": 1,
+    "stored_vector_digests_matched": 40
+  },
+  "controls": {
+    "bf16_signed_underflow": [
+      {
+        "negative_entries": 64,
+        "nominal_second_word": "b780000000000000",
+        "sign_preserving_BF16": "8000",
+        "source_branch_BF16": "0000",
+        "source_line": "394",
+        "word_mismatch": true
+      },
+      {
+        "negative_entries": 128,
+        "nominal_second_word": "b790000000000000",
+        "sign_preserving_BF16": "8000",
+        "source_branch_BF16": "0000",
+        "source_line": "412",
+        "word_mismatch": true
+      },
+      {
+        "negative_entries": 129,
+        "nominal_second_word": "b790200000000000",
+        "sign_preserving_BF16": "8001",
+        "source_branch_BF16": "8001",
+        "source_line": "417",
+        "word_mismatch": false
+      }
+    ],
+    "negative_exp_rejections": 2,
+    "nominal_gate_controls": [
+      {
+        "actual_relative": "27/259",
+        "charged_gate_pass": false,
+        "delivered": "65/64",
+        "minimum_output_charge": "1/256",
+        "nominal": "259/256",
+        "nominal_only_pass": true,
+        "pre_radius": "259/2816",
+        "target": "1295/1408"
+      },
+      {
+        "actual_relative": "3/29",
+        "charged_gate_pass": false,
+        "delivered": "69/64",
+        "minimum_output_charge": "1/256",
+        "nominal": "275/256",
+        "nominal_only_pass": true,
+        "pre_radius": "199/2048",
+        "target": "2001/2048"
+      }
+    ],
+    "norm_controls": 64,
+    "norm_directional_lower_valid": 64,
+    "norm_example": {
+      "down_directed_word": "0000000000000001",
+      "emitted_units": 2,
+      "exact_squared_units": 3,
+      "false_lower": 1,
+      "lower_word": "0000000000000002",
+      "pre_restore": "3ffbb67ae8584ca9",
+      "sq_lo": "4007ffffffffffff",
+      "support": 3
+    },
+    "norm_false_lower": 28,
+    "norm_positive_E_gate_passes": 0,
+    "scaled_product_in_min_subnormals": {
+      "charge": 1,
+      "direct_rne": 1,
+      "exact": "9/16",
+      "source": 0
+    },
+    "scope": "Synthetic predictions conditional on source and binary64 round-to-nearest, ties to even. No native result."
+  },
+  "exponentials": {
+    "ln2_bracket": [
+      1224685061431752149387114016819916847747660333428801675508466606222838660,
+      1224685061431752149387114016819916847747660333428801675508466606222838737
+    ],
+    "ln2_split_verified": true,
+    "log_denominator": 1766847064778384329583297500742918515827483896875618958121606201292619776,
+    "log_terms": 76,
+    "max_gap": "95000000",
+    "normal_reciprocal_product_slack": true,
+    "total": 144,
+    "upper_bounds_below_binary64_min_subnormal": 36,
+    "zero_lower": 1
+  },
+  "member_pins": {
+    "cpu_verify/astra_20_cases_decisions.csv": "443960a25799a3c9a1d4e6d81d8ce853cb20e58bc5ff277a932df1eccf4f1083",
+    "cpu_verify/astra_short_replay_b5_O3.jsonl": "0cfd1f5983e76d76c0c8ad317c533ecc40f87db9e80ef27507e885f928c149ec",
+    "cpu_verify/b5_eval_batch_v72_cli.cpp": "5fae9286acfdda86a5c7f60f3174936c5f54d53450e3b48bb613645a4ec411dd",
+    "cpu_verify/test_b5_unit_and_exact_math.cpp": "5df2d767fa00847d64ab8f5c1e2245fb4119ad3a8c2e6f4de695d2faf431c0a4",
+    "cpu_verify/unit_O3.txt": "40f239c79fce1a3c1aab94be71c9f11c145cf33311ad7e4b3b6f9517b5e3f238",
+    "src/feature_e_build5_engine.hpp": "4af53063dd77244cbdbc53d13ae0e073a899ba51360d9556b26a496e90b3d997",
+    "src/lantern_v72_2_build5.hpp": "535d304c5a83f5ed38c344e485fb39a0111014b247247ba24a067c665400b044"
+  },
+  "omission": {
+    "decimal_denominator": 100000000000000000000000000,
+    "ideal_absolute_pages_0_to_5": [
+      "658533502450691",
+      "658533502450692"
+    ],
+    "ideal_relative_pages_0_to_5": [
+      "636278241751469",
+      "636278241751470"
+    ],
+    "ideal_within_reported_progressive_charge": true,
+    "other_27_strictly_over_tenth": true,
+    "relative_any_other_lower_numerator": 26069940093618657253939191,
+    "reported": {
+      "b_prog_hi": "5.370616e-11",
+      "b_total_hi": "5.378905e-11",
+      "bytes_avoided": "98304",
+      "ok_full": "1",
+      "ok_skip": "1",
+      "pages_decoded": "2",
+      "pages_skipped": "6",
+      "rel_err": "6.363031e-12",
+      "total_pages": "8"
+    },
+    "reported_comparison": "Rounded skip-vs-full output statistic, distinct from exact omitted contribution.",
+    "scope": "Ideal mathematical full vector vs exact omission over all 28 six-page choices. Actual page IDs and delivered vectors missing."
+  },
+  "products": {
+    "nonzero_correction": 2009,
+    "nonzero_product_rounded_to_zero": 20,
+    "outside_band": 120,
+    "outside_nonzero_residual": 28,
+    "safe_nonzero": 2169,
+    "total": 2324,
+    "zero_input": 35
+  },
+  "scope": "Independent offline CPU arithmetic checks of synthetic records. No producer execution. Real V72 HOLD.",
+  "table_sha256": {
+    "exp-proof.csv": "209693a03a4cda382c885380c4e878e7994eed9a86a6a0f11ef9f65a793382b8",
+    "norm-controls.csv": "76643b3fdb2ba423f88542fe487b9f70ffe5b4b83e828cb97266cf85d3d87c80",
+    "small-records.csv": "d0249ecee473199038c044b498e578de31c65ad014ceb4cfeb8a03bce9d67fa3"
+  },
+  "unit_seed": 2026122705
+}

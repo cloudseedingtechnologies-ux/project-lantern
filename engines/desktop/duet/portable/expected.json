@@ -1,0 +1,462 @@
+[
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "YES",
+      "nearest": "0000 0000 0000 8001",
+      "ties": 0
+    },
+    "online": 44,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Solo",
+      "packet": "4ee51bab00c9d0eeea2369aaa6839e539e31da93de8a1ff33760801092edc96f",
+      "raw": "33a7409e7e5c227a8178bb5e4a50e1203f414df971aaad0a7a41336cff83ccad"
+    },
+    "setup": 53006,
+    "setup_public_bytes": 30304,
+    "startup": 16616,
+    "status": "YES",
+    "words": "0000 0000 0000 8001"
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "YES",
+      "nearest": "0000 0000 0000 8001",
+      "ties": 0
+    },
+    "online": 44,
+    "pin_checked": true,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Duet",
+      "packet": "4ee51bab00c9d0eeea2369aaa6839e539e31da93de8a1ff33760801092edc96f",
+      "raw": "33a7409e7e5c227a8178bb5e4a50e1203f414df971aaad0a7a41336cff83ccad"
+    },
+    "setup": 46971,
+    "setup_public_bytes": 15152,
+    "startup": 16616,
+    "status": "YES",
+    "words": "0000 0000 0000 8001"
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "YES",
+      "nearest": "0000 0000 0000 8001",
+      "ties": 0
+    },
+    "online": 44,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "DuetLocal",
+      "packet": "4ee51bab00c9d0eeea2369aaa6839e539e31da93de8a1ff33760801092edc96f",
+      "raw": "33a7409e7e5c227a8178bb5e4a50e1203f414df971aaad0a7a41336cff83ccad"
+    },
+    "setup": 50160,
+    "setup_public_bytes": 1328,
+    "startup": 1316,
+    "status": "YES",
+    "words": "0000 0000 0000 8001"
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "YES",
+      "nearest": "0000 0000 0000 8001",
+      "ties": 0
+    },
+    "online": 44,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Parity",
+      "packet": "4ee51bab00c9d0eeea2369aaa6839e539e31da93de8a1ff33760801092edc96f",
+      "raw": "33a7409e7e5c227a8178bb5e4a50e1203f414df971aaad0a7a41336cff83ccad"
+    },
+    "setup": 47389,
+    "setup_public_bytes": 15152,
+    "startup": 16616,
+    "status": "YES",
+    "words": "0000 0000 0000 8001"
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "YES",
+      "nearest": "0000 0000 0000 8001",
+      "ties": 0
+    },
+    "online": 44,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Choose",
+      "packet": "4ee51bab00c9d0eeea2369aaa6839e539e31da93de8a1ff33760801092edc96f",
+      "raw": "33a7409e7e5c227a8178bb5e4a50e1203f414df971aaad0a7a41336cff83ccad"
+    },
+    "setup": 47347,
+    "setup_public_bytes": 15152,
+    "startup": 16616,
+    "status": "YES",
+    "words": "0000 0000 0000 8001"
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "IMPOSSIBLE",
+      "nearest": "0000 0000 0000 8001",
+      "ties": 0
+    },
+    "online": 40,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Solo",
+      "packet": "517954f8604ad19a64266a60dff66faec5c7d1aaee159b9d13008dec0a4f52f1",
+      "raw": "ea9d262ec506a35894ab31b2e06cc470c8cb29f5e9c5a778d41170388311ca6a"
+    },
+    "setup": 53200,
+    "setup_public_bytes": 30304,
+    "startup": 16616,
+    "status": "IMPOSSIBLE",
+    "words": ""
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "IMPOSSIBLE",
+      "nearest": "0000 0000 0000 8001",
+      "ties": 0
+    },
+    "online": 40,
+    "pin_checked": true,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Duet",
+      "packet": "517954f8604ad19a64266a60dff66faec5c7d1aaee159b9d13008dec0a4f52f1",
+      "raw": "ea9d262ec506a35894ab31b2e06cc470c8cb29f5e9c5a778d41170388311ca6a"
+    },
+    "setup": 47165,
+    "setup_public_bytes": 15152,
+    "startup": 16616,
+    "status": "IMPOSSIBLE",
+    "words": ""
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "IMPOSSIBLE",
+      "nearest": "0000 0000 0000 8001",
+      "ties": 0
+    },
+    "online": 40,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "DuetLocal",
+      "packet": "517954f8604ad19a64266a60dff66faec5c7d1aaee159b9d13008dec0a4f52f1",
+      "raw": "ea9d262ec506a35894ab31b2e06cc470c8cb29f5e9c5a778d41170388311ca6a"
+    },
+    "setup": 50354,
+    "setup_public_bytes": 1328,
+    "startup": 1316,
+    "status": "IMPOSSIBLE",
+    "words": ""
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "IMPOSSIBLE",
+      "nearest": "0000 0000 0000 8001",
+      "ties": 0
+    },
+    "online": 40,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Parity",
+      "packet": "517954f8604ad19a64266a60dff66faec5c7d1aaee159b9d13008dec0a4f52f1",
+      "raw": "ea9d262ec506a35894ab31b2e06cc470c8cb29f5e9c5a778d41170388311ca6a"
+    },
+    "setup": 47456,
+    "setup_public_bytes": 15152,
+    "startup": 16616,
+    "status": "IMPOSSIBLE",
+    "words": ""
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "IMPOSSIBLE",
+      "nearest": "0000 0000 0000 8001",
+      "ties": 0
+    },
+    "online": 40,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Choose",
+      "packet": "517954f8604ad19a64266a60dff66faec5c7d1aaee159b9d13008dec0a4f52f1",
+      "raw": "ea9d262ec506a35894ab31b2e06cc470c8cb29f5e9c5a778d41170388311ca6a"
+    },
+    "setup": 47526,
+    "setup_public_bytes": 15152,
+    "startup": 16616,
+    "status": "IMPOSSIBLE",
+    "words": ""
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "IMPOSSIBLE",
+      "nearest": "0000 8000 8000 0000",
+      "ties": 0
+    },
+    "online": 11,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Solo",
+      "packet": "c0255cf1f7d0600df1e8359ecd7a415a2fc69263df739fe3723a19e951d00ef8",
+      "raw": "1d7c8ca8e6d49c02c1c12887b6ae4038ac6fa0ded5a6484df62b18a89d5c547d"
+    },
+    "setup": 88829,
+    "setup_public_bytes": 124512,
+    "startup": 16616,
+    "status": "IMPOSSIBLE",
+    "words": ""
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "IMPOSSIBLE",
+      "nearest": "0000 8000 8000 0000",
+      "ties": 0
+    },
+    "online": 11,
+    "pin_checked": true,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Duet",
+      "packet": "c0255cf1f7d0600df1e8359ecd7a415a2fc69263df739fe3723a19e951d00ef8",
+      "raw": "1d7c8ca8e6d49c02c1c12887b6ae4038ac6fa0ded5a6484df62b18a89d5c547d"
+    },
+    "setup": 75780,
+    "setup_public_bytes": 62256,
+    "startup": 16616,
+    "status": "IMPOSSIBLE",
+    "words": ""
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "IMPOSSIBLE",
+      "nearest": "0000 8000 8000 0000",
+      "ties": 0
+    },
+    "online": 11,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "DuetLocal",
+      "packet": "c0255cf1f7d0600df1e8359ecd7a415a2fc69263df739fe3723a19e951d00ef8",
+      "raw": "1d7c8ca8e6d49c02c1c12887b6ae4038ac6fa0ded5a6484df62b18a89d5c547d"
+    },
+    "setup": 99917,
+    "setup_public_bytes": 1328,
+    "startup": 1316,
+    "status": "IMPOSSIBLE",
+    "words": ""
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "IMPOSSIBLE",
+      "nearest": "0000 8000 8000 0000",
+      "ties": 0
+    },
+    "online": 11,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Parity",
+      "packet": "c0255cf1f7d0600df1e8359ecd7a415a2fc69263df739fe3723a19e951d00ef8",
+      "raw": "1d7c8ca8e6d49c02c1c12887b6ae4038ac6fa0ded5a6484df62b18a89d5c547d"
+    },
+    "setup": 79978,
+    "setup_public_bytes": 62256,
+    "startup": 16616,
+    "status": "IMPOSSIBLE",
+    "words": ""
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "IMPOSSIBLE",
+      "nearest": "0000 8000 8000 0000",
+      "ties": 0
+    },
+    "online": 11,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Choose",
+      "packet": "c0255cf1f7d0600df1e8359ecd7a415a2fc69263df739fe3723a19e951d00ef8",
+      "raw": "1d7c8ca8e6d49c02c1c12887b6ae4038ac6fa0ded5a6484df62b18a89d5c547d"
+    },
+    "setup": 77914,
+    "setup_public_bytes": 62256,
+    "startup": 16616,
+    "status": "IMPOSSIBLE",
+    "words": ""
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "YES",
+      "nearest": "be10 8000 8000 0000",
+      "ties": 0
+    },
+    "online": 98,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Solo",
+      "packet": "3673a2600670e28dc289b8c50cfc932b63291930dca65cc8d97e94adae805305",
+      "raw": "10c7d77eaeae1a2142445736bb4a681e108ee7c74a6d5824115042f4090b55bd"
+    },
+    "setup": 59361,
+    "setup_public_bytes": 124512,
+    "startup": 16616,
+    "status": "YES",
+    "words": "be10 8000 8000 0000"
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "YES",
+      "nearest": "be10 8000 8000 0000",
+      "ties": 0
+    },
+    "online": 98,
+    "pin_checked": true,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Duet",
+      "packet": "3673a2600670e28dc289b8c50cfc932b63291930dca65cc8d97e94adae805305",
+      "raw": "10c7d77eaeae1a2142445736bb4a681e108ee7c74a6d5824115042f4090b55bd"
+    },
+    "setup": 55457,
+    "setup_public_bytes": 62256,
+    "startup": 16616,
+    "status": "YES",
+    "words": "be10 8000 8000 0000"
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "YES",
+      "nearest": "be10 8000 8000 0000",
+      "ties": 0
+    },
+    "online": 98,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "DuetLocal",
+      "packet": "3673a2600670e28dc289b8c50cfc932b63291930dca65cc8d97e94adae805305",
+      "raw": "10c7d77eaeae1a2142445736bb4a681e108ee7c74a6d5824115042f4090b55bd"
+    },
+    "setup": 79594,
+    "setup_public_bytes": 1328,
+    "startup": 1316,
+    "status": "YES",
+    "words": "be10 8000 8000 0000"
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "YES",
+      "nearest": "be10 8000 8000 0000",
+      "ties": 0
+    },
+    "online": 98,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Parity",
+      "packet": "3673a2600670e28dc289b8c50cfc932b63291930dca65cc8d97e94adae805305",
+      "raw": "10c7d77eaeae1a2142445736bb4a681e108ee7c74a6d5824115042f4090b55bd"
+    },
+    "setup": 62956,
+    "setup_public_bytes": 62256,
+    "startup": 16616,
+    "status": "YES",
+    "words": "be10 8000 8000 0000"
+  },
+  {
+    "cap": 24576,
+    "denied": null,
+    "independent": {
+      "feasibility": "YES",
+      "nearest": "be10 8000 8000 0000",
+      "ties": 0
+    },
+    "online": 98,
+    "pin_checked": false,
+    "q": 1,
+    "receipt": {
+      "format": "scalar-5h-2048/duet-1",
+      "method": "Choose",
+      "packet": "3673a2600670e28dc289b8c50cfc932b63291930dca65cc8d97e94adae805305",
+      "raw": "10c7d77eaeae1a2142445736bb4a681e108ee7c74a6d5824115042f4090b55bd"
+    },
+    "setup": 57808,
+    "setup_public_bytes": 62256,
+    "startup": 16616,
+    "status": "YES",
+    "words": "be10 8000 8000 0000"
+  }
+]

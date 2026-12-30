@@ -1,0 +1,48 @@
+{
+  "axis_triples": 4913,
+  "delta_codes": 129,
+  "malformed_rejected": [
+    "empty",
+    "out_of_range_value",
+    "boolean_mass",
+    "mass_cap",
+    "zero_mass",
+    "row_cap",
+    "bad_dimension",
+    "sparse_budget",
+    "stale_sha256",
+    "truncated",
+    "trailing",
+    "reserved_rank",
+    "duplicate_ordinal",
+    "delta_129",
+    "impossible_partner",
+    "opposite_tokens",
+    "bad_magic",
+    "mismatched_masses",
+    "ordinal_overflow",
+    "invalid_3_1",
+    "invalid_1_3",
+    "invalid_1_True"
+  ],
+  "max_lane": 105,
+  "partial_pair_retained": true,
+  "peak_mass": 1024,
+  "prefilter_false_positive_rejected": true,
+  "unequal_mass_fallback": true,
+  "weight_bound": 777021573992465545501791729,
+  "weighted_integer_comparisons": 387,
+  "zero_input_conservative_hold": {
+    "hex": null,
+    "key": [
+      "control",
+      "zero",
+      1,
+      0,
+      1,
+      0
+    ],
+    "old_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "original": "HOLD"
+  }
+}

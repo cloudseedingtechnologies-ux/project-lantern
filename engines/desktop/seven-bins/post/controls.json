@@ -1,0 +1,386 @@
+{
+  "controls": {
+    "40": 84,
+    "48": 108,
+    "64": 60,
+    "80": 186
+  },
+  "source": "a63031d7f97b63e9ec07044e73bd6d1bf9376a3b1ee30d678363940e704fb516",
+  "stress": {
+    "bad_constructions": [
+      [
+        65535,
+        134,
+        "insufficient physical mass"
+      ],
+      [
+        65535,
+        135,
+        "insufficient physical mass"
+      ],
+      [
+        65535,
+        136,
+        "insufficient physical mass"
+      ],
+      [
+        65537,
+        134,
+        "insufficient physical mass"
+      ],
+      [
+        65537,
+        135,
+        "insufficient physical mass"
+      ],
+      [
+        65537,
+        136,
+        "insufficient physical mass"
+      ],
+      [
+        65541,
+        135,
+        "insufficient physical mass"
+      ],
+      [
+        65541,
+        136,
+        "insufficient physical mass"
+      ],
+      [
+        87383,
+        134,
+        "insufficient physical mass"
+      ],
+      [
+        87383,
+        135,
+        "insufficient physical mass"
+      ],
+      [
+        87383,
+        136,
+        "insufficient physical mass"
+      ],
+      [
+        131071,
+        134,
+        "insufficient physical mass"
+      ],
+      [
+        131071,
+        135,
+        "insufficient physical mass"
+      ],
+      [
+        131071,
+        136,
+        "insufficient physical mass"
+      ],
+      [
+        262143,
+        135,
+        "insufficient physical mass"
+      ],
+      [
+        262143,
+        136,
+        "insufficient physical mass"
+      ],
+      [
+        2097157,
+        134,
+        "insufficient physical mass"
+      ],
+      [
+        2097157,
+        135,
+        "insufficient physical mass"
+      ],
+      [
+        2097157,
+        136,
+        "insufficient physical mass"
+      ]
+    ],
+    "counts": {
+      "HOLD_NO": 8,
+      "NO_NO": 8
+    },
+    "selected": [
+      {
+        "T": 8589803520,
+        "a": 65535,
+        "bits": 8192,
+        "feasible": false,
+        "k": 132,
+        "key": "f001428210a7dd660e46ac5d66d0683b23ac7c7910c75a65b2314c4a4a600648",
+        "n": 80,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "d3762a85b7c1b8abf92d579446ffb0c141eca1a5b551ac6e9623dd87be4d6431",
+        "old": "NO",
+        "old_hash": "d3762a85b7c1b8abf92d579446ffb0c141eca1a5b551ac6e9623dd87be4d6431",
+        "rule": "series",
+        "tokens": 35357
+      },
+      {
+        "T": 4294901760,
+        "a": 65535,
+        "bits": 8192,
+        "feasible": false,
+        "k": 133,
+        "key": "57dc80370f9edd65487be912ece82556295468af2bd08eee516de0fcfab858cc",
+        "n": 80,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "24d644e3226cca690fc693d7644d97c2bb478d4942acf4afb02c6781ff68fcc8",
+        "old": "NO",
+        "old_hash": "24d644e3226cca690fc693d7644d97c2bb478d4942acf4afb02c6781ff68fcc8",
+        "rule": "series",
+        "tokens": 35213
+      },
+      {
+        "T": 8590065664,
+        "a": 65537,
+        "bits": 8192,
+        "feasible": false,
+        "k": 132,
+        "key": "4c79eb3dbcc5d40b88ca31ccaae597972dac8bde38dfaafe2b26eb4bba455d2b",
+        "n": 80,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "588b8ca9bdc9f6cf682f911dfd4d5e60924a7f33797401ed944e9477103e7d04",
+        "old": "HOLD",
+        "old_hash": "50b03b15ecd86d5ce22b9f8ba9c9df4d768b534148173ef0a667848d3fe89ca7",
+        "rule": "series",
+        "tokens": 35357
+      },
+      {
+        "T": 4295032832,
+        "a": 65537,
+        "bits": 8192,
+        "feasible": false,
+        "k": 133,
+        "key": "15e86e4e7b145fc486932a6ff92591401da23dc9b92fe6beb5b2535edd300540",
+        "n": 80,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "4aaf39a67164b8c74c1dc7218e925c9b549e5ad980efb13c5394c690bf6b8cdd",
+        "old": "HOLD",
+        "old_hash": "69810a73a275040d4e912bcb5d2626a168d697c7e8333b1d9dafa865f690b35f",
+        "rule": "series",
+        "tokens": 35213
+      },
+      {
+        "T": 8590589952,
+        "a": 65541,
+        "bits": 8192,
+        "feasible": false,
+        "k": 132,
+        "key": "06b68366ed5d498496adb88a5a7fbb13e477253d2dbdea100a5c73ceb66f24da",
+        "n": 80,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "5185be30bfdaba6fd6184acefc367fcb28c83a50b3d4770e3f9e04640b08f00b",
+        "old": "HOLD",
+        "old_hash": "16caac833f1a2a8bef42aec71f12e705edd4b3ff2ca13ac8916ebc84cc4c2e21",
+        "rule": "series",
+        "tokens": 35172
+      },
+      {
+        "T": 4295294976,
+        "a": 65541,
+        "bits": 8192,
+        "feasible": false,
+        "k": 133,
+        "key": "1960a86ad6f84c7a00399f34fcbf14847feb3baf6e62a58e8b3761bac510577b",
+        "n": 80,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "2c966f4fdc2d9ce85f39eb156fa55708660761a2030f1cc2b0849b241b5e3eb2",
+        "old": "HOLD",
+        "old_hash": "844b2025c7e4e82248b1cc9e78edc9e071cbcba8cb55b5bf29ebc44d9413cf2d",
+        "rule": "series",
+        "tokens": 35267
+      },
+      {
+        "T": 2147647488,
+        "a": 65541,
+        "bits": 8192,
+        "feasible": false,
+        "k": 134,
+        "key": "3fa6aafe09910d3db0e3c48d4ebdcb2f116025f8f40a09340a9096353e39ca6a",
+        "n": 80,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "b4984c5e61e659555ce2d896f02f5b08a60f3eb9c6253d3fa736ccceaf4461d0",
+        "old": "HOLD",
+        "old_hash": "bcadf57ff66b43756a95c6e12ac6c51fdc4584feade9a68b3f373306da3a3f78",
+        "rule": "series",
+        "tokens": 35183
+      },
+      {
+        "T": 11453464576,
+        "a": 87383,
+        "bits": 8192,
+        "feasible": false,
+        "k": 132,
+        "key": "cce63cdf24298f0b9e81a62531dfafb7d66e28e0828b329e50bbdd30de168717",
+        "n": 64,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "96b7ad501b9beacca28f63f40a86d5415d97059806b4845b585d432811fa8dd7",
+        "old": "NO",
+        "old_hash": "79cf70f984c8b91cf5e89a360037145153095d6b7889af840beb97c1e3ee7f4d",
+        "rule": "nearest",
+        "tokens": 35357
+      },
+      {
+        "T": 5726732288,
+        "a": 87383,
+        "bits": 8192,
+        "feasible": false,
+        "k": 133,
+        "key": "8db3c54762a4413132996fed57a15a00c3389b4773f05b2e6a57593d27b65cb5",
+        "n": 64,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "69e690e1363c759ff86fde8c8f4abfbc7d2d07fb81f74133c1a00372d42c8697",
+        "old": "HOLD",
+        "old_hash": "f94991bc98018388b270e6a66c0bdf11de0b49c85a7506855fb710cabae34674",
+        "rule": "series",
+        "tokens": 35213
+      },
+      {
+        "T": 17179738112,
+        "a": 131071,
+        "bits": 8192,
+        "feasible": false,
+        "k": 132,
+        "key": "502c69573a5f4674657e0c50ff4c27daccea8c93faf7d74678780fb506d0c883",
+        "n": 64,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "3f626c3c882ad43d4f14c43aec72df31a5c8d9cf4b9d07706f1ee40645392fbd",
+        "old": "NO",
+        "old_hash": "dd8728a7d0dd9febc26db9bccab89f74f424c83b87ad3ba6dc12f00363d4fbad",
+        "rule": "nearest",
+        "tokens": 35357
+      },
+      {
+        "T": 8589869056,
+        "a": 131071,
+        "bits": 8192,
+        "feasible": false,
+        "k": 133,
+        "key": "b15ad03b5c867060ca5181ddd58d4ddb31c7f28002ff003a011f622a3d7cfb48",
+        "n": 64,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "4879d9d9e060747ea54a0650eafba052a53733163f3e96dfe33702b8c00d455b",
+        "old": "HOLD",
+        "old_hash": "ec8bdd5614101ef36770349ee28f040acf9b99d452475317bf4802a2a01d040f",
+        "rule": "series",
+        "tokens": 35213
+      },
+      {
+        "T": 34359607296,
+        "a": 262143,
+        "bits": 8192,
+        "feasible": false,
+        "k": 132,
+        "key": "dfdf279e85b2c5c87aaaeb8b7aea3273a48664706f78e5a64278eb58bb9138c3",
+        "n": 64,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "d7c930006ec43c2d8398d3e8173461dbf61b37517ea4048dd75866c83e6c8b59",
+        "old": "NO",
+        "old_hash": "7eeba441ae26a81145913eb619d01bd0e6f0ae72ee3b2447deb112d5559ea8bb",
+        "rule": "nearest",
+        "tokens": 35172
+      },
+      {
+        "T": 17179803648,
+        "a": 262143,
+        "bits": 8192,
+        "feasible": false,
+        "k": 133,
+        "key": "8e099a11112ae2203ca4a3ee80d032afb5877a72da417ac7f674e3aead25d4ff",
+        "n": 64,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "43142dfa3ba62cd86d382cb04486265b54a2163e8f5b4cb0a9b9bdf068b7e70f",
+        "old": "NO",
+        "old_hash": "bc2b7853aabebf12f465663ff130090fe4633bc068aa807c02b5b7abd474c921",
+        "rule": "nearest",
+        "tokens": 35267
+      },
+      {
+        "T": 8589901824,
+        "a": 262143,
+        "bits": 8192,
+        "feasible": false,
+        "k": 134,
+        "key": "0cc6c15215d9e012f9f3ab9ec74d8d04958014c055332ede96c1c0885dece862",
+        "n": 64,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "dc06007dd5e953a9a9ca6db5c591eeba64b51a63f4934059c6a7576341f8a6c7",
+        "old": "HOLD",
+        "old_hash": "600fd4e42b739c187a8e6288ae456960bc1ce975645f70f28f1acabf67ebd79f",
+        "rule": "series",
+        "tokens": 35180
+      },
+      {
+        "T": 274878562304,
+        "a": 2097157,
+        "bits": 8192,
+        "feasible": false,
+        "k": 132,
+        "key": "3d2135c2f1f50111cc77e39fcefc94aaabaeea574e1dd544041daefb4181da80",
+        "n": 64,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "4f099e8476cc15c311dc09aacc9fcb9ca8d02ecf4c904310b7fe428e470d9fdb",
+        "old": "NO",
+        "old_hash": "2597f7eed9e6b5d7dbb915e72a5b0d6e01be605d81b10690b70c14e66acc5460",
+        "rule": "nearest",
+        "tokens": 35357
+      },
+      {
+        "T": 137439281152,
+        "a": 2097157,
+        "bits": 8192,
+        "feasible": false,
+        "k": 133,
+        "key": "29ce58c0d4abc333b465eef708c4f35a29cfed7fb60e77f91c6b3e517fb43b95",
+        "n": 64,
+        "near": true,
+        "nearest_sha256": "2e8ed31cd9a67fbfb1dfdd0cfa1ca260d5cf490f4dbc072cd064e7084d9b692d",
+        "new": "NO",
+        "new_hash": "221f6f5227ac7a1329657529dbde3f98f9dae7069cb8f09526707e315f78a32d",
+        "old": "NO",
+        "old_hash": "e555b8fb451e286ebd88b161ef6d6e940f7213519e23d05ff1d684b4636e972f",
+        "rule": "nearest",
+        "tokens": 35213
+      }
+    ]
+  }
+}

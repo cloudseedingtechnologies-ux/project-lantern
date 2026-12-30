@@ -1,0 +1,18 @@
+Python 3.12.14 platform linux affinity [2] nice 19
+case 0 raw sha256 e6e2195245b40396c69ee591b97a7769082d325fee7731ba76a47728adc47d03
+scaled Q250 gap floor -9 units of 2^-115
+format 4 other 31 queries all YES packet sha256 840920626b22d07cf28740c5db457d02dbdd39962dfda3cf33508736be4f56dd
+format 16 other 31 queries all YES packet sha256 67a4d347a9c58a4eb0ad9b3485b871c89fd85165d1a018092480f4119400d3fe
+format adaptive other 31 queries all YES packet sha256 224560ec5a1ec75691ae0c487c27f2a46e2f0661c8a6d2c216b1ffad2363f6ce
+case 1 raw sha256 72021bc584e641d93feaa94e8317243585759d40a84c9debaabbe9497d5b0568
+scaled Q250 gap floor 49 units of 2^-115
+format 4 other 31 queries all YES packet sha256 840920626b22d07cf28740c5db457d02dbdd39962dfda3cf33508736be4f56dd
+q=1 box ((476625, 0, 0, 0), 19, 2, 14) whole packet identical True
+other boxes differ at []
+format 16 other 31 queries all YES packet sha256 05d9964f86442383c7ec85a70ebe560e8f0d12338b37a83ff2464645406d7f64
+q=1 box ((4609638546284470550897102565003, 0, 0, 0), 102, 2, 14) whole packet identical False
+other boxes differ at [-16, -15, -14, -13, -12, -11, -10, -9, -8, -7, -6, -5, -4, -3, -2, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+format adaptive other 31 queries all YES packet sha256 224560ec5a1ec75691ae0c487c27f2a46e2f0661c8a6d2c216b1ffad2363f6ce
+q=1 box ((4609638546284470550897102565003, 0, 0, 0), 102, 2, 14) whole packet identical True
+other boxes differ at []
+Pass

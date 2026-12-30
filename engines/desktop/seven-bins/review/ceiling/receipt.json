@@ -1,0 +1,17 @@
+{
+  "bounds": {
+    "dyadic_fractional_bits": "2^1984+603",
+    "node_segment_inequalities": 12,
+    "nonzero_lower_bound": "2^(-2^1984)",
+    "taylor_terms_per_power": "2^1984+603"
+  },
+  "python": "3.12.14",
+  "scope": "integer inequalities and toy residues only",
+  "status": "PASS",
+  "toy": {
+    "degree": 3,
+    "integer_sum_cases": 24,
+    "n": 25,
+    "rational_node_checks": 96
+  }
+}

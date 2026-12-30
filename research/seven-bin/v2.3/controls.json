@@ -1,0 +1,110 @@
+{
+  "capacity_stop": 513,
+  "parity": [
+    {
+      "column": 0,
+      "reverse": false,
+      "sign": 1,
+      "votes": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "column": 0,
+      "reverse": true,
+      "sign": 1,
+      "votes": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "column": 0,
+      "reverse": false,
+      "sign": -1,
+      "votes": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "column": 0,
+      "reverse": true,
+      "sign": -1,
+      "votes": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "column": 63,
+      "reverse": false,
+      "sign": 1,
+      "votes": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "column": 63,
+      "reverse": true,
+      "sign": 1,
+      "votes": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "column": 63,
+      "reverse": false,
+      "sign": -1,
+      "votes": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "column": 63,
+      "reverse": true,
+      "sign": -1,
+      "votes": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "successful_appends": 512
+}

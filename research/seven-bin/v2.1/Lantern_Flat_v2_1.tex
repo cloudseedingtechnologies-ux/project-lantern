@@ -1,0 +1,341 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.7in,paperheight=10.45in,top=.87in,bottom=.86in,left=.72in,right=.72in,headheight=16pt,headsep=15pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{navy}{HTML}{162B3A}
+\definecolor{dim}{HTML}{496271}
+\definecolor{light}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={How flat can Lantern be?},pdfauthor={Constellation Crew}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{teal}PROJECT LANTERN\enspace / \enspace V2.1}
+\fancyhead[R]{\sffamily\footnotesize\color{dim}THEORY NOTE\enspace / \enspace 27 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{dim}CONSTELLATION CREW\enspace / \enspace Research draft\enspace / \enspace Real V72 HOLD}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.38pt}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries #1}\par\vspace{1pt}{\color{navy}\sffamily\fontsize{22}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sshead}[1]{\par\vspace{5pt}{\color{teal}\sffamily\large\bfseries #1}\par\nobreak}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\R}{\mathbb R}\newcommand{\F}{\mathcal F}
+\newcommand{\haty}{\widehat y}\newcommand{\hatN}{\widehat N}\newcommand{\hatD}{\widehat D}
+\newcommand{\Prob}{\mathbb P}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\smin}{\operatorname{dist}}
+\newcommand{\bfmt}{\mathrm{BF16}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{navy}
+\hd{01 \quad THE QUESTION}{How flat can Lantern be?}
+For a single softmax attention head, can we deliver an answer at every prefix with work bounded independently of the history length $n$? We count both the update and the read, including every fallback. Throughout, $z$ is the vector actually delivered.
+\[
+ s_i=x^\top k_i-\xi,\qquad (D,N)=\sum_{i=1}^n e^{s_i}(1,v_i),\qquad
+ y=N/D,\qquad 100\norm{y-z}^2\le\norm y^2 .
+\]
+All norms are Euclidean. The common shift $\xi$ cancels. A zero target requires zero output. A refusal earns no delivery credit.
+\highlight{\textbf{Main result.} A quadratic summary gives a worst-case relative error below $9.051\%$ for scores in $[-1,1]$, pairwise nonnegative value dot products and at most $1/128$ relative displacement in the returned approximation. The work per token is independent of $n$. A family of bounded inputs rules out dropping all restrictions in the comparison model on page 8.}
+\sshead{What can be claimed}
+\begingroup\small
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}p{.31\linewidth}p{.56\linewidth}r@{}}
+\toprule
+\textbf{Regime} & \textbf{Conclusion in the stated model} & \textbf{Page}\\\midrule
+Frozen v2 summaries & Some bounded, nonnegative inputs require linear raw reads. & 2\\
+Quadratic joint moments & Flat for the class above. Two direct checks handle additional signed outputs. & 3--4\\
+Bounded scores and values & Flat on arbitrary signed streams with uniform output slack away from zero, including a derived gap around zero. & 5\\
+Small margins are rare & Flat in expectation under a quantitative tail law and an indexed memory model. & 6\\
+Feasible BF16 outputs & Feasibility alone permits arbitrarily many forced output changes with variable-precision keys. & 7--8\\
+Synthetic tests & With escalation, all 19,721 cases passed. Key dimension was one. & 9\\
+\bottomrule
+\end{tabular}\endgroup
+\sshead{Cost and scope}
+Fix key dimension $d$ and value dimension $b$. Use exact real arithmetic, square root, exponential, comparisons and fixed-format rounding at unit cost. Where needed, we state extra indexing assumptions. State in real numbers is distinct from storage in bits. Dense fallback reads the retained rows in $\Theta(n(d+b))$ operations. A real-valued answer or a feasible finite projection is required for full delivery.
+
+These are proof drafts for individual heads. They give no measured GPU speedup, bit-complexity guarantee, or end-to-end language-model error guarantee. Pages 8 and 10 identify the outside results and review limitations.
+\newpage
+\hd{02 \quad A LIMIT OF THE ORIGINAL SUMMARY}{Where v2 loses information}
+V2 records a page's count, coordinatewise key sums, squares and extrema, and value sums and squared norms. Each statistic survives a permutation of values inside a page. The association between a key and its value can change completely.
+\sshead{Theorem 1 \enspace A linear read requirement}
+Use $B$ fixed residue pages. Put $M$ pairs of keys $(+1,-1)$ on each page and take $x=1$. Each pair has values $(0,1)$ or $(1,0)$. Let $P=BM=n/2$, $t$ count pairs of the second kind and $r=e^2$.
+\[
+ y(t)=\frac{1+(r-1)t/P}{1+r},\qquad
+ y(0)\simeq0.1192,\qquad y(P)\simeq0.8808 .
+\]
+The two endpoint streams have equal summaries and disjoint acceptable intervals. For example $1/8$ and $7/8$ are valid BF16 answers at their respective endpoints. No choice of slopes computed from those summaries alone can certify either stream against all consistent histories.
+
+Suppose a decoder may additionally probe individual rows. Run it on the all-low instance. After it touches $q$ different pairs, flip every untouched pair. The transcript stays unchanged even under adaptive probing. A common answer could only work if
+\[
+ 0.9\,y(P-q)\le 1.1\,y(0)
+ \quad\Longrightarrow\quad
+ q\ \ge\ P\left(1-\frac{2}{9(e^2-1)}\right)>0.965P.
+\]
+Hence more than $96.5\%$ of the pairs must be touched for guaranteed delivery. This counts at least one row per touched pair. It allows arbitrary key-only data but excludes additional state that records key--value associations. With fixed residue pages one infinite stream realizes this obstruction at every multiple of $2B$ by alternating keys within each page. A dense fallback at those prefixes incurs quadratic cumulative cost.
+\sshead{Why a first cross moment still fails}
+\[
+\begin{array}{c|rrrr|ccc}
+ k_i&-1&0&0&1&\sum v_i&\sum k_i v_i&\sum k_i^2v_i\\\hline
+ v_i^{(A)}&1&0&0&1&2&0&2\\
+ v_i^{(B)}&0&1&1&0&2&0&0
+\end{array}
+\]
+At $x=1$ the output ratio is $\cosh(1)>11/9$. The acceptable intervals again do not meet. Repeating the block on each page preserves the ambiguity. The quadratic joint moment distinguishes these inputs immediately.
+\highlight{\textbf{Design consequence.} Tighter bounds derived only from the same marginal statistics cannot resolve this pairing. Store joint moments on append. Other nonlinear summaries remain possible.}
+\newpage
+\hd{03 \quad A DETERMINISTIC POSITIVE RESULT}{A quadratic that keeps the 10\% gate}
+Assume $|s_i|\le1$ at each query, with an available shift $\xi$. For example, bounds on the coordinate box of keys give two projected endpoints in $O(d)$ time. Use their midpoint when the span is at most two. Define
+\[
+ p(s)=\frac{1024+1112s+469s^2}{1024},\qquad
+ L=\frac{14}{15},\quad U=\frac{76}{75},\qquad L\le e^{-s}p(s)\le U.
+\]
+Indeed $(e^{-s}p(s))'=e^{-s}(2-7s)(67s+44)/1024$. The extrema occur among the four points below. The last columns enclose $e^{-s}p(s)$ with outward rounding.
+\[
+\begin{array}{c|rrr}
+ s&1024p(s)&\text{lower}&\text{upper}\\\hline
+ -1&381&1.01139&1.01140\\
+ -44/67&496&0.93409&0.93410\\
+ 2/7&1380&1.01273&1.01274\\
+ 1&2605&0.93586&0.93587
+\end{array}
+\]
+The verifier bounds each exponential with a positive Taylor sum and a geometric remainder, using reciprocal intervals for negative arguments. No fitted decimal enters a decision.
+\sshead{Theorem 2 \enspace An all-prefix guarantee}
+Let $(\hatD,\hatN)=\sum_i p(s_i)(1,v_i)$, $\haty=\hatN/\hatD$ and set
+\[
+ \beta=\frac{2LU}{L^2+U^2}=\frac{2660}{2669},\qquad
+ \eta=\frac{U^2-L^2}{U^2+L^2}=\frac{219}{2669}.
+\]
+Denote exact normalized weights by $w_i$ and polynomial normalized weights by $q_i$. Then $q_i/w_i$ lies in $[L/U,U/L]$. Multiplying by $\beta$ centers this interval at one. Consequently $|\beta q_i-w_i|\le\eta w_i$.
+If $\langle v_i,v_j\rangle\ge0$ for all $i,j$, expansion of the squared norm gives
+\[
+ \norm{\beta\haty-y}^2
+ =\sum_{i,j}(\beta q_i-w_i)(\beta q_j-w_j)\langle v_i,v_j\rangle
+ \le \eta^2\norm y^2 .
+\]
+For a delivered $z$ with $\norm{z-\beta\haty}\le\rho\norm{\beta\haty}$ the full bound is
+\[
+ \boxed{\ \norm{z-y}\le[\eta+(1+\eta)\rho]\norm y\ },\qquad
+ \rho=\tfrac1{128}:\ \tfrac{3865}{42704}<0.09051,\quad
+ \rho=\tfrac1{64}:\ \tfrac{2113}{21352}<\tfrac1{10}.
+\]
+This includes exact zero. Pairwise nonnegative products are a structural promise. A fixed common orthant suffices and can be monitored on append. Testing every pair from scratch would lose the flat-cost guarantee. Page 11 gives a separate signed family that permits exact cancellation.
+\newpage
+\hd{04 \quad SIGNED VALUES}{Two checks on the returned vector}
+These tests accept or defer on individual queries without a sign promise. Let $a=1/U$, $c=1/L$, $m=(a+c)/2$, $h=(c-a)/2$ and $M=\sum_i p(s_i)|v_i|$, with absolute value taken coordinatewise. Keep the exact relative criterion
+\[
+ \norm{y-z}\le\tfrac1{10}\norm y
+ \quad\Longleftrightarrow\quad\norm{99N-100Dz}\le 10D\norm z .
+\]
+\sshead{Box test \enspace Two denominator endpoints}
+We have $D\in[a\hatD,c\hatD]$ and $|N_j-m\hatN_j|\le hM_j$. For each of the two endpoints $D'$ test
+\[
+ \sum_{j=1}^b\left(|99m\hatN_j-100D'z_j|+99hM_j\right)^2
+ \le100(D')^2\norm z^2 .
+\]
+The farthest coordinate is chosen independently. The norm minus $10D'\norm z$ is convex in $D'$ after maximizing over the numerator box. The two tests are exact for that outer box. The true joint set may be smaller.
+\sshead{Ball test \enspace Exploit the shared weights}
+Use $q_i=p(s_i)/\hatD$, $r_i=e^{s_i}/p(s_i)$, $t=\sum q_i r_i$ and
+$\sigma^2=\sum q_i\norm{v_i}^2-\norm{\haty}^2$. The covariance identity gives
+\[
+ y-\haty=\frac{\sum_i q_i(r_i-t)(v_i-\haty)}{t},\qquad
+ \norm{y-\haty}\le\sigma\frac{\sqrt{(c-t)(t-a)}}t
+ \le\frac{c-a}{2\sqrt{ca}}\sigma=\frac{3\sigma}{2\sqrt{1330}}=:R .
+\]
+The variance bound follows by averaging $(c-r_i)(r_i-a)\ge0$. The maximum is at $t=2ac/(a+c)$. Accept precisely when the entire ball passes
+\[
+ \boxed{\ \norm{99\haty-100z}+99 R\le10\norm z\ }.
+\]
+For a square-root-free implementation let $X=\norm{99\haty-100z}^2$, $Y=99^2R^2$, $H=100\norm z^2-X-Y$. Require $H\ge0$ before testing $H^2\ge4XY$. Exact scatter or outward bounds are essential.
+\highlight{\textbf{A signed sufficient family.} If $\sigma\le2\norm{\haty}$ and $\norm{z-\haty}\le\norm{\haty}/128$, the v2 fast gate passes because $11(3/\sqrt{1330}+1/128)<127/128$. This condition is checkable directly from the moments.}
+The box may use $z$ rounded from $\beta\haty$ and the ball may use $z$ rounded from $\haty$. Deliver only the vector whose own check passed.
+\newpage
+\hd{05 \quad GENERAL SIGNED INPUTS}{How much output margin suffices?}
+Let the admissible output set $\F$ be $\R^b$ or a fixed finite format containing zero. Write $\Pi_\F$ for exact Euclidean nearest projection and define the absolute slack
+\[
+ g(y)=\tfrac1{10}\norm y-\smin(y,\F).
+\]
+An answer exists exactly when $g(y)\ge0$. If $\norm{w-y}\le E$ and $z=\Pi_\F(w)$, the following sufficient test includes the final rounding error.
+\[
+ \norm{z-w}+E\le\tfrac1{10}(\norm w-E).
+\]
+Indeed $\norm y\ge\norm w-E$. Failure means $g(w)<11E/10$. The distance to a closed set is 1-Lipschitz, so failure implies $g(y)<11E/5$.
+\sshead{Theorem 3 \enspace Uniform relative slack permits flat delivery}
+Assume $|s_i|\le R_0$, $\norm{v_i}\le V$, and a fixed finite format with smallest nonzero vector norm $u>0$. Suppose every nonzero target has a representable answer of error at most $\rho\norm y$ for fixed $\rho<1/10$. Values can have arbitrary signs, and zero targets are allowed. Each nonzero target then has
+\[
+ \norm y\ge\mu=\frac{u}{1+\rho},\qquad g(y)\ge(1/10-\rho)\mu.
+\]
+Choose a positive polynomial kernel $p$ with relative interval $[L,U]$ so narrow that $E=V(U/L-1)$ satisfies $11E/5\le(1/10-\rho)\mu$. Such a fixed degree exists. For example, $p(s)=e^{-R_0}\sum_{j=0}^m(s+R_0)^j/j!$ has $U=1$ and $L=e^{-2R_0}\sum_{j=0}^m(2R_0)^j/j!\to1$ by differentiating the relative ratio. The normalized weight bounds on page 3 imply $\norm{\haty-y}\le E$ even for signed values.
+
+If $\norm{\haty}\le E$, return zero under the promise, since $2E<\mu$. Otherwise the test above must pass with $w=\haty$. This is a proof by promise. When the promise is unknown, a small approximation alone cannot certify exact zero.
+\sshead{What it costs}
+For $p(x^\top k-\xi)$ of degree $m$, maintain the sums
+\[
+ \sum_i k_i^\nu(1,v_i),\quad |\nu|\le m,\qquad
+ r_m=\binom{d+m}{m}.
+\]
+The multinomial expansion contracts these with query coefficients. Parent monomials require one multiplication each. For fixed $m$, cost is $O((b+1)r_m)$ per append and query, plus any shift computation. The signed tests add $|v_i|$ and $\norm{v_i}^2$ as features. Large degree or dimension can make these constants prohibitive.
+\newpage
+\hd{06 \quad AN EXPECTED-COST THEOREM}{Allow the margin to approach zero}
+\textbf{Theorem 4.} Suppose keys and queries lie in fixed boxes in $\R^d$, $\norm{v_i}\le V$, and logits lie in $[-R_0,R_0]$. Assume $g(y_n)\ge0$ always, and for constants $C,\alpha>0$ independent of $n$ and $u$,
+\[
+ \Prob(g(y_n)\le u)\le C(u^\alpha+1/n)\qquad(u>0).
+\]
+Then an indexed multilevel extension has worst-case $O(1)$ append and expected $O(1)$ read per prefix, including exact dense fallback. It retains $O(n)$ rows. It uses unit-cost grid indexing by floor on keys, array access and fixed-dimensional nearest projection. No independence across prefixes is required.
+
+\textbf{Schedule.} Put $q=\lceil1/\alpha\rceil$, $p=\lceil d(q+1)^2/\alpha\rceil$. For $t=1,2,\ldots$ emit $t^{q-1}$ consecutive blocks of length $t$. Current block length $T$ satisfies $n=\Theta(T^{q+1})$ outside the initial constant range. Level $j$ partitions the key box into $C_j=2^{dj}$ cells. Each completed block of length $t$ contributes to all levels with $C_j\le t$.
+
+Bucket its rows once at the finest such level. Store raw key moments through degree $p-1$ for mass and numerator. Sum child records bottom up. The number of records across all levels is $O(t)$. Merge into a fresh copy of the cumulative arrays during the next block, whose length is at least $t$. A fixed work budget per arrival suffices to build, copy and reclaim the arrays. Swap the completed copy atomically. At most two blocks remain pending, and the resident summaries use $O(T)$ records.
+
+\textbf{Certificate.} Visit levels $0$ through $J$, the largest index with $C_J^{q+1}\le T$. At level $j$ the missing rows are the initial $\sum_{t<C_j}t^q$ and the pending suffix, with union size $M\le3T$. Within each cell, expand the exponential about its center through degree $p-1$. Bounded queries give uniform error $A2^{-pj}$ per weight by Taylor's theorem. Sum with the stored moments. For $B=nA2^{-pj}+Me^{R_0}$ we have
+\[
+ |\widetilde D-D|\le B,\quad \norm{\widetilde N-N}\le VB,\quad
+ w=\frac{\widetilde N}{\max(\widetilde D,ne^{-R_0})},\quad
+ \norm{w-y}\le E_j=\frac{2VB}{ne^{-R_0}} .
+\]
+Clamping cannot increase denominator error. Apply the page 5 test at each level.
+
+\textbf{Accounting.} Failure at level $j$ has probability $O(2^{-p\alpha j}+1/T)$ since $\alpha q\ge1$. Thus $\sum_{j=1}^J C_j\Prob(\text{fail at }j-1)=O(1)$ as $p\alpha>d$. At $J$, $2^{-pJ}=O(n^{-1/\alpha})$. Pay $O(T)$ with probability $O(1/T)$ to add the missing rows exactly before clamping. Now $M=0$, so the remaining failure probability is $O(1/n)$, paying for an exact $O(n)$ scan. The probability assumption governs work only.
+\newpage
+\hd{07 \quad FEASIBLE OUTPUTS AT THE LIMIT}{A BF16 answer can force a switch}
+The example below has bounded scores, nonnegative BF16 values and an admissible BF16 vector at every query. Keys and queries are allowed increasing precision. We use mathematical BF16 with gradual underflow. In units of its smallest positive subnormal $u=2^{-133}$ all finite outputs are integers, and the small integers used below are representable.
+\[
+ b_0=(18,17,13,3,3)/4,\qquad y/u=b_0+s e_1,\qquad |s|\le1/2.
+\]
+Here $\norm{b_0}^2=50$. The closest output has last four coordinates $(4,3,1,1)$ in these units. Compare squared quantities.
+\[
+ \begin{aligned}
+ \text{nearest error}^2/u^2 &= 1/2-|s|+s^2,\\
+ \text{allowed error}^2/u^2 &=1/2+0.09s+0.01s^2,\\
+ \text{wrong first coordinate error}^2/u^2 &\ge1/2+|s|+s^2\qquad(s\ne0).
+ \end{aligned}
+\]
+The first coordinate must be $4u$ for $s<0$ and $5u$ for $s>0$. Both work at zero. Every nonzero sample below has strictly positive slack.
+\sshead{Build arbitrarily many alternations}
+For $m$ a positive power of two, put $M=16m^2$, $\delta=(64M)^{-m}$ and
+\[
+ P(t)=\prod_{\ell=1}^m(t-1-\ell/M)=\sum_{i=0}^m c_i t^i,\qquad
+ k_i^\pm=\tfrac14+\frac{i}{2m}\pm\delta c_i.
+\]
+Each key gets four values in units $u$. Use $(h,4,3,1,1)$ three times and $(h,5,4,0,0)$ once, with $h=5$ for plus and $h=4$ for minus. Thus $n=8(m+1)$. Since $\sum |c_i|\le3^m$, all keys lie in $(0,1)$. For scalar $x\in[0,1]$ the first-coordinate displacement equals
+\[
+ s(x)=\frac{\sum_i e^{xi/(2m)}\sinh(x\delta c_i)}
+ {2\sum_i e^{xi/(2m)}\cosh(x\delta c_i)}.
+\]
+At $x_j=2m(j+1/2)/M$, $0\le j\le m$, put $a=x_j/(2m)$. Since $1+a\le e^a\le1+a+a^2$ and $a^2<1/(4M)$, the distance to every root of $P$ is at least $1/(4M)$. The linear term in the numerator has sign $(-1)^{m-j}$ and magnitude at least $x_j\delta(4M)^{-m}$. The residual is at most $2(x_j\delta)^3 27^m$, using $|\sinh r-r|\le|r|^3$ for $|r|\le1$. Its ratio to the leading term is at most $2(108/(4096M))^m<1$. Thus the required BF16 choice alternates $m$ times.
+
+\textbf{Real-output variant.} Use just $m+1$ keys $1/4+i/(2m)$ and signed scalar values $c_i/4^m$ of magnitude at most one. The numerator is $e^{x/4}P(e^{x/(2m)})/4^m$. The same samples force alternating output signs even with exact real delivery.
+\newpage
+\hd{08 \quad A MODEL-SPECIFIC LOWER BOUND}{Why unrestricted flat reads fail}
+\textbf{Theorem 5.} Consider any finite preprocessing of the history, independent of the next scalar query. At query time allow $+,-,\times,/,\sqrt{\cdot},\exp$, comparisons, fixed finite-format rounding and table reads whose addresses are determined by the discrete execution trace and preprocessed data. Charge every operation. Branching has a fixed finite fan-out. Exclude real-to-unbounded-integer conversion, arbitrary bit extraction, free parallel lookup and oscillatory primitives.
+
+For the page 7 family, every always-correct decoder has worst-case query cost $\Omega(\sqrt{\log n})$ along these lengths. The same order holds for mean cost under the uniform distribution on the displayed queries, even with randomness and any fixed error probability below $1/2$. The actual Lantern gate permits no such errors.
+
+\sshead{Proof by counting connected components}
+Fix the preprocessed state and random choices. Truncate at $T$ operations and assign timeouts a fixed binary label. Classify by whether the first output exceeds $4.5u$ (or by sign in the real variant). There are at most $C^{T+1}$ traces for a constant $C$. On any one trace, memory reads reduce to constants or previously stored expressions. Introduce a real variable for each intermediate result. Arithmetic gates are polynomial equations of bounded degree. Enforce division by a nonzero divisor using an inverse witness. Encode square roots by squaring and a nonnegative constraint. Encode $f>0$ by $fw^2=1$ and $f\ge0$ by $f=w^2$. Split rounding at its finitely many thresholds, including ties.
+
+An exponential gate $b=e^a$ now uses the exponential of a single coordinate. These functions form a common Pfaffian chain on all of $\R^k$ of degree one, length $O(T+1)$, with $k=O(T+1)$ variables. Each trace is a projection of a common zero set of bounded-degree Pfaffian functions. The connected-component bound in Lotz and Natarajan, Theorem 1.2 [1], gives at most $2^{O((T+1)^2)}$ components. Projection preserves connectedness. Summing over traces bounds the number of constant label runs on the sorted samples by $K(T)\le2^{O((T+1)^2)}$. A qualitative proof is on page 12.
+
+A classifier with $K$ runs matches at most $(m+1+K)/2$ alternating labels. For mean cost $C_m$ and failure probability $\epsilon$ under the same samples, averaging over the coins and applying Markov's inequality gives
+\[
+ 1-\epsilon-C_m/T\le\tfrac12+\frac{K(T)}{2(m+1)} .
+\]
+Taking $T$ a sufficiently small constant times $\sqrt{\log(m+1)}$ proves the bound.
+\highlight{\textbf{Boundary.} The proof needs a variable-precision input family. With a fixed finite key alphabet one may instead sum exact counts and value sums per distinct key, then read all alphabet entries in length-independent time. The hidden factor can be astronomical.}
+\newpage
+\hd{09 \quad FINITE EVIDENCE}{What the exact checks recovered}
+Both grids use scalar keys, two value coordinates, and BF16 output rounded to nearest with ties to even. Each successful path was checked against a separate rational enclosure of the full exponential sum. We used the delivered vector in every comparison.
+\begin{center}\renewcommand{\arraystretch}{1.14}
+\begin{tabular}{@{}lrr@{}}\toprule
+\textbf{Certificate} & \textbf{Three-row grid} & \textbf{Signed prefixes}\\\midrule
+Total queries & 15,625 & 4,096\\
+Quadratic box & 9,281 & 181\\
+Quadratic ball & 13,473 & 383\\
+Both quadratic tests & 9,209 & 181\\
+\textbf{Either quadratic test} & \textbf{13,545} & \textbf{383}\\\midrule
+Additional at degree 4 & 1,968 & 2,270\\
+Additional at degree 5 & 104 & 1,407\\
+Additional at degree 6 & 0 & 36\\
+Additional at degree 7 & 8 & 0\\\midrule
+Unresolved after escalation & 0 & 0\\
+Disagreements with the dense check & 0 & 0\\\bottomrule
+\end{tabular}\end{center}
+\textbf{Grid.} Scores are $(-1,0,1)$. Each of six value components independently ranges over $\{-1,-1/2,0,1/2,1\}$. In v2's one-page enclosure, only the 25 constant triples pass. To see this, every nonconstant triple has $\sigma_v^2\ge1/18$ and the uniform variance of $e^s$ exceeds $9/10$. At an admissible minimum denominator, which is at most $3/2$ in page-average units, the v2 output ball therefore has squared radius greater than $2/100$. Its center has norm at most $\sqrt2$. The two antipodal extremes along the center direction cannot share a valid output. If the ball contains zero and another point the failure is immediate. This comparison is specific to the one-page outer set.
+
+\textbf{Prefixes.} The second set uses 64 streams of length 64, with $k\in\{-8,\dots,8\}/8$, $x\in\{\pm1,\dots,\pm4\}/4$ and the same signed value grid. All moments through degree 10 were maintained. The highest degree needed here was six. The two tests can propose different rounded answers. Overlap is counted once.
+
+\textbf{Escalation.} For degrees $j=3,\ldots,10$, try the ball test with $\sum_{i=0}^j s^i/i!$. The relative extrema occur at $-1,0,1$ by differentiating the relative ratio. Degree three recovered none. These controlled grids have tiny key alphabets and also admit exact lookup. They do not measure real-world fallback rates.
+\newpage
+\hd{10 \quad IMPLICATIONS AND CONTEXT}{What to build and what to test}
+\sshead{A practical order of operations}
+Maintain the original guarded summaries and try the joint quadratic only on heads with a favorable effective dimension or a validated low-dimensional representation. Charge any projection error before certifying. Test both signed bounds against their own rounded candidates. On failure, use a stronger summary only when it has been maintained, or scan exactly and check the final answer.
+
+The table counts monomials per feature channel. A direct implementation of the quadratic box and ball uses $2b+2$ channels. At $d=b=64$, it requires $278{,}850$ scalar slots before compensation or width overhead.
+\[
+\begin{array}{c|rrrr}
+ m &2&4&6&7\\\hline
+ r_m(1)&3&5&7&8\\
+ r_m(64)&2{,}145&814{,}385&131{,}115{,}985&1{,}329{,}890{,}705
+\end{array}
+\]
+For a fixed-degree attempt followed by a dense scan on every failure, expected work is $\Theta(1+np_n)$ at fixed dimensions. Record $np_n$ by length, along with output margins, score spans, moment precision, update time, state bytes and all fallback costs. A finite sweep alone cannot prove the asymptotic scaling.
+
+\sshead{Limits and review}
+A fixed output format may itself make delivery impossible. With two equal scores and scalar values $0,u$, where $u$ is the smallest positive representable value, the target $u/2$ has no admissible output. Page 7 deliberately avoids this failure. An all-finite input alphabet also changes the asymptotics. Exact enumeration ignores the growing bits in counters and assumes exact exponential arithmetic.
+
+This note contains new derivations for the project and reproducible finite checks. It has no formal kernel verification or independent expert review. No claim of priority. The external quantitative theorem in [1] is the only advanced ingredient in the growth rate on page 8.
+\sshead{Selected references}
+{\small
+[1] M. Lotz and A. Natarajan, \href{https://doi.org/10.48550/arXiv.2607.29267}{\emph{Khovanskii's Bezout-type Theorem for Pfaffian Functions}}, Theorem 1.2 (2026). The proof uses its bound for connected components of a common zero set.
+
+[2] A. Katharopoulos et al., \href{https://proceedings.mlr.press/v119/katharopoulos20a.html}{\emph{Transformers are RNNs}} (2020). T. Nauen et al., \href{https://arxiv.org/abs/2403.02920}{\emph{TaylorShift}} (2024). Background on recurrent feature sums and polynomial attention.
+
+[3] J. Chen et al., \href{https://arxiv.org/abs/2606.07205}{\emph{Towards Tight Bounds for Streaming Attention}} (2026). H. Kim and Y. Son, \href{https://doi.org/10.3390/math14234345}{\emph{Two-Read Linear Caches for Softmax Attention}} (2026). L. Haverbeck et al., \href{https://arxiv.org/abs/2609.37261}{\emph{Efficiently Approximating Attention Is Hard}} (2026). These study other error, query or complexity models.
+}
+
+\newpage
+\hd{A \quad ADDITIONAL POSITIVE FAMILY}{Flat through exact cancellation}
+A uniform lower bound on the output magnitude is unnecessary for some signed streams. Consider tokens supplied in the following order, with a base key $k$, an increment $h$ and a vector $v$.
+\[
+ (k,+v),\quad(k+2h,+v),\quad(k+h,-v),\quad(k+h,-v).
+\]
+Concatenate any number of such groups. Assume that the base vectors $v$ across groups have nonnegative pairwise dot products. The tokens within a group have both signs. An append-time check can verify this pattern for a known common orthant. Permit bounded queries of either sign. Choose a shift so that $r_i=x^\top k_i-\xi\in[0,A]$ with fixed $A$.
+
+\sshead{A second derivative controls the signed numerator}
+Let $r=x^\top k-\xi$ and $t=x^\top h$. For a twice differentiable function $f$ a completed group contributes the following scalar multiplier of $v$.
+\[
+ f(r)+f(r+2t)-2f(r+t)
+ =t^2\int_0^1\!\!\int_0^1 f''(r+(a+b)t)\,\dd a\,\dd b.
+\]
+The exponential gives exactly $e^r(e^t-1)^2$. For $P_m(r)=\sum_{i=0}^m r^i/i!$, $m\ge2$, we have $P_m''=P_{m-2}$. Throughout the integration domain,
+\[
+ L=e^{-A}P_{m-2}(A)\le\frac{P_{m-2}(s)}{e^s}
+ \le\frac{P_m(s)}{e^s}\le1 .
+\]
+Thus each polynomial contribution lies between $L$ times the exact contribution and the exact contribution. If $t=0$, both are exactly zero. After one or two arrivals in a group, all present terms have positive sign. After the third, the numerator is the completed expression plus one positive midpoint term. The same bound holds at every prefix.
+
+\sshead{Delivery and coverage}
+The denominator sums positive weights and obeys the same ratio bounds. Apply the argument on page 3 to the nonnegative multipliers of the base vectors using $U=1$. For any promised displacement $\rho<1/10$, choose a fixed degree with
+\[
+ \frac{1-L^2}{1+L^2}+
+ \frac{2\rho}{1+L^2}\le\tfrac1{10}.
+\]
+It exists since $L\to1$. The ordinary joint moments suffice. No per-query traversal of groups is needed. The guarantee holds for real delivery and for rounded vectors satisfying the stated displacement bound. A finite format can fail this last condition for a tiny nonzero target.
+\newpage
+\hd{B \quad TWO SUPPORTING ARGUMENTS}{Why adding memory alone can fail}
+\sshead{A direct obstruction for linear summaries}
+Fix $n$ scalar keys $k_i=i/n$, $0\le i<n$, and arbitrary signed real values $v_i\in[-1,1]$. Give the reader a rank-$r$ linear summary $Sv$ with coefficients fixed before the query, any key-only data, and adaptive probes of individual values. For all except finitely many $x\in[0,1]$, a deterministic reader correct on every stream must probe at least $n-r$ values on the all-zero input.
+
+Indeed $a(x)=(1,t,\ldots,t^{n-1})$, $t=e^{x/n}$, is the numerator row. If the zero transcript probes $J$, then $a(x)$ must lie in the span of the rows of $S$ and $\{e_i:i\in J\}$. Otherwise a scaled vector annihilated by this span gives the identical transcript and a nonzero target. When $|J|<n-r$ the span is proper. Its orthogonal complement supplies a nonzero polynomial of degree at most $n-1$ vanishing at every such $t$. There are only finitely many choices of $J$. This proof concerns real outputs. The v2 squared-norm statistic is nonlinear, so page 2 uses a different argument.
+
+\sshead{Qualitative alternation bound without a component theorem}
+On a fixed branch interval with poles and zero square roots separated off, arithmetic expressions are rational in $x$ and a finite tower of positive generators $u_j=\exp(R_j)$ or $\sqrt{R_j}$, with $R_j$ rational in earlier generators. The logarithmic derivative $u'_j/u_j$ is rational in the earlier generators by the chain rule.
+
+For bounded expression size the number of isolated zeros is bounded uniformly in the constants. Induct first on tower height and then on degree $m$ in the last generator $u$. The base is a polynomial in $x$. After clearing denominators write $P=\sum_{k=0}^m A_k u^k$. Drop identically zero leading coefficients. Cut at the boundedly many zeros of $A_m$ by the height induction. Differentiate $P/(A_m u^m)$ on each remaining interval. Multiplying by $A_m^2u^m$ gives
+\[
+ \sum_{k<m}\left(A'_k A_m-A_k A'_m+(k-m)(u'/u)A_k A_m\right)u^k .
+\]
+Clearing the earlier denominators leaves degree at most $m-1$ in $u$, with earlier degrees bounded by the fixed expression size and degree. Rolle's theorem bounds the original zeros on each piece. An identically zero derivative gives a constant quotient. Analyticity handles identities, and the finitely many cut points add a bounded count.
+
+Induct through the fixed number of instructions, splitting at sign tests, divisors, square-root boundaries and fixed rounding thresholds. Each split produces boundedly many subintervals and points. Thus fixed query time permits only boundedly many alternations. Page 8 uses [1] for a quantitative rate.
+\end{document}

@@ -1,0 +1,18 @@
+{
+  "byte_replayed": [
+    "pair",
+    "main",
+    "rotated",
+    "probe",
+    "gram",
+    "final",
+    "prefix"
+  ],
+  "checks": "pins, ROMs, controls, evidence joins",
+  "epsilon": "1/10",
+  "metrics": "c442d8a528242427269611774b49c4fd203e80977eaf469632db83a2b8615e4c",
+  "native_candidate": false,
+  "python": "3.12.16",
+  "status": "PASS",
+  "summary": "32706cbe485fea4a7eb67edc5f3c333cc6496fd4d4170925ab72e25cdcd3e213"
+}

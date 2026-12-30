@@ -1,0 +1,82 @@
+{
+  "28": {
+    "build5": {
+      "modes": 6,
+      "native_credit": false,
+      "reported_float_gaps": [
+        0.0,
+        65536.0,
+        65536.0
+      ],
+      "status": "three summary hashes and Q112 totals agree"
+    },
+    "ceil": 340282366920938463463374607431768211456,
+    "checkpoint9": {
+      "modes": 6,
+      "native_credit": false,
+      "reported_float_gaps": [
+        0.0,
+        65536.0,
+        65536.0
+      ],
+      "status": "three summary hashes and Q112 totals agree"
+    },
+    "floor": 340282366920938463463374607431768211455,
+    "near_gap": "680564733841876926926749214863536422911/10384593717069655257060992658440192",
+    "query": "5bb3d144511912709850882534f462a9667d6e022a4a23b758a711e16a285751",
+    "short_q112": "1/2",
+    "stored": "a7b9be88e1e9037b89906fcf81e2990dcb68ce60cbeaf44f81b5d311aadf9f3f",
+    "wire": "70b15b90653b2599be8bd2400a9c97667eac296fef0c97b47a47800d9c4c6884"
+  },
+  "29": {
+    "build5": {
+      "reason": "absent from focus table",
+      "status": "HOLD"
+    },
+    "ceil": 340282366920938463463374607431768211456,
+    "checkpoint9": {
+      "reason": "absent from focus table",
+      "status": "HOLD"
+    },
+    "floor": 340282366920938463463374607431768211455,
+    "near_gap": "680564733841876926926749214863536422911/10384593717069655257060992658440192",
+    "query": "5bb3d144511912709850882534f462a9667d6e022a4a23b758a711e16a285751",
+    "short_q112": "1/2",
+    "stored": "8e0f9ed264b11410d0845989492ad281ed324791e78a21f19a46df16423779c7",
+    "wire": "84870313d75525dfd9d99ca7de4342ee49f177c720c244d72a61de71ad2ae720"
+  },
+  "30": {
+    "build5": {
+      "reason": "absent from focus table",
+      "status": "HOLD"
+    },
+    "ceil": 340282366920938463463374607431768211456,
+    "checkpoint9": {
+      "reason": "absent from focus table",
+      "status": "HOLD"
+    },
+    "floor": 340282366920938463463374607431768211455,
+    "near_gap": "87112285931760246646623899502532662132735/1329227995784915872903807060280344576",
+    "query": "5bb3d144511912709850882534f462a9667d6e022a4a23b758a711e16a285751",
+    "short_q112": "1/256",
+    "stored": "625e36c91ebb6ce708e5442761a186b001808498851df3072caa9332555ab92e",
+    "wire": "d0893871bc3a3e3c29a5793479b5b678565499c03fcd4c7e0fd0cca3220f1ddc"
+  },
+  "31": {
+    "build5": {
+      "reason": "absent from focus table",
+      "status": "HOLD"
+    },
+    "ceil": 340282366920938463463374607431768211456,
+    "checkpoint9": {
+      "reason": "absent from focus table",
+      "status": "HOLD"
+    },
+    "floor": 340282366920938463463374607431768211455,
+    "near_gap": "87112285931760246646623899502532662132735/1329227995784915872903807060280344576",
+    "query": "5bb3d144511912709850882534f462a9667d6e022a4a23b758a711e16a285751",
+    "short_q112": "1/256",
+    "stored": "9f4f056696df29c13bd2f8d90a18b2d3f9afba031a4082ed5d723b8ef4c2146b",
+    "wire": "fdb37af01343ff43a03b7f7022e33e74aaf46474eddc65fb53bf718d85c58191"
+  }
+}

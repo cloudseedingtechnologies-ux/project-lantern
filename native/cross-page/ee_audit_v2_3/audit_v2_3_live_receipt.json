@@ -1,0 +1,300 @@
+{
+  "audit_target": "Project Lantern v2.3 — Mergeable Cross-Page Cancellation (H-Stack), 8-Byte Monotone Tight-Hull (H-Tight) & Lean 55 Flagships",
+  "formal_checks_summary": {
+    "axiom_signature_clusters": {
+      "Classical.choice,Quot.sound,propext": [
+        "LanternBuild5Soundness.absInt_mul",
+        "LanternBuild5Soundness.c2_scale_homogeneity",
+        "LanternBuild5Soundness.c2_zero_mean_omission_bound",
+        "LanternBuild5Soundness.page_dev_bound",
+        "LanternV726V28Proofs.v28_abel_prefix_ge_zero",
+        "LanternV726V28Proofs.v28_abel_prefix_nonneg"
+      ],
+      "NONE": [
+        "LanternV725AffineMultiAnchor.astra_v24_affine_10pct_exact_fraction",
+        "LanternV726V28Proofs.v26_billion_anchor_2term_remainder_bound",
+        "LanternV727V210V211Proofs.v211_m70_slack_check",
+        "LanternV727V210V211Proofs.v211_m94_slack_check"
+      ],
+      "Quot.sound,propext": [
+        "LanternBuild5Soundness.absInt_nonneg",
+        "LanternBuild5Soundness.absInt_triangle",
+        "LanternBuild5Soundness.c2_interval_pivot_distance_bound",
+        "LanternBuild5Soundness.c2_pivot_shift_identity",
+        "LanternBuild5Soundness.common_shift_dd_enclosure",
+        "LanternBuild5Soundness.exact_11E_gate_sufficiency",
+        "LanternBuild5Soundness.exact_zero_nonzero_target_impossible",
+        "LanternBuild5Soundness.naive_10E_gate_unsound",
+        "LanternBuild5Soundness.page_pivot_identity",
+        "LanternBuild5Soundness.two_stage_c2_budget_composition",
+        "LanternV7241Spectral.pow8_spectral_upper_bound",
+        "LanternV724Soundness.exact_99_100_10_equivalence",
+        "LanternV724Soundness.o_gd_projection_kink_bound",
+        "LanternV725AffineMultiAnchor.astra_v24_joint_ellipse_cs",
+        "LanternV725AffineMultiAnchor.exact_centroid_2m149_grid_monotonicity",
+        "LanternV726V28Proofs.v27_boundary_identity_11",
+        "LanternV726V28Proofs.v27_boundary_identity_9",
+        "LanternV726V28Proofs.v28_simplex_convex_cone_soundness",
+        "LanternV726V28Proofs.v28_unimodular_farey_min_denom",
+        "LanternV727V210V211Proofs.v210_cofactor_positivity",
+        "LanternV727V210V211Proofs.v210_exact_square_impossibility",
+        "LanternV727V210V211Proofs.v210_split_weight_full_sign_sound",
+        "LanternV727V210V211Proofs.v210_split_weight_high_sign_sound",
+        "LanternV727V210V211Proofs.v211_barrett_const_div_exact",
+        "LanternV727V210V211Proofs.v211_pow2_horner_eliminates_65th_division",
+        "LanternV728AdaptiveMmrTree.adaptive_mmr_subtree_skip_preserves_10pct_gate",
+        "LanternV728AdaptiveMmrTree.astra_10pct_opening_threshold_iff",
+        "LanternV728AdaptiveMmrTree.astra_appendable_suffix_separation",
+        "LanternV728AdaptiveMmrTree.astra_binomial_moment_inversion_m2",
+        "LanternV728AdaptiveMmrTree.astra_m2_block_moment_annihilation",
+        "LanternV728AdaptiveMmrTree.astra_signed_sum_disjoint_10pct",
+        "LanternV728AdaptiveMmrTree.direct_bin_histogram_residual_enclosure_sound",
+        "LanternV728AdaptiveMmrTree.mmr_aabb_interval_merge_sound",
+        "LanternV728AdaptiveMmrTree.mmr_chan_parallel_variance_exact",
+        "LanternV728AdaptiveMmrTree.mmr_chan_parallel_variance_monotone",
+        "LanternV729CrossPageCancellation.closed_512B_crosspage_zero_pigeonhole_obstruction",
+        "LanternV729CrossPageCancellation.monotone_divided_diff_subinterval_hull_sound",
+        "LanternV729CrossPageCancellation.outward_knot_avoidance_preserves_containment",
+        "LanternV729CrossPageCancellation.same_key_precancel_shrinks_interval_sound"
+      ],
+      "propext": [
+        "LanternBuild5Soundness.exact_general_tau_gate_sufficiency",
+        "LanternBuild5Soundness.outward_ratio_enclosure",
+        "LanternV7241Spectral.dual_c2_spectral_min_soundness",
+        "LanternV724Soundness.dual_c2_cauchy_schwarz_min_bound",
+        "LanternV724Soundness.moment_l2_ball_clamp_soundness",
+        "LanternV725AffineMultiAnchor.astra_v25_multi_anchor_selection_soundness"
+      ]
+    },
+    "by_module": {
+      "LanternCore.Build5Soundness": {
+        "classical_choice": 4,
+        "constructive": 12,
+        "sorryAx": 0,
+        "total": 16
+      },
+      "LanternCore.V7241Spectral": {
+        "classical_choice": 0,
+        "constructive": 2,
+        "sorryAx": 0,
+        "total": 2
+      },
+      "LanternCore.V724Soundness": {
+        "classical_choice": 0,
+        "constructive": 4,
+        "sorryAx": 0,
+        "total": 4
+      },
+      "LanternCore.V725AffineMultiAnchor": {
+        "classical_choice": 0,
+        "constructive": 4,
+        "sorryAx": 0,
+        "total": 4
+      },
+      "LanternCore.V726V28Proofs": {
+        "classical_choice": 2,
+        "constructive": 5,
+        "sorryAx": 0,
+        "total": 7
+      },
+      "LanternCore.V727V210V211Proofs": {
+        "classical_choice": 0,
+        "constructive": 8,
+        "sorryAx": 0,
+        "total": 8
+      },
+      "LanternCore.V728AdaptiveMmrTree": {
+        "classical_choice": 0,
+        "constructive": 10,
+        "sorryAx": 0,
+        "total": 10
+      },
+      "LanternCore.V729CrossPageCancellation": {
+        "classical_choice": 0,
+        "constructive": 4,
+        "sorryAx": 0,
+        "total": 4
+      }
+    },
+    "classical_choice_flagships": [
+      "LanternBuild5Soundness.absInt_mul",
+      "LanternBuild5Soundness.c2_scale_homogeneity",
+      "LanternBuild5Soundness.c2_zero_mean_omission_bound",
+      "LanternBuild5Soundness.page_dev_bound",
+      "LanternV726V28Proofs.v28_abel_prefix_ge_zero",
+      "LanternV726V28Proofs.v28_abel_prefix_nonneg"
+    ],
+    "constructive_flagships": 49,
+    "flagship_count": 55,
+    "formal_graph_sha256": "749cb1fc793a5c7d2b2fe5d619d620bfd9532c85b4dc89d7df0d7a3db47d03fc",
+    "gates": {
+      "axiom_scan_constructive_modules_clean": true,
+      "axiom_scan_standard_clean": true,
+      "core_path_guard_clean": true,
+      "no_project_axioms_clean": true,
+      "roots_guard_init_only_clean": true,
+      "trust_escape_scan_clean": true
+    },
+    "lean_version": "4.36.0",
+    "schema": "constellation.lean_checks_graph.v1",
+    "shared_whnfR_binder_heads": {
+      "And": 2,
+      "Eq": 5,
+      "LE.le": 31,
+      "LT.lt": 12,
+      "Not": 1,
+      "Or": 5
+    },
+    "sorryAx_flagships": []
+  },
+  "v2_1_evaluation": {
+    "bindings": {
+      "astra_v2_2_verification_receipt.json": "899cd0183db5475b3c320507604d281a87d51bbcc46a9dad512b555df7716d62",
+      "astralis_000001_000019_chain_audit.json": "a262513628da5012d0542d323704d83a4606537cc1e82947dc643122cd73ceaf",
+      "formal_checks_graph_55.json": "749cb1fc793a5c7d2b2fe5d619d620bfd9532c85b4dc89d7df0d7a3db47d03fc",
+      "v2_3_crosspage_ablation_and_prospective_receipt.json": "d4c562965161abab55386202d57eb3c8adaac8db97e5e89d1e6735dc64a5156a"
+    },
+    "claims": {
+      "claim.astralis_chain_000019_intact": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "astralis.chain.000001_000019"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "astralis.chain.000001_000019"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "astralis.chain.000001_000019"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.real_v72_production_gate": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "HOLD_OPEN",
+        "faults": [
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "claim.v2_3_crosspage_cancellation_and_tight_hull_verified": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "astra.v2_2.verified",
+            "v2_3.metered.ablation_896_and_prospective_256",
+            "v2_3.streaming_1m.mmr_scale"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "astra.v2_2.verified"
+          ],
+          [
+            "v2_3.metered.ablation_896_and_prospective_256"
+          ],
+          [
+            "v2_3.streaming_1m.mmr_scale"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "astra.v2_2.verified",
+            "v2_3.metered.ablation_896_and_prospective_256",
+            "v2_3.streaming_1m.mmr_scale"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.v2_3_lean_55_flagships_verified": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "lean.checks.55flagships"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "lean.checks.55flagships"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "lean.checks.55flagships"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      }
+    },
+    "engine_version": "2.1",
+    "evidence_core": {
+      "core_certified_claims": [
+        "claim.astralis_chain_000019_intact",
+        "claim.v2_3_crosspage_cancellation_and_tight_hull_verified",
+        "claim.v2_3_lean_55_flagships_verified"
+      ],
+      "core_excluded_claims": [
+        "claim.real_v72_production_gate"
+      ],
+      "core_roots": [
+        "astra.v2_2.verified",
+        "astralis.chain.000001_000019",
+        "lean.checks.55flagships",
+        "v2_3.metered.ablation_896_and_prospective_256",
+        "v2_3.streaming_1m.mmr_scale"
+      ],
+      "core_status_counts": {
+        "CORE_CHECKED": 3,
+        "HOLD_OPEN": 1
+      },
+      "quarantined_roots": []
+    },
+    "fault_summary": {
+      "accommodatedPart": {},
+      "circularPart": [],
+      "equivocal_collisions": {},
+      "equivocal_roots": [],
+      "inflatedPart": {},
+      "sealedB_unfalsifiable": [],
+      "shadowed_claims": [],
+      "shadowed_roots": [],
+      "shadowed_targets": {},
+      "unentailedPart": {
+        "claim.real_v72_production_gate": [
+          "missing_or_blocked_premises"
+        ]
+      }
+    },
+    "graph_version": "2.1",
+    "model_sha256": "899fa1ca3483acfd120076b2973ad59e5b79dced05ff90d9cb5e0986b41bade5",
+    "owed_count_total": 2
+  }
+}

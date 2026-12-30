@@ -1,0 +1,141 @@
+{
+  "track": "TrackC_Certification_SkippedPages_And_Hybrid",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "suites": [
+    {"fixture": "real_archived_176pages.bin", "centroid": "FP64", "n_heads": 44, "total_pages": 176, "soundness_violations": 0, "hyb_vs_m2_mismatch": 0, "hyb_kernel_p50_us": 14.30,
+      "hyb_prefix_stages": {"M0_cert": 0, "M3_cert": 0, "CertSkip_0sort": 176, "M2_cert": 0, "M2_fail": 0},
+      "variants": {
+        "M0_Orig": {"rad_debt": 81985.7964, "rad_red_pct": 0.00, "tot_debt": 99966.3389, "tot_red_pct": 0.00, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M1_UnwMed": {"rad_debt": 24358.9447, "rad_red_pct": 70.29, "tot_debt": 42915.7557, "tot_red_pct": 57.07, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M2a_Bitonic": {"rad_debt": 24358.9447, "rad_red_pct": 70.29, "tot_debt": 42915.7557, "tot_red_pct": 57.07, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M2b_Ballot32": {"rad_debt": 24358.9447, "rad_red_pct": 70.29, "tot_debt": 42915.7557, "tot_red_pct": 57.07, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M3_AstraMean": {"rad_debt": 24518.6658, "rad_red_pct": 70.09, "tot_debt": 43073.8796, "tot_red_pct": 56.91, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M4a_S8": {"rad_debt": 25076.9216, "rad_red_pct": 69.41, "tot_debt": 43626.5529, "tot_red_pct": 56.36, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M4b_S16": {"rad_debt": 24765.7759, "rad_red_pct": 69.79, "tot_debt": 43318.5186, "tot_red_pct": 56.67, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M4c_S32": {"rad_debt": 24458.7386, "rad_red_pct": 70.17, "tot_debt": 43014.5517, "tot_red_pct": 56.97, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M4d_RegMed4": {"rad_debt": 24399.4330, "rad_red_pct": 70.24, "tot_debt": 42955.8391, "tot_red_pct": 57.03, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M5_PrevReuse": {"rad_debt": 40337.2989, "rad_red_pct": 50.80, "tot_debt": 58734.3264, "tot_red_pct": 41.25, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0}
+      }
+    },
+    {"fixture": "real_archived_176pages.bin", "centroid": "BF16", "n_heads": 44, "total_pages": 176, "soundness_violations": 0, "hyb_vs_m2_mismatch": 0, "hyb_kernel_p50_us": 14.27,
+      "hyb_prefix_stages": {"M0_cert": 0, "M3_cert": 0, "CertSkip_0sort": 176, "M2_cert": 0, "M2_fail": 0},
+      "variants": {
+        "M0_Orig": {"rad_debt": 81985.1494, "rad_red_pct": 0.00, "tot_debt": 99967.2310, "tot_red_pct": 0.00, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M1_UnwMed": {"rad_debt": 24402.1426, "rad_red_pct": 70.24, "tot_debt": 42960.0543, "tot_red_pct": 57.03, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M2a_Bitonic": {"rad_debt": 24402.0466, "rad_red_pct": 70.24, "tot_debt": 42959.9593, "tot_red_pct": 57.03, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M2b_Ballot32": {"rad_debt": 24402.0466, "rad_red_pct": 70.24, "tot_debt": 42959.9593, "tot_red_pct": 57.03, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M3_AstraMean": {"rad_debt": 24559.4375, "rad_red_pct": 70.04, "tot_debt": 43115.7762, "tot_red_pct": 56.87, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M4a_S8": {"rad_debt": 25118.7315, "rad_red_pct": 69.36, "tot_debt": 43669.4773, "tot_red_pct": 56.32, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M4b_S16": {"rad_debt": 24807.9195, "rad_red_pct": 69.74, "tot_debt": 43361.7734, "tot_red_pct": 56.62, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M4c_S32": {"rad_debt": 24501.5848, "rad_red_pct": 70.11, "tot_debt": 43058.5021, "tot_red_pct": 56.93, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M4d_RegMed4": {"rad_debt": 24442.7890, "rad_red_pct": 70.19, "tot_debt": 43000.2942, "tot_red_pct": 56.99, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M5_PrevReuse": {"rad_debt": 40376.1701, "rad_red_pct": 50.75, "tot_debt": 58774.3415, "tot_red_pct": 41.21, "stage0_cert": 0, "k_pages_needed": 176, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0}
+      }
+    },
+    {"fixture": "lc16k_P128_LC_Realistic.bin", "centroid": "FP64", "n_heads": 9, "total_pages": 1152, "soundness_violations": 0, "hyb_vs_m2_mismatch": 0, "hyb_kernel_p50_us": 312.13,
+      "hyb_prefix_stages": {"M0_cert": 81, "M3_cert": 20, "CertSkip_0sort": 1048, "M2_cert": 0, "M2_fail": 3},
+      "variants": {
+        "M0_Orig": {"rad_debt": 399155.9625, "rad_red_pct": 0.00, "tot_debt": 543428.2089, "tot_red_pct": 0.00, "stage0_cert": 0, "k_pages_needed": 1071, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M1_UnwMed": {"rad_debt": 88620.4519, "rad_red_pct": 77.80, "tot_debt": 235998.0534, "tot_red_pct": 56.57, "stage0_cert": 0, "k_pages_needed": 1051, "pages_skipped": 20, "skip_pct": 1.87, "k_bytes_avoided": 327680, "v_bytes_avoided": 327680},
+        "M2a_Bitonic": {"rad_debt": 88620.4519, "rad_red_pct": 77.80, "tot_debt": 235998.0534, "tot_red_pct": 56.57, "stage0_cert": 0, "k_pages_needed": 1051, "pages_skipped": 20, "skip_pct": 1.87, "k_bytes_avoided": 327680, "v_bytes_avoided": 327680},
+        "M2b_Ballot32": {"rad_debt": 88620.4519, "rad_red_pct": 77.80, "tot_debt": 235998.0534, "tot_red_pct": 56.57, "stage0_cert": 0, "k_pages_needed": 1051, "pages_skipped": 20, "skip_pct": 1.87, "k_bytes_avoided": 327680, "v_bytes_avoided": 327680},
+        "M3_AstraMean": {"rad_debt": 89134.5967, "rad_red_pct": 77.67, "tot_debt": 236507.0567, "tot_red_pct": 56.48, "stage0_cert": 0, "k_pages_needed": 1051, "pages_skipped": 20, "skip_pct": 1.87, "k_bytes_avoided": 327680, "v_bytes_avoided": 327680},
+        "M4a_S8": {"rad_debt": 90378.5721, "rad_red_pct": 77.36, "tot_debt": 237738.5924, "tot_red_pct": 56.25, "stage0_cert": 0, "k_pages_needed": 1051, "pages_skipped": 20, "skip_pct": 1.87, "k_bytes_avoided": 327680, "v_bytes_avoided": 327680},
+        "M4b_S16": {"rad_debt": 90976.3590, "rad_red_pct": 77.21, "tot_debt": 238330.4014, "tot_red_pct": 56.14, "stage0_cert": 0, "k_pages_needed": 1051, "pages_skipped": 20, "skip_pct": 1.87, "k_bytes_avoided": 327680, "v_bytes_avoided": 327680},
+        "M4c_S32": {"rad_debt": 89306.7967, "rad_red_pct": 77.63, "tot_debt": 236677.5346, "tot_red_pct": 56.45, "stage0_cert": 0, "k_pages_needed": 1051, "pages_skipped": 20, "skip_pct": 1.87, "k_bytes_avoided": 327680, "v_bytes_avoided": 327680},
+        "M4d_RegMed4": {"rad_debt": 88705.3997, "rad_red_pct": 77.78, "tot_debt": 236082.1516, "tot_red_pct": 56.56, "stage0_cert": 0, "k_pages_needed": 1051, "pages_skipped": 20, "skip_pct": 1.87, "k_bytes_avoided": 327680, "v_bytes_avoided": 327680},
+        "M5_PrevReuse": {"rad_debt": 152927.7460, "rad_red_pct": 61.69, "tot_debt": 299662.2745, "tot_red_pct": 44.86, "stage0_cert": 0, "k_pages_needed": 1060, "pages_skipped": 11, "skip_pct": 1.03, "k_bytes_avoided": 180224, "v_bytes_avoided": 180224}
+      }
+    },
+    {"fixture": "lc16k_P128_LC_AdvSpiky.bin", "centroid": "FP64", "n_heads": 9, "total_pages": 1152, "soundness_violations": 0, "hyb_vs_m2_mismatch": 0, "hyb_kernel_p50_us": 311.97,
+      "hyb_prefix_stages": {"M0_cert": 63, "M3_cert": 25, "CertSkip_0sort": 1062, "M2_cert": 0, "M2_fail": 2},
+      "variants": {
+        "M0_Orig": {"rad_debt": 766203.8556, "rad_red_pct": 0.00, "tot_debt": 1039432.9912, "tot_red_pct": 0.00, "stage0_cert": 0, "k_pages_needed": 1089, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M1_UnwMed": {"rad_debt": 171928.5624, "rad_red_pct": 77.56, "tot_debt": 451100.4510, "tot_red_pct": 56.60, "stage0_cert": 0, "k_pages_needed": 1064, "pages_skipped": 25, "skip_pct": 2.30, "k_bytes_avoided": 409600, "v_bytes_avoided": 409600},
+        "M2a_Bitonic": {"rad_debt": 171928.5624, "rad_red_pct": 77.56, "tot_debt": 451100.4510, "tot_red_pct": 56.60, "stage0_cert": 0, "k_pages_needed": 1064, "pages_skipped": 25, "skip_pct": 2.30, "k_bytes_avoided": 409600, "v_bytes_avoided": 409600},
+        "M2b_Ballot32": {"rad_debt": 171928.5624, "rad_red_pct": 77.56, "tot_debt": 451100.4510, "tot_red_pct": 56.60, "stage0_cert": 0, "k_pages_needed": 1064, "pages_skipped": 25, "skip_pct": 2.30, "k_bytes_avoided": 409600, "v_bytes_avoided": 409600},
+        "M3_AstraMean": {"rad_debt": 172876.8519, "rad_red_pct": 77.44, "tot_debt": 452039.2576, "tot_red_pct": 56.51, "stage0_cert": 0, "k_pages_needed": 1064, "pages_skipped": 25, "skip_pct": 2.30, "k_bytes_avoided": 409600, "v_bytes_avoided": 409600},
+        "M4a_S8": {"rad_debt": 174845.1575, "rad_red_pct": 77.18, "tot_debt": 453987.8801, "tot_red_pct": 56.32, "stage0_cert": 0, "k_pages_needed": 1064, "pages_skipped": 25, "skip_pct": 2.30, "k_bytes_avoided": 409600, "v_bytes_avoided": 409600},
+        "M4b_S16": {"rad_debt": 175770.7584, "rad_red_pct": 77.06, "tot_debt": 454904.2251, "tot_red_pct": 56.24, "stage0_cert": 0, "k_pages_needed": 1064, "pages_skipped": 25, "skip_pct": 2.30, "k_bytes_avoided": 409600, "v_bytes_avoided": 409600},
+        "M4c_S32": {"rad_debt": 173125.9328, "rad_red_pct": 77.40, "tot_debt": 452285.8477, "tot_red_pct": 56.49, "stage0_cert": 0, "k_pages_needed": 1064, "pages_skipped": 25, "skip_pct": 2.30, "k_bytes_avoided": 409600, "v_bytes_avoided": 409600},
+        "M4d_RegMed4": {"rad_debt": 172106.1112, "rad_red_pct": 77.54, "tot_debt": 451276.2243, "tot_red_pct": 56.58, "stage0_cert": 0, "k_pages_needed": 1064, "pages_skipped": 25, "skip_pct": 2.30, "k_bytes_avoided": 409600, "v_bytes_avoided": 409600},
+        "M5_PrevReuse": {"rad_debt": 232728.4750, "rad_red_pct": 69.63, "tot_debt": 511292.3645, "tot_red_pct": 50.81, "stage0_cert": 0, "k_pages_needed": 1070, "pages_skipped": 19, "skip_pct": 1.74, "k_bytes_avoided": 311296, "v_bytes_avoided": 311296}
+      }
+    },
+    {"fixture": "lc16k_P128_LC_Flat.bin", "centroid": "FP64", "n_heads": 9, "total_pages": 1152, "soundness_violations": 0, "hyb_vs_m2_mismatch": 0, "hyb_kernel_p50_us": 312.13,
+      "hyb_prefix_stages": {"M0_cert": 78, "M3_cert": 18, "CertSkip_0sort": 1056, "M2_cert": 0, "M2_fail": 0},
+      "variants": {
+        "M0_Orig": {"rad_debt": 785057.7111, "rad_red_pct": 0.00, "tot_debt": 1086709.4150, "tot_red_pct": 0.00, "stage0_cert": 0, "k_pages_needed": 1074, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M1_UnwMed": {"rad_debt": 52471.3323, "rad_red_pct": 93.32, "tot_debt": 361448.9000, "tot_red_pct": 66.74, "stage0_cert": 0, "k_pages_needed": 1056, "pages_skipped": 18, "skip_pct": 1.68, "k_bytes_avoided": 294912, "v_bytes_avoided": 294912},
+        "M2a_Bitonic": {"rad_debt": 52471.3323, "rad_red_pct": 93.32, "tot_debt": 361448.9000, "tot_red_pct": 66.74, "stage0_cert": 0, "k_pages_needed": 1056, "pages_skipped": 18, "skip_pct": 1.68, "k_bytes_avoided": 294912, "v_bytes_avoided": 294912},
+        "M2b_Ballot32": {"rad_debt": 52471.3323, "rad_red_pct": 93.32, "tot_debt": 361448.9000, "tot_red_pct": 66.74, "stage0_cert": 0, "k_pages_needed": 1056, "pages_skipped": 18, "skip_pct": 1.68, "k_bytes_avoided": 294912, "v_bytes_avoided": 294912},
+        "M3_AstraMean": {"rad_debt": 52635.8045, "rad_red_pct": 93.30, "tot_debt": 361611.7275, "tot_red_pct": 66.72, "stage0_cert": 0, "k_pages_needed": 1056, "pages_skipped": 18, "skip_pct": 1.68, "k_bytes_avoided": 294912, "v_bytes_avoided": 294912},
+        "M4a_S8": {"rad_debt": 53623.7221, "rad_red_pct": 93.17, "tot_debt": 362589.7660, "tot_red_pct": 66.63, "stage0_cert": 0, "k_pages_needed": 1056, "pages_skipped": 18, "skip_pct": 1.68, "k_bytes_avoided": 294912, "v_bytes_avoided": 294912},
+        "M4b_S16": {"rad_debt": 53647.9942, "rad_red_pct": 93.17, "tot_debt": 362613.7953, "tot_red_pct": 66.63, "stage0_cert": 0, "k_pages_needed": 1056, "pages_skipped": 18, "skip_pct": 1.68, "k_bytes_avoided": 294912, "v_bytes_avoided": 294912},
+        "M4c_S32": {"rad_debt": 52836.8059, "rad_red_pct": 93.27, "tot_debt": 361810.7189, "tot_red_pct": 66.71, "stage0_cert": 0, "k_pages_needed": 1056, "pages_skipped": 18, "skip_pct": 1.68, "k_bytes_avoided": 294912, "v_bytes_avoided": 294912},
+        "M4d_RegMed4": {"rad_debt": 52540.2332, "rad_red_pct": 93.31, "tot_debt": 361517.1120, "tot_red_pct": 66.73, "stage0_cert": 0, "k_pages_needed": 1056, "pages_skipped": 18, "skip_pct": 1.68, "k_bytes_avoided": 294912, "v_bytes_avoided": 294912},
+        "M5_PrevReuse": {"rad_debt": 103981.2348, "rad_red_pct": 86.75, "tot_debt": 412443.7036, "tot_red_pct": 62.05, "stage0_cert": 0, "k_pages_needed": 1056, "pages_skipped": 18, "skip_pct": 1.68, "k_bytes_avoided": 294912, "v_bytes_avoided": 294912}
+      }
+    },
+    {"fixture": "lc32k_P256_LC_Realistic.bin", "centroid": "FP64", "n_heads": 9, "total_pages": 2304, "soundness_violations": 0, "hyb_vs_m2_mismatch": 0, "hyb_kernel_p50_us": 619.52,
+      "hyb_prefix_stages": {"M0_cert": 165, "M3_cert": 40, "CertSkip_0sort": 2092, "M2_cert": 0, "M2_fail": 7},
+      "variants": {
+        "M0_Orig": {"rad_debt": 827332.0344, "rad_red_pct": 0.00, "tot_debt": 1121257.7582, "tot_red_pct": 0.00, "stage0_cert": 0, "k_pages_needed": 2139, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M1_UnwMed": {"rad_debt": 183144.4424, "rad_red_pct": 77.86, "tot_debt": 483512.0421, "tot_red_pct": 56.88, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M2a_Bitonic": {"rad_debt": 183144.4424, "rad_red_pct": 77.86, "tot_debt": 483512.0421, "tot_red_pct": 56.88, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M2b_Ballot32": {"rad_debt": 183144.4424, "rad_red_pct": 77.86, "tot_debt": 483512.0421, "tot_red_pct": 56.88, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M3_AstraMean": {"rad_debt": 184092.7968, "rad_red_pct": 77.75, "tot_debt": 484450.9130, "tot_red_pct": 56.79, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M4a_S8": {"rad_debt": 186463.9167, "rad_red_pct": 77.46, "tot_debt": 486798.3217, "tot_red_pct": 56.58, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M4b_S16": {"rad_debt": 187761.5210, "rad_red_pct": 77.31, "tot_debt": 488082.9500, "tot_red_pct": 56.47, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M4c_S32": {"rad_debt": 184551.9640, "rad_red_pct": 77.69, "tot_debt": 484905.4885, "tot_red_pct": 56.75, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M4d_RegMed4": {"rad_debt": 183327.5912, "rad_red_pct": 77.84, "tot_debt": 483693.3595, "tot_red_pct": 56.86, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M5_PrevReuse": {"rad_debt": 312964.5371, "rad_red_pct": 62.17, "tot_debt": 612033.9358, "tot_red_pct": 45.42, "stage0_cert": 0, "k_pages_needed": 2117, "pages_skipped": 22, "skip_pct": 1.03, "k_bytes_avoided": 360448, "v_bytes_avoided": 360448}
+      }
+    },
+    {"fixture": "lc32k_P256_LC_Realistic.bin", "centroid": "BF16", "n_heads": 9, "total_pages": 2304, "soundness_violations": 0, "hyb_vs_m2_mismatch": 0, "hyb_kernel_p50_us": 619.52,
+      "hyb_prefix_stages": {"M0_cert": 165, "M3_cert": 40, "CertSkip_0sort": 2092, "M2_cert": 0, "M2_fail": 7},
+      "variants": {
+        "M0_Orig": {"rad_debt": 827321.3602, "rad_red_pct": 0.00, "tot_debt": 1121237.7781, "tot_red_pct": 0.00, "stage0_cert": 0, "k_pages_needed": 2139, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M1_UnwMed": {"rad_debt": 183507.8816, "rad_red_pct": 77.82, "tot_debt": 483862.4343, "tot_red_pct": 56.85, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M2a_Bitonic": {"rad_debt": 183507.2396, "rad_red_pct": 77.82, "tot_debt": 483861.7987, "tot_red_pct": 56.85, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M2b_Ballot32": {"rad_debt": 183507.2396, "rad_red_pct": 77.82, "tot_debt": 483861.7987, "tot_red_pct": 56.85, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M3_AstraMean": {"rad_debt": 184439.3497, "rad_red_pct": 77.71, "tot_debt": 484784.5877, "tot_red_pct": 56.76, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M4a_S8": {"rad_debt": 186819.5019, "rad_red_pct": 77.42, "tot_debt": 487140.9384, "tot_red_pct": 56.55, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M4b_S16": {"rad_debt": 188118.0474, "rad_red_pct": 77.26, "tot_debt": 488426.4984, "tot_red_pct": 56.44, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M4c_S32": {"rad_debt": 184911.1515, "rad_red_pct": 77.65, "tot_debt": 485251.6714, "tot_red_pct": 56.72, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M4d_RegMed4": {"rad_debt": 183691.5686, "rad_red_pct": 77.80, "tot_debt": 484044.2844, "tot_red_pct": 56.83, "stage0_cert": 0, "k_pages_needed": 2099, "pages_skipped": 40, "skip_pct": 1.87, "k_bytes_avoided": 655360, "v_bytes_avoided": 655360},
+        "M5_PrevReuse": {"rad_debt": 313296.1423, "rad_red_pct": 62.13, "tot_debt": 612352.8124, "tot_red_pct": 45.39, "stage0_cert": 0, "k_pages_needed": 2117, "pages_skipped": 22, "skip_pct": 1.03, "k_bytes_avoided": 360448, "v_bytes_avoided": 360448}
+      }
+    },
+    {"fixture": "lc32k_P256_LC_AdvSpiky.bin", "centroid": "FP64", "n_heads": 9, "total_pages": 2304, "soundness_violations": 0, "hyb_vs_m2_mismatch": 0, "hyb_kernel_p50_us": 619.52,
+      "hyb_prefix_stages": {"M0_cert": 135, "M3_cert": 44, "CertSkip_0sort": 2122, "M2_cert": 0, "M2_fail": 3},
+      "variants": {
+        "M0_Orig": {"rad_debt": 1559091.6656, "rad_red_pct": 0.00, "tot_debt": 2110929.3757, "tot_red_pct": 0.00, "stage0_cert": 0, "k_pages_needed": 2169, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M1_UnwMed": {"rad_debt": 349368.0533, "rad_red_pct": 77.59, "tot_debt": 913302.9996, "tot_red_pct": 56.73, "stage0_cert": 0, "k_pages_needed": 2125, "pages_skipped": 44, "skip_pct": 2.03, "k_bytes_avoided": 720896, "v_bytes_avoided": 720896},
+        "M2a_Bitonic": {"rad_debt": 349368.0533, "rad_red_pct": 77.59, "tot_debt": 913302.9996, "tot_red_pct": 56.73, "stage0_cert": 0, "k_pages_needed": 2125, "pages_skipped": 44, "skip_pct": 2.03, "k_bytes_avoided": 720896, "v_bytes_avoided": 720896},
+        "M2b_Ballot32": {"rad_debt": 349368.0533, "rad_red_pct": 77.59, "tot_debt": 913302.9996, "tot_red_pct": 56.73, "stage0_cert": 0, "k_pages_needed": 2125, "pages_skipped": 44, "skip_pct": 2.03, "k_bytes_avoided": 720896, "v_bytes_avoided": 720896},
+        "M3_AstraMean": {"rad_debt": 351263.5443, "rad_red_pct": 77.47, "tot_debt": 915179.5357, "tot_red_pct": 56.65, "stage0_cert": 0, "k_pages_needed": 2125, "pages_skipped": 44, "skip_pct": 2.03, "k_bytes_avoided": 720896, "v_bytes_avoided": 720896},
+        "M4a_S8": {"rad_debt": 355244.1115, "rad_red_pct": 77.21, "tot_debt": 919120.2971, "tot_red_pct": 56.46, "stage0_cert": 0, "k_pages_needed": 2125, "pages_skipped": 44, "skip_pct": 2.03, "k_bytes_avoided": 720896, "v_bytes_avoided": 720896},
+        "M4b_S16": {"rad_debt": 357380.6881, "rad_red_pct": 77.08, "tot_debt": 921235.5080, "tot_red_pct": 56.36, "stage0_cert": 0, "k_pages_needed": 2125, "pages_skipped": 44, "skip_pct": 2.03, "k_bytes_avoided": 720896, "v_bytes_avoided": 720896},
+        "M4c_S32": {"rad_debt": 351864.4916, "rad_red_pct": 77.43, "tot_debt": 915774.4734, "tot_red_pct": 56.62, "stage0_cert": 0, "k_pages_needed": 2125, "pages_skipped": 44, "skip_pct": 2.03, "k_bytes_avoided": 720896, "v_bytes_avoided": 720896},
+        "M4d_RegMed4": {"rad_debt": 349728.6469, "rad_red_pct": 77.57, "tot_debt": 913659.9872, "tot_red_pct": 56.72, "stage0_cert": 0, "k_pages_needed": 2125, "pages_skipped": 44, "skip_pct": 2.03, "k_bytes_avoided": 720896, "v_bytes_avoided": 720896},
+        "M5_PrevReuse": {"rad_debt": 471101.4023, "rad_red_pct": 69.78, "tot_debt": 1033819.0150, "tot_red_pct": 51.03, "stage0_cert": 0, "k_pages_needed": 2134, "pages_skipped": 35, "skip_pct": 1.61, "k_bytes_avoided": 573440, "v_bytes_avoided": 573440}
+      }
+    },
+    {"fixture": "lc32k_P256_LC_Flat.bin", "centroid": "FP64", "n_heads": 9, "total_pages": 2304, "soundness_violations": 0, "hyb_vs_m2_mismatch": 0, "hyb_kernel_p50_us": 619.52,
+      "hyb_prefix_stages": {"M0_cert": 159, "M3_cert": 39, "CertSkip_0sort": 2106, "M2_cert": 0, "M2_fail": 0},
+      "variants": {
+        "M0_Orig": {"rad_debt": 1588751.3892, "rad_red_pct": 0.00, "tot_debt": 2196618.1947, "tot_red_pct": 0.00, "stage0_cert": 0, "k_pages_needed": 2145, "pages_skipped": 0, "skip_pct": 0.00, "k_bytes_avoided": 0, "v_bytes_avoided": 0},
+        "M1_UnwMed": {"rad_debt": 106011.7085, "rad_red_pct": 93.33, "tot_debt": 728705.9108, "tot_red_pct": 66.83, "stage0_cert": 0, "k_pages_needed": 2106, "pages_skipped": 39, "skip_pct": 1.82, "k_bytes_avoided": 638976, "v_bytes_avoided": 638976},
+        "M2a_Bitonic": {"rad_debt": 106011.7085, "rad_red_pct": 93.33, "tot_debt": 728705.9108, "tot_red_pct": 66.83, "stage0_cert": 0, "k_pages_needed": 2106, "pages_skipped": 39, "skip_pct": 1.82, "k_bytes_avoided": 638976, "v_bytes_avoided": 638976},
+        "M2b_Ballot32": {"rad_debt": 106011.7085, "rad_red_pct": 93.33, "tot_debt": 728705.9108, "tot_red_pct": 66.83, "stage0_cert": 0, "k_pages_needed": 2106, "pages_skipped": 39, "skip_pct": 1.82, "k_bytes_avoided": 638976, "v_bytes_avoided": 638976},
+        "M3_AstraMean": {"rad_debt": 106340.0430, "rad_red_pct": 93.31, "tot_debt": 729030.9620, "tot_red_pct": 66.81, "stage0_cert": 0, "k_pages_needed": 2106, "pages_skipped": 39, "skip_pct": 1.82, "k_bytes_avoided": 638976, "v_bytes_avoided": 638976},
+        "M4a_S8": {"rad_debt": 108293.8567, "rad_red_pct": 93.18, "tot_debt": 730965.2376, "tot_red_pct": 66.72, "stage0_cert": 0, "k_pages_needed": 2106, "pages_skipped": 39, "skip_pct": 1.82, "k_bytes_avoided": 638976, "v_bytes_avoided": 638976},
+        "M4b_S16": {"rad_debt": 108445.3219, "rad_red_pct": 93.17, "tot_debt": 731115.1882, "tot_red_pct": 66.72, "stage0_cert": 0, "k_pages_needed": 2106, "pages_skipped": 39, "skip_pct": 1.82, "k_bytes_avoided": 638976, "v_bytes_avoided": 638976},
+        "M4c_S32": {"rad_debt": 106767.9325, "rad_red_pct": 93.28, "tot_debt": 729454.5726, "tot_red_pct": 66.79, "stage0_cert": 0, "k_pages_needed": 2106, "pages_skipped": 39, "skip_pct": 1.82, "k_bytes_avoided": 638976, "v_bytes_avoided": 638976},
+        "M4d_RegMed4": {"rad_debt": 106150.9243, "rad_red_pct": 93.32, "tot_debt": 728843.7345, "tot_red_pct": 66.82, "stage0_cert": 0, "k_pages_needed": 2106, "pages_skipped": 39, "skip_pct": 1.82, "k_bytes_avoided": 638976, "v_bytes_avoided": 638976},
+        "M5_PrevReuse": {"rad_debt": 209505.9752, "rad_red_pct": 86.81, "tot_debt": 831165.2349, "tot_red_pct": 62.16, "stage0_cert": 0, "k_pages_needed": 2109, "pages_skipped": 36, "skip_pct": 1.68, "k_bytes_avoided": 589824, "v_bytes_avoided": 589824}
+      }
+    }
+  ]
+}

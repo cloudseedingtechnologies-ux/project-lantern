@@ -1,0 +1,202 @@
+[
+  {
+    "feasible": "POSSIBLE",
+    "name": "refill00",
+    "nearest": "8001 0001 0001 8001",
+    "q": -1,
+    "raw": "86c06b06d65eeb317c8620e537322dc782d61b4ffb73db36b77d9fe3327de96e",
+    "readers": {
+      "factor": {
+        "packet": "5a82b0ec53fb8e6bd269047044d4ba44578a7a49efcc6760510f6274fbe36a17",
+        "status": "YES",
+        "words": "8001 0001 0001 8001"
+      },
+      "side": {
+        "packet": "5a82b0ec53fb8e6bd269047044d4ba44578a7a49efcc6760510f6274fbe36a17",
+        "status": "YES",
+        "words": "8001 0001 0001 8001"
+      },
+      "zero": {
+        "packet": "5a82b0ec53fb8e6bd269047044d4ba44578a7a49efcc6760510f6274fbe36a17",
+        "status": "YES",
+        "words": "8001 0001 0001 8001"
+      }
+    },
+    "scope": "All"
+  },
+  {
+    "feasible": "IMPOSSIBLE",
+    "name": "refill01",
+    "nearest": "8001 0001 0001 8001",
+    "q": -1,
+    "raw": "8f6e637e3b3981c3b9e70faddc76b43d642525092071fc0c8a4c6a30f958a0d7",
+    "readers": {
+      "factor": {
+        "packet": "00f02f3f103b7556a3a222c7282a88c0d2ad34a6109959de420f2f9712171e8a",
+        "status": "IMPOSSIBLE",
+        "words": ""
+      },
+      "side": {
+        "packet": "00f02f3f103b7556a3a222c7282a88c0d2ad34a6109959de420f2f9712171e8a",
+        "status": "IMPOSSIBLE",
+        "words": ""
+      },
+      "zero": {
+        "packet": "00f02f3f103b7556a3a222c7282a88c0d2ad34a6109959de420f2f9712171e8a",
+        "status": "IMPOSSIBLE",
+        "words": ""
+      }
+    },
+    "scope": "All"
+  },
+  {
+    "feasible": "POSSIBLE",
+    "name": "refill40",
+    "nearest": "8001 0000 8000 8001",
+    "q": 1,
+    "raw": "f8cf4f5624d2e5f0bc253ce004104d20f048529c5722e7e91257dc9c639e9e19",
+    "readers": {
+      "factor": {
+        "packet": "8906abd4623dee80bc442d798958335333afa8bdc82e25c039b1e3f7a658965e",
+        "status": "YES",
+        "words": "8001 0000 0000 8001"
+      },
+      "side": {
+        "packet": "8906abd4623dee80bc442d798958335333afa8bdc82e25c039b1e3f7a658965e",
+        "status": "YES",
+        "words": "8001 0000 0000 8001"
+      },
+      "zero": {
+        "packet": "8906abd4623dee80bc442d798958335333afa8bdc82e25c039b1e3f7a658965e",
+        "status": "YES",
+        "words": "8001 0000 8000 8001"
+      }
+    },
+    "scope": "All"
+  },
+  {
+    "feasible": "IMPOSSIBLE",
+    "name": "refill57",
+    "nearest": "0001 8001 8000 0000",
+    "q": 1,
+    "raw": "5325f17a5096a1b81f0c6442c1b9f364f3db5a1db49deae2ad161e10eb66891e",
+    "readers": {
+      "factor": {
+        "packet": "d848fecdcf2334c66c0c097ce5281dcf042582d5ee0c5773e1f634aecb29fc5b",
+        "status": "IMPOSSIBLE",
+        "words": ""
+      },
+      "side": {
+        "packet": "d848fecdcf2334c66c0c097ce5281dcf042582d5ee0c5773e1f634aecb29fc5b",
+        "status": "IMPOSSIBLE",
+        "words": ""
+      },
+      "zero": {
+        "packet": "d848fecdcf2334c66c0c097ce5281dcf042582d5ee0c5773e1f634aecb29fc5b",
+        "status": "IMPOSSIBLE",
+        "words": ""
+      }
+    },
+    "scope": "All"
+  },
+  {
+    "feasible": "POSSIBLE",
+    "name": "relay38",
+    "nearest": "3f01 0000 bf80 3f01",
+    "q": -1,
+    "raw": "12d84210acf34888ea9d187120f087d9b63b5ea9d86897ff57af36e274ce3538",
+    "readers": {
+      "factor": {
+        "packet": "eb32562305ce136c89bf2e2b251e5059b3fd014155d968dbadd7815ea65b5f37",
+        "status": "YES",
+        "words": "3f00 0000 bf80 3f02"
+      },
+      "side": {
+        "packet": "8e126a1286906087773369c35f3e71dbb81797a12a4d7a5330afa5c9ca467766",
+        "status": "YES",
+        "words": "3f01 0000 bf80 3f01"
+      },
+      "zero": {
+        "packet": "8e126a1286906087773369c35f3e71dbb81797a12a4d7a5330afa5c9ca467766",
+        "status": "YES",
+        "words": "3f01 0000 bf80 3f01"
+      }
+    },
+    "scope": "RelayGrid"
+  },
+  {
+    "feasible": "POSSIBLE",
+    "name": "side10",
+    "nearest": "3eff 3f80 8000 bf00",
+    "q": -1,
+    "raw": "a170a780fdaa8ca433d5c93efd0bdd8348ae62d2d4bfdc6fa3e93fc243ebaa22",
+    "readers": {
+      "factor": {
+        "packet": "80bca1461e9a194b8a1bf0a0634a48c0ecd65521c2feca766a443eaf6b01abbe",
+        "status": "YES",
+        "words": "3f00 3f80 0000 bf01"
+      },
+      "side": {
+        "packet": "7dfee8ff09d6b461244b944fcb7421546695d9a57e4952c8c09ff7c23c534304",
+        "status": "YES",
+        "words": "3eff 3f80 0000 bf00"
+      },
+      "zero": {
+        "packet": "5e503180650681a1c17d30b337949ab97614bf457e3d1fc07a3b4fe083c1b6cc",
+        "status": "YES",
+        "words": "3eff 3f80 8000 bf00"
+      }
+    },
+    "scope": "Side"
+  },
+  {
+    "feasible": "POSSIBLE",
+    "name": "side10",
+    "nearest": "3f00 3f80 0000 bf01",
+    "q": 2,
+    "raw": "a170a780fdaa8ca433d5c93efd0bdd8348ae62d2d4bfdc6fa3e93fc243ebaa22",
+    "readers": {
+      "factor": {
+        "packet": "80bca1461e9a194b8a1bf0a0634a48c0ecd65521c2feca766a443eaf6b01abbe",
+        "status": "YES",
+        "words": "3eff 3f80 0000 bf00"
+      },
+      "side": {
+        "packet": "7dfee8ff09d6b461244b944fcb7421546695d9a57e4952c8c09ff7c23c534304",
+        "status": "YES",
+        "words": "3f00 3f80 0000 bf01"
+      },
+      "zero": {
+        "packet": "5e503180650681a1c17d30b337949ab97614bf457e3d1fc07a3b4fe083c1b6cc",
+        "status": "YES",
+        "words": "3f00 3f80 0000 bf01"
+      }
+    },
+    "scope": "Side"
+  },
+  {
+    "feasible": "POSSIBLE",
+    "name": "zero00",
+    "nearest": "0000 8000 3f80 0000",
+    "q": -1,
+    "raw": "cf9cd0d18858da59e049bb16bf550b4ceba8544115482ba59ef2648933a54370",
+    "readers": {
+      "factor": {
+        "packet": "7cd35e5dbe47d4c4d97fa2d8bd4dc53537a11630644ab4c23f4a8d4e37c4db1e",
+        "status": "YES",
+        "words": "0000 0000 3f80 0000"
+      },
+      "side": {
+        "packet": "7cd35e5dbe47d4c4d97fa2d8bd4dc53537a11630644ab4c23f4a8d4e37c4db1e",
+        "status": "YES",
+        "words": "0000 0000 3f80 0000"
+      },
+      "zero": {
+        "packet": "3c84232567376b9d9f2805a638bcfb2c458f3a8ba2744e0172a19465a69085e3",
+        "status": "YES",
+        "words": "0000 8000 3f80 0000"
+      }
+    },
+    "scope": "Fixed"
+  }
+]

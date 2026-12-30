@@ -1,0 +1,693 @@
+{
+  "bank": {
+    "address_count": 273,
+    "inner_bits": 489,
+    "loads": 342,
+    "logical_floors": "7dbf9a28e6e0fad5e76c6b1233c21acf6d38816300c4f16b0f5c703d5898f0ae",
+    "macro_bits": 494,
+    "maximum_upper_score": -1526,
+    "maximum_upper_ticks": 15,
+    "physical_rom": "5cd1be3fcc19663e585ff6d7b4039433eb3d0be2345f3c0c7e106bbd27f300e2",
+    "scores": 4097,
+    "tariff": 1368,
+    "unshifted_products_sha256": "ab428778f15abbc452df90cca019c71157d8553d2557258102defcf576de45ec"
+  },
+  "packets": {
+    "allzero": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 10635,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 0,
+      "full_trace_agreement": true,
+      "gate": "zero",
+      "initial_contact": 0,
+      "issued": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "largest_folded": 502,
+      "macro": 16,
+      "multiplier": 496,
+      "n": 1024,
+      "nearest": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "plan": [
+        348
+      ],
+      "result": "YES",
+      "scores": 512,
+      "width": 988,
+      "wire": "f552a4ecf1a451408062c006af653748cc87275377b56a2b284fa2663daac626",
+      "with_directional_preparation": {
+        "direction": true,
+        "mask": 0,
+        "online": 93,
+        "preparation": 93042,
+        "terms": 4,
+        "words": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "fixed": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 2,
+      "both_cuts": true,
+      "debits": 21418,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 7,
+      "full_trace_agreement": true,
+      "gate": "ordinary",
+      "initial_contact": 0,
+      "issued": [
+        16128,
+        16130,
+        48896,
+        15361
+      ],
+      "largest_folded": 508,
+      "macro": 16,
+      "multiplier": 502,
+      "n": 512,
+      "nearest": [
+        16128,
+        16130,
+        48896,
+        15361
+      ],
+      "plan": [
+        816
+      ],
+      "result": "YES",
+      "scores": 512,
+      "width": 994,
+      "wire": "0452ce96f1c33967b0844dc7176875ee6b6312391b0756e59f5b77cf0a9ab8ef",
+      "with_directional_preparation": {
+        "direction": false,
+        "mask": 0,
+        "online": 21418,
+        "preparation": 6269,
+        "terms": 0,
+        "words": [
+          16128,
+          16130,
+          48896,
+          15361
+        ]
+      }
+    },
+    "mass-1": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 21173,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 7,
+      "full_trace_agreement": true,
+      "gate": "ordinary",
+      "initial_contact": 0,
+      "issued": [
+        16256,
+        49024,
+        15360,
+        15299
+      ],
+      "largest_folded": 502,
+      "macro": 4,
+      "multiplier": 506,
+      "n": 1024,
+      "nearest": [
+        16256,
+        49024,
+        15360,
+        15299
+      ],
+      "plan": [
+        348
+      ],
+      "result": "YES",
+      "scores": 1024,
+      "width": 988,
+      "wire": "ff74a969a417a577aedfb3b639a15d87abaf352eff557b2a522779c3b36808d7",
+      "with_directional_preparation": {}
+    },
+    "mass1": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 21225,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 7,
+      "full_trace_agreement": true,
+      "gate": "ordinary",
+      "initial_contact": 0,
+      "issued": [
+        16256,
+        49024,
+        15360,
+        15131
+      ],
+      "largest_folded": 512,
+      "macro": 5,
+      "multiplier": 506,
+      "n": 1024,
+      "nearest": [
+        16256,
+        49024,
+        15360,
+        15131
+      ],
+      "plan": [
+        348
+      ],
+      "result": "YES",
+      "scores": 1024,
+      "width": 999,
+      "wire": "82c6dccfa04101d3b410200658aa98b8d07dbc51c6e0d1be3143c694a416c753",
+      "with_directional_preparation": {}
+    },
+    "mid": {
+      "alternative": {
+        "altered_final_row_detected": true,
+        "credits": 23446,
+        "remaining": 0,
+        "result": [
+          16128,
+          16130,
+          48896,
+          48898
+        ],
+        "start": 15159
+      },
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 2,
+      "both_cuts": true,
+      "debits": 22908,
+      "exact_cap": true,
+      "exact_repairs": 3,
+      "final_contact": 8,
+      "fixed": 0,
+      "full_trace_agreement": true,
+      "gate": "ordinary",
+      "initial_contact": 15,
+      "issued": [
+        16128,
+        16130,
+        48896,
+        48898
+      ],
+      "largest_folded": 508,
+      "macro": 16,
+      "multiplier": 502,
+      "n": 1024,
+      "nearest": [
+        16128,
+        16130,
+        48896,
+        48898
+      ],
+      "plan": [
+        348
+      ],
+      "result": "YES",
+      "scores": 512,
+      "width": 994,
+      "wire": "f1d9d93213c7fa0758ce1c3bd83a7cbd46d0803b4be8c398c84aa97857b42700",
+      "with_directional_preparation": {
+        "direction": true,
+        "mask": 0,
+        "online": 105,
+        "preparation": 93091,
+        "terms": 4,
+        "words": [
+          16128,
+          16130,
+          48896,
+          48898
+        ]
+      }
+    },
+    "permuted": {
+      "alternative": {
+        "altered_final_row_detected": true,
+        "credits": 23446,
+        "remaining": 0,
+        "result": [
+          16128,
+          16130,
+          48898,
+          48896
+        ],
+        "start": 15159
+      },
+      "bare_rne_delta": [
+        3
+      ],
+      "before_snap_rne_delta": 2,
+      "both_cuts": true,
+      "debits": 22909,
+      "exact_cap": true,
+      "exact_repairs": 3,
+      "final_contact": 8,
+      "fixed": 0,
+      "full_trace_agreement": true,
+      "gate": "ordinary",
+      "initial_contact": 15,
+      "issued": [
+        16128,
+        16130,
+        48898,
+        48897
+      ],
+      "largest_folded": 508,
+      "macro": 16,
+      "multiplier": 502,
+      "n": 1024,
+      "nearest": [
+        16128,
+        16130,
+        48898,
+        48896
+      ],
+      "plan": [
+        348
+      ],
+      "result": "YES",
+      "scores": 512,
+      "width": 994,
+      "wire": "3d5cc2c8a7d91eede21f6e3ebe74cec9ac852dea1f3c6e7c0c3bed173c746747",
+      "with_directional_preparation": {
+        "direction": true,
+        "mask": 0,
+        "online": 105,
+        "preparation": 93091,
+        "terms": 4,
+        "words": [
+          16128,
+          16130,
+          48898,
+          48896
+        ]
+      }
+    },
+    "sweep1024": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 21763,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 11,
+      "full_trace_agreement": true,
+      "gate": "ordinary",
+      "initial_contact": 0,
+      "issued": [
+        16256,
+        49024,
+        15895,
+        15232
+      ],
+      "largest_folded": 509,
+      "macro": 17,
+      "multiplier": 503,
+      "n": 1024,
+      "nearest": [
+        16256,
+        49024,
+        15895,
+        15232
+      ],
+      "plan": [
+        348
+      ],
+      "result": "YES",
+      "scores": 1024,
+      "width": 996,
+      "wire": "9ac26752dec54a14b438b89f2cd544febe257fbe40aca1890216ee8b527fc9e5",
+      "with_directional_preparation": {
+        "direction": false,
+        "mask": 0,
+        "online": 21763,
+        "preparation": 1034,
+        "terms": 0,
+        "words": [
+          16256,
+          49024,
+          15895,
+          15232
+        ]
+      }
+    },
+    "sweep552": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 23346,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 3,
+      "full_trace_agreement": true,
+      "gate": "ordinary",
+      "initial_contact": 0,
+      "issued": [
+        16256,
+        49024,
+        48288,
+        15141
+      ],
+      "largest_folded": 509,
+      "macro": 17,
+      "multiplier": 503,
+      "n": 552,
+      "nearest": [
+        16256,
+        49024,
+        48288,
+        15141
+      ],
+      "plan": [
+        816
+      ],
+      "result": "YES",
+      "scores": 552,
+      "width": 996,
+      "wire": "d307acaaa9f1ef6a6f1412b4aca9cb83d8d3df41c268bb8e744a7c3ebebc93e3",
+      "with_directional_preparation": {}
+    },
+    "sweep553": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 12068,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 3,
+      "full_trace_agreement": true,
+      "gate": "ordinary",
+      "initial_contact": 0,
+      "issued": [
+        16256,
+        49024,
+        48312,
+        15142
+      ],
+      "largest_folded": 509,
+      "macro": 17,
+      "multiplier": 503,
+      "n": 553,
+      "nearest": [
+        16256,
+        49024,
+        48312,
+        15142
+      ],
+      "plan": [
+        348
+      ],
+      "result": "YES",
+      "scores": 553,
+      "width": 996,
+      "wire": "30e2a354847d7321926127f32d3d09f7bbc48f7aef0a9b72d4328f39087cf921",
+      "with_directional_preparation": {}
+    },
+    "sweep768": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 16900,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 3,
+      "full_trace_agreement": true,
+      "gate": "ordinary",
+      "initial_contact": 0,
+      "issued": [
+        16256,
+        49024,
+        15934,
+        15223
+      ],
+      "largest_folded": 509,
+      "macro": 17,
+      "multiplier": 503,
+      "n": 768,
+      "nearest": [
+        16256,
+        49024,
+        15934,
+        15223
+      ],
+      "plan": [
+        348
+      ],
+      "result": "YES",
+      "scores": 768,
+      "width": 995,
+      "wire": "5ff90acd2e9a426be7221bb9cad3ef266265f62fbebf555aed50ea39fc59e4eb",
+      "with_directional_preparation": {}
+    },
+    "three": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 18062,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 11,
+      "full_trace_agreement": true,
+      "gate": "ordinary",
+      "initial_contact": 0,
+      "issued": [
+        16128,
+        48894,
+        15424,
+        0
+      ],
+      "largest_folded": 506,
+      "macro": 4,
+      "multiplier": 504,
+      "n": 1024,
+      "nearest": [
+        16128,
+        48894,
+        15424,
+        0
+      ],
+      "plan": [
+        348
+      ],
+      "result": "YES",
+      "scores": 1024,
+      "width": 993,
+      "wire": "8a79a1158b73d1d2b4e486520793e91112f42774da73007aa31d3ef1900fd2aa",
+      "with_directional_preparation": {}
+    },
+    "tiny1": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 12111,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 0,
+      "full_trace_agreement": true,
+      "gate": "tiny",
+      "initial_contact": 0,
+      "issued": [],
+      "largest_folded": 500,
+      "macro": 2,
+      "multiplier": 500,
+      "n": 960,
+      "nearest": [
+        0,
+        32768,
+        0,
+        32768
+      ],
+      "plan": [
+        348
+      ],
+      "result": "IMPOSSIBLE",
+      "scores": 480,
+      "width": 987,
+      "wire": "d0e15e1fa2033b7e185ec8a2735cba29a4c4e8051f1ced4339ff62a88034e884",
+      "with_directional_preparation": {}
+    },
+    "tiny2": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 12111,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 0,
+      "full_trace_agreement": true,
+      "gate": "tiny",
+      "initial_contact": 0,
+      "issued": [],
+      "largest_folded": 500,
+      "macro": 2,
+      "multiplier": 500,
+      "n": 960,
+      "nearest": [
+        0,
+        32768,
+        0,
+        32768
+      ],
+      "plan": [
+        348
+      ],
+      "result": "IMPOSSIBLE",
+      "scores": 480,
+      "width": 987,
+      "wire": "e4d346375a54ad07ef78daadc22b9cb1c4bb0fc9e0b5a74747b5d1d303fba15d",
+      "with_directional_preparation": {
+        "direction": false,
+        "mask": 0,
+        "online": 12116,
+        "preparation": 142213,
+        "terms": 4,
+        "words": []
+      }
+    },
+    "tiny3": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 12332,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 0,
+      "full_trace_agreement": true,
+      "gate": "strict",
+      "initial_contact": 0,
+      "issued": [],
+      "largest_folded": 500,
+      "macro": 2,
+      "multiplier": 500,
+      "n": 960,
+      "nearest": [
+        1,
+        32769,
+        1,
+        32769
+      ],
+      "plan": [
+        348
+      ],
+      "result": "IMPOSSIBLE",
+      "scores": 480,
+      "width": 987,
+      "wire": "6a2bc3f458f900196bc5d39813e302487fcbeb15026e28455ca0c7f44c8ff2db",
+      "with_directional_preparation": {}
+    },
+    "tiny4": {
+      "alternative": null,
+      "bare_rne_delta": [],
+      "before_snap_rne_delta": 0,
+      "both_cuts": true,
+      "debits": 12245,
+      "exact_cap": true,
+      "exact_repairs": 0,
+      "final_contact": 0,
+      "fixed": 0,
+      "full_trace_agreement": true,
+      "gate": "small",
+      "initial_contact": 0,
+      "issued": [
+        1,
+        32769,
+        1,
+        32769
+      ],
+      "largest_folded": 500,
+      "macro": 2,
+      "multiplier": 500,
+      "n": 960,
+      "nearest": [
+        1,
+        32769,
+        1,
+        32769
+      ],
+      "plan": [
+        348
+      ],
+      "result": "YES",
+      "scores": 480,
+      "width": 987,
+      "wire": "8723fda5c7016534560c94015626a10f4580d70ed38f5dce4b4e45fe421bad39",
+      "with_directional_preparation": {}
+    }
+  },
+  "pins": "a67996cde2ce926042f30d3a7766e914e98a5702bd5019cff643a5e4577d5533",
+  "selection": {
+    "by_active_fields": {
+      "2": {
+        "count_pairs": 0,
+        "first_possible_sites": null
+      },
+      "3": {
+        "count_pairs": 10274,
+        "first_possible_sites": 907
+      },
+      "4": {
+        "count_pairs": 74037,
+        "first_possible_sites": 692
+      },
+      "5": {
+        "count_pairs": 140481,
+        "first_possible_sites": 553
+      }
+    },
+    "checked": 10031,
+    "max_medium_reserve": 22756
+  },
+  "verification": {
+    "differs_from_rne_without_snap": 2560,
+    "signed_ties": 2560,
+    "tests": 7680,
+    "total_tick_sums": 524289
+  },
+  "word_rule": "IEEE BF16 round to nearest, ties to even, signed zero"
+}

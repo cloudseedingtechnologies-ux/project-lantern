@@ -1,0 +1,1842 @@
+{
+  "cheapest_at_32": {
+    "Branch102": 9,
+    "EagerReuse": 27,
+    "Strand": 60
+  },
+  "input_sha256": {
+    "calls.csv": "e9fcbc66f4a282b4d2f96168d55180c29c97970a9ff8cda8f0c802bf11ef6fd4",
+    "setup.csv": "2db7e8af758371671c6a9240839489b98d692cc148cd44aae0f5e31c830f282d"
+  },
+  "low_denominator_bits": [
+    256,
+    267
+  ],
+  "model": "one common initialization per arm, full distinct draw, no cache work",
+  "observations": {
+    "links": 2524,
+    "marked": 29,
+    "mask": 128,
+    "negative_link_divisors": 420,
+    "negative_link_numerators": 1324,
+    "negative_link_quotients": 1290,
+    "negative_ratios": 5157,
+    "ordinary": 2915,
+    "reverted": 0,
+    "selected_with_links": 34,
+    "streams": 96
+  },
+  "prefix_with_init": {
+    "Branch102": [
+      3554701,
+      3950915,
+      4330081,
+      4725830,
+      5111748,
+      5490846,
+      5860002,
+      6229134,
+      6608323,
+      7004259,
+      7390718,
+      7789962,
+      8179240,
+      8568426,
+      8937576,
+      9306740,
+      9675900,
+      10045062,
+      10424161,
+      10809817,
+      11195776,
+      11581692,
+      11950856,
+      12319952,
+      12699120,
+      13085169,
+      13488200,
+      13857366,
+      14226510,
+      14628946,
+      14998044,
+      15367228
+    ],
+    "EagerReuse": [
+      11269583,
+      11277557,
+      11285417,
+      11293236,
+      11301080,
+      11308893,
+      11316709,
+      11324530,
+      11332393,
+      11340358,
+      11348238,
+      11356167,
+      11364111,
+      11371947,
+      11379757,
+      11387581,
+      11395401,
+      11403223,
+      11411028,
+      11418900,
+      11426742,
+      11434634,
+      11442458,
+      11450267,
+      11458089,
+      11465956,
+      11473928,
+      11481754,
+      11489587,
+      11497408,
+      11505219,
+      11513063
+    ],
+    "Strand": [
+      3738795,
+      3993238,
+      4238539,
+      4494882,
+      4742277,
+      4984578,
+      5221795,
+      5458988,
+      5701921,
+      5956854,
+      6204618,
+      6461483,
+      6708930,
+      6957848,
+      7195059,
+      7432284,
+      7669505,
+      7906728,
+      8149728,
+      8397261,
+      8644697,
+      8892246,
+      9129471,
+      9366628,
+      9607158,
+      9854680,
+      10112832,
+      10350059,
+      10587264,
+      10844941,
+      11082100,
+      11319345
+    ]
+  },
+  "seed": "50f62445976299ec269867fd5d5f42ed2374a7853813854afa1146caf16228a7",
+  "streams": [
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "broad",
+      "first_strict_Strand_win_over_Branch": 7,
+      "name": "broad00",
+      "online_div_Branch": 160,
+      "raw": "11b102b6b5aadd46ddbcebbf2f1cb1a6f25338497b77db72a8a09a0ecaf07454",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 227982,
+        "EagerReuse": 137716,
+        "Strand": 208011
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "broad",
+      "first_strict_Strand_win_over_Branch": 7,
+      "name": "broad01",
+      "online_div_Branch": 160,
+      "raw": "310a23a9756d148c94a0a3ef89164a17d1d3ed8d3bc44c2fc5770897e4083ba2",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 228042,
+        "EagerReuse": 137776,
+        "Strand": 207746
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "broad",
+      "first_strict_Strand_win_over_Branch": 8,
+      "name": "broad02",
+      "online_div_Branch": 160,
+      "raw": "30496b4eacd3e331865c158a525db8da89c979bdee58cb7fd82963e02da110b5",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 228046,
+        "EagerReuse": 137780,
+        "Strand": 208431
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "broad",
+      "first_strict_Strand_win_over_Branch": 8,
+      "name": "broad03",
+      "online_div_Branch": 160,
+      "raw": "b3383f86c790614d6d5532f56c36bfa947adaa5a3e8aa900caca9ee25e56579c",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 228042,
+        "EagerReuse": 137776,
+        "Strand": 208753
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "broad",
+      "first_strict_Strand_win_over_Branch": 8,
+      "name": "broad04",
+      "online_div_Branch": 160,
+      "raw": "399f956bd933a874c055bb4b05e229ce33777877b9bfcd1805585e8fdd9fff65",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 228060,
+        "EagerReuse": 137794,
+        "Strand": 208836
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "broad",
+      "first_strict_Strand_win_over_Branch": 7,
+      "name": "broad05",
+      "online_div_Branch": 160,
+      "raw": "a93bf2cbc4ebca0416267d24bbc96e1198198892989fe6d80cb04b3de71a3034",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 228048,
+        "EagerReuse": 137782,
+        "Strand": 208077
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "broad",
+      "first_strict_Strand_win_over_Branch": 7,
+      "name": "broad06",
+      "online_div_Branch": 160,
+      "raw": "8d4809dac63fda8c6fa6ea6380f78f053d0cb1cce15e070cd4929a376e07ce0e",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 228018,
+        "EagerReuse": 137752,
+        "Strand": 207214
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "broad",
+      "first_strict_Strand_win_over_Branch": 8,
+      "name": "broad07",
+      "online_div_Branch": 160,
+      "raw": "08421e2293e1fbc2e6c4429e0b719c82778b8149794322463c4392046265a6ec",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 228088,
+        "EagerReuse": 137822,
+        "Strand": 208897
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "narrow",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "narrow00",
+      "online_div_Branch": 160,
+      "raw": "eb690413598c4453c6f0d4ae00005a4180cd7e8f15efb308958fc404d9282ee9",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 42905,
+        "EagerReuse": 73455,
+        "Strand": 42956
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "narrow",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "narrow01",
+      "online_div_Branch": 160,
+      "raw": "00890f1321462f5563f13d7b496760a0b561e569279c2bf05bacc993c750506e",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 40665,
+        "EagerReuse": 72450,
+        "Strand": 40695
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "narrow",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "narrow02",
+      "online_div_Branch": 160,
+      "raw": "d3c620076d29bcde36ce8b69855350a1bab572f79151141ac7bc8bbb13c94c8f",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 43341,
+        "EagerReuse": 72784,
+        "Strand": 43398
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "narrow",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "narrow03",
+      "online_div_Branch": 160,
+      "raw": "9134c7a9abcaca02f413a0a3772e99f68e6f549f18ac95b0785c5aed76211852",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 43113,
+        "EagerReuse": 73494,
+        "Strand": 43159
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "narrow",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "narrow04",
+      "online_div_Branch": 160,
+      "raw": "d21e2a077f66a4012e5c5be27d5b69316be8596bd4a4d6fa1780fd77cc43420f",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 43529,
+        "EagerReuse": 74196,
+        "Strand": 43587
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "narrow",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "narrow05",
+      "online_div_Branch": 160,
+      "raw": "f9376d2c8f532480310bf55532a4e32f790d4caf779b726b9cb19c9cd38d44f3",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 46239,
+        "EagerReuse": 74218,
+        "Strand": 46328
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "narrow",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "narrow06",
+      "online_div_Branch": 160,
+      "raw": "38bfc2c346cbcb7de5fa2790d03243ba4873cefa282ae94dcc4f00f529019f72",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 46075,
+        "EagerReuse": 75136,
+        "Strand": 46158
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "narrow",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "narrow07",
+      "online_div_Branch": 160,
+      "raw": "642d04e978fd4da6678ae64a5c1635ed93f9a42a7ce5507cd4e23e29881a15e3",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 48235,
+        "EagerReuse": 75434,
+        "Strand": 48348
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "rim",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "rim00",
+      "online_div_Branch": 160,
+      "raw": "a85ad06b3a278b2983c4ac0f89086ac2aae34364ec3555a8260d6d4a94fa53b3",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 100359,
+        "EagerReuse": 98662,
+        "Strand": 85065
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "rim",
+      "first_strict_Strand_win_over_Branch": 6,
+      "name": "rim01",
+      "online_div_Branch": 160,
+      "raw": "6457bfd651bd99cc2fdd812a61d972ef76b6470211fbcb34e477b4d6d50bede8",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 91453,
+        "EagerReuse": 103018,
+        "Strand": 85171
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "rim",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "rim02",
+      "online_div_Branch": 160,
+      "raw": "24b1f1f13ad2d75ca32ee3b98b90af9e723f655bf36d4976f938d77f542691cb",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 100996,
+        "EagerReuse": 98703,
+        "Strand": 86974
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "rim",
+      "first_strict_Strand_win_over_Branch": 5,
+      "name": "rim03",
+      "online_div_Branch": 160,
+      "raw": "c4bb39255e31db06c4ac8cf45e52dfa605b6d221236483c044a7a07cfc911b15",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 96069,
+        "EagerReuse": 103970,
+        "Strand": 86985
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "rim",
+      "first_strict_Strand_win_over_Branch": 4,
+      "name": "rim04",
+      "online_div_Branch": 160,
+      "raw": "e3cff47401ec33106572b9ac77a5c017be719001b6ca73d358167d3c28ca5be4",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 100607,
+        "EagerReuse": 101774,
+        "Strand": 87757
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "rim",
+      "first_strict_Strand_win_over_Branch": 9,
+      "name": "rim05",
+      "online_div_Branch": 160,
+      "raw": "ed69864aa2a4c88ca74faea41e160de2984d3c48a21c770d123c9d90625d3ce1",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 91255,
+        "EagerReuse": 105152,
+        "Strand": 87414
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "rim",
+      "first_strict_Strand_win_over_Branch": 4,
+      "name": "rim06",
+      "online_div_Branch": 160,
+      "raw": "fca960198e39299de7b10574e7a43ce1d48fee7981c8cce1df376688aa68a0e4",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 100800,
+        "EagerReuse": 100302,
+        "Strand": 88685
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "rim",
+      "first_strict_Strand_win_over_Branch": 6,
+      "name": "rim07",
+      "online_div_Branch": 160,
+      "raw": "e845092589a3f97b05a23a31a51061e7a44bae471b9907289f605a901a2038ce",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 97847,
+        "EagerReuse": 106708,
+        "Strand": 90060
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "unique",
+      "first_strict_Strand_win_over_Branch": 8,
+      "name": "unique00",
+      "online_div_Branch": 160,
+      "raw": "f919e116f97809eeb82c4294cc59e304a51d86ab44b8013ab07899eafc0c65cd",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 220060,
+        "EagerReuse": 137770,
+        "Strand": 203424
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "unique",
+      "first_strict_Strand_win_over_Branch": 7,
+      "name": "unique01",
+      "online_div_Branch": 160,
+      "raw": "29b8012a8e054bfc333448a14880e98a29af5421fc853205122d56cbe550dcb1",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 221502,
+        "EagerReuse": 137794,
+        "Strand": 202968
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "unique",
+      "first_strict_Strand_win_over_Branch": 7,
+      "name": "unique02",
+      "online_div_Branch": 160,
+      "raw": "71a15e74e53f38672f734198a40ed76a7abf0a0371f785ed09ca70d8b601feb0",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 221689,
+        "EagerReuse": 137693,
+        "Strand": 203328
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "unique",
+      "first_strict_Strand_win_over_Branch": 7,
+      "name": "unique03",
+      "online_div_Branch": 160,
+      "raw": "59bb3f5ab1ccff6173425757f0db8692a2db588f1e8f062964dcd86d9bedc050",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 222938,
+        "EagerReuse": 137750,
+        "Strand": 204002
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "unique",
+      "first_strict_Strand_win_over_Branch": 8,
+      "name": "unique04",
+      "online_div_Branch": 160,
+      "raw": "26695fbbca8a040e74e8b15f1c20623107479daac069545dd39dc51642b33ec9",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 222552,
+        "EagerReuse": 137754,
+        "Strand": 205290
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "unique",
+      "first_strict_Strand_win_over_Branch": 8,
+      "name": "unique05",
+      "online_div_Branch": 160,
+      "raw": "49f2b1aa51130fab6771d604238cb4c93bc54f8f9b332442b923661140cef666",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 223454,
+        "EagerReuse": 137689,
+        "Strand": 205831
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "unique",
+      "first_strict_Strand_win_over_Branch": 8,
+      "name": "unique06",
+      "online_div_Branch": 160,
+      "raw": "f6719ab827e15fc2934f0ec3ee00f968fe8207a7d9c780fa168f7dce0a656e79",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 224042,
+        "EagerReuse": 137764,
+        "Strand": 207246
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "unique",
+      "first_strict_Strand_win_over_Branch": 8,
+      "name": "unique07",
+      "online_div_Branch": 160,
+      "raw": "760a264db5469c1f1bd16646a3bf80a75441c5ba7f30d1a79981a34da3fedbb5",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 224752,
+        "EagerReuse": 137734,
+        "Strand": 206679
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "shared",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "shared00",
+      "online_div_Branch": 160,
+      "raw": "8ac8f7b5191e136eb1acb23bf41802739357ea1f0b3328b45f6362067d9f4a85",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 103684,
+        "EagerReuse": 100815,
+        "Strand": 73236
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "shared",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "shared01",
+      "online_div_Branch": 160,
+      "raw": "f201ce7d8d91179afbb82816767997a03c6b2851a1379ebb8a8fa24fa0623777",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 115669,
+        "EagerReuse": 105464,
+        "Strand": 80604
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "shared",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "shared02",
+      "online_div_Branch": 160,
+      "raw": "6c373992c989a35484e4329958dcfba8b2756b9af49e952fec860061cbaf435b",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 127453,
+        "EagerReuse": 111202,
+        "Strand": 88180
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "shared",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "shared03",
+      "online_div_Branch": 160,
+      "raw": "1f8a2554804b5cd6ed165c6731cdcac0ed3072f575aa93ba479f7ae272287d0c",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 143047,
+        "EagerReuse": 121582,
+        "Strand": 97313
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "shared",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "shared04",
+      "online_div_Branch": 160,
+      "raw": "65f463edc3ab3e2d28c9251c334870ef54ff81fb70f1a2142d6c85ddd79d7b1a",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 155685,
+        "EagerReuse": 123834,
+        "Strand": 105877
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "shared",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "shared05",
+      "online_div_Branch": 160,
+      "raw": "16d3df3a35526a6bebf0da658373aa258af566a52d78e7f0ed2a1173fa74f779",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 166898,
+        "EagerReuse": 126828,
+        "Strand": 113032
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "shared",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "shared06",
+      "online_div_Branch": 160,
+      "raw": "7acc2ae6f599fcc3d57b49b32f6d6ee7bd59f4cb231057417104a7967b8c86d1",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 177844,
+        "EagerReuse": 133142,
+        "Strand": 121030
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "shared",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "shared07",
+      "online_div_Branch": 160,
+      "raw": "8689d7c918a947db5bbebd1223436d68faac422352b02487edc6a6745d5edee2",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 191571,
+        "EagerReuse": 135645,
+        "Strand": 128465
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "reversal",
+      "first_strict_Strand_win_over_Branch": 4,
+      "name": "reversal00",
+      "online_div_Branch": 160,
+      "raw": "afc13606f863f751994d36f2faf9ffa4b96471af1c41006b46673d6035dcc5f7",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 186827,
+        "EagerReuse": 134057,
+        "Strand": 160609
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "reversal",
+      "first_strict_Strand_win_over_Branch": 4,
+      "name": "reversal01",
+      "online_div_Branch": 160,
+      "raw": "e230dc9757c0e12ebe8a2a0db285c041f08521db94302d84f5046f2e6681bbd8",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 186834,
+        "EagerReuse": 134065,
+        "Strand": 160496
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "reversal",
+      "first_strict_Strand_win_over_Branch": 4,
+      "name": "reversal02",
+      "online_div_Branch": 160,
+      "raw": "ec323ed553bb5049f1878e0684e797b02225af1686bd381d7dc28bfef06f09cd",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 186832,
+        "EagerReuse": 134587,
+        "Strand": 159654
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "reversal",
+      "first_strict_Strand_win_over_Branch": 4,
+      "name": "reversal03",
+      "online_div_Branch": 160,
+      "raw": "bf1102265935c3bca6e953d5259d15f3d100dad5c261756a5ea11990ca6f48a7",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 186826,
+        "EagerReuse": 134579,
+        "Strand": 159523
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "reversal",
+      "first_strict_Strand_win_over_Branch": 4,
+      "name": "reversal04",
+      "online_div_Branch": 160,
+      "raw": "6cb7a36561e3a66436a0f5c893aa4ec507dd0b7e3b86473d676994a176f5e691",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 187121,
+        "EagerReuse": 136223,
+        "Strand": 159372
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "reversal",
+      "first_strict_Strand_win_over_Branch": 4,
+      "name": "reversal05",
+      "online_div_Branch": 160,
+      "raw": "feebfb549c563f34d8796e0c4431fbb5ff313a9ba71334990f7941a59d26cd3f",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 187126,
+        "EagerReuse": 136219,
+        "Strand": 159202
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "reversal",
+      "first_strict_Strand_win_over_Branch": 4,
+      "name": "reversal06",
+      "online_div_Branch": 160,
+      "raw": "9886d7b4f137266b194df77d37cab61acb9c2959e5b37fb411fc9a5737b18dff",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 185298,
+        "EagerReuse": 134116,
+        "Strand": 158925
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "reversal",
+      "first_strict_Strand_win_over_Branch": 4,
+      "name": "reversal07",
+      "online_div_Branch": 160,
+      "raw": "3841660c4d21f673d5d84eead1c196e393f986f8410db0de9c28da9820da9a2e",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 185310,
+        "EagerReuse": 134118,
+        "Strand": 159012
+      }
+    },
+    {
+      "attempted_links": 4,
+      "extra_div_Strand": 128,
+      "family": "tie",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "tie00",
+      "online_div_Branch": 160,
+      "raw": "6f0f85d6becef5aa6d977534f6f5e2dff0ec8724fe270014869d75e7929bb285",
+      "revert": 0,
+      "selected_links": 4,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 63794,
+        "EagerReuse": 83919,
+        "Strand": 56424
+      }
+    },
+    {
+      "attempted_links": 4,
+      "extra_div_Strand": 128,
+      "family": "tie",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "tie01",
+      "online_div_Branch": 160,
+      "raw": "51bd49bfb2951460b697721240ba129c637eb9c184660debe66c059096faf8fd",
+      "revert": 0,
+      "selected_links": 4,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 92758,
+        "EagerReuse": 98215,
+        "Strand": 66174
+      }
+    },
+    {
+      "attempted_links": 4,
+      "extra_div_Strand": 128,
+      "family": "tie",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "tie02",
+      "online_div_Branch": 160,
+      "raw": "9d1f60a6e3b5e4e19e5d63438787d8b450b9d3d8fab9408f8e0d7ff88420ae55",
+      "revert": 0,
+      "selected_links": 4,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 115180,
+        "EagerReuse": 112511,
+        "Strand": 73910
+      }
+    },
+    {
+      "attempted_links": 4,
+      "extra_div_Strand": 128,
+      "family": "tie",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "tie03",
+      "online_div_Branch": 160,
+      "raw": "27d51b4fc83cdd4fa369cde1281ceac58bfe98b785d434d3c9769e633fd96aa4",
+      "revert": 0,
+      "selected_links": 4,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 139407,
+        "EagerReuse": 121083,
+        "Strand": 83374
+      }
+    },
+    {
+      "attempted_links": 4,
+      "extra_div_Strand": 128,
+      "family": "tie",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "tie04",
+      "online_div_Branch": 160,
+      "raw": "73b3bc85232a220dbb7a0341bae4104cf0cec66b7b01a4ef2439b7f67cd860b1",
+      "revert": 0,
+      "selected_links": 4,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 161040,
+        "EagerReuse": 131128,
+        "Strand": 92930
+      }
+    },
+    {
+      "attempted_links": 4,
+      "extra_div_Strand": 128,
+      "family": "tie",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "tie05",
+      "online_div_Branch": 160,
+      "raw": "0ef85f64e2a0cbed10e3a74ebcfdc65e781bb79e2b28c57d1da300b1bec22c61",
+      "revert": 0,
+      "selected_links": 4,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 180607,
+        "EagerReuse": 135572,
+        "Strand": 104191
+      }
+    },
+    {
+      "attempted_links": 4,
+      "extra_div_Strand": 128,
+      "family": "tie",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "tie06",
+      "online_div_Branch": 160,
+      "raw": "f87083f677c0e16bcece1c906af55f996529c73c1521e555ae5e5f1db18509dc",
+      "revert": 0,
+      "selected_links": 4,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 203026,
+        "EagerReuse": 144653,
+        "Strand": 114077
+      }
+    },
+    {
+      "attempted_links": 4,
+      "extra_div_Strand": 128,
+      "family": "tie",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "tie07",
+      "online_div_Branch": 160,
+      "raw": "0122fe056da28a198721742b48524db1bba9d0eca5a23779c148351c64742987",
+      "revert": 0,
+      "selected_links": 4,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 220369,
+        "EagerReuse": 146359,
+        "Strand": 123349
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "null",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "null00",
+      "online_div_Branch": 0,
+      "raw": "4557f7c3b408f923e2d22acc7a05800a61ead125a89c39d65b00220bc6b3602a",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 0,
+      "total_ex_init": {
+        "Branch102": 31980,
+        "EagerReuse": 32049,
+        "Strand": 32214
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "null",
+      "first_strict_Strand_win_over_Branch": 1,
+      "name": "null01",
+      "online_div_Branch": 160,
+      "raw": "3888b227660316717498d07b23b648978aa5f87edba66ca20c2c0d6f3495e8d4",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 82959,
+        "EagerReuse": 89318,
+        "Strand": 59652
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "null",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "null02",
+      "online_div_Branch": 0,
+      "raw": "49370667f8fc8b01d180a93e31dd0c65e7b4d77851707b0b8036a51e524df388",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 0,
+      "total_ex_init": {
+        "Branch102": 33611,
+        "EagerReuse": 32049,
+        "Strand": 34507
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "null",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "null03",
+      "online_div_Branch": 160,
+      "raw": "f42669be366bd588a437eb98caf573f8665790a5e37acba223e48f1b9c18a7c8",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 123793,
+        "EagerReuse": 106582,
+        "Strand": 80219
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "null",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "null04",
+      "online_div_Branch": 0,
+      "raw": "df4757e88e60687baadfb8d35659d1f9e83537895867badaac6d21fd6c2c7dda",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 0,
+      "total_ex_init": {
+        "Branch102": 35186,
+        "EagerReuse": 32049,
+        "Strand": 36747
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "null",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "null05",
+      "online_div_Branch": 160,
+      "raw": "81f7e2bc600251a8ceeff5176fd3af02f9d5313eaebd382bc7fdb720f714abbb",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 163434,
+        "EagerReuse": 126383,
+        "Strand": 103444
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "null",
+      "first_strict_Strand_win_over_Branch": null,
+      "name": "null06",
+      "online_div_Branch": 0,
+      "raw": "7533335835bb0068d4a4dd37e56db0c5c120b4128f8ff41182750ac6876ebc7a",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 0,
+      "total_ex_init": {
+        "Branch102": 36724,
+        "EagerReuse": 32049,
+        "Strand": 38975
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "null",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "null07",
+      "online_div_Branch": 160,
+      "raw": "99d8c01c187f0047f390c50070823dbd0c721071eeb9eef3936a64f584032ceb",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 202583,
+        "EagerReuse": 134145,
+        "Strand": 125077
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "threshold",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "threshold00",
+      "online_div_Branch": 168,
+      "raw": "cfe253166f628eee0cb73ea8d2b70e0dcb650962e63f97fcd3d2e3fa1c9e9b43",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 72291,
+        "EagerReuse": 97453,
+        "Strand": 59019
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 36,
+      "family": "threshold",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "threshold01",
+      "online_div_Branch": 168,
+      "raw": "97363e6f84c0686108d12a4009e5753e178a34c6abd8881e595ae4da177042aa",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 72954,
+        "EagerReuse": 98749,
+        "Strand": 60555
+      }
+    },
+    {
+      "attempted_links": 2,
+      "extra_div_Strand": 72,
+      "family": "threshold",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "threshold02",
+      "online_div_Branch": 168,
+      "raw": "e3312d3591fabedb532fb539d18c88aed35ebcd73cbad11403cd195698be21c3",
+      "revert": 0,
+      "selected_links": 2,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 70538,
+        "EagerReuse": 99344,
+        "Strand": 59214
+      }
+    },
+    {
+      "attempted_links": 3,
+      "extra_div_Strand": 108,
+      "family": "threshold",
+      "first_strict_Strand_win_over_Branch": 5,
+      "name": "threshold03",
+      "online_div_Branch": 168,
+      "raw": "6b365bfea5d47cd5cb6d7057467094b18e758e9525dd173c784eceed2252a509",
+      "revert": 0,
+      "selected_links": 3,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 69857,
+        "EagerReuse": 97427,
+        "Strand": 58928
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "threshold",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "threshold04",
+      "online_div_Branch": 168,
+      "raw": "da682ca82bc5b9a7b5d13d2ad8a4d2db1175a75b37f775676ca1034dc2014257",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 72525,
+        "EagerReuse": 98036,
+        "Strand": 59511
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 36,
+      "family": "threshold",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "threshold05",
+      "online_div_Branch": 168,
+      "raw": "b0ddf33ae1c2e87829c921fc9ddd2e0d49480be78fedc905e2dfc3daf7e5b1a6",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 71689,
+        "EagerReuse": 98692,
+        "Strand": 60239
+      }
+    },
+    {
+      "attempted_links": 2,
+      "extra_div_Strand": 72,
+      "family": "threshold",
+      "first_strict_Strand_win_over_Branch": 1,
+      "name": "threshold06",
+      "online_div_Branch": 168,
+      "raw": "d21824d64299ccba69f8693823c784b1993cfefd8ccfce03cb54cc24b16c6a75",
+      "revert": 0,
+      "selected_links": 2,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 74876,
+        "EagerReuse": 99550,
+        "Strand": 62238
+      }
+    },
+    {
+      "attempted_links": 3,
+      "extra_div_Strand": 108,
+      "family": "threshold",
+      "first_strict_Strand_win_over_Branch": 5,
+      "name": "threshold07",
+      "online_div_Branch": 168,
+      "raw": "2c8fbc0a00e5ba32a8cd10dc89387f38f689d18d07182745f2be0340669d8225",
+      "revert": 0,
+      "selected_links": 3,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 72649,
+        "EagerReuse": 100152,
+        "Strand": 61995
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "underflow",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "underflow00",
+      "online_div_Branch": 160,
+      "raw": "700efb2f95bbb6a5fc1dbe7c782a4c30cae32fb77b8ce528040c7b4c69231661",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 230448,
+        "EagerReuse": 136219,
+        "Strand": 123052
+      }
+    },
+    {
+      "attempted_links": 2,
+      "extra_div_Strand": 64,
+      "family": "underflow",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "underflow01",
+      "online_div_Branch": 160,
+      "raw": "d0cfe3071ccb888a84e15b12eeb04eb59297aa4d58361fc06a849938621a1a06",
+      "revert": 0,
+      "selected_links": 2,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 231405,
+        "EagerReuse": 137640,
+        "Strand": 126904
+      }
+    },
+    {
+      "attempted_links": 2,
+      "extra_div_Strand": 64,
+      "family": "underflow",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "underflow02",
+      "online_div_Branch": 160,
+      "raw": "9bb774d0921566edd84802622ca9dd9eeb35cfe307dbab6f511c3189be782925",
+      "revert": 0,
+      "selected_links": 2,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 228938,
+        "EagerReuse": 137256,
+        "Strand": 125293
+      }
+    },
+    {
+      "attempted_links": 2,
+      "extra_div_Strand": 64,
+      "family": "underflow",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "underflow03",
+      "online_div_Branch": 160,
+      "raw": "5576e39eddab77829786532618a7e6bc0fa92c566132cadb5539816d75bb5b6b",
+      "revert": 0,
+      "selected_links": 2,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 231757,
+        "EagerReuse": 137752,
+        "Strand": 128410
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "underflow",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "underflow04",
+      "online_div_Branch": 160,
+      "raw": "1f374fcd4cbafe5970253451036ea57e88721484bde9e962f1c200b30624bb8a",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 230988,
+        "EagerReuse": 136309,
+        "Strand": 125042
+      }
+    },
+    {
+      "attempted_links": 2,
+      "extra_div_Strand": 64,
+      "family": "underflow",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "underflow05",
+      "online_div_Branch": 160,
+      "raw": "08bd3a09759483822f83eaa7df4be9fcf241039cfc08f9f5ab74de998c8bfca5",
+      "revert": 0,
+      "selected_links": 2,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 230853,
+        "EagerReuse": 137548,
+        "Strand": 128593
+      }
+    },
+    {
+      "attempted_links": 2,
+      "extra_div_Strand": 72,
+      "family": "underflow",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "underflow06",
+      "online_div_Branch": 168,
+      "raw": "e3bbcbdbcf820902c8689dbf680e2c000c6a8c0a980ee2690985902710bd321a",
+      "revert": 0,
+      "selected_links": 2,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 264385,
+        "EagerReuse": 172594,
+        "Strand": 149534
+      }
+    },
+    {
+      "attempted_links": 2,
+      "extra_div_Strand": 64,
+      "family": "underflow",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "underflow07",
+      "online_div_Branch": 160,
+      "raw": "e8afc63714d942d3228fb72ec2d97cbdd238b4d93e568d944f135a131d08cd3a",
+      "revert": 0,
+      "selected_links": 2,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 230845,
+        "EagerReuse": 137636,
+        "Strand": 130000
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "mixed",
+      "first_strict_Strand_win_over_Branch": 1,
+      "name": "mixed00",
+      "online_div_Branch": 168,
+      "raw": "d074f3b614f4a728c151ee0ff6e7593fd38630b82221bce0cb8b8a3b7ecd06e5",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 253738,
+        "EagerReuse": 169962,
+        "Strand": 137805
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 32,
+      "family": "mixed",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "mixed01",
+      "online_div_Branch": 160,
+      "raw": "21b777a03df24c76d67bb1724b7f8156969ff5847dc0eafa126c48b063ce3a4b",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 220018,
+        "EagerReuse": 135838,
+        "Strand": 117880
+      }
+    },
+    {
+      "attempted_links": 2,
+      "extra_div_Strand": 72,
+      "family": "mixed",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "mixed02",
+      "online_div_Branch": 168,
+      "raw": "bbcca73f5d08234f2ae84a6f1af2adb9ad49eaec8c8f19581409725191fb454d",
+      "revert": 0,
+      "selected_links": 2,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 255829,
+        "EagerReuse": 171852,
+        "Strand": 142095
+      }
+    },
+    {
+      "attempted_links": 3,
+      "extra_div_Strand": 108,
+      "family": "mixed",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "mixed03",
+      "online_div_Branch": 168,
+      "raw": "2078f01ec9185367250ab863485e1406667008611649f54888c2fe8e43350a7b",
+      "revert": 0,
+      "selected_links": 3,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 251379,
+        "EagerReuse": 172079,
+        "Strand": 141317
+      }
+    },
+    {
+      "attempted_links": 0,
+      "extra_div_Strand": 0,
+      "family": "mixed",
+      "first_strict_Strand_win_over_Branch": 1,
+      "name": "mixed04",
+      "online_div_Branch": 168,
+      "raw": "5b2aea902e077264695f5555169727dea4f3c860b3fd0a53c9aeb4a5f0ac2d6a",
+      "revert": 0,
+      "selected_links": 0,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 251080,
+        "EagerReuse": 170126,
+        "Strand": 136673
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 32,
+      "family": "mixed",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "mixed05",
+      "online_div_Branch": 160,
+      "raw": "30e2d53c2939ac47f5bfb4fd3a7673fa661eba2b821d0c1c518b966840f79374",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 219824,
+        "EagerReuse": 137164,
+        "Strand": 118912
+      }
+    },
+    {
+      "attempted_links": 2,
+      "extra_div_Strand": 68,
+      "family": "mixed",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "mixed06",
+      "online_div_Branch": 164,
+      "raw": "2e375f1a5db2386429aa5b80123d3a1dd53b1d2489b64d2923b910c796765cfd",
+      "revert": 0,
+      "selected_links": 2,
+      "setup_div_Eager": 148,
+      "total_ex_init": {
+        "Branch102": 235306,
+        "EagerReuse": 154675,
+        "Strand": 130554
+      }
+    },
+    {
+      "attempted_links": 3,
+      "extra_div_Strand": 108,
+      "family": "mixed",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "mixed07",
+      "online_div_Branch": 168,
+      "raw": "a7225b5accfd953d0d631ac3825807b95fe49834474cc4b4d148b4ecb6aebed1",
+      "revert": 0,
+      "selected_links": 3,
+      "setup_div_Eager": 152,
+      "total_ex_init": {
+        "Branch102": 244292,
+        "EagerReuse": 170538,
+        "Strand": 136541
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 32,
+      "family": "near_tie",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "near_tie00",
+      "online_div_Branch": 160,
+      "raw": "73284a3e4848f78099b16b53ac2d7773322ec5e54d025187e5232d5c9e4d7e1e",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 212662,
+        "EagerReuse": 138177,
+        "Strand": 135172
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 32,
+      "family": "near_tie",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "near_tie01",
+      "online_div_Branch": 160,
+      "raw": "0fa18b9ba194058ca0168193792e92e0e2cf203ee2449e5c2d2603389cb7c8db",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 209287,
+        "EagerReuse": 136452,
+        "Strand": 131070
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 32,
+      "family": "near_tie",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "near_tie02",
+      "online_div_Branch": 160,
+      "raw": "76fa9fbd1abad501e4e456454b9fe69c53fc7d1887a4b6aa7fda680259136f1c",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 214584,
+        "EagerReuse": 138095,
+        "Strand": 135179
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 32,
+      "family": "near_tie",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "near_tie03",
+      "online_div_Branch": 160,
+      "raw": "63077850428a40bfdeca56c7a26041730566494cea5297bc61dee12cd6c0ed84",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 206632,
+        "EagerReuse": 136953,
+        "Strand": 131811
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 32,
+      "family": "near_tie",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "near_tie04",
+      "online_div_Branch": 160,
+      "raw": "0889c7c47dda1d509e7cbe767863e9f1d2578a7fc263db85aa19f075c461bbfa",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 209044,
+        "EagerReuse": 137543,
+        "Strand": 133036
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 32,
+      "family": "near_tie",
+      "first_strict_Strand_win_over_Branch": 2,
+      "name": "near_tie05",
+      "online_div_Branch": 160,
+      "raw": "4e1b3344a218683e684a9e30f83f5b3b9507ffc2764ff9bd7a2e1e3040569cbc",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 206606,
+        "EagerReuse": 137093,
+        "Strand": 132073
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 32,
+      "family": "near_tie",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "near_tie06",
+      "online_div_Branch": 160,
+      "raw": "1e4dcdd0fc5714bccd10be53c60d6530c4d92f65e4b59205d65095ddf832430d",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 209492,
+        "EagerReuse": 136564,
+        "Strand": 135496
+      }
+    },
+    {
+      "attempted_links": 1,
+      "extra_div_Strand": 32,
+      "family": "near_tie",
+      "first_strict_Strand_win_over_Branch": 3,
+      "name": "near_tie07",
+      "online_div_Branch": 160,
+      "raw": "0ee7b64046400bbe57af860b0bf08780f80005eb61fff31cf732a3f79fdcf527",
+      "revert": 0,
+      "selected_links": 1,
+      "setup_div_Eager": 144,
+      "total_ex_init": {
+        "Branch102": 209862,
+        "EagerReuse": 138137,
+        "Strand": 136621
+      }
+    }
+  ],
+  "totals": {
+    "Branch102": {
+      "all_div": 14886,
+      "calls": 3072,
+      "cold": 15367228,
+      "cold_plus_two_per_radix": 15367228,
+      "credits": 12189725,
+      "diagnostic_scans": 0,
+      "div": 14836,
+      "extra": 2024,
+      "extra_pages": 0,
+      "ineligible": 0,
+      "init": 1316,
+      "init_div": 50,
+      "max_pages_warning": 0,
+      "online_bytes": 8534656,
+      "pages": 16192,
+      "peak_credits": 23438,
+      "peak_pages": 8,
+      "radix": 0,
+      "rom_bytes": 244352,
+      "setup": 3174163,
+      "setup_div": 0,
+      "setup_rom": 0
+    },
+    "EagerReuse": {
+      "all_div": 13414,
+      "calls": 3072,
+      "cold": 11513063,
+      "cold_plus_two_per_radix": 11513063,
+      "credits": 249352,
+      "diagnostic_scans": 0,
+      "div": 0,
+      "extra": 2024,
+      "extra_pages": 0,
+      "ineligible": 0,
+      "init": 1316,
+      "init_div": 50,
+      "max_pages_warning": 0,
+      "online_bytes": 1572864,
+      "pages": 3072,
+      "peak_credits": 181,
+      "peak_pages": 1,
+      "radix": 0,
+      "rom_bytes": 0,
+      "setup": 11260371,
+      "setup_div": 13364,
+      "setup_rom": 122176
+    },
+    "Strand": {
+      "all_div": 17410,
+      "calls": 3072,
+      "cold": 11319345,
+      "cold_plus_two_per_radix": 11613369,
+      "credits": 7822713,
+      "diagnostic_scans": 0,
+      "div": 17360,
+      "extra": 2024,
+      "extra_pages": 0,
+      "ineligible": 0,
+      "init": 1316,
+      "init_div": 50,
+      "max_pages_warning": 0,
+      "online_bytes": 5274240,
+      "pages": 9824,
+      "peak_credits": 13318,
+      "peak_pages": 8,
+      "radix": 147012,
+      "rom_bytes": 244352,
+      "setup": 3493292,
+      "setup_div": 0,
+      "setup_rom": 0
+    }
+  }
+}

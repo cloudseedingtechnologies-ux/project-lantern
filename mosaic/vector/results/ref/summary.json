@@ -1,0 +1,68 @@
+{
+  "original_check_py": "c4f2599cb3b26ab85c10934b12a55f882adc069a663534e6b709d13234407bb9",
+  "reproduced_check_json": "f2ff0acc90f325b95514e75d437576a5bebeb07a73ee0745f6c67e0378c99378",
+  "single": {
+    "calls": 12000,
+    "distinct_input_digests": 12000,
+    "ordered_inputs_sha256": "01592d28e541101ea8c70e96049d659fddb886a566139f35ad16c1b81c64c3a7",
+    "complete_corner_count": 24000,
+    "prior_pass": 9800,
+    "safe": 9800,
+    "safe_held": 0,
+    "held_unsafe": 2200,
+    "safe_held_by_dimension": {},
+    "safe_held_by_pages": {},
+    "safe_touch": 7,
+    "safe_held_touch": 0,
+    "negative_time_nonnegative_slack": 50,
+    "oracle_disagreements": 0,
+    "csv_sha256": "71bdf0c8e76f9ff9e81a49de75d93f5d2c8c755c8f52b5835bf8ce55992baa85"
+  },
+  "multi": {
+    "calls": 12000,
+    "distinct_input_digests": 12000,
+    "ordered_inputs_sha256": "cd888ec62f1da8ef852e03b4fca7c7a56bb2db7a37d301e5316c2bfe6c6b3254",
+    "complete_corner_count": 181964,
+    "prior_pass": 5528,
+    "safe": 6588,
+    "safe_held": 1060,
+    "held_unsafe": 5412,
+    "safe_held_by_dimension": {
+      "1": 65,
+      "2": 103,
+      "3": 122,
+      "4": 168,
+      "5": 180,
+      "6": 213,
+      "7": 209
+    },
+    "safe_held_by_pages": {
+      "2": 99,
+      "3": 222,
+      "4": 332,
+      "5": 407
+    },
+    "safe_touch": 13,
+    "safe_held_touch": 7,
+    "negative_time_nonnegative_slack": 23,
+    "oracle_disagreements": 0,
+    "csv_sha256": "e007675e5d62d10fbda469134d4a1009420bfd22b46c24e07aea7a7017438f24"
+  },
+  "scalar": {
+    "calls": 5000,
+    "distinct_input_digests": 4988,
+    "ordered_inputs_sha256": "918af0cfdaf8d3e8cffe50192155b2b8b51f15973443f26b643df4422397c359",
+    "complete_corner_count": 90759,
+    "prior_pass": 1439,
+    "safe": 1439,
+    "safe_held": 0,
+    "held_unsafe": 3561,
+    "safe_held_by_dimension": {},
+    "safe_held_by_pages": {},
+    "safe_touch": 24,
+    "safe_held_touch": 0,
+    "negative_time_nonnegative_slack": 121,
+    "oracle_disagreements": 0,
+    "csv_sha256": "7f9b18c062df74af2b6d390b1a422785b78296b4baaa96a246b52db27688335d"
+  }
+}

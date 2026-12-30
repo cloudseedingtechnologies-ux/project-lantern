@@ -1,0 +1,502 @@
+{
+  "cases": {
+    "all1024": {
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "fixed": 7,
+      "full_fast_equality": true,
+      "given": [
+        16256,
+        49024,
+        15232,
+        48000
+      ],
+      "high_gate": 279,
+      "macros": 65,
+      "medium_folded": 511,
+      "medium_mul": 504,
+      "medium_result": 996,
+      "nearest_even": [
+        16256,
+        49024,
+        15232,
+        48000
+      ],
+      "plan": [
+        348
+      ],
+      "price": 22820,
+      "reserve": 24156,
+      "scores": 1024,
+      "uncertain": 0,
+      "visited": [
+        348
+      ],
+      "wire": "0997d1c95cf38c1ce365c71cea5af750dd4dfe80b7f91827a18c90b190e19aae"
+    },
+    "all129": {
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "fixed": 7,
+      "full_fast_equality": true,
+      "given": [
+        16128,
+        48898,
+        48896,
+        15101
+      ],
+      "high_gate": 283,
+      "macros": 65,
+      "medium_folded": 506,
+      "medium_mul": 505,
+      "medium_result": 991,
+      "nearest_even": [
+        16128,
+        48898,
+        48896,
+        15101
+      ],
+      "plan": [
+        105,
+        816
+      ],
+      "price": 3558,
+      "reserve": 23590,
+      "scores": 129,
+      "uncertain": 0,
+      "visited": [
+        105
+      ],
+      "wire": "2ab73f0ff2b24637030952f92b2f12dae3271db2052dec456166c26c672d6840"
+    },
+    "all321": {
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "fixed": 7,
+      "full_fast_equality": true,
+      "given": [
+        16128,
+        48898,
+        48896,
+        15104
+      ],
+      "high_gate": 283,
+      "macros": 65,
+      "medium_folded": 510,
+      "medium_mul": 504,
+      "medium_result": 996,
+      "nearest_even": [
+        16128,
+        48898,
+        48896,
+        15104
+      ],
+      "plan": [
+        816
+      ],
+      "price": 21879,
+      "reserve": 24571,
+      "scores": 321,
+      "uncertain": 0,
+      "visited": [
+        816
+      ],
+      "wire": "e5909e012c43196bf8a1ad8e218b1a6e9471de1915a8e7ca72e23af805eb9788"
+    },
+    "all322": {
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "fixed": 7,
+      "full_fast_equality": true,
+      "given": [
+        16128,
+        48898,
+        48896,
+        15104
+      ],
+      "high_gate": 283,
+      "macros": 65,
+      "medium_folded": 510,
+      "medium_mul": 504,
+      "medium_result": 996,
+      "nearest_even": [
+        16128,
+        48898,
+        48896,
+        15104
+      ],
+      "plan": [
+        348
+      ],
+      "price": 10214,
+      "reserve": 11527,
+      "scores": 322,
+      "uncertain": 0,
+      "visited": [
+        348
+      ],
+      "wire": "1d1404b5e108ebfd7e5f86afe16a424797f8a42cc7eeb7c7ab5c6561ecfc7629"
+    },
+    "all512": {
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "fixed": 7,
+      "full_fast_equality": true,
+      "given": [
+        16128,
+        48898,
+        48896,
+        15104
+      ],
+      "high_gate": 283,
+      "macros": 65,
+      "medium_folded": 510,
+      "medium_mul": 504,
+      "medium_result": 996,
+      "nearest_even": [
+        16128,
+        48898,
+        48896,
+        15104
+      ],
+      "plan": [
+        348
+      ],
+      "price": 14204,
+      "reserve": 15517,
+      "scores": 512,
+      "uncertain": 0,
+      "visited": [
+        348
+      ],
+      "wire": "eb79da7879e98690db12ab87396afbe748178c5502f0229527f85bbad7fd6afd"
+    },
+    "all800": {
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "fixed": 3,
+      "full_fast_equality": true,
+      "given": [
+        16256,
+        49024,
+        15196,
+        47964
+      ],
+      "high_gate": 279,
+      "macros": 65,
+      "medium_folded": 511,
+      "medium_mul": 504,
+      "medium_result": 996,
+      "nearest_even": [
+        16256,
+        49024,
+        15196,
+        47964
+      ],
+      "plan": [
+        348
+      ],
+      "price": 20246,
+      "reserve": 21565,
+      "scores": 800,
+      "uncertain": 0,
+      "visited": [
+        348
+      ],
+      "wire": "afca0fc903b42de8a8ca1c8617e99a629e26aaf1a1ee9e4ec7450af7ccf0f575"
+    },
+    "all801": {
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "fixed": 3,
+      "full_fast_equality": true,
+      "given": [
+        16256,
+        49024,
+        15196,
+        47964
+      ],
+      "high_gate": 279,
+      "macros": 65,
+      "medium_folded": 511,
+      "medium_mul": 504,
+      "medium_result": 996,
+      "nearest_even": [
+        16256,
+        49024,
+        15196,
+        47964
+      ],
+      "plan": [
+        348
+      ],
+      "price": 18584,
+      "reserve": 19919,
+      "scores": 801,
+      "uncertain": 0,
+      "visited": [
+        348
+      ],
+      "wire": "7e00c46fea49b1c819f5e012c7709278e6dab0d5b265c65546bea622c14af9f3"
+    },
+    "cancel1": {
+      "decision": "IMPOSSIBLE",
+      "exact_and_cut_caps": true,
+      "fixed": 0,
+      "full_fast_equality": true,
+      "given": [],
+      "high_gate": 274,
+      "macros": 65,
+      "medium_folded": 500,
+      "medium_mul": 500,
+      "medium_result": 987,
+      "nearest_even": [
+        0,
+        32768,
+        0,
+        32768
+      ],
+      "plan": [
+        105,
+        816
+      ],
+      "price": 1766,
+      "reserve": 19765,
+      "scores": 78,
+      "uncertain": 0,
+      "visited": [
+        105
+      ],
+      "wire": "ed6efed4393f75140f8840da63ca71350886a6e9727cfaaeea93a4bbe765cf18"
+    },
+    "cancel12": {
+      "decision": "IMPOSSIBLE",
+      "exact_and_cut_caps": true,
+      "fixed": 0,
+      "full_fast_equality": true,
+      "given": [],
+      "high_gate": 556,
+      "macros": 65,
+      "medium_folded": 500,
+      "medium_mul": 500,
+      "medium_result": 987,
+      "nearest_even": [
+        3,
+        32771,
+        3,
+        32771
+      ],
+      "plan": [
+        105,
+        816
+      ],
+      "price": 1935,
+      "reserve": 19765,
+      "scores": 78,
+      "uncertain": 0,
+      "visited": [
+        105
+      ],
+      "wire": "e014401023dd1fbe7c993d7d385ad982cc72e33eb1d261255509bdd0bf0ab2ff"
+    },
+    "cancel4": {
+      "decision": "IMPOSSIBLE",
+      "exact_and_cut_caps": true,
+      "fixed": 0,
+      "full_fast_equality": true,
+      "given": [],
+      "high_gate": 540,
+      "macros": 65,
+      "medium_folded": 500,
+      "medium_mul": 500,
+      "medium_result": 987,
+      "nearest_even": [
+        1,
+        32769,
+        1,
+        32769
+      ],
+      "plan": [
+        105,
+        816
+      ],
+      "price": 1935,
+      "reserve": 19765,
+      "scores": 78,
+      "uncertain": 0,
+      "visited": [
+        105
+      ],
+      "wire": "7d19f758d8543a437993b03a91e2518bc9756151ee957aaacf836390c1053afd"
+    },
+    "cancel5": {
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "fixed": 0,
+      "full_fast_equality": true,
+      "given": [
+        1,
+        32769,
+        1,
+        32769
+      ],
+      "high_gate": 549,
+      "macros": 65,
+      "medium_folded": 500,
+      "medium_mul": 500,
+      "medium_result": 987,
+      "nearest_even": [
+        1,
+        32769,
+        1,
+        32769
+      ],
+      "plan": [
+        105,
+        816
+      ],
+      "price": 1882,
+      "reserve": 19765,
+      "scores": 78,
+      "uncertain": 0,
+      "visited": [
+        105
+      ],
+      "wire": "373cfb1236e3cba5a343bad4556467f6fdec54076aee0794f48173561e803c4e"
+    },
+    "mass": {
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "fixed": 3,
+      "full_fast_equality": true,
+      "given": [
+        16256,
+        49024,
+        15131,
+        47899
+      ],
+      "high_gate": 279,
+      "macros": 17,
+      "medium_folded": 512,
+      "medium_mul": 506,
+      "medium_result": 999,
+      "nearest_even": [
+        16256,
+        49024,
+        15131,
+        47899
+      ],
+      "plan": [
+        348
+      ],
+      "price": 20713,
+      "reserve": 24156,
+      "scores": 1024,
+      "uncertain": 0,
+      "visited": [
+        348
+      ],
+      "wire": "8f272b714dc5e837fac9080479662b1e35386b581a3944d5bb1dd7e325308c91"
+    },
+    "one800": {
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "fixed": 14,
+      "full_fast_equality": true,
+      "given": [
+        15192,
+        0,
+        0,
+        0
+      ],
+      "high_gate": 91,
+      "macros": 14,
+      "medium_folded": 500,
+      "medium_mul": 500,
+      "medium_result": 984,
+      "nearest_even": [
+        15192,
+        0,
+        0,
+        0
+      ],
+      "plan": [
+        816
+      ],
+      "price": 15932,
+      "reserve": 17266,
+      "scores": 800,
+      "uncertain": 0,
+      "visited": [
+        816
+      ],
+      "wire": "1cd9e9c9112dacb196202bf6aa8e441ecb76cebde22752a62e8f6932b072cc72"
+    },
+    "one801": {
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "fixed": 14,
+      "full_fast_equality": true,
+      "given": [
+        15192,
+        0,
+        0,
+        0
+      ],
+      "high_gate": 90,
+      "macros": 14,
+      "medium_folded": 500,
+      "medium_mul": 500,
+      "medium_result": 984,
+      "nearest_even": [
+        15192,
+        0,
+        0,
+        0
+      ],
+      "plan": [
+        348
+      ],
+      "price": 8755,
+      "reserve": 19919,
+      "scores": 801,
+      "uncertain": 0,
+      "visited": [
+        348
+      ],
+      "wire": "5a906c8d409f2230a01bfdadda019440067b0bf8adb99c04140a2b885cadee50"
+    }
+  },
+  "estimates": {
+    "Q816_bound": 5129884712573701339807250301729951990488760320,
+    "Q816_d": 235585,
+    "Q816_v": 30146625,
+    "high_fixed": 1462,
+    "medium_fixed": 4319,
+    "medium_reserve": 24156,
+    "probe_reserve": 23133,
+    "scratch": {
+      "high_drop_index": 63171,
+      "high_phased": 64773,
+      "high_unphased_before_work": 67781,
+      "medium": 55041
+    }
+  },
+  "pins": "b4f4d00c86792035446eb210f7c7cb7cf807de23865f17b1b31c39c61c6d9e6b",
+  "rom": {
+    "Q488_macro_first": "726718ad16962b5833249b8b87df9903490309ed5cdf62f88c4f691db4e2a532",
+    "Q488_relative_ticks_upper": 19,
+    "Q496": "7a05753fc642fa4fa26357bfad9b200d2923cd05051c424c9ea2102edab08760",
+    "Q816_absolute_ticks_upper": 49,
+    "at488": -1910,
+    "at816": 1992,
+    "extra": 8134,
+    "public": 54490,
+    "scores": 4097,
+    "startup": 33251,
+    "startup_bits": 966,
+    "startup_operand": 486,
+    "verified_per_precision": 129,
+    "wave": "c93be5af9512b3c37354a0dc4ffb8c52bf3ece90189060cd289b36eb56e4794d"
+  }
+}

@@ -1,0 +1,29 @@
+# Mosaic v1.1 · Prospective comparison
+
+29 December 2026. Independent Cloud CPU research. Preserve the v1 packet format and COMPASS/Mend dispatch. No live hardware or deployment decision. Real V72 HOLD, 407 quarantined, #426 paused.
+
+## Fixed reader
+
+One trusted build per physical stream using the identical Mosaic v1 (base/mosaic.py) preparation. The kernel receives only the packet and signed address. No trial of competing readers, labels, retries or offline forecasts in selection. A new score creates an entry, a repeated score adds the five coefficients. Only repeated scores merge. Pay one membership test per site after the first. Cancel the group only if all five sums vanish. Consume the five zero tests once while forming jobs. At ten or more live coefficient products, accumulate the high and low limbs separately and reassemble once per output. Otherwise use v1 arithmetic per live coefficient. The number ten covers both the worst-case recombination overhead and another credit per job. This rule does not know if a query will collide before computing scores. It pays the lookup even on a miss.
+
+Ablations are defined in adaptive.py. **frozen** uses v1 unchanged. **direct** disables v1 grouping. **split** uses v1.1 limb selection without grouping. **fused** groups and reuses zero tests but keeps immediate recombination. **adaptive** is the sole v1.1 candidate. All unrelated paths use the same frozen reader under all five names. Commit to the candidate before seeing outcomes, even if a simpler control wins.
+
+## Reproduction and score
+
+Freeze this design, generator, scorer, candidate and v1 release manifest under protocol.sha256. One 32-byte OS draw, no reroll. The all-zero development draw is excluded. IRREGULAR.md specifies 72 physical streams and sixteen requests each. Reject duplicated wire IDs, including those in the v1 history. One correlated challenge, no population inference. If an implementation fails, retain the failure under this seed, disclose any repair and report it separately.
+
+Historical comparison against saved decisions and actual words for all 5,248 distinct predecessor keys and 1,408 v1 keys. Require unchanged decision, words, risk flag and nonincreasing query credits for every earlier success and exclusion. Historical evidence reuses existing grades.
+
+Fresh comparison by wire SHA-256 and signed (a,b). Score all outputs after evaluation. Check every delivered four-word BF16 vector via both v1 offline judges. Exact inclusive 100 ‖y − z‖² ≤ ‖y‖². A zero target requires zero. Exclusion needs a strictly failing closest vector. A HOLD receives no credit. Report changes, signed proofs and strict exclusions separately. Compare the proposed reader to frozen v1 for nonincreasing per-request credits and reads. Grouped and split-only costs, including detection, must be compared on actual hit and no-hit queries separately. No selection using outcomes. Preserve all records and account for any loss.
+
+Report primary costs as total query credits and total credits including one public bank and setup per stream, reads, packet bytes, online maxima, per-case wins/ties/losses, and matched single-run timing (rotated five-arm order, processes may share CPUs). Original tariff unchanged. Model includes signed arithmetic, wide penalties, numerical comparisons, ROM and 512-byte visits. Structural list access, dictionary internals, allocation, hashing, compression and offline checks lie outside serving credits. Ledger bytes include the pin. Report separate proof storage. No measured device-memory or timing guarantee. Caps remain 24,576 credits, ≤15 visits, ≤15,872 packet bytes, multiplier inputs ≤511 bits and results ≤1,023 bits. Check exact budget, one short and zero on one request per new active stream. Verify ordered ledger round trip and proof references.
+
+## Why v1 successes survive
+
+For an integer projected score s all corrections use the same reconstructed integer weight W(s) = H·2^408 + L, including the same table truncation. For each of the five fields the operation is exactly
+
+    Σ_i c_i W(s_i) = (Σ_s H(s) Σ_{i:s_i=s} c_i) · 2^408 + Σ_s L(s) Σ_{i:s_i=s} c_i.
+
+No reassociation crosses a rounded product. In particular the low sum may be negative and is never masked. The unchanged gate receives the same integer vector. Absolute coefficient sums per lane are ≤2^19, so each partial sum before shifting has fewer than 435 magnitude bits. Every nonzero coefficient times W has more than 511 magnitude bits, since exp(−4) > 1/64 and the table error is below 58 units on the 2^816 scale. Immediate recombination therefore costs 11 per live coefficient under Fold (two multiplies, one shift, two wide additions). Deferral costs 6 per coefficient and at most 35 in total for the five final shift/add/add triples. At K ≥ 10, 5K − 35 ≥ 15. The dispatch comparison spends the first membership test saved. The new scan always pays five tests per score, against at least five in v1 for a vanished group and at least six otherwise. Weight lookups and their order stay unchanged. Hence a complete frozen call fits its old cap. Source bounds, table and mathematical error proof are in base/ERROR.md. Unsupported or untrusted packets require the original builder checks. No guarantee of universal completion.
+
+For a compact implementation the scratch area of 8,192 bytes in v1 can hold a 4,097-bit occupancy map with index-by-rank or a bounded associative score directory, 32 score groups (2-byte score plus five signed 4-byte coefficients each), 32 limb pairs (103 bytes each), 160 jobs (two 1-byte indexes if the coefficient is read from its group), and ten 56-byte partial sums with extra room for indexes. The directory implements the same structural membership tariff as v1. This is a layout bound, not an allocation measurement in Python.

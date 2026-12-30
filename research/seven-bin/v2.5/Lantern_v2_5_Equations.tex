@@ -1,0 +1,53 @@
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\DD}{\overline D}
+\newcommand{\NN}{\overline N}
+\newcommand{\cp}{\mathcal C}
+\newcommand{\RN}{\operatorname{RN}}
+\newcommand{\V}{\mathcal V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\bit}{\operatorname{bitlen}}
+\newcommand{\gapline}{\vfil{\color[gray]{.71}\hrule height .38pt}\vfil}
+\newcommand{\row}[1]{\setbox0=\hbox{$\displaystyle #1$}\ifdim\wd0>\linewidth\errmessage{Equation too wide}\fi\hbox to\linewidth{\hfil\box0\hfil}\vfil}
+\newcommand{\hero}[1]{{\fontsize{14.4}{17}\selectfont\row{#1}}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-2pt\relax{\offinterlineskip
+\fontsize{11.8}{14}\selectfont\vfil
+\hero{y=\frac{\sum_i e^{q^\top k_i}v_i}{\sum_i e^{q^\top k_i}},\qquad z\in\FF_{\rm BF16}^{64},\qquad
+100\n{z-y}_2^2\le\n y_2^2\iff\n{99y-100z}_2\le 10\n z_2}
+\row{k_i=(j_i,b_i),\quad j_i\in[-60,60]\cap\mathbb Z,\quad b_i\in\{-1,0,1\}^{63},\quad\n{b_i}_0=4,\quad h_i=\tfrac12{\bf1}^\top b_i,\quad 16v_i=V_i\in[-16,16]^{64}\cap\mathbb Z^{64}}
+\row{\ell\in\{-2,-1,0,1,2\},\quad q_\ell=(\ln2,\tfrac{\ell}{2}\ln2\,{\bf1}),\quad\cp_\ell=q_\ell+\{\delta:60|\delta_1|+4\n{\delta_{2:64}}_\infty\le1\}}
+\row{q=q_\ell+\delta\in\cp_\ell,\quad |t_i|=|\delta^\top k_i|\le1,\quad e^{q^\top k_i}=2^{j_i+\ell h_i}e^{t_i},\quad
+\frac{\operatorname{vol}(\bigcup_\ell\cp_\ell)}{\operatorname{vol}(\cp_0)}=5-4(1-\ln2)^{64}}
+\gapline
+\row{p_i=60-j_i,\quad a_i=\ell h_i+2|\ell|,\quad w_i=2^{14-p_i+a_i}{\bf1}_{p_i\le14},\quad L=\sum_{p_i>14}2^{\max(0,38-p_i)+a_i},\quad m=\sum_i w_i}
+\row{U=\sum_i w_i V_i,\quad T=\sum_i w_i V_iV_i^\top,\quad G=mT-UU^\top\succeq0,\quad H=\operatorname{tr}(G^8),\quad \rho=\frac{L}{2^{24}m}}
+\row{g(t)=1+\tfrac{38309}{50000}t,\qquad z=\RN_{\rm BF16}\!\left(\frac{\sum_i w_i g(t_i)v_i}{\sum_i w_i g(t_i)}\right),\qquad J=(37973/100000)^2-1/32}
+\row{\mathcal A_\ell:=\left[m>0,\quad 21^{16}H\le5^{16}(\n U_2^2)^8,\quad \n U_2\ge48m,\quad L\le1024m\right],\quad\eta=\sqrt{\frac{J}{(21/5)^2-32J}}<\tfrac9{100}}
+\row{d=\frac{121\rho}{3(1-2/7)},\qquad \mathcal A_\ell\land q\in\cp_\ell\ \Longrightarrow\
+ \frac{\n{z-y}_2}{\n y_2}\le\frac{\eta+(1+\eta)/256+2^{-30}+d}{1-d}<\frac{7868186699}{80253091840}<\frac1{10}}
+\row{n\in[4096,65536],\qquad 5\left[(65^2+64\cdot65/2)32+64\right]=1\,009\,120\ {\rm bits},\qquad \bit_{\rm cmp}\le829}
+\gapline
+\row{s\in\{\pm1\}^{64},\qquad \mathcal B_s=\{((56,b),{\bf1})^{2047},\ ((56,b),-{\bf1})^{2047},\ ((45,b),s)^2\},\qquad |\mathcal B_s|=4096}
+\row{\tau=11(e_1^\top q-\ln2),\quad \alpha=(2047\cdot2048\,e^\tau+1)^{-1},\quad y=\alpha s,\quad U=0,\qquad \#\{((m,U,T,L)_\ell)_{\ell=-2}^2:s\}=1}
+\hero{\n{z-\alpha s}_2\le\tfrac{8}{10}\alpha<\alpha\quad\Longrightarrow\quad\operatorname{sgn}(z)=s\quad\Longrightarrow\quad \#\mathcal S_{\rm valid}\ge2^{64}}
+\row{x=11\RN_{2^{-16}\mathbb Z}(e_1^\top q-\ln2),\qquad z_s=\RN_{\rm BF16}\!\left[2^{-22}s(1-x+x^2/2-x^3/6)\right],\qquad |\tau|\le 11/60}
+\row{E=2^{-11}+(16/13)^2\left[(3/16)^4/24+11/2^{17}\right]+5\cdot2^{-24},\qquad\frac{\n{z_s-y}_2}{\n y_2}\le E+\frac{1+E}{256}<\frac{461}{100000}}
+\gapline
+\row{a\in\{0,\ln2\},\qquad |t|\le1,\qquad u=|t|-a,\qquad X=e^{|t|}=e^a(1+u\phi(u)),\qquad\phi(u)=\int_0^1e^{ru}\,dr}
+\row{\n{\widehat\phi-\phi}_\infty<2^{-7}\quad\Longrightarrow\quad |X-e^a(1+u\widehat\phi(u))|\le 2^{-7}e^a|u|,\qquad 0<l\le X\le h}
+\row{A=2^{149},\quad u'=|t|-\lfloor A\ln2\rfloor/A,\quad \widehat X=2(1+u'\widehat\phi(u')),\qquad
+ -2\left(2^{-7}|u'|+2/A\right)\le X-\widehat X\le2^{-6}|u'|}
+\row{Y(X)=\frac{N(X)}{D(X)},\quad\deg(N,D)\le6,\qquad (1+w)^6(N,D)\!\left(\frac{l+hw}{1+w}\right)=\sum_{j=0}^6(A_j,B_j)w^j,\quad B_j>0}
+\row{Y([l,h])\subseteq\operatorname{conv}\{A_j/B_j\}_{j=0}^6,\qquad\max_{0\le j\le6}\n{99A_j/B_j-100z}_2\le10\n z_2\ \Longrightarrow\ 100\n{Y(X)-z}_2^2\le\n{Y(X)}_2^2}
+\row{|\mathcal D|=603,\qquad |\mathcal D_{\rm Q32}|=265,\qquad |\mathcal D_0|=321,\qquad |\mathcal D_{0,\ln2}|=343,\qquad |\mathcal D_{\rm BF16,\emptyset}|=260}
+\vfil}
+\end{document}

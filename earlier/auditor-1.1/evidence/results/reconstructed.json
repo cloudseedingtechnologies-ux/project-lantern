@@ -1,0 +1,3065 @@
+{
+  "cancellations": {
+    "counts": {
+      "correct": 20,
+      "declined": 16,
+      "incorrect": 20
+    },
+    "expected": {
+      "correct": 20,
+      "declined": 16,
+      "incorrect": 20
+    },
+    "pass": true,
+    "rows": [
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "carbon",
+          "1",
+          0,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "64",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "margin_times_100": "6336",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1",
+          0,
+          0,
+          1
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1",
+          0,
+          0,
+          2
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "carbon",
+          "1",
+          0,
+          2,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "64",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "margin_times_100": "6336",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1",
+          0,
+          2,
+          1
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1",
+          0,
+          2,
+          2
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "carbon",
+          "1",
+          1,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "margin_times_100": "-64",
+        "pass": true,
+        "response_scalar": "1",
+        "response_sha256": "e31bedb0d9a84d336f4601611ba5c1f0c14a22ede9bbb52afb09092dc79d6b67",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1",
+          1,
+          0,
+          1
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1",
+          1,
+          0,
+          2
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "carbon",
+          "1",
+          1,
+          2,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "margin_times_100": "-64",
+        "pass": true,
+        "response_scalar": "1",
+        "response_sha256": "e31bedb0d9a84d336f4601611ba5c1f0c14a22ede9bbb52afb09092dc79d6b67",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1",
+          1,
+          2,
+          1
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1",
+          1,
+          2,
+          2
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          0,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "1/21267647932558653966460912964485513216",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "margin_times_100": "99/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          0,
+          0,
+          1
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          0,
+          0,
+          2
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          0,
+          2,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "1/21267647932558653966460912964485513216",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "margin_times_100": "99/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          0,
+          2,
+          1
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          0,
+          2,
+          2
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          1,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "margin_times_100": "-1/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "1/36893488147419103232",
+        "response_sha256": "b47c312a3b80bbba4d199a1f7c1f3eeb22d3bd7fd363d462c0cda50b5a2db1a6",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          1,
+          0,
+          1
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          1,
+          0,
+          2
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          1,
+          2,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "margin_times_100": "-1/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "1/36893488147419103232",
+        "response_sha256": "b47c312a3b80bbba4d199a1f7c1f3eeb22d3bd7fd363d462c0cda50b5a2db1a6",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          1,
+          2,
+          1
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "declined",
+        "condition": [
+          "carbon",
+          "1/36893488147419103232",
+          1,
+          2,
+          2
+        ],
+        "csv_match": true,
+        "decision": "declined",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "pass": true,
+        "response_scalar": null,
+        "response_sha256": null
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "cobalt",
+          "1",
+          0,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "64",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "margin_times_100": "6336",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "dense",
+          "1",
+          0,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "64",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "margin_times_100": "6336",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "cobalt",
+          "1",
+          0,
+          0,
+          64
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "64",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "margin_times_100": "6336",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "dense",
+          "1",
+          0,
+          0,
+          64
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "64",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "margin_times_100": "6336",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "cobalt",
+          "1",
+          0,
+          1,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "64",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "margin_times_100": "6336",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "dense",
+          "1",
+          0,
+          1,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "64",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "margin_times_100": "6336",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "cobalt",
+          "1",
+          0,
+          1,
+          64
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "64",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "margin_times_100": "6336",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "dense",
+          "1",
+          0,
+          1,
+          64
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "64",
+        "input_sha256": "0a62356ab2d9ba7929e8d57dcacd2017a255545e96b6bd7e5c23627846d3a055",
+        "margin_times_100": "6336",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "cobalt",
+          "1",
+          1,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "margin_times_100": "-64",
+        "pass": true,
+        "response_scalar": "1",
+        "response_sha256": "e31bedb0d9a84d336f4601611ba5c1f0c14a22ede9bbb52afb09092dc79d6b67",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "dense",
+          "1",
+          1,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "margin_times_100": "-64",
+        "pass": true,
+        "response_scalar": "1",
+        "response_sha256": "e31bedb0d9a84d336f4601611ba5c1f0c14a22ede9bbb52afb09092dc79d6b67",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "cobalt",
+          "1",
+          1,
+          0,
+          64
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "margin_times_100": "-64",
+        "pass": true,
+        "response_scalar": "1",
+        "response_sha256": "e31bedb0d9a84d336f4601611ba5c1f0c14a22ede9bbb52afb09092dc79d6b67",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "dense",
+          "1",
+          1,
+          0,
+          64
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "margin_times_100": "-64",
+        "pass": true,
+        "response_scalar": "1",
+        "response_sha256": "e31bedb0d9a84d336f4601611ba5c1f0c14a22ede9bbb52afb09092dc79d6b67",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "cobalt",
+          "1",
+          1,
+          1,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "margin_times_100": "-64",
+        "pass": true,
+        "response_scalar": "1",
+        "response_sha256": "e31bedb0d9a84d336f4601611ba5c1f0c14a22ede9bbb52afb09092dc79d6b67",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "dense",
+          "1",
+          1,
+          1,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "margin_times_100": "-64",
+        "pass": true,
+        "response_scalar": "1",
+        "response_sha256": "e31bedb0d9a84d336f4601611ba5c1f0c14a22ede9bbb52afb09092dc79d6b67",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "cobalt",
+          "1",
+          1,
+          1,
+          64
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "margin_times_100": "-64",
+        "pass": true,
+        "response_scalar": "1",
+        "response_sha256": "e31bedb0d9a84d336f4601611ba5c1f0c14a22ede9bbb52afb09092dc79d6b67",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "dense",
+          "1",
+          1,
+          1,
+          64
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "39dcec3e1038ef201925fc9e1f080472a10c10449e5cf6ac1b88d32c8207e966",
+        "margin_times_100": "-64",
+        "pass": true,
+        "response_scalar": "1",
+        "response_sha256": "e31bedb0d9a84d336f4601611ba5c1f0c14a22ede9bbb52afb09092dc79d6b67",
+        "target_norm2": "64"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "cobalt",
+          "1/36893488147419103232",
+          0,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "1/21267647932558653966460912964485513216",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "margin_times_100": "99/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "dense",
+          "1/36893488147419103232",
+          0,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "1/21267647932558653966460912964485513216",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "margin_times_100": "99/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "cobalt",
+          "1/36893488147419103232",
+          0,
+          0,
+          64
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "1/21267647932558653966460912964485513216",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "margin_times_100": "99/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "dense",
+          "1/36893488147419103232",
+          0,
+          0,
+          64
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "1/21267647932558653966460912964485513216",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "margin_times_100": "99/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "cobalt",
+          "1/36893488147419103232",
+          0,
+          1,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "1/21267647932558653966460912964485513216",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "margin_times_100": "99/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "dense",
+          "1/36893488147419103232",
+          0,
+          1,
+          0
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "1/21267647932558653966460912964485513216",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "margin_times_100": "99/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "cobalt",
+          "1/36893488147419103232",
+          0,
+          1,
+          64
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "1/21267647932558653966460912964485513216",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "margin_times_100": "99/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "incorrect",
+        "condition": [
+          "dense",
+          "1/36893488147419103232",
+          0,
+          1,
+          64
+        ],
+        "csv_match": true,
+        "decision": "incorrect",
+        "error_norm2": "1/21267647932558653966460912964485513216",
+        "input_sha256": "366f759a9baf9215d42e9cff302679f9ffac693273fb4bd94c97621345163a5c",
+        "margin_times_100": "99/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "0",
+        "response_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "cobalt",
+          "1/36893488147419103232",
+          1,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "margin_times_100": "-1/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "1/36893488147419103232",
+        "response_sha256": "b47c312a3b80bbba4d199a1f7c1f3eeb22d3bd7fd363d462c0cda50b5a2db1a6",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "dense",
+          "1/36893488147419103232",
+          1,
+          0,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "margin_times_100": "-1/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "1/36893488147419103232",
+        "response_sha256": "b47c312a3b80bbba4d199a1f7c1f3eeb22d3bd7fd363d462c0cda50b5a2db1a6",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "cobalt",
+          "1/36893488147419103232",
+          1,
+          0,
+          64
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "margin_times_100": "-1/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "1/36893488147419103232",
+        "response_sha256": "b47c312a3b80bbba4d199a1f7c1f3eeb22d3bd7fd363d462c0cda50b5a2db1a6",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "dense",
+          "1/36893488147419103232",
+          1,
+          0,
+          64
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "margin_times_100": "-1/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "1/36893488147419103232",
+        "response_sha256": "b47c312a3b80bbba4d199a1f7c1f3eeb22d3bd7fd363d462c0cda50b5a2db1a6",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "cobalt",
+          "1/36893488147419103232",
+          1,
+          1,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "margin_times_100": "-1/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "1/36893488147419103232",
+        "response_sha256": "b47c312a3b80bbba4d199a1f7c1f3eeb22d3bd7fd363d462c0cda50b5a2db1a6",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "dense",
+          "1/36893488147419103232",
+          1,
+          1,
+          0
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "margin_times_100": "-1/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "1/36893488147419103232",
+        "response_sha256": "b47c312a3b80bbba4d199a1f7c1f3eeb22d3bd7fd363d462c0cda50b5a2db1a6",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "cobalt",
+          "1/36893488147419103232",
+          1,
+          1,
+          64
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "margin_times_100": "-1/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "1/36893488147419103232",
+        "response_sha256": "b47c312a3b80bbba4d199a1f7c1f3eeb22d3bd7fd363d462c0cda50b5a2db1a6",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      },
+      {
+        "archived_decision": "correct",
+        "condition": [
+          "dense",
+          "1/36893488147419103232",
+          1,
+          1,
+          64
+        ],
+        "csv_match": true,
+        "decision": "correct",
+        "error_norm2": "0",
+        "input_sha256": "436001a6b3efbc67cfc935306f4ed034a38a90500cb003a1a7abd30839427cb8",
+        "margin_times_100": "-1/21267647932558653966460912964485513216",
+        "pass": true,
+        "response_scalar": "1/36893488147419103232",
+        "response_sha256": "b47c312a3b80bbba4d199a1f7c1f3eeb22d3bd7fd363d462c0cda50b5a2db1a6",
+        "target_norm2": "1/21267647932558653966460912964485513216"
+      }
+    ]
+  },
+  "heads": {
+    "counts": {
+      "budget_accepts": 21,
+      "ceilings_checked": 300,
+      "correct": 38,
+      "decimal_agree": 60,
+      "flips": 7,
+      "fp_agree": 60,
+      "hold": 0,
+      "incorrect": 22,
+      "offset_failures": 9,
+      "offsets": 9
+    },
+    "expected": {
+      "budget_accepts": 21,
+      "ceilings_checked": 300,
+      "correct": 38,
+      "decimal_agree": 60,
+      "fp_agree": 60,
+      "hold": 0,
+      "incorrect": 22,
+      "offset_failures": 9,
+      "offsets": 9
+    },
+    "flip_ids": [
+      0,
+      7,
+      14,
+      21,
+      35,
+      49,
+      56
+    ],
+    "norm_squared_denominator": "726838724295606890549323807888004534353641360687318060281490199180639288113397923326191050713763565560762521606266177933534601628614656",
+    "normalized_margin_denominator": "71957033705265082164383056980912448901010494708044487967867529718883289523226394409292914020662592990515489639020351615419925561232850944",
+    "offset_ids": [
+      0,
+      7,
+      14,
+      21,
+      28,
+      35,
+      42,
+      49,
+      56
+    ],
+    "pass": true,
+    "rows": [
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "142440796390315583433190726298955062703638997985661516844386026708039584665056003941372903035543809456126039304545412454184227120",
+          "rho": "2907354884085748794571506463152985022336503771096726521955242636018182975193207552343297957071257883381179621462716562143338786729436220",
+          "score": "0",
+          "total": "2907299457035849135853392709634299361620543849883147555169634109215532936163809864488287656757660369987884043841391611670447833948755663"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "offset",
+        "h_norm_squared": "6613813772583047814505575240651768261738377549512171062717227477435244468239366151859945531929971517302093807640434886918760712944746496",
+        "input_id": "8429872906b9c791ae7653a0b7cdbe47212195301f89d225eb124c380a7ab438",
+        "normalized_margin": [
+          "28462429945218181767202140832208420877037975355054773376617021800894214477148096479382705660213177560076958800374632193147969772482798203348",
+          "28462429945218181767202140832208420877037975355054773376617021800923202293717137289927839212966645909173446863910074518272888518078488853255"
+        ],
+        "pass": true,
+        "returned_id": "547b381153869714c15d9fcfb29eba478a26008efdaf8dfec2f5c270695a7dba",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 0,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "244902289134987475549542833617674108441156075113692447667033021484464864045306262994426564395908528290559388388517213045005353610926",
+          "rho": "35756296692465670267240277353013897283681104750419721803133548686817115797843028095442648996629949513010560878563854669138",
+          "score": "0",
+          "total": "244900426527583372212686836265344146490481073220431884886498069791958471188873566952350891506322737749375584875424296921881652555474"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "9173837575943233127730443810054355826640603695718088624962859411169113469512468736143897259788698125580111987277411288122637584959537152",
+        "input_id": "29a0a56db02379e0cec2183584899ad35cc3f9db0dc7c3f808294145e460bdf4",
+        "normalized_margin": [
+          "-901641927083208609721274477812813099294095501911621219381161091720861692999401117336588533534921949903341908452922839435428591163081764721",
+          "-901641927083208609721274477812813099294095501911621219381161091720214519396883358931195562350898262951557211869611604011515157797643281310"
+        ],
+        "pass": true,
+        "returned_id": "f3541077de713122579e51ca8b9240e9f0850b38f9c8aeb5d57c3d749fc9055b",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 1,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "17057678701258726178783105517298245303679635933724655932283441851747316406605387586149848072234154373732353209119836191837831739333002",
+          "rho": "141535380655045517328887847073086443846459844966045909842117411351614359302154769010612654359504013271957877297451365632149",
+          "score": "0",
+          "total": "17057658310405479866102436654222320982617931292238971366271136732456790538482406253996810172827063383120938029129972290504609846838224"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "29133276222363315392000219111439608341470828867304843980922318384252503252154522247365327914832110783783334735947998387887863309789036544",
+        "input_id": "59e5f8baadd37d4c7532809d3f776cc25a9a81f446cb1f7c9aa845af5803e12e",
+        "normalized_margin": [
+          "-2715532447352304143349346414842295986740509938886586824424735157959862305357406983487165368151136688031541730119643162317775709082834602732",
+          "-2715532447352304143349346414842295986740509938886586824424735157957238167679489870583243680878432490976783642881257036113999895165553446969"
+        ],
+        "pass": true,
+        "returned_id": "fb09d3679acb4433395b87a59c97d2999f1466cc51ac6bfd9256da60606b0a36",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 2,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "290421378984670020388213020631356043559898201468685663727806654347113047867255061299300337806738530688294777826913048609931577523456754",
+          "rho": "6936367586245197497899754940861952715421059398403622004522427103849250882425211819887471826621793807083960107044661538223",
+          "score": "0",
+          "total": "290421368882900955096911534484404833845139710000342690184828150350213739945759874944991792623065020116771548201805428480666044608316875"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "1849381456931629833697562843940308828300010031796743066924212596089520408665418015448198186324146017410137605523103198562729602326724608",
+        "input_id": "706ab2e3174691ceb2f67852550c575b14c06ae926e6a50d6770ddc08266980f",
+        "normalized_margin": [
+          "2742252528786119642596717413148492108354429493435946432769302443335759501189927197316609400720353709741381427558605572612822007627365305774",
+          "2742252528786119642596717413148492108354429493435946432769302443340310244916767708661236967373790375601667170958489433372998952095486462179"
+        ],
+        "pass": true,
+        "returned_id": "d2f6558ad8cecc0950e82121e2f15ed66695a57b791135d08751b2d0842d2ee9",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 3,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "16430943101470482358435608353940391327168943728260278240149293515849707169210587505740498113428231347055637140086528207982299",
+          "rho": "44026639412852665152537276136261626477856863549132169343753301810409733110243694234041252775235593177560408809863198126153",
+          "score": "0",
+          "total": "16903229321885599812462332174931519048952863443096966165970303891718444982628544158338999105413466902162612843002652300925420"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "9145981747998013398589174082424933058886346910671295446137468668204025161609970187560515843072662856605880998552991144073240425655173120",
+        "input_id": "c33a7082665504b677f179beec8dec99ce16e63902d85fd902fb1333f2ae333b",
+        "normalized_margin": [
+          "-905451034568439070411123251905229708235001681185922073695874537936562952713061241418128313768260475794308321988310562755717027453503210195",
+          "-905451034568439070411123251905229708235001681185922073695874537936024455178272510990367010932316095883599097022305171603716784966343168553"
+        ],
+        "pass": true,
+        "returned_id": "e73c7a7ab84a2d6d6d17c35ca41b9323ac2e44e9ffcc2a60532cdf88c6b715de",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 4,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "2977137637184015728635911056880624677489974476689277546581374254836691263624247927989187254056318398423423819153089508220378621427311",
+          "omission": "168308250809506087183854250339618919122395157368570916399498355605274600780231636708305738280666199450759390358885126922033028158",
+          "rho": "110251066137062920446575671956199500438293342562834004984459278541093660659532332336216191877010259313006356529024062532589",
+          "score": "104169125807210484762832938658414629345751423704228395092623049267222902852537417374572996714393269987935064864122365103084420605646",
+          "total": "2918036786104678192834885962926559476171733737008904311952308955265108733223246726255743305364428150359134056079749204235588648151949"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "30925756097119639016527334557728767079000409926011597747872985596726401115331609417266289362224284220855734526700005591696192830330372096",
+        "input_id": "80f040392a166a3bb340b622caf0a3fc8eae3647b18e4b7fd7637685cb489670",
+        "normalized_margin": [
+          "-2981363323758590678276063152403068870884021057423540111500368246762608019746703140742390141341172439024781374533712980182409580644486828530",
+          "-2981363323758590678276063152403068870884021057423540111500368246760163040459179816812656961396324880544065124011822829686654383828603184843"
+        ],
+        "pass": true,
+        "returned_id": "b6deb894a8f6ae5cf01492cb2729c04f31e13a85f67b9ca8ea878b28bc2b3144",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 5,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "3560482464957399083205819641689073112221582637282425669042704434587225710271116905152568008148301445249115973535238230006197855365464",
+          "omission": "132121660150181339463570815893132266090180384607062210932165186147979790593207771181172673602103618155346829593469645946355586729354",
+          "rho": "6616488511563992791335375642100242457756817274696564984894283533891419563983397982774828418334991096631953790696971102076",
+          "score": "148542143030474795070445833572350912987805471820088428403174271281848618626453823254593608786732637256284296521562073437301104933696",
+          "total": "3638992708742885255126285313890073512872311848203503144754002725592054241074927559214315730375158251076221298154402160703956829762348"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "1870148177168951861275175267808182021696012565509264113394242249116899325956013133809668517292257352862200825841500082375892110369882112",
+        "input_id": "7524b394d199a92732e3f460dfeecbe8357874ec5a58a0bda377f51cc8db0d48",
+        "normalized_margin": [
+          "-147989234361515626180232322128311782859130386997403918847844459871034527731815065865345848804260198311616141606567413043779264826154060678",
+          "-147989234361515626180232322128311782859130386997403918847844459870308313973722277099310631054255956943784194082689221159849114246269327699"
+        ],
+        "pass": true,
+        "returned_id": "ec5a68248ebf5017c82e0e648897fa1184f7ca158aefc6369c24ffb9a3e4d62c",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 6,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "3416094206534490421362093114709387832105881200962759261237143282511094554142597834998035603939388297368684787952560837370982069328069",
+          "omission": "24989177150136341958018088388157805136029184716474391670509689053207605494349703646502093386879206634859127453151273981003770197637066",
+          "rho": "2907355231298856577531907948800068240449791101799317238402847897308822546200183473725483289815608280386865129503796106354173901727399731",
+          "score": "149668325212533565837559311750891216518922445166354301936850233548418939616086800462426075401616053648374100282644133198611290069182",
+          "total": "3265910984403084467034390698374058351661349423743786373238160952487446381900129017949736484460907663773976312996945848077025695573345062"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "offset",
+        "h_norm_squared": "26747768253300960848509760079243834984218428048883609774136977113995290013945433596548464310952248458988169149962829590432929319026163712",
+        "input_id": "1b44bb4249e7ead18cc5c424c9743d453739289d5e848bfd6ace60b2c74dd446",
+        "normalized_margin": [
+          "31147178800920086163450107988180300924272733835518952456203955341691186138522818054219806393068643423820130666444160948351545003378139362452",
+          "31147178800920086163450107988180300924272733835518952456203955341729867583980447123912493829440133262628140507443255406511433363313192503766"
+        ],
+        "pass": true,
+        "returned_id": "9197ec5fa9b4590b47402582ec1f28f87e211a5ae47e0ddfb04e8d5417a771a2",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 7,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "3770952812392194285154085443122720932986412210424855431911288154681486265394578830120523307072134701469789518891043261951182020662862",
+          "omission": "535791322943072367139684831702538319549715246373705111077809766224873791732504002772839057199885194313462854875240756461239164939989184",
+          "rho": "298220152558106227897780728869807551486091705168798019533125721619865154514992690930228641022078504313700279931224532057491",
+          "score": "151072469965991621860596610665293421056316130585821225254916026971861396318566226080449596847058004532507311750717972511579688095265",
+          "total": "548526076277055846331249437280338417872122296289017550925662992325312846742214543604715702822494828141980848255526915749876955149567650"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "29121245701615644441071954939727807361189348426276483213229773539604508986974013771377659838305806870777331431166447578402806791774666752",
+        "input_id": "7854fa87e6b345aa244e55054468a26d4d6cb8b73fdc393119c4c416c12bb6fe",
+        "normalized_margin": [
+          "2722297917180641135368850753661453996029247572298076413839025407484828668289898641290319700988529879128494974507647571170131736184808044549",
+          "2722297917180641135368850753661453996029247572298076413839025407499973480720323668719865626095433208691398633826542748716214606530633866002"
+        ],
+        "pass": true,
+        "returned_id": "91744bf23a267f000dd64af722abb9adfc656954aa119b777c0e84bff1a3fd82",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 8,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "2987021141752705553555034711040026557910180800167054249903045135960860203620148197526852245632402367932254693151881012480427380583355",
+          "omission": "28112848167806482242750233680430522887805130552854708178665980690970068078973255489281161015505208914692384070077303531555964",
+          "rho": "16688134030786069196845694805128762137259819921185476079183681705567005840535843781962968671148323364971477615534671533831",
+          "score": "100508520936179956249735931863235567459937490023837918550868618880735048059047304512233078414088962931963079851130850058831647613716",
+          "total": "2843055602157053625272545075410812837159813231329532676616003424483045214785900938932300389097169161505392546945547325982075791132446"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "2287447711463776100168866062341629887678821345723903326011223423465545374952406349850274363155134648598577755510966571506538162318999552",
+        "input_id": "08989f5edacff7700a8f055dfb421b5093d954179dece9641a5904880d6b8107",
+        "normalized_margin": [
+          "-199808447807294364174213718863267170315091316475143560301306270560409347574205813095213293964122412878950287818088933187433661674598312827",
+          "-199808447807294364174213718863267170315091316475143560301306270559793865352744466867253938753216673758222548968889319931447441375161291489"
+        ],
+        "pass": true,
+        "returned_id": "de91e73d78c96c0d41f361a42361164826d979bfde942ca0b3f24a17ad7b982d",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 9,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "5316764863345371784151760741498921967204785449711493678831937151177667588173023674361257604997695361304720582925435351528706148887475",
+          "omission": "100258135933459569942021114534374447162201718093750487114077659207428989690520786593298180697402241878632305083632616351229424164",
+          "rho": "48027411251278300072838334534883642598070398226060756858702714496732433892290231751948030727414367782185209218990308320103",
+          "score": "1480791087621754530276710208634840307097511099784069809133824760322499352318970186105347912888795937215103035409060016787293837050858",
+          "total": "7097529707340342060303028827730653977688135150071499568912659001388357129133444968159731364296212031090699333882382100457104188188004"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "10062588015784923446175484977266250755838570505069414290831729886404755613968289456654574299711969255778805175029226922031505730512617472",
+        "input_id": "e11ce0d0119f7f441f7d7b889933656d9e270e72053ef9c194f46ad1314f929c",
+        "normalized_margin": [
+          "-899476234946185141378865069595685062089159350662320959835498602233976192072615977958656413010546964227148354674653124949804659486637855308",
+          "-899476234946185141378865069595685062089159350662320959835498602231960992888585525055158463183381954740265677633145256670039992350946994723"
+        ],
+        "pass": true,
+        "returned_id": "b740c2678d78d367e2b87e1447aeeb421554d25149043f33d547a2a2dc59214e",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 10,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "5300751090420292438199236974672050595751090821997505057643444914979745538380498352493900687564168899179375767031810732050824215460431",
+          "omission": "293431438557327714360177195095246847605450086836778309811576576313066588403241352399427121187016748890019774596630481710043658838626",
+          "rho": "53135336010217090988023341380286149755330220411838710983962343500462181851936850954094169135323590096559183608323423198699",
+          "score": "399764568160331318142899007170260229300010865734052306987604947014660118631584715777522832350652161622133272534265664392273699381011",
+          "total": "6059317339597500096928686984221674931829892948939340319756899702714490718668687490713412434461677557157804650758043141846523845978988"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "28360074164694876572902459092635482285886696277787854358264642594138530249798219218357882467058072551467514339615929553543141525720924160",
+        "input_id": "efdf2dd5156b2895ab3fad622fcdb114dff2ef270f9772d367883237454e97e4",
+        "normalized_margin": [
+          "-2690379034198613501551300580194442003380630905696755558847539844720062796259661961376322356603416132500409046917857321193680305591217774754",
+          "-2690379034198613501551300580194442003380630905696755558847539844717480822798139428390940934205237366915957895965733239122967101132123561394"
+        ],
+        "pass": true,
+        "returned_id": "60fc768568ddeafe8bbf30e7d032e3e2f795f3fed60feba277d25affa7d9a16a",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 11,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "4580269700302406563785318345559799427919563880755016743467055964573023034777738186152802211517901941647102093159157117177218724768943",
+          "omission": "19837241182442093488301929628876565129449666389905820531710650719828491307671310743909935961910718260829602942916957005017472788930800",
+          "rho": "7656253136557312989765413156461122316497903784362555553725649823915044434800992230564193260258695853566029094810527929737",
+          "score": "165359160477213217282338753414256741193268715979487612871685967271810389441012990440686252457004977265930471681030213333942008207850",
+          "total": "23809746740978885383476051316754234237968729598936871258620131336714947001452889038026346608848303810887700479617611600823626876103979"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "2394402729323999712403052612251532371412024966749238129652415484482072182701237344492806570112670101236815483369483328403698639018393600",
+        "input_id": "0d3fd65ae55d9f8eff65045e1bb68ba796102a672f9fd7d8b1986f28f0ce6c9d",
+        "normalized_margin": [
+          "13247485518579977409784445210838375692103554781612467669469016645733000769394772359720809946777005738105035880738216220858432275077852253",
+          "13247485518579977409784445210838375692103554781612467669469016647404768209776306793966537293873203422544803317956195732319391865111069991"
+        ],
+        "pass": true,
+        "returned_id": "09ffaa911c2417d0c9749d433870b66b6b5e796208e7749474acf8b43fbe3f02",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 12,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "5174512135422376883608117361750387672203441259164483829543778329710312088005701963849004767412119562578196743191787475747026631346246",
+          "omission": "306219628782254894173598976405246178926549283004468812614305078545066623985495401110683588222931979901381054311302435799042384739221116",
+          "rho": "38727333134587908023023756424535409050795655524591276710258374354281970529361752252198243996289225715339720984969442927092",
+          "score": "356009878031705781543637141785671665920028841859456791339202052205928905256537880137140941903874554826727355716677573360365204231316",
+          "total": "309711867531608890117321581956279493063144524401484736296961566218535028083978055937614755060713224733793664242896890115128027470252493"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "10862910062323367750973421259616785741059679526883604020052518132503438702389637789121603132948934415679246103463956918855778501610438656",
+        "input_id": "4a0a7ae8cd73a6f9621458fca026a44210988951552d4b930ad430f6ca66a745",
+        "normalized_margin": [
+          "2165452193373312022196392442408840958256930743294491137263862847642106447366042993866132489894374166428185730382034927362061416892973963512",
+          "2165452193373312022196392442408840958256930743294491137263862847649093590333889209870840921128673807130185539031742866880671341217697462645"
+        ],
+        "pass": true,
+        "returned_id": "6aae5641fb866433862fd8f124dcb369e4e01e1ac82675d0a2840e5e7b050eb5",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 13,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "5178733526552236801682987483215347422586287075814772669795218401817602846393283401547913236742080295489408601005863873027707450305124",
+          "omission": "24221332082207830871650736171314740494797067643027788185268271363033050910602448236567425037214344789855588069938717298123174",
+          "rho": "2907355012997249203757666789395464137843832387907775180981528771881894977604552764944246386181226762316527336473997948871379139193954308",
+          "score": "1434426970209255841550253232401916775866306911803437302704839720557740685018323040119536337019715712394178237069550334701399404769876",
+          "total": "3100131006167307587486394843146622019880206969330978137753492498788271157054340994010770843280755699790464756063474452376828477415110429"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "offset",
+        "h_norm_squared": "43567795243647251336272842918371127195960165195504658772921916935391201745469634209591135237703545284095117240793141843686594664640544768",
+        "input_id": "dad1853e6df299a5536e05198f9d5cfcf6b56b03e6c66f3ae10afbab8cb38c71",
+        "normalized_margin": [
+          "28302629279049957695734627127204637095860840608479824378656316646912135597100591524458250799140263992496838685109487259031290064401489695205",
+          "28302629279049957695734627127204637095860840608479824378656316646949534643377128058363822161370669758450615025634840271326482178713778783557"
+        ],
+        "pass": true,
+        "returned_id": "0b5d35884700d56efa1ab250136b914d71a62edebc38ec1992a6ae23143b3f24",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 14,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "13049490143500064205353940608318661018927321536848491461399472787759715020349848998189168154730059514532787029467298327090024066862621",
+          "omission": "104602083313614700151697012040471195139034189350356053018139101447627359875978412304189095242657705314256379697974517692069178809",
+          "rho": "19201359355856263388655024773078013575225747087234794369995989163444649554621865485082382268926683388292288743937009026619",
+          "score": "2133225287135124523239782675212785722326548282511987245047982112071957234504802293496624797823729584405146607457360406407159248080122",
+          "total": "18303081355900855517614706403916174511944096246117330296428308617905540632430210757947491131228061930018823495603989561327914437894177"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "3105275217966929682398651968681915276496074909192245744289155170633859374253717122428593727004931139156856428334840889822103140239933440",
+        "input_id": "1a1e1da0242f906a69a7c16e75c58b47aeded195b6478a79ea67ae27b59b743b",
+        "normalized_margin": [
+          "-117235150931028153706601356103235115514481449903819736997282171265409806266565474357870561223976720900635243336191723192799611081834701068",
+          "-117235150931028153706601356103235115514481449903819736997282171263717455011125666803341767569005163014677246011295161347026189850810462359"
+        ],
+        "pass": true,
+        "returned_id": "c1c5bb8dc482eaf58c019d7c307efb55f71e14332e274852b9893ff58f0e8de5",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 15,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "11166553257116872974236408209321048922536303261798064249239274540218179963088163050827837716291144764922589099599921400826819690682218",
+          "omission": "70530541615328003521147883970777315310669724547883621654789020432535479268822616940717665432174403202517486099903906297456663484721",
+          "rho": "39298309029803481505260756044683545340228841315855380566007328038286994130841806205973692239226624879441300514168824397891",
+          "score": "2178577517179528644229689137673025041433573467950944918610456842819120117646905616349002385187024226735639456899049196472647050305285",
+          "total": "11464632920722554575344692864873966949853697728213479697295176273995500301662704067184647601841138868504776757308362552849097309757633"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "8240903522026830100991025101338209800782369562733977778623176279500715383318439593260453052815641004467074449660808558990726737581572096",
+        "input_id": "d0afab8977f41737852b398be485fe480e20e9901209b5b518dc247a8da75e7c",
+        "normalized_margin": [
+          "-673206329707554467744255655333813029429539579764877925252128473670178005473815153063734258435707802220649622502118637386531403692452934528",
+          "-673206329707554467744255655333813029429539579764877925252128473668786615749693194315313351938980227253558808140231215486474255034978390388"
+        ],
+        "pass": true,
+        "returned_id": "661d4ff08d40aa877cd7b45c4e9c04feb59828fff19db0abf0b1ebb9d30ab8b0",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 16,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "12513612712102511123196171497027456855492442392024066847916475570348481815297903771170029777424974212017373460852836427628335358965928",
+          "omission": "19589292534672242600904241697807001432763589224698826142847586973075647295933907937325570923314245056426286276573961239411345529010212",
+          "rho": "229427356850263244105547362803448853435657472625119806656774359446486239812585846540372388589750752126875085543560478548525",
+          "score": "1282627587795708469553933667575750834245322842749233917792374516622635545722301694048512918976781295102780212274828420799466371912608",
+          "total": "33257309456298438998838886837003844882281663956393107869438347015166990508024662176070588804866869736223781658640813983506784419477066"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "29227095709910423749640563344281329548442387106671853194490539119279001442640974955994417793020276972687328834390137613351498220631490560",
+        "input_id": "7f8c91d167d97a82ee47c1ed8be0caca3b2edde88d9186d7cee81fb8a836be25",
+        "normalized_margin": [
+          "-2502340878930666929590035808335947065504994209840297917329033298001890526548409143584895156226449506635035783435501227308001482819596782322",
+          "-2502340878930666929590035808335947065504994209840297917329033297998065909243580406958122570091048012186345576693486652548971207844405074370"
+        ],
+        "pass": true,
+        "returned_id": "a07dbbab133bd57c4c18be4422098f3850c4d037c7a7b5a24c12ecf85af76446",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 17,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "12745420433404802525762692622865821490897743295493431711488873989549443153225635666534839020971446446906727317876966016605968398856368",
+          "omission": "232542131580833513575649314382199419719640553017371571537928640241142102947415026265391245392785423152106975620473645538805847907636567",
+          "rho": "10893359189586735265425397756353006527807108184175147340145416521783682969350343642004886151993506802366652872755768511109",
+          "score": "402275195349513781953533213129594349561193796175946924281827426667539635760201108642031068593009203579658980762247350623307855830136",
+          "total": "239381212211253965019509879695452822259922670459911235287893329423300886280322507655916466735944179186950155250068210646426309476387321"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "1886023753976801281352951152775448443187397724096767824261709121463774045607870192141501359261186402863896159153817300561298955261968384",
+        "input_id": "eaf9ad3f82cf45c7d20b58f9b8d6f2b5218ec36001ab87e4fb8f3e4b08cf500d",
+        "normalized_margin": [
+          "2200644114337095663664024173686691651880515633234180724461268019053487931617974903907412675148593613300136514358499059249037414385401059146",
+          "2200644114337095663664024173686691651880515633234180724461268019057844532525513135523178649203588298939368581296153659182995453685304527349"
+        ],
+        "pass": true,
+        "returned_id": "02604578c65def290fcf5cf29ef1a4f1ad6a1be10c3d4d5374a0750d6bca0d90",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 18,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "12354953081699718425873835324553370207390260070154341608994599491747633798719078591868822752198395202942961767909211016735606519191044",
+          "omission": "12293688657375627127091268432958237971508738042047972450674011222928773320685262198746855801422056452884292679160471775404039",
+          "rho": "91617338271013080349581449716733710934699405023860224907618354986548126808199028761873231544380928541601467962401175621626",
+          "score": "1400988712305565213794292215471320381196824478104454297694316855952469427003009994096494120862505891050512033137019779838851936238948",
+          "total": "15673760502690752148485985803164960301325986395325116354290885013717645992561799264171224363719582346176140627231306336237097768805692"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "7734103384131438264035326171858468544301781404810878426029706899158018340370386376643871757923360833702349136383764286782271815115866112",
+        "input_id": "2f8547e26abf510497f5c4dedd98d2bf423a489bed36a94da97b1ec1076496a5",
+        "normalized_margin": [
+          "-585510838918921227450354554110740926955225982281872203435275780811221616139741912691454707939519093444645564816755051113788918857880532131",
+          "-585510838918921227450354554110740926955225982281872203435275780809574675099232033068414225014574196629716828684850737550134652929808134703"
+        ],
+        "pass": true,
+        "returned_id": "5a38ac8703e727f419eadc78e72571c5292a5e81d86d66efeca07244dec33397",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 19,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "85196062293209857245217157283685424096838855821651573462883096181380199338116407997288414161311568401920335935220459853031140221",
+          "rho": "117612505983417062451311331303557940564558371207681055963156558964090121794940334553474509908561053486829857950029967401891",
+          "score": "0",
+          "total": "85258008758055825312703136123187087542496699881888720488407112671142681624867128029276588575944107923664006392964782561041259347"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "29574694659922609886520022082436160867805683219230054089525797706226185371816394946185661800153831041338853774479734212572473185001275392",
+        "input_id": "f42431292ab0606973c479ecc37eb43d032d16f606c61e9bea09ac91bc4715bb",
+        "normalized_margin": [
+          "-2927784307063297858954123828343313718150190773294566996569683522120051387093935133802080987634411853559428990696136726192263511920577284498",
+          "-2927784307063297858954123828343313718150190773294566996569683522118839520216470140570797921932640873992479159242898915777564568496275021527"
+        ],
+        "pass": true,
+        "returned_id": "37a350b4eb6bce92426747f54a03566ff18838047cef13d0d003862f2dd2474d",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 20,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "132606756987278882116443422272996298012599938893436742405909761911886412306795047835836730084745146949616607506464771829420666767972",
+          "rho": "2907354972561707802284873531687746287072223017342467654636464902185095163297008338229832921893189164293890995371849277161659005587699939",
+          "score": "0",
+          "total": "2898860740890251916087684893484384332194790598517827626426921291447275000118328630947367521278497615163575721737614692893193378223492559"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "offset",
+        "h_norm_squared": "4731990639832542108330792137107672306223407595219422115157166072719614757939127069471713907329750112376297308534075477182756285870768128",
+        "input_id": "de277038a1091c577d97a5f96e37e333d8d7940b5525e6f72d3f294bee15b0ba",
+        "normalized_margin": [
+          "28428034673232582997781237857524687728210070607298052017420512665881146208837176357743298560115170982717666883635845837112376073535334947014",
+          "28428034673232582997781237857524687728210070607298052017420512665903369795084107151277778715986318776239927072847739868438834140146436057607"
+        ],
+        "pass": true,
+        "returned_id": "d7530d4400cc0a0381b94054d7164762332878a77d055f59cc8084c41ac3235a",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 21,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "25365734495135106305655683500790855341249324890028168210251944382285460358394490343712867443228695421409094288915725107006653522147741",
+          "rho": "29337457823024269328120510371993994192435915648177794090332118831853787637274479461801139171144361343984122965364588987287",
+          "score": "0",
+          "total": "25365728620761634736013115287577680183434038168242030453987109472829414506149915010959819758576602469254569651724604797321634805740982"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "10357598084542426026617275350733442673804794521362692473656968546310600114404738888185783037205058796988304119806442419205015307097735168",
+        "input_id": "d4ed323b09465538ae6b941d3d96195e3cc87b25edf38e57b582f7ab3541742c",
+        "normalized_margin": [
+          "-739252689583829939338025289458805369660874429623666138100966891458327376584215727047102008192730534671799204548984746232293767395327063014",
+          "-739252689583829939338025289458805369660874429623666138100966891456473782789404332972183327857322475681669698220771277091137557143957466905"
+        ],
+        "pass": true,
+        "returned_id": "48bee0d7409831773ca8654891715a549da9596f894549c80946c8898d99923c",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 22,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "900338793137982861462788735247516282626655281376815349355194369801048585829823727082287868077229383644373997597464155447544442169191024",
+          "rho": "162288173853946909208561573709825554330065081654581146557626314378881867452943805427384566936869533198403534190311458196917",
+          "score": "0",
+          "total": "900338747987403610568251948439535007956160441142320627644907553289013759904239610796071517395232156403211101764124343580337621446085351"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "26489592704674919918869714501259076706793365200929832876252649862036741206973750396372311862065245652281161272300530449007121008907255808",
+        "input_id": "5567231120352892f622d49055ec6d0dda6519a7e16905b9ddbda2d4aa975380",
+        "normalized_margin": [
+          "6236273273943667975404596180833425276454874866858141312956715403986462606717447024799340773051918174742866042800470455475811612816385580705",
+          "6236273273943667975404596180833425276454874866858141312956715404002099024088227830248940815518725255674511374245996363692083036102495708639"
+        ],
+        "pass": true,
+        "returned_id": "de59ec6fafd1b18dc67ef52c7feec8c7e580c3832bc995117b6a51f77f8eb5ee",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 23,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "22396763700386234057876636671709794892481474586962713529286753736011666918070415192005523352816994496321575643754241516194897",
+          "rho": "20024595504648199673576842442238439881629372822705888378500347023703778589083056761902294843839661503354789735232992831050",
+          "score": "0",
+          "total": "21994523101705852309355521207106458910120506869396490408884939441198852229636538932729160837118425691944576178012409064057093"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "2354634177061729373964000584604110045008210874908199723966794727818005371588216749637646926625899864793990099399862623944686366944657408",
+        "input_id": "b9d6ecec91fa9c2e75184e365f66fda27c25852183a5d0a35f0dae06bec794a4",
+        "normalized_margin": [
+          "-233108479755557517080853308819463047262547005337448629366082225679443940582344851423751574361746206110962987019604624666316998900915992800",
+          "-233108479755557517080853308819463047262547005337448629366082225679244554263268220857950184259144873729473482402690346578724970151687299491"
+        ],
+        "pass": true,
+        "returned_id": "fdb25b4396102465017c4b7249b2fd58f3b8ff03a8396cb7a9758df34f222f34",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 24,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "3969251234661782565253535321160641764416568844010813785958126489388194820616665010166985822576319274241040166620617816155894659022044",
+          "omission": "77959126881033661690880216081155134569902700695704407688459644278902299471380362514637705513406561947951017976900669296437859425",
+          "rho": "135720060218960360632567489761200744099898120098601938117161198914078985843122798250573561141409236116193501177946304891344",
+          "score": "159628942157677606034147419057244566850951831272511040812660106439818168101295221772256679257780348038916291096412885936898871669273",
+          "total": "4174206639339874304780320614657821839727623703044889942976489742484686948311614458670647732238740814757780326337526554016696619771414"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "12122911409009347791576828305236371278493377481711844755087857577792234389448539273086529190161159780826884315900093907487379246131707904",
+        "input_id": "43eed9fd90cfa2e62b8ebab2aba57cc92ba92bfb72d39c7554a1818c7d6ffa5a",
+        "normalized_margin": [
+          "-1124001403967035341682189182701661093203778197856626228106523459911051181539527385183192899992208863751737894450136249041893627436669525671",
+          "-1124001403967035341682189182701661093203778197856626228106523459909505772929670820920904838230594728396638762594025263332757562818425950657"
+        ],
+        "pass": true,
+        "returned_id": "06b240b3c876df952766f5dc344e9679df54b981f198c5caada12fc60f97ac0e",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 25,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "2795675699052794945179345079157589178106926446347191628086423814272919140975028047763806647466259626641926203888741161488412805779649",
+          "omission": "85770371221904646586049750468352673134496056685734494451623541850468175440048885425810675439432494499730169927520081174266239895607",
+          "rho": "223043334897233787201541704440276616606441875154485466529091231097684001917222917023099902721756198684103478463289423199358",
+          "score": "46697961058812546260221362919251179732009301030075383664189786493087542775860452269539306094167317870339954607591227955253639480505",
+          "total": "2706081324176840204279564437773866721986420593659681750677454350027088025974975829474127861190652624035617798084475851116089763012341"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "26334083150854226434267684205065537447808612684493532256739947228048444436270631876802449262981491210976240293173613114375855448711495680",
+        "input_id": "ab3648680e5e385485e5f2463b953fda3fd1ab2d34193c59dd4f1261581aba32",
+        "normalized_margin": [
+          "-2533587004684522826408086111541467879596658505278025015468681676371863219384195627923902171208921933535997075417860661167924452644010130692",
+          "-2533587004684522826408086111541467879596658505278025015468681676369963139845412083121601532466642457715841560219731922261180805137208528419"
+        ],
+        "pass": true,
+        "returned_id": "eec27ab1793699389e77f3506a39f6fd7be64856186f0a185fc6085f26a3c0be",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 26,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "2884179780002088787233557677660483451026775001616328823564436419018378032384535013614997496753828339173290591335880661207784901262006",
+          "omission": "31595577320042173546831675945875520705998515667429535958323546750269710685595606559176937626126432857409731830419913775514467736868923",
+          "rho": "20508591673200261056374880281860212232216336754471398250495673317526733215999637404150505807151196252424625004346278048859",
+          "score": "159562735340131486958793462418726503074616508459498919090871753364440077382564743873304977722352232364189955327459699419276864982267",
+          "total": "31475468880232888673876282705524456718254561207312785335183381806412258493289478635161304726901185655366548977015875193207311221282101"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "2953522994270048406370527057006235031652225160141422980257086423265144257585778761287952847704761193437822136666815603739830078482153472",
+        "input_id": "44f5d3e4e7f125d07dce4bf3637daf3be52e5b5d335679d7b8e738698aad9590",
+        "normalized_margin": [
+          "52031681598993749808763817363008905092532373405444956706210051067728729108561159838584653237982541227143857782105874337981861881926316079",
+          "52031681598993749808763817363008905092532373405444956706210051069664781786689703942544237974991758229874309789562162175199104177205560101"
+        ],
+        "pass": true,
+        "returned_id": "1ba266ceee8d18f67da7a171c7e16dd33ecdd761b21a931715d9e15fa0f7514a",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 27,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "2994751949647510268791233771495034889438809196465360370381086756146202867754752426300134191894348389821071712472562474085597079465915",
+          "omission": "354575976180649283071704890408672318105653053542164865684136531156335048180951729699779700986171477247563832785641798842070656624292284",
+          "rho": "2907355464290682415391801523217666361416329891884592705133344419511169626216921367638949024899851609963246163364789492137310064980869484",
+          "score": "177464281037305053313724126612148177438101810924896916762927691253897358554480615729544997822339866690978673389699555525780622216830",
+          "total": "3248323869954980268462564223125195280032696542508079566386882724192023067487745473593020322224074430908786772312364526390100398050706622"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "offset",
+        "h_norm_squared": "20360246291386799195452136673572148837955498314897138501291136508290679628476549273366502186134230047774195166950644956624018384913170432",
+        "input_id": "0c7d0854d1e6c9572e325df3256bc4373206599654da19acadbcaf9353c84f85",
+        "normalized_margin": [
+          "31363257611962114318815292746531683407454261643713290131905580417478755789519147770979453736945383824795735481884959214433761209690217891808",
+          "31363257611962114318815292746531683407454261643713290131905580417500927700149957008850012943167348642814368137628875706403598769047872900654"
+        ],
+        "pass": true,
+        "returned_id": "23db31fcd01e02ceb9d71f0fac10a848cba5b24b1915c5a9261935a68b923f18",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 28,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "3547085157440419295518795149517425765192514325317632482424016158381948248607226040554615526528900436830691228546891085661417712711886",
+          "omission": "11904200134669129815989713528351768023345736470179668885166530039581367236459776614468331194552848435914653913267381237699834",
+          "rho": "103172463369060312389073755686362359963126230032320807837840418865317977942911503151365230892942139055140524133767369321052",
+          "score": "146926150163269883855955854805095875505735803287560847631667012130489983196043368993934829012214158591897299889562817423202166654394",
+          "total": "3673064225119216419688853696158792189326127044013672218470648280285667296243510209356846808345500862548584863573833506723672142156851"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "31011349217391744247939897389587579066833837933717458683599829145520889471445962947248399466954514770087552964926555002522902549017657344",
+        "input_id": "54fee88cac440f75787e82f61e2bf2f16a3aa229215781e063bb407542d1524e",
+        "normalized_margin": [
+          "-2978502163901436404648097374036784107412842476047731358190620055751296810235768082905563813321111306011778420632407787123335343718618131336",
+          "-2978502163901436404648097374036784107412842476047731358190620055748657266833115823415549032845704915284491728442920724499710245718676614005"
+        ],
+        "pass": true,
+        "returned_id": "da5e39f058c526fe19a957dce5bfe9eb5d22d79d17fafd064505056bb8688c5e",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 29,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "6241112213747556160345330698044157321457005528077006810495387027368449072201361968292103698803778618967866008531762645428333653822530",
+          "omission": "66588211393893743807471256709431147576052801854736282472890028184342164368417317697850639852947475899861137509874194319814835557",
+          "rho": "14810262968520171229891010467571882540505926794970277059061700864138279393840103209978089808443548888570286838688727841599",
+          "score": "1964751605815031291703412292502785125813280001227561400956359087186129408635648033188030110249823724562350776872444777037459808690932",
+          "total": "8161385800434459358824468984476213812639852424058650703922882716025364724454589343234171114328526532047472690547157582355412782504590"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "3342523867864248438461657974030286352022538968755339928143142272133424325932198597772209971825608485607525018323846061772485832990523392",
+        "input_id": "730d665259da296d751047c988a53311035d8dcedf48883d31ad35c26eab16e4",
+        "normalized_margin": [
+          "-251313625660793729746572155003080706297761592652862558376220837141827085059716101649814210092252618614670086745791699732929369009057892411",
+          "-251313625660793729746572155003080706297761592652862558376220837140635804191678270117300466400531361846292602572866214132033590880011234458"
+        ],
+        "pass": true,
+        "returned_id": "4e3b105b61199b2e325ec597827a87cd42f0ee6c9f034a88e1595e46a9ba3f5e",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 30,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "4716725793292568623623930991086539859689880638572914811900839811747008996706412382523558140273945366177888444287118228372488700910617",
+          "omission": "167735376245884963499386945883593630663053439297993219685749976678602048006688294492881964635232478360629798532837655729764767793490",
+          "rho": "74058186548645974572411025056845498753711980899630840143109867799592916597462786158856386178863316423238478590527160463933",
+          "score": "1732560275259467363761772281110229956260465520053361907711467845721431469737108069866081316627118142220937360242878721941226117265524",
+          "total": "7565172824543280081356502957522140032182502116421391132267853298061030687187799180960701065197513105280066126943478147983619109083972"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "10528185211181577863876579752823401148679047804159781267864616641559299631364047027153560424026056306534292394240936157987027926235742208",
+        "input_id": "85b036f75ae4d6723104157660e594fd79e97b3b7a73ede73d3ca4ba27cbe8b9",
+        "normalized_margin": [
+          "-938261722685755738701261184928701491242693607481153234614705732822683528568582718228488463992567327309539899178253365735320752610685507751",
+          "-938261722685755738701261184928701491242693607481153234614705732821123789772632237731808653361871201269250576426465873807123976104876601695"
+        ],
+        "pass": true,
+        "returned_id": "2a661d7a84e1fb7dd83da7ceb583eed074bdb1577aa270360a7cb0be933fc7a3",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 31,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "6935631077551420022360719172979793090707089107052735227881997501378752323062921306787812938580877338668607659111996738760678214647345",
+          "omission": "34002954699644666523401567810628965410668438079841732578996401147699021667747895821771218941622757013853789882552159384599162043758456",
+          "rho": "154329657493558005705095235031418327526100329285760733851364433377772407963792734108245913491878311514131378297073261724031",
+          "score": "592901648503826203856553136306263810489520070842558982496053983049192765851751963659127618351506575095727106904646524029877046696299",
+          "total": "39904697537294547329620683825969643139371718113359142866251009507223142283533393610912318909525502710605686958861646613622522246966692"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "28950986304114134143133813153481269463084603658954214902595525389283322118395388320455842205974868253723654712648430283971022319851143168",
+        "input_id": "a8fa98c46386956a9b0e8d72d47c5225415594c6b71fbf390c44374910dd2670",
+        "normalized_margin": [
+          "-2375201140576761691186584392508049792752409057072842906145049449228720513778147402252845925742124389402983948545570947546060171525346747230",
+          "-2375201140576761691186584392508049792752409057072842906145049449223949144816495989940585458648683855038908362585452205031098687321900550343"
+        ],
+        "pass": true,
+        "returned_id": "469d1ac25c4fd85356e0416f29f3d5e0b7043b84ab67edb2f739871fee9c7568",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 32,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "5062676700281655519776130361283515599410212566331934001389189284326868758477862039689812061113423937216411540153633958196346593781698",
+          "omission": "426286795423747202686081531122816931848106232321797722551336698930248392853510416542625624616798954595049330614578994419880502859603960",
+          "rho": "22982098721935667758316511971774006590129260143932872445040065581082993249771806483333309210187922287686510091477525253358",
+          "score": "1026245790375608028532619516788185097480150326409231083381212877636073681737141255676388815118329889860301641382799326497091114949747",
+          "total": "421466607058693210464464957359292054206018907210940853190833589141372737431525065138228511577678460583146194545453105935208831675898253"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "4862875058717150518543307690476187337035636669779198931546516069460317448016029314114659349638750201621531647794012767772588125764714496",
+        "input_id": "17db5a82ce0a3148e6babed579d13b37c3ea43cbd3d506834aacd849ba376579",
+        "normalized_margin": [
+          "3792196464283552365322345706295769724381538525491543316055651752275054424253165869586568209777911150860150870971580515695656158605769276446",
+          "3792196464283552365322345706295769724381538525491543316055651752283912303795549454636129713713755319670700228336866009205624449963533252405"
+        ],
+        "pass": true,
+        "returned_id": "1db5cbc6deaad8c0a880916761d91c581b471dc2e746826192ce7c2a1b38159d",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 33,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "5008642613484819430771766093998943053810764177888713820210444626281797256050004737766720092643923655285065678640301733930161401722654",
+          "omission": "88699377723083021849818539584240838404909104311097619139341510648278771194820717921156931486114244132943041245828570881328947",
+          "rho": "42629564018347761016121691881708851231777840969184542517444771126812206933900431808621379888845984533893430184968938738389",
+          "score": "984240251186078199008041529012973277816436017655015839141676441461062235331404408775244144873135717147567726206588456339357704210962",
+          "total": "5896285042895536025217999481556024049714133548393084653539135733771205007435192787906076901893844868396155732770812949005922731540873"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "9904334240514744435388412334160113866955012758001278231948068674026330779106713604436920616326083431813511142971914217813486185459220480",
+        "input_id": "b0db60decbc1f3397d5d88bc665f45c6fbc68668ff75ee17243019819c3c5a0e",
+        "normalized_margin": [
+          "-897210166764513617105750034762802410823716146103867946196696536536101454586543073237886496123523810405678184029239343437031528437575131382",
+          "-897210166764513617105750034762802410823716146103867946196696536534839004529172188176694567389477445697220243272652555192701377139376600413"
+        ],
+        "pass": true,
+        "returned_id": "02b03c1912acfb186988e2952e737b662240d5d137d975c840a993eee1bfb970",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 34,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "16070368078146167323076050198353623630113243980684821998596531365117147326674899414323579530840664246225570627563518315141013260591417",
+          "omission": "30285200971194162190122891806374422845912911473605806393909499290752970597947640188436071806426792733503312903728723316309166945",
+          "rho": "2907355607356867654808519775571519644979301293837746562938169266331532773866054318098384240655911778906723743511289965306294987092515032",
+          "score": "2355783984336451061319035103292182205691772696526425080588478302039314187780721929219493411458137029906079730945701140456295448434118",
+          "total": "3104087588727049170996795811244606665755518445320522625546446702075198393677723085869748424158560525803838977529482635123890328974443590"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "offset",
+        "h_norm_squared": "50546596568024446354306900607651422858366590745482387509079037113550921299415263545891449098346796055088905758270335763520256650407575552",
+        "input_id": "d4eb14472d99973dc4cf429c2f4e73c6752f6babda558584d2dbe6cc49ebd20e",
+        "normalized_margin": [
+          "27827201675422733184672868812760290160861945230336198780413550392904929431118573470981601662412305642901969857321444967531253201825433849563",
+          "27827201675422733184672868812760290160861945230336198780413550392944413122174982910345972088391036640101110263419771166153583556157044579318"
+        ],
+        "pass": true,
+        "returned_id": "392c75f06f3788ed4719e4fdad9aacb688dce84e4c4a739c5c3fbe19452c0ecf",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 35,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "17000909579127235208958705810772746366440339813340051686920779644470379567822900818495788174768277137115034958756867930402589998597842",
+          "omission": "226775983403303685736728886432829992910962242431260789578008971358787577483609005064730958952981096514991001047722354676170303730557",
+          "rho": "12402538178120249336448387331101623316844283559388051725339921532484524373188697437968557537077094695599776262865849442264",
+          "score": "1531479669678665809962586548585661624872625299013510081009167236411758753853463989404850080280407602512101506053470631014154354910804",
+          "total": "17564208117416144673810020346712758731814316391728124190751934938414121644520564291192378864202031214839210960064102918203293828618370"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "2999983859961080275800140393831423098146870682447323133460641598026897765791828093757853611869018943292248473192403148692999769396609024",
+        "input_id": "7a011a523bbae7bfdccddfc4d094b840c5c468d8295ddfc6defaf2276464abd4",
+        "normalized_margin": [
+          "-114749901456325137651973219007638037135692548451945953907317087335919287960410196174275814636082636458078901472530282593132701962836331753",
+          "-114749901456325137651973219007638037135692548451945953907317087334318807904127978689117474523747003499580010948387284798997850177700971152"
+        ],
+        "pass": true,
+        "returned_id": "8b795b04678bce1ff4b3cb15312cc2cf768641697bdadb230c2c34d0e4a435ae",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 36,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "13275839474569190688659464408742329080188602208145288772447499927657640716572216479419249718939049354166098872561280517696361882504981",
+          "omission": "25596741661406918508182633451241272369999518668285827216936934247707469869584193618371916299101074769893003908755683633570680795228431",
+          "rho": "55829294115383956262487198931078728541060514737768678746253888540732283235082792711964007962592993300187755662654453747212",
+          "score": "2900683236917152310139146585861629729730118437311262702445396515109084854904498289422688473642607449537190879099113857789386208115477",
+          "total": "48618850378880492391222990055621935888137499749159491586810978211478361649331185266571152209323752117578055063791845827715764843987580"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "7671314806908678970096016356632261747409319170437107063580824363457072492947319124795360848078628391310379686583927640500066290503778304",
+        "input_id": "d6dc0d21cbb4b860f2b906d32af20bf38dc39759a142e70209e332c9dee0cac8",
+        "normalized_margin": [
+          "-226770029075717072201511572226241663816520248833727794436963997663552334117217555384156465511345213452919956035026735725663167085683892536",
+          "-226770029075717072201511572226241663816520248833727794436963997661063426904869970558516897258975380735283978310900885799720717127888103541"
+        ],
+        "pass": true,
+        "returned_id": "454bd3baba7a0c453bbc3dfeaba7b6fd87cb276a60a6442b1f65eec01cd6f156",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 37,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "12230697161830710525497674609200947027984880248640604480961040014122019420758959618543747097844845452119893008067278912462533424880969",
+          "omission": "286948384240056158509473205480035148588193360971188934306465849942738036858978885017166006554011346570274424135619220519145082747975326",
+          "rho": "196936981170975913995585446852514904267322360418126164376577098994781851309716721517770166001812540419966806133083688136036",
+          "score": "3026641975557787324796380565218145485609458417179382389750643942083850491328175679723773613821440871957780033106829073693813038084030",
+          "total": "283798274298490580241280833517724680641658265521119061514060919770532107995471713694957758364676720434890632483886724153062439481818008"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "31749593502107085839490765774690695289792210169112956197542874999432686841926973715488812672948777174784331188676940108807593007150792704",
+        "input_id": "5a973c0d65810363071fdf53d927c961bddfeae37f7937e3491b116cf7ad119e",
+        "normalized_margin": [
+          "-152289738651342217342797978481360898849115389011689212571537380066032773585528731672160370097507299189682290993776327514650130485280314423",
+          "-152289738651342217342797978481360898849115389011689212571537380056490135979049960059145546544899667398650823015287440977642740700103438760"
+        ],
+        "pass": true,
+        "returned_id": "c28a6bea5d9ee1a878e61aa5f3551159db22c92917eff4e927839c66b5b0415d",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 38,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "13436676521972284785044662277388552197850874318171052082713563630410506786592500759494571279742284246654937333263395825873605106507701",
+          "omission": "17662045821074826456749978141403063784188365106765514889231235859531509477241702542382541798066624727772235951936300954783230",
+          "rho": "10118317440052791185352464580053904757048697292248539720376646683439669665537952571111926010462220483317756180465499032955",
+          "score": "9336334584462823301465017111050258800695157352106457012048762700070220122645397684772179274906643518474098310886491221100109265872250",
+          "total": "24394668315994259894799346991330393305279691164589089459792253700814754621692628426265470831231300681999117083666358464642194421497834"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "3397294746811545038713592827336364595259573912466762618472459167107725207657608739269745464636763214005969831739337775723605348663164928",
+        "input_id": "281d34c409e02235de2ad5b0c5946ca0376257052a2186ff74fd0bb48637976e",
+        "normalized_margin": [
+          "-101180041390005281527189922805319077349741897958052499822800126377886513343607036212320348323841071401413198693185645683150836506729518965",
+          "-101180041390005281527189922805319077349741897958052499822800126376179005713720938960538482960676303479316711451811030506585338239424712202"
+        ],
+        "pass": true,
+        "returned_id": "eb47dfa6c8e6ccd143742ada9bde99489d95cdeb39c22c7c8af22bcbef23d54b",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 39,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "79676662381108462418412794410829185770730640385819679987594030914493233232362677058634772517148072239193635412830352321425609684",
+          "rho": "80774013884245578074328929265145958703623355158986643254299558486973795135746415926124613622533112053973005111329387600386",
+          "score": "0",
+          "total": "79663001383808182851521462491972524086193568894003583684153485908267180437942276608218570017891519731589140354869493320910981902"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "7536422356955879561223326483309815527487663018670482691632624280953849968745667483247626333814393144552314687546232108430586608267296768",
+        "input_id": "52d5343c95b29a19740ec0b939e3f6018f0a56896a68be2cdf82a9abc33817fb",
+        "normalized_margin": [
+          "-746088559751215171455436708863502188503590287836495052652138314148170375556586337674425661648104964092112081902641787800913963497899496390",
+          "-746088559751215171455436708863502188503590287836495052652138314147725057888551856327869278265370790931443686996230198328968839008105929086"
+        ],
+        "pass": true,
+        "returned_id": "a44f1bd39bbbfdd8de0311789a79d94fad04987686233bce47bfb80aac84f75b",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 40,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "258334194378741651300082172294856896658057684287452771408718219413628687967881917050477643921859936537520225622993964251572720936548",
+          "rho": "110797077922100064772689157996288623486505131999941163309867497545900510904672565798222257387221292969359978761207667792982",
+          "score": "0",
+          "total": "258334838429504428304851671460534851155827926114240290715279722506485077121498087890821774464176293416481951897576789496828631316293"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "29216536988887187783059092606910615746091109966061744133126754938532336845097322562501685878373178817855774854419777829819829792572178432",
+        "input_id": "d87aa1168e9dcb60ec957d4685c9ed7f38a57f52671065f8474ec4d71d149a42",
+        "normalized_margin": [
+          "-2886768737595160854483580898225408312755624446870124259568892914638208589058075492759801358376363222065040952900592474659674250689784829363",
+          "-2886768737595160854483580898225408312755624446870124259568892914636885398719664450954623312686665068556627911682149776619846814915326366245"
+        ],
+        "pass": true,
+        "returned_id": "5fe9c878126d803c028b97efada8b01c62bb2ae0d696952dd7c9ecf54b8ad90f",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 41,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "23817693745494509662291522581388529567717233993818028004377877816515621681330754020491059389846225826352273495998596831015776549195310",
+          "rho": "2907354874903116423871849805505272783761938211414023212623044571194421474991565966453628366743164127528271561116573907278581229974822269",
+          "score": "0",
+          "total": "2885388509207396370459383193854295638516856096467517252813748228522744864104249370018270403415367806774238188390764155854461781806075778"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "offset",
+        "h_norm_squared": "5513845590837695333834861425083477973387434002917780792719513978679328532553115530553621460161707641495019235762622716013607839265193984",
+        "input_id": "efd7463e59e0b1403243311645bd316b707e28d7e5645ae6bf879640d0f047df",
+        "normalized_margin": [
+          "28394373085341111905267362102072532877374064413076164202828433195292424453022977279014971065837446366091044829558078091707183695519556011187",
+          "28394373085341111905267362102072532877374064413076164202828433195315715205850380972628978934689541416924386890311835980461320334989891893266"
+        ],
+        "pass": true,
+        "returned_id": "0023176e5c25e322a85d0d5bec4d78aed86e2f6ccfe96a4f74abb00d04cd0f5c",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 42,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "335208868157891735937615358880356566812838993346001768895923273055572380586518069974283663658839282928436502846435537687951173045537019",
+          "rho": "36546668207599597105003465742869649299421911333439189325511266761037869864694381389003147089242574445070362046085597431217",
+          "score": "0",
+          "total": "335208872485249769873331088579281413694466265810720955888075855110138481785925697752590623110134424395719112833119511659800692270047253"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "8131779471840312778128471993672328873154886578504414482352637799446972961802573686336178315228682706336421540722823452963632370421858304",
+        "input_id": "f7eaaac4d9f65006666309f943ace5d69bbbf32e9421c89f7c64e26b680e020f",
+        "normalized_margin": [
+          "2429495726082139909641308031619637069512914356100591820487733681103716017733777126273594725010296428839521555489343072599407701632464302111",
+          "2429495726082139909641308031619637069512914356100591820487733681110476724672315123696432059580241775806379944793147351594958536626102688614"
+        ],
+        "pass": true,
+        "returned_id": "1cf208a837939027abb5190bcf5cfc852b1ac4973ae12da1a0927f1a6c7f9ce6",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 43,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "0",
+          "omission": "36889828830680876877705434423056792439910301723290012882830827886518411639145617001629894714623748283121373201008338602882439",
+          "rho": "85194415685978480741754422046125088835734584033806812421466879829590256676105619628273970973044920059470360164317309220158",
+          "score": "0",
+          "total": "36768836733047304502913054087087103568596803661648100307159110694347771568867212548155373468661937362845237749457955973150447"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "30429686031867467669618072256934096465883894175103336570225644033325111823620132509688675377468606976341415886252806044898288214363602944",
+        "input_id": "c2ae1f2b959ae79ec02087afd9a9f00f96d64bf0539985b92a43fb00df5db6e6",
+        "normalized_margin": [
+          "-3012537088082863157428862105014798020472453310562014473781967836220356205405554881828314471544097385508513189441875000024447884313807676377",
+          "-3012537088082863157428862105014798020472453310562014473781967836219033328539712185813312062000181521902282763637180396283921287973027925356"
+        ],
+        "pass": true,
+        "returned_id": "eef267d4c07dc1b65b13f4c7d24c06809111d23208232d4aaddb49c7febe494d",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 44,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "3039353757533658744506956934990989827277539178184201596003920941548926436403037051881290129142042539845548761518018563116566272767122",
+          "omission": "21469720280815363840772192128912944100258365263513419973683494746385761295890856356756896423634752951641355285265937726840727052",
+          "rho": "7526108598634018748474948464866977688026678052183579885119227885185266976364267414778578189899893663003865042267459523525",
+          "score": "137160773065648217582362830302164203526270639100188444183074560377922150633749568427937067634875338228628801594332529142575046944004",
+          "total": "3251226558818360387062120282679654204299968763333111428385957265507584333872536986698743805694025355532516920957037587924434194305468"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "2103865231610379676886664554652036085420326614448517144702245060758372559479062481366351372254556026514659744494956859523234477941719040",
+        "input_id": "e5c32457672e38a8eda6566564ab3341f492228f9cec00029f2dd6ef2a045e27",
+        "normalized_margin": [
+          "-176086866593151197435516930502525037071709811314930617350909353499327985708972994250200295027813138571916494217014418708609374659999028837",
+          "-176086866593151197435516930502525037071709811314930617350909353498738729597874281947877808856967023863888899659446027016073422298796673372"
+        ],
+        "pass": true,
+        "returned_id": "ecab1cd6ad9c7974dd90d8d023e4934d6a7513929ecaab9691ff20009181371c",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 45,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "3479575116058269584816716368843681930096482494644512193044947644714186025565498861475731587677615458770137724235355340462421911204068",
+          "omission": "221368282055344956979363725808476423692648949975467411326983814664697248971892526586321370896985450103330562907768070209280610658034",
+          "rho": "29822639918251282284058535356888905155627442965222549825114282243190933670697159110382123245076822921461042933452157333416",
+          "score": "112898528459760465403651653286139500098929710295008692885808087070014045419286828030080653905655592345371200407205577187678692963791",
+          "total": "3449732793458761546744179418806891592524927747538739131790335058102756459235204987669940472158131043835141883356674828369078139431299"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "8412106315640229933358258035308750027625597244378637987771428160331350968343443924550681602793391733046453403475142338563751090688360448",
+        "input_id": "035ba0117d0f139ea0ab7b534d2be55ee485fc3a7d8faed191acb667e216cd4c",
+        "normalized_margin": [
+          "-773614090497123822407689115597577454246256993831279240349394402405523290174589576450277718740798836255855619949398823309408943380552779240",
+          "-773614090497123822407689115597577454246256993831279240349394402404123141701654153067724682150729489238580354847717568455104053319558185732"
+        ],
+        "pass": true,
+        "returned_id": "18bc36ca48a7cfd770a1eff6349fb90f29c304f0ba103f2f18a16b2277345d70",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 46,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "2825572871116037513280964909447855418828455687843383393918545965882844322502002161758921818496225111727113042848498999713806961551198",
+          "omission": "30109499825001015427154263750561156144787090112353963021016227463460887253388257291018576470698362933513450033113670125725063043779094",
+          "rho": "304800550247497261197761853378940590495949193577589961815905642933402711573617714739937096207996610392131278910611892532737",
+          "score": "124741336654171056368010276256112255777850508416955713239940597643533717045969558120894304932904401474136839628751243668648988070338",
+          "total": "36785658310226566832400020782517999313920405130593705596838450099875561789772119797407298476897499486092415745062494463829183384205741"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "30894412013672324511500078897059758883969788805975460393685062700725762841069262106587157705626400526020427033159000387621190638956969984",
+        "input_id": "b205978a73e4123a6ea13e52e3323bea1cfea3184753bc1bb01dfc9a3dd95991",
+        "normalized_margin": [
+          "-2590747948666208434273486757381383070328249627607408112539495572957906963363459646481368613308934814672674891801527425919894732185722201034",
+          "-2590747948666208434273486757381383070328249627607408112539495572954080261940210438707898621387344342983198573543048335509850379510531062726"
+        ],
+        "pass": true,
+        "returned_id": "c2e0a85973d217f98f09e21ea57067d3cb0a1b6fbe6860b1d6bdbefd0e14d7fc",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 47,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "3323244467145208248836230787422433842630850438035316042368516675966058160600148875872068630684986562001837730123514106501645576432991",
+          "omission": "512183665390836521235206593911568670340747163772681603657493927979328248179237912571413794915207799738975857788712077869921944952583338",
+          "rho": "24232502961250649813648852230213596543149447945927980933901446096846415206316544155947935930945083554696253436891665404570",
+          "score": "79256444261967372763202581493617280526409293881560345675424876059393135975719234553588501564116034429935236994503138724786957989982",
+          "total": "499810478079961587468200490033664775128031925328329614968429605219111918250264741281037991009492294781916362347466178486652935450966579"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "3384540738337828423648138503047478196984392921114791445491842440215522290826780636835365012077241975661314697780272354977840664420548608",
+        "input_id": "39c37c1e1495d590a674b4fccee33457b05baf95bce78816a9551f27ed7e6ff0",
+        "normalized_margin": [
+          "4714174046763198184729845557745911052878772599504148324120666426711158822070803446662013420589385681382555657283274345081434649811806920508",
+          "4714174046763198184729845557745911052878772599504148324120666426718998205196093748247951869117666237792260931155778216147575083956560466123"
+        ],
+        "pass": true,
+        "returned_id": "9b70f14daefda4e17ad25d954654beb9b59c3cb0fabd5bba6a66cdf1e9c67c08",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 48,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "3554839184568528173413241983576416595856616006374867945826110799480141982104386944301111131393728821778004020641653960021210829411672",
+          "omission": "51863503289544384722263866041638966181269700947366125495339370083907428241030141155345284185299296249826828277360961099165893",
+          "rho": "2907354822950472053753603729477271650857110668737622065585181632123302626685585198819369139674442991513210251151849417549134197789896880",
+          "score": "133428372450455020268319147786851665033455074523842629614582416424870587949711908574866689322314324290517341477090286801042350346851",
+          "total": "3102683034310088847442634989525305344052388185290176957250729624156634189967384122995848825383057431621960310486534842732678079640924891"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "offset",
+        "h_norm_squared": "17865640256779678470485905730631984562937075317645608036793988635827093023938798229131802490710919742683409800747395850134090561167032320",
+        "input_id": "ece9a5094399dd8abc752664f74ab8712799ca2f77d3326fcd161a49ab333dcf",
+        "normalized_margin": [
+          "30020099246369937222499742042938166353635924712484348710767337272296321708044244143238321652994397929723656942605966562940460755318097096061",
+          "30020099246369937222499742042938166353635924712484348710767337272325679239007006548838207067022434053544290200835513252948211842200297489011"
+        ],
+        "pass": true,
+        "returned_id": "11ef91761b965b5401956495b0ac90dfa05e60a4e75f86ad6e754b6de8b7c5e1",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 49,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "6335121400127064256586555330671904160703014928734856428012143883075430789758060985753624827749403133973023745495694793477950244792095",
+          "omission": "127416082605799467930282091480744829589380574008365371414010820982953581758376352087402394424732203132785786409573667187193163340",
+          "rho": "61746302885164964638393837532143737982787989438770566728567526104797914759009825869294752065515144001036130643691941838033",
+          "score": "801579618484932149793675570316316963692078995574362292330370272712071629845305246565337981597520081743647097226255098484144259956738",
+          "total": "7451579965125012844248158508449099743625721826729579767530624574252878068617381516812327612351464241112569994171413391139439980642072"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "31366497842309151639730327326619297316042273752294890628938565317864782018065774192557811972822002111315808406145272263122453066816684032",
+        "input_id": "363aca9fe93eb8c0f919463b0e1f20642883c1eebabddff846832811c50459fb",
+        "normalized_margin": [
+          "-2961073874465424863869616087744804914411286598251633031144263708714074981971736914432780740884625698858253509337889768521075157952211382114",
+          "-2961073874465424863869616087744804914411286598251633031144263708710916275409158788905908921408261422680951990850055955703544360666289631153"
+        ],
+        "pass": true,
+        "returned_id": "4d93b8c2ce627063e93ef684ffb26b4d96f7f9f518f270accf50d9ea13f346f1",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 50,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "4460196278259781361768852413196540909173752392464380000895170564186694583622049843335579486055787104314925020745280188687371228398586",
+          "omission": "299258938051648366322699867982433453235567091196610877659918527237116760252408164816295887801253491902162333145466176967080918718864",
+          "rho": "11977073113788382425222679048420146424584396580979443209404253544151783371338277871094714278577557679285383844933561516923",
+          "score": "431384105041048579922455229944234959342914758274001956120732888024649225849820689460733786380130293831060328791744271615864144687403",
+          "total": "5865988411572731360914169406840341085520141373126550266075898072997083210753124053518167597029496581124039550145216226084910022021843"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "1992107154233103716351121947697251979364287332166764321828846790548912511564547573053707707367541072152738146881410227579872589046087680",
+        "input_id": "ba3c1c6897d1d1d41530ff779539e149f8e3dce14734abe959b9c9e3058ee5b7",
+        "normalized_margin": [
+          "-133375410792624284951801361703155477874105497566230997761656948892714897980124626491025643393806868778590566697444291360994876567708595141",
+          "-133375410792624284951801361703155477874105497566230997761656948891973618157260694342397899824729842087987586690551138091048822999699007853"
+        ],
+        "pass": true,
+        "returned_id": "35a1d2465d32635ba693b255d8111ade0e0b9d1e36f03ce7a472629bcd612dd9",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 51,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "5301869618520460865651726562411258384240680934107400488434140073635759909460276326913828110681651603902326842471090852708499733237526",
+          "omission": "25350386363228410576667059318333445930988881235216384970783172292767868445650691274540868910461201736998327580410517116582802988046245",
+          "rho": "62466981626152841022822240559976686073207099230217535762820244769107758052157864885326095399949555516912554813056373027626",
+          "score": "304859890293991044183233417571260524512447029044122518297721463757676876956209180490543315517026655024789734289181287974157247023269",
+          "total": "28801371319785648696030898006593325224639075336735656035921877517335430362827586008353355541943450330082182143981660574837191670845211"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "10565497205659021998907161253512794821808265455620575965253168980749295074574029765374498803878876851734575436320086697729195692093603840",
+        "input_id": "bc05545e0ebe8183d91d55052046c7b4ac5d245b6e0a3dec6f1f7d4a8d856f3c",
+        "normalized_margin": [
+          "-704859043746103268292876157232483634117017210717533559625376313550984509280347812641326676916876404004018398868888148908554098926079423697",
+          "-704859043746103268292876157232483634117017210717533559625376313547626737365934807905866194805126485227497884061600444013011485220365927461"
+        ],
+        "pass": true,
+        "returned_id": "443732e170359fb92abb5b43976fea77a35724085f14580f77655b4ed4352c1b",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 52,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "6231366259083199392880982107811594147477058173852527440508684858226351684989857355702668903486261014301674053359832582514225729735490",
+          "omission": "617504452926349406154967175043982766831959526108781604444678236739879390626158391054769413316577056042080322284205067225939083851556548",
+          "rho": "83677290491447646401198442119141996222951211087551669508369253620584560873697372847418918493611357182972783869155445317926",
+          "score": "1897549281728863456683323183558940286163990160133653861517385946868148325369447362152742350264278464632305728553667786404144554730336",
+          "total": "621106563682205378233454211132448792627806327417005624596566710743626722060781314362106152771996677480235402395052831105610854277845099"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "26265912831683156121160540564027996813317793656707875666029227930808217408410985548078091416890183148285407211920365895497447990487941120",
+        "input_id": "5e687ad448e848a3a55ed95138d43e80072ff0410d99b0693e76d676d88ded35",
+        "normalized_margin": [
+          "3617244458206966214957054342090968309583378212461048383897990570909775817300903609671329209733068189438443410001677332333173706321949244480",
+          "3617244458206966214957054342090968309583378212461048383897990570922284751311809179004369854478277458517807253859787833820357545538771144955"
+        ],
+        "pass": true,
+        "returned_id": "da3b1eebaf2de3570b37153bf2c5f0b200aa39911c36507da6c81b1330c4ea76",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 53,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "6693305281425579218876944502365371310007276112829075586202193868846216643298016937685353290312906189671869235360638401119941112000358",
+          "omission": "52375913316847610802083156038306384955159483090135493146478234310192890885800981411287267495618711084434497085823451490447320",
+          "rho": "10397223296324829468105408006853760087926511565211110407269876186664412166607882033909640572271770074399593073362234130678",
+          "score": "1695028436085449019007372345894197047501357529182289667753420032567242240717793373729928966782174814753280933744208030456274551014738",
+          "total": "8797019269219707012002486290140813771862298771259484874310133029657342059357534282398974823997376319648691419039659599104805352831965"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "2799187357302935404373831200497602069236970503057043819485809861996236538901988228145469260325463658119714261654826409176211869168304128",
+        "input_id": "bc73699baa22e9e44d7ad611e0161deac22ad7802662ab64fb8daaa24a35200d",
+        "normalized_margin": [
+          "-198178712628772257813507999303791702903383009064806168407834365972504385498024354688931129485579610638589694442171115950079362842630416667",
+          "-198178712628772257813507999303791702903383009064806168407834365971186194035335420107646213318875150453695371154582220757297720632427250100"
+        ],
+        "pass": true,
+        "returned_id": "630129094e5d887c9dbb768ffb8e3396f0598500bc169313a5e1bc72f91d13fd",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 54,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "10697689336443545440334232024659699475037214755983862857077704886834716019805224237305436368272111246697816725410143486684868157390368",
+          "omission": "64893066716552864757774251834166638785604898059087499443422537943681187373466337009248037661517592394784786472833137075360384710",
+          "rho": "16909645422166410194613318260800225111896541722469450033339043330395851856688004636301600416835803561849313714919423374481",
+          "score": "1020440768333106583128451265303028640529121293931947306748589935310919624431841009965085467061001141149107989983142450545252710483442",
+          "total": "11861994232210383839169954539675003471268817801283416378762519048048380574889058212675764933250786837441157419031705355072462681311167"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "8338053687656493589641751766147272773195086899697140840253344602244418364606429331871251924193351033658906926496852164029053899909365760",
+        "input_id": "48bb58f6f24ace9df82ec4907a4e4249fe2de6e17ff1e3f1921774c1b2a06f6c",
+        "normalized_margin": [
+          "-679779274344787428384565968622409525239687994652185614085298793856440900282144490965147444945322093154742458918778968445077806932165391766",
+          "-679779274344787428384565968622409525239687994652185614085298793854718325084580030601783580058542358879787263733989005642093486251671670521"
+        ],
+        "pass": true,
+        "returned_id": "4ddb320e218775f3dae0cdda9c87f7bbf7491021fbeee66bd3f6c186469b0acd",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 55,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "15329993974081342001483283245549110762669384630379628852666456304866976778619587397181790809012411301930483023412020393760455178496056",
+          "omission": "449704552337283079564761790077832729347639679226072358724083822010726890746953956041245662218339527792572157218830847380815156201768",
+          "rho": "2907355212655947828004655687595416420046999125414729717695273625313575707922317138039581035821385098405388395962561448455785286148176820",
+          "score": "2045580844878969890580155190467639396443586055673774635548638631885774439303031022955512682815360506480239045916071302656085089532116",
+          "total": "3109738857091988599277229853427947787775620099355260982475528054663777027302502263103851014564284712601851267043446253427670248551732840"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "offset",
+        "h_norm_squared": "52647438760009157072277040947579267003739585856582932757046122366266732576013465292798107163264821411321722895744485596004953239855300608",
+        "input_id": "db7f8732d78b347c282441a4f83224fd474e0b0c9728203ea1fbbc38fcc9d536",
+        "normalized_margin": [
+          "27687484927449424793600480024207216839241851165662683346439296592110172688265566231886227470919902988029795085922430013656693216949065619847",
+          "27687484927449424793600480024207216839241851165662683346439296592170704117247091236444452179350433964777305391675633213382741782503144133544"
+        ],
+        "pass": true,
+        "returned_id": "76231913f31a6af2dc8fc395314eb165e453ba297c1055901743a13cc115e1e1",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 56,
+        "without_offset": "correct"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "15088212809416295632018533304386115257573857881632120505599414663723909126167855160437794828993204398658524851456286684636393250239620",
+          "omission": "22986301065588014714055761588000632814460373733864335085768035227649123796928316873946800036551623838382260006871166631452935278186191",
+          "rho": "47772355647279199275428587769120372187509456317585941181253720375877608842826688876615238675577586780802668504446251432669",
+          "score": "1237758529941719983492874133860661446132729865488624297158191079282914789877335643662533630388167459153614750269890873589058086772252",
+          "total": "42863707016450003543451855310612468861089181386990860162110440063491385767944502412486723427880706123837227170543459932264672715472914"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "2864899316638445700733681108348680099973186896262875084531932125734186200746940161590301858105322155037377990775469992015190099593527296",
+        "input_id": "1867770152313112411941acae82b9b7b05b446ca623ef088a2de59e6da21ea4",
+        "normalized_margin": [
+          "163710431260367101272910304324663829215455997245676801873247370151544616475103897668563562787196569936232044373435370924287174370875208451",
+          "163710431260367101272910304324663829215455997245676801873247370153879481217183017461024169456006315565657815176357529991131534451872320530"
+        ],
+        "pass": true,
+        "returned_id": "8fcf7f6bf0ad4e01c2ec1569cc8e7605faf5d71c777760fd3d3b00020326c71f",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 57,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "incorrect",
+        "budget_accepts": false,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "10888366393219361942698082646605052468905940305640815773193808993333496266324300045595429636162124181735886578222884539868609560102814",
+          "omission": "443390113163158783866837308871166372681569723890082171131940129649929162362404463463410436760293504861762771769466254728646347785635888",
+          "rho": "75051471808246775485465398188426100114138896582150802164519779396335752500996050257726930139336212779285099128478992311293",
+          "score": "5193307626749933111697975799882657849576204660198352379613032250765648155197675915279727557783266918813764746082903756092661667300674",
+          "total": "458024429996023273852913534721835502293000488592815218406816248404300965706332457911364663997555845564529951310716155470785620848555373"
+        },
+        "decimal_96": "incorrect",
+        "decision": "incorrect",
+        "fp32_match": "base",
+        "h_norm_squared": "10429407412469583571723760389972275849822452420428744223505262526369427467953891825967811228018696694468879478915860519598045292444778496",
+        "input_id": "678064988bb5738b64905774f3dedb96d3397f179980bff859798d4b699c1aad",
+        "normalized_margin": [
+          "3614075902958447443058755996330932190416156788784790000932563949141797723858243516580864086538578739112435499514414183010819585733647034589",
+          "3614075902958447443058755996330932190416156788784790000932563949150316071357981710643190217553792272413316046760152538928020936057590887919"
+        ],
+        "pass": true,
+        "returned_id": "a9051b47933aa32865a9c1ac9959a6510898f91666d603ca321473117c68dcb2",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 58,
+        "without_offset": "incorrect"
+      },
+      {
+        "archived_decision": "correct",
+        "budget_accepts": true,
+        "component_checks": {
+          "eta": true,
+          "omission": true,
+          "rho": true,
+          "score": true,
+          "total": true
+        },
+        "component_upper_squared": {
+          "eta": "10651837630462383195280459116182427851371951126399215784352940647589676506542246308466369852886696897946212640073552394303448277527983",
+          "omission": "26402215386807551645831556780420613121152239197567903014172123093966661565996264231847950467101575035221803611051150865287762",
+          "rho": "225809297589781445529024686050805934627528763103807896004967972435217885359982862141984819745036059055667418690215489772138",
+          "score": "1571560725829934702267784107129748990309512577848528739040326086731906532138339913593449023174981730484698453304119801155485343605185",
+          "total": "12101380363327031446251189101749965008340477249829128316169981277384449220998569515288367236458507265674866736041863188130441385717340"
+        },
+        "decimal_96": "correct",
+        "decision": "correct",
+        "fp32_match": "base",
+        "h_norm_squared": "24975483585860983270921913979326907799833769792362232883936886808876097051131333617288737818775565544103983793231606508534622145101168640",
+        "input_id": "7d6996be555d70142e6267e4f5e2765d577511168e6608b48e69d16682bb78f5",
+        "normalized_margin": [
+          "-2326169887616901579884817490034227182123266294635338112804234196662162716837277094683679400029059799111034392227347477539550472163174198955",
+          "-2326169887616901579884817490034227182123266294635338112804234196659524666992856774428164328035146860652300334180307831959143215453015374371"
+        ],
+        "pass": true,
+        "returned_id": "a98e08c8fa6c080b92c087e2c5207fa8a6504bf6b891d44306b8106419b1d8ac",
+        "scheduled_fp_agreement": true,
+        "sum_check": true,
+        "trial": 59,
+        "without_offset": "correct"
+      }
+    ]
+  },
+  "pass": true,
+  "scope": "Synthetic full-input arithmetic. Hidden-completion and historical provenance claims HOLD."
+}

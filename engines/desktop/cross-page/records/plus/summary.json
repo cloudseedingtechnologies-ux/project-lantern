@@ -1,0 +1,175 @@
+{
+  "counts": {
+    "confirm": {
+      "IMPOSSIBLE": 36,
+      "IMPOSSIBLE->IMPOSSIBLE": 36,
+      "POSSIBLE": 4316,
+      "YES->YES": 4316,
+      "calls": 4352,
+      "changed": 0,
+      "cost": 1956212,
+      "feasible_holds": 0,
+      "lost": 0,
+      "max_cost": 580,
+      "nonnearest": 0,
+      "old_cost": 1947952,
+      "records": 4364,
+      "selected": 12,
+      "shifted": 0
+    },
+    "control": {
+      "HOLD->IMPOSSIBLE": 3,
+      "HOLD->YES": 4,
+      "IMPOSSIBLE": 5,
+      "IMPOSSIBLE->IMPOSSIBLE": 2,
+      "POSSIBLE": 2198,
+      "YES->YES": 2194,
+      "calls": 2203,
+      "changed": 0,
+      "cost": 997032,
+      "feasible_holds": 0,
+      "lost": 0,
+      "max_cost": 536,
+      "nonnearest": 0,
+      "old_cost": 993554,
+      "records": 2214,
+      "selected": 11,
+      "shifted": 0
+    },
+    "fresh": {
+      "HOLD->HOLD": 16,
+      "HOLD->IMPOSSIBLE": 34,
+      "HOLD->YES": 34,
+      "IMPOSSIBLE": 42,
+      "POSSIBLE": 4310,
+      "YES->YES": 4268,
+      "calls": 4352,
+      "changed": 0,
+      "cost": 1998949,
+      "feasible_holds": 8,
+      "lost": 0,
+      "max_cost": 887,
+      "nonnearest": 32,
+      "old_cost": 1968506,
+      "records": 4488,
+      "selected": 136,
+      "shifted": 120
+    },
+    "grid": {
+      "POSSIBLE": 4352,
+      "YES->YES": 4352,
+      "calls": 4352,
+      "changed": 0,
+      "cost": 1906763,
+      "feasible_holds": 0,
+      "lost": 0,
+      "max_cost": 466,
+      "nonnearest": 0,
+      "old_cost": 1898111,
+      "records": 4356,
+      "selected": 4,
+      "shifted": 0
+    },
+    "repeat": {
+      "POSSIBLE": 4352,
+      "YES->YES": 4352,
+      "calls": 4352,
+      "changed": 0,
+      "cost": 1929848,
+      "feasible_holds": 0,
+      "lost": 0,
+      "max_cost": 466,
+      "nonnearest": 0,
+      "old_cost": 1921144,
+      "records": 4352,
+      "selected": 0,
+      "shifted": 0
+    }
+  },
+  "cut_tests": [
+    [
+      0,
+      0,
+      1,
+      "HOLD"
+    ],
+    [
+      0,
+      0,
+      1,
+      "IMPOSSIBLE"
+    ],
+    [
+      0,
+      0,
+      1,
+      "YES"
+    ],
+    [
+      1,
+      -1,
+      2,
+      "YES"
+    ],
+    [
+      1,
+      0,
+      2,
+      "IMPOSSIBLE"
+    ],
+    [
+      1,
+      0,
+      2,
+      "YES"
+    ],
+    [
+      1,
+      1,
+      2,
+      "YES"
+    ],
+    [
+      2,
+      -1,
+      2,
+      "IMPOSSIBLE"
+    ],
+    [
+      2,
+      -1,
+      2,
+      "YES"
+    ],
+    [
+      2,
+      0,
+      2,
+      "IMPOSSIBLE"
+    ],
+    [
+      2,
+      0,
+      2,
+      "YES"
+    ],
+    [
+      2,
+      1,
+      2,
+      "IMPOSSIBLE"
+    ],
+    [
+      2,
+      1,
+      2,
+      "YES"
+    ]
+  ],
+  "draw": "e6a1d68b4b46a402f3490b0eadbcd93208ce00e0130415b176c3bc4053701959",
+  "freeze": "197d48c640e024f1d502834f75fc6bd2e266a54d474a62d36b62d5dbc02ad497",
+  "rom": "c5d51c67f4ea97ad5cabc6d521e076b4b01289a50c24d47005e831493b771b67",
+  "rows": 19611,
+  "status": "PASS",
+  "streams": 48
+}

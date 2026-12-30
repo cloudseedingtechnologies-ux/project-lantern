@@ -1,0 +1,183 @@
+{
+  "engine": "V72.6-OmpSeal-V26Exp-GpuT15T2",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "omp_sealer_scaling": {
+    "l07": {
+      "1": 1584.29,
+      "8": 245.475,
+      "16": 207.472,
+      "32": 161.411,
+      "speedup_32t_vs_1t": 9.82
+    },
+    "qwen32k": {
+      "1": 2551.97,
+      "8": 375.982,
+      "16": 347.119,
+      "32": 252.841,
+      "speedup_32t_vs_1t": 10.09
+    }
+  },
+  "v72_5_bitexact_parity": {
+    "deliv": 626,
+    "nom": 626,
+    "mask": 626,
+    "total": 626
+  },
+  "strict_o_direct_nvme_e2e": {
+    "smollm2_8k_l07": {
+      "measured": true,
+      "dense_p50_ms": 2.08559,
+      "dense_p95_ms": 2.20509,
+      "dense_p99_ms": 2.21856,
+      "v75_p50_ms": 3.27141,
+      "v75_p95_ms": 3.55364,
+      "v75_p99_ms": 3.55497,
+      "speedup_p50": 0.637521,
+      "speedup_p99": 0.624074
+    },
+    "qwen25_32k_l16": {
+      "measured": true,
+      "dense_p50_ms": 3.37436,
+      "dense_p95_ms": 3.4779,
+      "dense_p99_ms": 3.51377,
+      "v75_p50_ms": 1.29727,
+      "v75_p95_ms": 1.37772,
+      "v75_p99_ms": 1.47423,
+      "speedup_p50": 2.60114,
+      "speedup_p99": 2.38346
+    }
+  },
+  "astra_v26_5kib_exp_vs_taylor_silicon_ab": {
+    "rtx3090_l07_e2e_b1_pcie_ms": {
+      "taylor_17term": 26.521,
+      "v26_5table_2term": 26.235,
+      "speedup": 1.0109
+    },
+    "rtx3090_l07_b16_gpu_ms": {
+      "taylor_17term": 73.852,
+      "v26_5table_2term": 71.968,
+      "speedup": 1.0262
+    },
+    "rtx3080ti_l07_b16_gpu_ms": {
+      "taylor_17term": 45.698,
+      "v26_5table_2term": 44.429,
+      "speedup": 1.0286
+    },
+    "cross_gpu_and_exp_mode_digest": "a1fa238d7f8b8079",
+    "bottleneck_insight": "Pass-2 exp already cached once/token; Pass-1 Dekker q*k (64*17 ops) & Pass-4 w*v (64*8 ops) consume >95% of consumer Ampere FP64 cycles, so 3.5x faster exp yields clean 2.55-2.78% end-to-end Tier-2 speedup with 0 sound violations and bit-exact outputs."
+  },
+  "L_n_scaling_table": [
+    {
+      "T": 4100,
+      "files": 12,
+      "heads": 173,
+      "tier_counts": {
+        "S0": 46,
+        "S1": 121,
+        "T15_GPU": 6,
+        "T2_GPU": 0
+      },
+      "fallback_t15_t2_rate_pct": 3.47,
+      "C_update_omp32_seal_ms_mean": 73.83,
+      "C_arith_dense_b16_p50_ms": 0.109,
+      "C_arith_lantern_b16_p50_ms": 0.267,
+      "b16_speedup_vs_dense": 0.409,
+      "cold_head_skip_pct": 66.8,
+      "cold_kv_skip_pct": 37.69,
+      "exact_untouched_pages": "424/1248",
+      "exact_untouched_pct": 33.97,
+      "mean_dense_kv_KiB": 3331.2,
+      "mean_summary_KiB": 908.3,
+      "mean_active_kv_read_KiB": 2075.8,
+      "accumulator_width_bits": {
+        "S0_S1_T15": 32,
+        "T2_Dekker_fallback": 106,
+        "sealer_centroid_grid": 288
+      }
+    },
+    {
+      "T": 8196,
+      "files": 12,
+      "heads": 173,
+      "tier_counts": {
+        "S0": 43,
+        "S1": 122,
+        "T15_GPU": 8,
+        "T2_GPU": 0
+      },
+      "fallback_t15_t2_rate_pct": 4.62,
+      "C_update_omp32_seal_ms_mean": 114.36,
+      "C_arith_dense_b16_p50_ms": 0.215,
+      "C_arith_lantern_b16_p50_ms": 0.4,
+      "b16_speedup_vs_dense": 0.536,
+      "cold_head_skip_pct": 69.55,
+      "cold_kv_skip_pct": 43.61,
+      "exact_untouched_pages": "936/2496",
+      "exact_untouched_pct": 37.5,
+      "mean_dense_kv_KiB": 6659.2,
+      "mean_summary_KiB": 1845.9,
+      "mean_active_kv_read_KiB": 3755.1,
+      "accumulator_width_bits": {
+        "S0_S1_T15": 32,
+        "T2_Dekker_fallback": 106,
+        "sealer_centroid_grid": 288
+      }
+    },
+    {
+      "T": 16388,
+      "files": 13,
+      "heads": 182,
+      "tier_counts": {
+        "S0": 45,
+        "S1": 137,
+        "T15_GPU": 0,
+        "T2_GPU": 0
+      },
+      "fallback_t15_t2_rate_pct": 0.0,
+      "C_update_omp32_seal_ms_mean": 143.92,
+      "C_arith_dense_b16_p50_ms": 0.415,
+      "C_arith_lantern_b16_p50_ms": 0.568,
+      "b16_speedup_vs_dense": 0.73,
+      "cold_head_skip_pct": 76.95,
+      "cold_kv_skip_pct": 45.31,
+      "exact_untouched_pages": "1496/3328",
+      "exact_untouched_pct": 44.95,
+      "mean_dense_kv_KiB": 8194.0,
+      "mean_summary_KiB": 2290.0,
+      "mean_active_kv_read_KiB": 4481.6,
+      "accumulator_width_bits": {
+        "S0_S1_T15": 32,
+        "T2_Dekker_fallback": 106,
+        "sealer_centroid_grid": 288
+      }
+    },
+    {
+      "T": 32772,
+      "files": 7,
+      "heads": 98,
+      "tier_counts": {
+        "S0": 24,
+        "S1": 74,
+        "T15_GPU": 0,
+        "T2_GPU": 0
+      },
+      "fallback_t15_t2_rate_pct": 0.0,
+      "C_update_omp32_seal_ms_mean": 250.24,
+      "C_arith_dense_b16_p50_ms": 1.453,
+      "C_arith_lantern_b16_p50_ms": 0.95,
+      "b16_speedup_vs_dense": 1.53,
+      "cold_head_skip_pct": 82.77,
+      "cold_kv_skip_pct": 60.25,
+      "exact_untouched_pages": "2151/3584",
+      "exact_untouched_pct": 60.02,
+      "mean_dense_kv_KiB": 16386.0,
+      "mean_summary_KiB": 4598.0,
+      "mean_active_kv_read_KiB": 6513.1,
+      "accumulator_width_bits": {
+        "S0_S1_T15": 32,
+        "T2_Dekker_fallback": 106,
+        "sealer_centroid_grid": 288
+      }
+    }
+  ]
+}

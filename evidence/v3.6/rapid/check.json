@@ -1,0 +1,48 @@
+{
+  "artificial": {
+    "addresses": 6368,
+    "max_covered_span": 254
+  },
+  "panels": {
+    "dev": {
+      "IMPOSSIBLE": 36,
+      "YES": 3036,
+      "bulk_bytes": 258912,
+      "calls_with_more_bytes": 1740,
+      "controls": 8,
+      "decisions": "2e7f191a9b72e915fa59d9861a3cd7b2a7392d49b558532ec504c7dfc28f758b",
+      "field_bytes": 245668,
+      "max_bulk": 170
+    },
+    "new1": {
+      "IMPOSSIBLE": 35,
+      "YES": 3037,
+      "bulk_bytes": 261568,
+      "calls_with_more_bytes": 1721,
+      "controls": 8,
+      "decisions": "1e785a688532d8f82a83f37e108e3fff5eb9b67f1d95c4a383885aeac5a243bd",
+      "field_bytes": 245181,
+      "max_bulk": 170
+    },
+    "new2": {
+      "IMPOSSIBLE": 35,
+      "YES": 3037,
+      "bulk_bytes": 259520,
+      "calls_with_more_bytes": 1668,
+      "controls": 8,
+      "decisions": "3363c998e4b9f1add50c79126c8b82494b6646f9718897a8f7c88b541c7290a3",
+      "field_bytes": 248402,
+      "max_bulk": 170
+    },
+    "new3": {
+      "IMPOSSIBLE": 35,
+      "YES": 3037,
+      "bulk_bytes": 268512,
+      "calls_with_more_bytes": 1866,
+      "controls": 8,
+      "decisions": "44e1af128ef3cb177149107a25f442968b09d828fd7e1e645520cb9703cf383c",
+      "field_bytes": 244582,
+      "max_bulk": 170
+    }
+  }
+}

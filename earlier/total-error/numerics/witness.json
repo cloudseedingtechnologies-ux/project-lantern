@@ -1,0 +1,100 @@
+{
+  "final_cast": {
+    "bf16_RNE": 0,
+    "exact": "1/21778071482940061661655974875633165533184"
+  },
+  "gate_rounding": {
+    "E": "3275345183542179/36028797018963968",
+    "float_11E": 1.0,
+    "target": "32753451835421789/36028797018963968",
+    "true_excess": "1/36028797018963968"
+  },
+  "omitted_zero": {
+    "active_mean": 1,
+    "omitted_mass": "1/1024",
+    "target": 0,
+    "value": -1023
+  },
+  "permutations": [
+    {
+      "fsum_numerator_first_success": 6,
+      "fsum_of_terms_over_target": [
+        "1"
+      ],
+      "fsum_success": 6,
+      "orders": 6,
+      "peak_values": [
+        "0x1.e1e1e1e1e1e1ep+55"
+      ],
+      "raw": [
+        36893488147419103232,
+        544,
+        -36893488147419103232
+      ],
+      "scale_e": 0,
+      "sequential_success": 2
+    },
+    {
+      "fsum_numerator_first_success": 6,
+      "fsum_of_terms_over_target": [
+        "1"
+      ],
+      "fsum_success": 6,
+      "orders": 6,
+      "peak_values": [
+        "0x1.e1e1e1e1e1e1ep-10"
+      ],
+      "raw": [
+        36893488147419103232,
+        544,
+        -36893488147419103232
+      ],
+      "scale_e": -65,
+      "sequential_success": 2
+    },
+    {
+      "fsum_numerator_first_success": 24,
+      "fsum_of_terms_over_target": [
+        "-15"
+      ],
+      "fsum_success": 0,
+      "orders": 24,
+      "peak_values": [
+        "0x1.6969696969696p+57",
+        "0x1.6969696969697p+57",
+        "0x1.e1e1e1e1e1e1ep+56",
+        "0x1.e1e1e1e1e1e1fp+56"
+      ],
+      "raw": [
+        36893488147419103232,
+        73786976294838206464,
+        -110680464442257309696,
+        544
+      ],
+      "scale_e": 0,
+      "sequential_success": 0
+    },
+    {
+      "fsum_numerator_first_success": 24,
+      "fsum_of_terms_over_target": [
+        "-15"
+      ],
+      "fsum_success": 0,
+      "orders": 24,
+      "peak_values": [
+        "0x1.6969696969696p-10",
+        "0x1.6969696969697p-10",
+        "0x1.e1e1e1e1e1e1ep-11",
+        "0x1.e1e1e1e1e1e1fp-11"
+      ],
+      "raw": [
+        36893488147419103232,
+        73786976294838206464,
+        -110680464442257309696,
+        544
+      ],
+      "scale_e": -67,
+      "sequential_success": 0
+    }
+  ]
+}

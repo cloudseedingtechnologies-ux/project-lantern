@@ -1,0 +1,138 @@
+{
+  "engines": {
+    "Ripple": {
+      "binding": {
+        "negative": [
+          "wire",
+          "horizon",
+          "extension",
+          "receipt",
+          "query",
+          "cap",
+          "result"
+        ],
+        "packet": "4680ede8528828c0f5ff969586b8d9de5b62819755807ed74b5fc376e28257a0",
+        "supplement_caps": 114
+      },
+      "limits": [
+        [
+          "sky18",
+          0,
+          0,
+          "Compare"
+        ],
+        [
+          "sky18",
+          55324,
+          55324,
+          "Add"
+        ],
+        [
+          "sky18",
+          110647,
+          110647,
+          "Add"
+        ],
+        [
+          "sky19",
+          0,
+          0,
+          "Compare"
+        ],
+        [
+          "sky19",
+          67810,
+          67809,
+          "Mult"
+        ],
+        [
+          "sky19",
+          135619,
+          135619,
+          "Add"
+        ],
+        [
+          "full",
+          96,
+          "no room",
+          3
+        ],
+        [
+          "constant",
+          0,
+          "fixed",
+          2
+        ]
+      ]
+    },
+    "Shore": {
+      "binding": {
+        "negative": [
+          "wire",
+          "horizon",
+          "extension",
+          "receipt",
+          "query",
+          "cap",
+          "result"
+        ],
+        "packet": "4680ede8528828c0f5ff969586b8d9de5b62819755807ed74b5fc376e28257a0",
+        "supplement_caps": 114
+      },
+      "limits": [
+        [
+          "sky18",
+          0,
+          0,
+          "Compare"
+        ],
+        [
+          "sky18",
+          54502,
+          54502,
+          "Mult"
+        ],
+        [
+          "sky18",
+          109003,
+          109003,
+          "Add"
+        ],
+        [
+          "sky19",
+          0,
+          0,
+          "Compare"
+        ],
+        [
+          "sky19",
+          66795,
+          66795,
+          "Add"
+        ],
+        [
+          "sky19",
+          133589,
+          133589,
+          "Add"
+        ],
+        [
+          "full",
+          96,
+          "no room",
+          3
+        ],
+        [
+          "constant",
+          0,
+          "fixed",
+          2
+        ]
+      ]
+    }
+  },
+  "kernel": {
+    "checks": 12,
+    "peak": 301
+  }
+}

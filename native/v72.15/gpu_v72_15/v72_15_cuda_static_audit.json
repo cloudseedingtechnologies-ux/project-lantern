@@ -1,0 +1,48 @@
+{
+  "schema": "constellation.v72_15_cuda_static_audit.v1",
+  "parent_v72_14_sha256": "f3d0d6c8d5bd251f331c94d8820f08ec9fa2fff2dc0d701de85c0ac6e8273c7d",
+  "v72_15_cu_path": "/opt/lantern/scratch/v72_15_gqa8_hbm_crusher_2026-12-29/gpu_v72_15/lantern_v72_15_d128_gpu.cu",
+  "v72_15_cu_bytes": 1004116,
+  "v72_15_cu_lines": 20273,
+  "v72_15_cu_sha256": "696e4caa1ae51224e2e214147e56c00425262d58cf123fc644420ec90a20685b",
+  "total_global_kernels": 52,
+  "new_v72_15_kernels": [
+    {
+      "name": "v715_s0_batched_fma_gqa8_kernel",
+      "launch_bounds": "(128, 4)",
+      "static_smem_bytes": 9108,
+      "syncthreads_sites": 11,
+      "barriers_per_nontriv_page": 6,
+      "barriers_vs_v713_s0": "6 vs 38 (-84.2%)"
+    },
+    {
+      "name": "v715_s1_gqa8_u4_active_kernel",
+      "launch_bounds": "(128, 4)",
+      "static_smem_bytes": 10728,
+      "syncthreads_sites": 12,
+      "max_heads_per_pass": 8,
+      "v_load_width_bits": 128,
+      "weight_reduction_barriers": 1
+    },
+    {
+      "name": "v715_tier15_gqa8_batched_rescue_tile_kernel",
+      "launch_bounds": "(128, 4)",
+      "static_smem_bytes": 10732,
+      "syncthreads_sites": 8,
+      "max_heads_per_pass": 8,
+      "weight_reduction_barriers": 1
+    }
+  ],
+  "g1_attack_count": 28,
+  "g1_total_calls": 84,
+  "g1_new_attacks": [
+    "gqa8_s1_mixed_7head_active_trap",
+    "gqa8_s1_fp64_sibling_isolation"
+  ],
+  "brace_balance": 0,
+  "paren_balance": 0,
+  "new_section_syncthreads_count": 31,
+  "cpp20_mock_cuda_syntax_typecheck_rc": 0,
+  "host_nvcc_available": false,
+  "status": "STATIC_AND_CPP20_TYPECHECK_PASS_PENDING_COLAB_LIVE_NVCC"
+}

@@ -1,0 +1,5 @@
+# Exploratory plan after the first four-arm run
+
+The fixed dictionary lost all 344 of its 12-slot regressions on ratios whose reduced denominator was above 16. Can a table of factors cover the entire permitted query interval? Represent an anchor by the digits of a grid midpoint and combine its factors. The selector only sees the query and uses no root labels. Charge one selection slot, four polynomial slots and one table-read-and-multiply slot per digit. No switching after evaluation. Compare with the optimized segmented one-center arm at 8, 9, 10, 12, 16, 22. The adaptive proposal saturates at ten slots. The full 160-fractional-bit product path is shared, including the logit encoding and the verifier. Only the smooth cubic correction uses 64 fractional bits. Report how many extra slots separate reads would need.
+
+Replay on the original panel and separately on an independently designed fresh generator from the same session with no access to the scores or routing source. Freeze extension choices before scoring either. Caution about post-selection applies to the original panel. No claim of external review or data from a model.

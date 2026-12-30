@@ -1,0 +1,85 @@
+{
+  "blind_mixed": "zero binomial image",
+  "interior": {
+    "guard": "mixed spectrum mismatch",
+    "keys": 25,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "lattice": {
+    "A_support": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11
+    ],
+    "guard": "off lattice",
+    "keys": 23,
+    "mixed_exact": true,
+    "offsets": [
+      0,
+      0
+    ]
+  },
+  "parallel": {
+    "guard": "dependent colors",
+    "keys": [
+      15,
+      15
+    ],
+    "offsets": [
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ]
+  },
+  "success": {
+    "keys": 38,
+    "offsets": [
+      -5,
+      9
+    ],
+    "order": 4,
+    "pure_roots": [
+      [
+        1,
+        -1
+      ],
+      [
+        3,
+        -1
+      ]
+    ],
+    "reversed_factor": [
+      -7,
+      13
+    ],
+    "roots": [
+      [
+        1,
+        -1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        -1
+      ]
+    ]
+  }
+}

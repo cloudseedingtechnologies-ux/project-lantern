@@ -1,0 +1,3414 @@
+{
+  "archived": [
+    {
+      "actual": [
+        26959946667150639794667015087019630673637144422540572481103610249216,
+        26959946667150639794667015087019630673637144422540572481103610249216
+      ],
+      "expected": [
+        26959946667150639794667015087019630673637144422540572481103610249216,
+        26959946667150639794667015087019630673637144422540572481103610249216
+      ],
+      "id": "archive_exp_zero",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "archive_exp_one",
+      "pass": true
+    },
+    {
+      "actual": "rejected",
+      "expected": "rejected",
+      "id": "archive_gap_limit",
+      "pass": true
+    },
+    {
+      "actual": "rejected",
+      "expected": "rejected",
+      "id": "archive_nan",
+      "pass": true
+    },
+    {
+      "actual": "rejected",
+      "expected": "rejected",
+      "id": "archive_short",
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "id": "archive_round_tie_1",
+      "pass": true
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "id": "archive_round_tie_3",
+      "pass": true
+    },
+    {
+      "actual": "correct",
+      "expected": "correct",
+      "id": "archive_zero",
+      "pass": true
+    },
+    {
+      "actual": "incorrect",
+      "expected": "incorrect",
+      "id": "archive_zero_nonzero",
+      "pass": true
+    },
+    {
+      "actual": "correct",
+      "expected": "correct",
+      "id": "archive_endpoint",
+      "pass": true
+    },
+    {
+      "actual": "incorrect",
+      "expected": "incorrect",
+      "id": "archive_adjacent",
+      "pass": true
+    },
+    {
+      "actual": "hold",
+      "expected": "hold",
+      "id": "archive_straddle",
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          -421249166674228746791672110734681729275580381602196445017243910144,
+          -421249166674228746791672110734681729275580381602196445017243910144
+        ]
+      ],
+      "expected": [
+        [
+          -421249166674228746791672110734681729275580381602196445017243910144,
+          -421249166674228746791672110734681729275580381602196445017243910144
+        ]
+      ],
+      "id": "archive_uniform_first_3",
+      "pass": true
+    },
+    {
+      "actual": [
+        [
+          -421249166674228746791672110734681729275580381602196445017243910144,
+          -421249166674228746791672110734681729275580381602196445017243910144
+        ]
+      ],
+      "expected": [
+        [
+          -421249166674228746791672110734681729275580381602196445017243910144,
+          -421249166674228746791672110734681729275580381602196445017243910144
+        ]
+      ],
+      "id": "archive_uniform_first_-6",
+      "pass": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "id": "archive_understated_rho",
+      "pass": true
+    },
+    {
+      "actual": "rejected",
+      "expected": "rejected",
+      "id": "archive_missing_term",
+      "pass": true
+    }
+  ],
+  "integrated": [
+    {
+      "actual": {
+        "accept": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "q0.reference": "unresolved",
+        "q2.numerical": "PASS",
+        "q4.claim": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "q0.reference": "unresolved",
+        "q2.numerical": "PASS",
+        "q4.claim": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "heads": {},
+      "id": "all linked, dense retry accurate",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "numerical": "PASS",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "numerical": "PASS",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "missing proof"
+      },
+      "id": "proof absent",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "numerical": "HOLD"
+      },
+      "expected": {
+        "accept": false,
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "numerical": "HOLD"
+      },
+      "heads": {
+        "q0": "missing return"
+      },
+      "id": "delivered bytes absent",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "HOLD"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "HOLD"
+      },
+      "heads": {
+        "q0": "missing head"
+      },
+      "id": "missing numerical object",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "agreement": "HOLD"
+      },
+      "expected": {
+        "accept": false,
+        "agreement": "HOLD"
+      },
+      "heads": {},
+      "id": "consumer record absent",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "PASS",
+        "deadline": "HOLD",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "agreement": "FAIL",
+        "certificate": "FAIL",
+        "numerical": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "agreement": "FAIL",
+        "certificate": "FAIL",
+        "numerical": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q1": "stale proof identity, payload or digest"
+      },
+      "id": "wrong bytes stale witness and proof",
+      "observed": {
+        "agreement": "FAIL",
+        "certificate": "FAIL",
+        "deadline": "HOLD",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "FAIL",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "numerical": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "numerical": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q1": "stale proof identity, payload or digest"
+      },
+      "id": "fresh witness stale proof",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "FAIL",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "FAIL",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "FAIL",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      },
+      "expected": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      },
+      "heads": {
+        "q1": "deficit excludes actual value"
+      },
+      "id": "edited output digest stale arithmetic",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "FAIL",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "FAIL",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "FAIL",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "numerical": "FAIL",
+        "q1.claim": "FAIL",
+        "q1.specified_fp": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "numerical": "FAIL",
+        "q1.claim": "FAIL",
+        "q1.specified_fp": "FAIL"
+      },
+      "heads": {},
+      "id": "honest proof of an incorrect computation",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "FAIL",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "FAIL",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "numerical": "FAIL",
+        "q1.claim": "FAIL",
+        "q1.specified_fp": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "numerical": "FAIL",
+        "q1.claim": "FAIL",
+        "q1.specified_fp": "PASS"
+      },
+      "heads": {},
+      "id": "honest active path omits all signal",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "FAIL",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "FAIL",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "agreement": "FAIL",
+        "numerical": "HOLD",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "agreement": "FAIL",
+        "numerical": "HOLD",
+        "transfer": "PASS"
+      },
+      "heads": {},
+      "id": "substituted observer against detached custody",
+      "observed": {
+        "agreement": "FAIL",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "PASS",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": [
+        "agreement / observer custody mismatch"
+      ]
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "deadline": "FAIL",
+        "lineage": "PASS",
+        "numerical": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "deadline": "FAIL",
+        "lineage": "PASS",
+        "numerical": "FAIL"
+      },
+      "heads": {
+        "q2": "stage chain does not reach these exact return bytes"
+      },
+      "id": "dense reroute inaccurate",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "FAIL",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "FAIL",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "FAIL",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "FAIL",
+        "numerical": "PASS",
+        "q3.label": 1,
+        "q3.specified_fp": "FAIL",
+        "q3.target": 0
+      },
+      "expected": {
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "FAIL",
+        "numerical": "PASS",
+        "q3.label": 1,
+        "q3.specified_fp": "FAIL",
+        "q3.target": 0
+      },
+      "heads": {},
+      "id": "argmax flip despite small vector error",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "FAIL",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "PASS",
+        "downstream": "NOT APPLICABLE"
+      },
+      "expected": {
+        "certificate": "PASS",
+        "downstream": "NOT APPLICABLE"
+      },
+      "heads": {},
+      "id": "no registered task",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "NOT APPLICABLE",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "downstream": "HOLD",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "downstream": "HOLD",
+        "numerical": "PASS"
+      },
+      "heads": {},
+      "id": "missing task answer",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding run another",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding trial another",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding query_id q3",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding head 1",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding head False",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding precision binary32le",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding shape [8, 32]",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding mask [True, True, True, True]",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding attempt 2",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding contract loose",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding algorithm other",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding checker other",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding build {}",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {
+        "q0": "registration mismatch"
+      },
+      "id": "binding score_exponents [2, 1, 0, 0]",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "registration": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "registration": "FAIL"
+      },
+      "heads": {
+        "q0": "input mismatch"
+      },
+      "id": "changed input bytes",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {},
+      "id": "replaced registration",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": [
+        "registration / plan custody mismatch"
+      ]
+    },
+    {
+      "actual": {
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "heads": {},
+      "id": "fresh pins unsupported deadline switch",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": [
+        "registration / unregistered timing design"
+      ]
+    },
+    {
+      "actual": {
+        "deadline": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "deadline": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {},
+      "id": "changed producer deadline",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "FAIL",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "stale proof identity, payload or digest"
+      },
+      "id": "proof belongs to a different head",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "incomplete arithmetic budget"
+      },
+      "id": "omitted omitted_mass",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "incomplete arithmetic budget"
+      },
+      "id": "omitted score_approximation",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "incomplete arithmetic budget"
+      },
+      "id": "omitted decoded_value",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "incomplete arithmetic budget"
+      },
+      "id": "omitted exp_evaluation",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "incomplete arithmetic budget"
+      },
+      "id": "omitted normalization",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "incomplete arithmetic budget"
+      },
+      "id": "omitted hot_accumulation",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "incomplete arithmetic budget"
+      },
+      "id": "omitted cold_accumulation",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "incomplete arithmetic budget"
+      },
+      "id": "omitted reduction_order",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "incomplete arithmetic budget"
+      },
+      "id": "omitted fallback_arithmetic",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "incomplete arithmetic budget"
+      },
+      "id": "omitted final_output_rounding",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "understated arithmetic contribution"
+      },
+      "id": "understated hot error",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "certificate": "HOLD",
+        "numerical": "PASS"
+      },
+      "heads": {},
+      "id": "insufficient bound despite correct answer",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "contradictory reference"
+      },
+      "id": "reference contradiction",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "PASS",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "certificate": "PASS",
+        "numerical": "PASS"
+      },
+      "heads": {},
+      "id": "reference consistent",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "invalid reference interval or bound"
+      },
+      "id": "reference reversed",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q0": "contradictory reference"
+      },
+      "id": "reference excludes actual",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "HOLD",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "certificate": "HOLD",
+        "numerical": "PASS"
+      },
+      "heads": {},
+      "id": "straddling proof interval",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q1": "unjustified interval verdict"
+      },
+      "id": "straddling interval marked accepted",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "expected": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "heads": {
+        "q4": "incomplete or incorrect universal replay"
+      },
+      "id": "omitted alternate completion",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "PASS",
+        "numerical": "PASS",
+        "q4.claim": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "PASS",
+        "numerical": "PASS",
+        "q4.claim": "FAIL"
+      },
+      "heads": {},
+      "id": "actual correct universal false",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "tighter upper bound really is smaller",
+      "pass": true
+    },
+    {
+      "actual": {
+        "accept": true,
+        "certificate": "PASS"
+      },
+      "expected": {
+        "accept": true,
+        "certificate": "PASS"
+      },
+      "heads": {},
+      "id": "tighter valid arithmetic enclosure",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL"
+      },
+      "heads": {
+        "q1": "reference excludes actual error"
+      },
+      "id": "reference excludes actual q1",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL"
+      },
+      "heads": {
+        "q4": "reference excludes actual error"
+      },
+      "id": "reference excludes actual q4",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "agreement": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "agreement": "FAIL"
+      },
+      "heads": {},
+      "id": "extra observer field",
+      "observed": {
+        "agreement": "FAIL",
+        "certificate": "PASS",
+        "deadline": "HOLD",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "registration": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "registration": "FAIL"
+      },
+      "heads": {
+        "q4": "inadmissible completion"
+      },
+      "id": "hidden completion exceeds i16",
+      "observed": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "HOLD",
+        "registration": "FAIL",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      },
+      "heads": {
+        "q3": "non-finite response"
+      },
+      "id": "nonfinite",
+      "observed": {
+        "agreement": "FAIL",
+        "certificate": "FAIL",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "FAIL",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      },
+      "heads": {
+        "q3": "byte encoding/length"
+      },
+      "id": "truncated",
+      "observed": {
+        "agreement": "FAIL",
+        "certificate": "FAIL",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "PASS",
+        "numerical": "FAIL",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": true,
+        "agreement": "PASS",
+        "lineage": "PASS"
+      },
+      "expected": {
+        "accept": true,
+        "agreement": "PASS",
+        "lineage": "PASS"
+      },
+      "heads": {},
+      "id": "permuted physical rows",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "lineage": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "lineage": "FAIL"
+      },
+      "heads": {},
+      "id": "missing work",
+      "observed": {
+        "agreement": "FAIL",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "FAIL",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": {
+        "accept": false,
+        "agreement": "FAIL"
+      },
+      "expected": {
+        "accept": false,
+        "agreement": "FAIL"
+      },
+      "heads": {},
+      "id": "logical order disagrees with clock",
+      "observed": {
+        "agreement": "FAIL",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "FAIL",
+        "sustainable": "FAIL",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": [
+        "logical/physical order mismatch"
+      ]
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "extra member",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "stale manifest",
+      "pass": true
+    },
+    {
+      "actual": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "expected": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "id": "absent custody",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "duplicate keys",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "nan",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "float",
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        "HOLD",
+        "FAIL"
+      ],
+      "expected": [
+        true,
+        "HOLD",
+        "FAIL"
+      ],
+      "id": "nearest multiplication false acceptance",
+      "pass": true
+    },
+    {
+      "actual": [
+        "consistent",
+        "unresolved",
+        "PASS"
+      ],
+      "expected": [
+        "consistent",
+        "unresolved",
+        "PASS"
+      ],
+      "id": "both endpoint equalities",
+      "pass": true
+    },
+    {
+      "actual": "PASS",
+      "expected": "PASS",
+      "id": "exact zero",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "smallest positive half",
+      "pass": true
+    },
+    {
+      "actual": "PASS",
+      "expected": "PASS",
+      "id": "boundary 9",
+      "pass": true
+    },
+    {
+      "actual": "PASS",
+      "expected": "PASS",
+      "id": "boundary 11",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "boundary 11.0078125",
+      "pass": true
+    },
+    {
+      "actual": {
+        "accept": true,
+        "agreement": "PASS",
+        "certificate": "PASS"
+      },
+      "expected": {
+        "accept": true,
+        "agreement": "PASS",
+        "certificate": "PASS"
+      },
+      "heads": {},
+      "id": "indistinguishable history, original bytes reproduced",
+      "observed": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "pass": true,
+      "reasons": []
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "partial receipt",
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        true
+      ],
+      "expected": [
+        true,
+        true
+      ],
+      "id": "fresh receiver replay",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "id": "recovery destination exists",
+      "pass": true
+    }
+  ],
+  "lineage": [
+    {
+      "case": "concurrent children and retries end out of order, logs reversed",
+      "expected": {
+        "agreement": "PASS",
+        "lineage": "PASS"
+      },
+      "observed": {
+        "agreement": "PASS",
+        "lineage": "PASS"
+      },
+      "pass": true,
+      "reasons": {}
+    },
+    {
+      "case": "failed first attempt retained, reroute succeeds",
+      "expected": {
+        "agreement": "PASS",
+        "lineage": "PASS"
+      },
+      "observed": {
+        "agreement": "PASS",
+        "lineage": "PASS"
+      },
+      "pass": true,
+      "reasons": {}
+    },
+    {
+      "case": "abandoned first attempt retained, reroute succeeds",
+      "expected": {
+        "agreement": "PASS",
+        "lineage": "PASS"
+      },
+      "observed": {
+        "agreement": "PASS",
+        "lineage": "PASS"
+      },
+      "pass": true,
+      "reasons": {}
+    },
+    {
+      "case": "three-way refinement with concurrent equal end markers",
+      "expected": {
+        "agreement": "PASS",
+        "lineage": "PASS"
+      },
+      "observed": {
+        "agreement": "PASS",
+        "lineage": "PASS"
+      },
+      "pass": true,
+      "reasons": {}
+    },
+    {
+      "case": "wrong parent despite counts",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q1.a1.c1: differs from schedule"
+      }
+    },
+    {
+      "case": "duplicate child ordinal",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q1.a1.c1: differs from schedule"
+      }
+    },
+    {
+      "case": "partial partition presented as whole",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q1.a1.c1: differs from schedule"
+      }
+    },
+    {
+      "case": "overlap despite two distinct children",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q1.a1.c1: differs from schedule"
+      }
+    },
+    {
+      "case": "join omits a dependency",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q1.a2: differs from schedule"
+      }
+    },
+    {
+      "case": "join starts before child closes",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q1.a2: dependency still active q1.a1.c0"
+      }
+    },
+    {
+      "case": "closed child missing actual work",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q1.a1.c0: incomplete extent"
+      }
+    },
+    {
+      "case": "unregistered reroute worker",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q2.a2: differs from schedule"
+      }
+    },
+    {
+      "case": "retry reuses attempt one",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q2.a2: differs from schedule"
+      }
+    },
+    {
+      "case": "skipped retry attempt",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q2.a2: differs from schedule"
+      }
+    },
+    {
+      "case": "wrong head",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q2.a2: differs from schedule"
+      }
+    },
+    {
+      "case": "inventory has unfinished task",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q2.a2: unjustified disposition"
+      }
+    },
+    {
+      "case": "retry reports abandoned with fabricated delivery",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q2.a2: unjustified disposition"
+      }
+    },
+    {
+      "case": "interruption erased",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q2.a1: unjustified disposition"
+      }
+    },
+    {
+      "case": "interrupted attempt carries no reason",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q2.a1: unjustified disposition"
+      }
+    },
+    {
+      "case": "interruption exceeds extent",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q2.a1: invalid actual work"
+      }
+    },
+    {
+      "case": "floating point integer substitution",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q0.a1: invalid actual work"
+      }
+    },
+    {
+      "case": "boolean child ordinal",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q1.a1.c0: differs from schedule"
+      }
+    },
+    {
+      "case": "worker activity overlaps",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "cpu0: overlapping tasks q3.a1, q4.a1"
+      }
+    },
+    {
+      "case": "missing child",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "work: missing=['q1.a1.c1'], extra=[]"
+      }
+    },
+    {
+      "case": "missing retry",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "work: missing=['q2.a2'], extra=[]"
+      }
+    },
+    {
+      "case": "hidden interrupted first attempt",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "work: missing=['q2.a1'], extra=[]"
+      }
+    },
+    {
+      "case": "drop and duplicate child at unchanged aggregate count",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "duplicate task_id q1.a1.c1"
+      }
+    },
+    {
+      "case": "unregistered extra work",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "work: missing=[], extra=['q2.a3']"
+      }
+    },
+    {
+      "case": "duplicate terminal",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "duplicate query_id q1"
+      }
+    },
+    {
+      "case": "missing all-zero terminal record",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "terminals: missing=['q3'], extra=[]"
+      }
+    },
+    {
+      "case": "missing explicit query zero",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q3: terminal or explicit counts disagree"
+      }
+    },
+    {
+      "case": "missing explicit run zero",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "ledger: missing or extra fields"
+      }
+    },
+    {
+      "case": "boolean as terminal zero",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q3: terminal or explicit counts disagree"
+      }
+    },
+    {
+      "case": "cross-query delivery",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "producer": "q1: terminal or explicit counts disagree"
+      }
+    },
+    {
+      "case": "observer trial mismatch",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts",
+        "observer": "wrong schema, run or trial"
+      }
+    },
+    {
+      "case": "both transcripts plausible yet disagree on abandoned work",
+      "expected": {
+        "agreement": "FAIL",
+        "lineage": "PASS"
+      },
+      "observed": {
+        "agreement": "FAIL",
+        "lineage": "PASS"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "non-unique inventory or different keyed transcripts"
+      }
+    },
+    {
+      "case": "coincident omissions violate prior schedule",
+      "expected": {
+        "agreement": "HOLD",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "HOLD",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "matching transcripts lack valid registered scope",
+        "observer": "work: missing=['q1.a1.c1'], extra=[]",
+        "producer": "work: missing=['q1.a1.c1'], extra=[]"
+      }
+    },
+    {
+      "case": "invalid preregistered coverage",
+      "expected": {
+        "agreement": "HOLD",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "HOLD",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "matching transcripts lack valid registered scope",
+        "plan": "q1: invalid partition"
+      }
+    },
+    {
+      "case": "duplicate registered query",
+      "expected": {
+        "agreement": "HOLD",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "HOLD",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "matching transcripts lack valid registered scope",
+        "plan": "duplicate query_id q0"
+      }
+    },
+    {
+      "case": "no observer",
+      "expected": {
+        "agreement": "HOLD",
+        "lineage": "HOLD"
+      },
+      "observed": {
+        "agreement": "HOLD",
+        "lineage": "HOLD"
+      },
+      "pass": true,
+      "reasons": {
+        "observer": "absent"
+      }
+    },
+    {
+      "case": "no registration",
+      "expected": {
+        "agreement": "HOLD",
+        "lineage": "HOLD"
+      },
+      "observed": {
+        "agreement": "HOLD",
+        "lineage": "HOLD"
+      },
+      "pass": true,
+      "reasons": {
+        "agreement": "matching transcripts lack valid registered scope",
+        "plan": "absent"
+      }
+    },
+    {
+      "case": "no producer",
+      "expected": {
+        "agreement": "HOLD",
+        "lineage": "HOLD"
+      },
+      "observed": {
+        "agreement": "HOLD",
+        "lineage": "HOLD"
+      },
+      "pass": true,
+      "reasons": {
+        "producer": "absent"
+      }
+    },
+    {
+      "case": "contradiction survives missing observer",
+      "expected": {
+        "agreement": "HOLD",
+        "lineage": "FAIL"
+      },
+      "observed": {
+        "agreement": "HOLD",
+        "lineage": "FAIL"
+      },
+      "pass": true,
+      "reasons": {
+        "observer": "absent",
+        "producer": "work: missing=['q0.a1'], extra=[]"
+      }
+    }
+  ],
+  "timing": [
+    {
+      "actual": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "HOLD"
+      ],
+      "expected": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "HOLD"
+      ],
+      "id": "time.small_trace",
+      "pass": true
+    },
+    {
+      "actual": [
+        900000,
+        550000,
+        350000
+      ],
+      "expected": [
+        900000,
+        550000,
+        350000
+      ],
+      "id": "time.union",
+      "pass": true
+    },
+    {
+      "actual": "PASS",
+      "expected": "PASS",
+      "id": "time.permutation",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.coverage_hole",
+      "pass": true
+    },
+    {
+      "actual": "PASS",
+      "expected": "PASS",
+      "id": "time.contiguous_coverage",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.absent_zero_count",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.invented_cold",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.missing_device_meter",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.resource_overrun",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.short_meter_window",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.zero_cpu_busy_workers",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.boolean_counter",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.wrong_origin",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.changed_deadline",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.unregistered_endpoint",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.wrong_worker",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.one_ns_disagreement",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.reserved_diagnostic",
+      "pass": true
+    },
+    {
+      "actual": [
+        "HOLD",
+        6,
+        5,
+        1
+      ],
+      "expected": [
+        "HOLD",
+        6,
+        5,
+        1
+      ],
+      "id": "time.missing_outcome",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.ambiguous_numerics",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.unobserved_offer",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.shifted_offer",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.missing_observer_spans",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.forbidden_producer_meter",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.duplicate_span",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.cpu_trace_disagreement",
+      "pass": true
+    },
+    {
+      "actual": [
+        "HOLD",
+        null,
+        1
+      ],
+      "expected": [
+        "HOLD",
+        null,
+        1
+      ],
+      "id": "time.censoring",
+      "pass": true
+    },
+    {
+      "actual": [
+        0,
+        1550000000,
+        "PASS",
+        true
+      ],
+      "expected": [
+        0,
+        1550000000,
+        "PASS",
+        true
+      ],
+      "id": "time.diagnostic_exclusion",
+      "pass": true
+    },
+    {
+      "actual": [
+        "FAIL",
+        900000,
+        250000000
+      ],
+      "expected": [
+        "FAIL",
+        900000,
+        250000000
+      ],
+      "id": "time.false_fallback_250ms",
+      "pass": true
+    },
+    {
+      "actual": [
+        975,
+        1000,
+        1,
+        1,
+        1,
+        "FAIL",
+        "FAIL",
+        "PASS"
+      ],
+      "expected": [
+        975,
+        1000,
+        1,
+        1,
+        1,
+        "FAIL",
+        "FAIL",
+        "PASS"
+      ],
+      "id": "time.deadline_1ms",
+      "pass": true
+    },
+    {
+      "actual": [
+        985,
+        1000,
+        1,
+        1,
+        1,
+        "FAIL",
+        "FAIL",
+        "PASS"
+      ],
+      "expected": [
+        985,
+        1000,
+        1,
+        1,
+        1,
+        "FAIL",
+        "FAIL",
+        "PASS"
+      ],
+      "id": "time.deadline_2ms",
+      "pass": true
+    },
+    {
+      "actual": [
+        993,
+        1000,
+        1,
+        1,
+        1,
+        "PASS",
+        "FAIL",
+        "PASS"
+      ],
+      "expected": [
+        993,
+        1000,
+        1,
+        1,
+        1,
+        "PASS",
+        "FAIL",
+        "PASS"
+      ],
+      "id": "time.deadline_5ms",
+      "pass": true
+    },
+    {
+      "actual": [
+        997,
+        1000,
+        1,
+        1,
+        1,
+        "PASS",
+        "FAIL",
+        "PASS"
+      ],
+      "expected": [
+        997,
+        1000,
+        1,
+        1,
+        1,
+        "PASS",
+        "FAIL",
+        "PASS"
+      ],
+      "id": "time.deadline_10ms",
+      "pass": true
+    },
+    {
+      "actual": [
+        "PASS",
+        "FAIL",
+        "PASS",
+        "FAIL"
+      ],
+      "expected": [
+        "PASS",
+        "FAIL",
+        "PASS",
+        "FAIL"
+      ],
+      "id": "time.slow_queue",
+      "pass": true
+    },
+    {
+      "actual": [
+        500000,
+        1000.0,
+        999.0,
+        999.5002498750624
+      ],
+      "expected": [
+        500000,
+        1000.0,
+        999.0,
+        999.5002498750624
+      ],
+      "id": "time.drain_accounting",
+      "pass": true
+    },
+    {
+      "actual": [
+        true,
+        false,
+        0.25,
+        0.25,
+        "PASS"
+      ],
+      "expected": [
+        true,
+        false,
+        0.25,
+        0.25,
+        "PASS"
+      ],
+      "id": "time.phase_shift",
+      "pass": true
+    },
+    {
+      "actual": [
+        "below 99%",
+        "above offer",
+        "within band only"
+      ],
+      "expected": [
+        "below 99%",
+        "above offer",
+        "within band only"
+      ],
+      "id": "time.conditional_rates",
+      "pass": true
+    },
+    {
+      "actual": "PASS",
+      "expected": "PASS",
+      "id": "time.registered_pairs",
+      "pass": true
+    },
+    {
+      "actual": {
+        "coverage_if_continuous": 0.96875,
+        "lower": -80000,
+        "median": -75000.0,
+        "n_pairs": 6,
+        "order_indices": [
+          1,
+          6
+        ],
+        "upper": -70000
+      },
+      "expected": {
+        "coverage_if_continuous": 0.96875,
+        "lower": -80000,
+        "median": -75000.0,
+        "n_pairs": 6,
+        "order_indices": [
+          1,
+          6
+        ],
+        "upper": -70000
+      },
+      "id": "time.median_interval",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.too_few_pairs",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.reused_unit",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.reused_seed",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.reused_reset_receipt",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.reused_schedule",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.reused_workload",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.missing_reset_evidence",
+      "pass": true
+    },
+    {
+      "actual": "HOLD",
+      "expected": "HOLD",
+      "id": "time.exploratory_only",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.pair_change_schedule",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.pair_change_workload",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.pair_change_deadline_ms",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.pair_change_point_screen",
+      "pass": true
+    },
+    {
+      "actual": "FAIL",
+      "expected": "FAIL",
+      "id": "time.pair_change_build",
+      "pass": true
+    }
+  ]
+}

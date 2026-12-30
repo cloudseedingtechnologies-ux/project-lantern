@@ -1,0 +1,957 @@
+[
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "1",
+      "reference": [
+        [
+          0,
+          "256/33"
+        ]
+      ],
+      "squared_error": "65536/1089",
+      "squared_norm": "65536/1089",
+      "status": "FAIL"
+    },
+    "name": "order-lost-zero",
+    "proposed_output_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+    "rkv1_sha256": "5c4b24824f04b75cdc937b4ab66422391918691a30b237518e752fb2b7c8cdbf",
+    "serial_report": {
+      "reference": [],
+      "relative_or_absolute": "0x0.0p+0",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "7a56fd139664df9c164c0715ff8f5107bffaad1e275606ab01936bebbace4475"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "603c300848b18303b79eb4bc2b44ac4f5c96a8d778d5511e677b9151007b247b",
+        "status": "PASS",
+        "terms": 1,
+        "via": "strictly negative"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "603c300848b18303b79eb4bc2b44ac4f5c96a8d778d5511e677b9151007b247b",
+        "status": "PASS",
+        "terms": 1,
+        "via": "strictly negative"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "603c300848b18303b79eb4bc2b44ac4f5c96a8d778d5511e677b9151007b247b",
+        "status": "PASS",
+        "terms": 1,
+        "via": "strictly negative"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "1/1048576",
+      "reference": [
+        [
+          0,
+          "256/33"
+        ]
+      ],
+      "squared_error": "1/17424",
+      "squared_norm": "65536/1089",
+      "status": "PASS"
+    },
+    "name": "order-lost-accurate",
+    "proposed_output_sha256": "5540f469784b1340e5208b950396c0147f6855dd7e81e71e52a5597f02bcf19a",
+    "rkv1_sha256": "5c4b24824f04b75cdc937b4ab66422391918691a30b237518e752fb2b7c8cdbf",
+    "serial_report": {
+      "reference": [],
+      "relative_or_absolute": "0x1.f000000000000p+2",
+      "with_slack": "FAIL",
+      "without_slack": "FAIL"
+    },
+    "stored_bf16_sha256": "7a56fd139664df9c164c0715ff8f5107bffaad1e275606ab01936bebbace4475"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "1",
+      "reference": [
+        [
+          0,
+          "256/33"
+        ]
+      ],
+      "squared_error": "65536/1089",
+      "squared_norm": "65536/1089",
+      "status": "FAIL"
+    },
+    "name": "order-kept-zero",
+    "proposed_output_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+    "rkv1_sha256": "02132b40612e0f6b31ece10d915a36101b3401e769b1607f6308038505e8d254",
+    "serial_report": {
+      "reference": [
+        [
+          0,
+          "0x1.f07c1f07c1f08p+2"
+        ]
+      ],
+      "relative_or_absolute": "0x1.0000000000000p+0",
+      "with_slack": "FAIL",
+      "without_slack": "FAIL"
+    },
+    "stored_bf16_sha256": "d10bfd8f08dbdab85bb9b2f6f39bf22bd714785eb80e0b267227324e8b504c2b"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "603c300848b18303b79eb4bc2b44ac4f5c96a8d778d5511e677b9151007b247b",
+        "status": "PASS",
+        "terms": 1,
+        "via": "strictly negative"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "603c300848b18303b79eb4bc2b44ac4f5c96a8d778d5511e677b9151007b247b",
+        "status": "PASS",
+        "terms": 1,
+        "via": "strictly negative"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "603c300848b18303b79eb4bc2b44ac4f5c96a8d778d5511e677b9151007b247b",
+        "status": "PASS",
+        "terms": 1,
+        "via": "strictly negative"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "1/1048576",
+      "reference": [
+        [
+          0,
+          "256/33"
+        ]
+      ],
+      "squared_error": "1/17424",
+      "squared_norm": "65536/1089",
+      "status": "PASS"
+    },
+    "name": "order-kept-accurate",
+    "proposed_output_sha256": "5540f469784b1340e5208b950396c0147f6855dd7e81e71e52a5597f02bcf19a",
+    "rkv1_sha256": "02132b40612e0f6b31ece10d915a36101b3401e769b1607f6308038505e8d254",
+    "serial_report": {
+      "reference": [
+        [
+          0,
+          "0x1.f07c1f07c1f08p+2"
+        ]
+      ],
+      "relative_or_absolute": "0x1.0000000000080p-10",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "d10bfd8f08dbdab85bb9b2f6f39bf22bd714785eb80e0b267227324e8b504c2b"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": null,
+      "reference": [],
+      "squared_error": "1/256",
+      "squared_norm": "0",
+      "status": "FAIL"
+    },
+    "name": "zero-wrong",
+    "proposed_output_sha256": "3b860926139b7cc3d248d868bf89da29487ada13e47afc3bc8ee1319d6ef8d62",
+    "rkv1_sha256": "1981fd49530ec3182d5dfb85c943a9a8559603587639b9196205b5d4e5e50535",
+    "serial_report": {
+      "reference": [],
+      "relative_or_absolute": "0x1.0000000000000p-4",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "f1205c3087e39320c854aa9f4c4aa653138813173f9551b9b285d19edfdade58"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": null,
+      "reference": [],
+      "squared_error": "0",
+      "squared_norm": "0",
+      "status": "PASS"
+    },
+    "name": "zero-correct",
+    "proposed_output_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+    "rkv1_sha256": "1981fd49530ec3182d5dfb85c943a9a8559603587639b9196205b5d4e5e50535",
+    "serial_report": {
+      "reference": [],
+      "relative_or_absolute": "0x0.0p+0",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "f1205c3087e39320c854aa9f4c4aa653138813173f9551b9b285d19edfdade58"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "1/100",
+      "reference": [
+        [
+          0,
+          "10"
+        ]
+      ],
+      "squared_error": "1",
+      "squared_norm": "100",
+      "status": "PASS"
+    },
+    "name": "upper-exact",
+    "proposed_output_sha256": "4fbf69f5edfb08bdcdf9ee0c839b1d9f746104613c6d114cd343e6547d7586d7",
+    "rkv1_sha256": "fbde5d4be417d1291be6a812591663ece6a557eaaed9e857f9f23d162756070b",
+    "serial_report": {
+      "reference": [
+        [
+          0,
+          "0x1.4000000000000p+3"
+        ]
+      ],
+      "relative_or_absolute": "0x1.999999999999ap-4",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "2d06258d36a1916786366141575d9cb355ca2a003342b8da42390e18fcb556a9"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "603c300848b18303b79eb4bc2b44ac4f5c96a8d778d5511e677b9151007b247b",
+        "status": "PASS",
+        "terms": 1,
+        "via": "strictly negative"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "603c300848b18303b79eb4bc2b44ac4f5c96a8d778d5511e677b9151007b247b",
+        "status": "PASS",
+        "terms": 1,
+        "via": "strictly negative"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "603c300848b18303b79eb4bc2b44ac4f5c96a8d778d5511e677b9151007b247b",
+        "status": "PASS",
+        "terms": 1,
+        "via": "strictly negative"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "20088504295986233868289/2008850429629804849397761",
+      "reference": [
+        [
+          0,
+          "1417339207681/141733920768"
+        ]
+      ],
+      "squared_error": "20088504295986233868289/20088504296269701709824",
+      "squared_norm": "2008850429629804849397761/20088504296269701709824",
+      "status": "PASS"
+    },
+    "name": "upper-inside",
+    "proposed_output_sha256": "4fbf69f5edfb08bdcdf9ee0c839b1d9f746104613c6d114cd343e6547d7586d7",
+    "rkv1_sha256": "9e49da2b6928f52fc968f10a309a071617cbc394d9a6dc70da1ad6e474313a3a",
+    "serial_report": {
+      "reference": [
+        [
+          0,
+          "0x1.4000000000f84p+3"
+        ]
+      ],
+      "relative_or_absolute": "0x1.999999998bf24p-4",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "79b90c8cbe72e8badccace617ab4a60104aefb7f2e6a3c7cb85f4a940450ab89"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "20088504296553169551361/2008850429624135492567041",
+      "reference": [
+        [
+          0,
+          "1417339207679/141733920768"
+        ]
+      ],
+      "squared_error": "20088504296553169551361/20088504296269701709824",
+      "squared_norm": "2008850429624135492567041/20088504296269701709824",
+      "status": "FAIL"
+    },
+    "name": "upper-outside",
+    "proposed_output_sha256": "4fbf69f5edfb08bdcdf9ee0c839b1d9f746104613c6d114cd343e6547d7586d7",
+    "rkv1_sha256": "953991fa53a724994a02e5095b25a8d866b55b57b319165357548d2118ad3f5e",
+    "serial_report": {
+      "reference": [
+        [
+          0,
+          "0x1.3fffffffff07cp+3"
+        ]
+      ],
+      "relative_or_absolute": "0x1.99999999a740fp-4",
+      "with_slack": "PASS",
+      "without_slack": "FAIL"
+    },
+    "stored_bf16_sha256": "17605fe9a697c9d4c58951b2759c8e463025ac476c8fef28fe984c3b1159b7a2"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "23160468598556374169780305495540931493889/2316046859855637416944549709060310313205761",
+      "reference": [
+        [
+          0,
+          "1521856386081038008319/152185638608103800832"
+        ]
+      ],
+      "squared_error": "23160468598556374169780305495540931493889/23160468598556374169475934218324723892224",
+      "squared_norm": "2316046859855637416944549709060310313205761/23160468598556374169475934218324723892224",
+      "status": "FAIL"
+    },
+    "name": "upper-invisible",
+    "proposed_output_sha256": "4fbf69f5edfb08bdcdf9ee0c839b1d9f746104613c6d114cd343e6547d7586d7",
+    "rkv1_sha256": "0ab5a20a0f3ac4ee3fe8ccecd8d0168c069a46229f6ca7e411e9e579a6d74424",
+    "serial_report": {
+      "reference": [
+        [
+          0,
+          "0x1.4000000000000p+3"
+        ]
+      ],
+      "relative_or_absolute": "0x1.999999999999ap-4",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "6292967568f28251e5ccc6e7a885285f4b3342d15d5486d594b1de05f0073a0e"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "1255531518587723317249/125553151850976966082561",
+      "reference": [
+        [
+          0,
+          "354334801919/35433480192"
+        ]
+      ],
+      "squared_error": "1255531518587723317249/1255531518516856356864",
+      "squared_norm": "125553151850976966082561/1255531518516856356864",
+      "status": "FAIL"
+    },
+    "name": "upper-farther",
+    "proposed_output_sha256": "4fbf69f5edfb08bdcdf9ee0c839b1d9f746104613c6d114cd343e6547d7586d7",
+    "rkv1_sha256": "b1edd471a604418bf08949580152b4c0c60d92919b1ad130573a960701459f27",
+    "serial_report": {
+      "reference": [
+        [
+          0,
+          "0x1.3ffffffffc1f0p+3"
+        ]
+      ],
+      "relative_or_absolute": "0x1.99999999d0371p-4",
+      "with_slack": "FAIL",
+      "without_slack": "FAIL"
+    },
+    "stored_bf16_sha256": "0eaab34490722cea389636d708860a484734be6ba330809942edb850d71d080c"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "1/100",
+      "reference": [
+        [
+          0,
+          "-10"
+        ]
+      ],
+      "squared_error": "1",
+      "squared_norm": "100",
+      "status": "PASS"
+    },
+    "name": "lower-exact",
+    "proposed_output_sha256": "e7873858a51ee6b91db4c8d050c15a16eec2f5874f59bd963db3742a51b8d216",
+    "rkv1_sha256": "14a69f2e3016ec88c4519130bc0c442524da3f185dddd89faf3134cb6b5c63a8",
+    "serial_report": {
+      "reference": [
+        [
+          0,
+          "-0x1.4000000000000p+3"
+        ]
+      ],
+      "relative_or_absolute": "0x1.999999999999ap-4",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "2d36c631bb47e16992df4d7a4b6bee596b8347b103c165588cba7f831cc6eadf"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "23160468598556374169780305495540931493889/2316046859855637416950637134604634465239041",
+      "reference": [
+        [
+          0,
+          "-1521856386081038008321/152185638608103800832"
+        ]
+      ],
+      "squared_error": "23160468598556374169780305495540931493889/23160468598556374169475934218324723892224",
+      "squared_norm": "2316046859855637416950637134604634465239041/23160468598556374169475934218324723892224",
+      "status": "FAIL"
+    },
+    "name": "lower-invisible",
+    "proposed_output_sha256": "e7873858a51ee6b91db4c8d050c15a16eec2f5874f59bd963db3742a51b8d216",
+    "rkv1_sha256": "8747b269d9c122fa42bb569dbc3c4205f1db7a1980a7714ea7af0cff38912124",
+    "serial_report": {
+      "reference": [
+        [
+          0,
+          "-0x1.4000000000000p+3"
+        ]
+      ],
+      "relative_or_absolute": "0x1.999999999999ap-4",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "d64c46f50bf65d1bba4bd3c0f74e52afdd894215c19aac861795afdc7e7f5f67"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "1329227995784915872903807060280344577/132922799578491587290380706028034457600",
+      "reference": [
+        [
+          0,
+          "10"
+        ]
+      ],
+      "squared_error": "1329227995784915872903807060280344577/1329227995784915872903807060280344576",
+      "squared_norm": "100",
+      "status": "FAIL"
+    },
+    "name": "last-coordinate",
+    "proposed_output_sha256": "07ec14d1f6122d4d0e181ac6ce4f794ef7e45f35425fb61b84363d6c42f1920c",
+    "rkv1_sha256": "fbde5d4be417d1291be6a812591663ece6a557eaaed9e857f9f23d162756070b",
+    "serial_report": {
+      "reference": [
+        [
+          0,
+          "0x1.4000000000000p+3"
+        ]
+      ],
+      "relative_or_absolute": "0x1.999999999999ap-4",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "2d06258d36a1916786366141575d9cb355ca2a003342b8da42390e18fcb556a9"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "1/100",
+      "reference": [
+        [
+          63,
+          "10"
+        ]
+      ],
+      "squared_error": "1",
+      "squared_norm": "100",
+      "status": "PASS"
+    },
+    "name": "axis-permuted",
+    "proposed_output_sha256": "7478204caeac770829999276acbef178b73b6000a30163104bc57519cf02b071",
+    "rkv1_sha256": "6c71728b9b9475198b531b8b2a01e31627485bcfa14ceb729f34cfe5691d8cfd",
+    "serial_report": {
+      "reference": [
+        [
+          63,
+          "0x1.4000000000000p+3"
+        ]
+      ],
+      "relative_or_absolute": "0x1.999999999999ap-4",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "3fb0b13225dcc5ac079094a8e33a8f1dc544fcd847bb52d8d126ac4ac2bcd100"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      }
+    },
+    "fraction_check": {
+      "actual_relative_squared": "1/100",
+      "reference": [
+        [
+          0,
+          "6"
+        ],
+        [
+          63,
+          "8"
+        ]
+      ],
+      "squared_error": "1",
+      "squared_norm": "100",
+      "status": "PASS"
+    },
+    "name": "both-components",
+    "proposed_output_sha256": "eedea9ead614bc319f3291cb1ad5ed5b6fa2f59376f61e38b3a90d982172cb90",
+    "rkv1_sha256": "13e49097e82f44d60579b06909b85539a9747c0acdc259c900c85f94b394b085",
+    "serial_report": {
+      "reference": [
+        [
+          0,
+          "0x1.8000000000000p+2"
+        ],
+        [
+          63,
+          "0x1.0000000000000p+3"
+        ]
+      ],
+      "relative_or_absolute": "0x1.999999999999ap-4",
+      "with_slack": "PASS",
+      "without_slack": "PASS"
+    },
+    "stored_bf16_sha256": "27a4ef4b0a4cbd5b5a7758726711cc724e6e7a7bbf5118771ecf8bee49aa2dc9"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "9a96df51dc791004ba79c210a5443532cf486a99b718d3ddb603ca75a2eaa0cf",
+        "status": "FAIL",
+        "terms": 1,
+        "via": "strictly positive"
+      }
+    },
+    "name": "underflow-zero",
+    "proposed_output_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+    "rkv1_sha256": "ae52719419688325e5913bcefaf8109c2ad8b30ae9ce60481b152137e99c6f6f",
+    "stored_bf16_sha256": "060b4b502cfe172e797cd9fc1fddabcf42229f9e2e1fdb485b7f738f66bffa33"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      }
+    },
+    "name": "underflow-zero-control",
+    "proposed_output_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+    "rkv1_sha256": "483e574f8b9b63714b79ba50d404a97137284797820abc315cb711aa87585206",
+    "stored_bf16_sha256": "03edabbc769636de419a481582361357ea76e73e47cddac0b5cd7a3c99495e2c"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 1024,
+        "coefficient_sha256": "fda708c10ec16216626eb537aa1f2e6ce6d13be6d8f37859defb42bf3009eca6",
+        "status": "FAIL",
+        "terms": 3,
+        "via": "interval"
+      },
+      "FP32": {
+        "bits": 1024,
+        "coefficient_sha256": "fda708c10ec16216626eb537aa1f2e6ce6d13be6d8f37859defb42bf3009eca6",
+        "status": "FAIL",
+        "terms": 3,
+        "via": "interval"
+      },
+      "FP64": {
+        "bits": 1024,
+        "coefficient_sha256": "fda708c10ec16216626eb537aa1f2e6ce6d13be6d8f37859defb42bf3009eca6",
+        "status": "FAIL",
+        "terms": 3,
+        "via": "interval"
+      }
+    },
+    "name": "tilted-cancel",
+    "proposed_output_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+    "rkv1_sha256": "826ad5d8ac9f587358df6ffae04cd4fd1732f0ac5517bb5fd1f790ac1f2bf14c",
+    "stored_bf16_sha256": "6c518cfa849db01b1f1f03da0a52c3c4e741b70e6eecfe9c883a3c7a3318c919"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      }
+    },
+    "name": "tie-cancel",
+    "proposed_output_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+    "rkv1_sha256": "d352ddd7b54c7c23e3c57b4420843ded9c93fb4df83807561584dab34eade223",
+    "stored_bf16_sha256": "070af389d06448cd7c250505d37c50ebf6a1bdf50cfb7c43911aac7e510cf5fe"
+  },
+  {
+    "decisions": {
+      "BF16": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP32": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      },
+      "FP64": {
+        "bits": 0,
+        "coefficient_sha256": "2e38e77b22c314a449e91fafed92a43826ac6aa403ae6a8acb6cf58239fbaf5d",
+        "status": "PASS",
+        "terms": 0,
+        "via": "equality"
+      }
+    },
+    "name": "many-scores-boundary",
+    "proposed_output_sha256": "4fbf69f5edfb08bdcdf9ee0c839b1d9f746104613c6d114cd343e6547d7586d7",
+    "rkv1_sha256": "92c0e61019a2003f8d9c55202d0744b846fb5df5fd1d16240282d055fba6158a",
+    "stored_bf16_sha256": "3413b3c3c92a6422f2d36e6f4e1a603aaf6ae0a531637256b38bcd571c5eb570"
+  }
+]

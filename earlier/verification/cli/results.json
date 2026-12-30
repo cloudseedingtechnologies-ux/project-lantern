@@ -1,0 +1,74 @@
+{
+  "scalar": {
+    "peak_relative_by_significand": {
+      "11": "901/9216",
+      "24": "30280829/310378496",
+      "53": "3954380160617999/40532396646334464",
+      "8": "29/296"
+    },
+    "sizes": {
+      "2": {
+        "adaptive": 1208,
+        "ambiguous": 150,
+        "fixed": 560,
+        "rows": 1568
+      },
+      "3": {
+        "adaptive": 1516,
+        "ambiguous": 450,
+        "fixed": 380,
+        "rows": 3136
+      },
+      "4": {
+        "adaptive": 1060,
+        "ambiguous": 520,
+        "fixed": 120,
+        "rows": 3920
+      }
+    },
+    "totals": {
+      "adaptive": 3784,
+      "adaptive_states": 2329,
+      "ambiguous": 1120,
+      "bits": 4960,
+      "fixed": 1060,
+      "fixed_states": 505,
+      "mixed_gains": 850,
+      "reading_bits": 5515,
+      "rows": 8624,
+      "singleton_states": 1994,
+      "states": 3654,
+      "three_leaf_rows": 360,
+      "worst_bits": 2,
+      "worst_literal": 2
+    }
+  },
+  "tightness": {
+    "boundary_states": 128,
+    "dimension": 64,
+    "relative_squared": "1/169"
+  },
+  "vector": {
+    "A": {
+      "all_pairs_pass": true,
+      "center": [
+        "8679/79700",
+        "10257/39850"
+      ],
+      "minimax_relative_squared": "8/797"
+    },
+    "B": {
+      "all_pairs_pass": true,
+      "center": [
+        "401/4500",
+        "401/1500"
+      ],
+      "minimax_relative_squared": "4/405"
+    },
+    "BF16_coordinate_counts": [
+      27,
+      8
+    ],
+    "BF16_valid": 0
+  }
+}

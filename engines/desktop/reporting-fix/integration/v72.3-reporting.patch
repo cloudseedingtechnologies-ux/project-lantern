@@ -1,0 +1,493 @@
+--- a/gpu_v72_3/lantern_v72_3_gpu.cu
++++ b/gpu_v72_3/lantern_v72_3_gpu.cu
+@@ -47,9 +47,10 @@
+ #include <sstream>
+ #include <string>
+ #include <thread>
+ #include <vector>
+-
++#include "lantern_v73_host.hpp"
++namespace lr = lantern_report;
+ namespace {
+ 
+ using namespace qforge_v72_2_b5;
+ 
+@@ -1769,17 +1770,17 @@
+   }
+ }
+ 
+ // ============================================================================
+-// HOST DRIVER HELPERS: RKV1 LOADER + EXACT FP64 GROUND-TRUTH REFERENCE!
++// Host driver. Descriptive FP64 statistics do not decide accuracy.
+ // ============================================================================
+ struct RkvFile {
+   std::string path;
+   uint32_t T = 0, H_q = 0, H_kv = 0, D = 0, layer_idx = 0, sink = 0, cold_pages = 0;
+   std::vector<uint16_t> Q_bf16, K_bf16, V_bf16;
+ };
+ 
+-bool load_rkv1(const std::string& path, RkvFile& r) {
++bool load_rkv1(const std::string& path, RkvFile& r, bool report_mode=false) {
+   std::ifstream ifs(path, std::ios::binary);
+   if (!ifs) return false;
+   char magic[4] = {};
+   uint32_t hdr[7] = {};
+@@ -1789,20 +1790,29 @@
+   r.path = path;
+   r.T = hdr[0]; r.H_q = hdr[1]; r.H_kv = hdr[2]; r.D = hdr[3];
+   r.layer_idx = hdr[4]; r.sink = hdr[5]; r.cold_pages = hdr[6];
+   if (r.D != 64 || r.H_kv == 0 || (r.H_q % r.H_kv) != 0) return false;
++  if (report_mode) {
++    const auto start = ifs.tellg();
++    ifs.seekg(0, std::ios::end);
++    const auto size = ifs.tellg();
++    if (!ifs || size < std::streampos(0) || !lr::header_ok(hdr, uint64_t(std::streamoff(size)))) return false;
++    ifs.seekg(start);
++    if (!ifs) return false;
++  }
+   r.Q_bf16.resize(size_t(r.H_q) * 64U);
+   r.K_bf16.resize(size_t(r.H_kv) * size_t(r.T) * 64U);
+   r.V_bf16.resize(size_t(r.H_kv) * size_t(r.T) * 64U);
+   ifs.read(reinterpret_cast<char*>(r.Q_bf16.data()), r.Q_bf16.size() * 2U);
+   ifs.read(reinterpret_cast<char*>(r.K_bf16.data()), r.K_bf16.size() * 2U);
+   ifs.read(reinterpret_cast<char*>(r.V_bf16.data()), r.V_bf16.size() * 2U);
+-  return static_cast<bool>(ifs);
+-}
+-
+-void exact_f64_head_ref(
+-    const uint16_t* Q_h, const uint16_t* K_hk, const uint16_t* V_hk, int T,
+-    double out_y[64], double& out_ynorm, double& out_top1_mass, double& out_sink_mass, double& out_entropy) {
++  if (!ifs) return false;
++  if (!report_mode) return true;
++  return ifs.peek() == std::char_traits<char>::eof() && ifs.eof() && !ifs.bad();
++}
++
++void descriptive_masses(const uint16_t* Q_h, const uint16_t* K_hk, int T,
++                         double& out_sink_mass, double& out_entropy) {
+   std::vector<double> scores(T);
+   double mx = -1e308;
+   for (int t = 0; t < T; ++t) {
+     double s = 0.0;
+@@ -1814,21 +1824,14 @@
+   }
+   double Z = 0.0;
+   std::vector<double> w(T);
+   for (int t = 0; t < T; ++t) { w[t] = std::exp(scores[t] - mx); Z += w[t]; }
+-  double max_p = 0.0, smass = 0.0, ent = 0.0;
+-  for (int c = 0; c < 64; ++c) out_y[c] = 0.0;
++  double smass = 0.0, ent = 0.0;
+   for (int t = 0; t < T; ++t) {
+     const double p = w[t] / Z;
+-    if (p > max_p) max_p = p;
+     if (t < 4) smass += p;
+     if (p > 1e-300) ent -= p * std::log2(p);
+-    for (int c = 0; c < 64; ++c) out_y[c] += p * double(bf16_u16_to_f32_host(V_hk[size_t(t) * 64U + size_t(c)]));
+-  }
+-  double nsq = 0.0;
+-  for (int c = 0; c < 64; ++c) nsq += out_y[c] * out_y[c];
+-  out_ynorm = std::sqrt(nsq);
+-  out_top1_mass = max_p;
++  }
+   out_sink_mass = smass;
+   out_entropy = ent;
+ }
+ 
+@@ -1931,9 +1934,12 @@
+   { auto [Q, K, V] = make_std(132, 1.0, 0.0, 0.0, 5.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0);
+     V[100*64+3] = std::numeric_limits<double>::infinity();
+     add_fp64("inf_poison_cold_V", 132, Q, K, V, true); }
+ 
+-  int fp64_total = 0, fp64_fa = 0, fp64_cpu_match = 0, fp64_t2_cert = 0, fp64_t3_esc = 0;
++  lr::Ledger reports;
++  lr::Counts g1_f64, g1_b16;
++  lr::Comparator comparison;
++  int case_number = -1;
+   double *dQ = nullptr, *dK = nullptr, *dV = nullptr, *dhi = nullptr, *dlo = nullptr, *derr = nullptr;
+   Tier2Out* d_t2 = nullptr;
+   cuda_chk(cudaMalloc(&dQ, 64 * 8), "t2Q");
+   cuda_chk(cudaMalloc(&dK, 65537 * 64 * 8), "t2K");
+@@ -1942,18 +1948,16 @@
+   cuda_chk(cudaMalloc(&dlo, 65537 * 8), "t2lo");
+   cuda_chk(cudaMalloc(&derr, 65537 * 8), "t2err");
+   cuda_chk(cudaMalloc(&d_t2, sizeof(Tier2Out)), "t2out");
+ 
+-  uint64_t fp64_digest = 0xCBF29CE484222325ULL;
+-  auto mix64 = [&](uint64_t x) { fp64_digest ^= x; fp64_digest *= 0x100000001B3ULL; };
+ 
+   for (const auto& ac : fp64_cases) {
++    ++case_number;
+     cuda_chk(cudaMemcpy(dQ, ac.Q.data(), 64 * 8, cudaMemcpyHostToDevice), "cpQ");
+     cuda_chk(cudaMemcpy(dK, ac.K.data(), size_t(ac.T) * 64 * 8, cudaMemcpyHostToDevice), "cpK");
+     cuda_chk(cudaMemcpy(dV, ac.V.data(), size_t(ac.T) * 64 * 8, cudaMemcpyHostToDevice), "cpV");
+     for (int fmt = 0; fmt < 3; ++fmt) {
+       for (int fb = 0; fb < 2; ++fb) {
+-        ++fp64_total;
+         v73_tier2_fp64_dekker_kernel<<<1, 128>>>(dQ, dK, dV, ac.T, fmt, dhi, dlo, derr, d_t2);
+         cuda_chk(cudaDeviceSynchronize(), "t2sync");
+         Tier2Out h_t2{};
+         cuda_chk(cudaMemcpy(&h_t2, d_t2, sizeof(Tier2Out), cudaMemcpyDeviceToHost), "cpt2");
+@@ -1976,45 +1980,35 @@
+               for (int c = 0; c < 64; ++c) c_z[c] = rz[c];
+             }
+           }
+         }
+-
++        lr::CpuEvents cpu_events;
+         bool final_cert = (h_t2.certified != 0U);
+         std::array<double, 64> final_z{};
+         if (final_cert) {
+-          ++fp64_t2_cert;
+           for (int c = 0; c < 64; ++c) final_z[c] = h_t2.z_deliv[c];
+         } else {
+-          ++fp64_t3_esc;
+           if (fb != 0) {
++            cpu_events.start_refinement();
+             double rh[64]{}, rz[64]{}, bw = 0.0, ba = 0.0, bo = 0.0;
+             bool avz = false;
+             if (run_verified_refinement_head_b5(ac.T, ac.Q.data(), ac.K.data(), ac.V.data(), 1.0,
+                                                 dfmt, rh, rz, bw, ba, bo, avz, B5_ALL_FEATURES)) {
++              cpu_events.produced_refinement();
+               CertBudgetB5 br{};
+               br.b_weight_hi = bw; br.b_arith_hi = ba; br.b_output_hi = bo; br.all_v_provably_zero = avz;
+               if (certify_delivered_vector_b5(br, rh, rz, 0.1, B5_ALL_FEATURES)) {
++                cpu_events.accepted_refinement();
+                 final_cert = true;
+                 for (int c = 0; c < 64; ++c) final_z[c] = rz[c];
+               }
+             }
+           }
+         }
+ 
+-        if (ac.expect_refuse_always && final_cert) ++fp64_fa;
+-        if (final_cert && cpu_ok) {
+-          double diff = 0.0, cnorm = 0.0;
+-          for (int c = 0; c < 64; ++c) {
+-            diff += (final_z[c] - c_z[c]) * (final_z[c] - c_z[c]);
+-            cnorm += c_z[c] * c_z[c];
+-          }
+-          if (std::sqrt(diff) <= 0.10 * std::sqrt(cnorm) + 1e-12) ++fp64_cpu_match;
+-          else ++fp64_fa;
+-        } else if (!final_cert && !cpu_ok) ++fp64_cpu_match;
+-        else if (!final_cert && cpu_ok) ++fp64_cpu_match;
+-        else ++fp64_fa;
+-        mix64(uint64_t(final_cert ? 1 : 0));
+-        uint64_t z0b = 0; std::memcpy(&z0b, &final_z[0], 8); mix64(z0b);
++        comparison.add(cpu_ok, c_z, final_cert, final_z.data());
++        lr::g1_fp64(reports, g1_f64, case_number, ac, fmt, fb, h_t2, cpu_events,
++                    final_cert, final_z.data());
+       }
+     }
+   }
+   cudaFree(dQ); cudaFree(dK); cudaFree(dV); cudaFree(dhi); cudaFree(dlo); cudaFree(derr); cudaFree(d_t2);
+@@ -2051,10 +2045,10 @@
+     std::vector<uint16_t> Q(64, u16(1.0f)), K(size_t(T)*64U, u16(0.0f)), V(size_t(T)*64U, u16(1.0f));
+     K[(4 + 2*128 + 19)*64U + 5] = 0x7FC0U;
+     bf16_attacks.push_back({"bf16_nan_poison_K", T, Q, K, V, true}); }
+ 
+-  int bf16_total = 0, bf16_fa = 0, bf16_sound_ok = 0;
+   for (const auto& atk : bf16_attacks) {
++    ++case_number;
+     SealedPagePoolHost pool;
+     seal_bf16_pages_host(1, 1, atk.T, atk.Q.data(), atk.K.data(), atk.V.data(), pool);
+     uint16_t *d_Q = nullptr, *d_K = nullptr, *d_V = nullptr;
+     uint32_t *d_k8 = nullptr; PageMetaV73 *d_meta = nullptr; uint8_t *d_pbad = nullptr;
+@@ -2072,52 +2066,26 @@
+     cuda_chk(cudaMemcpy(d_pbad, pool.page_nonfinite.data(), pool.page_nonfinite.size(), cudaMemcpyHostToDevice), "cp");
+     V73Workspace ws;
+     ws.alloc(1, 1, atk.T);
+ 
+-    double y_ref[64] = {}, y_norm = 0.0, t1m = 0.0, sm = 0.0, ent = 0.0;
+-    if (!atk.expect_refuse) exact_f64_head_ref(atk.Q.data(), atk.K.data(), atk.V.data(), atk.T, y_ref, y_norm, t1m, sm, ent);
+ 
+     for (int fmt = 0; fmt < 3; ++fmt) {
+-      ++bf16_total;
+       launch_v73_two_stage(d_Q, d_K, d_V, d_k8, d_meta, d_pbad, 1, 1, atk.T, pool.S, pool.P, pool.rem_hot, fmt, ws);
+       cuda_chk(cudaDeviceSynchronize(), "async");
+       V73HeadOut ho{};
+       cuda_chk(cudaMemcpy(&ho, ws.d_out, sizeof(V73HeadOut), cudaMemcpyDeviceToHost), "cho");
+-      if (atk.expect_refuse) {
+-        if (ho.certified) ++bf16_fa; else ++bf16_sound_ok;
+-      } else if (ho.certified) {
+-        double err_sq = 0.0;
+-        for (int c = 0; c < 64; ++c) { const double d = double(ho.z_deliv[c]) - y_ref[c]; err_sq += d * d; }
+-        const double rel = (y_norm > 0.0) ? (std::sqrt(err_sq) / y_norm) : std::sqrt(err_sq);
+-        if (rel <= 0.10 + 1e-12) ++bf16_sound_ok; else ++bf16_fa;
+-      } else {
+-        ++bf16_sound_ok;
+-      }
+-      mix64(uint64_t(ho.certified) | (uint64_t(ho.tier) << 8U) | (uint64_t(ho.active_pages) << 16U));
++      int current_poison = -1;
++      cuda_chk(cudaMemcpy(&current_poison, ws.d_head_poison, sizeof(int), cudaMemcpyDeviceToHost), "report-poison");
++      lr::g1_bf16(reports, g1_b16, case_number, atk, fmt, ho, current_poison, pool.P);
+     }
+     ws.free_all();
+     cudaFree(d_Q); cudaFree(d_K); cudaFree(d_V); cudaFree(d_k8); cudaFree(d_meta); cudaFree(d_pbad);
+   }
+ 
+-  std::ofstream ofs(out_json);
+-  ofs << "{\n"
+-      << "  \"mode\": \"g1_adversarial_v72_3_v2\",\n"
+-      << "  \"gpu\": \"" << prop.name << "\",\n"
+-      << "  \"fp64_total_calls\": " << fp64_total << ",\n"
+-      << "  \"fp64_false_accepts\": " << fp64_fa << ",\n"
+-      << "  \"fp64_cpu_parity_matches\": " << fp64_cpu_match << ",\n"
+-      << "  \"fp64_tier2_gpu_certified\": " << fp64_t2_cert << ",\n"
+-      << "  \"fp64_tier3_cpu_escalated\": " << fp64_t3_esc << ",\n"
+-      << "  \"bf16_attack_calls\": " << bf16_total << ",\n"
+-      << "  \"bf16_false_accepts\": " << bf16_fa << ",\n"
+-      << "  \"bf16_sound_pass\": " << bf16_sound_ok << ",\n"
+-      << "  \"total_false_accepts\": " << (fp64_fa + bf16_fa) << ",\n"
+-      << "  \"cross_gpu_digest_hex\": \"" << std::hex << fp64_digest << std::dec << "\"\n"
+-      << "}\n";
+-  std::printf("G1_V72_3_V2 [%s]: FP64=%d (FA=%d, CPU_match=%d/%d) | BF16_attacks=%d (FA=%d, sound=%d/%d) | digest=%016llx\n",
+-              prop.name, fp64_total, fp64_fa, fp64_cpu_match, fp64_total,
+-              bf16_total, bf16_fa, bf16_sound_ok, bf16_total, (unsigned long long)fp64_digest);
+-  return (fp64_fa + bf16_fa == 0) ? 0 : 1;
++  const int status = lr::finish_g1(out_json, prop.name, reports, g1_f64, g1_b16,
++                                   comparison, fp64_cases.size(), bf16_attacks.size());
++  std::printf("V72.3 G1 report status=%d %s\n", status, reports.counts().json().c_str());
++  return status;
+ }
+ 
+ // ============================================================================
+ // MODE 2: REAL MULTI-LAYER LLM KV QUALIFICATION + HBM FASTER-THAN-DENSE BENCH!
+@@ -2126,29 +2094,30 @@
+                       int bench_batch_seqs, int iters, const std::string& out_json) {
+   cudaDeviceProp prop{};
+   cuda_chk(cudaGetDeviceProperties(&prop, 0), "devprop");
+ 
+-  std::ofstream ofs(out_json);
+-  ofs << "{\n"
+-      << "  \"mode\": \"real_llm_kv_eval_v72_3_v2_flash_shadow8\",\n"
+-      << "  \"gpu\": \"" << prop.name << "\",\n"
+-      << "  \"deliv_fmt\": " << deliv_fmt << ",\n"
+-      << "  \"bench_batch_seqs\": " << bench_batch_seqs << ",\n"
+-      << "  \"files\": [\n";
+-
+-  int total_heads = 0, s0_instant = 0, s1_cert = 0, t2_esc = 0, t3_esc = 0, sound_violations = 0;
+-  double max_rel_err_all = 0.0;
++  if (rkv_paths.empty() || deliv_fmt < 0 || deliv_fmt > 2) return 2;
++  lr::Ledger reports;
++  std::vector<std::string> files;
++  std::size_t expected_heads = 0;
+   uint64_t total_cold_pages_all = 0, total_skipped_pages_all = 0;
+   uint64_t total_phys_kv_all = 0, total_phys_kv_skipped_all = 0;
+-  uint64_t eval_digest = 0xCBF29CE484222325ULL;
+-  auto mix64 = [&](uint64_t x) { eval_digest ^= x; eval_digest *= 0x100000001B3ULL; };
+ 
+   for (size_t fi = 0; fi < rkv_paths.size(); ++fi) {
+     RkvFile rf;
+-    if (!load_rkv1(rkv_paths[fi], rf)) {
++    if (!load_rkv1(rkv_paths[fi], rf, true)) {
+       std::fprintf(stderr, "Failed to load %s\n", rkv_paths[fi].c_str());
+       return 2;
+     }
++    const std::string fname = rkv_paths[fi].substr(rkv_paths[fi].find_last_of('/') + 1);
++    if (bench_batch_seqs > 0 && iters > 0) {
++      size_t b = size_t(bench_batch_seqs);
++      const size_t per_seq = size_t(rf.H_kv) * (256U * size_t(rf.T) + 8192U * size_t(rf.cold_pages));
++      while (b > 1 && b > (2048ULL * 1024ULL * 1024ULL) / per_seq) b /= 2;
++      if (b * rf.H_q > 65535U) return 2;
++    }
++    const auto rkv_sha = lr::rkv_hash(rf);
++    expected_heads += rf.H_q;
+     const double t_seal0 = now_us();
+     SealedPagePoolHost pool;
+     seal_bf16_pages_host(int(rf.H_q), int(rf.H_kv), int(rf.T),
+                          rf.Q_bf16.data(), rf.K_bf16.data(), rf.V_bf16.data(), pool);
+@@ -2177,9 +2146,11 @@
+     std::vector<V73HeadOut> h_out(pool.H_q);
+     std::vector<uint8_t> h_act(size_t(pool.H_q) * size_t(pool.P));
+     cuda_chk(cudaMemcpy(h_out.data(), ws.d_out, size_t(pool.H_q) * sizeof(V73HeadOut), cudaMemcpyDeviceToHost), "cout");
+     cuda_chk(cudaMemcpy(h_act.data(), ws.d_page_active, h_act.size(), cudaMemcpyDeviceToHost), "cact");
+-
++    std::vector<int> current_poison(pool.H_q, -1);
++    cuda_chk(cudaMemcpy(current_poison.data(), ws.d_head_poison, current_poison.size()*sizeof(int),
++                        cudaMemcpyDeviceToHost), "report-poison");
+     const int gqa_rep = pool.H_q / pool.H_kv;
+     int phys_kv_act = 0;
+     for (int hk = 0; hk < pool.H_kv; ++hk) {
+       for (int p = 0; p < pool.P; ++p) {
+@@ -2191,40 +2162,40 @@
+     const int phys_kv_tot = pool.H_kv * pool.P;
+     total_phys_kv_all += uint64_t(phys_kv_tot);
+     total_phys_kv_skipped_all += uint64_t(phys_kv_tot - phys_kv_act);
+ 
+-    int f_s0 = 0, f_s1 = 0, f_t2 = 0, f_t3 = 0, f_sv = 0;
++    int f_s0 = 0, f_s1 = 0;
++    lr::Counts file_counts;
+     uint64_t f_tot_p = 0, f_skip_p = 0;
+-    double f_max_rel = 0.0, f_mean_ent = 0.0, f_mean_sink = 0.0;
++    double f_mean_ent = 0.0, f_mean_sink = 0.0;
+ 
+     for (int h = 0; h < pool.H_q; ++h) {
+-      ++total_heads;
+       const int hk = h / gqa_rep;
+-      double y_ref[64] = {}, y_norm = 0.0, t1m = 0.0, sm = 0.0, ent = 0.0;
+-      exact_f64_head_ref(pool.Q_bf16.data() + size_t(h) * 64U,
+-                         pool.K_bf16.data() + size_t(hk) * size_t(pool.T) * 64U,
+-                         pool.V_bf16.data() + size_t(hk) * size_t(pool.T) * 64U,
+-                         pool.T, y_ref, y_norm, t1m, sm, ent);
++      double sm = 0.0, ent = 0.0;
++      descriptive_masses(rf.Q_bf16.data() + size_t(h) * 64U,
++                         rf.K_bf16.data() + size_t(hk) * size_t(pool.T) * 64U, pool.T, sm, ent);
+       f_mean_ent += ent;
+       f_mean_sink += sm;
+ 
+       const auto& ho = h_out[h];
+       f_tot_p += uint64_t(pool.P);
+       total_cold_pages_all += uint64_t(pool.P);
+-
++      lr::CpuEvents cpu_events;
++      int active_bits = 0;
++      for (int p = 0; p < pool.P; ++p) {
++        const auto bit = h_act[size_t(h) * size_t(pool.P) + size_t(p)];
++        if (bit > 1U) { active_bits = -2; break; }
++        active_bits += int(bit);
++      }
+       if (ho.certified) {
+-        const uint64_t sk = uint64_t(pool.P - ho.active_pages);
++        const uint64_t sk = (ho.active_pages >= 0 && ho.active_pages <= pool.P &&
++                              ho.total_pages == pool.P) ? uint64_t(pool.P - ho.active_pages) : 0U;
+         f_skip_p += sk;
+         total_skipped_pages_all += sk;
+-        if (ho.tier == 0U) { ++f_s0; ++s0_instant; }
+-        else { ++f_s1; ++s1_cert; }
+-        double err_sq = 0.0;
+-        for (int c = 0; c < 64; ++c) { const double d = double(ho.z_deliv[c]) - y_ref[c]; err_sq += d * d; }
+-        const double rel = (y_norm > 0.0) ? (std::sqrt(err_sq) / y_norm) : std::sqrt(err_sq);
+-        if (rel > f_max_rel) f_max_rel = rel;
+-        if (rel > max_rel_err_all) max_rel_err_all = rel;
+-        if (rel > 0.10 + 1e-12) { ++f_sv; ++sound_violations; }
+-        mix64(uint64_t(ho.tier) | (uint64_t(ho.active_pages) << 8U));
++        if (ho.tier == 0U) ++f_s0;
++        else if (ho.tier == 1U) ++f_s1;
++        lr::real_head(reports, file_counts, int(fi), fname, rf, h, hk, deliv_fmt, ho,
++                      current_poison[h], active_bits, cpu_events, false, nullptr);
+       } else {
+         std::vector<double> Qf(64), Kf(size_t(pool.T) * 64U), Vf(size_t(pool.T) * 64U);
+         for (int c = 0; c < 64; ++c) Qf[c] = double(bf16_u16_to_f32_host(pool.Q_bf16[size_t(h) * 64U + size_t(c)]));
+         for (size_t i = 0; i < size_t(pool.T) * 64U; ++i) {
+@@ -2236,30 +2207,25 @@
+         CertBudgetB5 b5_bgt{};
+         bool b5_ok = run_fast_certified_head_b5(
+             pool.T, Qf.data(), Kf.data(), Vf.data(), 1.0,
+             0.0, 0.0, 0.0, 0.0, dfmt, 0.1, b5_h, b5_z, b5_bgt, B5_ALL_FEATURES);
+-        bool used_kul = false;
++        cpu_events.fast_returned(b5_ok);
+         if (!b5_ok) {
++          cpu_events.start_refinement();
+           double rh[64]{}, rz[64]{}, bw = 0.0, ba = 0.0, bo = 0.0; bool avz = false;
+           if (run_verified_refinement_head_b5(pool.T, Qf.data(), Kf.data(), Vf.data(), 1.0,
+                                               dfmt, rh, rz, bw, ba, bo, avz, B5_ALL_FEATURES)) {
++              cpu_events.produced_refinement();
+             CertBudgetB5 br{}; br.b_weight_hi = bw; br.b_arith_hi = ba; br.b_output_hi = bo; br.all_v_provably_zero = avz;
+             if (certify_delivered_vector_b5(br, rh, rz, 0.1, B5_ALL_FEATURES)) {
+-              b5_ok = true; used_kul = true;
++              cpu_events.accepted_refinement();
++              b5_ok = true;
+               for (int c = 0; c < 64; ++c) b5_z[c] = rz[c];
+             }
+           }
+         }
+-        if (used_kul) { ++f_t3; ++t3_esc; } else { ++f_t2; ++t2_esc; }
+-        if (b5_ok) {
+-          double err_sq = 0.0;
+-          for (int c = 0; c < 64; ++c) { const double d = b5_z[c] - y_ref[c]; err_sq += d * d; }
+-          const double rel = (y_norm > 0.0) ? (std::sqrt(err_sq) / y_norm) : std::sqrt(err_sq);
+-          if (rel > f_max_rel) f_max_rel = rel;
+-          if (rel > max_rel_err_all) max_rel_err_all = rel;
+-          if (rel > 0.10 + 1e-12) { ++f_sv; ++sound_violations; }
+-        }
+-        mix64(0xFF00ULL | uint64_t(used_kul ? 3 : 2));
++        lr::real_head(reports, file_counts, int(fi), fname, rf, h, hk, deliv_fmt, ho,
++                      current_poison[h], active_bits, cpu_events, b5_ok, b5_z);
+       }
+     }
+ 
+     // HBM-resident serving benchmark vs ELITE GQA-Shared Dense BF16 Flash-Decoding!
+@@ -2339,56 +2305,25 @@
+     }
+ 
+     const double skip_pct = (f_tot_p > 0) ? (100.0 * double(f_skip_p) / double(f_tot_p)) : 0.0;
+     const double phys_skip_pct = (phys_kv_tot > 0) ? (100.0 * double(phys_kv_tot - phys_kv_act) / double(phys_kv_tot)) : 0.0;
+-    const std::string fname = rkv_paths[fi].substr(rkv_paths[fi].find_last_of('/') + 1);
+-    ofs << "    {\n"
+-        << "      \"file\": \"" << fname << "\",\n"
+-        << "      \"T\": " << pool.T << ", \"H_q\": " << pool.H_q << ", \"H_kv\": " << pool.H_kv
+-        << ", \"cold_pages\": " << pool.P << ", \"B_seq\": " << used_B_seq << ",\n"
+-        << "      \"seal_ms\": " << seal_ms << ",\n"
+-        << "      \"s0_instant\": " << f_s0 << ", \"s1_cert\": " << f_s1
+-        << ", \"t2_esc\": " << f_t2 << ", \"t3_esc\": " << f_t3 << ",\n"
+-        << "      \"per_head_skip_pct\": " << skip_pct << ",\n"
+-        << "      \"phys_gqa_kv_skip_pct\": " << phys_skip_pct << ",\n"
+-        << "      \"mean_entropy_bits\": " << (f_mean_ent / double(pool.H_q)) << ",\n"
+-        << "      \"mean_sink_mass\": " << (f_mean_sink / double(pool.H_q)) << ",\n"
+-        << "      \"max_true_rel_err\": " << f_max_rel << ",\n"
+-        << "      \"sound_violations\": " << f_sv << ",\n"
+-        << "      \"hbm_dense_fast_bf16_p50_ms\": " << dense_p50 << ",\n"
+-        << "      \"hbm_v72_3_v3_p50_ms\": " << v73_p50 << ",\n"
+-        << "      \"hbm_speedup_vs_fast_dense\": " << speedup << "\n"
+-        << "    }" << ((fi + 1 < rkv_paths.size()) ? "," : "") << "\n";
+-
+-    std::printf("[%2zu/%2zu] %-52s T=%5d | S0=%2d S1=%2d T2=%d | hSkip=%5.1f%% kvSkip=%5.1f%% | rel=%.5f sv=%d | FastDense=%.3fms V73=%.3fms (%.2fx)\n",
+-                fi + 1, rkv_paths.size(), fname.c_str(), pool.T, f_s0, f_s1, f_t2,
+-                skip_pct, phys_skip_pct, f_max_rel, f_sv, dense_p50, v73_p50, speedup);
++    const lr::FileStats file_stats{fname, rkv_sha, pool.T, pool.H_q, pool.H_kv, pool.P, used_B_seq,
++      f_s0, f_s1, seal_ms, skip_pct, phys_skip_pct, f_mean_ent/double(pool.H_q), f_mean_sink/double(pool.H_q),
++      dense_p50, v73_p50, speedup};
++    files.push_back(file_stats.json(file_counts));
++    std::printf("[%zu/%zu] %s %s\n", fi + 1, rkv_paths.size(), fname.c_str(), file_counts.json().c_str());
+ 
+     ws.free_all();
+     cudaFree(d_Q); cudaFree(d_K); cudaFree(d_V); cudaFree(d_k8); cudaFree(d_meta); cudaFree(d_pbad);
+   }
+ 
+   const double overall_skip = (total_cold_pages_all > 0) ? (100.0 * double(total_skipped_pages_all) / double(total_cold_pages_all)) : 0.0;
+   const double overall_phys_skip = (total_phys_kv_all > 0) ? (100.0 * double(total_phys_kv_skipped_all) / double(total_phys_kv_all)) : 0.0;
+-  ofs << "  ],\n"
+-      << "  \"summary\": {\n"
+-      << "    \"total_real_heads\": " << total_heads << ",\n"
+-      << "    \"s0_instant_heads\": " << s0_instant << ",\n"
+-      << "    \"s1_active_fp32_heads\": " << s1_cert << ",\n"
+-      << "    \"t2_fp64_escalated_heads\": " << t2_esc << ",\n"
+-      << "    \"t3_cpu_kulisch_heads\": " << t3_esc << ",\n"
+-      << "    \"overall_per_head_skip_pct\": " << overall_skip << ",\n"
+-      << "    \"overall_phys_gqa_kv_skip_pct\": " << overall_phys_skip << ",\n"
+-      << "    \"max_true_rel_err\": " << max_rel_err_all << ",\n"
+-      << "    \"total_sound_violations\": " << sound_violations << ",\n"
+-      << "    \"cross_gpu_digest_hex\": \"" << std::hex << eval_digest << std::dec << "\"\n"
+-      << "  }\n"
+-      << "}\n";
+-
+-  std::printf("\nSUMMARY [%s]: heads=%d | S0=%d S1=%d T2=%d T3=%d | headSkip=%.2f%% physKVSkip=%.2f%% | max_rel=%.6f | violations=%d | digest=%016llx\n",
+-              prop.name, total_heads, s0_instant, s1_cert, t2_esc, t3_esc,
+-              overall_skip, overall_phys_skip, max_rel_err_all, sound_violations, (unsigned long long)eval_digest);
+-  return (sound_violations == 0) ? 0 : 1;
++  const int status = lr::finish_real(out_json, prop.name, deliv_fmt, bench_batch_seqs,
++                                     files, rkv_paths.size(), expected_heads, overall_skip,
++                                     overall_phys_skip, reports);
++  std::printf("V72.3 real report status=%d %s\n", status, reports.counts().json().c_str());
++  return status;
+ }
+ 
+ // ============================================================================
+ // MODE 3: ZERO-WEAR OFFLOADED-KV SERVING BENCHMARK (PINNED DRAM/PCIE + RO NVME!)
+@@ -2722,13 +2657,16 @@
+   for (int i = 1; i < argc; ++i) {
+     const std::string a = argv[i];
+     if (a == "--mode" && i + 1 < argc) mode = argv[++i];
+     else if (a == "--out" && i + 1 < argc) out_json = argv[++i];
+-    else if (a == "--fmt" && i + 1 < argc) deliv_fmt = std::atoi(argv[++i]);
++    else if (a == "--fmt") {
++      if (i + 1 >= argc || !lr::format_argument(argv[++i], deliv_fmt)) return 2;
++    }
+     else if (a == "--batch-seqs" && i + 1 < argc) batch_seqs = std::atoi(argv[++i]);
+     else if (a == "--iters" && i + 1 < argc) iters = std::atoi(argv[++i]);
+     else if (a == "--nvme-fixture" && i + 1 < argc) nvme_path = argv[++i];
+     else if (a == "--file" && i + 1 < argc) files.push_back(argv[++i]);
++    else return 2;  // unknown or incomplete option
+   }
+ 
+   if (mode == "g1") return run_g1_adversarial(out_json);
+   if (mode == "real_llm") return run_real_llm_eval(files, deliv_fmt, batch_seqs, iters, out_json);

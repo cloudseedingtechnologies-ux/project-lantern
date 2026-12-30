@@ -1,0 +1,50 @@
+{
+  "digits_sha256": "be6e07a6922fe8feac2628e59110470a695a780e8f0324def262b8d1919464e0",
+  "distinct_keys": 195,
+  "examples": [
+    {
+      "raw_sha256": "341d600641865a98c021a88c9d3f61b0e79a966841316f01d92c8ca31ea191fb",
+      "word_hex": [
+        "3f00",
+        "bf00",
+        "0001",
+        "8001"
+      ]
+    },
+    {
+      "raw_sha256": "800e451db6809aceb6b98684746c27c4de9dbc9410351985a44642936b6a265c",
+      "word_hex": [
+        "8000",
+        "0000",
+        "0080",
+        "8080"
+      ]
+    },
+    {
+      "raw_sha256": "d2bb9151b0c7f647dbbd08bd1904c70820b387eabe85548b8318e08cc4df1f76",
+      "word_hex": [
+        "8000",
+        "8000",
+        "0000",
+        "0000"
+      ]
+    },
+    {
+      "raw_sha256": "6c5043efaa150bfbc66b62f3e440120ff26a189d4967e14dc11ba01782189e06",
+      "word_hex": [
+        "000a",
+        "800a",
+        "000b",
+        "800b"
+      ]
+    }
+  ],
+  "free_rows": 1652,
+  "max_degree": 210,
+  "min_fixed_bits_at_query_1": 60,
+  "query": 1,
+  "reserved_rows": 396,
+  "rows": 2048,
+  "strict_yes_tuples_lower_bound": "1082535236962455296",
+  "verified_signed_lane_choices": 32258
+}

@@ -1,0 +1,17 @@
+{
+  "mode": "real_llm_v72_7_d128_omp_v26exp_gput15t2",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "deliv_fmt": 2,
+  "bench_batch_seqs": 16,
+  "files": [
+    {"file": "synth_qwen2_5_3b_geom_T32772_D128.rkv", "T": 32772, "H_q": 16, "H_kv": 2, "P_cold": 255, "B_seq": 16, "one_time_seal_ms": 14.6674, "s0_instant": 5, "s1_cert": 11, "t15_gpu_fp32_rescue_cert": 0, "t2_gpu_dekker_cert": 0, "t2_cpu_b5_cert": 0, "t3_cert": 0, "refused": 0, "cold_hSkip_pct": 83.5294, "cold_kvSkip_pct": 22.1569, "exact_untouched_kv_pages": 113, "common_denom_kv_pages": 512, "max_true_rel_err": 0.0107242, "sound_violations": 0, "hbm_dense_fast_p50_ms": 6.20749, "hbm_dense_fast_p99_ms": 8.17184, "hbm_v72_5_incl_gput2_p50_ms": 2.97635, "hbm_v72_5_incl_gput2_p99_ms": 4.76042, "hbm_speedup_vs_fast_dense": 2.0856},
+    {"file": "synth_qwen2_5_7b_geom_T32772_D128.rkv", "T": 32772, "H_q": 28, "H_kv": 4, "P_cold": 255, "B_seq": 16, "one_time_seal_ms": 26.1087, "s0_instant": 5, "s1_cert": 23, "t15_gpu_fp32_rescue_cert": 0, "t2_gpu_dekker_cert": 0, "t2_cpu_b5_cert": 0, "t3_cert": 0, "refused": 0, "cold_hSkip_pct": 91.8207, "cold_kvSkip_pct": 55.9804, "exact_untouched_kv_pages": 571, "common_denom_kv_pages": 1024, "max_true_rel_err": 0.0225006, "sound_violations": 0, "hbm_dense_fast_p50_ms": 11.409, "hbm_dense_fast_p99_ms": 13.5816, "hbm_v72_5_incl_gput2_p50_ms": 3.98611, "hbm_v72_5_incl_gput2_p99_ms": 5.02848, "hbm_speedup_vs_fast_dense": 2.86219}
+  ],
+  "summary": {
+    "total_real_heads": 44, "s0_instant_heads": 10, "s1_active_fp32_heads": 34, "t15_gpu_fp32_rescue_heads": 0, "t2_gpu_dekker_certified_heads": 0, "t2_cpu_b5_certified_heads": 0, "t3_cpu_kulisch_certified_heads": 0, "refused_heads": 0,
+    "overall_cold_hSkip_pct": 88.8057, "overall_cold_kvSkip_pct": 44.7059,
+    "exact_untouched_kv_pages_after_all_t2": 684, "common_denom_kv_pages": 1536, "exact_untouched_kv_pct_common_denom": 44.5312,
+    "max_true_rel_err": 0.0225006, "total_sound_violations": 0,
+    "cross_gpu_digest_hex": "2a37ec9f937744ea"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mode": "g1_adversarial_v72_3_v2",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "fp64_total_calls": 72,
+  "fp64_false_accepts": 0,
+  "fp64_cpu_parity_matches": 72,
+  "fp64_tier2_gpu_certified": 54,
+  "fp64_tier3_cpu_escalated": 18,
+  "bf16_attack_calls": 18,
+  "bf16_false_accepts": 0,
+  "bf16_sound_pass": 18,
+  "total_false_accepts": 0,
+  "cross_gpu_digest_hex": "7396cdb915dc232d"
+}

@@ -1,0 +1,39 @@
+{
+  "controls": 607,
+  "dashboard_sha256": "64b4d98dcfbb8ac949c3b87997bf2a7a939a32f098933c26105b2ff3b7b2ffa9",
+  "examples": true,
+  "manifest": {
+    "entries": 3364,
+    "sha256": "68f348c904de3500cc99a32b926ed516c6a4b9d4b001c88315cb83d90ff07c76"
+  },
+  "matched": 607,
+  "native": "captured evidence only",
+  "python": "3.13.5",
+  "real_V72": "HOLD",
+  "release": "1.2.0",
+  "results": {
+    "archive32.json": "dfcf66773ef6e40dc4c386c74df4a3a12ea4168ffc5f187a5c06d03884f232aa",
+    "arithmetic.json": "f41728c8492c234eaff8dd878dae6fe33314e65f092009aa9eb070fda03c81ab",
+    "bridge.json": "6d5b6a39a5968bca67623bfec1db432d151a46dcfdf488bc6cc0b0016ffde52c",
+    "compatibility.json": "46058f5e5f09cc8d1856cd80ac3c429bb064335fc4e87bd076b4fb9e37ca046a",
+    "controls.json": "eec822ad4b5834bd4ead9b5963b8db6fdff604abe886b64724224f273c77d84c",
+    "defaults.json": "d47c4095f476997cdedf41bdc39bbafb0288d79db4855629ab4f5d146a8354f8",
+    "mixed-chronology.json": "7662b8f3faca44c58ff3301d9045458192ed65dfbc7ee22d1fde64c7c4041594",
+    "orders.json": "67dbbb946912fdb83ee9b940b6561b8586962b9e37facc142b2789c00a67d8c5",
+    "references.json": "352a044fe3ab3553dc0af8220841e62967a47e6eb790c7e44cffbe7e9391ff1d",
+    "routes.json": "cd920c0904ececb33317cc9dd88f6a72a51f1ceada53af6ca530b416fafd32dc",
+    "sources.json": "7af574d9ee4bcd989d15948c75920bf9b24ca591e0b16464af798dcb474ed2a2",
+    "summary.json": "7c28d4172581b035b116099017eac2243703754d4d852b34fcce09a1debf4f11",
+    "timing.json": "87c6d15f52adb6ff54e289130081addf785639e304de1586a4f4b6a247f9b8a9",
+    "w142.json": "07b3d40a8db6086fd9bd02208922566b57fa398982456ed678278c6633b5a81d"
+  },
+  "scope": "offline synthetic receiver verification",
+  "upstream": {
+    "astra_auditor": true,
+    "astra_heads": true,
+    "baseline_python": "3.13.5",
+    "baseline_results": 9,
+    "native_cpp": "separate optional step",
+    "v11_controls": 248
+  }
+}

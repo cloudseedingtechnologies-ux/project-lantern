@@ -1,0 +1,11 @@
+{
+  "mode": "true_disk_to_answer_e2e_v72_4_1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "rkv_file": "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+  "T": 8196, "H_q": 15, "H_kv": 5, "P_cold": 63,
+  "one_time_seal_ms": 178.317, "t2_cpu_fallback_heads": 7,
+  "total_cold_kv_pages": 315, "fetched_kv_pages": 98, "runs": 43, "kv_saved_pct": 68.8889,
+  "integrity": {"o_direct_strict": true, "cold_gpu_poisoned_every_iter": true, "short_reads": 0, "pcie_dense_digest_matches": "21/21", "pcie_lan_digest_matches": "21/21", "pcie_zc_digest_matches": "21/21", "nvme_dense_digest_matches": "21/21", "nvme_lan_digest_matches": "21/21"},
+  "pcie": {"dense_p50_ms": 0.598206, "dense_p95_ms": 0.620004, "dense_p99_ms": 0.795769, "v741_copy_p50_ms": 216.443, "v741_copy_p95_ms": 373.709, "v741_copy_p99_ms": 506.297, "v741_zc_p50_ms": 217.077, "v741_zc_p95_ms": 367.816, "v741_zc_p99_ms": 414.086, "speedup_copy_p50": 0.0027638, "speedup_copy_p99": 0.00157174, "speedup_zc_p50": 0.00275573, "speedup_zc_p99": 0.00192175},
+  "true_nvme_o_direct_e2e": {"measured": true, "dense_p50_ms": 4.63155, "dense_p95_ms": 14.1887, "dense_p99_ms": 15.5922, "v741_p50_ms": 239.477, "v741_p95_ms": 403.924, "v741_p99_ms": 465.097, "v741_t2_cpu_p50_ms": 231.841, "speedup_p50": 0.0193403, "speedup_p99": 0.0335247}
+}

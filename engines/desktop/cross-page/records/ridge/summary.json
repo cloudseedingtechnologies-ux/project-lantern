@@ -1,0 +1,263 @@
+{
+  "counts": {
+    "draw": {
+      "HOLD->IMPOSSIBLE": 1,
+      "HOLD->YES": 1,
+      "IMPOSSIBLE": 33,
+      "IMPOSSIBLE->IMPOSSIBLE": 32,
+      "POSSIBLE": 3231,
+      "YES->YES": 3230,
+      "calls": 3264,
+      "changed": 0,
+      "cost": 1468969,
+      "exceptions": 2,
+      "feasible_holds": 0,
+      "lost": 0,
+      "max_cost": 1277,
+      "max_visits": 2,
+      "nonnearest": 0,
+      "old_cost": 1468870,
+      "records": 3270,
+      "shifted": 0
+    },
+    "pair": {
+      "HOLD->HOLD": 2,
+      "HOLD->IMPOSSIBLE": 4,
+      "HOLD->YES": 4,
+      "IMPOSSIBLE": 155,
+      "IMPOSSIBLE->IMPOSSIBLE": 150,
+      "POSSIBLE": 5285,
+      "YES->YES": 5280,
+      "calls": 5440,
+      "changed": 0,
+      "cost": 2375368,
+      "exceptions": 8,
+      "feasible_holds": 1,
+      "lost": 0,
+      "max_cost": 2214,
+      "max_visits": 3,
+      "nonnearest": 0,
+      "old_cost": 2371210,
+      "records": 5452,
+      "shifted": 0
+    }
+  },
+  "cut_tests": [
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      "IMPOSSIBLE"
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      1,
+      "YES"
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      2,
+      "IMPOSSIBLE"
+    ],
+    [
+      0,
+      0,
+      0,
+      2,
+      2,
+      "YES"
+    ],
+    [
+      0,
+      0,
+      0,
+      3,
+      2,
+      "HOLD"
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      "IMPOSSIBLE"
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      "YES"
+    ],
+    [
+      1,
+      1,
+      0,
+      2,
+      2,
+      "IMPOSSIBLE"
+    ],
+    [
+      1,
+      1,
+      0,
+      2,
+      2,
+      "YES"
+    ],
+    [
+      1,
+      2,
+      0,
+      1,
+      1,
+      "IMPOSSIBLE"
+    ],
+    [
+      1,
+      2,
+      0,
+      1,
+      1,
+      "YES"
+    ],
+    [
+      1,
+      2,
+      0,
+      2,
+      2,
+      "IMPOSSIBLE"
+    ],
+    [
+      1,
+      2,
+      0,
+      2,
+      2,
+      "YES"
+    ],
+    [
+      1,
+      3,
+      0,
+      1,
+      1,
+      "IMPOSSIBLE"
+    ],
+    [
+      1,
+      3,
+      0,
+      1,
+      1,
+      "YES"
+    ],
+    [
+      1,
+      3,
+      0,
+      2,
+      2,
+      "IMPOSSIBLE"
+    ],
+    [
+      1,
+      3,
+      0,
+      2,
+      2,
+      "YES"
+    ],
+    [
+      1,
+      4,
+      0,
+      1,
+      1,
+      "IMPOSSIBLE"
+    ],
+    [
+      1,
+      4,
+      0,
+      1,
+      1,
+      "YES"
+    ],
+    [
+      1,
+      4,
+      0,
+      2,
+      2,
+      "IMPOSSIBLE"
+    ],
+    [
+      1,
+      4,
+      0,
+      2,
+      2,
+      "YES"
+    ]
+  ],
+  "draw": "f6e90d9abd1d3e16e5e8e7099fdace215e1c58bb480c4f82d6d9f869cbf356c5",
+  "freeze": "3bf038380911238bc89e41876c3520b8e67763ad02abfb8543236a9a61e66e99",
+  "historical": {
+    "calls": 21787,
+    "changed": 0,
+    "cost": 9889104,
+    "extra_setup": 82002,
+    "lost": 0,
+    "original": 9888765,
+    "selected": 0,
+    "words": 0
+  },
+  "pairs": {
+    "1": {
+      "different_band_bytes": 0,
+      "different_ridge_bytes": 62,
+      "equal_band": true,
+      "equal_ridge": false
+    },
+    "2": {
+      "different_band_bytes": 0,
+      "different_ridge_bytes": 62,
+      "equal_band": true,
+      "equal_ridge": false
+    },
+    "3": {
+      "different_band_bytes": 0,
+      "different_ridge_bytes": 62,
+      "equal_band": true,
+      "equal_ridge": false
+    },
+    "4": {
+      "different_band_bytes": 0,
+      "different_ridge_bytes": 62,
+      "equal_band": true,
+      "equal_ridge": false
+    },
+    "5": {
+      "different_band_bytes": 0,
+      "different_ridge_bytes": 0,
+      "equal_band": true,
+      "equal_ridge": true
+    }
+  },
+  "rom": "c5d51c67f4ea97ad5cabc6d521e076b4b01289a50c24d47005e831493b771b67",
+  "rows": 8704,
+  "status": "PASS",
+  "streams": 16
+}

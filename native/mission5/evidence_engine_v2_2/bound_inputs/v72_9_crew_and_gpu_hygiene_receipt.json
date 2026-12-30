@@ -1,0 +1,29 @@
+{
+  "astra_v2_3": {
+    "folder_id": "[private reference]",
+    "internal_files": 92,
+    "internal_sha256sums_ok": true,
+    "verify_py_replayed": 12,
+    "verify_py_status": "PASS",
+    "zip_sha256": "60b844f27f4a0fe9427fa6d91e4278d12cdf4cadd8f99285e5240b258b520030"
+  },
+  "desktop_sign_comparison": {
+    "folder_id": "[private reference]",
+    "internal_files": 132,
+    "internal_sha256sums_ok": true,
+    "pairs_altered_rejected": 512,
+    "rank_audit_full_rank_matrices": 2904,
+    "rank_audit_inequalities": 29040,
+    "signed_ticks": 2905,
+    "status": "PASS",
+    "zip_sha256": "bc72f74f802aef89e18c80500a39323a51650389df558a32b7ca24494f2f6459"
+  },
+  "gpu_v72_9_hygiene": {
+    "compute_sanitizer_initcheck_errors": 0,
+    "compute_sanitizer_memcheck_errors": 0,
+    "compute_sanitizer_racecheck_hazards": 0,
+    "two_gpu_d128_per_head_jsonl_cmp_exact": true,
+    "two_gpu_d64_32k_per_head_jsonl_cmp_exact": true,
+    "zero_spill_kernels": "20/20"
+  }
+}

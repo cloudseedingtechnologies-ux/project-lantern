@@ -1,0 +1,134 @@
+{
+  "frames": 96,
+  "independent_lane_costs": 768,
+  "opposite_checks": 28,
+  "time_medians_ns": {
+    "DuetLocal-any": {
+      "calculation_ns": 532946674.0,
+      "cpu_ns": 647201393.0,
+      "export_ns": 108996967.5,
+      "wall_ns": 647304620.0
+    },
+    "DuetLocal-dyad": {
+      "calculation_ns": 542092980.5,
+      "cpu_ns": 604340939.0,
+      "export_ns": 61914106.5,
+      "wall_ns": 606349597.5
+    },
+    "DuetLocal-flat": {
+      "calculation_ns": 539573686.0,
+      "cpu_ns": 559459883.5,
+      "export_ns": 19952110.0,
+      "wall_ns": 559912053.5
+    },
+    "DuetLocal-uniform": {
+      "calculation_ns": 548716866.0,
+      "cpu_ns": 606559616.0,
+      "export_ns": 54483054.0,
+      "wall_ns": 606750954.0
+    },
+    "EagerReuse-any": {
+      "calculation_ns": 469423057.0,
+      "cpu_ns": 575295206.5,
+      "export_ns": 105579472.5,
+      "wall_ns": 576659301.5
+    },
+    "EagerReuse-dyad": {
+      "calculation_ns": 495472285.0,
+      "cpu_ns": 556160799.0,
+      "export_ns": 61205192.5,
+      "wall_ns": 556228465.5
+    },
+    "EagerReuse-flat": {
+      "calculation_ns": 516442645.5,
+      "cpu_ns": 544853450.0,
+      "export_ns": 22333293.5,
+      "wall_ns": 546384740.5
+    },
+    "EagerReuse-uniform": {
+      "calculation_ns": 461598941.5,
+      "cpu_ns": 515159711.0,
+      "export_ns": 52558405.5,
+      "wall_ns": 515379055.0
+    }
+  },
+  "twins": [
+    {
+      "IMPOSSIBLE": [
+        "mixed06",
+        1
+      ],
+      "YES": [
+        "null00",
+        -16
+      ],
+      "words": "0000 0000 0000 0000"
+    },
+    {
+      "IMPOSSIBLE": [
+        "mixed00",
+        -1
+      ],
+      "YES": [
+        "threshold00",
+        -1
+      ],
+      "words": "8001 0000 0000 0000"
+    },
+    {
+      "IMPOSSIBLE": [
+        "threshold04",
+        -1
+      ],
+      "YES": [
+        "threshold00",
+        1
+      ],
+      "words": "0001 0000 0000 0000"
+    },
+    {
+      "IMPOSSIBLE": [
+        "threshold05",
+        1
+      ],
+      "YES": [
+        "threshold01",
+        -1
+      ],
+      "words": "8001 0001 0000 0000"
+    },
+    {
+      "IMPOSSIBLE": [
+        "threshold05",
+        -1
+      ],
+      "YES": [
+        "threshold01",
+        1
+      ],
+      "words": "0001 8001 0000 0000"
+    },
+    {
+      "IMPOSSIBLE": [
+        "mixed07",
+        -3
+      ],
+      "YES": [
+        "threshold03",
+        -1
+      ],
+      "words": "0001 0001 8001 8001"
+    },
+    {
+      "IMPOSSIBLE": [
+        "mixed03",
+        3
+      ],
+      "YES": [
+        "mixed03",
+        -3
+      ],
+      "words": "8001 8001 8001 8001"
+    }
+  ]
+}

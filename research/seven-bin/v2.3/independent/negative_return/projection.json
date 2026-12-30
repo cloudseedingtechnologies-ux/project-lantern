@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "MISS": 50,
+    "PASS": 1678,
+    "contrast_route_misses": 50,
+    "negative_terms": 3968,
+    "ordinary_required_at_saved_rung": 0,
+    "ordinary_sufficient": 0,
+    "split_required_at_saved_rung": 50,
+    "split_sufficient": 50
+  },
+  "mismatched_negative_slacks": 0,
+  "negative_term_histogram": {
+    "8": 2,
+    "16": 10,
+    "32": 6,
+    "48": 1,
+    "64": 1,
+    "96": 18,
+    "128": 7,
+    "160": 3,
+    "192": 2
+  },
+  "peak_negative_terms": 192,
+  "signed_slacks_sha256": "5775fbb329f3ba81626b169f29e053c93b72368c0f060021b5f169a55e439d1b",
+  "source_csv_sha256": "28f1c2c4522d34577350ac5156bd73e7d41fa971cc982f6bbcd09e5f77443ed8"
+}

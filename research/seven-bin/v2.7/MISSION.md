@@ -1,0 +1,9 @@
+# Lantern v2.7 • signed margin study
+
+Research objective from project lead. Close the sufficient-threshold gap in the v2.6 seven-bin model without moving the relative error limit of 1/10. Preserve zeros, equality and the final BF16 vector. Real V72 HOLD. 407 quarantined. #426 paused. Offline Python, no native candidate or GPU runs, no external transfer. No challenge labels. Keep parent 661005b4f6dfde80d3247a80cf118819ecc7383d458d4181bb925cde4b724924 intact.
+
+Primary end point. Compare the v2.6 tightened 14-tick gate, an outward 184-bit argument with projective denominators, and a signed Taylor test on the exact squared margin. Hold one 49,495-byte logical reader limit and 2,560-bit products in view. Count scalar work including extra endpoint conversions, and separate formal cost from hardware results. Keep a signed-displacement ablation and charge any precision escalation. Do not reuse an answer after changing its vector without verification. A failed sufficient test is a hold, not proof of impossibility.
+
+Use both directed v2.6 examples, all 6,479 original identities, the 1,152 case independent stress generator and new roots away from 1 and 2. The stress generator was written independently of the solver. The engine designer knows the construction families. No generalization or held-out claim. Pin shapes before scoring.
+
+A separate complete procedure may compute more precise exponential intervals and independently prove exact nearest BF16 decisions and impossibility. Compare signed precision escalation with and without removing repeated polynomial factors. Count its resource use separately. Test the endpoint on the strict and equality sides, including tails, zeros, reversed exponent order and high multiplicity. Reject discrepancies. Variable work does not establish constant-cost inference.

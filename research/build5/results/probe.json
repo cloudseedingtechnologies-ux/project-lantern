@@ -1,0 +1,43 @@
+{
+  "four_sign_example": {
+    "oriented": [
+      -16,
+      -4,
+      0,
+      -4,
+      -16
+    ],
+    "original": [
+      -16,
+      -4,
+      0,
+      -4,
+      -16
+    ],
+    "switched": [
+      -4,
+      0,
+      4,
+      0,
+      -4
+    ],
+    "switched_truth": [
+      -4,
+      0,
+      -4,
+      0,
+      -4
+    ]
+  },
+  "totals": {
+    "assignment_checks": 221181,
+    "count_tests": 37617,
+    "generated_inputs": 792,
+    "looser_after_orientation": 1190,
+    "oriented_upper_varies": 0,
+    "raw_upper_varies": 218,
+    "sign_representations": 7867,
+    "tighter_after_orientation": 984,
+    "unchanged_after_orientation": 5693
+  }
+}

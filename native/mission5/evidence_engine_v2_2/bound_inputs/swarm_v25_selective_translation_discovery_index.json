@@ -1,0 +1,48 @@
+{
+  "failure_count": 0,
+  "failures": [],
+  "has_live_gpu_timing": false,
+  "json_receipt_count": 1,
+  "landed": true,
+  "receipts": [
+    {
+      "bound_rel": "swarm_v25_selective_translation/v25_results_receipt.json",
+      "bytes": 82739,
+      "failures": [],
+      "highlights": {
+        "controls.budget_halts_verified": 64,
+        "v24_historical_6panels.diffs.always_vs_sel_diff_count": 0,
+        "v24_historical_6panels.diffs.stage_diff_count": 0,
+        "v24_historical_6panels.diffs.word_diff_count": 1,
+        "v24_historical_6panels.summary.A13.certified_yes": 1664,
+        "v24_historical_6panels.summary.A13.detail_certified": 0,
+        "v24_historical_6panels.summary.A13.root_certified": 1664,
+        "v24_historical_6panels.summary.always-shift.certified_yes": 1664,
+        "v24_historical_6panels.summary.always-shift.detail_certified": 0,
+        "v24_historical_6panels.summary.always-shift.root_certified": 1664,
+        "v24_historical_6panels.summary.never-shift.certified_yes": 1664,
+        "v24_historical_6panels.summary.never-shift.detail_certified": 0,
+        "v24_historical_6panels.summary.never-shift.root_certified": 1664,
+        "v24_historical_6panels.summary.selective-shift.certified_yes": 1664,
+        "v24_historical_6panels.summary.selective-shift.detail_certified": 0,
+        "v24_historical_6panels.summary.selective-shift.root_certified": 1664,
+        "v24_historical_6panels.v24_local_unshared_reference.root_certified": 1664,
+        "v24_translation_512.diffs.always_vs_sel_diff_count": 0,
+        "v24_translation_512.diffs.stage_diff_count": 460,
+        "v24_translation_512.diffs.word_diff_count": 10,
+        "v24_translation_512.summary.A13.certified_yes": 512,
+        "v24_translation_512.summary.A13.detail_certified": 460,
+        "v24_translation_512.summary.A13.root_certified": 52,
+        "v24_translation_512.summary.always-shift.certified_yes": 512,
+        "v24_translation_512.summary.always-shift.detail_certified": 0
+      },
+      "sha256": "a07a030c34f5eb6765111b108dd71bc0a1196e7a0896b2d2e7681c064249e198",
+      "source_rel": "v25_results_receipt.json"
+    }
+  ],
+  "source_file_count": 0,
+  "sources": [],
+  "status": "LANDED_CLEAN",
+  "workspace": "v25_selective_translation",
+  "workspace_dir": "/opt/lantern/scratch/v72_11_convergence_swarm_2026-12-28/v25_selective_translation"
+}

@@ -1,0 +1,1617 @@
+ℹ [2/49] Replayed LanternCore.Build5Soundness
+info: LanternCore/Build5Soundness.lean:311:0: 'LanternBuild5Soundness.exact_11E_gate_sufficiency' depends on axioms: [propext, Quot.sound]
+info: LanternCore/Build5Soundness.lean:312:0: 'LanternBuild5Soundness.exact_general_tau_gate_sufficiency' depends on axioms: [propext]
+info: LanternCore/Build5Soundness.lean:313:0: 'LanternBuild5Soundness.naive_10E_gate_unsound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/Build5Soundness.lean:314:0: 'LanternBuild5Soundness.c2_interval_pivot_distance_bound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/Build5Soundness.lean:315:0: 'LanternBuild5Soundness.c2_zero_mean_omission_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LanternCore/Build5Soundness.lean:316:0: 'LanternBuild5Soundness.common_shift_dd_enclosure' depends on axioms: [propext, Quot.sound]
+info: LanternCore/Build5Soundness.lean:317:0: 'LanternBuild5Soundness.exact_zero_nonzero_target_impossible' depends on axioms: [propext, Quot.sound]
+info: LanternCore/Build5Soundness.lean:318:0: 'LanternBuild5Soundness.outward_ratio_enclosure' depends on axioms: [propext]
+info: LanternCore/Build5Soundness.lean:319:0: 'LanternBuild5Soundness.two_stage_c2_budget_composition' depends on axioms: [propext, Quot.sound]
+info: LanternCore/Build5Soundness.lean:320:0: 'LanternBuild5Soundness.c2_scale_homogeneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/49] Replayed LanternCore.V724Soundness
+info: LanternCore/V724Soundness.lean:157:0: 'LanternV724Soundness.exact_99_100_10_equivalence' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V724Soundness.lean:158:0: 'LanternV724Soundness.dual_c2_cauchy_schwarz_min_bound' depends on axioms: [propext]
+info: LanternCore/V724Soundness.lean:159:0: 'LanternV724Soundness.moment_l2_ball_clamp_soundness' depends on axioms: [propext]
+info: LanternCore/V724Soundness.lean:160:0: 'LanternV724Soundness.o_gd_projection_kink_bound' depends on axioms: [propext, Quot.sound]
+ℹ [6/49] Replayed LanternCore.V7241Spectral
+info: LanternCore/V7241Spectral.lean:62:0: 'LanternV7241Spectral.pow8_spectral_upper_bound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7241Spectral.lean:63:0: 'LanternV7241Spectral.dual_c2_spectral_min_soundness' depends on axioms: [propext]
+ℹ [8/49] Replayed LanternCore.V725AffineMultiAnchor
+info: LanternCore/V725AffineMultiAnchor.lean:118:0: 'LanternV725AffineMultiAnchor.astra_v24_joint_ellipse_cs' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V725AffineMultiAnchor.lean:119:0: 'LanternV725AffineMultiAnchor.astra_v24_affine_10pct_exact_fraction' does not depend on any axioms
+info: LanternCore/V725AffineMultiAnchor.lean:120:0: 'LanternV725AffineMultiAnchor.astra_v25_multi_anchor_selection_soundness' depends on axioms: [propext]
+info: LanternCore/V725AffineMultiAnchor.lean:121:0: 'LanternV725AffineMultiAnchor.exact_centroid_2m149_grid_monotonicity' depends on axioms: [propext, Quot.sound]
+ℹ [10/49] Replayed LanternCore.V726V28Proofs
+info: LanternCore/V726V28Proofs.lean:195:0: 'LanternV726V28Proofs.v27_boundary_identity_11' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V726V28Proofs.lean:196:0: 'LanternV726V28Proofs.v27_boundary_identity_9' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V726V28Proofs.lean:197:0: 'LanternV726V28Proofs.v28_unimodular_farey_min_denom' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V726V28Proofs.lean:198:0: 'LanternV726V28Proofs.v28_abel_prefix_ge_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LanternCore/V726V28Proofs.lean:199:0: 'LanternV726V28Proofs.v28_simplex_convex_cone_soundness' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V726V28Proofs.lean:200:0: 'LanternV726V28Proofs.v26_billion_anchor_2term_remainder_bound' does not depend on any axioms
+ℹ [12/49] Replayed LanternCore.V727V210V211Proofs
+info: LanternCore/V727V210V211Proofs.lean:208:0: 'LanternV727V210V211Proofs.v210_split_weight_high_sign_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V727V210V211Proofs.lean:209:0: 'LanternV727V210V211Proofs.v210_split_weight_full_sign_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V727V210V211Proofs.lean:210:0: 'LanternV727V210V211Proofs.v210_exact_square_impossibility' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V727V210V211Proofs.lean:211:0: 'LanternV727V210V211Proofs.v210_cofactor_positivity' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V727V210V211Proofs.lean:212:0: 'LanternV727V210V211Proofs.v211_pow2_horner_eliminates_65th_division' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V727V210V211Proofs.lean:213:0: 'LanternV727V210V211Proofs.v211_m70_slack_check' does not depend on any axioms
+info: LanternCore/V727V210V211Proofs.lean:214:0: 'LanternV727V210V211Proofs.v211_m94_slack_check' does not depend on any axioms
+info: LanternCore/V727V210V211Proofs.lean:215:0: 'LanternV727V210V211Proofs.v211_barrett_const_div_exact' depends on axioms: [propext, Quot.sound]
+ℹ [14/49] Replayed LanternCore.V728AdaptiveMmrTree
+info: LanternCore/V728AdaptiveMmrTree.lean:389:0: 'LanternV728AdaptiveMmrTree.mmr_aabb_interval_merge_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V728AdaptiveMmrTree.lean:390:0: 'LanternV728AdaptiveMmrTree.mmr_chan_parallel_variance_exact' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V728AdaptiveMmrTree.lean:391:0: 'LanternV728AdaptiveMmrTree.mmr_chan_parallel_variance_monotone' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V728AdaptiveMmrTree.lean:392:0: 'LanternV728AdaptiveMmrTree.astra_m2_block_moment_annihilation' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V728AdaptiveMmrTree.lean:393:0: 'LanternV728AdaptiveMmrTree.astra_10pct_opening_threshold_iff' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V728AdaptiveMmrTree.lean:394:0: 'LanternV728AdaptiveMmrTree.astra_signed_sum_disjoint_10pct' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V728AdaptiveMmrTree.lean:395:0: 'LanternV728AdaptiveMmrTree.astra_appendable_suffix_separation' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V728AdaptiveMmrTree.lean:396:0: 'LanternV728AdaptiveMmrTree.astra_binomial_moment_inversion_m2' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V728AdaptiveMmrTree.lean:397:0: 'LanternV728AdaptiveMmrTree.direct_bin_histogram_residual_enclosure_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V728AdaptiveMmrTree.lean:398:0: 'LanternV728AdaptiveMmrTree.adaptive_mmr_subtree_skip_preserves_10pct_gate' depends on axioms: [propext, Quot.sound]
+ℹ [16/49] Replayed LanternCore.V729CrossPageCancellation
+info: LanternCore/V729CrossPageCancellation.lean:355:0: 'LanternV729CrossPageCancellation.same_key_precancel_shrinks_interval_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V729CrossPageCancellation.lean:356:0: 'LanternV729CrossPageCancellation.monotone_divided_diff_subinterval_hull_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V729CrossPageCancellation.lean:357:0: 'LanternV729CrossPageCancellation.outward_knot_avoidance_preserves_containment' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V729CrossPageCancellation.lean:358:0: 'LanternV729CrossPageCancellation.closed_512B_crosspage_zero_pigeonhole_obstruction' depends on axioms: [propext,
+ Quot.sound]
+ℹ [18/49] Replayed LanternCore.V7291CrewSynergyProofs
+info: LanternCore/V7291CrewSynergyProofs.lean:289:0: 'LanternV7291CrewSynergyProofs.desktop_paired_slack_exclusion_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7291CrewSynergyProofs.lean:290:0: 'LanternV7291CrewSynergyProofs.desktop_nearest_vector_weighted_l2_height_bound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7291CrewSynergyProofs.lean:291:0: 'LanternV7291CrewSynergyProofs.packed_k4_k8_outward_logit_enclosure_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7291CrewSynergyProofs.lean:292:0: 'LanternV7291CrewSynergyProofs.progressive_k4_k8_vonly_monotone_refinement_sound' depends on axioms: [propext,
+ Quot.sound]
+info: LanternCore/V7291CrewSynergyProofs.lean:293:0: 'LanternV7291CrewSynergyProofs.astra_v23_sparse_key_exact_grouping_sound' depends on axioms: [propext, Quot.sound]
+ℹ [20/49] Replayed LanternCore.AbelPrefix
+info: LanternCore/AbelPrefix.lean:695:0: 'LanternAbelPrefix.abel_prefix_with_boundary_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/AbelPrefix.lean:696:0: 'LanternAbelPrefix.abel_general_weight_summation_by_parts' depends on axioms: [propext, Quot.sound]
+info: LanternCore/AbelPrefix.lean:697:0: 'LanternAbelPrefix.abel_zero_sum_terminal_cancellation' depends on axioms: [propext, Quot.sound]
+info: LanternCore/AbelPrefix.lean:698:0: 'LanternAbelPrefix.abel_iterated_difference_extraction_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/AbelPrefix.lean:699:0: 'LanternAbelPrefix.abel_v24_selector_and_factor_shrink_sound' depends on axioms: [propext, Quot.sound]
+ℹ [22/49] Replayed LanternCore.OutwardInterval
+info: LanternCore/OutwardInterval.lean:1620:0: 'LanternOutwardInterval.outward_signed_interval_mul_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/OutwardInterval.lean:1621:0: 'LanternOutwardInterval.delta_pair_fixed_sign_sound_and_straddle_boundary' depends on axioms: [propext, Quot.sound]
+info: LanternCore/OutwardInterval.lean:1622:0: 'LanternOutwardInterval.signed_linear_comb_enclosure_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/OutwardInterval.lean:1623:0: 'LanternOutwardInterval.box_32corner_delivered_word_rel_err_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/OutwardInterval.lean:1624:0: 'LanternOutwardInterval.outward_execution_width_1023bit_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/OutwardInterval.lean:1625:0: 'LanternOutwardInterval.separated_seal_containment_width_composition' depends on axioms: [propext, Quot.sound]
+info: LanternCore/OutwardInterval.lean:1626:0: 'LanternOutwardInterval.unsound_seal_passes_layout_and_gate_witness' depends on axioms: [propext, Quot.sound]
+ℹ [24/49] Replayed LanternCore.HistogramNesting
+info: LanternCore/HistogramNesting.lean:507:0: 'LanternHistogramNesting.conditional_subinterval_hull_nesting_preserved' depends on axioms: [propext, Quot.sound]
+info: LanternCore/HistogramNesting.lean:508:0: 'LanternHistogramNesting.pre_rounded_subinterval_enclosure_and_widening_witness' depends on axioms: [propext,
+ Quot.sound]
+info: LanternCore/HistogramNesting.lean:509:0: 'LanternHistogramNesting.checked_intersection_unconditional_nesting_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/HistogramNesting.lean:510:0: 'LanternHistogramNesting.common_scale_monotone_hull_unconditional_nesting_sound' depends on axioms: [propext,
+ Quot.sound]
+info: LanternCore/HistogramNesting.lean:511:0: 'LanternHistogramNesting.cobalt_1m_packed_histogram_arena_sound' depends on axioms: [propext, Quot.sound]
+ℹ [26/49] Replayed LanternCore.V7212SuperPageAndTick127
+info: LanternCore/V7212SuperPageAndTick127.lean:2694:0: 'LanternV7212SuperPageAndTick127.superpage_axis_box_encloses_all_children' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7212SuperPageAndTick127.lean:2695:0: 'LanternV7212SuperPageAndTick127.global_max_lower_bound_from_hot_and_superpages' depends on axioms: [propext,
+ Quot.sound]
+info: LanternCore/V7212SuperPageAndTick127.lean:2696:0: 'LanternV7212SuperPageAndTick127.superpage_zero_center_omission_and_needle_safety' depends on axioms: [propext,
+ Quot.sound]
+info: LanternCore/V7212SuperPageAndTick127.lean:2697:0: 'LanternV7212SuperPageAndTick127.parallel_threshold_partition_budget_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7212SuperPageAndTick127.lean:2698:0: 'LanternV7212SuperPageAndTick127.v72_12_two_level_budget_composition_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7212SuperPageAndTick127.lean:2699:0: 'LanternV7212SuperPageAndTick127.v72_12_unsound_superpage_seal_breaks_gate_witness' depends on axioms: [propext,
+ Quot.sound]
+info: LanternCore/V7212SuperPageAndTick127.lean:2700:0: 'LanternV7212SuperPageAndTick127.unimodular_unitriangular_shear_preserves_rank' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7212SuperPageAndTick127.lean:2701:0: 'LanternV7212SuperPageAndTick127.mixed_multiplicity_hermite_root_count_164_gt_163' depends on axioms: [propext,
+ Quot.sound]
+info: LanternCore/V7212SuperPageAndTick127.lean:2702:0: 'LanternV7212SuperPageAndTick127.bernstein_convex_hull_enclosure_on_unit_interval' depends on axioms: [propext,
+ Quot.sound]
+info: LanternCore/V7212SuperPageAndTick127.lean:2703:0: 'LanternV7212SuperPageAndTick127.farkas_dual_obstruction_certificate_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7212SuperPageAndTick127.lean:2704:0: 'LanternV7212SuperPageAndTick127.exact_2m149_grid_cancellation_preserves_2m54_needle' depends on axioms: [propext]
+info: LanternCore/V7212SuperPageAndTick127.lean:2705:0: 'LanternV7212SuperPageAndTick127.tick127_contiguous_130_and_tick131_honest_barrier' depends on axioms: [propext,
+ Quot.sound]
+ℹ [30/49] Replayed LanternCore.V7213SlayerSoundness
+info: LanternCore/V7213SlayerSoundness.lean:1734:0: 'LanternV7213SlayerSoundness.v7213_fp64_hot_shift_outward_narrowing_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7213SlayerSoundness.lean:1735:0: 'LanternV7213SlayerSoundness.v7213_super4_centroid_triangle_radius_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7213SlayerSoundness.lean:1736:0: 'LanternV7213SlayerSoundness.v7213_super4_centroid_omission_rel10_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7213SlayerSoundness.lean:1737:0: 'LanternV7213SlayerSoundness.v7213_sparse_t15_omitted_residual_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7213SlayerSoundness.lean:1738:0: 'LanternV7213SlayerSoundness.v7213_coalesced_dekker_order_invariant' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7213SlayerSoundness.lean:1739:0: 'LanternV7213SlayerSoundness.v7213_centroid_beats_zero_center_superpage_witness' does not depend on any axioms
+ℹ [42/49] Built LanternCore.V7214HbmBreakerSoundness (3.0s)
+info: LanternCore/V7214HbmBreakerSoundness.lean:1759:0: 'LanternV7214HbmBreakerSoundness.v7214_centroid_tail_fold_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7214HbmBreakerSoundness.lean:1760:0: 'LanternV7214HbmBreakerSoundness.v7214_ogd_head_tail_split_sound' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7214HbmBreakerSoundness.lean:1761:0: 'LanternV7214HbmBreakerSoundness.v7214_aligned_tail_fold_no_underestimate' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7214HbmBreakerSoundness.lean:1762:0: 'LanternV7214HbmBreakerSoundness.v7214_dp4a_cold_fp64_hot_hybrid_interval_sound' depends on axioms: [propext,
+ Quot.sound]
+info: LanternCore/V7214HbmBreakerSoundness.lean:1763:0: 'LanternV7214HbmBreakerSoundness.v7214_gqa_shared_t15_mask_noninterference' depends on axioms: [propext, Quot.sound]
+info: LanternCore/V7214HbmBreakerSoundness.lean:1764:0: 'LanternV7214HbmBreakerSoundness.v7214_tail_fold_witness_constructive' does not depend on any axioms
+✔ [44/49] Built LanternCore (110ms)
+ℹ [47/49] Built Checks (3.1s)
+info: Checks.lean:33:0: LanternBuild5Soundness.exact_11E_gate_sufficiency : ∀ (y_norm h_norm E : Int),
+  h_norm ≤ y_norm + E → 11 * E ≤ h_norm → 10 * E ≤ y_norm
+info: Checks.lean:33:0: 'LanternBuild5Soundness.exact_11E_gate_sufficiency' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:34:0: LanternBuild5Soundness.exact_general_tau_gate_sufficiency : ∀ (p q y_norm h_norm E : Int),
+  0 < p → h_norm ≤ y_norm + E → (q + p) * E ≤ p * h_norm → q * E ≤ p * y_norm
+info: Checks.lean:34:0: 'LanternBuild5Soundness.exact_general_tau_gate_sufficiency' depends on axioms: [propext]
+info: Checks.lean:35:0: LanternBuild5Soundness.naive_10E_gate_unsound : ∃ y_norm h_norm E,
+  0 < y_norm ∧ 0 < E ∧ h_norm ≤ y_norm + E ∧ 10 * E ≤ h_norm ∧ ¬10 * E ≤ y_norm
+info: Checks.lean:35:0: 'LanternBuild5Soundness.naive_10E_gate_unsound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:36:0: LanternBuild5Soundness.absInt_nonneg : ∀ (x : Int), 0 ≤ LanternBuild5Soundness.absInt x
+info: Checks.lean:36:0: 'LanternBuild5Soundness.absInt_nonneg' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:37:0: LanternBuild5Soundness.absInt_triangle : ∀ (x y : Int),
+  LanternBuild5Soundness.absInt (x + y) ≤ LanternBuild5Soundness.absInt x + LanternBuild5Soundness.absInt y
+info: Checks.lean:37:0: 'LanternBuild5Soundness.absInt_triangle' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:38:0: LanternBuild5Soundness.absInt_mul : ∀ (x y : Int),
+  LanternBuild5Soundness.absInt (x * y) = LanternBuild5Soundness.absInt x * LanternBuild5Soundness.absInt y
+info: Checks.lean:38:0: 'LanternBuild5Soundness.absInt_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks.lean:39:0: LanternBuild5Soundness.c2_interval_pivot_distance_bound : ∀ (l w u a : Int),
+  l ≤ w → w ≤ u → LanternBuild5Soundness.absInt (w - a) ≤ max (u - a) (a - l)
+info: Checks.lean:39:0: 'LanternBuild5Soundness.c2_interval_pivot_distance_bound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:40:0: LanternBuild5Soundness.c2_pivot_shift_identity : ∀ (a : Int) (xs : List (Int × Int)),
+  LanternBuild5Soundness.weightedSum xs =
+    LanternBuild5Soundness.pivotDeviationSum a xs + a * LanternBuild5Soundness.residualSum xs
+info: Checks.lean:40:0: 'LanternBuild5Soundness.c2_pivot_shift_identity' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:41:0: LanternBuild5Soundness.page_pivot_identity : ∀ (a : Int) (xs : List LanternBuild5Soundness.PageTok),
+  LanternBuild5Soundness.pageWeightedSum xs =
+    LanternBuild5Soundness.pagePivotDevSum a xs + a * LanternBuild5Soundness.pageResidualSum xs
+info: Checks.lean:41:0: 'LanternBuild5Soundness.page_pivot_identity' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:42:0: LanternBuild5Soundness.page_dev_bound : ∀ (a r : Int),
+  0 ≤ r →
+    ∀ (xs : List LanternBuild5Soundness.PageTok),
+      (∀ (t : LanternBuild5Soundness.PageTok), t ∈ xs → t.l ≤ t.w ∧ t.w ≤ t.u ∧ LanternBuild5Soundness.absInt t.d ≤ r) →
+        LanternBuild5Soundness.absInt (LanternBuild5Soundness.pagePivotDevSum a xs) ≤
+          r * LanternBuild5Soundness.pageIntervalEnv a xs
+info: Checks.lean:42:0: 'LanternBuild5Soundness.page_dev_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks.lean:43:0: LanternBuild5Soundness.c2_zero_mean_omission_bound : ∀ (a r n_delta : Int),
+  0 ≤ a →
+    0 ≤ r →
+      ∀ (xs : List LanternBuild5Soundness.PageTok),
+        (∀ (t : LanternBuild5Soundness.PageTok),
+            t ∈ xs → t.l ≤ t.w ∧ t.w ≤ t.u ∧ LanternBuild5Soundness.absInt t.d ≤ r) →
+          LanternBuild5Soundness.absInt (LanternBuild5Soundness.pageResidualSum xs) ≤ n_delta →
+            LanternBuild5Soundness.absInt (LanternBuild5Soundness.pageWeightedSum xs) ≤
+              r * LanternBuild5Soundness.pageIntervalEnv a xs + a * n_delta
+info: Checks.lean:43:0: 'LanternBuild5Soundness.c2_zero_mean_omission_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks.lean:44:0: LanternBuild5Soundness.common_shift_dd_enclosure : ∀ (L_t L_max R d_lo d_hi M_lo M_hi : Int),
+  L_t ≤ L_max →
+    d_lo ≤ L_t - R ∧ L_t - R ≤ d_hi →
+      M_lo ≤ L_max - R ∧ L_max - R ≤ M_hi →
+        d_lo - M_hi ≤ L_t - L_max ∧ L_t - L_max ≤ min 0 (d_hi - M_lo) ∧ min 0 (d_hi - M_lo) ≤ 0
+info: Checks.lean:44:0: 'LanternBuild5Soundness.common_shift_dd_enclosure' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:45:0: LanternBuild5Soundness.exact_zero_nonzero_target_impossible : ∀ (p q y_norm : Int),
+  p < q → 0 < y_norm → ¬q * y_norm ≤ p * y_norm
+info: Checks.lean:45:0: 'LanternBuild5Soundness.exact_zero_nonzero_target_impossible' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:46:0: LanternBuild5Soundness.outward_ratio_enclosure : ∀ (e_lo e e_hi D_lo D D_hi : Int),
+  0 ≤ e_lo → e_lo ≤ e → e ≤ e_hi → 0 < D_lo → D_lo ≤ D → D ≤ D_hi → e_lo * D ≤ e * D_hi ∧ e * D_lo ≤ e_hi * D
+info: Checks.lean:46:0: 'LanternBuild5Soundness.outward_ratio_enclosure' depends on axioms: [propext]
+info: Checks.lean:47:0: LanternBuild5Soundness.two_stage_c2_budget_composition : ∀
+  (y_norm h_norm err_total E_repr E_weight E_omit_c2 E_arith E_out : Int),
+  0 ≤ err_total →
+    err_total ≤ E_repr + E_weight + E_omit_c2 + E_arith + E_out →
+      h_norm ≤ y_norm + err_total →
+        11 * (E_repr + E_weight + E_omit_c2 + E_arith + E_out) ≤ h_norm → 10 * err_total ≤ y_norm
+info: Checks.lean:47:0: 'LanternBuild5Soundness.two_stage_c2_budget_composition' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:48:0: LanternBuild5Soundness.c2_scale_homogeneity : ∀ (alpha alpha_hi page_wsum B_loc : Int),
+  0 ≤ alpha →
+    alpha ≤ alpha_hi →
+      LanternBuild5Soundness.absInt page_wsum ≤ B_loc →
+        LanternBuild5Soundness.absInt (alpha * page_wsum) ≤ alpha_hi * B_loc
+info: Checks.lean:48:0: 'LanternBuild5Soundness.c2_scale_homogeneity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks.lean:51:0: LanternV724Soundness.exact_99_100_10_equivalence : ∀ (N_sq NZ D Z_sq : Int),
+  100 * (N_sq - 2 * D * NZ + D * D * Z_sq) ≤ N_sq ↔
+    99 * 99 * N_sq - 2 * 99 * 100 * D * NZ + 100 * 100 * D * D * Z_sq ≤ 100 * D * D * Z_sq
+info: Checks.lean:51:0: 'LanternV724Soundness.exact_99_100_10_equivalence' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:52:0: LanternV724Soundness.dual_c2_cauchy_schwarz_min_bound : ∀ (err B_c2 B_cs : Int),
+  LanternV724Soundness.absInt err ≤ B_c2 →
+    LanternV724Soundness.absInt err ≤ B_cs → LanternV724Soundness.absInt err ≤ min B_c2 B_cs
+info: Checks.lean:52:0: 'LanternV724Soundness.dual_c2_cauchy_schwarz_min_bound' depends on axioms: [propext]
+info: Checks.lean:53:0: LanternV724Soundness.moment_l2_ball_clamp_soundness : ∀ (t b_box b_ball : Int),
+  t ≤ b_box → t ≤ b_ball → t ≤ min b_box b_ball
+info: Checks.lean:53:0: 'LanternV724Soundness.moment_l2_ball_clamp_soundness' depends on axioms: [propext]
+info: Checks.lean:54:0: LanternV724Soundness.o_gd_projection_kink_bound : ∀ (x t R Bp Bm S K_hyp : Int),
+  0 ≤ S →
+    0 ≤ K_hyp →
+      x - t ≤ Bp →
+        -x - t ≤ Bm →
+          S * S ≤ 4 * (x * x + R * R) → (Bp - Bm) * (Bp - Bm) + 4 * R * R ≤ K_hyp * K_hyp → S - 2 * t ≤ Bp + Bm + K_hyp
+info: Checks.lean:54:0: 'LanternV724Soundness.o_gd_projection_kink_bound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:57:0: LanternV7241Spectral.pow8_spectral_upper_bound : ∀ (lam M U : Int),
+  0 ≤ lam →
+    0 ≤ U → lam * lam * (lam * lam) * (lam * lam * (lam * lam)) ≤ M → M ≤ U * U * (U * U) * (U * U * (U * U)) → lam ≤ U
+info: Checks.lean:57:0: 'LanternV7241Spectral.pow8_spectral_upper_bound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:58:0: LanternV7241Spectral.dual_c2_spectral_min_soundness : ∀ (err B_c2 B_frob B_spec : Int),
+  LanternV7241Spectral.absInt err ≤ B_c2 →
+    LanternV7241Spectral.absInt err ≤ B_frob →
+      LanternV7241Spectral.absInt err ≤ B_spec → LanternV7241Spectral.absInt err ≤ min B_c2 (min B_frob B_spec)
+info: Checks.lean:58:0: 'LanternV7241Spectral.dual_c2_spectral_min_soundness' depends on axioms: [propext]
+info: Checks.lean:61:0: LanternV725AffineMultiAnchor.astra_v24_joint_ellipse_cs : ∀ (a b s e : Int),
+  32 * (a * s + b * e) * (a * s + b * e) ≤ (s * s + 32 * e * e) * (32 * a * a + b * b)
+info: Checks.lean:61:0: 'LanternV725AffineMultiAnchor.astra_v24_joint_ellipse_cs' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:62:0: LanternV725AffineMultiAnchor.astra_v24_affine_10pct_exact_fraction : have J_num := 32 * 37973 * 37973 - 100000 * 100000;
+have J_den := 32 * 100000 * 100000;
+J_num * 2000 * 2000 < 191 * 191 * (16 * J_den - 32 * J_num) ∧
+  191 * (256 * 1073741824) + (2000 + 191) * 1073741824 + 2000 * 256 ≤ 13392150653 * 4096 ∧
+    10 * 13392150653 < 134217728000
+info: Checks.lean:62:0: 'LanternV725AffineMultiAnchor.astra_v24_affine_10pct_exact_fraction' does not depend on any axioms
+info: Checks.lean:63:0: LanternV725AffineMultiAnchor.astra_v25_multi_anchor_selection_soundness : ∀ (y_sq : Int) (anchors : List (Bool × Int)),
+  (∀ (a : Bool × Int), a ∈ anchors → a.fst = true → 100 * a.snd ≤ y_sq) →
+    ∀ (chosen : Bool × Int), List.find? (fun a ↦ a.fst) anchors = some chosen → 100 * chosen.snd ≤ y_sq
+info: Checks.lean:63:0: 'LanternV725AffineMultiAnchor.astra_v25_multi_anchor_selection_soundness' depends on axioms: [propext]
+info: Checks.lean:64:0: LanternV725AffineMultiAnchor.exact_centroid_2m149_grid_monotonicity : ∀ (S u u' : Int),
+  0 ≤ u → u ≤ u' → S ≤ 128 * u * (128 * u) → S ≤ 128 * u' * (128 * u')
+info: Checks.lean:64:0: 'LanternV725AffineMultiAnchor.exact_centroid_2m149_grid_monotonicity' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:67:0: LanternV726V28Proofs.v27_boundary_identity_11 : ∀ (d n z : Int),
+  have h11 := 11 * n - 10 * z * d;
+  11 * (n * n - 100 * ((n - z * d) * (n - z * d))) = 20 * d * (z * h11) - 9 * (h11 * h11)
+info: Checks.lean:67:0: 'LanternV726V28Proofs.v27_boundary_identity_11' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:68:0: LanternV726V28Proofs.v27_boundary_identity_9 : ∀ (d n z : Int),
+  have h9 := 9 * n - 10 * z * d;
+  9 * (n * n - 100 * ((n - z * d) * (n - z * d))) = -20 * d * (z * h9) - 11 * (h9 * h9)
+info: Checks.lean:68:0: 'LanternV726V28Proofs.v27_boundary_identity_9' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:69:0: LanternV726V28Proofs.v28_unimodular_farey_min_denom : ∀ (p q r s a b : Int),
+  q > 0 → s > 0 → r * q - p * s = 1 → p * b < a * q → a * s < r * b → b ≥ q + s
+info: Checks.lean:69:0: 'LanternV726V28Proofs.v28_unimodular_farey_min_denom' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:70:0: LanternV726V28Proofs.v28_abel_prefix_nonneg : ∀ (a : Nat → Int) (rho D : Int),
+  0 ≤ rho →
+    rho ≤ D →
+      ∀ (n : Nat),
+        (∀ (k : Nat), k ≤ n → 0 ≤ LanternV726V28Proofs.prefSum a k) →
+          LanternV726V28Proofs.abelSum a rho D n ≥ LanternV726V28Proofs.prefSum a n * rho ^ n
+info: Checks.lean:70:0: 'LanternV726V28Proofs.v28_abel_prefix_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks.lean:71:0: LanternV726V28Proofs.v28_abel_prefix_ge_zero : ∀ (a : Nat → Int) (rho D : Int),
+  0 ≤ rho →
+    rho ≤ D →
+      ∀ (n : Nat),
+        (∀ (k : Nat), k ≤ n → 0 ≤ LanternV726V28Proofs.prefSum a k) → 0 ≤ LanternV726V28Proofs.abelSum a rho D n
+info: Checks.lean:71:0: 'LanternV726V28Proofs.v28_abel_prefix_ge_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Checks.lean:72:0: LanternV726V28Proofs.v28_simplex_convex_cone_soundness : ∀ (nA1 nA2 nAcomb D1 D2 nZ lam1 lam2 : Int),
+  0 ≤ lam1 →
+    0 ≤ lam2 →
+      nAcomb ≤ lam1 * nA1 + lam2 * nA2 →
+        nA1 ≤ 10 * D1 * nZ → nA2 ≤ 10 * D2 * nZ → nAcomb ≤ 10 * (lam1 * D1 + lam2 * D2) * nZ
+info: Checks.lean:72:0: 'LanternV726V28Proofs.v28_simplex_convex_cone_soundness' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:73:0: LanternV726V28Proofs.v26_billion_anchor_2term_remainder_bound : 1 * 2 ^ 94 ≤ 3 * (2 ^ 31) ^ 3
+info: Checks.lean:73:0: 'LanternV726V28Proofs.v26_billion_anchor_2term_remainder_bound' does not depend on any axioms
+info: Checks.lean:76:0: LanternV727V210V211Proofs.v210_split_weight_high_sign_sound : ∀ (D_X e_num G q sum_cT L1_c : Int),
+  0 < D_X →
+    -(e_num * L1_c) ≤ sum_cT - D_X * q →
+      sum_cT - D_X * q ≤ e_num * L1_c → e_num * L1_c < D_X * G → (G < q → 0 < sum_cT) ∧ (q < -G → sum_cT < 0)
+info: Checks.lean:76:0: 'LanternV727V210V211Proofs.v210_split_weight_high_sign_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:77:0: LanternV727V210V211Proofs.v210_split_weight_full_sign_sound : ∀ (D_X e_num G_u R q cL sum_cJX L1_c : Int),
+  0 < D_X →
+    sum_cJX - D_X * (R * q + cL) ≤ e_num * L1_c ∧ -(e_num * L1_c) ≤ sum_cJX - D_X * (R * q + cL) →
+      e_num * L1_c < D_X * G_u → (G_u < R * q + cL → 0 < sum_cJX) ∧ (R * q + cL < -G_u → sum_cJX < 0)
+info: Checks.lean:77:0: 'LanternV727V210V211Proofs.v210_split_weight_full_sign_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:78:0: LanternV727V210V211Proofs.v210_exact_square_impossibility : ∀ (lam C : Int), 0 < lam → C ≠ 0 → -(lam * (C * C)) < 0
+info: Checks.lean:78:0: 'LanternV727V210V211Proofs.v210_exact_square_impossibility' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:79:0: LanternV727V210V211Proofs.v210_cofactor_positivity : ∀ (C a D b : Int),
+  0 ≤ C ∧ 0 ≤ a * D + b * C ∨ C ≤ 0 ∧ a * D + b * C ≤ 0 → 0 ≤ C * (a * D + b * C)
+info: Checks.lean:79:0: 'LanternV727V210V211Proofs.v210_cofactor_positivity' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:80:0: LanternV727V210V211Proofs.v211_pow2_horner_eliminates_65th_division : ∀ (M D_X numX W' x rem : Int),
+  4 ≤ M →
+    0 < D_X →
+      W' = M * x + rem →
+        0 ≤ rem →
+          rem < M →
+            0 ≤ M * numX - D_X * W' → M * numX - D_X * W' < 3 * D_X → 0 ≤ numX - D_X * x ∧ numX - D_X * x < 2 * D_X
+info: Checks.lean:80:0: 'LanternV727V210V211Proofs.v211_pow2_horner_eliminates_65th_division' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:81:0: LanternV727V210V211Proofs.v211_m70_slack_check : 3 + (2 ^ 70 - 1) < 2 * 2 ^ 70
+info: Checks.lean:81:0: 'LanternV727V210V211Proofs.v211_m70_slack_check' does not depend on any axioms
+info: Checks.lean:82:0: LanternV727V210V211Proofs.v211_m94_slack_check : 3 + (2 ^ 94 - 1) < 2 * 2 ^ 94
+info: Checks.lean:82:0: 'LanternV727V210V211Proofs.v211_m94_slack_check' does not depend on any axioms
+info: Checks.lean:83:0: LanternV727V210V211Proofs.v211_barrett_const_div_exact : ∀ (f S_bar M_f cur q r_q : Int),
+  0 < f →
+    0 < S_bar →
+      0 ≤ cur →
+        cur < S_bar →
+          S_bar - f < M_f * f →
+            M_f * f ≤ S_bar →
+              cur * M_f = S_bar * q + r_q → 0 ≤ r_q → r_q < S_bar → 0 ≤ cur - q * f ∧ cur - q * f < 2 * f
+info: Checks.lean:83:0: 'LanternV727V210V211Proofs.v211_barrett_const_div_exact' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:86:0: LanternV728AdaptiveMmrTree.mmr_aabb_interval_merge_sound : ∀ (L1 U1 L2 U2 s : Int),
+  L1 ≤ s ∧ s ≤ U1 ∨ L2 ≤ s ∧ s ≤ U2 →
+    LanternV728AdaptiveMmrTree.minZ L1 L2 ≤ s ∧ s ≤ LanternV728AdaptiveMmrTree.maxZ U1 U2
+info: Checks.lean:86:0: 'LanternV728AdaptiveMmrTree.mmr_aabb_interval_merge_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:87:0: LanternV728AdaptiveMmrTree.mmr_chan_parallel_variance_exact : ∀ (n1 n2 U1 U2 Q1 Q2 M1 M2 : Int),
+  M1 = n1 * Q1 - U1 * U1 →
+    M2 = n2 * Q2 - U2 * U2 →
+      n1 * n2 * ((n1 + n2) * (Q1 + Q2) - (U1 + U2) * (U1 + U2)) =
+        (n1 + n2) * (n2 * M1 + n1 * M2) + (n2 * U1 - n1 * U2) * (n2 * U1 - n1 * U2)
+info: Checks.lean:87:0: 'LanternV728AdaptiveMmrTree.mmr_chan_parallel_variance_exact' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:88:0: LanternV728AdaptiveMmrTree.mmr_chan_parallel_variance_monotone : ∀ (n1 n2 U1 U2 M1 M2 : Int),
+  0 < n1 →
+    0 < n2 →
+      0 ≤ M1 →
+        0 ≤ M2 →
+          0 ≤ (n1 + n2) * (n2 * M1 + n1 * M2) ∧
+            (n1 + n2) * (n2 * M1 + n1 * M2) ≤
+              (n1 + n2) * (n2 * M1 + n1 * M2) + (n2 * U1 - n1 * U2) * (n2 * U1 - n1 * U2)
+info: Checks.lean:88:0: 'LanternV728AdaptiveMmrTree.mmr_chan_parallel_variance_monotone' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:89:0: LanternV728AdaptiveMmrTree.astra_m2_block_moment_annihilation : ∀ (u a : Int),
+  a + -a + -a + a = 0 ∧
+    -1 * a + 0 * -a + 0 * -a + 1 * a = 0 ∧
+      u * a + (u + 1) * -a + (u + 2) * -a + (u + 3) * a = 0 ∧
+        a * a + -a * -a + -a * -a + a * a = -a * -a + a * a + a * a + -a * -a ∧
+          -1 * -1 * a + 0 * 0 * -a + 0 * 0 * -a + 1 * 1 * a = 2 * a
+info: Checks.lean:89:0: 'LanternV728AdaptiveMmrTree.astra_m2_block_moment_annihilation' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:90:0: LanternV728AdaptiveMmrTree.astra_10pct_opening_threshold_iff : ∀ (s U : Int),
+  0 ≤ U →
+    (LanternV728AdaptiveMmrTree.maxZ (10 * (s - U) - LanternV728AdaptiveMmrTree.absZ (s - U))
+          (10 * (s + U) - LanternV728AdaptiveMmrTree.absZ (s + U)) ≤
+        LanternV728AdaptiveMmrTree.minZ (10 * (s - U) + LanternV728AdaptiveMmrTree.absZ (s - U))
+          (10 * (s + U) + LanternV728AdaptiveMmrTree.absZ (s + U)) ↔
+      10 * U ≤ LanternV728AdaptiveMmrTree.absZ s)
+info: Checks.lean:90:0: 'LanternV728AdaptiveMmrTree.astra_10pct_opening_threshold_iff' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:91:0: LanternV728AdaptiveMmrTree.astra_signed_sum_disjoint_10pct : ∀ (q z S' : Int),
+  0 < q →
+    S' = -3 ∨ S' = -1 ∨ S' = 3 →
+      LanternV728AdaptiveMmrTree.absZ (10 * z - 10 * q) ≤ q →
+        LanternV728AdaptiveMmrTree.absZ (10 * z - 10 * S' * q) ≤ LanternV728AdaptiveMmrTree.absZ S' * q → False
+info: Checks.lean:91:0: 'LanternV728AdaptiveMmrTree.astra_signed_sum_disjoint_10pct' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:92:0: LanternV728AdaptiveMmrTree.astra_appendable_suffix_separation : ∀ (x y q z : Int),
+  0 < q →
+    x + 2 ≤ y →
+      LanternV728AdaptiveMmrTree.absZ (10 * z - 10 * (x + (1 - y)) * q) ≤
+          LanternV728AdaptiveMmrTree.absZ (x + (1 - y)) * q →
+        LanternV728AdaptiveMmrTree.absZ (10 * z - 10 * (y + (1 - y)) * q) ≤
+            LanternV728AdaptiveMmrTree.absZ (y + (1 - y)) * q →
+          False
+info: Checks.lean:92:0: 'LanternV728AdaptiveMmrTree.astra_appendable_suffix_separation' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:93:0: LanternV728AdaptiveMmrTree.astra_binomial_moment_inversion_m2 : ∀ (V0 V1 V2 r : Int),
+  have C0 := V0 + V1 + V2;
+  have C1 := V1 + 2 * V2;
+  have C2 := V2;
+  C0 - C1 + C2 = V0 ∧ C1 - 2 * C2 = V1 ∧ C2 = V2 ∧ V0 + r * V1 + r * r * V2 = C0 + (r - 1) * C1 + (r - 1) * (r - 1) * C2
+info: Checks.lean:93:0: 'LanternV728AdaptiveMmrTree.astra_binomial_moment_inversion_m2' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:94:0: LanternV728AdaptiveMmrTree.direct_bin_histogram_residual_enclosure_sound : ∀ (w w_mid δ v M : Int),
+  0 ≤ δ →
+    0 ≤ M →
+      LanternV728AdaptiveMmrTree.absZ (w - w_mid) ≤ δ →
+        LanternV728AdaptiveMmrTree.absZ v ≤ M → LanternV728AdaptiveMmrTree.absZ (w * v - w_mid * v) ≤ δ * M
+info: Checks.lean:94:0: 'LanternV728AdaptiveMmrTree.direct_bin_histogram_residual_enclosure_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:95:0: LanternV728AdaptiveMmrTree.adaptive_mmr_subtree_skip_preserves_10pct_gate : ∀ (Y Y_hat E_skip E_round : Int),
+  LanternV728AdaptiveMmrTree.absZ (Y_hat - Y) ≤ E_skip + E_round →
+    11 * (E_skip + E_round) ≤ Y_hat → 10 * LanternV728AdaptiveMmrTree.absZ (Y_hat - Y) ≤ Y
+info: Checks.lean:95:0: 'LanternV728AdaptiveMmrTree.adaptive_mmr_subtree_skip_preserves_10pct_gate' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:98:0: LanternV729CrossPageCancellation.same_key_precancel_shrinks_interval_sound : ∀ (p n t L U F : Int),
+  0 ≤ t →
+    t ≤ p →
+      t ≤ n →
+        L ≤ F →
+          F ≤ U →
+            have p' := p - t;
+            have n' := n - t;
+            (p' - n') * F = (p - n) * F ∧
+              (p' * L - n' * U ≤ (p - n) * F ∧ (p - n) * F ≤ p' * U - n' * L) ∧
+                (p * L - n * U ≤ p' * L - n' * U ∧ p' * U - n' * L ≤ p * U - n * L) ∧
+                  p * U - n * L - (p * L - n * U) - (p' * U - n' * L - (p' * L - n' * U)) = 2 * t * (U - L) ∧
+                    0 ≤ 2 * t * (U - L)
+info: Checks.lean:98:0: 'LanternV729CrossPageCancellation.same_key_precancel_shrinks_interval_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:99:0: LanternV729CrossPageCancellation.monotone_divided_diff_subinterval_hull_sound : ∀
+  (L_lo U_lo F_lo L_hi U_hi F_hi F_k L_glob U_glob : Int),
+  L_lo ≤ F_lo →
+    F_lo ≤ U_lo →
+      L_hi ≤ F_hi →
+        F_hi ≤ U_hi →
+          F_lo ≤ F_k ∧ F_k ≤ F_hi ∨ F_hi ≤ F_k ∧ F_k ≤ F_lo →
+            L_glob ≤ L_lo →
+              L_glob ≤ L_hi →
+                U_lo ≤ U_glob →
+                  U_hi ≤ U_glob →
+                    (LanternV729CrossPageCancellation.minZ L_lo L_hi ≤ F_k ∧
+                        F_k ≤ LanternV729CrossPageCancellation.maxZ U_lo U_hi) ∧
+                      L_glob ≤ LanternV729CrossPageCancellation.minZ L_lo L_hi ∧
+                        LanternV729CrossPageCancellation.maxZ U_lo U_hi ≤ U_glob
+info: Checks.lean:99:0: 'LanternV729CrossPageCancellation.monotone_divided_diff_subinterval_hull_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:100:0: LanternV729CrossPageCancellation.outward_knot_avoidance_preserves_containment : ∀ (F : Int → Int)
+  (lo_k hi_k x_lo x_hi k L_lo U_lo L_hi U_hi : Int),
+  x_lo ≤ lo_k →
+    hi_k ≤ x_hi →
+      lo_k ≤ k →
+        k ≤ hi_k →
+          L_lo ≤ F x_lo →
+            F x_lo ≤ U_lo →
+              L_hi ≤ F x_hi →
+                F x_hi ≤ U_hi →
+                  ((∀ (a b : Int), a ≤ b → F a ≤ F b) ∨ ∀ (a b : Int), a ≤ b → F b ≤ F a) →
+                    (x_lo ≤ k ∧ k ≤ x_hi) ∧
+                      LanternV729CrossPageCancellation.minZ L_lo L_hi ≤ F k ∧
+                        F k ≤ LanternV729CrossPageCancellation.maxZ U_lo U_hi
+info: Checks.lean:100:0: 'LanternV729CrossPageCancellation.outward_knot_avoidance_preserves_containment' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:101:0: LanternV729CrossPageCancellation.closed_512B_crosspage_zero_pigeonhole_obstruction : ∀ (node_bytes key_axes : Nat),
+  1 ≤ node_bytes →
+    2 * node_bytes ≤ key_axes →
+      ∀ (enc : Fin (241 ^ key_axes) → Fin (2 ^ (8 * node_bytes))), ∃ a b, a ≠ b ∧ enc a = enc b
+info: Checks.lean:101:0: 'LanternV729CrossPageCancellation.closed_512B_crosspage_zero_pigeonhole_obstruction' depends on axioms: [propext,
+ Quot.sound]
+info: Checks.lean:104:0: LanternV7291CrewSynergyProofs.desktop_paired_slack_exclusion_sound : ∀ (F_Z : Int) (slacks : List Int),
+  2 * F_Z = -99 * LanternV7291CrewSynergyProofs.sumSq slacks →
+    F_Z ≤ 0 ∧ ((∃ v, v ∈ slacks ∧ v ≠ 0) → F_Z < 0) ∧ ((∀ (v : Int), v ∈ slacks → v = 0) → F_Z = 0)
+info: Checks.lean:104:0: 'LanternV7291CrewSynergyProofs.desktop_paired_slack_exclusion_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:105:0: LanternV7291CrewSynergyProofs.desktop_nearest_vector_weighted_l2_height_bound : ∀ (D_star N Q S_d S_w Z V_sq : Int),
+  0 < D_star →
+    S_w = Q - 2 * Z * N + D_star * (Z * Z) →
+      S_d ≤ S_w → (N - D_star * Z) * (N - D_star * Z) ≤ N * N → Q ≤ D_star * V_sq → S_d ≤ D_star * V_sq
+info: Checks.lean:105:0: 'LanternV7291CrewSynergyProofs.desktop_nearest_vector_weighted_l2_height_bound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:106:0: LanternV7291CrewSynergyProofs.packed_k4_k8_outward_logit_enclosure_sound : ∀ (terms : List (Int × Int × Int × Int)),
+  (∀ (t : Int × Int × Int × Int),
+      t ∈ terms → LanternV7291CrewSynergyProofs.absZ (t.snd.fst - t.snd.snd.fst) ≤ t.snd.snd.snd) →
+    LanternV7291CrewSynergyProofs.absZ (LanternV7291CrewSynergyProofs.dotDiff terms) ≤
+      LanternV7291CrewSynergyProofs.radSum terms
+info: Checks.lean:106:0: 'LanternV7291CrewSynergyProofs.packed_k4_k8_outward_logit_enclosure_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:107:0: LanternV7291CrewSynergyProofs.progressive_k4_k8_vonly_monotone_refinement_sound : ∀
+  (s4_lo s4_hi s8_lo s8_hi sr_lo sr_hi s_true E4 E8 Er Y_hat : Int),
+  s4_lo ≤ s8_lo →
+    s8_lo ≤ sr_lo →
+      sr_lo ≤ s_true →
+        s_true ≤ sr_hi →
+          sr_hi ≤ s8_hi →
+            s8_hi ≤ s4_hi →
+              Er ≤ E8 →
+                E8 ≤ E4 →
+                  (s4_lo ≤ s_true ∧ s_true ≤ s4_hi) ∧
+                    (s8_lo ≤ s_true ∧ s_true ≤ s8_hi) ∧
+                      (sr_hi - sr_lo ≤ s8_hi - s8_lo ∧ s8_hi - s8_lo ≤ s4_hi - s4_lo) ∧
+                        (11 * E4 ≤ Y_hat → 11 * E8 ≤ Y_hat ∧ 11 * Er ≤ Y_hat)
+info: Checks.lean:107:0: 'LanternV7291CrewSynergyProofs.progressive_k4_k8_vonly_monotone_refinement_sound' depends on axioms: [propext,
+ Quot.sound]
+info: Checks.lean:108:0: LanternV7291CrewSynergyProofs.astra_v23_sparse_key_exact_grouping_sound : ∀ (w : Int → Int) (k0 : Int)
+  (ts : List (Int × Int)),
+  LanternV7291CrewSynergyProofs.weightedGroup w k0 ts = w k0 * LanternV7291CrewSynergyProofs.groupSum k0 ts ∧
+    (LanternV7291CrewSynergyProofs.groupSum k0 ts = 0 → LanternV7291CrewSynergyProofs.weightedGroup w k0 ts = 0)
+info: Checks.lean:108:0: 'LanternV7291CrewSynergyProofs.astra_v23_sparse_key_exact_grouping_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:111:0: LanternAbelPrefix.abel_prefix_with_boundary_sound : ∀ (cs : List Int),
+  cs ≠ [] →
+    ∀ (u s : Int),
+      have bs := LanternAbelPrefix.abelPrefixDropLast cs;
+      bs.length + 1 = cs.length ∧
+        LanternAbelPrefix.addToLast (LanternAbelPrefix.listSum cs) (LanternAbelPrefix.mulOneSubXAux 0 bs) = cs ∧
+          LanternAbelPrefix.homEval cs u s =
+              (s - u) * LanternAbelPrefix.homEval bs u s + LanternAbelPrefix.listSum cs * u ^ (cs.length - 1) ∧
+            LanternAbelPrefix.polyEval cs u =
+              (1 - u) * LanternAbelPrefix.polyEval bs u + LanternAbelPrefix.listSum cs * u ^ (cs.length - 1)
+info: Checks.lean:111:0: 'LanternAbelPrefix.abel_prefix_with_boundary_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:112:0: LanternAbelPrefix.abel_general_weight_summation_by_parts : ∀ (W : Nat → Int) (cs : List Int),
+  cs ≠ [] →
+    have bs := LanternAbelPrefix.abelPrefixDropLast cs;
+    LanternAbelPrefix.weightedSumAt W 0 cs =
+        LanternAbelPrefix.diffWeightedSumAt W 0 bs + LanternAbelPrefix.listSum cs * W (cs.length - 1) ∧
+      (LanternAbelPrefix.listSum cs = 0 →
+        LanternAbelPrefix.weightedSumAt W 0 cs = LanternAbelPrefix.diffWeightedSumAt W 0 bs)
+info: Checks.lean:112:0: 'LanternAbelPrefix.abel_general_weight_summation_by_parts' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:113:0: LanternAbelPrefix.abel_zero_sum_terminal_cancellation : ∀ (cs : List Int),
+  cs ≠ [] →
+    LanternAbelPrefix.listSum cs = 0 →
+      ∀ (u s : Int),
+        have bs := LanternAbelPrefix.abelPrefixDropLast cs;
+        LanternAbelPrefix.mulOneSubXAux 0 bs = cs ∧
+          LanternAbelPrefix.homEval cs u s = (s - u) * LanternAbelPrefix.homEval bs u s ∧
+            LanternAbelPrefix.polyEval cs u = (1 - u) * LanternAbelPrefix.polyEval bs u ∧
+              (LanternAbelPrefix.hasNonZero cs = true → 2 ≤ cs.length ∧ LanternAbelPrefix.hasNonZero bs = true)
+info: Checks.lean:113:0: 'LanternAbelPrefix.abel_zero_sum_terminal_cancellation' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:114:0: LanternAbelPrefix.abel_iterated_difference_extraction_sound : ∀ (p : Nat) (cs bs : List Int),
+  LanternAbelPrefix.iterAbelExtract p cs = some bs →
+    ∀ (u s : Int),
+      bs.length + p = cs.length ∧
+        LanternAbelPrefix.iterMulOneSubX p bs = cs ∧
+          LanternAbelPrefix.homEval cs u s = (s - u) ^ p * LanternAbelPrefix.homEval bs u s ∧
+            LanternAbelPrefix.polyEval cs u = (1 - u) ^ p * LanternAbelPrefix.polyEval bs u
+info: Checks.lean:114:0: 'LanternAbelPrefix.abel_iterated_difference_extraction_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:115:0: LanternAbelPrefix.abel_v24_selector_and_factor_shrink_sound : ∀ (layers : Nat) (normCap : Int) (cs : List Int),
+  LanternAbelPrefix.l1Norm cs ≤ normCap →
+    ∀ (u s : Int),
+      have sel := LanternAbelPrefix.abelSelectBest layers normCap cs;
+      (sel.fst ≤ layers ∧ LanternAbelPrefix.l1Norm sel.snd ≤ normCap) ∧
+        (sel.snd.length + sel.fst = cs.length ∧ LanternAbelPrefix.iterMulOneSubX sel.fst sel.snd = cs) ∧
+          (LanternAbelPrefix.homEval cs u s = (s - u) ^ sel.fst * LanternAbelPrefix.homEval sel.snd u s ∧
+              LanternAbelPrefix.polyEval cs u = (1 - u) ^ sel.fst * LanternAbelPrefix.polyEval sel.snd u) ∧
+            (LanternAbelPrefix.listSum cs ≠ 0 → sel = (0, cs)) ∧
+              (31 * LanternAbelPrefix.absZ (s - u) ≤ s →
+                31 ^ sel.fst * LanternAbelPrefix.absZ ((s - u) ^ sel.fst) ≤ s ^ sel.fst)
+info: Checks.lean:115:0: 'LanternAbelPrefix.abel_v24_selector_and_factor_shrink_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:118:0: LanternOutwardInterval.outward_signed_interval_mul_sound : ∀ (S_x S_y Q l h dl dh x y : Int),
+  0 < S_x →
+    0 < S_y →
+      0 < Q →
+        S_x * l ≤ x →
+          x ≤ S_x * h →
+            S_y * dl ≤ y →
+              y ≤ S_y * dh →
+                have lo4 := LanternOutwardInterval.min4 (l * dl) (l * dh) (h * dl) (h * dh);
+                have hi4 := LanternOutwardInterval.max4 (l * dl) (l * dh) (h * dl) (h * dh);
+                have out := LanternOutwardInterval.outwardMul4 Q (l, h) (dl, dh);
+                (S_x * S_y * lo4 ≤ x * y ∧ x * y ≤ S_x * S_y * hi4) ∧
+                  (S_x * S_y * Q * out.fst ≤ x * y ∧ x * y ≤ S_x * S_y * Q * out.snd) ∧ out.fst ≤ out.snd
+info: Checks.lean:118:0: 'LanternOutwardInterval.outward_signed_interval_mul_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:119:0: LanternOutwardInterval.delta_pair_fixed_sign_sound_and_straddle_boundary : ∀ (Q l h dl dh : Int),
+  l ≤ h →
+    dl ≤ dh →
+      0 ≤ dl ∨ dh ≤ 0 →
+        LanternOutwardInterval.deltaPairFast Q (l, h) dl dh = LanternOutwardInterval.outwardMul4 Q (l, h) (dl, dh) ∧
+          LanternOutwardInterval.outwardMul4 1 (-10, 10) (-1, 2) = (-20, 20) ∧
+            LanternOutwardInterval.deltaPairFast 1 (-10, 10) (-1) 2 = (-10, 10)
+info: Checks.lean:119:0: 'LanternOutwardInterval.delta_pair_fixed_sign_sound_and_straddle_boundary' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:120:0: LanternOutwardInterval.signed_linear_comb_enclosure_sound : ∀ (S W err val_true : Int)
+  (terms : List (Int × Int × Int × Int)),
+  0 < S →
+    0 < W →
+      (∀ (t : Int × Int × Int × Int), t ∈ terms → S * t.snd.fst ≤ t.snd.snd.snd ∧ t.snd.snd.snd ≤ S * t.snd.snd.fst) →
+        LanternOutwardInterval.absZ (val_true - LanternOutwardInterval.linCombTrue terms) ≤ S * err →
+          have lo := LanternOutwardInterval.linCombLo terms;
+          have hi := LanternOutwardInterval.linCombHi terms;
+          have out_lo := LanternOutwardInterval.divFloor (lo - err) W;
+          have out_hi := LanternOutwardInterval.divCeil (hi + err) W;
+          (S * lo ≤ LanternOutwardInterval.linCombTrue terms ∧ LanternOutwardInterval.linCombTrue terms ≤ S * hi) ∧
+            S * W * out_lo ≤ val_true ∧ val_true ≤ S * W * out_hi
+info: Checks.lean:120:0: 'LanternOutwardInterval.signed_linear_comb_enclosure_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:121:0: LanternOutwardInterval.box_32corner_delivered_word_rel_err_sound : ∀ (U S : Int) (box : LanternOutwardInterval.Box5)
+  (truth : LanternOutwardInterval.Vec5) (z : LanternOutwardInterval.Vec4),
+  0 < U →
+    LanternOutwardInterval.SealContainmentPremise S box truth →
+      LanternOutwardInterval.Gate32Certificate U box z →
+        0 < truth.d ∧
+          100 * LanternOutwardInterval.relErrSqLHS U truth.d truth.n z ≤ LanternOutwardInterval.relErrSqRHS U truth.n ∧
+            (truth.n = { x1 := 0, x2 := 0, x3 := 0, x4 := 0 } → z = { x1 := 0, x2 := 0, x3 := 0, x4 := 0 })
+info: Checks.lean:121:0: 'LanternOutwardInterval.box_32corner_delivered_word_rel_err_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:122:0: LanternOutwardInterval.outward_execution_width_1023bit_sound : ∀ (y_err v_ep d_ep : Int) (s : Nat)
+  (box : LanternOutwardInterval.Box5) (z : LanternOutwardInterval.Vec4),
+  LanternOutwardInterval.absZ y_err ≤ 56 * 2 ^ 38 * LanternOutwardInterval.W18 →
+    s ≤ 184 →
+      LanternOutwardInterval.absZ v_ep < 2 ^ 230 →
+        LanternOutwardInterval.absZ d_ep ≤ 2 ^ 128 →
+          LanternOutwardInterval.WidthExecutionPremise box z →
+            LanternOutwardInterval.W18 < 2 ^ 89 ∧
+              LanternOutwardInterval.FitsMagBits 511 (y_err * 2 ^ s) ∧
+                LanternOutwardInterval.FitsMagBits 358 (v_ep * d_ep) ∧
+                  LanternOutwardInterval.FitsMagBits 1023 (LanternOutwardInterval.gateFaceLHS (2 ^ 133) box.dLo box z) ∧
+                    LanternOutwardInterval.FitsMagBits 1023
+                        (LanternOutwardInterval.gateFaceLHS (2 ^ 133) box.dHi box z) ∧
+                      LanternOutwardInterval.FitsMagBits 1023 (LanternOutwardInterval.gateFaceRHS box.dLo z) ∧
+                        LanternOutwardInterval.FitsMagBits 1023 (LanternOutwardInterval.gateFaceRHS box.dHi z)
+info: Checks.lean:122:0: 'LanternOutwardInterval.outward_execution_width_1023bit_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:123:0: LanternOutwardInterval.separated_seal_containment_width_composition : ∀ (S : Int) (box : LanternOutwardInterval.Box5)
+  (truth : LanternOutwardInterval.Vec5) (z : LanternOutwardInterval.Vec4),
+  LanternOutwardInterval.SealContainmentPremise S box truth →
+    LanternOutwardInterval.Gate32Certificate (2 ^ 133) box z →
+      LanternOutwardInterval.WidthExecutionPremise box z →
+        (0 < truth.d ∧
+            100 * LanternOutwardInterval.relErrSqLHS (2 ^ 133) truth.d truth.n z ≤
+              LanternOutwardInterval.relErrSqRHS (2 ^ 133) truth.n) ∧
+          LanternOutwardInterval.FitsMagBits 1023 (LanternOutwardInterval.gateFaceLHS (2 ^ 133) box.dLo box z) ∧
+            LanternOutwardInterval.FitsMagBits 1023 (LanternOutwardInterval.gateFaceLHS (2 ^ 133) box.dHi box z) ∧
+              LanternOutwardInterval.FitsMagBits 1023 (LanternOutwardInterval.gateFaceRHS box.dLo z) ∧
+                LanternOutwardInterval.FitsMagBits 1023 (LanternOutwardInterval.gateFaceRHS box.dHi z)
+info: Checks.lean:123:0: 'LanternOutwardInterval.separated_seal_containment_width_composition' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:124:0: LanternOutwardInterval.unsound_seal_passes_layout_and_gate_witness : ∃ box_bad truth_raw z_deliv,
+  LanternOutwardInterval.WidthExecutionPremise box_bad z_deliv ∧
+    LanternOutwardInterval.Gate32Certificate (2 ^ 133) box_bad z_deliv ∧
+      ¬LanternOutwardInterval.SealContainmentPremise 1 box_bad truth_raw ∧
+        ¬100 * LanternOutwardInterval.relErrSqLHS (2 ^ 133) truth_raw.d truth_raw.n z_deliv ≤
+            LanternOutwardInterval.relErrSqRHS (2 ^ 133) truth_raw.n
+info: Checks.lean:124:0: 'LanternOutwardInterval.unsound_seal_passes_layout_and_gate_witness' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:127:0: LanternHistogramNesting.conditional_subinterval_hull_nesting_preserved : ∀
+  (L_lo U_lo F_lo L_hi U_hi F_hi F_k L_glob U_glob : Int),
+  L_lo ≤ F_lo →
+    F_lo ≤ U_lo →
+      L_hi ≤ F_hi →
+        F_hi ≤ U_hi →
+          F_lo ≤ F_k ∧ F_k ≤ F_hi ∨ F_hi ≤ F_k ∧ F_k ≤ F_lo →
+            L_glob ≤ L_lo →
+              L_glob ≤ L_hi →
+                U_lo ≤ U_glob →
+                  U_hi ≤ U_glob →
+                    (LanternHistogramNesting.minZ L_lo L_hi ≤ F_k ∧ F_k ≤ LanternHistogramNesting.maxZ U_lo U_hi) ∧
+                      L_glob ≤ LanternHistogramNesting.minZ L_lo L_hi ∧ LanternHistogramNesting.maxZ U_lo U_hi ≤ U_glob
+info: Checks.lean:127:0: 'LanternHistogramNesting.conditional_subinterval_hull_nesting_preserved' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:128:0: LanternHistogramNesting.pre_rounded_subinterval_enclosure_and_widening_witness : ∀ (R W T p n A B V_true : Int),
+  0 < R →
+    0 < W →
+      0 ≤ p →
+        0 ≤ n →
+          T * W + p * A - n * B ≤ V_true →
+            V_true ≤ T * W + p * B - n * A →
+              have L_pre :=
+                LanternHistogramNesting.divFloor
+                  (T + p * LanternHistogramNesting.divFloor A W - n * LanternHistogramNesting.divCeil B W) R;
+              have U_pre :=
+                LanternHistogramNesting.divCeil
+                  (T + p * LanternHistogramNesting.divCeil B W - n * LanternHistogramNesting.divFloor A W) R;
+              have L_cs := LanternHistogramNesting.divFloor (T * W + p * A - n * B) (R * W);
+              have U_cs := LanternHistogramNesting.divCeil (T * W + p * B - n * A) (R * W);
+              (R * W * L_pre ≤ V_true ∧ V_true ≤ R * W * U_pre) ∧
+                (R * W * L_cs ≤ V_true ∧ V_true ≤ R * W * U_cs) ∧
+                  (L_pre ≤ L_cs ∧ U_cs ≤ U_pre) ∧
+                    LanternHistogramNesting.divFloor
+                          (0 + 2 * LanternHistogramNesting.divFloor 2 3 - 2 * LanternHistogramNesting.divCeil 1 3) 2 <
+                        LanternHistogramNesting.divFloor (0 * 3 + 2 * 2 - 2 * 1) (2 * 3) ∧
+                      LanternHistogramNesting.divCeil (0 * 3 + 2 * 1 - 2 * 2) (2 * 3) <
+                        LanternHistogramNesting.divCeil
+                          (0 + 2 * LanternHistogramNesting.divCeil 1 3 - 2 * LanternHistogramNesting.divFloor 2 3) 2
+info: Checks.lean:128:0: 'LanternHistogramNesting.pre_rounded_subinterval_enclosure_and_widening_witness' depends on axioms: [propext,
+ Quot.sound]
+info: Checks.lean:129:0: LanternHistogramNesting.checked_intersection_unconditional_nesting_sound : ∀
+  (S L_glob U_glob L_tight U_tight x_true : Int),
+  0 < S →
+    S * L_glob ≤ x_true →
+      x_true ≤ S * U_glob →
+        S * L_tight ≤ x_true →
+          x_true ≤ S * U_tight →
+            have L_int := LanternHistogramNesting.maxZ L_glob L_tight;
+            have U_int := LanternHistogramNesting.minZ U_glob U_tight;
+            L_int ≤ U_int ∧
+              (S * L_int ≤ x_true ∧ x_true ≤ S * U_int) ∧
+                (L_glob ≤ L_int ∧ U_int ≤ U_glob) ∧
+                  (L_tight ≤ L_int ∧ U_int ≤ U_tight) ∧
+                    U_int - L_int ≤ LanternHistogramNesting.minZ (U_glob - L_glob) (U_tight - L_tight)
+info: Checks.lean:129:0: 'LanternHistogramNesting.checked_intersection_unconditional_nesting_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:130:0: LanternHistogramNesting.common_scale_monotone_hull_unconditional_nesting_sound : ∀ (D_common : Int)
+  (N_L N_U : Int → Int) (g_lo x_lo k x_hi g_hi F_k T_lo T_true T_hi p n t : Int),
+  0 < D_common →
+    g_lo ≤ x_lo ∧ x_lo ≤ k ∧ k ≤ x_hi ∧ x_hi ≤ g_hi →
+      N_L k ≤ F_k ∧ F_k ≤ N_U k →
+        ((∀ (a b : Int), a ≤ b → N_L a ≤ N_L b ∧ N_U a ≤ N_U b) ∨
+            ∀ (a b : Int), a ≤ b → N_L b ≤ N_L a ∧ N_U b ≤ N_U a) →
+          T_lo ≤ T_true ∧ T_true ≤ T_hi →
+            0 ≤ t →
+              t ≤ p →
+                t ≤ n →
+                  have p' := p - t;
+                  have n' := n - t;
+                  have H_loc_L := LanternHistogramNesting.minZ (N_L x_lo) (N_L x_hi);
+                  have H_loc_U := LanternHistogramNesting.maxZ (N_U x_lo) (N_U x_hi);
+                  have H_glob_L := LanternHistogramNesting.minZ (N_L g_lo) (N_L g_hi);
+                  have H_glob_U := LanternHistogramNesting.maxZ (N_U g_lo) (N_U g_hi);
+                  have L_tight_cs := LanternHistogramNesting.divFloor (T_lo + p' * H_loc_L - n' * H_loc_U) D_common;
+                  have U_tight_cs := LanternHistogramNesting.divCeil (T_hi + p' * H_loc_U - n' * H_loc_L) D_common;
+                  have L_glob_cs := LanternHistogramNesting.divFloor (T_lo + p * H_glob_L - n * H_glob_U) D_common;
+                  have U_glob_cs := LanternHistogramNesting.divCeil (T_hi + p * H_glob_U - n * H_glob_L) D_common;
+                  have V_true := T_true + (p - n) * F_k;
+                  (D_common * L_tight_cs ≤ V_true ∧ V_true ≤ D_common * U_tight_cs) ∧
+                    L_glob_cs ≤ L_tight_cs ∧ U_tight_cs ≤ U_glob_cs
+info: Checks.lean:130:0: 'LanternHistogramNesting.common_scale_monotone_hull_unconditional_nesting_sound' depends on axioms: [propext,
+ Quot.sound]
+info: Checks.lean:131:0: LanternHistogramNesting.cobalt_1m_packed_histogram_arena_sound : (13 * 257 * 20 = 66820 ∧
+    65536 < 66820 ∧ 66820 - 65536 = 1284) ∧
+  (LanternHistogramNesting.totalPeakBytes 13 = 50629 ∧
+      LanternHistogramNesting.totalPeakBytes 13 + 257 * 20 = 55769 ∧ 55769 + 4096 ≤ 65536 ∧ 65536 - 55769 = 9767) ∧
+    (∀ (j n : Nat) (S : Int),
+        j < 13 →
+          n ≤ 2 ^ (7 + j) →
+            LanternHistogramNesting.absZ S ≤ 128 * ↑n →
+              n < 2 ^ (8 * LanternHistogramNesting.peakCountBytes j) ∧
+                -2 ^ (8 * LanternHistogramNesting.peakSumBytes j - 1) ≤ S ∧
+                  S ≤ 2 ^ (8 * LanternHistogramNesting.peakSumBytes j - 1) - 1) ∧
+      ∀ (n : Nat) (S : Int),
+        n ≤ 2 ^ 20 → LanternHistogramNesting.absZ S ≤ 128 * ↑n → n < 2 ^ 32 ∧ -2 ^ 31 ≤ S ∧ S ≤ 2 ^ 31 - 1
+info: Checks.lean:131:0: 'LanternHistogramNesting.cobalt_1m_packed_histogram_arena_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:134:0: LanternV7212SuperPageAndTick127.superpage_axis_box_encloses_all_children : ∀ (q K_t : List Int) (p0 : List (Int × Int))
+  (pRest : List (List (Int × Int))) (pBox : List (Int × Int)),
+  (∀ (b : List (Int × Int)), b ∈ p0 :: pRest → b.length = q.length) →
+    pBox ∈ p0 :: pRest →
+      LanternV7212SuperPageAndTick127.keyInAxisBoxB K_t pBox = true →
+        have hullG := LanternV7212SuperPageAndTick127.superpageAxisHull p0 pRest;
+        (hullG.length = q.length ∧
+            LanternV7212SuperPageAndTick127.boxSubsumesB hullG pBox = true ∧
+              LanternV7212SuperPageAndTick127.keyInAxisBoxB K_t hullG = true) ∧
+          (LanternV7212SuperPageAndTick127.boxScoreLo q hullG ≤ LanternV7212SuperPageAndTick127.boxScoreLo q pBox ∧
+              LanternV7212SuperPageAndTick127.boxScoreHi q pBox ≤ LanternV7212SuperPageAndTick127.boxScoreHi q hullG) ∧
+            LanternV7212SuperPageAndTick127.boxScoreLo q hullG ≤ LanternV7212SuperPageAndTick127.dotVec q K_t ∧
+              LanternV7212SuperPageAndTick127.dotVec q K_t ≤ LanternV7212SuperPageAndTick127.boxScoreHi q hullG
+info: Checks.lean:134:0: 'LanternV7212SuperPageAndTick127.superpage_axis_box_encloses_all_children' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:135:0: LanternV7212SuperPageAndTick127.global_max_lower_bound_from_hot_and_superpages : ∀ (h0 : Int) (hRest : List Int)
+  (slo0 shi0 : Int) (supRest : List (Int × Int)) (s0 : Int) (sRest : List Int) (W : Int → Int),
+  (∀ (h : Int), h ∈ h0 :: hRest → ∃ s, s ∈ s0 :: sRest ∧ h ≤ s) →
+    (∀ (g : Int × Int), g ∈ (slo0, shi0) :: supRest → ∃ s, s ∈ s0 :: sRest ∧ g.fst ≤ s) →
+      (∀ (a b : Int), a ≤ b → W a ≤ W b) →
+        have hotMaxLo := LanternV7212SuperPageAndTick127.listMaxNE h0 hRest;
+        have supMaxLo := LanternV7212SuperPageAndTick127.listMaxNE slo0 (List.map Prod.fst supRest);
+        have M_lo := LanternV7212SuperPageAndTick127.maxZ hotMaxLo supMaxLo;
+        have M_true := LanternV7212SuperPageAndTick127.listMaxNE s0 sRest;
+        (hotMaxLo ≤ M_true ∧ supMaxLo ≤ M_true ∧ M_lo ≤ M_true) ∧
+          ∀ (S_lo S_hi s_t : Int),
+            s_t ∈ s0 :: sRest →
+              S_lo ≤ s_t →
+                s_t ≤ S_hi →
+                  s_t - M_true ≤ LanternV7212SuperPageAndTick127.minZ 0 (S_hi - M_lo) ∧
+                    LanternV7212SuperPageAndTick127.minZ 0 (S_hi - M_lo) ≤ S_hi - M_lo ∧
+                      W (s_t - M_true) ≤ W (S_hi - M_lo)
+info: Checks.lean:135:0: 'LanternV7212SuperPageAndTick127.global_max_lower_bound_from_hot_and_superpages' depends on axioms: [propext,
+ Quot.sound]
+info: Checks.lean:136:0: LanternV7212SuperPageAndTick127.superpage_zero_center_omission_and_needle_safety : ∀ (d : Nat) (U_sup tau_box : Int)
+  (pg0 : Int × List (Int × List Int)) (pgRest : List (Int × List (Int × List Int))) (q K_needle : List Int)
+  (box0 : List (Int × Int)) (boxRest : List (List (Int × Int))) (pNeedle : List (Int × Int)),
+  (∀ (p : Int × List (Int × List Int)),
+      p ∈ pg0 :: pgRest →
+        0 ≤ p.fst ∧
+          ∀ (t : Int × List Int),
+            t ∈ p.snd →
+              t.snd.length = d ∧ 0 ≤ t.fst ∧ LanternV7212SuperPageAndTick127.vecNormSq t.snd ≤ p.fst * p.fst) →
+    LanternV7212SuperPageAndTick127.superpageWeightSum (pg0 :: pgRest) ≤ U_sup →
+      (∀ (b : List (Int × Int)), b ∈ box0 :: boxRest → b.length = q.length) →
+        pNeedle ∈ box0 :: boxRest →
+          LanternV7212SuperPageAndTick127.keyInAxisBoxB K_needle pNeedle = true →
+            tau_box < LanternV7212SuperPageAndTick127.dotVec q K_needle →
+              have vmaxSup := LanternV7212SuperPageAndTick127.listMaxNE pg0.fst (List.map Prod.fst pgRest);
+              have omittedVec := LanternV7212SuperPageAndTick127.superpageZeroCenterSum d (pg0 :: pgRest);
+              have hullG := LanternV7212SuperPageAndTick127.superpageAxisHull box0 boxRest;
+              (0 ≤ vmaxSup ∧
+                  omittedVec.length = d ∧
+                    LanternV7212SuperPageAndTick127.vecNormSq omittedVec ≤ U_sup * vmaxSup * (U_sup * vmaxSup)) ∧
+                LanternV7212SuperPageAndTick127.dotVec q K_needle ≤ LanternV7212SuperPageAndTick127.boxScoreHi q hullG ∧
+                  tau_box < LanternV7212SuperPageAndTick127.boxScoreHi q hullG ∧
+                    ¬LanternV7212SuperPageAndTick127.boxScoreHi q hullG ≤ tau_box
+info: Checks.lean:136:0: 'LanternV7212SuperPageAndTick127.superpage_zero_center_omission_and_needle_safety' depends on axioms: [propext,
+ Quot.sound]
+info: Checks.lean:137:0: LanternV7212SuperPageAndTick127.parallel_threshold_partition_budget_sound : ∀ (tau tau' B : Int)
+  (pages : List LanternV7212SuperPageAndTick127.PageCandidate),
+  (∀ (p : LanternV7212SuperPageAndTick127.PageCandidate), p ∈ pages → 0 ≤ p.err ∧ p.err ≤ p.cost) →
+    tau ≤ tau' →
+      have A := LanternV7212SuperPageAndTick127.activePages tau pages;
+      have O := LanternV7212SuperPageAndTick127.omittedPages tau pages;
+      ((∀ (p : LanternV7212SuperPageAndTick127.PageCandidate), p ∈ A ↔ p ∈ pages ∧ tau < p.cost) ∧
+          ∀ (p : LanternV7212SuperPageAndTick127.PageCandidate), p ∈ O ↔ p ∈ pages ∧ p.cost ≤ tau) ∧
+        (∀ (p : LanternV7212SuperPageAndTick127.PageCandidate), ¬(p ∈ A ∧ p ∈ O)) ∧
+          ((∀ (p : LanternV7212SuperPageAndTick127.PageCandidate), p ∈ pages ↔ p ∈ A ∨ p ∈ O) ∧
+              A.length + O.length = pages.length ∧
+                LanternV7212SuperPageAndTick127.sumPageCosts A + LanternV7212SuperPageAndTick127.sumPageCosts O =
+                  LanternV7212SuperPageAndTick127.sumPageCosts pages) ∧
+            LanternV7212SuperPageAndTick127.sumPageCosts O ≤
+                LanternV7212SuperPageAndTick127.sumPageCosts (LanternV7212SuperPageAndTick127.omittedPages tau' pages) ∧
+              0 ≤ LanternV7212SuperPageAndTick127.sumPageErrs O ∧
+                LanternV7212SuperPageAndTick127.sumPageErrs O ≤ LanternV7212SuperPageAndTick127.sumPageCosts O ∧
+                  (LanternV7212SuperPageAndTick127.sumPageCosts O ≤ B →
+                    LanternV7212SuperPageAndTick127.sumPageErrs O ≤ B)
+info: Checks.lean:137:0: 'LanternV7212SuperPageAndTick127.parallel_threshold_partition_budget_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:138:0: LanternV7212SuperPageAndTick127.v72_12_two_level_budget_composition_sound : ∀
+  (st : LanternV7212SuperPageAndTick127.V7212BudgetState),
+  LanternV7212SuperPageAndTick127.V7212TwoLevelSealPremise st →
+    LanternV7212SuperPageAndTick127.V7212TwoLevelGateCertificate st →
+      have E_tot := LanternV7212SuperPageAndTick127.v7212TotalCertifiedBudget st;
+      0 ≤ E_tot ∧
+        st.errZYNorm ≤ E_tot ∧
+          10 * E_tot ≤ st.yNorm ∧ 10 * st.errZYNorm ≤ st.yNorm ∧ (st.yNorm = 0 → E_tot = 0 ∧ st.errZYNorm = 0)
+info: Checks.lean:138:0: 'LanternV7212SuperPageAndTick127.v72_12_two_level_budget_composition_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:139:0: LanternV7212SuperPageAndTick127.v72_12_unsound_superpage_seal_breaks_gate_witness : ∃ st_bad,
+  LanternV7212SuperPageAndTick127.V7212TwoLevelGateCertificate st_bad ∧
+    ¬LanternV7212SuperPageAndTick127.V7212TwoLevelSealPremise st_bad ∧ ¬10 * st_bad.errZYNorm ≤ st_bad.yNorm
+info: Checks.lean:139:0: 'LanternV7212SuperPageAndTick127.v72_12_unsound_superpage_seal_breaks_gate_witness' depends on axioms: [propext,
+ Quot.sound]
+info: Checks.lean:140:0: LanternV7212SuperPageAndTick127.unimodular_unitriangular_shear_preserves_rank : ∀ (n m i j : Nat) (c d : Int)
+  (x : List Int) (M : List (List Int)) (v : List Int) (detFn : List (List Int) → Int) (L : Nat → Nat → Int),
+  i ≠ j →
+    M.length = n →
+      (∀ (row : List Int), row ∈ M → row.length = m) →
+        i < n →
+          j < n →
+            (∀ (r1 r2 : List Int),
+                r1.length = m →
+                  r2.length = m →
+                    detFn
+                        (LanternV7212SuperPageAndTick127.listSetAt M i
+                          (LanternV7212SuperPageAndTick127.vecAdd r1 (LanternV7212SuperPageAndTick127.vecScale c r2))) =
+                      detFn (LanternV7212SuperPageAndTick127.listSetAt M i r1) +
+                        c * detFn (LanternV7212SuperPageAndTick127.listSetAt M i r2)) →
+              detFn (LanternV7212SuperPageAndTick127.listSetAt M i (LanternV7212SuperPageAndTick127.listGetAt [] M j)) =
+                  0 →
+                (∀ (r : Nat), r < n → L r r = 1) →
+                  (∀ (r col : Nat), r < col → col < n → L r col = 0) →
+                    (LanternV7212SuperPageAndTick127.shearVec i j (-c)
+                            (LanternV7212SuperPageAndTick127.shearVec i j c x) =
+                          x ∧
+                        LanternV7212SuperPageAndTick127.shearVec i j c
+                              (LanternV7212SuperPageAndTick127.shearVec i j (-c) x) =
+                            x ∧
+                          LanternV7212SuperPageAndTick127.shearMat i j (-c)
+                              (LanternV7212SuperPageAndTick127.shearMat i j c M) =
+                            M) ∧
+                      (LanternV7212SuperPageAndTick127.matVecMul (LanternV7212SuperPageAndTick127.shearMat i j c M) v =
+                            LanternV7212SuperPageAndTick127.shearVec i j c
+                              (LanternV7212SuperPageAndTick127.matVecMul M v) ∧
+                          (LanternV7212SuperPageAndTick127.matVecMul M v = LanternV7212SuperPageAndTick127.vecZero n ↔
+                            LanternV7212SuperPageAndTick127.matVecMul (LanternV7212SuperPageAndTick127.shearMat i j c M)
+                                v =
+                              LanternV7212SuperPageAndTick127.vecZero n)) ∧
+                        ((∀ (row : List Int), row ∈ M → ∀ (e : Int), e ∈ row → ∃ q, e = d * q) ↔
+                            ∀ (row : List Int),
+                              row ∈ LanternV7212SuperPageAndTick127.shearMat i j c M →
+                                ∀ (e : Int), e ∈ row → ∃ q, e = d * q) ∧
+                          detFn (LanternV7212SuperPageAndTick127.shearMat i j c M) = 1 * detFn M ∧
+                            1 * detFn M = detFn M ∧ LanternV7212SuperPageAndTick127.detMat n L = 1
+info: Checks.lean:140:0: 'LanternV7212SuperPageAndTick127.unimodular_unitriangular_shear_preserves_rank' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:141:0: LanternV7212SuperPageAndTick127.mixed_multiplicity_hermite_root_count_164_gt_163 : ∀ (specs : List (Int × Nat))
+  (P163 B_top R_lower : List Int) (c : Int) (d_top : Nat),
+  LanternV7212SuperPageAndTick127.pairwiseDistinctNodesB specs = true →
+    P163.length ≤ 164 →
+      (∀ (sp : Int × Nat),
+          sp ∈ LanternV7212SuperPageAndTick127.carbon127HermiteSpec →
+            LanternV7212SuperPageAndTick127.iterHornerVanishesB sp.fst sp.snd P163 = true) →
+        LanternV7212SuperPageAndTick127.polyCoeffAt B_top d_top ≠ 0 →
+          R_lower.length ≤ d_top →
+            LanternV7212SuperPageAndTick127.hasNonZero
+                  (LanternV7212SuperPageAndTick127.polyAdd (LanternV7212SuperPageAndTick127.vecScale c B_top) R_lower) =
+                false →
+              (∀ (P : List Int),
+                  P.length ≤ LanternV7212SuperPageAndTick127.sumHermiteMult specs →
+                    (∀ (sp : Int × Nat),
+                        sp ∈ specs → LanternV7212SuperPageAndTick127.iterHornerVanishesB sp.fst sp.snd P = true) →
+                      LanternV7212SuperPageAndTick127.hasNonZero P = false) ∧
+                (LanternV7212SuperPageAndTick127.carbon127HermiteSpec.length = 13 ∧
+                    LanternV7212SuperPageAndTick127.pairwiseDistinctNodesB
+                          LanternV7212SuperPageAndTick127.carbon127HermiteSpec =
+                        true ∧
+                      5 * 12 + 8 * 13 = 164 ∧
+                        163 < 164 ∧
+                          LanternV7212SuperPageAndTick127.sumHermiteMult
+                                LanternV7212SuperPageAndTick127.carbon127HermiteSpec =
+                              164 ∧
+                            LanternV7212SuperPageAndTick127.hasNonZero P163 = false) ∧
+                  c = 0 ∧ LanternV7212SuperPageAndTick127.hasNonZero R_lower = false
+info: Checks.lean:141:0: 'LanternV7212SuperPageAndTick127.mixed_multiplicity_hermite_root_count_164_gt_163' depends on axioms: [propext,
+ Quot.sound]
+info: Checks.lean:142:0: LanternV7212SuperPageAndTick127.bernstein_convex_hull_enclosure_on_unit_interval : ∀ (d : Nat) (b : Nat → Int)
+  (n n1 n2 D : Int),
+  0 < D →
+    0 ≤ n ∧ n ≤ D →
+      0 ≤ n1 ∧ n1 ≤ D →
+        0 ≤ n2 ∧ n2 ≤ D →
+          have bLo := LanternV7212SuperPageAndTick127.controlMin b d;
+          have bHi := LanternV7212SuperPageAndTick127.controlMax b d;
+          (0 < D ^ d ∧ LanternV7212SuperPageAndTick127.bernsteinEvalScaled d (fun x ↦ 1) n D = D ^ d) ∧
+            (bLo * D ^ d ≤ LanternV7212SuperPageAndTick127.bernsteinEvalScaled d b n D ∧
+                LanternV7212SuperPageAndTick127.bernsteinEvalScaled d b n D ≤ bHi * D ^ d) ∧
+              LanternV7212SuperPageAndTick127.absZ
+                  (LanternV7212SuperPageAndTick127.bernsteinEvalScaled d b n1 D -
+                    LanternV7212SuperPageAndTick127.bernsteinEvalScaled d b n2 D) ≤
+                (bHi - bLo) * D ^ d
+info: Checks.lean:142:0: 'LanternV7212SuperPageAndTick127.bernstein_convex_hull_enclosure_on_unit_interval' depends on axioms: [propext,
+ Quot.sound]
+info: Checks.lean:143:0: LanternV7212SuperPageAndTick127.farkas_dual_obstruction_certificate_sound : ∀ (R J : Nat) (w G : Nat → Int)
+  (H : Nat → Nat → Int) (c_num : Nat → Int) (B q_c : Int),
+  0 ≤ B →
+    0 < q_c →
+      (∀ (r : Nat), r < R → 0 ≤ w r) →
+        (∀ (j : Nat), j < J → LanternV7212SuperPageAndTick127.finSum (fun r ↦ w r * H j r) R = 0) →
+          B * LanternV7212SuperPageAndTick127.finSum w R <
+              LanternV7212SuperPageAndTick127.finSum (fun r ↦ w r * G r) R →
+            have V := fun r ↦ q_c * G r + LanternV7212SuperPageAndTick127.finSum (fun j ↦ c_num j * H j r) J;
+            (0 < LanternV7212SuperPageAndTick127.finSum w R ∧
+                LanternV7212SuperPageAndTick127.finSum (fun r ↦ w r * V r) R =
+                  q_c * LanternV7212SuperPageAndTick127.finSum (fun r ↦ w r * G r) R) ∧
+              q_c * B < LanternV7212SuperPageAndTick127.maxAbsOnGrid V R ∧
+                (∃ r, r < R ∧ 0 < w r ∧ q_c * B < LanternV7212SuperPageAndTick127.absZ (V r)) ∧ 1000000 < 3562274
+info: Checks.lean:143:0: 'LanternV7212SuperPageAndTick127.farkas_dual_obstruction_certificate_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:144:0: LanternV7212SuperPageAndTick127.exact_2m149_grid_cancellation_preserves_2m54_needle : have ulp53 := 2 ^ 97;
+have c_exact := 2 ^ 88;
+(LanternV7212SuperPageAndTick127.attack10Page2m149.length = 128 ∧
+    LanternV7212SuperPageAndTick127.listSum [2 ^ 149, 2 ^ 95, -2 ^ 149] = 2 ^ 95 ∧
+      LanternV7212SuperPageAndTick127.listSum LanternV7212SuperPageAndTick127.attack10Page2m149 = 2 ^ 95 ∧
+        ∀ (a eps : Int), a + eps + -a = eps ∧ a + -a + eps = eps) ∧
+  (LanternV7212SuperPageAndTick127.listSum LanternV7212SuperPageAndTick127.attack10Page2m149 / 128 = c_exact ∧
+      LanternV7212SuperPageAndTick127.listSum LanternV7212SuperPageAndTick127.attack10Page2m149 % 128 = 0 ∧
+        128 * c_exact = 2 ^ 95 ∧
+          c_exact = 2 ^ 23 * 2 ^ 65 ∧
+            -126 ≤ 88 - 149 ∧
+              88 - 149 ≤ 127 ∧
+                c_exact - c_exact = 0 ∧
+                  LanternV7212SuperPageAndTick127.listSum
+                      (List.map (fun v ↦ v - c_exact) LanternV7212SuperPageAndTick127.attack10Page2m149) =
+                    0) ∧
+    LanternV7212SuperPageAndTick127.truncToPosStep ulp53 (2 ^ 149 + 2 ^ 95) = 2 ^ 149 ∧
+      LanternV7212SuperPageAndTick127.truncToPosStep ulp53 (2 ^ 149 + 2 ^ 95) + -2 ^ 149 = 0 ∧
+        LanternV7212SuperPageAndTick127.roundNearestEvenPosStep ulp53 (2 ^ 149 + 2 ^ 95) = 2 ^ 149 ∧
+          LanternV7212SuperPageAndTick127.roundNearestEvenPosStep ulp53 (2 ^ 149 + 2 ^ 95) + -2 ^ 149 = 0 ∧ 0 ≠ 2 ^ 95
+info: Checks.lean:144:0: 'LanternV7212SuperPageAndTick127.exact_2m149_grid_cancellation_preserves_2m54_needle' depends on axioms: [propext]
+info: Checks.lean:145:0: LanternV7212SuperPageAndTick127.tick127_contiguous_130_and_tick131_honest_barrier : ((∀ (T : Int),
+      -130 ≤ T →
+        T ≤ 130 →
+          -126 ≤ T ∧ T ≤ 126 ∨ (T = -127 ∨ T = 127) ∨ T = -128 ∨ T = 128 ∨ T = -129 ∨ T = 129 ∨ T = -130 ∨ T = 130) ∧
+    1520 + 1 = 1521 ∧ 2 * 1521 + 1 = 3043) ∧
+  126 * 127 ^ 156 < 131 ^ 156 ∧ 24 * 1000000 * 127 ^ 156 < 191109 * 131 ^ 156
+info: Checks.lean:145:0: 'LanternV7212SuperPageAndTick127.tick127_contiguous_130_and_tick131_honest_barrier' depends on axioms: [propext,
+ Quot.sound]
+info: Checks.lean:148:0: LanternV26AdaptiveMoments.discrete_holder_power_mean_transfer_19 : ∀ (pts : List (Nat × Nat)) (A R p : Nat),
+  LanternV26AdaptiveMoments.sumWeights pts ≤ A →
+    1 ≤ p →
+      p ≤ 19 →
+        LanternV26AdaptiveMoments.weightedMoment 19 pts ≤ A * R ^ 19 →
+          LanternV26AdaptiveMoments.weightedMoment p pts ^ 19 ≤
+              A ^ (19 - p) * LanternV26AdaptiveMoments.weightedMoment 19 pts ^ p ∧
+            LanternV26AdaptiveMoments.weightedMoment p pts ≤ A * R ^ p
+info: Checks.lean:148:0: 'LanternV26AdaptiveMoments.discrete_holder_power_mean_transfer_19' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:149:0: LanternV26AdaptiveMoments.power_mean_slack_mass_and_missing_A_counterexample : ∀ (pts : List (Nat × Nat))
+  (A_tight A_slack R p : Nat),
+  LanternV26AdaptiveMoments.sumWeights pts ≤ A_tight →
+    A_tight ≤ A_slack →
+      1 ≤ p →
+        p ≤ 19 →
+          LanternV26AdaptiveMoments.weightedMoment 19 pts ≤ A_tight * R ^ 19 →
+            have slackPt := (A_slack - LanternV26AdaptiveMoments.sumWeights pts, 0);
+            LanternV26AdaptiveMoments.sumWeights (slackPt :: pts) = A_slack ∧
+              LanternV26AdaptiveMoments.weightedMoment p (slackPt :: pts) =
+                  LanternV26AdaptiveMoments.weightedMoment p pts ∧
+                LanternV26AdaptiveMoments.weightedMoment p pts ≤ A_slack * R ^ p ∧
+                  (A_slack > 0 → True) ∧
+                    1 < LanternV26AdaptiveMoments.sumWeights [(3, 1)] ∧
+                      LanternV26AdaptiveMoments.weightedMoment 19 [(3, 1)] ≤ 1 * 2 ^ 19 ∧
+                        ¬LanternV26AdaptiveMoments.weightedMoment 1 [(3, 1)] ≤ 1 * 2 ^ 1
+info: Checks.lean:149:0: 'LanternV26AdaptiveMoments.power_mean_slack_mass_and_missing_A_counterexample' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:150:0: LanternV26AdaptiveMoments.v26_truncation_tail_and_schedule_thresholds_sound : ∀ (z : Nat),
+  (z ≤ 557 →
+      LanternV26AdaptiveMoments.v26SelectDegree z < 18 ∧
+        LanternV26AdaptiveMoments.tailCeilLeOne z (LanternV26AdaptiveMoments.v26SelectDegree z)) ∧
+    (z ≤ 1003 → LanternV26AdaptiveMoments.tailCeilLeOne z 18) ∧
+      ¬LanternV26AdaptiveMoments.tailCeilLeOne 6 4 ∧
+        ¬LanternV26AdaptiveMoments.tailCeilLeOne 108 8 ∧
+          ¬LanternV26AdaptiveMoments.tailCeilLeOne 373 12 ∧
+            ¬LanternV26AdaptiveMoments.tailCeilLeOne 558 14 ∧ ¬LanternV26AdaptiveMoments.tailCeilLeOne 1004 18
+info: Checks.lean:150:0: 'LanternV26AdaptiveMoments.v26_truncation_tail_and_schedule_thresholds_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:151:0: LanternV26AdaptiveMoments.v26_compact_relative_10pct_algebraic_equivalence : ∀ (D : Int) (coords : List (Int × Int)),
+  LanternV26AdaptiveMoments.compactResSq D coords - LanternV26AdaptiveMoments.compactRhsSq D coords =
+      99 * (100 * LanternV26AdaptiveMoments.origErrSq128 D coords - LanternV26AdaptiveMoments.origSigSq coords) ∧
+    (100 * LanternV26AdaptiveMoments.origErrSq128 D coords ≤ LanternV26AdaptiveMoments.origSigSq coords ↔
+      LanternV26AdaptiveMoments.compactResSq D coords ≤ LanternV26AdaptiveMoments.compactRhsSq D coords)
+info: Checks.lean:151:0: 'LanternV26AdaptiveMoments.v26_compact_relative_10pct_algebraic_equivalence' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:152:0: LanternV26AdaptiveMoments.v26_compact_gate_endpoint_convexity_sound : ∀ (Dmin D Dmax : Int)
+  (boxCoords : List (Int × Int × Int × Int)),
+  0 < Dmin →
+    Dmin ≤ D →
+      D ≤ Dmax →
+        (∀ (i : Nat) (hi : i < boxCoords.length),
+            boxCoords[i].fst ≤ boxCoords[i].snd.snd.fst ∧ boxCoords[i].snd.snd.fst ≤ boxCoords[i].snd.fst) →
+          LanternV26AdaptiveMoments.compactEndpointResSq Dmin boxCoords ≤
+              LanternV26AdaptiveMoments.compactRhsSq Dmin (LanternV26AdaptiveMoments.boxInteriorCoords boxCoords) →
+            LanternV26AdaptiveMoments.compactEndpointResSq Dmax boxCoords ≤
+                LanternV26AdaptiveMoments.compactRhsSq Dmax (LanternV26AdaptiveMoments.boxInteriorCoords boxCoords) →
+              0 < D ∧
+                LanternV26AdaptiveMoments.compactResSq D (LanternV26AdaptiveMoments.boxInteriorCoords boxCoords) ≤
+                    LanternV26AdaptiveMoments.compactRhsSq D (LanternV26AdaptiveMoments.boxInteriorCoords boxCoords) ∧
+                  100 *
+                      LanternV26AdaptiveMoments.origErrSq128 D (LanternV26AdaptiveMoments.boxInteriorCoords boxCoords) ≤
+                    LanternV26AdaptiveMoments.origSigSq (LanternV26AdaptiveMoments.boxInteriorCoords boxCoords)
+info: Checks.lean:152:0: 'LanternV26AdaptiveMoments.v26_compact_gate_endpoint_convexity_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:153:0: LanternV26AdaptiveMoments.v26_zero_target_and_tiny_bf16_exclusion_sound : ∀ (Dmin D U : Int)
+  (zeroCoords : List (Int × Int)) (boxCoords : List (Int × Int × Int × Int)) (idx : Nat)
+  (hidx : idx < boxCoords.length),
+  0 < Dmin →
+    Dmin ≤ D →
+      (∀ (i : Nat) (hi : i < boxCoords.length),
+          boxCoords[i].fst ≤ boxCoords[i].snd.snd.fst ∧ boxCoords[i].snd.snd.fst ≤ boxCoords[i].snd.fst) →
+        0 < boxCoords[idx].fst ∨ boxCoords[idx].snd.fst < 0 →
+          LanternV26AdaptiveMoments.boxMaxAbsSum boxCoords ≤ U →
+            11 * 2 ^ 126 * U < 10 * Dmin →
+              (LanternV26AdaptiveMoments.origSigSq zeroCoords = 0 →
+                  100 * LanternV26AdaptiveMoments.origErrSq128 D zeroCoords ≤
+                      LanternV26AdaptiveMoments.origSigSq zeroCoords →
+                    LanternV26AdaptiveMoments.vecNormSqSecond zeroCoords = 0) ∧
+                ¬100 * LanternV26AdaptiveMoments.bf16LatticeErrSq D boxCoords ≤
+                    2 ^ 252 *
+                      LanternV26AdaptiveMoments.origSigSq (LanternV26AdaptiveMoments.boxInteriorCoords boxCoords)
+info: Checks.lean:153:0: 'LanternV26AdaptiveMoments.v26_zero_target_and_tiny_bf16_exclusion_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:154:0: LanternV26AdaptiveMoments.v26_factor_restoration_and_anchor_shift_enclosure : ∀
+  (Q S G0 Gf Ga y err v_true f_1mX f_Xh dl dh al ah : Int) (s e : Nat),
+  0 < Q →
+    0 < S →
+      0 < G0 →
+        0 < Gf →
+          0 < Ga →
+            0 ≤ err →
+              (y - err) * 2 ^ s * G0 ≤ v_true * S →
+                v_true * S ≤ (y + err) * 2 ^ s * G0 →
+                  0 ≤ dl ∧ dl ≤ dh ∨ dl ≤ dh ∧ dh ≤ 0 →
+                    dl * Gf ≤ f_1mX * Q →
+                      f_1mX * Q ≤ dh * Gf →
+                        0 ≤ al ∧ al ≤ ah →
+                          al * Ga ≤ f_Xh * Q →
+                            f_Xh * Q ≤ ah * Ga →
+                              have v0 := ((y - err) * 2 ^ s, (y + err) * 2 ^ s);
+                              have ve := LanternV26AdaptiveMoments.iteratedFactorRestore Q e v0 dl dh;
+                              have out := LanternV26AdaptiveMoments.v26Pair Q ve al ah;
+                              have G_tot := G0 * Gf ^ e * Ga;
+                              ve.fst ≤ ve.snd ∧
+                                out.fst ≤ out.snd ∧
+                                  out.fst * G_tot ≤ v_true * f_1mX ^ e * f_Xh * S ∧
+                                    v_true * f_1mX ^ e * f_Xh * S ≤ out.snd * G_tot
+info: Checks.lean:154:0: 'LanternV26AdaptiveMoments.v26_factor_restoration_and_anchor_shift_enclosure' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:155:0: LanternV26AdaptiveMoments.v26_hybrid_signed_refinement_box_sound : ∀ (u S_raw G D_lo D_hi D_true : Int)
+  (rawCoords : List (Int × Int × Int × Int)),
+  0 < u →
+    0 < S_raw →
+      0 < G →
+        0 < D_lo →
+          D_lo * G ≤ D_true * (u * S_raw) →
+            D_true * (u * S_raw) ≤ D_hi * G →
+              (∀ (i : Nat) (hi : i < rawCoords.length),
+                  rawCoords[i].fst * G ≤ rawCoords[i].snd.snd.fst * S_raw ∧
+                    rawCoords[i].snd.snd.fst * S_raw ≤ rawCoords[i].snd.fst * G) →
+                LanternV26AdaptiveMoments.compactEndpointResSq D_lo
+                      (LanternV26AdaptiveMoments.hybridBoxCoords u rawCoords) ≤
+                    LanternV26AdaptiveMoments.compactRhsSq D_lo
+                      (LanternV26AdaptiveMoments.boxInteriorCoords
+                        (LanternV26AdaptiveMoments.hybridBoxCoords u rawCoords)) →
+                  LanternV26AdaptiveMoments.compactEndpointResSq D_hi
+                        (LanternV26AdaptiveMoments.hybridBoxCoords u rawCoords) ≤
+                      LanternV26AdaptiveMoments.compactRhsSq D_hi
+                        (LanternV26AdaptiveMoments.boxInteriorCoords
+                          (LanternV26AdaptiveMoments.hybridBoxCoords u rawCoords)) →
+                    0 < D_true ∧
+                      100 *
+                          LanternV26AdaptiveMoments.origErrSq128 D_true
+                            (LanternV26AdaptiveMoments.boxInteriorCoords rawCoords) ≤
+                        LanternV26AdaptiveMoments.origSigSq (LanternV26AdaptiveMoments.boxInteriorCoords rawCoords)
+info: Checks.lean:155:0: 'LanternV26AdaptiveMoments.v26_hybrid_signed_refinement_box_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:156:0: LanternV26AdaptiveMoments.v26_nonpositive_denominator_breaks_gate_witness : have boxZero := [(0, 0, 0, 1)];
+have boxPole := [(0, 0, 0, 0)];
+(LanternV26AdaptiveMoments.compactEndpointResSq 0 boxZero ≤
+      LanternV26AdaptiveMoments.compactRhsSq 0 (LanternV26AdaptiveMoments.boxInteriorCoords boxZero) ∧
+    LanternV26AdaptiveMoments.origSigSq (LanternV26AdaptiveMoments.boxInteriorCoords boxZero) = 0 ∧
+      LanternV26AdaptiveMoments.vecNormSqSecond (LanternV26AdaptiveMoments.boxInteriorCoords boxZero) ≠ 0) ∧
+  (LanternV26AdaptiveMoments.compactEndpointResSq (-1) boxPole ≤
+        LanternV26AdaptiveMoments.compactRhsSq (-1) (LanternV26AdaptiveMoments.boxInteriorCoords boxPole) ∧
+      LanternV26AdaptiveMoments.compactEndpointResSq 1 boxPole ≤
+          LanternV26AdaptiveMoments.compactRhsSq 1 (LanternV26AdaptiveMoments.boxInteriorCoords boxPole) ∧
+        -1 ≤ 0 ∧ 0 ≤ 1 ∧ 128 * 0 = 0) ∧
+    (99 * -128 - 12800 * -1 * 1) * (99 * -128 - 12800 * -1 * 1) ≤ 1280 * -1 * (1280 * -1) * (1 * 1) ∧
+      ¬LanternV26AdaptiveMoments.absZ (99 * -128 - 12800 * -1 * 1) ≤ 1280 * -1 * LanternV26AdaptiveMoments.absZ 1
+info: Checks.lean:156:0: 'LanternV26AdaptiveMoments.v26_nonpositive_denominator_breaks_gate_witness' does not depend on any axioms
+info: Checks.lean:157:0: LanternV26AdaptiveMoments.v27_causal_nearmiss_deg18_futility_sound : ∀ (D_lo D_hi D'_lo D'_hi Δ_D ZmaxSq : Int)
+  (specs : List (Int × Int × Int × Int × Int × Int)) (zs_any : List Int),
+  0 < D_lo →
+    D_lo ≤ D'_lo ∧ D'_lo ≤ D'_hi ∧ D'_hi ≤ D_hi →
+      0 ≤ Δ_D →
+        D'_lo ≤ D_lo + Δ_D ∧ D_hi - Δ_D ≤ D'_hi →
+          (∀ (i : Nat) (hi : i < specs.length),
+              have s := specs[i];
+              s.snd.snd.fst ≤ s.fst + s.snd.snd.snd.snd.fst ∧
+                s.snd.fst - s.snd.snd.snd.snd.fst ≤ s.snd.snd.snd.fst ∧ s.snd.snd.fst ≤ s.snd.snd.snd.fst) →
+            have box18 := LanternV26AdaptiveMoments.v27Deg18Box [] specs;
+            have box18_any := LanternV26AdaptiveMoments.v27Deg18Box zs_any specs;
+            (1280 * (D_lo + Δ_D) * (1280 * (D_lo + Δ_D)) *
+                      LanternV26AdaptiveMoments.vecNormSqSecond (LanternV26AdaptiveMoments.boxInteriorCoords box18) <
+                    LanternV26AdaptiveMoments.v27OptResSq D_lo Δ_D specs ∨
+                  1280 * D_hi * (1280 * D_hi) *
+                      LanternV26AdaptiveMoments.vecNormSqSecond (LanternV26AdaptiveMoments.boxInteriorCoords box18) <
+                    LanternV26AdaptiveMoments.v27OptResSq D_hi Δ_D specs →
+                ¬(LanternV26AdaptiveMoments.compactEndpointResSq D'_lo box18 ≤
+                      LanternV26AdaptiveMoments.compactRhsSq D'_lo (LanternV26AdaptiveMoments.boxInteriorCoords box18) ∧
+                    LanternV26AdaptiveMoments.compactEndpointResSq D'_hi box18 ≤
+                      LanternV26AdaptiveMoments.compactRhsSq D'_hi
+                        (LanternV26AdaptiveMoments.boxInteriorCoords box18))) ∧
+              (LanternV26AdaptiveMoments.vecNormSqSecond (LanternV26AdaptiveMoments.boxInteriorCoords box18_any) ≤
+                  ZmaxSq →
+                4 * (1280 * (D_lo + Δ_D) * (1280 * (D_lo + Δ_D)) * ZmaxSq) <
+                    LanternV26AdaptiveMoments.v27UniversalWidthSq specs →
+                  ¬LanternV26AdaptiveMoments.compactEndpointResSq D'_lo box18_any ≤
+                      LanternV26AdaptiveMoments.compactRhsSq D'_lo
+                        (LanternV26AdaptiveMoments.boxInteriorCoords box18_any))
+info: Checks.lean:157:0: 'LanternV26AdaptiveMoments.v27_causal_nearmiss_deg18_futility_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:160:0: LanternV7213SlayerSoundness.v7213_fp64_hot_shift_outward_narrowing_sound : ∀
+  (Q s_true acc64 err64 slo64 shi64 S_shift64 dx_lo64 dx_hi64 m_q m_k : Int),
+  0 < Q →
+    LanternV7213SlayerSoundness.absZ m_q < 2 ^ 8 →
+      LanternV7213SlayerSoundness.absZ m_k < 2 ^ 8 →
+        LanternV7213SlayerSoundness.absZ (s_true - acc64) ≤ err64 →
+          slo64 ≤ acc64 - err64 →
+            acc64 + err64 ≤ shi64 →
+              s_true ≤ S_shift64 →
+                dx_lo64 ≤ slo64 - S_shift64 →
+                  shi64 - S_shift64 ≤ dx_hi64 →
+                    have dx_hi_clamped := LanternV7213SlayerSoundness.minZ 0 dx_hi64;
+                    have x_lo32 := LanternV7213SlayerSoundness.divFloor dx_lo64 Q;
+                    have x_hi32 :=
+                      LanternV7213SlayerSoundness.minZ 0 (LanternV7213SlayerSoundness.divCeil dx_hi_clamped Q);
+                    (10 ^ 15 < 15 * (2 ^ 46 - 1) ∧
+                        15 * (5 * 10 ^ 8) < 776 * 10 ^ 7 ∧
+                          LanternV7213SlayerSoundness.absZ (m_q * m_k) < 2 ^ 16 ∧ 2 ^ 16 ≤ 2 ^ 53) ∧
+                      (slo64 ≤ s_true ∧ s_true ≤ shi64) ∧
+                        (dx_lo64 ≤ s_true - S_shift64 ∧ s_true - S_shift64 ≤ dx_hi_clamped ∧ dx_hi_clamped ≤ 0) ∧
+                          Q * x_lo32 ≤ dx_lo64 ∧
+                            Q * x_lo32 ≤ s_true - S_shift64 ∧
+                              s_true - S_shift64 ≤ Q * x_hi32 ∧
+                                x_lo32 ≤ x_hi32 ∧ x_hi32 ≤ 0 ∧ Q * (x_hi32 - x_lo32) < dx_hi_clamped - dx_lo64 + 2 * Q
+info: Checks.lean:160:0: 'LanternV7213SlayerSoundness.v7213_fp64_hot_shift_outward_narrowing_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:161:0: LanternV7213SlayerSoundness.v7213_super4_centroid_triangle_radius_sound : ∀ (d : Nat) (U_G : Int) (cvSup : List Int)
+  (pg0 : LanternV7213SlayerSoundness.ChildPageCentroidData)
+  (pgRest : List LanternV7213SlayerSoundness.ChildPageCentroidData),
+  cvSup.length = d →
+    (∀ (p : LanternV7213SlayerSoundness.ChildPageCentroidData),
+        p ∈ pg0 :: pgRest →
+          0 ≤ p.rv ∧
+            0 ≤ p.shift ∧
+              p.cv.length = d ∧
+                LanternV7213SlayerSoundness.vecNormSq (LanternV7213SlayerSoundness.vecSub p.cv cvSup) ≤
+                    p.shift * p.shift ∧
+                  ∀ (t : Int × List Int),
+                    t ∈ p.toks →
+                      t.snd.length = d ∧
+                        0 ≤ t.fst ∧
+                          LanternV7213SlayerSoundness.vecNormSq (LanternV7213SlayerSoundness.vecSub t.snd p.cv) ≤
+                            p.rv * p.rv) →
+      LanternV7213SlayerSoundness.superGroupWeightSum (pg0 :: pgRest) ≤ U_G →
+        have rvSup :=
+          LanternV7213SlayerSoundness.listMaxNE (pg0.rv + pg0.shift) (List.map (fun p ↦ p.rv + p.shift) pgRest);
+        have devVec := LanternV7213SlayerSoundness.superGroupCenteredDevSum d cvSup (pg0 :: pgRest);
+        0 ≤ rvSup ∧
+          (∀ (p : LanternV7213SlayerSoundness.ChildPageCentroidData),
+              p ∈ pg0 :: pgRest →
+                ∀ (t : Int × List Int),
+                  t ∈ p.toks →
+                    LanternV7213SlayerSoundness.vecNormSq (LanternV7213SlayerSoundness.vecSub t.snd cvSup) ≤
+                        (p.rv + p.shift) * (p.rv + p.shift) ∧
+                      LanternV7213SlayerSoundness.vecNormSq (LanternV7213SlayerSoundness.vecSub t.snd cvSup) ≤
+                        rvSup * rvSup) ∧
+            devVec.length = d ∧ LanternV7213SlayerSoundness.vecNormSq devVec ≤ U_G * rvSup * (U_G * rvSup)
+info: Checks.lean:161:0: 'LanternV7213SlayerSoundness.v7213_super4_centroid_triangle_radius_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:162:0: LanternV7213SlayerSoundness.v7213_super4_centroid_omission_rel10_sound : ∀ (d : Nat)
+  (N_rest N_bar_base cvSup z : List Int) (pg0 : LanternV7213SlayerSoundness.ChildPageCentroidData)
+  (pgRest : List LanternV7213SlayerSoundness.ChildPageCentroidData)
+  (D_rest D_bar_base r_base E_D_base U_G mu_G H_G cvNorm A_hi z_lo z_hi : Int),
+  N_rest.length = d →
+    N_bar_base.length = d →
+      cvSup.length = d →
+        z.length = d →
+          0 ≤ r_base →
+            0 ≤ E_D_base →
+              0 ≤ H_G →
+                0 ≤ cvNorm →
+                  0 ≤ A_hi →
+                    0 ≤ z_lo →
+                      0 ≤ z_hi →
+                        LanternV7213SlayerSoundness.vecNormSq (LanternV7213SlayerSoundness.vecSub N_rest N_bar_base) ≤
+                            r_base * r_base →
+                          LanternV7213SlayerSoundness.absZ (D_rest - D_bar_base) ≤ E_D_base →
+                            LanternV7213SlayerSoundness.vecNormSq cvSup ≤ cvNorm * cvNorm →
+                              (∀ (p : LanternV7213SlayerSoundness.ChildPageCentroidData),
+                                  p ∈ pg0 :: pgRest →
+                                    0 ≤ p.rv ∧
+                                      0 ≤ p.shift ∧
+                                        p.cv.length = d ∧
+                                          LanternV7213SlayerSoundness.vecNormSq
+                                                (LanternV7213SlayerSoundness.vecSub p.cv cvSup) ≤
+                                              p.shift * p.shift ∧
+                                            ∀ (t : Int × List Int),
+                                              t ∈ p.toks →
+                                                t.snd.length = d ∧
+                                                  0 ≤ t.fst ∧
+                                                    LanternV7213SlayerSoundness.vecNormSq
+                                                        (LanternV7213SlayerSoundness.vecSub t.snd p.cv) ≤
+                                                      p.rv * p.rv) →
+                                LanternV7213SlayerSoundness.superGroupWeightSum (pg0 :: pgRest) ≤ U_G →
+                                  LanternV7213SlayerSoundness.absZ
+                                        (LanternV7213SlayerSoundness.superGroupWeightSum (pg0 :: pgRest) - mu_G) ≤
+                                      H_G →
+                                    z_lo * z_lo ≤ LanternV7213SlayerSoundness.vecNormSq z →
+                                      LanternV7213SlayerSoundness.vecNormSq z ≤ z_hi * z_hi →
+                                        0 < D_bar_base + mu_G - (E_D_base + H_G) →
+                                          LanternV7213SlayerSoundness.vecNormSq
+                                                (LanternV7213SlayerSoundness.vecSub
+                                                  (LanternV7213SlayerSoundness.vecScale 99
+                                                    (LanternV7213SlayerSoundness.vecAdd N_bar_base
+                                                      (LanternV7213SlayerSoundness.vecScale mu_G cvSup)))
+                                                  (LanternV7213SlayerSoundness.vecScale (100 * (D_bar_base + mu_G))
+                                                    z)) ≤
+                                              A_hi * A_hi →
+                                            (have rvSup :=
+                                                LanternV7213SlayerSoundness.listMaxNE (pg0.rv + pg0.shift)
+                                                  (List.map (fun p ↦ p.rv + p.shift) pgRest);
+                                              have r_ball := r_base + (U_G * rvSup + H_G * cvNorm);
+                                              have E_D := E_D_base + H_G;
+                                              have D_bar := D_bar_base + mu_G;
+                                              A_hi + 99 * r_ball + 110 * E_D * z_hi ≤ 10 * D_bar * z_lo) →
+                                              have rvSup :=
+                                                LanternV7213SlayerSoundness.listMaxNE (pg0.rv + pg0.shift)
+                                                  (List.map (fun p ↦ p.rv + p.shift) pgRest);
+                                              have N_G :=
+                                                LanternV7213SlayerSoundness.superGroupTrueNumSum d (pg0 :: pgRest);
+                                              have W_G :=
+                                                LanternV7213SlayerSoundness.superGroupWeightSum (pg0 :: pgRest);
+                                              have N_true := LanternV7213SlayerSoundness.vecAdd N_rest N_G;
+                                              have D_true := D_rest + W_G;
+                                              have N_bar :=
+                                                LanternV7213SlayerSoundness.vecAdd N_bar_base
+                                                  (LanternV7213SlayerSoundness.vecScale mu_G cvSup);
+                                              have D_bar := D_bar_base + mu_G;
+                                              have r_ball := r_base + (U_G * rvSup + H_G * cvNorm);
+                                              have E_D := E_D_base + H_G;
+                                              LanternV7213SlayerSoundness.vecNormSq
+                                                    (LanternV7213SlayerSoundness.vecSub N_true N_bar) ≤
+                                                  r_ball * r_ball ∧
+                                                LanternV7213SlayerSoundness.absZ (D_true - D_bar) ≤ E_D ∧
+                                                  0 < D_true ∧
+                                                    100 *
+                                                        LanternV7213SlayerSoundness.vecNormSq
+                                                          (LanternV7213SlayerSoundness.vecSub N_true
+                                                            (LanternV7213SlayerSoundness.vecScale D_true z)) ≤
+                                                      LanternV7213SlayerSoundness.vecNormSq N_true
+info: Checks.lean:162:0: 'LanternV7213SlayerSoundness.v7213_super4_centroid_omission_rel10_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:163:0: LanternV7213SlayerSoundness.v7213_sparse_t15_omitted_residual_sound : ∀ (d : Nat) (decodeMask : Nat → Bool)
+  (N_hot_true N_hot_bar z : List Int) (pages : List LanternV7213SlayerSoundness.SparseT15Page)
+  (W_hot_true D_hot_bar r_hot ED_hot A_hi z_lo z_hi : Int),
+  N_hot_true.length = d →
+    N_hot_bar.length = d →
+      z.length = d →
+        0 ≤ r_hot →
+          0 ≤ ED_hot →
+            0 ≤ A_hi →
+              0 ≤ z_lo →
+                0 ≤ z_hi →
+                  LanternV7213SlayerSoundness.vecNormSq (LanternV7213SlayerSoundness.vecSub N_hot_true N_hot_bar) ≤
+                      r_hot * r_hot →
+                    LanternV7213SlayerSoundness.absZ (W_hot_true - D_hot_bar) ≤ ED_hot →
+                      (∀ (p : LanternV7213SlayerSoundness.SparseT15Page),
+                          p ∈ pages →
+                            p.N_true.length = d ∧
+                              p.N_dec.length = d ∧
+                                p.cv.length = d ∧
+                                  0 ≤ p.r_dec ∧
+                                    0 ≤ p.ED_dec ∧
+                                      0 ≤ p.H ∧
+                                        0 ≤ p.B ∧
+                                          0 ≤ p.vmax ∧
+                                            0 ≤ p.deltav ∧
+                                              (decodeMask p.pid = true →
+                                                  LanternV7213SlayerSoundness.vecNormSq
+                                                        (LanternV7213SlayerSoundness.vecSub p.N_true p.N_dec) ≤
+                                                      p.r_dec * p.r_dec ∧
+                                                    LanternV7213SlayerSoundness.absZ (p.W_true - p.D_dec) ≤ p.ED_dec) ∧
+                                                (decodeMask p.pid = false →
+                                                  LanternV7213SlayerSoundness.vecNormSq
+                                                        (LanternV7213SlayerSoundness.vecSub p.N_true
+                                                          (LanternV7213SlayerSoundness.vecScale p.W_true p.cv)) ≤
+                                                      p.B * p.B ∧
+                                                    LanternV7213SlayerSoundness.vecNormSq p.cv ≤
+                                                        (p.vmax + p.deltav) * (p.vmax + p.deltav) ∧
+                                                      LanternV7213SlayerSoundness.absZ (p.W_true - p.mu) ≤ p.H)) →
+                        z_lo * z_lo ≤ LanternV7213SlayerSoundness.vecNormSq z →
+                          LanternV7213SlayerSoundness.vecNormSq z ≤ z_hi * z_hi →
+                            0 <
+                                D_hot_bar + LanternV7213SlayerSoundness.sumT15SparseDbar decodeMask pages -
+                                  (ED_hot + LanternV7213SlayerSoundness.sumT15SparseED decodeMask pages) →
+                              LanternV7213SlayerSoundness.vecNormSq
+                                    (LanternV7213SlayerSoundness.vecSub
+                                      (LanternV7213SlayerSoundness.vecScale 99
+                                        (LanternV7213SlayerSoundness.vecAdd N_hot_bar
+                                          (LanternV7213SlayerSoundness.sumT15SparseNbar d decodeMask pages)))
+                                      (LanternV7213SlayerSoundness.vecScale
+                                        (100 *
+                                          (D_hot_bar + LanternV7213SlayerSoundness.sumT15SparseDbar decodeMask pages))
+                                        z)) ≤
+                                  A_hi * A_hi →
+                                (have r_ball := r_hot + LanternV7213SlayerSoundness.sumT15SparseRball decodeMask pages;
+                                  have E_D := ED_hot + LanternV7213SlayerSoundness.sumT15SparseED decodeMask pages;
+                                  have D_bar :=
+                                    D_hot_bar + LanternV7213SlayerSoundness.sumT15SparseDbar decodeMask pages;
+                                  A_hi + 99 * r_ball + 110 * E_D * z_hi ≤ 10 * D_bar * z_lo) →
+                                  have A15 := List.filter (fun p ↦ decodeMask p.pid) pages;
+                                  have O15 := List.filter (fun p ↦ !decodeMask p.pid) pages;
+                                  have N_true :=
+                                    LanternV7213SlayerSoundness.vecAdd N_hot_true
+                                      (LanternV7213SlayerSoundness.sumT15TrueN d pages);
+                                  have D_true := W_hot_true + LanternV7213SlayerSoundness.sumT15TrueW pages;
+                                  have N_bar :=
+                                    LanternV7213SlayerSoundness.vecAdd N_hot_bar
+                                      (LanternV7213SlayerSoundness.sumT15SparseNbar d decodeMask pages);
+                                  have D_bar :=
+                                    D_hot_bar + LanternV7213SlayerSoundness.sumT15SparseDbar decodeMask pages;
+                                  have r_ball := r_hot + LanternV7213SlayerSoundness.sumT15SparseRball decodeMask pages;
+                                  have E_D := ED_hot + LanternV7213SlayerSoundness.sumT15SparseED decodeMask pages;
+                                  (A15.length + O15.length = pages.length ∧
+                                      LanternV7213SlayerSoundness.sumT15TrueW A15 +
+                                            LanternV7213SlayerSoundness.sumT15TrueW O15 =
+                                          LanternV7213SlayerSoundness.sumT15TrueW pages ∧
+                                        LanternV7213SlayerSoundness.vecAdd
+                                            (LanternV7213SlayerSoundness.sumT15TrueN d A15)
+                                            (LanternV7213SlayerSoundness.sumT15TrueN d O15) =
+                                          LanternV7213SlayerSoundness.sumT15TrueN d pages) ∧
+                                    LanternV7213SlayerSoundness.vecNormSq
+                                          (LanternV7213SlayerSoundness.vecSub N_true N_bar) ≤
+                                        r_ball * r_ball ∧
+                                      LanternV7213SlayerSoundness.absZ (D_true - D_bar) ≤ E_D ∧
+                                        0 < D_true ∧
+                                          100 *
+                                              LanternV7213SlayerSoundness.vecNormSq
+                                                (LanternV7213SlayerSoundness.vecSub N_true
+                                                  (LanternV7213SlayerSoundness.vecScale D_true z)) ≤
+                                            LanternV7213SlayerSoundness.vecNormSq N_true
+info: Checks.lean:163:0: 'LanternV7213SlayerSoundness.v7213_sparse_t15_omitted_residual_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:164:0: @LanternV7213SlayerSoundness.v7213_coalesced_dekker_order_invariant : ∀ {State Val : Type}
+  (dekkerStep : State → Val × Val → State) (init : State) (q : Nat → Val) (K : Nat → Nat → Val)
+  (tileBeg rLoc cOff wave tid b : Nat),
+  rLoc < 32 →
+    cOff < 64 →
+      wave < 4 →
+        tid < 128 →
+          b < 4 →
+            (LanternV7213SlayerSoundness.invCoalescedWave rLoc < 4 ∧
+                LanternV7213SlayerSoundness.invCoalescedTid rLoc cOff < 128 ∧
+                  LanternV7213SlayerSoundness.invCoalescedSubCol cOff < 4 ∧
+                    LanternV7213SlayerSoundness.coalescedWaveRow (LanternV7213SlayerSoundness.invCoalescedWave rLoc)
+                          (LanternV7213SlayerSoundness.invCoalescedTid rLoc cOff) =
+                        rLoc ∧
+                      LanternV7213SlayerSoundness.coalescedWaveCol
+                          (LanternV7213SlayerSoundness.invCoalescedTid rLoc cOff)
+                          (LanternV7213SlayerSoundness.invCoalescedSubCol cOff) =
+                        cOff) ∧
+              (LanternV7213SlayerSoundness.coalescedWaveRow wave tid < 32 ∧
+                  LanternV7213SlayerSoundness.coalescedWaveCol tid b < 64 ∧
+                    LanternV7213SlayerSoundness.invCoalescedWave
+                          (LanternV7213SlayerSoundness.coalescedWaveRow wave tid) =
+                        wave ∧
+                      LanternV7213SlayerSoundness.invCoalescedTid
+                            (LanternV7213SlayerSoundness.coalescedWaveRow wave tid)
+                            (LanternV7213SlayerSoundness.coalescedWaveCol tid b) =
+                          tid ∧
+                        LanternV7213SlayerSoundness.invCoalescedSubCol
+                            (LanternV7213SlayerSoundness.coalescedWaveCol tid b) =
+                          b) ∧
+                LanternV7213SlayerSoundness.coalescedTwoStripDekker dekkerStep init q K tileBeg rLoc =
+                  List.foldl dekkerStep init (LanternV7213SlayerSoundness.scalarRow128 q K (tileBeg + rLoc))
+info: Checks.lean:164:0: 'LanternV7213SlayerSoundness.v7213_coalesced_dekker_order_invariant' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:165:0: LanternV7213SlayerSoundness.v7213_centroid_beats_zero_center_superpage_witness : ∃ w,
+  w.W_G ≤ w.U_G ∧
+    LanternV7213SlayerSoundness.absDiffNat w.W_G w.mu_G ≤ w.H_G ∧
+      LanternV7213SlayerSoundness.witnessNtrue w = LanternV7213SlayerSoundness.witnessDtrue w * w.zDeliv ∧
+        LanternV7213SlayerSoundness.centroidGateLHS w = 240 ∧
+          LanternV7213SlayerSoundness.centroidGateRHS w = 310 ∧
+            LanternV7213SlayerSoundness.centroidGateLHS w ≤ LanternV7213SlayerSoundness.centroidGateRHS w ∧
+              LanternV7213SlayerSoundness.zeroCenterUnshiftedLHS w = 338 ∧
+                LanternV7213SlayerSoundness.zeroCenterUnshiftedRHS w = 300 ∧
+                  ¬LanternV7213SlayerSoundness.zeroCenterUnshiftedLHS w ≤
+                        LanternV7213SlayerSoundness.zeroCenterUnshiftedRHS w ∧
+                    LanternV7213SlayerSoundness.zeroCenterShiftedLHS w = 438 ∧
+                      ¬LanternV7213SlayerSoundness.zeroCenterShiftedLHS w ≤
+                            LanternV7213SlayerSoundness.centroidGateRHS w ∧
+                        LanternV7213SlayerSoundness.centroidGateLHS w <
+                            LanternV7213SlayerSoundness.zeroCenterUnshiftedLHS w ∧
+                          LanternV7213SlayerSoundness.zeroCenterUnshiftedLHS w <
+                            LanternV7213SlayerSoundness.zeroCenterShiftedLHS w
+info: Checks.lean:165:0: 'LanternV7213SlayerSoundness.v7213_centroid_beats_zero_center_superpage_witness' does not depend on any axioms
+info: Checks.lean:168:0: LanternV7214HbmBreakerSoundness.v7214_centroid_tail_fold_sound : ∀ (d : Nat) (N_hot_true N_hot_bar z : List Int)
+  (pages : List LanternV7214HbmBreakerSoundness.FoldableCentroidPage)
+  (W_hot_true D_hot_bar r_hot ED_hot A_hi z_lo z_hi : Int),
+  N_hot_true.length = d →
+    N_hot_bar.length = d →
+      z.length = d →
+        0 ≤ r_hot →
+          0 ≤ ED_hot →
+            0 ≤ A_hi →
+              0 ≤ z_lo →
+                0 ≤ z_hi →
+                  LanternV7214HbmBreakerSoundness.vecNormSq
+                        (LanternV7214HbmBreakerSoundness.vecSub N_hot_true N_hot_bar) ≤
+                      r_hot * r_hot →
+                    LanternV7214HbmBreakerSoundness.absZ (W_hot_true - D_hot_bar) ≤ ED_hot →
+                      (∀ (p : LanternV7214HbmBreakerSoundness.FoldableCentroidPage),
+                          p ∈ pages →
+                            p.N_true.length = d ∧
+                              p.cv.length = d ∧
+                                0 ≤ p.mu ∧
+                                  0 ≤ p.H ∧
+                                    0 ≤ p.B ∧
+                                      0 ≤ p.cvNorm ∧
+                                        LanternV7214HbmBreakerSoundness.vecNormSq
+                                              (LanternV7214HbmBreakerSoundness.vecSub p.N_true
+                                                (LanternV7214HbmBreakerSoundness.vecScale p.W_true p.cv)) ≤
+                                            p.B * p.B ∧
+                                          LanternV7214HbmBreakerSoundness.vecNormSq p.cv ≤ p.cvNorm * p.cvNorm ∧
+                                            LanternV7214HbmBreakerSoundness.absZ (p.W_true - p.mu) ≤ p.H) →
+                        z_lo * z_lo ≤ LanternV7214HbmBreakerSoundness.vecNormSq z →
+                          LanternV7214HbmBreakerSoundness.vecNormSq z ≤ z_hi * z_hi →
+                            0 <
+                                D_hot_bar + LanternV7214HbmBreakerSoundness.sumFoldDbar pages -
+                                  (ED_hot + LanternV7214HbmBreakerSoundness.sumFoldED pages) →
+                              LanternV7214HbmBreakerSoundness.vecNormSq
+                                    (LanternV7214HbmBreakerSoundness.vecSub
+                                      (LanternV7214HbmBreakerSoundness.vecScale 99
+                                        (LanternV7214HbmBreakerSoundness.vecAdd N_hot_bar
+                                          (LanternV7214HbmBreakerSoundness.sumFoldedNbar d pages)))
+                                      (LanternV7214HbmBreakerSoundness.vecScale
+                                        (100 * (D_hot_bar + LanternV7214HbmBreakerSoundness.sumFoldDbar pages)) z)) ≤
+                                  A_hi * A_hi →
+                                (have r_ball_fold := r_hot + LanternV7214HbmBreakerSoundness.sumFoldedRball pages;
+                                  have E_D := ED_hot + LanternV7214HbmBreakerSoundness.sumFoldED pages;
+                                  have D_bar := D_hot_bar + LanternV7214HbmBreakerSoundness.sumFoldDbar pages;
+                                  A_hi + 99 * r_ball_fold + 110 * E_D * z_hi ≤ 10 * D_bar * z_lo) →
+                                  have kept := List.filter (fun p ↦ p.keep) pages;
+                                  have folded := List.filter (fun p ↦ !p.keep) pages;
+                                  have N_true :=
+                                    LanternV7214HbmBreakerSoundness.vecAdd N_hot_true
+                                      (LanternV7214HbmBreakerSoundness.sumFoldTrueN d pages);
+                                  have D_true := W_hot_true + LanternV7214HbmBreakerSoundness.sumFoldTrueW pages;
+                                  have N_bar_fold :=
+                                    LanternV7214HbmBreakerSoundness.vecAdd N_hot_bar
+                                      (LanternV7214HbmBreakerSoundness.sumFoldedNbar d pages);
+                                  have D_bar := D_hot_bar + LanternV7214HbmBreakerSoundness.sumFoldDbar pages;
+                                  have r_ball_fold := r_hot + LanternV7214HbmBreakerSoundness.sumFoldedRball pages;
+                                  have E_D := ED_hot + LanternV7214HbmBreakerSoundness.sumFoldED pages;
+                                  kept.length + folded.length = pages.length ∧
+                                    LanternV7214HbmBreakerSoundness.vecNormSq
+                                          (LanternV7214HbmBreakerSoundness.vecSub N_true N_bar_fold) ≤
+                                        r_ball_fold * r_ball_fold ∧
+                                      LanternV7214HbmBreakerSoundness.absZ (D_true - D_bar) ≤ E_D ∧
+                                        0 < D_true ∧
+                                          100 *
+                                              LanternV7214HbmBreakerSoundness.vecNormSq
+                                                (LanternV7214HbmBreakerSoundness.vecSub N_true
+                                                  (LanternV7214HbmBreakerSoundness.vecScale D_true z)) ≤
+                                            LanternV7214HbmBreakerSoundness.vecNormSq N_true
+info: Checks.lean:168:0: 'LanternV7214HbmBreakerSoundness.v7214_centroid_tail_fold_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:169:0: LanternV7214HbmBreakerSoundness.v7214_ogd_head_tail_split_sound : ∀ (d : Nat) (V_base N_true z : List Int)
+  (pages : List LanternV7214HbmBreakerSoundness.OgdOmittedPage) (D_bar K_head M_head tau z_lo z_hi : Int),
+  V_base.length = d →
+    N_true.length = d →
+      z.length = d →
+        0 ≤ M_head →
+          0 ≤ tau →
+            0 ≤ z_hi →
+              z_lo * z_lo ≤ LanternV7214HbmBreakerSoundness.vecNormSq z →
+                LanternV7214HbmBreakerSoundness.vecNormSq z ≤ z_hi * z_hi →
+                  (∀ (p : LanternV7214HbmBreakerSoundness.OgdOmittedPage),
+                      p ∈ pages →
+                        p.cv.length = d ∧
+                          0 ≤ p.Hp ∧
+                            0 ≤ p.cvNorm ∧
+                              LanternV7214HbmBreakerSoundness.absZ p.dp ≤ p.Hp ∧
+                                LanternV7214HbmBreakerSoundness.vecNormSq p.cv ≤ p.cvNorm * p.cvNorm) →
+                    LanternV7214HbmBreakerSoundness.vecNormSq
+                          (LanternV7214HbmBreakerSoundness.vecAdd V_base
+                            (LanternV7214HbmBreakerSoundness.sumOgdHeadVec d z pages)) ≤
+                        M_head * M_head →
+                      M_head ≤ K_head + tau * LanternV7214HbmBreakerSoundness.sumOgdHeadShift pages →
+                        0 < D_bar + LanternV7214HbmBreakerSoundness.sumOgdShift pages →
+                          K_head + LanternV7214HbmBreakerSoundness.ogdTailK tau z_hi pages ≤ tau * D_bar →
+                            tau ≤ 10 * z_lo →
+                              LanternV7214HbmBreakerSoundness.vecAdd V_base
+                                    (LanternV7214HbmBreakerSoundness.sumOgdVec d z pages) =
+                                  LanternV7214HbmBreakerSoundness.vecSub
+                                    (LanternV7214HbmBreakerSoundness.vecScale 99 N_true)
+                                    (LanternV7214HbmBreakerSoundness.vecScale
+                                      (100 * (D_bar + LanternV7214HbmBreakerSoundness.sumOgdShift pages)) z) →
+                                have V_all :=
+                                  LanternV7214HbmBreakerSoundness.vecAdd V_base
+                                    (LanternV7214HbmBreakerSoundness.sumOgdVec d z pages);
+                                have D_true := D_bar + LanternV7214HbmBreakerSoundness.sumOgdShift pages;
+                                0 < D_true ∧
+                                  0 ≤ tau * D_true ∧
+                                    LanternV7214HbmBreakerSoundness.vecNormSq V_all ≤ tau * D_true * (tau * D_true) ∧
+                                      100 *
+                                          LanternV7214HbmBreakerSoundness.vecNormSq
+                                            (LanternV7214HbmBreakerSoundness.vecSub N_true
+                                              (LanternV7214HbmBreakerSoundness.vecScale D_true z)) ≤
+                                        LanternV7214HbmBreakerSoundness.vecNormSq N_true
+info: Checks.lean:169:0: 'LanternV7214HbmBreakerSoundness.v7214_ogd_head_tail_split_sound' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:170:0: LanternV7214HbmBreakerSoundness.v7214_aligned_tail_fold_no_underestimate : ∀ (d : Nat) (u : List Int)
+  (uNorm uNormHi : Int) (p0 p1 : Int × Int) (rest items : List (Int × Int)),
+  u.length = d →
+    0 < uNorm →
+      LanternV7214HbmBreakerSoundness.vecNormSq u ≤ uNormHi * uNormHi →
+        LanternV7214HbmBreakerSoundness.vecNormSq u = uNorm * uNorm →
+          0 < p0.fst ∧ 0 < p0.snd →
+            0 < p1.fst ∧ 0 < p1.snd →
+              (∀ (it : Int × Int), it ∈ rest → 0 ≤ it.fst ∧ 0 ≤ it.snd) →
+                LanternV7214HbmBreakerSoundness.vecNormSq
+                      (LanternV7214HbmBreakerSoundness.sumAlignedTailVec d u items) ≤
+                    LanternV7214HbmBreakerSoundness.sumAlignedTailScalarFold uNormHi items *
+                      LanternV7214HbmBreakerSoundness.sumAlignedTailScalarFold uNormHi items ∧
+                  LanternV7214HbmBreakerSoundness.vecNormSq
+                        (LanternV7214HbmBreakerSoundness.sumAlignedTailVec d u items) =
+                      LanternV7214HbmBreakerSoundness.sumAlignedTailScalarFold uNorm items *
+                        LanternV7214HbmBreakerSoundness.sumAlignedTailScalarFold uNorm items ∧
+                    LanternV7214HbmBreakerSoundness.sumAlignedTailRmsSq uNorm (p0 :: p1 :: rest) <
+                      LanternV7214HbmBreakerSoundness.vecNormSq
+                        (LanternV7214HbmBreakerSoundness.sumAlignedTailVec d u (p0 :: p1 :: rest))
+info: Checks.lean:170:0: 'LanternV7214HbmBreakerSoundness.v7214_aligned_tail_fold_no_underestimate' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:171:0: LanternV7214HbmBreakerSoundness.v7214_dp4a_cold_fp64_hot_hybrid_interval_sound : ∀
+  (Q_step s_q s_k core_lo core_hi err_qk err_dqk slo_cold shi_cold s_hot_true acc_hot64 err_hot64 slo_hot64 shi_hot64 :
+    Int)
+  (Q K qi8 ki8 : List Int) (pairs : List (Int × Int)),
+  0 < Q_step →
+    Q.length = K.length →
+      K.length = qi8.length →
+        qi8.length = ki8.length →
+          pairs.length ≤ 128 →
+            (∀ (pk : Int × Int),
+                pk ∈ pairs →
+                  LanternV7214HbmBreakerSoundness.absZ pk.fst ≤ 127 ∧
+                    LanternV7214HbmBreakerSoundness.absZ pk.snd ≤ 127) →
+              core_lo ≤ s_q * s_k * LanternV7214HbmBreakerSoundness.dotVec qi8 ki8 →
+                s_q * s_k * LanternV7214HbmBreakerSoundness.dotVec qi8 ki8 ≤ core_hi →
+                  LanternV7214HbmBreakerSoundness.absZ
+                        (LanternV7214HbmBreakerSoundness.dotVec Q
+                          (LanternV7214HbmBreakerSoundness.vecSub K
+                            (LanternV7214HbmBreakerSoundness.vecScale s_k ki8))) ≤
+                      err_qk →
+                    LanternV7214HbmBreakerSoundness.absZ
+                          (LanternV7214HbmBreakerSoundness.dotVec
+                            (LanternV7214HbmBreakerSoundness.vecSub Q
+                              (LanternV7214HbmBreakerSoundness.vecScale s_q qi8))
+                            (LanternV7214HbmBreakerSoundness.vecScale s_k ki8)) ≤
+                        err_dqk →
+                      slo_cold ≤ core_lo - (err_qk + err_dqk) →
+                        core_hi + (err_qk + err_dqk) ≤ shi_cold →
+                          LanternV7214HbmBreakerSoundness.absZ (s_hot_true - acc_hot64) ≤ err_hot64 →
+                            slo_hot64 ≤ acc_hot64 - err_hot64 →
+                              acc_hot64 + err_hot64 ≤ shi_hot64 →
+                                have S_shift64 := LanternV7214HbmBreakerSoundness.maxZ shi_hot64 shi_cold;
+                                have x_hot_lo32 :=
+                                  LanternV7214HbmBreakerSoundness.divFloor (slo_hot64 - S_shift64) Q_step;
+                                have x_hot_hi32 :=
+                                  LanternV7214HbmBreakerSoundness.minZ 0
+                                    (LanternV7214HbmBreakerSoundness.divCeil
+                                      (LanternV7214HbmBreakerSoundness.minZ 0 (shi_hot64 - S_shift64)) Q_step);
+                                have x_cold_lo32 :=
+                                  LanternV7214HbmBreakerSoundness.divFloor (slo_cold - S_shift64) Q_step;
+                                have x_cold_hi32 :=
+                                  LanternV7214HbmBreakerSoundness.minZ 0
+                                    (LanternV7214HbmBreakerSoundness.divCeil
+                                      (LanternV7214HbmBreakerSoundness.minZ 0 (shi_cold - S_shift64)) Q_step);
+                                (LanternV7214HbmBreakerSoundness.absZ
+                                        (LanternV7214HbmBreakerSoundness.dp4aAccI32 pairs) ≤
+                                      2064512 ∧
+                                    2064512 < 2 ^ 31 - 1) ∧
+                                  (slo_cold ≤ LanternV7214HbmBreakerSoundness.dotVec Q K ∧
+                                      LanternV7214HbmBreakerSoundness.dotVec Q K ≤ shi_cold) ∧
+                                    (slo_hot64 ≤ s_hot_true ∧ s_hot_true ≤ shi_hot64) ∧
+                                      (Q_step * x_hot_lo32 ≤ s_hot_true - S_shift64 ∧
+                                          s_hot_true - S_shift64 ≤ Q_step * x_hot_hi32 ∧ x_hot_hi32 ≤ 0) ∧
+                                        Q_step * x_cold_lo32 ≤ LanternV7214HbmBreakerSoundness.dotVec Q K - S_shift64 ∧
+                                          LanternV7214HbmBreakerSoundness.dotVec Q K - S_shift64 ≤
+                                              Q_step * x_cold_hi32 ∧
+                                            x_cold_hi32 ≤ 0
+info: Checks.lean:171:0: 'LanternV7214HbmBreakerSoundness.v7214_dp4a_cold_fp64_hot_hybrid_interval_sound' depends on axioms: [propext,
+ Quot.sound]
+info: Checks.lean:172:0: LanternV7214HbmBreakerSoundness.v7214_gqa_shared_t15_mask_noninterference : ∀ (d h : Nat) (groupHeads : List Nat)
+  (headMask : Nat → Nat → Bool) (pages : List LanternV7214HbmBreakerSoundness.GqaSharedPage),
+  h ∈ groupHeads →
+    (∀ (pid : Nat),
+        headMask h pid = true → LanternV7214HbmBreakerSoundness.gqaUnionMask groupHeads headMask pid = true) ∧
+      LanternV7214HbmBreakerSoundness.gqaSharedUnionNbar d h groupHeads headMask pages =
+          LanternV7214HbmBreakerSoundness.isolatedHeadNbar d h headMask pages ∧
+        LanternV7214HbmBreakerSoundness.gqaSharedUnionDbar h groupHeads headMask pages =
+            LanternV7214HbmBreakerSoundness.isolatedHeadDbar h headMask pages ∧
+          LanternV7214HbmBreakerSoundness.gqaSharedUnionRball h groupHeads headMask pages =
+              LanternV7214HbmBreakerSoundness.isolatedHeadRball h headMask pages ∧
+            LanternV7214HbmBreakerSoundness.gqaSharedUnionED h groupHeads headMask pages =
+                LanternV7214HbmBreakerSoundness.isolatedHeadED h headMask pages ∧
+              (List.filter (fun p ↦ LanternV7214HbmBreakerSoundness.gqaUnionMask groupHeads headMask p.pid)
+                    pages).length ≤
+                LanternV7214HbmBreakerSoundness.sumIsolatedPageFetches headMask pages groupHeads
+info: Checks.lean:172:0: 'LanternV7214HbmBreakerSoundness.v7214_gqa_shared_t15_mask_noninterference' depends on axioms: [propext, Quot.sound]
+info: Checks.lean:173:0: LanternV7214HbmBreakerSoundness.v7214_tail_fold_witness_constructive : ∃ pages,
+  pages.length = 20 ∧
+    LanternV7214HbmBreakerSoundness.natDroppedReads pages = 18 ∧
+      10 * LanternV7214HbmBreakerSoundness.natDroppedReads pages ≥ 9 * pages.length ∧
+        LanternV7214HbmBreakerSoundness.natAllPagesValid pages = true ∧
+          LanternV7214HbmBreakerSoundness.natFoldedED pages < LanternV7214HbmBreakerSoundness.natFoldedDbar 1000 pages ∧
+            LanternV7214HbmBreakerSoundness.natFoldGateLHS 1000 10 10 pages = 87820 ∧
+              LanternV7214HbmBreakerSoundness.natFoldGateRHS 1000 10 pages = 103800 ∧
+                LanternV7214HbmBreakerSoundness.natFoldGateLHS 1000 10 10 pages ≤
+                    LanternV7214HbmBreakerSoundness.natFoldGateRHS 1000 10 pages ∧
+                  100 *
+                        LanternV7214HbmBreakerSoundness.absDiffNat
+                          (LanternV7214HbmBreakerSoundness.natTrueNum 1000 10 pages)
+                          (LanternV7214HbmBreakerSoundness.natTrueDen 1000 pages * 10) *
+                      LanternV7214HbmBreakerSoundness.absDiffNat
+                        (LanternV7214HbmBreakerSoundness.natTrueNum 1000 10 pages)
+                        (LanternV7214HbmBreakerSoundness.natTrueDen 1000 pages * 10) ≤
+                    LanternV7214HbmBreakerSoundness.natTrueNum 1000 10 pages *
+                      LanternV7214HbmBreakerSoundness.natTrueNum 1000 10 pages
+info: Checks.lean:173:0: 'LanternV7214HbmBreakerSoundness.v7214_tail_fold_witness_constructive' does not depend on any axioms
+info: Checks.lean:186:0: roots_guard OK: LanternCore is strictly Init-only (zero Mathlib) and matches lakefile.toml
+info: Checks.lean:187:0: no_project_axioms OK: zero custom axiom declarations in project modules
+info: Checks.lean:188:0: axiom_scan OK: every LanternCore declaration uses at most propext, Classical.choice, Quot.sound (ZERO sorryAx, ZERO native_decide)
+info: Checks.lean:189:0: axiom_scan_constructive_modules OK: all declarations in [LanternCore.V724Soundness,
+ LanternCore.V7241Spectral,
+ LanternCore.V725AffineMultiAnchor,
+ LanternCore.V727V210V211Proofs,
+ LanternCore.V728AdaptiveMmrTree,
+ LanternCore.V729CrossPageCancellation,
+ LanternCore.V7291CrewSynergyProofs,
+ LanternCore.AbelPrefix,
+ LanternCore.OutwardInterval,
+ LanternCore.HistogramNesting,
+ LanternCore.V7212SuperPageAndTick127,
+ LanternCore.V26AdaptiveMoments,
+ LanternCore.V7213SlayerSoundness,
+ LanternCore.V7214HbmBreakerSoundness] use at most propext, Quot.sound (ZERO Classical.choice, ZERO sorryAx, ZERO native_decide)
+info: Checks.lean:190:0: trust_escape_scan OK: zero unsafe/opaque/partial/@[implemented_by]/@[extern]/@[csimp] escapes in LanternCore
+info: Checks.lean:191:0: hypothesis_scan OK: 111 flagships verified (whnfR + bundled-struct unpacked), 5 distinct non-exempt domain heads accounted for
+info: Checks.lean:192:0: core_path_guard OK: 16 LanternCore headline modules strictly self-contained (zero Checks/external imports)
+info: Checks.lean:193:0: export_formal_graph OK: wrote 111 compiler-verified flagships to formal_checks_graph.json
+info: Checks.lean:194:0: export_formal_graph OK: wrote 111 compiler-verified flagships to formal_checks_graph_v26_v27.json
+info: Checks.lean:195:0: export_formal_graph OK: wrote 111 compiler-verified flagships to formal_checks_graph_v72_13.json
+info: Checks.lean:196:0: export_formal_graph OK: wrote 111 compiler-verified flagships to formal_checks_graph_v72_14.json
+info: Checks.lean:211:0: GateTests OK: 4/4 negative self-tests actively refused synthetic violations (whnfR alias, Classical.choice detector, core-path escape, module-root ownership)
+Build completed successfully (49 jobs).

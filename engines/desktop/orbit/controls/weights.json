@@ -1,0 +1,51 @@
+{
+  "init": {
+    "mask_bytes": 386,
+    "mult": 358,
+    "power_sha": "21027b16d4d5d9cb78a295f65444f7a10501b2ca01b17f72508d1bbabc882dd6",
+    "start": 7122,
+    "units": {
+      "Add": 521,
+      "BitAnd": 134,
+      "Compare": 0,
+      "FloorDiv": 128,
+      "LShift": 139,
+      "Mult": 524,
+      "RShift": 524,
+      "Sub": 4,
+      "USub": 64,
+      "abs": 0,
+      "bit_length": 0,
+      "isqrt": 0,
+      "max": 0,
+      "min": 0,
+      "rom": 0,
+      "wide": 1832
+    },
+    "width": 710
+  },
+  "levels": {
+    "248": {
+      "bytes": 4128,
+      "cache_loads": 65,
+      "grid": 4097,
+      "max_numeric_debit": 24,
+      "max_scaled_loss": 91,
+      "mul": 254,
+      "score": -2024,
+      "weight_sha": "f221a64c50167192e103e4c50360044b34a28de7a431fba1d50f1d156c3dedad",
+      "width": 502
+    },
+    "672": {
+      "bytes": 10965,
+      "cache_loads": 133,
+      "grid": 4097,
+      "max_numeric_debit": 58,
+      "max_scaled_loss": 162,
+      "mul": 425,
+      "score": -2026,
+      "weight_sha": "dab5ae2bece71de54fc38a5fe5add7cebd2c12b04e1f0d71a8b393a695b6c6e4",
+      "width": 849
+    }
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "budget": "1/10 preserved originals, 1/200 replacements, Euclidean norms, exact BF16 words",
+  "case_ids": {
+    "above_half_percent": 0,
+    "action": {
+      "kept": 6580,
+      "replaced": 332
+    },
+    "attempted": 29297,
+    "bad_claims": 0,
+    "classifications": {
+      "MISS": 332,
+      "PASS": 6580
+    },
+    "delivered_status": {
+      "PASS": 6912
+    },
+    "final": 27169,
+    "max_changed_upper_ppq": 3146546431564,
+    "max_retained_upper_ppq": 99967798827055,
+    "max_upper_ppq": 99967798827055,
+    "median_changed_upper_half_ppq": 4169400646176,
+    "min_original_miss_lower_ppq": 100374741497328,
+    "n": 6912,
+    "no_terms": 6502,
+    "original": {
+      "FAIL": 332,
+      "PASS": 6580
+    },
+    "peak": 170,
+    "variants": {
+      "angular": 3600,
+      "precision200": 1296,
+      "weighted4": 2016
+    },
+    "wrong_changes": 0
+  },
+  "effective_inputs": {
+    "above_half_percent": 0,
+    "action": {
+      "kept": 6462,
+      "replaced": 332
+    },
+    "attempted": 29297,
+    "bad_claims": 0,
+    "classifications": {
+      "MISS": 332,
+      "PASS": 6462
+    },
+    "delivered_status": {
+      "PASS": 6794
+    },
+    "final": 27169,
+    "max_changed_upper_ppq": 3146546431564,
+    "max_retained_upper_ppq": 99967798827055,
+    "max_upper_ppq": 99967798827055,
+    "median_changed_upper_half_ppq": 4169400646176,
+    "min_original_miss_lower_ppq": 100374741497328,
+    "n": 6794,
+    "no_terms": 6384,
+    "original": {
+      "FAIL": 332,
+      "PASS": 6462
+    },
+    "peak": 170,
+    "variants": {
+      "angular": 3532,
+      "precision200": 1280,
+      "weighted4": 1982
+    },
+    "wrong_changes": 0
+  },
+  "effective_key": "sorted weighted physical records, u, gain*d. Draw identifiers removed. T is fixed by u in these fixtures.",
+  "lock": {
+    "by_stream": {
+      "challenge": {
+        "angular": 24,
+        "precision200": 32,
+        "weighted4": 8
+      },
+      "first": {
+        "angular": 54,
+        "precision200": 2
+      },
+      "unequal": {
+        "weighted4": 48
+      }
+    },
+    "decisions": "0e2c9a4b1414bec490768a2ed51de6bb03a1bc77485508659f4a4587fe07f721",
+    "evidence": "e047afc193c60e5c6805bdbdf132e1d9b3f4c62cb0a3c3825b6ba02bb4933099",
+    "n": 12096,
+    "physical_presentations": 168,
+    "states": "3f339cf1e7749fb2e95bf76df56e828fdf12429fd3e4730ec51aaceef845a51e"
+  },
+  "panels": {
+    "challenge": {
+      "above_half_percent": 0,
+      "action": {
+        "kept": 2187,
+        "replaced": 117
+      },
+      "attempted": 12578,
+      "bad_claims": 0,
+      "classifications": {
+        "MISS": 117,
+        "PASS": 2187
+      },
+      "delivered_status": {
+        "PASS": 2304
+      },
+      "final": 10598,
+      "max_changed_upper_ppq": 2442966679503,
+      "max_retained_upper_ppq": 99887885082221,
+      "max_upper_ppq": 99887885082221,
+      "median_changed_upper_half_ppq": 4083956265800,
+      "min_original_miss_lower_ppq": 100392825255408,
+      "n": 2304,
+      "no_terms": 2154,
+      "original": {
+        "FAIL": 117,
+        "PASS": 2187
+      },
+      "peak": 170,
+      "variants": {
+        "angular": 864,
+        "precision200": 1152,
+        "weighted4": 288
+      },
+      "wrong_changes": 0
+    },
+    "first": {
+      "above_half_percent": 0,
+      "action": {
+        "kept": 2761,
+        "replaced": 119
+      },
+      "attempted": 9682,
+      "bad_claims": 0,
+      "classifications": {
+        "MISS": 119,
+        "PASS": 2761
+      },
+      "delivered_status": {
+        "PASS": 2880
+      },
+      "final": 9534,
+      "max_changed_upper_ppq": 2898863629557,
+      "max_retained_upper_ppq": 99791686450344,
+      "max_upper_ppq": 99791686450344,
+      "median_changed_upper_half_ppq": 4167805625480,
+      "min_original_miss_lower_ppq": 100383461776586,
+      "n": 2880,
+      "no_terms": 2734,
+      "original": {
+        "FAIL": 119,
+        "PASS": 2761
+      },
+      "peak": 159,
+      "variants": {
+        "angular": 2736,
+        "precision200": 144
+      },
+      "wrong_changes": 0
+    },
+    "unequal": {
+      "above_half_percent": 0,
+      "action": {
+        "kept": 1632,
+        "replaced": 96
+      },
+      "attempted": 7037,
+      "bad_claims": 0,
+      "classifications": {
+        "MISS": 96,
+        "PASS": 1632
+      },
+      "delivered_status": {
+        "PASS": 1728
+      },
+      "final": 7037,
+      "max_changed_upper_ppq": 3146546431564,
+      "max_retained_upper_ppq": 99967798827055,
+      "max_upper_ppq": 99967798827055,
+      "median_changed_upper_half_ppq": 4285173902078,
+      "min_original_miss_lower_ppq": 100374741497328,
+      "n": 1728,
+      "no_terms": 1614,
+      "original": {
+        "FAIL": 96,
+        "PASS": 1632
+      },
+      "peak": 143,
+      "variants": {
+        "weighted4": 1728
+      },
+      "wrong_changes": 0
+    }
+  },
+  "parity": 5184,
+  "physical": {
+    "above_half_percent": 0,
+    "action": {
+      "kept": 11482,
+      "replaced": 614
+    },
+    "attempted": 55221,
+    "bad_claims": 0,
+    "classifications": {
+      "MISS": 614,
+      "PASS": 11482
+    },
+    "delivered_status": {
+      "PASS": 12096
+    },
+    "final": 51113,
+    "max_changed_upper_ppq": 3146546431564,
+    "max_retained_upper_ppq": 99967798827055,
+    "max_upper_ppq": 99967798827055,
+    "median_changed_upper_half_ppq": 4162250154591,
+    "min_original_miss_lower_ppq": 100374741497328,
+    "n": 12096,
+    "no_terms": 11337,
+    "original": {
+      "FAIL": 614,
+      "PASS": 11482
+    },
+    "peak": 170,
+    "variants": {
+      "angular": 5616,
+      "precision200": 2448,
+      "weighted4": 4032
+    },
+    "wrong_changes": 0
+  },
+  "repeat_counts": {
+    "1": 6684,
+    "2": 102,
+    "3": 8
+  },
+  "scope": "retrospective composition of the documented experiments, synthetic only",
+  "units": "ppq = fraction times 10^15. Divide median numerator by 2e15."
+}

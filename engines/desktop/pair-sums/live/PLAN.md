@@ -1,0 +1,9 @@
+# Locked final check of the guarded research option
+
+Purpose. Test the two fallback improvements under new inputs. Use high gain only to target the observed hard region. These are deliberately synthetic and related to the development family. The two earlier unresolved cases are already visible, their later corrections are post hoc and neither belongs in the fresh count.
+
+The 128 limit applies separately to each fit. All extra reads, trials, witness unions and working memory still count. Test `live/guarded.py` as fixed, with no more tuning following the results. Stop with a HOLD on missing evidence. No repairs after inspecting the test data. The primary portfolio, original 64-byte trial, conditional record, shorter retrospective proofs, cap challenge and this final exercise keep separate denominators.
+
+Use 24 streams, row seeds 4801251 through 4801274 and query offsets 98271 through 98294. Each has 512 physical records from the existing paired generator. In blocks of eight use all unit masses, one changed mass, and 24 changed masses, respectively. Select the changed indices and independent multiplicities 2 to 5 using the integer seed 8713211+j for j starting at zero. Apply the declared shuffle with seed 12731+j. Use gain 16 at both T values for each of the six existing draw positions. This gives 288 case IDs and their order repeats.
+
+Compare the bounded search with the ordinary wider receiver on all rows. Both must prove every strict miss before any change, verify replacement quality at 0.5% after actual rounding, and retain every accurate original unchanged. Distinguish HOLD from failure. Require independent dense scoring after the complete proposal files are closed. Record verification costs separately from proposal costs and report isolated order differences. A smaller final fit need not be cheaper. No extrapolation to a model, CPU throughput, GPU or disk performance.

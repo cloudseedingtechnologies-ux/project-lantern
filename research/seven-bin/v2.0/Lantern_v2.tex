@@ -1,0 +1,99 @@
+% Project Lantern | Constellation Crew | 2026-12-27 | v2
+% Standalone pdfLaTeX. All statement variables refer to one causal head.
+% k, v are stored inputs. All uncertainty radii are nonnegative.
+% F has finite outputs. A failed guard, an invalid bound or a nonfinite
+% proposed result triggers fallback before a later operation relies on it.
+% The page and slope partitions are disjoint. Select groups before testing.
+% Unit-cost real operations include exp, sqrt and final format rounding.
+% E and E_D cover all center errors. Use outward enclosures for every bound.
+% Integer widths below apply only to already formed, exactly scaled corners.
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\DD}{\overline D}
+\newcommand{\NN}{\overline N}
+\newcommand{\cp}{\mathcal C}
+\newcommand{\RN}{\operatorname{RN}}
+\newcommand{\V}{\mathcal V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\bit}{\operatorname{bitlen}}
+\newcommand{\gapline}{\vfil{\color[gray]{.71}\hrule height .38pt}\vfil}
+\newcommand{\row}[1]{\setbox0=\hbox{$\displaystyle #1$}\ifdim\wd0>\linewidth\errmessage{Equation too wide}\fi\hbox to\linewidth{\hfil\box0\hfil}\vfil}
+\newcommand{\hero}[1]{{\fontsize{14.4}{17}\selectfont\row{#1}}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-2pt\relax{\offinterlineskip
+\fontsize{11.5}{13}\selectfont\vfil
+\hero{w_i=e^{x^\top k_i-\xi},\quad (D,N)=\sum_{i=1}^n w_i(1,v_i),\quad y=N/D,\quad z\in\FF^d,\quad \n\cdot=\n\cdot_2,\quad\varepsilon=\tfrac1{10}}
+\hero{\n{y-z}\le\varepsilon\n y\ \Longleftrightarrow\ \n{99N-100Dz}\le 10D\n z}
+\hero{\mathsf C_{8,G}(z):=\big[D_->0\big]\ \land\
+\bigg[\max_{(s,e)\in\V_G}\Big(\n{99m_s-100D_{s,e}z}+99r-10D_{s,e}\n z\Big)\le0\bigg]}
+\hero{\mathsf C_{8,G}(z)\quad\Longleftrightarrow\quad
+ \forall(D',N')\in\mathcal U_G:\quad D'>0\ \land\ \n{N'-D'z}\le\tfrac1{10}\n{N'}}
+\gapline
+\row{n,B\in\mathbb N_{>0},\quad x,k_i,v_i\in\RR^d,\quad P_j=\{i\in[n]:i\equiv j\bmod B\},\quad
+ \Pi_n=\{P_j:0\le j<B\}\setminus\{\varnothing\},\quad [n]=\bigsqcup_{P\in\Pi_n}P,\quad n_P=|P|}
+\row{u\in\{v,k_{\cdot 1},\ldots,k_{\cdot d}\},\quad Q_u>0,\quad U_i=Q_u u_i\in\mathbb Z^{d_u},\quad
+ S_P(u)=\sum_{i\in P}(1,U_i,\n{U_i}^2)=(n_P,A_P,C_P),\qquad \bar u_P=A_P/(n_PQ_u)}
+\row{J_P(u)=n_PC_P-\n{A_P}^2=\sum_{\substack{i<j\\i,j\in P}}\n{U_i-U_j}^2\in\mathbb Z_{\ge0},\qquad
+ \sigma_P(u)=\frac{\sqrt{J_P(u)}}{n_P Q_u},\qquad S_{P\sqcup P'}(u)=S_P(u)+S_{P'}(u)}
+\row{k_P^-=\min_{i\in P} k_i,\quad k_P^+=\max_{i\in P} k_i,\quad
+ t_i=x^\top(k_i-\bar k_P),\qquad
+ [-\ell,b]=\{x^\top(k-\bar k_P): k_P^-\le k\le k_P^+\},\qquad \sum_{i\in P}t_i=0}
+\row{p_j=|x_j|\sigma_P(k_{\cdot j}),\quad p=\sum_jp_j,\qquad
+ q_-=(2\max_j p_j-p)_+^2\ \le\ q=\tfrac1{n_P}\sum_{i\in P}t_i^2\ \le\ q_+=\min\{p^2,\ell b\}}
+\row{\Phi_\lambda(a,q)=\frac{q\,e^{\lambda a}+a^2 e^{-\lambda q/a}}{q+a^2}\ (a\ne0),\quad \Phi_\lambda(0,0)=1,\qquad
+ L_\lambda=\Phi_\lambda(-\ell,q_-)\le\tfrac1{n_P}\sum_{i\in P}e^{\lambda t_i}\le\Phi_\lambda(b,q_+)=U_\lambda,\quad\lambda=1,2}
+\row{\alpha=e^{-\ell},\quad \beta=e^b,\quad \mu_*=\min\{U_1,\max\{L_1,(\alpha+\beta)/2\}\},\qquad
+ \eta(b)=\tfrac{e^b-1}{b}\ (b>0),\quad\eta(0)=1}
+\row{\operatorname{Var}_{i\in P}(e^{t_i})\le \omega_P^2:=
+ \min\left\{U_2-L_1^2,\ (\beta-\mu_*)(\mu_*-\alpha),\ q_+\eta(b)^2-(L_1-1)^2\right\}}
+\row{a_P=n_P e^{x^\top\bar k_P-\xi},\quad
+ (\mu_P,h_P)=\tfrac{a_P}2(U_1+L_1,U_1-L_1),\quad
+ (D_P,N_P)=\sum_{i\in P}w_i(1,v_i),\quad
+ |D_P-\mu_P|\le h_P,\quad \n{N_P-D_P\bar v_P}\le a_P\sigma_P(v)\,\omega_P}
+\gapline
+\row{\Pi_n=\bigsqcup_{g=1}^G\Gamma_g,\qquad c_g\in\RR^d,\qquad H_g=\sum_{P\in\Gamma_g}h_P,\qquad
+ (D^\circ,N^\circ)=\sum_P\mu_P(1,\bar v_P),\qquad |\DD-D^\circ|\le E_D,\quad\n{\NN-N^\circ}\le E}
+\row{r=E+\sum_g\sum_{P\in\Gamma_g}\Big(a_P\sigma_P(v)\omega_P+h_P\n{\bar v_P-c_g}\Big),\qquad
+ m_s=\NN+\sum_g s_g c_g,\quad D_{s,e}=\DD+\sum_g s_g+e,\quad D_-=\DD-\sum_gH_g-E_D}
+\row{\mathcal Q_G=\prod_g[-H_g,H_g]\times[-E_D,E_D],\quad \V_G=\operatorname{vert}(\mathcal Q_G),\qquad
+ (D,N)\in\mathcal U_G:=\{(D_{s,e},m_s+f):(s,e)\in\mathcal Q_G,\ \n f\le r\}}
+\row{|\Gamma_j|\ge2,\quad P_* \in\underset{P\in\Gamma_j}{\arg\max}\ h_P\n{\bar v_P-c_j},\quad
+ \Gamma_j\mapsto(\Gamma_j\setminus\{P_*\},\{P_*\}),\quad
+ (c'_j,c'_{G+1})=(c_j,\bar v_{P_*})\ \Longrightarrow\ \mathcal U'_{G+1}\subseteq\mathcal U_G}
+\row{D_->0,\quad
+ \Delta=\frac{\n{\NN-\DD z}+r+E_D\n z+\sum_gH_g\n{c_g-z}}{D_-},
+ \qquad 11\Delta\le\n z\ \ \overset{\mathrm{suff.}}{\Longrightarrow}\ \ \mathsf C_{8,G}(z),\qquad |\V_G|\le2^{G+1}}
+\gapline
+\row{\widetilde H_g\ge H_g,\quad \widetilde E_D\ge E_D+|\widetilde D-\DD|,\qquad
+ \widetilde r\ge r+\n{\widetilde N-\NN}+\sum_g H_g\n{\widetilde c_g-c_g}
+ \qquad\Longrightarrow\qquad \mathcal U_G\subseteq\widetilde{\mathcal U}_G}
+\row{Q=2^F,\quad \widehat D=QD_{s,e},\quad \widehat z=Qz,\quad \widehat m=Q^2m_s,\quad \widehat r=Q^2r,\qquad
+ (\widehat D,\widehat z,\widehat m,\widehat r)\in\mathbb Z^{2d+2}}
+\row{X=\n{99\widehat m-100\widehat D\widehat z}^2,\quad
+ Y=(99\widehat r)^2,\quad W=\n{10\widehat D\widehat z}^2,\quad H=W-X-Y,\qquad
+ \mathsf C_{8,G}(z)\ \Longleftrightarrow\ [D_->0]\land\!\!\bigwedge_{(s,e)\in\V_G}\![H\ge0\land H^2\ge4XY]}
+\row{A=\max_j(99|\widehat m_j|+100|\widehat D\widehat z_j|),\quad
+ L=\bit\big(\max\{1,d A^2+Y\}\big),\quad
+ 0\le W,X+Y<2^L,\quad H^2,4XY<2^{2L}}
+\row{F=112,\quad d=64,\qquad
+ \max\{|D_{s,e}|,\n{m_s}_\infty,\n z_\infty,r\}\le1
+ \quad\Longrightarrow\quad L\le470,\qquad 2L\le940}
+\gapline
+\row{\mathsf{RAM}_{\RR}^{+,\times,/,\sqrt{\cdot},\exp,\mathrm{RN}}:\quad
+ M_{\rm summary}=O(Bd),\quad T_{\rm append}=O(d),\quad
+ T_{\rm try}=O\big((B+2^G)d\big),\quad T_{\rm dense}=\Theta(nd),\quad M_{\rm KV}=\Theta(nd)}
+\row{z_n=\RN_\FF(\NN/\DD)\ (D_->0),\quad F_n=\{D_->0,\ z_n\in\FF^d,\ \mathsf C_{8,G}(z_n)\}^{\rm c},\quad p_n=\Pr(F_n),\qquad
+ T_{\rm dec}=T_{\rm try}+\mathbf1_{F_n}\,T_{\rm dense}}
+\row{B,G,d=\Theta(1)\quad\Longrightarrow\quad
+ \mathbb E[T_{\rm dec}(n)]=\Theta(1+n p_n),\qquad
+ \mathbb E[T_{\rm dec}(n)]=O(1)\ \Longleftrightarrow\ p_n=O(n^{-1})}
+\vfil}
+\end{document}

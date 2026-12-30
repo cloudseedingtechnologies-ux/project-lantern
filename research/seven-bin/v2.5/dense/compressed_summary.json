@@ -1,0 +1,223 @@
+{
+ "all": {
+  "accurate": 770,
+  "answers": 770,
+  "byte_identical": 558,
+  "changed_answers": 212,
+  "changed_words": 8976,
+  "matched_words": 49280,
+  "max_claim_ppb": 87586111,
+  "max_observed_upper_ppq": 23327858156142,
+  "min_observed_slack_ppq": 7919112033045,
+  "original_hold": 140,
+  "original_pass": 630,
+  "worst_source_line": 73
+ },
+ "delivered_sha256": "d3cd09c55e5c3c7fcb1f79fee2a85140a1d3bbb67454978e0b921d3f4159f2e1",
+ "early": {
+  "accurate": 210,
+  "answers": 210,
+  "byte_identical": 11,
+  "changed_answers": 199,
+  "changed_words": 8962,
+  "matched_words": 13440,
+  "max_claim_ppb": 44492933,
+  "max_observed_upper_ppq": 2102200423805,
+  "min_observed_slack_ppq": 7919112033045,
+  "original_hold": 140,
+  "original_pass": 70,
+  "worst_source_line": 371
+ },
+ "error_units": "1e-15 relative",
+ "fractional_bits": 512,
+ "mature": {
+  "accurate": 560,
+  "answers": 560,
+  "byte_identical": 547,
+  "changed_answers": 13,
+  "changed_words": 14,
+  "matched_words": 35840,
+  "max_claim_ppb": 87586111,
+  "max_observed_upper_ppq": 23327858156142,
+  "min_observed_slack_ppq": 39378969504589,
+  "original_hold": 0,
+  "original_pass": 560,
+  "worst_source_line": 73
+ },
+ "prefixes": {
+  "1024": {
+   "accurate": 210,
+   "answers": 210,
+   "byte_identical": 11,
+   "changed_answers": 199,
+   "changed_words": 8962,
+   "matched_words": 13440,
+   "max_claim_ppb": 44492933,
+   "max_observed_upper_ppq": 2102200423805,
+   "min_observed_slack_ppq": 7919112033045,
+   "original_hold": 140,
+   "original_pass": 70,
+   "worst_source_line": 371
+  },
+  "16384": {
+   "accurate": 210,
+   "answers": 210,
+   "byte_identical": 205,
+   "changed_answers": 5,
+   "changed_words": 5,
+   "matched_words": 13440,
+   "max_claim_ppb": 78980826,
+   "max_observed_upper_ppq": 10614961888548,
+   "min_observed_slack_ppq": 39378969504589,
+   "original_hold": 0,
+   "original_pass": 210,
+   "worst_source_line": 199
+  },
+  "32768": {
+   "accurate": 70,
+   "answers": 70,
+   "byte_identical": 70,
+   "changed_answers": 0,
+   "changed_words": 0,
+   "matched_words": 4480,
+   "max_claim_ppb": 77512843,
+   "max_observed_upper_ppq": 7558111364982,
+   "min_observed_slack_ppq": 41427761583751,
+   "original_hold": 0,
+   "original_pass": 70,
+   "worst_source_line": 269
+  },
+  "4096": {
+   "accurate": 210,
+   "answers": 210,
+   "byte_identical": 202,
+   "changed_answers": 8,
+   "changed_words": 9,
+   "matched_words": 13440,
+   "max_claim_ppb": 87586111,
+   "max_observed_upper_ppq": 23327858156142,
+   "min_observed_slack_ppq": 42433271500991,
+   "original_hold": 0,
+   "original_pass": 210,
+   "worst_source_line": 73
+  },
+  "65536": {
+   "accurate": 70,
+   "answers": 70,
+   "byte_identical": 70,
+   "changed_answers": 0,
+   "changed_words": 0,
+   "matched_words": 4480,
+   "max_claim_ppb": 69151809,
+   "max_observed_upper_ppq": 5190949799328,
+   "min_observed_slack_ppq": 40565763580868,
+   "original_hold": 0,
+   "original_pass": 70,
+   "worst_source_line": 283
+  }
+ },
+ "requests_sha256": "a45bae689ad88c79c1fd1cd04221f89ab7d7ddd1556058e835b2fbe2b2c66b5b",
+ "seeds": {
+  "2412036": {
+   "accurate": 350,
+   "answers": 350,
+   "byte_identical": 277,
+   "changed_answers": 73,
+   "changed_words": 2874,
+   "matched_words": 22400,
+   "max_claim_ppb": 87586111,
+   "max_observed_upper_ppq": 23327858156142,
+   "min_observed_slack_ppq": 7919112033045,
+   "original_hold": 28,
+   "original_pass": 322,
+   "worst_source_line": 73
+  },
+  "2512211": {
+   "accurate": 210,
+   "answers": 210,
+   "byte_identical": 140,
+   "changed_answers": 70,
+   "changed_words": 2823,
+   "matched_words": 13440,
+   "max_claim_ppb": 82810367,
+   "max_observed_upper_ppq": 22226656476160,
+   "min_observed_slack_ppq": 11414040170062,
+   "original_hold": 42,
+   "original_pass": 168,
+   "worst_source_line": 422
+  },
+  "2512212": {
+   "accurate": 210,
+   "answers": 210,
+   "byte_identical": 141,
+   "changed_answers": 69,
+   "changed_words": 3279,
+   "matched_words": 13440,
+   "max_claim_ppb": 86818576,
+   "max_observed_upper_ppq": 22006775559219,
+   "min_observed_slack_ppq": 21829760820991,
+   "original_hold": 70,
+   "original_pass": 140,
+   "worst_source_line": 689
+  }
+ },
+ "stream_prefixes": [
+  {
+   "n": 1024,
+   "seed": 2412036,
+   "stream_sha256": "49bec56eff20b3372d4490c1aee104ec068e7ac63d8f44370862132a3d3379bb"
+  },
+  {
+   "n": 4096,
+   "seed": 2412036,
+   "stream_sha256": "b0656d108a8d46a6f3c3393760189cc3422973879ba1365c2928c8e7aa6f96f0"
+  },
+  {
+   "n": 16384,
+   "seed": 2412036,
+   "stream_sha256": "eab2b21d2ffc2e571de157e811a4714a776a3b085a2a137cc2b44526c142a185"
+  },
+  {
+   "n": 32768,
+   "seed": 2412036,
+   "stream_sha256": "e3e42aa6e7b6ae50290b1443eccd05d4368b48785f0ee2feb6029ab850fc8739"
+  },
+  {
+   "n": 65536,
+   "seed": 2412036,
+   "stream_sha256": "b2d7db4f8837698f5a35aed221cec5cbe03ef80d18ee296dd0654a77352f2e16"
+  },
+  {
+   "n": 1024,
+   "seed": 2512211,
+   "stream_sha256": "792fe0449fd4aeb1fc859456673299c4ef5edb78aa660bec456c0438dd885e11"
+  },
+  {
+   "n": 4096,
+   "seed": 2512211,
+   "stream_sha256": "13e4fadcd208441c59895ea2da155bcfe86810745315c6ade49d8a3f131c68dd"
+  },
+  {
+   "n": 16384,
+   "seed": 2512211,
+   "stream_sha256": "5aa1a66ebe5af263c5c868724f6f6206cb02a58409be9ec0a61391e6a18b61e9"
+  },
+  {
+   "n": 1024,
+   "seed": 2512212,
+   "stream_sha256": "3228de06c484f6b28c22ba80e762441df0d889cf4d0905a4fce84a07f445c034"
+  },
+  {
+   "n": 4096,
+   "seed": 2512212,
+   "stream_sha256": "910e71cdd23f12a653907fef7db87aea5f1afcc73840966a65b799e4ca68125f"
+  },
+  {
+   "n": 16384,
+   "seed": 2512212,
+   "stream_sha256": "7d681c2a5ffd382b96a8b2461ff6ccb88b0573b03dbfe6c4262f8c0cf1fb1f9b"
+  }
+ ],
+ "threshold": "1/10",
+ "verdicts_sha256": "ffe477a2766bb3516449516ed47e93d7128a15a42a9f7ca90d30e497ecffab63"
+}

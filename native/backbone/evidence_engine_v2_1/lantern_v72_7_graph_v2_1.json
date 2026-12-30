@@ -1,0 +1,336 @@
+{
+  "nodes": [
+    {
+      "area": "Formal",
+      "bind": [
+        {
+          "file": "formal_checks_graph.json",
+          "path": [
+            "flagship_count"
+          ],
+          "sha256": "fd15fac26e78dbc21066bbcc0ad9cbf3d0f1540adff30ae50e2b03d8f0ba344b",
+          "value": 41
+        },
+        {
+          "file": "formal_checks_graph.json",
+          "path": [
+            "gates"
+          ],
+          "sha256": "fd15fac26e78dbc21066bbcc0ad9cbf3d0f1540adff30ae50e2b03d8f0ba344b",
+          "value": {
+            "axiom_scan_constructive_modules_clean": true,
+            "axiom_scan_standard_clean": true,
+            "core_path_guard_clean": true,
+            "no_project_axioms_clean": true,
+            "roots_guard_init_only_clean": true,
+            "trust_escape_scan_clean": true
+          }
+        }
+      ],
+      "built_from": [
+        "toolchain:lean_4_36_0"
+      ],
+      "detail": "Zero-Mathlib Init-only lake build with -DwarningAsError=true, 0 sorryAx, 35 constructive + 6 Classical.choice, 9/9 negative controls refused.",
+      "evidence_tier": "recheck",
+      "id": "lean.checks.41flagships",
+      "kind": "observed",
+      "title": "Hardened Lean v4.36.0 LanternChecks compile-time audit (41 public flagships)"
+    },
+    {
+      "area": "Hardware",
+      "bind": [
+        {
+          "file": "gpu_centroid_audit_d64_3090.json",
+          "path": [
+            "all_pass"
+          ],
+          "sha256": "b1cd7867291f5c213b2de62042770be4b019f3576b3724ab2b78eeb84a61f1ac",
+          "value": true
+        }
+      ],
+      "built_from": [
+        "engine:v72_7_gpu_d64",
+        "gpu:rtx_3090"
+      ],
+      "detail": "Exact cancellation, non-dyadic delta, exact zero, min-BF16 last-axis, and 3 non-finite refusals.",
+      "evidence_tier": "recheck",
+      "id": "v72_7.gpu.centroid_audit_d64",
+      "kind": "observed",
+      "title": "V72.7 D=64 GPU exact 2^-149 centroid audit (RTX 3090)"
+    },
+    {
+      "area": "Hardware",
+      "bind": [
+        {
+          "file": "gpu_centroid_audit_d128_3090.json",
+          "path": [
+            "all_pass"
+          ],
+          "sha256": "f4e056a79ef10f59e2f5de2f079ddd376e72bab6ff8d574b006facb3892f1b36",
+          "value": true
+        }
+      ],
+      "built_from": [
+        "engine:v72_7_gpu_d128",
+        "gpu:rtx_3090"
+      ],
+      "detail": "Standalone D=128 exact centroid audit all_pass=true.",
+      "evidence_tier": "recheck",
+      "id": "v72_7.gpu.centroid_audit_d128",
+      "kind": "observed",
+      "title": "V72.7 D=128 GPU exact 2^-149 centroid audit (RTX 3090)"
+    },
+    {
+      "area": "Verification",
+      "bind": [
+        {
+          "file": "desktop_exact_referee_v72_7_626heads.json",
+          "path": [
+            "desktop_exact_integer_referee",
+            "all_626_pass"
+          ],
+          "sha256": "97edd724b7401e92f9dbf0a94b7eef619c036dce0a23b7928f484dd39ae87db7",
+          "value": true
+        },
+        {
+          "file": "desktop_exact_referee_v72_7_626heads.json",
+          "path": [
+            "desktop_exact_integer_referee",
+            "counts"
+          ],
+          "sha256": "97edd724b7401e92f9dbf0a94b7eef619c036dce0a23b7928f484dd39ae87db7",
+          "value": {
+            "FAIL": 0,
+            "HOLD": 0,
+            "PASS": 626,
+            "REFUSAL": 0
+          }
+        }
+      ],
+      "built_from": [
+        "referee:desktop_linear_py_c9110e46"
+      ],
+      "detail": "Independent arbitrary-precision referee (SHA-256 c9110e46...) passed 626/626 GPU-sealed real LLM heads (cumulative 3,756/3,756).",
+      "evidence_tier": "recheck",
+      "id": "v72_7.desktop_referee.626heads",
+      "kind": "observed",
+      "title": "Codex Desktop unmodified src/linear.py exact integer referee (626/626 PASS)"
+    },
+    {
+      "area": "Hardware",
+      "bind": [
+        {
+          "file": "desktop_exact_referee_v72_7_626heads.json",
+          "path": [
+            "multi_device_rtx3090_vs_rtx3080ti_parity",
+            "all_8_multi_device_checks_bit_exact"
+          ],
+          "sha256": "97edd724b7401e92f9dbf0a94b7eef619c036dce0a23b7928f484dd39ae87db7",
+          "value": true
+        },
+        {
+          "file": "desktop_exact_referee_v72_7_626heads.json",
+          "path": [
+            "multi_device_rtx3090_vs_rtx3080ti_parity",
+            "checks",
+            "g1_d128_parity",
+            "digest"
+          ],
+          "sha256": "97edd724b7401e92f9dbf0a94b7eef619c036dce0a23b7928f484dd39ae87db7",
+          "value": "c098c9718d26638f"
+        }
+      ],
+      "built_from": [
+        "gpu:rtx_3090",
+        "gpu:rtx_3080_ti"
+      ],
+      "detail": "Bit-exact digests across D=64/D=128 G1, all 4 sealer benchmarks, and real/synth inference.",
+      "evidence_tier": "recheck",
+      "id": "v72_7.parity.3090_vs_3080ti",
+      "kind": "observed",
+      "nominal_id": "v72_7_d128_g1_parity",
+      "payload_digest": "c098c9718d26638f",
+      "title": "8/8 bit-exact dual-GPU parity (RTX 3090 == RTX 3080 Ti)"
+    },
+    {
+      "area": "Hardware",
+      "bind": [
+        {
+          "file": "SUMMARY_RECEIPT_Tesla_T4_Qwen2_5_3B_D128_20261228T100830Z.json",
+          "path": [
+            "d128_g1_multi_arch_parity_digest"
+          ],
+          "sha256": "f70b1eaf5a459ae11f5da154f00c7ed188c9e936e7adfe5c4d31810a12d6dc74",
+          "value": "c098c9718d26638f"
+        },
+        {
+          "file": "SUMMARY_RECEIPT_Tesla_T4_Qwen2_5_3B_D128_20261228T100830Z.json",
+          "path": [
+            "d128_zero_spill_kernels"
+          ],
+          "sha256": "f70b1eaf5a459ae11f5da154f00c7ed188c9e936e7adfe5c4d31810a12d6dc74",
+          "value": "14/14"
+        },
+        {
+          "file": "SUMMARY_RECEIPT_Tesla_T4_Qwen2_5_3B_D128_20261228T100830Z.json",
+          "path": [
+            "real_d128_L_n_scaling",
+            "total_sound_violations"
+          ],
+          "sha256": "f70b1eaf5a459ae11f5da154f00c7ed188c9e936e7adfe5c4d31810a12d6dc74",
+          "value": 0
+        },
+        {
+          "file": "SUMMARY_RECEIPT_Tesla_T4_Qwen2_5_3B_D128_20261228T100830Z.json",
+          "path": [
+            "live_colab_gpu_seal_bench",
+            "speedup_gpu_vs_cpu_omp"
+          ],
+          "sha256": "f70b1eaf5a459ae11f5da154f00c7ed188c9e936e7adfe5c4d31810a12d6dc74",
+          "value": 399.65
+        }
+      ],
+      "built_from": [
+        "gpu:colab_tesla_t4_sm75",
+        "model:Qwen2_5_3B_Instruct"
+      ],
+      "detail": "14/14 zero-spill, 0/0/0 compute-sanitizer, 399.65x GPU sealer speedup (37.71 ms vs 15,069 ms), 510/510 tighter sigma_v, 320/320 certified (0 sv, 0 ref), 3-GPU parity c098c9718d26638f.",
+      "evidence_tier": "recheck",
+      "id": "v72_7.colab_t4.qwen3b_live",
+      "kind": "observed",
+      "nominal_id": "v72_7_d128_g1_parity",
+      "payload_digest": "c098c9718d26638f",
+      "title": "Colab Ultra Tesla T4 (sm_75) live V72.7 GPU Sealer on real Qwen2.5-3B-Instruct"
+    },
+    {
+      "area": "Continuity",
+      "bind": [
+        {
+          "file": "astralis_000001_000017_chain_audit.json",
+          "path": [
+            "all_sha256sums_ok"
+          ],
+          "sha256": "3ee446e7ecc76a3d1658fbdab25e74a600284d8cdbc4bca2dc48d9e3366677e3",
+          "value": true
+        },
+        {
+          "file": "astralis_000001_000017_chain_audit.json",
+          "path": [
+            "checkpoint_count"
+          ],
+          "sha256": "3ee446e7ecc76a3d1658fbdab25e74a600284d8cdbc4bca2dc48d9e3366677e3",
+          "value": 17
+        },
+        {
+          "file": "astralis_000001_000017_chain_audit.json",
+          "path": [
+            "content_addressed_chain_head"
+          ],
+          "sha256": "3ee446e7ecc76a3d1658fbdab25e74a600284d8cdbc4bca2dc48d9e3366677e3",
+          "value": "368a6a1d5195797fff5062ee9b74481d16b69e81e3be7327d238c18d9bf48e89"
+        }
+      ],
+      "built_from": [
+        "astralis:lantern-v72-closure"
+      ],
+      "detail": "All 17 checkpoints verified byte-for-byte against SHA256SUMS and Base manifest SHA-256 links.",
+      "evidence_tier": "recheck",
+      "id": "astralis.chain.000001_000017",
+      "kind": "observed",
+      "title": "Astralis checkpoint chain 000001..000017 integrity & content-addressed root"
+    },
+    {
+      "area": "Governance",
+      "detail": "Required external observation/custody vouch remains unresolved; Real V72 remains HOLD.",
+      "id": "external.observer.custody",
+      "kind": "missing",
+      "title": "Independent external observer custody vouch for Real V72 production gate"
+    },
+    {
+      "area": "Formal",
+      "detail": "Includes 35 constructive theorems and 6 explicitly tagged Classical.choice theorems, 0 trust escapes, 9/9 negative controls refused.",
+      "falsifiers": [
+        "Checks.GateTests",
+        "live_5_compilation_negative_controls"
+      ],
+      "id": "claim.lean_41_flagships_kernel_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "lean.checks.41flagships"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "All 41 public Lantern flagship theorems pass hardened Lean v4.36.0 Checks gates with 0 sorryAx"
+    },
+    {
+      "area": "Hardware",
+      "corroboration_arms": [
+        [
+          "v72_7.parity.3090_vs_3080ti"
+        ],
+        [
+          "v72_7.colab_t4.qwen3b_live"
+        ],
+        [
+          "v72_7.desktop_referee.626heads"
+        ]
+      ],
+      "detail": "Independently corroborated by separate hardware architectures and separate exact integer referee codebase.",
+      "falsifiers": [
+        "gpu_centroid_audit_nonfinite_refusals",
+        "compute_sanitizer_0_0_0",
+        "desktop_exact_integer_referee"
+      ],
+      "id": "claim.v72_7_3gpu_parity_and_referee",
+      "kind": "claim",
+      "routes": [
+        [
+          "v72_7.gpu.centroid_audit_d64",
+          "v72_7.gpu.centroid_audit_d128",
+          "v72_7.desktop_referee.626heads",
+          "v72_7.parity.3090_vs_3080ti",
+          "v72_7.colab_t4.qwen3b_live"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "V72.7 achieves 3-architecture bit-exact parity (RTX 3090 == RTX 3080 Ti == Tesla T4) and 626/626 Desktop referee PASS"
+    },
+    {
+      "area": "Continuity",
+      "detail": "Every SHA256SUMS and Base manifest SHA-256 link verified live.",
+      "falsifiers": [
+        "NC_EE12_astralis_tamper_control"
+      ],
+      "id": "claim.astralis_chain_unbroken",
+      "kind": "claim",
+      "routes": [
+        [
+          "astralis.chain.000001_000017"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "Astralis lantern-v72-closure checkpoints 000001..000017 form an intact content-addressed chain"
+    },
+    {
+      "area": "Governance",
+      "detail": "MUST remain HOLD/OPEN until external.observer.custody vouch arrives; internal GPU receipts alone cannot self-corroborate.",
+      "falsifiers": [
+        "external_observer_blinded_challenge"
+      ],
+      "id": "claim.real_v72_production_gate",
+      "kind": "claim",
+      "requires_vouch": true,
+      "routes": [
+        [
+          "claim.lean_41_flagships_kernel_verified",
+          "claim.v72_7_3gpu_parity_and_referee",
+          "external.observer.custody"
+        ]
+      ],
+      "scope": "stronger",
+      "title": "Real V72 external production qualification gate"
+    }
+  ],
+  "version": "2.1"
+}

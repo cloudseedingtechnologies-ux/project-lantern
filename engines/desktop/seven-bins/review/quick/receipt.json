@@ -1,0 +1,119 @@
+{
+  "assumption": "validated bank, tick and verified ROM",
+  "bounds": {
+    "E_over_n_norm_lt": "7/1125899906842624",
+    "center_over_n_norm_squared_gt": "279/400",
+    "coordinate_error_lt": "2^-40",
+    "lower_endpoint_over_n_norm_squared_gt": "56/81",
+    "proxy_norm_gt": "512/7",
+    "proxy_relative_lt": "11/200",
+    "radius_over_n_norm_squared_lt": "2^-39",
+    "true_relative_lt": "1/18",
+    "weight_deficit_lt": "22708191/256"
+  },
+  "checks": {
+    "guard_accepts_exact_distance_2^-40": true,
+    "independent_taylor_integer_enclosures": 70,
+    "nonnegative_adjacent_pairs_including_sentinel": 16257
+  },
+  "constructed_witness": {
+    "accuracy": "YES",
+    "bins": [
+      0,
+      0,
+      1
+    ],
+    "coordinate_one_units": [
+      1024,
+      1024,
+      1024
+    ],
+    "coordinate_two_units": [
+      0,
+      0,
+      1
+    ],
+    "guard": false,
+    "other_coordinates": 0,
+    "proxy_even_word": 0,
+    "proxy_second": "1/2",
+    "reversing_coordinate_two_assignments_gives_true_nearest_word": 0,
+    "tick": 562949953421312,
+    "token_mass_exponents": [
+      -44,
+      -144,
+      -44
+    ],
+    "true_nearest_word": 1
+  },
+  "divmods_separate": 64,
+  "image": {
+    "bytes": 58,
+    "sha256": "3201e5160cf0b3616e002599d8e53b7e953ef7d96c00156607032a8d015694d4"
+  },
+  "logical_products_then_additions": {
+    "breakdown": {
+      "endpoints": [
+        4,
+        5
+      ],
+      "gate": [
+        6,
+        8
+      ],
+      "guard": [
+        576,
+        256
+      ],
+      "horner_and_powers": [
+        96,
+        91
+      ],
+      "mass_and_dots": [
+        390,
+        396
+      ],
+      "residual_and_accumulation": [
+        192,
+        320
+      ]
+    },
+    "gate_plus_centered": [
+      4480,
+      4517
+    ],
+    "quick": [
+      1264,
+      1076
+    ],
+    "remaining_under_combined_maximum": [
+      678,
+      5
+    ]
+  },
+  "magnitude_bits": {
+    "E": 312,
+    "center": 1003,
+    "dot_d": 361,
+    "dot_n": 494,
+    "endpoint": 1003,
+    "gate_left": 2544,
+    "gate_power": 2259,
+    "gate_right": 2551,
+    "horner_product": 343,
+    "identity": 295,
+    "nq": 500,
+    "nr": 501,
+    "power_product": 393,
+    "radius": 821,
+    "residual": 495,
+    "shifted_slack": 535,
+    "sq": 994,
+    "sr": 996
+  },
+  "reviewed_sha256": {
+    "branch/quick.py": "4f341661e05d2df400457b82b40c579783c99dac111d5d32bee2d044c1f19bf6",
+    "scripts/desktop.py": "c9057303364c7d2cefb254f23a60873502b3eeb29a472eeb84319dd3b1bb7250"
+  },
+  "scope": "source pins, constants and synthetic arithmetic only, no candidate execution"
+}

@@ -1,0 +1,18 @@
+{
+  "arena_bytes": 21952,
+  "exact_boundary_controls": 3,
+  "independent_dense": 256,
+  "interior_hold": true,
+  "invalid_controls": 6,
+  "maximum_coefficient": true,
+  "peaks": {
+    "max_coefficient_bits": 974,
+    "max_margin_bits": 2540,
+    "max_mass_bits": 1134,
+    "max_residual_bits": 1260,
+    "max_side_bits": 2540,
+    "max_value_bits": 1267
+  },
+  "rounding_checks": 65026,
+  "zero": true
+}

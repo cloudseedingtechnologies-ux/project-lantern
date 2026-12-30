@@ -1,0 +1,46 @@
+{
+  "sharpness_delta0_N128": {
+    "B0": "1",
+    "B_opt": "1",
+    "B_mean": "127/64",
+    "ratio_Bmean_over_Bopt": "127/64",
+    "ratio_minB0Bmean_over_Bopt": "1"
+  },
+  "sharpness_L256r_N128": {
+    "B0": "1",
+    "B_opt": "1",
+    "B_mean": "383/192",
+    "ratio_Bmean_over_Bopt": "383/192"
+  },
+  "positive_bg_spike_challenge_min_B0_Bmean": {
+    "B0": "256",
+    "B_opt": "128",
+    "B_mean": "254",
+    "min_B0_Bmean_over_Bopt": "127/64"
+  },
+  "centroid_drift_witness": {
+    "true_residual": "3/4",
+    "unpadded_zero_mean_bug": "0",
+    "unpadded_unsound": true,
+    "padded_B0": "3/4",
+    "padded_B_opt": "3/4",
+    "padded_B_mean": "3/4"
+  },
+  "high64_low64_attainment_witness": {
+    "r": "5/2",
+    "true_residual": "5/4",
+    "B0": "5/2",
+    "B_opt": "5/4",
+    "B_mean": "5/4",
+    "exact_attainment": true
+  },
+  "random_5000_exact_rational": {
+    "n_instances": 5000,
+    "all_sound_and_2approx_verified": true,
+    "permutation_invariance_verified": 200,
+    "max_Bmean_over_Bopt": "48/25",
+    "max_Bmean_over_Bopt_float": 1.92,
+    "max_minB0Bmean_over_Bopt": "48/25",
+    "max_minB0Bmean_over_Bopt_float": 1.92
+  }
+}

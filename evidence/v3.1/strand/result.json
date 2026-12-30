@@ -1,0 +1,154 @@
+{
+  "cache": {
+    "1": {
+      "fill_cold_or_prefetched_queries": 1536,
+      "fill_insertions": 1536,
+      "fill_misses": 1536,
+      "fill_payload_writes": 12288,
+      "fill_reverse_hits": 1536,
+      "full_bytes_including_root": 20544,
+      "lazy_cold_or_prefetched_queries": 1536,
+      "lazy_insertions": 1536,
+      "lazy_misses": 1536,
+      "lazy_payload_writes": 12288,
+      "lazy_reverse_hits": 1536,
+      "peak_including_root": 428
+    },
+    "16": {
+      "fill_cold_or_prefetched_queries": 1536,
+      "fill_insertions": 1536,
+      "fill_misses": 96,
+      "fill_payload_writes": 5480,
+      "fill_reverse_hits": 1536,
+      "full_bytes_including_root": 9416,
+      "lazy_cold_or_prefetched_queries": 1536,
+      "lazy_insertions": 1536,
+      "lazy_misses": 1536,
+      "lazy_payload_writes": 53054,
+      "lazy_reverse_hits": 1536,
+      "peak_including_root": 274
+    },
+    "2": {
+      "fill_cold_or_prefetched_queries": 1536,
+      "fill_insertions": 1536,
+      "fill_misses": 768,
+      "fill_payload_writes": 9235,
+      "fill_reverse_hits": 1536,
+      "full_bytes_including_root": 15187,
+      "lazy_cold_or_prefetched_queries": 1536,
+      "lazy_insertions": 1536,
+      "lazy_misses": 1536,
+      "lazy_payload_writes": 15379,
+      "lazy_reverse_hits": 1536,
+      "peak_including_root": 368
+    },
+    "32": {
+      "fill_cold_or_prefetched_queries": 1536,
+      "fill_insertions": 1536,
+      "fill_misses": 48,
+      "fill_payload_writes": 6482,
+      "fill_reverse_hits": 1536,
+      "full_bytes_including_root": 10274,
+      "lazy_cold_or_prefetched_queries": 1536,
+      "lazy_insertions": 1536,
+      "lazy_misses": 1536,
+      "lazy_payload_writes": 116189,
+      "lazy_reverse_hits": 1536,
+      "peak_including_root": 271
+    },
+    "4": {
+      "fill_cold_or_prefetched_queries": 1536,
+      "fill_insertions": 1536,
+      "fill_misses": 384,
+      "fill_payload_writes": 6378,
+      "fill_reverse_hits": 1536,
+      "full_bytes_including_root": 11178,
+      "lazy_cold_or_prefetched_queries": 1536,
+      "lazy_insertions": 1536,
+      "lazy_misses": 1536,
+      "lazy_payload_writes": 19733,
+      "lazy_reverse_hits": 1536,
+      "peak_including_root": 302
+    },
+    "8": {
+      "fill_cold_or_prefetched_queries": 1536,
+      "fill_insertions": 1536,
+      "fill_misses": 192,
+      "fill_payload_writes": 5298,
+      "fill_reverse_hits": 1536,
+      "full_bytes_including_root": 9522,
+      "lazy_cold_or_prefetched_queries": 1536,
+      "lazy_insertions": 1536,
+      "lazy_misses": 1536,
+      "lazy_payload_writes": 29087,
+      "lazy_reverse_hits": 1536,
+      "peak_including_root": 276
+    }
+  },
+  "families": {
+    "carry": {
+      "YES": 256,
+      "bits_224": 256,
+      "delivered_neg_zero": 0,
+      "delivered_words": 1024,
+      "nearest_neg_zero": 0,
+      "nearest_words": 1024
+    },
+    "coupling": {
+      "YES": 256,
+      "bits_224": 256,
+      "delivered_neg_zero": 0,
+      "delivered_words": 1024,
+      "nearest_neg_zero": 0,
+      "nearest_words": 1024
+    },
+    "offset": {
+      "IMPOSSIBLE": 60,
+      "YES": 196,
+      "bits_224": 256,
+      "delivered_neg_zero": 2,
+      "delivered_words": 784,
+      "nearest_neg_zero": 118,
+      "nearest_words": 1024
+    },
+    "pivot": {
+      "YES": 256,
+      "bits_224": 256,
+      "delivered_neg_zero": 0,
+      "delivered_words": 1024,
+      "nearest_neg_zero": 0,
+      "nearest_words": 1024
+    },
+    "redistributed": {
+      "YES": 256,
+      "bits_224": 256,
+      "delivered_neg_zero": 0,
+      "delivered_words": 1024,
+      "nearest_neg_zero": 0,
+      "nearest_words": 1024
+    },
+    "tiny": {
+      "YES": 256,
+      "bits_224": 232,
+      "bits_480": 24,
+      "delivered_neg_zero": 159,
+      "delivered_words": 1024,
+      "nearest_neg_zero": 159,
+      "nearest_words": 1024
+    }
+  },
+  "ledger_sha256": "05ce8ea06a3fb0bdabccc13b69adb359d9cc525e3d791707980b92adf45cf895",
+  "numerical": {
+    "IMPOSSIBLE": 60,
+    "YES": 1476,
+    "bits_224": 1512,
+    "bits_480": 24,
+    "delivered_neg_zero": 161,
+    "delivered_words": 5904,
+    "nearest_neg_zero": 277,
+    "nearest_words": 6144
+  },
+  "parent_sha256": "a8a65a50f6218c44c8cc340d0570718f1503cdba703e80bd17e9c2da3a4ecdfb",
+  "roots_sha256": "c6665174ab4c7b074b8b9d8d37aefbc230b5e60811a095a3bd57120bf765df12",
+  "streams": 48
+}

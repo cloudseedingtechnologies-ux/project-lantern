@@ -1,0 +1,62 @@
+{
+  "controls": {
+    "degenerate": 8,
+    "randomized": 800,
+    "rejected_inputs": 6,
+    "safe": 375,
+    "seed": 8192
+  },
+  "grid": [
+    {
+      "cases": 32805,
+      "disagreements": 0,
+      "optimized": 20518,
+      "orthogonal": false,
+      "recovered": 0,
+      "safe": 20518
+    },
+    {
+      "cases": 32805,
+      "disagreements": 0,
+      "optimized": 19514,
+      "orthogonal": true,
+      "recovered": 532,
+      "safe": 20046
+    }
+  ],
+  "large": {
+    "active_credit": 31760,
+    "dimension": 64,
+    "lower": {
+      "norm2": 1267773568,
+      "offset": -35536,
+      "patterns": 504,
+      "rank": 2,
+      "safe": false
+    },
+    "lower_A": 396,
+    "old_penalty_lower": 46272,
+    "omitted": 256,
+    "rank64_charged": {
+      "norm2": 324577869824,
+      "offset": -569792,
+      "patterns": 506,
+      "rank": 2,
+      "safe": true
+    },
+    "seed": 531,
+    "upper": {
+      "norm2": 1267882304,
+      "offset": -35616,
+      "patterns": 504,
+      "rank": 2,
+      "safe": true
+    },
+    "upper_A": 397
+  },
+  "projection": {
+    "charged": false,
+    "oracle": false,
+    "unpaid": true
+  }
+}

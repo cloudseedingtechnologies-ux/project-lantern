@@ -1,0 +1,291 @@
+{
+  "archived_method_calls": 469216,
+  "common": 12128,
+  "distinct_packet_conflicts": {
+    "Four": 10,
+    "Relay": 0,
+    "Seal": 9
+  },
+  "fixed": {
+    "Factor498": {
+      "attempts": 1760,
+      "calls": 1760,
+      "credits": 90469,
+      "delivered": 1360,
+      "feasible_held": 0,
+      "held": 0,
+      "impossible": 400,
+      "multiple": 0,
+      "nonnearest": 16,
+      "opens": 0,
+      "peak": 102,
+      "possible": 1360,
+      "read_bytes": 901120,
+      "sign_only": 356,
+      "visits": 1760
+    },
+    "Low102": {
+      "attempts": 1760,
+      "calls": 1760,
+      "credits": 90469,
+      "delivered": 1360,
+      "feasible_held": 0,
+      "held": 0,
+      "impossible": 400,
+      "multiple": 0,
+      "nonnearest": 9,
+      "opens": 0,
+      "peak": 102,
+      "possible": 1360,
+      "read_bytes": 901120,
+      "sign_only": 357,
+      "visits": 1760
+    },
+    "Side102": {
+      "attempts": 1760,
+      "calls": 1760,
+      "credits": 90469,
+      "delivered": 1360,
+      "feasible_held": 0,
+      "held": 0,
+      "impossible": 400,
+      "multiple": 0,
+      "nonnearest": 0,
+      "opens": 0,
+      "peak": 102,
+      "possible": 1360,
+      "read_bytes": 901120,
+      "sign_only": 358,
+      "visits": 1760
+    },
+    "Zero102": {
+      "attempts": 1760,
+      "calls": 1760,
+      "credits": 99370,
+      "delivered": 1360,
+      "feasible_held": 0,
+      "held": 0,
+      "impossible": 400,
+      "multiple": 0,
+      "nonnearest": 0,
+      "opens": 0,
+      "peak": 108,
+      "possible": 1360,
+      "read_bytes": 901120,
+      "sign_only": 0,
+      "visits": 1760
+    }
+  },
+  "opposing_calls": {
+    "Four": 10,
+    "Seal": 18
+  },
+  "pooled": {
+    "Factor498": {
+      "attempts": 13152,
+      "calls": 13152,
+      "credits": 966237,
+      "delivered": 12355,
+      "feasible_held": 0,
+      "held": 0,
+      "impossible": 797,
+      "multiple": 0,
+      "nonnearest": 15,
+      "opens": 0,
+      "peak": 106,
+      "possible": 12355,
+      "read_bytes": 6733824,
+      "sign_only": 970,
+      "visits": 13152
+    },
+    "Low102": {
+      "attempts": 13152,
+      "calls": 13152,
+      "credits": 966237,
+      "delivered": 12355,
+      "feasible_held": 0,
+      "held": 0,
+      "impossible": 797,
+      "multiple": 0,
+      "nonnearest": 11,
+      "opens": 0,
+      "peak": 106,
+      "possible": 12355,
+      "read_bytes": 6733824,
+      "sign_only": 970,
+      "visits": 13152
+    },
+    "Side102": {
+      "attempts": 13152,
+      "calls": 13152,
+      "credits": 966237,
+      "delivered": 12355,
+      "feasible_held": 0,
+      "held": 0,
+      "impossible": 797,
+      "multiple": 0,
+      "nonnearest": 0,
+      "opens": 0,
+      "peak": 106,
+      "possible": 12355,
+      "read_bytes": 6733824,
+      "sign_only": 972,
+      "visits": 13152
+    },
+    "Zero102": {
+      "attempts": 13152,
+      "calls": 13152,
+      "credits": 1029816,
+      "delivered": 12355,
+      "feasible_held": 0,
+      "held": 0,
+      "impossible": 797,
+      "multiple": 0,
+      "nonnearest": 0,
+      "opens": 0,
+      "peak": 110,
+      "possible": 12355,
+      "read_bytes": 6733824,
+      "sign_only": 0,
+      "visits": 13152
+    }
+  },
+  "scope": "Fixed separate. Trials excluded from common and pooled sums. All observations are synthetic.",
+  "separate_controls": {
+    "Fixed": 480,
+    "Four": 64,
+    "Relay": 192,
+    "Seal": 144,
+    "Side": 1024
+  },
+  "signed": {
+    "Again": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 1195
+    },
+    "All": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 12693
+    },
+    "Apex": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 359
+    },
+    "Fixed": {
+      "core_changed": 19,
+      "core_delta": 23,
+      "naive_wrong": 25,
+      "suffix": 8878
+    },
+    "Four": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 1378
+    },
+    "Higher": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 361
+    },
+    "Low": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 500
+    },
+    "Marked": {
+      "core_changed": 2,
+      "core_delta": 2,
+      "naive_wrong": 2,
+      "suffix": 1125
+    },
+    "Relay": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 641
+    },
+    "RelayGrid": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 6237
+    },
+    "Seal": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 614
+    },
+    "SealGrid": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 6478
+    },
+    "Side": {
+      "core_changed": 4,
+      "core_delta": 0,
+      "naive_wrong": 4,
+      "suffix": 4640
+    },
+    "Witness": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 828
+    },
+    "common": {
+      "core_changed": 2,
+      "core_delta": 2,
+      "naive_wrong": 2,
+      "suffix": 58937
+    },
+    "ctrl": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 3653
+    },
+    "grid": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 9220
+    },
+    "historical": {
+      "core_changed": 2,
+      "core_delta": 2,
+      "naive_wrong": 2,
+      "suffix": 33529
+    },
+    "mix": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 16288
+    },
+    "pooled": {
+      "core_changed": 6,
+      "core_delta": 2,
+      "naive_wrong": 6,
+      "suffix": 63577
+    },
+    "trial": {
+      "core_changed": 0,
+      "core_delta": 0,
+      "naive_wrong": 0,
+      "suffix": 1041
+    }
+  },
+  "unique": 13152,
+  "verified": true
+}

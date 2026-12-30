@@ -1,0 +1,361 @@
+{
+  "astralis_chain_audit": {
+    "all_sha256sums_ok": true,
+    "base_link_mismatches": [],
+    "base_links_verified": 11,
+    "checkpoint_count": 17,
+    "content_addressed_chain_head": "368a6a1d5195797fff5062ee9b74481d16b69e81e3be7327d238c18d9bf48e89",
+    "first_seq": "000001",
+    "integrity_errors": [],
+    "last_seq": "000017",
+    "positional_base_forks": {},
+    "project_dir": "/opt/lantern/scratch/lantern_v2_11_audit_and_v72_7_2026-12-28/.astralis/lantern-v72-closure",
+    "total_files_verified": 84
+  },
+  "audit_target": "Project Lantern V72.7 (3-GPU) + Lean v4.36.0 LanternChecks + Astralis 000001..000017",
+  "bound_artifacts_shared_digests": [
+    {
+      "bits": 64,
+      "digest": "06936217f0edd566",
+      "fields": [
+        "meta_digest_hex"
+      ],
+      "file_count": 2,
+      "files": [
+        "seal_bench_d128_3b_32k_3080ti.json",
+        "seal_bench_d128_3b_32k_3090.json"
+      ]
+    },
+    {
+      "bits": 64,
+      "digest": "c098c9718d26638f",
+      "fields": [
+        "d128_g1_multi_arch_parity_digest",
+        "digest"
+      ],
+      "file_count": 2,
+      "files": [
+        "SUMMARY_RECEIPT_Tesla_T4_Qwen2_5_3B_D128_20261228T100830Z.json",
+        "desktop_exact_referee_v72_7_626heads.json"
+      ]
+    },
+    {
+      "bits": 64,
+      "digest": "d1a9bdb09b72f341",
+      "fields": [
+        "k8_digest_hex"
+      ],
+      "file_count": 2,
+      "files": [
+        "seal_bench_d128_3b_32k_3080ti.json",
+        "seal_bench_d128_3b_32k_3090.json"
+      ]
+    }
+  ],
+  "formal_checks_ingested": {
+    "axiom_signature_clusters": {
+      "Classical.choice,Quot.sound,propext": [
+        "LanternBuild5Soundness.absInt_mul",
+        "LanternBuild5Soundness.c2_scale_homogeneity",
+        "LanternBuild5Soundness.c2_zero_mean_omission_bound",
+        "LanternBuild5Soundness.page_dev_bound",
+        "LanternV726V28Proofs.v28_abel_prefix_ge_zero",
+        "LanternV726V28Proofs.v28_abel_prefix_nonneg"
+      ],
+      "NONE": [
+        "LanternV725AffineMultiAnchor.astra_v24_affine_10pct_exact_fraction",
+        "LanternV726V28Proofs.v26_billion_anchor_2term_remainder_bound",
+        "LanternV727V210V211Proofs.v211_m70_slack_check",
+        "LanternV727V210V211Proofs.v211_m94_slack_check"
+      ],
+      "Quot.sound,propext": [
+        "LanternBuild5Soundness.absInt_nonneg",
+        "LanternBuild5Soundness.absInt_triangle",
+        "LanternBuild5Soundness.c2_interval_pivot_distance_bound",
+        "LanternBuild5Soundness.c2_pivot_shift_identity",
+        "LanternBuild5Soundness.common_shift_dd_enclosure",
+        "LanternBuild5Soundness.exact_11E_gate_sufficiency",
+        "LanternBuild5Soundness.exact_zero_nonzero_target_impossible",
+        "LanternBuild5Soundness.naive_10E_gate_unsound",
+        "LanternBuild5Soundness.page_pivot_identity",
+        "LanternBuild5Soundness.two_stage_c2_budget_composition",
+        "LanternV7241Spectral.pow8_spectral_upper_bound",
+        "LanternV724Soundness.exact_99_100_10_equivalence",
+        "LanternV724Soundness.o_gd_projection_kink_bound",
+        "LanternV725AffineMultiAnchor.astra_v24_joint_ellipse_cs",
+        "LanternV725AffineMultiAnchor.exact_centroid_2m149_grid_monotonicity",
+        "LanternV726V28Proofs.v27_boundary_identity_11",
+        "LanternV726V28Proofs.v27_boundary_identity_9",
+        "LanternV726V28Proofs.v28_simplex_convex_cone_soundness",
+        "LanternV726V28Proofs.v28_unimodular_farey_min_denom",
+        "LanternV727V210V211Proofs.v210_cofactor_positivity",
+        "LanternV727V210V211Proofs.v210_exact_square_impossibility",
+        "LanternV727V210V211Proofs.v210_split_weight_full_sign_sound",
+        "LanternV727V210V211Proofs.v210_split_weight_high_sign_sound",
+        "LanternV727V210V211Proofs.v211_barrett_const_div_exact",
+        "LanternV727V210V211Proofs.v211_pow2_horner_eliminates_65th_division"
+      ],
+      "propext": [
+        "LanternBuild5Soundness.exact_general_tau_gate_sufficiency",
+        "LanternBuild5Soundness.outward_ratio_enclosure",
+        "LanternV7241Spectral.dual_c2_spectral_min_soundness",
+        "LanternV724Soundness.dual_c2_cauchy_schwarz_min_bound",
+        "LanternV724Soundness.moment_l2_ball_clamp_soundness",
+        "LanternV725AffineMultiAnchor.astra_v25_multi_anchor_selection_soundness"
+      ]
+    },
+    "by_module": {
+      "LanternCore.Build5Soundness": {
+        "classical_choice": 4,
+        "constructive": 12,
+        "sorryAx": 0,
+        "total": 16
+      },
+      "LanternCore.V7241Spectral": {
+        "classical_choice": 0,
+        "constructive": 2,
+        "sorryAx": 0,
+        "total": 2
+      },
+      "LanternCore.V724Soundness": {
+        "classical_choice": 0,
+        "constructive": 4,
+        "sorryAx": 0,
+        "total": 4
+      },
+      "LanternCore.V725AffineMultiAnchor": {
+        "classical_choice": 0,
+        "constructive": 4,
+        "sorryAx": 0,
+        "total": 4
+      },
+      "LanternCore.V726V28Proofs": {
+        "classical_choice": 2,
+        "constructive": 5,
+        "sorryAx": 0,
+        "total": 7
+      },
+      "LanternCore.V727V210V211Proofs": {
+        "classical_choice": 0,
+        "constructive": 8,
+        "sorryAx": 0,
+        "total": 8
+      }
+    },
+    "classical_choice_flagships": [
+      "LanternBuild5Soundness.absInt_mul",
+      "LanternBuild5Soundness.c2_scale_homogeneity",
+      "LanternBuild5Soundness.c2_zero_mean_omission_bound",
+      "LanternBuild5Soundness.page_dev_bound",
+      "LanternV726V28Proofs.v28_abel_prefix_ge_zero",
+      "LanternV726V28Proofs.v28_abel_prefix_nonneg"
+    ],
+    "constructive_flagships": 35,
+    "extra_live_lean_receipt": {
+      "file": "carbon_427_431_live_lean436_receipt.json",
+      "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "modules_summary": {
+        "427": {
+          "clean_theorems_no_sorryAx": 28,
+          "error_count": 1,
+          "exit_code": 1,
+          "failed_theorems_with_sorryAx": 12,
+          "uses_classical_choice_count": 0
+        },
+        "431": {
+          "clean_theorems_no_sorryAx": 24,
+          "error_count": 17,
+          "exit_code": 1,
+          "failed_theorems_with_sorryAx": 16,
+          "uses_classical_choice_count": 0
+        }
+      },
+      "sha256": "014fa28eac6f1baf2db64a9f62099ee5f2b3304b2ea4929ee5375eed62bcb7ac"
+    },
+    "flagship_count": 41,
+    "formal_graph_sha256": "fd15fac26e78dbc21066bbcc0ad9cbf3d0f1540adff30ae50e2b03d8f0ba344b",
+    "gates": {
+      "axiom_scan_constructive_modules_clean": true,
+      "axiom_scan_standard_clean": true,
+      "core_path_guard_clean": true,
+      "no_project_axioms_clean": true,
+      "roots_guard_init_only_clean": true,
+      "trust_escape_scan_clean": true
+    },
+    "lean_version": "4.36.0",
+    "schema": "constellation.lean_checks_graph.v1",
+    "shared_whnfR_binder_heads": {
+      "And": 2,
+      "Eq": 4,
+      "LE.le": 21,
+      "LT.lt": 9,
+      "Not": 1,
+      "Or": 1
+    },
+    "sorryAx_flagships": []
+  },
+  "v2_1_evaluation": {
+    "bindings": {
+      "SUMMARY_RECEIPT_Tesla_T4_Qwen2_5_3B_D128_20261228T100830Z.json": "f70b1eaf5a459ae11f5da154f00c7ed188c9e936e7adfe5c4d31810a12d6dc74",
+      "astralis_000001_000017_chain_audit.json": "3ee446e7ecc76a3d1658fbdab25e74a600284d8cdbc4bca2dc48d9e3366677e3",
+      "desktop_exact_referee_v72_7_626heads.json": "97edd724b7401e92f9dbf0a94b7eef619c036dce0a23b7928f484dd39ae87db7",
+      "formal_checks_graph.json": "fd15fac26e78dbc21066bbcc0ad9cbf3d0f1540adff30ae50e2b03d8f0ba344b",
+      "gpu_centroid_audit_d128_3090.json": "f4e056a79ef10f59e2f5de2f079ddd376e72bab6ff8d574b006facb3892f1b36",
+      "gpu_centroid_audit_d64_3090.json": "b1cd7867291f5c213b2de62042770be4b019f3576b3724ab2b78eeb84a61f1ac"
+    },
+    "claims": {
+      "claim.astralis_chain_unbroken": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "astralis.chain.000001_000017"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "astralis.chain.000001_000017"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "astralis.chain.000001_000017"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.lean_41_flagships_kernel_verified": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "lean.checks.41flagships"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "lean.checks.41flagships"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "lean.checks.41flagships"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.real_v72_production_gate": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "HOLD_OPEN",
+        "faults": [
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "claim.v72_7_3gpu_parity_and_referee": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "v72_7.colab_t4.qwen3b_live",
+            "v72_7.desktop_referee.626heads",
+            "v72_7.gpu.centroid_audit_d128",
+            "v72_7.gpu.centroid_audit_d64",
+            "v72_7.parity.3090_vs_3080ti"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "v72_7.colab_t4.qwen3b_live"
+          ],
+          [
+            "v72_7.desktop_referee.626heads"
+          ],
+          [
+            "v72_7.gpu.centroid_audit_d128"
+          ],
+          [
+            "v72_7.gpu.centroid_audit_d64"
+          ],
+          [
+            "v72_7.parity.3090_vs_3080ti"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "v72_7.colab_t4.qwen3b_live",
+            "v72_7.desktop_referee.626heads",
+            "v72_7.gpu.centroid_audit_d128",
+            "v72_7.gpu.centroid_audit_d64",
+            "v72_7.parity.3090_vs_3080ti"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      }
+    },
+    "engine_version": "2.1",
+    "evidence_core": {
+      "core_certified_claims": [
+        "claim.astralis_chain_unbroken",
+        "claim.lean_41_flagships_kernel_verified",
+        "claim.v72_7_3gpu_parity_and_referee"
+      ],
+      "core_excluded_claims": [
+        "claim.real_v72_production_gate"
+      ],
+      "core_roots": [
+        "astralis.chain.000001_000017",
+        "lean.checks.41flagships",
+        "v72_7.colab_t4.qwen3b_live",
+        "v72_7.desktop_referee.626heads",
+        "v72_7.gpu.centroid_audit_d128",
+        "v72_7.gpu.centroid_audit_d64",
+        "v72_7.parity.3090_vs_3080ti"
+      ],
+      "core_status_counts": {
+        "CORE_CHECKED": 3,
+        "HOLD_OPEN": 1
+      },
+      "quarantined_roots": []
+    },
+    "fault_summary": {
+      "accommodatedPart": {},
+      "circularPart": [],
+      "equivocal_collisions": {},
+      "equivocal_roots": [],
+      "inflatedPart": {},
+      "sealedB_unfalsifiable": [],
+      "shadowed_claims": [],
+      "shadowed_roots": [],
+      "shadowed_targets": {},
+      "unentailedPart": {
+        "claim.real_v72_production_gate": [
+          "missing_or_blocked_premises"
+        ]
+      }
+    },
+    "graph_version": "2.1",
+    "model_sha256": "b81a5f871005e9d696dde93b876d070caef31864c7606f2dc01695ca41f7c2b0",
+    "owed_count_total": 2
+  }
+}

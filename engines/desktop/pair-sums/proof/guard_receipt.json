@@ -1,0 +1,78 @@
+{
+  "examples": {
+    "closed_edge_144": {
+      "old_split": "PASS",
+      "old_unsplit": "PASS",
+      "relative_error_squared": "1/100",
+      "sharp_split": "PASS",
+      "sharp_unsplit": "PASS",
+      "truth": "PASS"
+    },
+    "closed_edge_176": {
+      "old_split": "PASS",
+      "old_unsplit": "PASS",
+      "relative_error_squared": "1/100",
+      "sharp_split": "PASS",
+      "sharp_unsplit": "PASS",
+      "truth": "PASS"
+    },
+    "deliberately_misaligned": {
+      "invalid_certificate_if_maps_mixed": "PASS",
+      "old_split": "HOLD",
+      "old_unsplit": "HOLD",
+      "relative_error_squared": "1/4",
+      "sharp_split": "HOLD",
+      "sharp_unsplit": "HOLD",
+      "truth": "MISS"
+    },
+    "dual": {
+      "old_split": "HOLD",
+      "old_unsplit": "HOLD",
+      "relative_error_squared": "689/32768",
+      "sharp_split": "HOLD",
+      "sharp_unsplit": "MISS",
+      "truth": "MISS"
+    },
+    "resolvent": {
+      "old_split": "HOLD",
+      "old_unsplit": "HOLD",
+      "relative_error_squared": "181/32768",
+      "sharp_split": "HOLD",
+      "sharp_unsplit": "PASS",
+      "truth": "PASS"
+    },
+    "split": {
+      "old_split": "HOLD",
+      "old_unsplit": "HOLD",
+      "relative_error_squared": "9/65536",
+      "sharp_split": "PASS",
+      "sharp_unsplit": "HOLD",
+      "truth": "PASS"
+    },
+    "zero_0": {
+      "old_split": "PASS",
+      "old_unsplit": "PASS",
+      "relative_error_squared": "target_zero",
+      "sharp_split": "PASS",
+      "sharp_unsplit": "PASS",
+      "truth": "PASS"
+    },
+    "zero_1": {
+      "old_split": "MISS",
+      "old_unsplit": "MISS",
+      "relative_error_squared": "target_zero",
+      "sharp_split": "MISS",
+      "sharp_unsplit": "MISS",
+      "truth": "MISS"
+    }
+  },
+  "random_controls": {
+    "count": 1000,
+    "resolvent_strictly_smaller": 786,
+    "seed": 158077,
+    "strict_at_selected_synthetic_threshold": 451
+  },
+  "remainder": 3206557,
+  "scope": "Synthetic algebra and zero-score attention only",
+  "status": "PASS"
+}

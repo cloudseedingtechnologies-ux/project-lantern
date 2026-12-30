@@ -1,0 +1,7 @@
+mode,fallback,calls,delivered,accurate,wrong,refused,false_proxy,accurate_false_proxy,accurate_proxy_bad_weights,reversed,weight_contained,witness_pass,center_sum_one,center_nonunit,center_uncertain,no_legal_output,wrong_despite_feasible,refused_despite_feasible,refused_unattainable
+FP64,1,618,546,318,228,72,240,12,204,96,102,102,192,306,48,48,192,60,12
+FP64,0,618,354,210,144,264,144,0,204,0,6,6,192,162,0,48,108,252,12
+FP32,1,618,546,318,228,72,240,12,204,96,102,102,192,306,48,216,84,0,72
+FP32,0,618,354,210,144,264,144,0,204,0,6,6,192,162,0,216,0,192,72
+BF16,1,618,546,318,228,72,240,12,204,96,102,102,192,306,48,216,84,0,72
+BF16,0,618,354,210,144,264,144,0,204,0,6,6,192,162,0,216,0,192,72

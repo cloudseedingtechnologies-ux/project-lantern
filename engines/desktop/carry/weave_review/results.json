@@ -1,0 +1,151 @@
+{
+  "axis386": {
+    "accepted": true,
+    "spool": 7772
+  },
+  "axis387": {
+    "accepted": false,
+    "spool": 0
+  },
+  "count_only": [
+    1,
+    4
+  ],
+  "cutoff": {
+    "available": 1326,
+    "chosen": 1958
+  },
+  "fallback": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "first_order": {
+    "valid_bytes": 7358,
+    "valid_quote": 13226
+  },
+  "inputs": {
+    "oblique/factors.py": "41be1b3a2d642b977309f87cf2720d6b74efc5c74100cf4611e62f305f74c40d",
+    "oblique/seal.py": "b4107de66ff578350f00305a776fbcfa76c500e12c3efc436a98b7f03d48756a",
+    "oblique/weights.py": "e9c5c5f95410ad084de4bc732bcb4929c88eb6176ac48ca33a8bb052715c0d5f",
+    "stride/divide.py": "39136fb99e0c0ef7c041e2e00025ae7e51484a605826e71e39d621b30201e126",
+    "stride/receiver.py": "713cdb3be4e3807295257d2a8eb7930d930c3f6b27fc5e593324ed40e26dbe1e",
+    "stride_proof/inplace.py": "eaab35475a04dd6579a4574590004e591060a115cfe15247709f2fc060ed7f0e",
+    "stride_review/checks.py": "1ff34e810732d10277785e37d2a59e80aec086f5dc653c64f81efa132a488cf4",
+    "weave/basis.py": "265cec43d87faeeff6ee45ef291007e7aadb50f0aed3cd861b73a074890d7678",
+    "weave/sealer.py": "e36accb969cc5060ecd0d91812a44cb6b7289e207705f0118be2bb80379903d2"
+  },
+  "lattice": {
+    "coefficients": [
+      "3/2",
+      "-1/2",
+      "0",
+      "0"
+    ],
+    "frame": [
+      [
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "max_color_spool": 11488,
+  "packets": {
+    "first_order": {
+      "active": 432,
+      "bytes": 7532,
+      "depth": 0,
+      "failed_divisions": 0,
+      "groups": 0,
+      "keys": 433,
+      "packet_sha256": "c03a2c2b023c8e1d19c9bf129f56b8765b04c31e3af9be761b6f7ca5ad7c3385",
+      "quote": 0,
+      "route": "Ladder",
+      "spool": 0,
+      "terms": 0,
+      "trials": 1
+    },
+    "grouped": {
+      "active": 400,
+      "bytes": 3728,
+      "depth": 8,
+      "failed_divisions": 32,
+      "groups": 2,
+      "keys": 401,
+      "packet_sha256": "5dd87f132bd8c2e0c88e8904677058cdc09d07d1dd685916b53bd5e2873c3a38",
+      "quote": 3776,
+      "route": "grouped",
+      "spool": 442,
+      "terms": 80,
+      "trials": 4
+    },
+    "null": {
+      "active": 576,
+      "bytes": 7672,
+      "depth": 4,
+      "failed_divisions": 89,
+      "groups": 2,
+      "keys": 577,
+      "packet_sha256": "762d9f929c876fbd9110020351e08e80e9d0713b72d8b8375085312ed9f9837d",
+      "quote": 14136,
+      "route": "null",
+      "spool": 1954,
+      "terms": 384,
+      "trials": 3
+    },
+    "whole": {
+      "active": 50,
+      "bytes": 3307,
+      "depth": 0,
+      "failed_divisions": 0,
+      "groups": 1,
+      "keys": 180,
+      "packet_sha256": "6becfcf8b2c8f5c8a9c3e238a57fc3ba9bfabb121e43b39a957336bced59272b",
+      "quote": 1958,
+      "route": "whole",
+      "spool": 0,
+      "terms": 50,
+      "trials": 1
+    }
+  },
+  "repartition": {
+    "grouped": [
+      "5dd87f132bd8c2e0c88e8904677058cdc09d07d1dd685916b53bd5e2873c3a38",
+      "5dd87f132bd8c2e0c88e8904677058cdc09d07d1dd685916b53bd5e2873c3a38",
+      "5dd87f132bd8c2e0c88e8904677058cdc09d07d1dd685916b53bd5e2873c3a38",
+      "5dd87f132bd8c2e0c88e8904677058cdc09d07d1dd685916b53bd5e2873c3a38"
+    ],
+    "old_modes": [
+      4,
+      3
+    ]
+  },
+  "volumes": {
+    "after": 400010,
+    "before": [
+      200005,
+      200005
+    ]
+  }
+}

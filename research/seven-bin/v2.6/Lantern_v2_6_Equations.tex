@@ -1,0 +1,53 @@
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\DD}{\overline D}
+\newcommand{\NN}{\overline N}
+\newcommand{\cp}{\mathcal C}
+\newcommand{\RN}{\operatorname{RN}}
+\newcommand{\V}{\mathcal V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\bit}{\operatorname{bitlen}}
+\newcommand{\gapline}{\vfil{\color[gray]{.71}\hrule height .38pt}\vfil}
+\newcommand{\row}[1]{\setbox0=\hbox{$\displaystyle #1$}\ifdim\wd0>\linewidth\errmessage{Equation too wide}\fi\hbox to\linewidth{\hfil\box0\hfil}\vfil}
+\newcommand{\hero}[1]{{\fontsize{14.4}{17}\selectfont\row{#1}}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-2pt\relax{\offinterlineskip
+\fontsize{11.8}{14}\selectfont\vfil
+\newcommand{\E}{\mathbb E}
+\newcommand{\q}{\operatorname{RN}_{Q}}
+\newcommand{\U}{\mathcal U}
+\newcommand{\bfi}{\mathrm{BF16}}
+\newcommand{\G}{\mathcal G}
+\hero{w_i=c_i2^{j_i}e^{b_i t},\quad y=\frac{\sum_i w_iv_i}{\sum_i w_i},\quad z\in\FF_{\bfi}^{64},\quad 100\n{z-y}_2^2\le\n y_2^2\iff \n{99y-100z}_2\le10\n z_2}
+\row{v_i\in[-1,1]^{64}\cap\FF_{\bfi}^{64},\quad j_i\in[-144,0]\cap\mathbb Z,\quad b_i\in\{0,\ldots,6\},\quad c_i\in\mathbb Z_{>0},\quad \sum_i c_i\le2^{16},\quad T\in\mathbb Z,\quad t=T2^{-149},\quad |t|\le1}
+\row{X=e^{|t|},\quad b_i'=3+\operatorname{sgn}(t)(b_i-3),\quad (N,D)(X)=\sum_i c_i2^{144+j_i}X^{b_i'}(v_i,1),\quad Y(X)=N(X)/D(X)}
+\gapline
+\row{Q=2^{160},\qquad R=2^{64},\qquad \RN_H(x)=H^{-1}\operatorname{roundEven}(Hx),\qquad i=\min(2^{30}-1,\lfloor2^{30}|t|\rfloor)=\sum_{j=1}^5 d_j64^{5-j}}
+\row{a_j=(d_j+\tfrac12\mathbf 1_{j=5})64^{-j},\quad a=\sum_j a_j=(i+\tfrac12)2^{-30},\quad u=|t|-a,\quad |u|\le d=2^{-31},\quad X=e^u\prod_{j=1}^5 e^{a_j}}
+\row{H=\RN_R(1+u/4),\quad B=\q(1/2+uH/6),\quad C=\q(1+uB),\quad x_0=\q(1+uC),\quad x_j=\q(x_{j-1}\q(e^{a_j}))}
+\row{5\cdot64=320,\quad \#\{a\}=64^5=2^{30},\qquad M_{\rm ROM}=128+24\cdot320=7808\ {\rm bytes},\qquad S_{\rm front}=1+4+5=10}
+\row{E_0=\frac{1+d+d^2}2+\frac{Qd^3}{12R}+\frac{Qd^5}{120(1-d)},\qquad e\big(1+\tfrac1{2Q}\big)^5<\tfrac{11}4,\qquad e^{1/64}\big(1+\tfrac1{2Q}\big)^5<\tfrac{33}{32}}
+\hero{Q|X-x_5|\le \rho=\left\lceil \frac{11}4(E_0+\tfrac52)+\frac{33}{32}\cdot\frac52\right\rceil=14<18=\left\lceil\tfrac{11}4(E_0+5)\right\rceil}
+\gapline
+\row{c=Qx_5,\qquad l=\max(Q,c-\rho),\quad h=\min(3Q,c+\rho),\qquad Q\le l\le QX\le h\le3Q,\qquad z=\RN_{\bfi}(Y(c/Q))}
+\row{\sum_{k=0}^6(A_k,B_k)w^k=[Q(1+w)]^6(N,D)\!\left(\frac{l+hw}{Q(1+w)}\right),\qquad B_k>0,\qquad Y([l/Q,h/Q])\subseteq\operatorname{conv}\{A_k/B_k\}_{k=0}^6}
+\row{\G(z)\iff\bigwedge_{k=0}^6\left[100\n{B_kz-A_k}_2^2\le\n{A_k}_2^2\right],\qquad\G(z)\ \Longrightarrow\ \n{z-y}_2\le\frac1{10}\n y_2}
+\row{\delta=\rho/Q,\quad Y_c=Y(c/Q),\quad\frac{\max_b r_b}{\min_b r_b}\le(1-\delta)^{-6},\quad r_b=\frac{[w^k](l+hw)^b(1+w)^{6-b}}{\binom6k c^b}}
+\row{p_i(s)\propto c_i2^{j_i}(c/Q)^{b_i'}r_{b_i'}^{\,s},\quad\left\|\frac{d}{ds}\E_{p(s)}v\right\|_2=\n{\operatorname{Cov}_{p(s)}(v,\ln r)}_2\le\frac{24\delta}{1-\delta}=\U,\quad
+\max_k\n{Y_c-A_k/B_k}_2\le\U}
+\row{\eta=\min_{\zeta\in\FF_{\bfi}^{64}}\frac{\n{\zeta-y}_2}{\n y_2},\qquad 0<\n y_2,\ \eta\le\tfrac1{10}\Longrightarrow\n y_2\ge\tfrac{10}{11}2^{-133},\qquad \eta+2.2\,\U/\n y_2\le\tfrac1{10}\Longrightarrow\G(z)}
+\hero{y\ne0,\quad\eta\le\frac{9999}{100000}\quad\Longrightarrow\quad\G(z)\quad\Longrightarrow\quad100\n{z-y}_2^2\le\n y_2^2}
+\gapline
+\row{y(X)=\frac{qX-p}{qX+p}e_{64},\qquad X_*=\frac{p(11\cdot2^{133}+10)}{q(11\cdot2^{133}-10)},\qquad (p,q)=(154,87)}
+\row{T=407510960938781792102614973228054261146878280,\qquad \frac pq<\frac{\lfloor QX\rfloor}{Q}<X_*<X<\frac{\lfloor QX\rfloor+1}{Q}}
+\row{\eta(X)<\frac1{10}<\eta(\lfloor QX\rfloor/Q),\quad\forall L,H\in Q^{-1}\mathbb Z,\quad L\le X\le H\ \Longrightarrow\ \not\exists\,z\in\FF_{\bfi}^{64}\ \ \forall x\in[L,H]\cap[1,3]:\quad 10\n{z-y(x)}_2\le\n{y(x)}_2}
+\vfil}
+\end{document}

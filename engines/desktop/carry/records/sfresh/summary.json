@@ -1,0 +1,65 @@
+{
+  "archived": [
+    "Split"
+  ],
+  "controls": [
+    [
+      "IMPOSSIBLE",
+      268,
+      true,
+      2
+    ],
+    [
+      "IMPOSSIBLE",
+      522,
+      true,
+      2
+    ],
+    [
+      "YES",
+      4,
+      false,
+      1
+    ],
+    [
+      "YES",
+      268,
+      true,
+      2
+    ],
+    [
+      "YES",
+      522,
+      true,
+      2
+    ]
+  ],
+  "counts": {
+    "IMPOSSIBLE": 162,
+    "YES": 5278,
+    "added_exclusion": 0,
+    "changed": 0,
+    "changed_value": 0,
+    "gain": 0,
+    "lost": 0,
+    "nonnearest": 0,
+    "online": 1050392,
+    "peak": 933,
+    "revised": 76,
+    "visits": 5764
+  },
+  "digests": {
+    "builds.jsonl": "d1494078047c19ac4079bb29246d2b419b761090046211afe805d26ab2feb078",
+    "events.jsonl.xz": "81869023a17045a10af9421263f10afe74c83f1bf802c03984e754b6b9475494",
+    "ledger.csv": "8dd529fbd8577ab808dd4c27c305e764d1e4dc24b8d18911337a7041c9a27ecc",
+    "packets.bin.xz": "2867a3ccc1715ac92a592771fbb0e942794397a2cbe253def6862adfaeae99ae"
+  },
+  "key": "fresh",
+  "methods": [
+    "Split"
+  ],
+  "prior": "cedb982f75d872915b19dc4fe4895a25b261e4c791122a34f331576e941d0f50",
+  "queries": 5440,
+  "status": "PASS",
+  "streams": 10
+}

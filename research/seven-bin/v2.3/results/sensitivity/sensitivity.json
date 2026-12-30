@@ -1,0 +1,26 @@
+{
+  "original": {
+    "accurate": 255,
+    "calls": 288,
+    "paired_route": 288,
+    "pass_by_0": 198,
+    "pass_by_128": 243,
+    "pass_by_192": 250,
+    "pass_by_256": 251,
+    "pass_by_320": 253,
+    "pass_by_64": 237,
+    "wrong": 33
+  },
+  "permuted": {
+    "accurate": 255,
+    "calls": 288,
+    "paired_route": 0,
+    "pass_by_0": 192,
+    "pass_by_128": 225,
+    "pass_by_192": 236,
+    "pass_by_256": 241,
+    "pass_by_320": 242,
+    "pass_by_64": 205,
+    "wrong": 33
+  }
+}

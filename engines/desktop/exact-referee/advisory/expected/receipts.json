@@ -1,0 +1,114 @@
+{
+  "archive_members": 97,
+  "comparison_fields": [
+    "file",
+    "T",
+    "H_q",
+    "H_kv",
+    "cold_pages",
+    "s0_instant",
+    "s1_cert",
+    "t2_esc",
+    "t3_esc",
+    "per_head_skip_pct",
+    "phys_gqa_kv_skip_pct",
+    "mean_entropy_bits",
+    "mean_sink_mass",
+    "max_true_rel_err",
+    "sound_violations"
+  ],
+  "field_agreements": 660,
+  "inventory_hashes": 96,
+  "mandatory_bf16_refusals": [
+    "bf16_exact_tie_zero_cancel",
+    "bf16_nan_poison_K"
+  ],
+  "mandatory_fp64_refusals": [
+    "13_tied_exact_zero",
+    "nan_poison_cold_K",
+    "inf_poison_cold_V"
+  ],
+  "original_zip_sha256": "66f3a5f21b064d6cbe625d168780ca2d866acc7fc9ce5328732d0c122c235e90",
+  "raw_files_present": 0,
+  "records": {
+    "cth": {
+      "files": 44,
+      "g1_receipt": {
+        "bf16_attack_calls": 18,
+        "bf16_false_accepts": 0,
+        "bf16_sound_pass": 18,
+        "cross_gpu_digest_hex": "7396cdb915dc232d",
+        "fp64_cpu_parity_matches": 72,
+        "fp64_false_accepts": 0,
+        "fp64_tier2_gpu_certified": 54,
+        "fp64_tier3_cpu_escalated": 18,
+        "fp64_total_calls": 72,
+        "gpu": "NVIDIA GeForce RTX 3080 Ti",
+        "mode": "g1_adversarial_v72_3_v2",
+        "total_false_accepts": 0
+      },
+      "g1_receipt_sha256": "869fea012c222c436b11742b281f214e58befa70f2d60699865b366f11e2c3b4",
+      "real_receipt_sha256": "fa88a7ea9e7c0902763f6a8c2301b6c0a8cfe708baf7e3bab395bdaec05356a6",
+      "real_summary": {
+        "cross_gpu_digest_hex": "70d176984e8be4be",
+        "max_true_rel_err": 0.0184285,
+        "overall_per_head_skip_pct": 68.5238,
+        "overall_phys_gqa_kv_skip_pct": 40.4561,
+        "s0_instant_heads": 0,
+        "s1_active_fp32_heads": 611,
+        "t2_fp64_escalated_heads": 15,
+        "t3_cpu_kulisch_heads": 0,
+        "total_real_heads": 626,
+        "total_sound_violations": 0
+      },
+      "t2_counts_by_file": {
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": 1,
+        "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": 3,
+        "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": 4,
+        "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": 2,
+        "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": 5
+      }
+    },
+    "jag": {
+      "files": 44,
+      "g1_receipt": {
+        "bf16_attack_calls": 18,
+        "bf16_false_accepts": 0,
+        "bf16_sound_pass": 18,
+        "cross_gpu_digest_hex": "7396cdb915dc232d",
+        "fp64_cpu_parity_matches": 72,
+        "fp64_false_accepts": 0,
+        "fp64_tier2_gpu_certified": 54,
+        "fp64_tier3_cpu_escalated": 18,
+        "fp64_total_calls": 72,
+        "gpu": "NVIDIA GeForce RTX 3090",
+        "mode": "g1_adversarial_v72_3_v2",
+        "total_false_accepts": 0
+      },
+      "g1_receipt_sha256": "3d4096c975d5526d1545b08b8205d30139897c9498ec0b3639c8f27795446a5e",
+      "real_receipt_sha256": "4f8af24c47798d7353fd679d674a43b385b4ae10a8968576a391970bb7019201",
+      "real_summary": {
+        "cross_gpu_digest_hex": "70d176984e8be4be",
+        "max_true_rel_err": 0.0184285,
+        "overall_per_head_skip_pct": 68.5238,
+        "overall_phys_gqa_kv_skip_pct": 40.4561,
+        "s0_instant_heads": 0,
+        "s1_active_fp32_heads": 611,
+        "t2_fp64_escalated_heads": 15,
+        "t3_cpu_kulisch_heads": 0,
+        "total_real_heads": 626,
+        "total_sound_violations": 0
+      },
+      "t2_counts_by_file": {
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": 1,
+        "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": 3,
+        "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": 4,
+        "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": 2,
+        "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": 5
+      }
+    }
+  },
+  "rkv_manifest_bytes": 349378176,
+  "scope": "Producer text and receipts. No execution or validation of head values.",
+  "source_sha256": "d88cb24daf2d13e2aa6cab8ef7607140c6e1ac888e408b53c4b60d680bd834f7"
+}

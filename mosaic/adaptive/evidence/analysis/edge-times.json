@@ -1,0 +1,22 @@
+{
+  "adaptive": {
+    "median_ns": 11517623.5,
+    "sum_ns": 16004784960
+  },
+  "direct": {
+    "median_ns": 11809930.0,
+    "sum_ns": 16469680710
+  },
+  "frozen": {
+    "median_ns": 11707202.0,
+    "sum_ns": 16073482519
+  },
+  "fused": {
+    "median_ns": 11608512.5,
+    "sum_ns": 16113657352
+  },
+  "split": {
+    "median_ns": 11664407.0,
+    "sum_ns": 16195437916
+  }
+}

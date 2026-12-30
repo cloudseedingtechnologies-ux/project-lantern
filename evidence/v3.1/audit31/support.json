@@ -1,0 +1,62 @@
+{
+  "init_per_arm": 1316,
+  "outcomes": [
+    {
+      "arms": {
+        "Branch102": {
+          "after_init": 32437,
+          "cold": 33753,
+          "each": 10,
+          "packet": "7576f5df23be97a2fe6544f35c555ef7879a937a4dd39f2364e8f9aa89d9fd38",
+          "queries": 32,
+          "setup": 32117
+        },
+        "EagerReuse": {
+          "after_init": 32049,
+          "cold": 33365,
+          "each": 9,
+          "packet": "18259633980cbbe97db9055348230c3532d26dfb33b48d2707429fc31bcead47",
+          "queries": 32,
+          "setup": 31761
+        }
+      },
+      "branch_minus_eager": 388,
+      "copies": 64,
+      "forecast": "Branch102",
+      "keys": 32,
+      "raw_sha256": "b52ff798c633789ad3cbb5be9704fbc94f947ae3341f06b1d8006d0b7bb347ed",
+      "tick": 0,
+      "winner": "EagerReuse",
+      "word": "0000"
+    },
+    {
+      "arms": {
+        "Branch102": {
+          "after_init": 86317,
+          "cold": 87633,
+          "each": 1675,
+          "packet": "a3f9b3321a54067ee968f96f8c086c34249070844da870547b409f2ee6f7f129",
+          "queries": 32,
+          "setup": 32717
+        },
+        "EagerReuse": {
+          "after_init": 104274,
+          "cold": 105590,
+          "each": 89,
+          "packet": "e4ad693d7b704e21af014d0ab5dba1aa07ce1558d2453fe43b6eaabd532476b7",
+          "queries": 32,
+          "setup": 101426
+        }
+      },
+      "branch_minus_eager": -17957,
+      "copies": 32,
+      "forecast": "EagerReuse",
+      "keys": 64,
+      "raw_sha256": "3feac9e049ea1c1f47f38fc062c0e7e170589aba33af280b48ab2c6a7189808a",
+      "tick": 128,
+      "winner": "Branch102",
+      "word": "3f80"
+    }
+  ],
+  "scope": "post hoc controls, not in either panel"
+}

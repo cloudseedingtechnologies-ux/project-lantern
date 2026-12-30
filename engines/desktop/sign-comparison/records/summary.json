@@ -1,0 +1,159 @@
+{
+  "comparisons": {
+    "(0, 0, 1, 1, False, 1)": 16,
+    "(0, 0, 1, 1, True, 1)": 70,
+    "(1, 1, 1, 1, False, 1)": 8,
+    "(1, 1, 1, 1, True, 1)": 74
+  },
+  "delta": {
+    "-2": {
+      "centered_moment": {
+        "YES_YES": 56
+      },
+      "count": 56,
+      "expanded_moment": {
+        "YES_YES": 56
+      },
+      "gained_votes": 0,
+      "methods": {
+        "centered": {
+          "YES": 56
+        },
+        "expanded": {
+          "YES": 56
+        },
+        "moment": {
+          "YES": 56
+        },
+        "series": {
+          "HOLD": 24,
+          "YES": 32
+        }
+      }
+    },
+    "0": {
+      "centered_moment": {
+        "YES_YES": 56
+      },
+      "count": 56,
+      "expanded_moment": {
+        "HOLD_YES": 11,
+        "YES_YES": 45
+      },
+      "gained_votes": 43,
+      "methods": {
+        "centered": {
+          "YES": 56
+        },
+        "expanded": {
+          "HOLD": 11,
+          "YES": 45
+        },
+        "moment": {
+          "YES": 56
+        },
+        "series": {
+          "HOLD": 24,
+          "YES": 32
+        }
+      }
+    },
+    "2": {
+      "centered_moment": {
+        "YES_YES": 56
+      },
+      "count": 56,
+      "expanded_moment": {
+        "HOLD_YES": 11,
+        "YES_YES": 45
+      },
+      "gained_votes": 43,
+      "methods": {
+        "centered": {
+          "YES": 56
+        },
+        "expanded": {
+          "HOLD": 11,
+          "YES": 45
+        },
+        "moment": {
+          "YES": 56
+        },
+        "series": {
+          "HOLD": 24,
+          "YES": 32
+        }
+      }
+    }
+  },
+  "edges": {
+    "centered_moment": {
+      "YES_YES": 168
+    },
+    "count": 168,
+    "expanded_moment": {
+      "HOLD_YES": 22,
+      "YES_YES": 146
+    },
+    "gained_votes": 86,
+    "methods": {
+      "centered": {
+        "YES": 168
+      },
+      "expanded": {
+        "HOLD": 22,
+        "YES": 146
+      },
+      "moment": {
+        "YES": 168
+      },
+      "series": {
+        "HOLD": 72,
+        "YES": 96
+      }
+    }
+  },
+  "failed_constructions": [],
+  "files": {
+    "E.csv": "20a0253f2dfac6e3c469bf30ceb55b4fcb8d297cffc3352513bab99fea87aa44",
+    "edges.csv": "9ce9c4282821e55522551c912018003439146eb53c5a70abf9bf8d792f7b3fa6",
+    "physical.jsonl.xz": "be36192bf85d812a903897682edecfa199d6970a31e09b045ff23ccad6c2570d",
+    "reference.jsonl": "c18ecf494df16e21b309c8c020e49ad578b569a2b321f6112198709df561486e"
+  },
+  "original_E": {
+    "centered_moment": {
+      "NO_NO": 168,
+      "YES_YES": 600
+    },
+    "count": 768,
+    "expanded_moment": {
+      "NO_NO": 168,
+      "YES_YES": 600
+    },
+    "gained_votes": 7,
+    "methods": {
+      "centered": {
+        "NO": 168,
+        "YES": 600
+      },
+      "expanded": {
+        "NO": 168,
+        "YES": 600
+      },
+      "moment": {
+        "NO": 168,
+        "YES": 600
+      },
+      "series": {
+        "HOLD": 47,
+        "NO": 168,
+        "YES": 553
+      }
+    }
+  },
+  "paired_keys": 336,
+  "reflected_controls": 168,
+  "scope": "Retrospective choices, inclusive 1/10. Independent reference prior to new edge decisions.",
+  "status": "PASS",
+  "strict_nearest": true
+}

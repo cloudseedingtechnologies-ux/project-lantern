@@ -1,0 +1,68 @@
+{
+  "qwen2_5-0_5b-instruct_needle_haystack_T32772_L16.rkv": {
+    "dense": {
+      "mode": "power_dense",
+      "file": "qwen2_5-0_5b-instruct_needle_haystack_T32772_L16.rkv",
+      "B_seq": 16,
+      "calls": 2464,
+      "elapsed_s": 4.004,
+      "ms_per_batch": 1.625,
+      "samples_total": 95,
+      "samples_steady": 71,
+      "steady_mean_watts": 316.86,
+      "steady_p50_watts": 348.73,
+      "board_mJ_per_batch": 514.896,
+      "board_mJ_per_seq": 32.181
+    },
+    "v72_4_1": {
+      "mode": "power_v741",
+      "file": "qwen2_5-0_5b-instruct_needle_haystack_T32772_L16.rkv",
+      "B_seq": 16,
+      "calls": 5120,
+      "elapsed_s": 4.005,
+      "ms_per_batch": 0.7823,
+      "samples_total": 95,
+      "samples_steady": 71,
+      "steady_mean_watts": 321.28,
+      "steady_p50_watts": 347.51,
+      "board_mJ_per_batch": 251.343,
+      "board_mJ_per_seq": 15.7089
+    },
+    "speedup": 2.077,
+    "board_energy_reduction_pct": 51.19,
+    "note": "Separate un-interleaved 4-second steady-state GPU board-only nvidia-smi measurements (excludes host CPU/DRAM)."
+  },
+  "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": {
+    "dense": {
+      "mode": "power_dense",
+      "file": "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+      "B_seq": 16,
+      "calls": 2496,
+      "elapsed_s": 4.003,
+      "ms_per_batch": 1.6037,
+      "samples_total": 95,
+      "samples_steady": 71,
+      "steady_mean_watts": 322.86,
+      "steady_p50_watts": 348.02,
+      "board_mJ_per_batch": 517.784,
+      "board_mJ_per_seq": 32.3615
+    },
+    "v72_4_1": {
+      "mode": "power_v741",
+      "file": "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+      "B_seq": 16,
+      "calls": 5200,
+      "elapsed_s": 4.006,
+      "ms_per_batch": 0.7705,
+      "samples_total": 94,
+      "samples_steady": 70,
+      "steady_mean_watts": 320.67,
+      "steady_p50_watts": 347.48,
+      "board_mJ_per_batch": 247.063,
+      "board_mJ_per_seq": 15.4414
+    },
+    "speedup": 2.081,
+    "board_energy_reduction_pct": 52.28,
+    "note": "Separate un-interleaved 4-second steady-state GPU board-only nvidia-smi measurements (excludes host CPU/DRAM)."
+  }
+}

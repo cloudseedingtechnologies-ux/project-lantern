@@ -1,0 +1,763 @@
+{
+  "verdict": "PASS",
+  "target_file": "./external/v72_14_hbm_breaker_and_crew_audit_2026-12-29/gpu_v72_14/lantern_v72_14_d128_gpu.cu",
+  "target_bytes": 904295,
+  "target_lines": 18441,
+  "target_sha256": "f3d0d6c8d5bd251f331c94d8820f08ec9fa2fff2dc0d701de85c0ac6e8273c7d",
+  "baseline_file": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/gpu_v72_13/lantern_v72_13_d128_gpu.cu",
+  "baseline_sha256": "f6c82565b220c82e5e4957a34e31a3a2ff2c07a253fdf5943554a67ba1f0eeda",
+  "checks": {
+    "delimiter_balanced": true,
+    "prior_42_kernels_exact_preserved": true,
+    "prior_12_launchers_exact_preserved": true,
+    "v714_7_kernels_present": true,
+    "total_49_kernels": true,
+    "all_kernels_smem_le_48128B": true,
+    "v714_s0_dp4a_smem_le_16384B": true,
+    "zero_v714_uint8_shared_arrays": true,
+    "zero_v714_nonuniform_syncthreads": true,
+    "zero_v714_large_local_arrays": true,
+    "zero_v714_device_cmath_violations": true,
+    "zero_quarantined_407_refs": true,
+    "zero_c_assert_calls": true,
+    "gpp_fsyntax_only_wall_passed": true,
+    "zero_v714_wall_warnings": true,
+    "zero_python_ast_asserts": true
+  },
+  "delimiter_audit": {
+    "balanced": true,
+    "counts": {
+      "{": 2502,
+      "}": 2502,
+      "(": 17684,
+      ")": 17684,
+      "[": 7950,
+      "]": 7950
+    },
+    "errors": []
+  },
+  "kernel_summary": {
+    "prior_kernel_count": 42,
+    "prior_preserved_count": 42,
+    "prior_modified": [],
+    "v714_kernel_count": 7,
+    "total_kernel_count": 49,
+    "max_static_smem_bytes": 38736,
+    "max_static_smem_kernel": "v77_gpu_seal_v_centroid_kernel",
+    "max_v714_static_smem_bytes": 35796,
+    "max_v714_static_smem_kernel": "v714_s0_select_and_base_gqa_kernel",
+    "v714_s0_dp4a_smem_bytes": 11924,
+    "smem_limit_bytes": 48128,
+    "s0_dp4a_smem_limit_bytes": 16384,
+    "smem_over_limit": []
+  },
+  "v714_kernels": [
+    {
+      "name": "v714_seal_cv_norm_kernel",
+      "line": 12278,
+      "smem_bytes": 64,
+      "launch_bounds": "128, 4"
+    },
+    {
+      "name": "v714_hot_fp64_only_kernel",
+      "line": 12366,
+      "smem_bytes": 584,
+      "launch_bounds": "128, 4"
+    },
+    {
+      "name": "v714_s0_dp4a_u4_gqa_kernel",
+      "line": 12553,
+      "smem_bytes": 11924,
+      "launch_bounds": "128, 4"
+    },
+    {
+      "name": "v714_s0_select_and_base_gqa_kernel",
+      "line": 12970,
+      "smem_bytes": 35796,
+      "launch_bounds": "128"
+    },
+    {
+      "name": "v714_s1_finalize_ogd_kernel",
+      "line": 13836,
+      "smem_bytes": 11216,
+      "launch_bounds": "128"
+    },
+    {
+      "name": "v714_tier15_gqa_shared_rescue_tile_kernel",
+      "line": 14141,
+      "smem_bytes": 10396,
+      "launch_bounds": "128, 4"
+    },
+    {
+      "name": "v714_tier15_gqa_shared_rescue_finalize_kernel",
+      "line": 14424,
+      "smem_bytes": 14032,
+      "launch_bounds": "128"
+    }
+  ],
+  "prior_launchers_preserved": {
+    "launch_v74": true,
+    "launch_dense_fast": true,
+    "launch_dense_gqa": true,
+    "launch_v710": true,
+    "launch_v711": true,
+    "launch_v712_seal_supertree": true,
+    "launch_v712": true,
+    "profile_stages_v710_or_v711": true,
+    "profile_stages_v712": true,
+    "launch_v713_seal_supertree": true,
+    "launch_v713": true,
+    "profile_stages_v713": true
+  },
+  "v714_violations": {
+    "uint8_shared_arrays": [],
+    "nonuniform_syncthreads": [],
+    "large_local_arrays": [],
+    "device_cmath": []
+  },
+  "hygiene": {
+    "quarantined_407_hits": 0,
+    "c_assert_hits": 0,
+    "python_ast_assert_counts": {
+      "build_v72_14_cu.py": 0,
+      "audit_v72_14_cu_static.py": 0
+    }
+  },
+  "gpp_fsyntax_only_check": {
+    "ran": true,
+    "passed": true,
+    "returncode": 0,
+    "total_wall_warnings": 7,
+    "v714_wall_warnings_count": 0,
+    "v714_wall_warnings": [],
+    "v714_checked_line_ranges": [
+      [
+        81,
+        92
+      ],
+      [
+        2595,
+        2598
+      ],
+      [
+        2675,
+        2677
+      ],
+      [
+        11940,
+        14873
+      ],
+      [
+        15658,
+        15958
+      ],
+      [
+        16350,
+        16577
+      ],
+      [
+        17531,
+        18032
+      ],
+      [
+        18393,
+        18416
+      ]
+    ],
+    "stderr_tail": "dentation]\n 1081 |   if (k < 0) k = 0; if (k >= (1LL << 27)) return false;\n      |   ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:1081:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018if\u2019\n 1081 |   if (k < 0) k = 0; if (k >= (1LL << 27)) return false;\n      |                     ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp: In function \u2018bool {anonymous}::d_accum_scaled_wv64(double, int64_t, double, double&, double&)\u2019:\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:1298:5: warning: this \u2018if\u2019 clause does not guard... [-Wmisleading-indentation]\n 1298 |     if (!isfinite(pm)) return false; pe = d_scaled_to_f64_up(fabs(ab_lo), tot_e);\n      |     ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:1298:38: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018if\u2019\n 1298 |     if (!isfinite(pm)) return false; pe = d_scaled_to_f64_up(fabs(ab_lo), tot_e);\n      |                                      ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:1302:5: warning: this \u2018if\u2019 clause does not guard... [-Wmisleading-indentation]\n 1302 |     if (!isfinite(pm)) return false; pe = (ab_lo == 0.0) ? 0.0 : d_scaled_to_f64_up(fabs(ab_lo), tot_e);\n      |     ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:1302:38: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018if\u2019\n 1302 |     if (!isfinite(pm)) return false; pe = (ab_lo == 0.0) ? 0.0 : d_scaled_to_f64_up(fabs(ab_lo), tot_e);\n      |                                      ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp: In function \u2018void {anonymous}::seal_bf16_pages_v74(int, int, int, const uint16_t*, const uint16_t*, const uint16_t*, SealedPagePoolV74&)\u2019:\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:1380:11: warning: this \u2018if\u2019 clause does not guard... [-Wmisleading-indentation]\n 1380 |           if (q8 < 0) q8 = 0; if (q8 > 255) q8 = 255;\n      |           ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:1380:31: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018if\u2019\n 1380 |           if (q8 < 0) q8 = 0; if (q8 > 255) q8 = 255;\n      |                               ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp: In function \u2018void {anonymous}::v77_gpu_seal_k_kernel(const uint16_t*, int, int, int, int, uint32_t*, PageMetaV74*, uint8_t*)\u2019:\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:1753:7: warning: this \u2018if\u2019 clause does not guard... [-Wmisleading-indentation]\n 1753 |       if (q8 < 0) q8 = 0; if (q8 > 255) q8 = 255;\n      |       ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:1753:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018if\u2019\n 1753 |       if (q8 < 0) q8 = 0; if (q8 > 255) q8 = 255;\n      |                           ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:1780:7: warning: this \u2018if\u2019 clause does not guard... [-Wmisleading-indentation]\n 1780 |       if (q8 < 0) q8 = 0; if (q8 > 255) q8 = 255;\n      |       ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:1780:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018if\u2019\n 1780 |       if (q8 < 0) q8 = 0; if (q8 > 255) q8 = 255;\n      |                           ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp: In function \u2018int {anonymous}::run_true_nvme_e2e(const std::string&, int, int, const std::string&, const std::string&)\u2019:\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:18172:11: warning: this \u2018if\u2019 clause does not guard... [-Wmisleading-indentation]\n18172 |           if (!n2) break; ++pe;\n      |           ^~\n/tmp/v72_14_synchk_f2z8qac0/lantern_v72_14_check.cpp:18172:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the \u2018if\u2019\n18172 |           if (!n2) break; ++pe;\n      |                           ^~\n"
+  },
+  "kernels": [
+    {
+      "name": "v77_gpu_seal_k_kernel",
+      "line": 1680,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 33796,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v77_gpu_seal_v_centroid_kernel",
+      "line": 1788,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 38736,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v77_iv_gram_tile_kernel",
+      "line": 2031,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 4096,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v77_iv_sq_tile_kernel",
+      "line": 2073,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 4096,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v77_iv_g8_finalize_kernel",
+      "line": 2114,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 48,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "dense_bf16_fast_splitk_tile_kernel",
+      "line": 2257,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 1056,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "dense_bf16_splitk_reduce_kernel",
+      "line": 2300,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 8,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "dense_bf16_gqa_splitk_tile_kernel",
+      "line": 2322,
+      "family": "prior",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 8224,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v74_s0_fused_shadow8_dual_gqa_kernel",
+      "line": 2701,
+      "family": "prior",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 2176,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v74_s0_select_and_base_kernel",
+      "line": 2847,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 24192,
+      "smem_ok": true,
+      "uint8_shared_arrays": [
+        "uint8_t s_act[1040]"
+      ],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v74_s1_active_pages_fast_kernel",
+      "line": 3234,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 1072,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v74_s1_finalize_ogd_kernel",
+      "line": 3316,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 2704,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v75_tier15_fp32_rescue_tile_kernel",
+      "line": 3506,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 1072,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v75_tier15_fp32_rescue_finalize_kernel",
+      "line": 3590,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 3184,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v75_tier2_fp64_dekker_bf16_kernel",
+      "line": 3807,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 12296,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v710_s0_fused_shadow8_gqa_singlepass_kernel",
+      "line": 4025,
+      "family": "prior",
+      "launch_bounds": "128, 6",
+      "static_smem_bytes": 6484,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v710_s0_select_and_base_gqa_kernel",
+      "line": 4200,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 24192,
+      "smem_ok": true,
+      "uint8_shared_arrays": [
+        "uint8_t s_act[1040]"
+      ],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v710_s1_active_pages_gqa_kernel",
+      "line": 4610,
+      "family": "prior",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 2136,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v710_tier15_fp32_rescue_tile_kernel",
+      "line": 4818,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 1072,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v710_s1_finalize_ogd_kernel",
+      "line": 4912,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 2704,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v710_tier15_fp32_rescue_finalize_kernel",
+      "line": 5109,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 3184,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v710_tier2_fp64_dekker_bf16_kernel",
+      "line": 5328,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 12296,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v711_s0_dp4a_shadow8_gqa_kernel",
+      "line": 5558,
+      "family": "prior",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 2836,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v711_tier2_splitk_tile_kernel",
+      "line": 5855,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 10248,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v711_tier2_splitk_reduce_kernel",
+      "line": 6106,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 12808,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v712_gpu_seal_super16_kernel",
+      "line": 6422,
+      "family": "prior",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 8856,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v712_super16_s0_gqa_kernel",
+      "line": 6635,
+      "family": "prior",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 1324,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v712_super16_prune_kernel",
+      "line": 6802,
+      "family": "prior",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 2788,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v712_s0_active_subtrees_gqa_kernel",
+      "line": 7056,
+      "family": "prior",
+      "launch_bounds": "none",
+      "static_smem_bytes": 6552,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v712_s0_select_and_base_gqa_kernel",
+      "line": 7523,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 25444,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v712_s1_finalize_ogd_kernel",
+      "line": 8098,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 2844,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v713_gpu_seal_super_kernel",
+      "line": 8644,
+      "family": "prior",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 9440,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v713_super_s0_gqa_kernel",
+      "line": 8927,
+      "family": "prior",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 1324,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v713_super_prune_kernel",
+      "line": 9091,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 3944,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v713_s0_active_subtrees_gqa_kernel",
+      "line": 9394,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 6552,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v713_s0_select_and_base_gqa_kernel",
+      "line": 9639,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 31480,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v713_s1_active_pages_gqa_kernel",
+      "line": 10269,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 4200,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v713_s1_finalize_ogd_kernel",
+      "line": 10522,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 11192,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v713_tier15_sparse_rescue_tile_kernel",
+      "line": 10806,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 1088,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v713_tier15_sparse_rescue_finalize_kernel",
+      "line": 11002,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 14020,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v713_tier2_splitk_tile_kernel",
+      "line": 11438,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 27144,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v713_tier2_splitk_reduce_kernel",
+      "line": 11744,
+      "family": "prior",
+      "launch_bounds": "128",
+      "static_smem_bytes": 12812,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v714_seal_cv_norm_kernel",
+      "line": 12278,
+      "family": "v714",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 64,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v714_hot_fp64_only_kernel",
+      "line": 12366,
+      "family": "v714",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 584,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v714_s0_dp4a_u4_gqa_kernel",
+      "line": 12553,
+      "family": "v714",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 11924,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v714_s0_select_and_base_gqa_kernel",
+      "line": 12970,
+      "family": "v714",
+      "launch_bounds": "128",
+      "static_smem_bytes": 35796,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v714_s1_finalize_ogd_kernel",
+      "line": 13836,
+      "family": "v714",
+      "launch_bounds": "128",
+      "static_smem_bytes": 11216,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v714_tier15_gqa_shared_rescue_tile_kernel",
+      "line": 14141,
+      "family": "v714",
+      "launch_bounds": "128, 4",
+      "static_smem_bytes": 10396,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    },
+    {
+      "name": "v714_tier15_gqa_shared_rescue_finalize_kernel",
+      "line": 14424,
+      "family": "v714",
+      "launch_bounds": "128",
+      "static_smem_bytes": 14032,
+      "smem_ok": true,
+      "uint8_shared_arrays": [],
+      "unknown_smem_types": [],
+      "nonuniform_sync_count": 0,
+      "large_local_array_count": 0
+    }
+  ]
+}

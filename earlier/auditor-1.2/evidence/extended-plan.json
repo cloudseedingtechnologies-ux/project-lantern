@@ -1,0 +1,43 @@
+{
+  "control": "Air-gapped deterministic synthetic fixtures. Reject all nonfinite half words. A decimal sign disagreement is retained and investigated. It must occur only at exact equality for this lattice.",
+  "families": [
+    "row",
+    "cancellation",
+    "words",
+    "edge",
+    "completion",
+    "constant"
+  ],
+  "fields": [
+    "error2",
+    "h2",
+    "target2",
+    "deficit",
+    "term2",
+    "terms",
+    "decision",
+    "fp",
+    "expected_label",
+    "received_label"
+  ],
+  "pilot_report_sha256": "f7206b8258d60371f5b6ab02d5634a53e7195f97bd8009564f91f3dbbc5fdbc9",
+  "principal_question": "Does the rational receiver agree, including the signed comparison, every squared budget edge, both labels, all finite encodings and actual-input interval, with an independent integer model?",
+  "resources": "One low-priority CPU worker in Codex Cloud. No exclusivity claimed. CPU quota 400000/100000, memory limit 17179869184 bytes. No node-b or GPU work. Reservation ledger unavailable, no shared hardware fit claim.",
+  "routes": [
+    "active",
+    "dense"
+  ],
+  "seed": "deterministic affine permutations and 16-bit encodings, no RNG",
+  "shard_size": 1024,
+  "shards": 3072,
+  "sources": {
+    "extended.py": "fa8418f1ae657ff1133a29d4761f63038aeaa6bfb9d7d40ba5f3bb3902f6f2f2",
+    "src/numerics.py": "df8d378f7722dc5a894e164c52270dfa0183830d1e8969270d12a7d34b8ac99a",
+    "src/toy.py": "7aeaa1c228bd5810ce3f6784a3d630b57fbc3b4a96b82614ef84f7d6bec7758b",
+    "tests/oracle12.py": "b5032c8eed370747b3f1cdc63ace62bfa08396f1436567c294a40e80bc3321a8"
+  },
+  "stop": "Complete 3072 shards, stop at first unexplained discrepancy with reproducer, respect resource pressure and UTC 15:50:00 cap. Report partial work explicitly if capped.",
+  "variants": 4,
+  "version": "arithmetic-differential/1",
+  "words": 65536
+}

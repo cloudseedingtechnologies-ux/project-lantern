@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v2.3-D64-20261227",
+  "cutoffDate": "2026-12-27",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "On 1,728 frozen synthetic calls, integer checks certify 1,678 unchanged BF16 outputs and strictly reject 50 at a Euclidean relative limit of 1/10. This recovers all 335 accurate deferrals with no change to their payloads.",
+  "statement": {
+    "informal": "Hash of Lantern_v2_3.tex. Only the original development set is covered by the headline counts.",
+    "formalArtifact": null,
+    "statementHash": "74f1299f53fc69b04f5bd846bbcf2ab7d997b87fc107a8660b9b8cef4769371b",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Primary author with three same-session reviewers covering raw-row checks, historical reporting and crew evidence. Pair routing and negative tests were developed on known synthetic outcomes.",
+    "humanInputs": [
+      "project lead set the exact tolerance and experiment and supplied research handoffs."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": false
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Proof draft and finite synthetic verification only. No model throughput, external custody or unconditional flat inference claim.",
+  "unresolvedGates": [
+    "External scientific review and independently operated replication",
+    "Wide-logit transfer and a bound on scalar support or its replacement",
+    "Cost of complete delivery including the candidate, fit and fallback",
+    "Native per-head missing outcomes and hardware verification"
+  ],
+  "decision": "HOLD"
+}

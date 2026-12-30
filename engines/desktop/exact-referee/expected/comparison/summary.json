@@ -1,0 +1,31 @@
+{
+  "arithmetic_precision_linear": {
+    "FAIL/64": 1116,
+    "PASS/64": 4332,
+    "REFUSAL/-": 1008,
+    "WITHHELD/-": 960
+  },
+  "calls": 3708,
+  "exact_reduction_and_abstain_on_zero": {
+    "FAIL / FAIL": 972,
+    "FAIL / HOLD": 144,
+    "PASS / HOLD": 108,
+    "PASS / PASS": 1476,
+    "REFUSAL / NO DELIVERY": 1008
+  },
+  "exact_reduction_only": {
+    "FAIL / FAIL": 972,
+    "FAIL / PASS": 144,
+    "PASS / PASS": 1584,
+    "REFUSAL / NO DELIVERY": 1008
+  },
+  "independent_exact_and_serial_match": 3708,
+  "observed_producer_execution": false,
+  "original": {
+    "FAIL / FAIL": 252,
+    "FAIL / PASS": 864,
+    "PASS / PASS": 1584,
+    "REFUSAL / NO DELIVERY": 1008
+  },
+  "unique_missed_settings": 864
+}

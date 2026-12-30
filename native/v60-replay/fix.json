@@ -1,0 +1,136 @@
+{
+  "gate": "V60",
+  "wave": 134,
+  "v58_negative_controls_passed": 24,
+  "w133_negative_controls_passed": 20,
+  "w134_negative_controls_passed": 16,
+  "total_negative_controls_passed": 60,
+  "w134_negative_control_ids": [
+    "NC_W134_01_Avx2MaddubsNeg128SaturationTrapRejected",
+    "NC_W134_02_OmittedQueryQuantResidualTrapCaught",
+    "NC_W134_03_Avx2VsScalarBitwiseEquivalenceAcrossAllModes",
+    "NC_W134_04_Non16AlignedSimdStrideRejected",
+    "NC_W134_05_RopeRotaryPairStraddlingSplitRejected",
+    "NC_W134_06_SubspaceMaskOverlapOrChannelLossRejected",
+    "NC_W134_07_EllipsoidalZeroVarianceChannelSafe",
+    "NC_W134_08_EllipsoidalStrictlyTighterThanMonolithicIsotropicL2",
+    "NC_W134_09_InvalidPackedInt4ChannelBlockSizeRejected",
+    "NC_W134_10_Q30CoordinateOverflowOrNanRejected",
+    "NC_W134_11_Q30IsqrtExactBoundaryPostconditions",
+    "NC_W134_12_Q30FastLeibnizExpEnclosesCertifiedQ60",
+    "NC_W134_13_ProgressiveReopenRestoresExactColdTokensNotInt4Sketch",
+    "NC_W134_14_GqaStaleSketchEpochTagRejected",
+    "NC_W134_15_HonestCpuAmortizationChargesUncertifiedFullFallback",
+    "NC_W134_16_StoredBf16QuantizationReserveEnforcedInQ30"
+  ],
+  "mode_selftests": [
+    {
+      "mode": "MODE_1_PERCHAN_INT8_ELLIPSOID_64B",
+      "tag_bytes_per_token": 64,
+      "heads": [
+        {
+          "gqa_head": 0,
+          "certified": true,
+          "stopping_k_open": 0,
+          "unread_pages_skipped": 3,
+          "yhat_q30_0": -1341153280,
+          "yhat_q30_2": 41379840,
+          "tau_budget_lo_q30": 155431395,
+          "total_bound_hi_q30": 35167232
+        },
+        {
+          "gqa_head": 1,
+          "certified": true,
+          "stopping_k_open": 1,
+          "unread_pages_skipped": 2,
+          "yhat_q30_0": 13627392,
+          "yhat_q30_2": 6015158272,
+          "tau_budget_lo_q30": 626112005,
+          "total_bound_hi_q30": 10336256
+        },
+        {
+          "gqa_head": 2,
+          "certified": true,
+          "stopping_k_open": 1,
+          "unread_pages_skipped": 2,
+          "yhat_q30_0": 190087168,
+          "yhat_q30_2": 276953088,
+          "tau_budget_lo_q30": 35114257,
+          "total_bound_hi_q30": 5975040
+        }
+      ]
+    },
+    {
+      "mode": "MODE_2_ROPE_BIMODAL_INT8_INT4_48B",
+      "tag_bytes_per_token": 48,
+      "heads": [
+        {
+          "gqa_head": 0,
+          "certified": true,
+          "stopping_k_open": 0,
+          "unread_pages_skipped": 3,
+          "yhat_q30_0": -1341129728,
+          "yhat_q30_2": 41384960,
+          "tau_budget_lo_q30": 155428705,
+          "total_bound_hi_q30": 30931968
+        },
+        {
+          "gqa_head": 1,
+          "certified": true,
+          "stopping_k_open": 1,
+          "unread_pages_skipped": 2,
+          "yhat_q30_0": 13629440,
+          "yhat_q30_2": 6015124480,
+          "tau_budget_lo_q30": 626108475,
+          "total_bound_hi_q30": 7730176
+        },
+        {
+          "gqa_head": 2,
+          "certified": true,
+          "stopping_k_open": 1,
+          "unread_pages_skipped": 2,
+          "yhat_q30_0": 190086144,
+          "yhat_q30_2": 276953088,
+          "tau_budget_lo_q30": 35114201,
+          "total_bound_hi_q30": 4412416
+        }
+      ]
+    },
+    {
+      "mode": "MODE_4_PERCHAN_MIDRISER_INT4_32B",
+      "tag_bytes_per_token": 32,
+      "heads": [
+        {
+          "gqa_head": 0,
+          "certified": true,
+          "stopping_k_open": 0,
+          "unread_pages_skipped": 3,
+          "yhat_q30_0": -1340782592,
+          "yhat_q30_2": 41460736,
+          "tau_budget_lo_q30": 155388874,
+          "total_bound_hi_q30": 27008000
+        },
+        {
+          "gqa_head": 1,
+          "certified": true,
+          "stopping_k_open": 1,
+          "unread_pages_skipped": 2,
+          "yhat_q30_0": 13640704,
+          "yhat_q30_2": 6014832640,
+          "tau_budget_lo_q30": 626077883,
+          "total_bound_hi_q30": 5624832
+        },
+        {
+          "gqa_head": 2,
+          "certified": true,
+          "stopping_k_open": 0,
+          "unread_pages_skipped": 3,
+          "yhat_q30_0": 189920256,
+          "yhat_q30_2": 275340288,
+          "tau_budget_lo_q30": 34984879,
+          "total_bound_hi_q30": 30600192
+        }
+      ]
+    }
+  ]
+}

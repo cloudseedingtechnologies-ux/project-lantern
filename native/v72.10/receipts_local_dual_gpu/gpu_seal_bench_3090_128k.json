@@ -1,0 +1,18 @@
+{
+  "mode": "gpu_seal_bench_v72_7_D128",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "file": "/dev/shm/synth_qwen7b_T131076_D128.rkv",
+  "T": 131076, "H_q": 28, "H_kv": 4, "D": 128, "total_cold_pages": 4092,
+  "cpu_omp_seal_ms": 12816.9,
+  "gpu_full_seal_p50_ms": 86.1163, "gpu_full_seal_p95_ms": 86.8864, "gpu_full_seal_p99_ms": 86.8864,
+  "gpu_h2d_plus_seal_p50_ms": 100.875,
+  "gpu_inc1_page_seal_p50_ms": 0.743136, "gpu_inc1_page_seal_p99_ms": 0.749568,
+  "speedup_gpu_vs_cpu_omp": 148.833,
+  "centroid_c_v_bitexact_pages": "4092/4092",
+  "k8_packed_bitexact_words": "16756994/16760832",
+  "sigma_v_gpu_over_cpu_mean_ratio": 1.0297,
+  "sigma_v_gpu_over_cpu_max_ratio": 1.05794,
+  "sigma_v_gpu_tighter_or_equal_pages": "41/4092",
+  "k8_digest_hex": "b3e605fd8c5f543f",
+  "meta_digest_hex": "7f9ef10a75609e7c"
+}

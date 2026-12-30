@@ -1,0 +1,83 @@
+{
+  "ablation_2000_waterfall_and_soundness": {
+    "M0_sheet2_secant_cartesian_z0": 13,
+    "M1_poly_gram_exact_theta_cartesian_z0": 88,
+    "M2_exact_u512_cartesian_z0": 372,
+    "M3_poly_gram_exact_theta_coupled_trapezoid_z0": 700,
+    "M3b_poly_gram_exact_theta_coupled_trapezoid_apollonius_zstar": 715,
+    "M4_exact_u512_coupled_trapezoid_z0": 1449,
+    "M5_exact_u512_coupled_trapezoid_apollonius_zstar": 1608,
+    "apollonius_zstar_additional_rescued_trials_over_M4": 159,
+    "dimensions": {
+      "B": 8,
+      "G": 4,
+      "d": 16,
+      "tolerance": "1/10"
+    },
+    "exact_integer_polytope_corners_audited": 1105408,
+    "false_certificates_z0": 0,
+    "false_certificates_zbest": 0,
+    "monotone_hierarchy_violations": 0,
+    "total_trials": 2000,
+    "true_8bucket_polytope_z0_certifiable_oracle": 2000
+  },
+  "artifact_sha256": {
+    "439_w142_1r3_zero_libm_coupled_trapezoid_apollonius_gram_theta_and_dynamic_u512_certifier.hpp": "93b947bd5efdd281578813864468480d46089df730bd18fedb465c640deb2ba6",
+    "440_w142_1r3_coupled_trapezoid_apollonius_cli_and_mxcsr_driver.cpp": "1ba13b346e6fa5fb03de69e658fb401b7eb171880561508916b0e309cfa48adb",
+    "441_w142_1r3_cleanroom_coupled_trapezoid_apollonius_rational_verifier.py": "1bbd326d1e087016476c9efbfb6e96992016482ec51545d3c0e9d0e4de2e3d55"
+  },
+  "boundary_512_batch_audit": {
+    "certified_m5_queries": 95,
+    "dynamic_F_v_max_observed": 1163,
+    "dynamic_F_v_min_observed": -505,
+    "exact_integer_polytope_corners_audited": 41860,
+    "false_certificates": 0,
+    "queries_total": 512
+  },
+  "c23_three_tier_parity": {
+    "ablation_2000_byte_identical": true,
+    "boundary_512_batch_byte_identical": true,
+    "fresh_w142_1r3_negative_controls": "24/24 (0x0000000000ffffff)",
+    "mxcsr_4_rounding_modes_bit_identical": true,
+    "selftest_byte_identical": true,
+    "tiers": [
+      "-O0",
+      "-O1 -fsanitize=address,undefined",
+      "-O3"
+    ]
+  },
+  "guardrails": {
+    "archived_407_quarantined": true,
+    "clay_proof": 0,
+    "external_observer_custody": "UNRESOLVED",
+    "issue_426_paused_and_unused": true,
+    "prior_397_to_437_untouched": true,
+    "qpu": false,
+    "real_V72_qualification": "HOLD",
+    "slot_438_reserved_for_cobalt_and_unused": true,
+    "verified_local_w142_1r2_pin_count": 12,
+    "zero_libm_cfenv_cassert_gmp_verified": true,
+    "zero_tolerance_subtraction_in_rational_verifier": true
+  },
+  "sheet2_exact_rational_witnesses": {
+    "sheet2_block1_cartesian_c8_1_exact_ratio": "1/7",
+    "sheet2_block1_coupled_trapezoid_exact_ratio": "1/11",
+    "sheet2_block2_R_sq_at_y_minus": "3481/413696",
+    "sheet2_block2_R_sq_at_y_plus": "245/29696",
+    "sheet2_block2_certified_under_1_over_10": true,
+    "sheet2_block2_y_minus": [
+      "11/20",
+      "9/20"
+    ],
+    "sheet2_block2_y_plus": [
+      "11/24",
+      "13/24"
+    ],
+    "sheet2_block2_z_bf16": [
+      "129/256",
+      "127/256"
+    ]
+  },
+  "slot_range": "439..443",
+  "wave": "W142.1r3_Coupled_Trapezoid_Apollonius_Zero_Libm_Prototype"
+}

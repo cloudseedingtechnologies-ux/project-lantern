@@ -1,0 +1,75 @@
+{
+  "cases": {
+    "active248": {
+      "arm": "angular",
+      "bits": 3,
+      "bytes": {
+        "conditional": 64,
+        "dictionary": 136
+      },
+      "chosen": "0500ffffffffffffffffffffffffffffff0f00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "conditional": "0500ffffffffffffffffffffffffffffff0f00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "active249": {
+      "arm": "angular",
+      "bits": 3,
+      "bytes": {
+        "conditional": 65,
+        "dictionary": 264
+      },
+      "chosen": "00",
+      "conditional": null
+    },
+    "all_33_integers": {
+      "arm": "angular",
+      "bits": 3,
+      "bytes": {
+        "conditional": 16,
+        "dictionary": 66
+      },
+      "chosen": "061904e4e4e4e4e4e4e4e46ce1a4b618",
+      "conditional": "061904e4e4e4e4e4e4e4e46ce1a4b618"
+    },
+    "positive_count_192": {
+      "arm": "angular",
+      "bits": 3,
+      "bytes": {
+        "conditional": 52,
+        "dictionary": 138
+      },
+      "chosen": "0602c0010000000000000000000000000000000055555555555555555555555555555555aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "conditional": "0602c0010000000000000000000000000000000055555555555555555555555555555555aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "same_bin_and_ties": {
+      "arm": "angular",
+      "bits": 3,
+      "bytes": {
+        "conditional": 9,
+        "dictionary": 12
+      },
+      "chosen": "06030504e4307f4a03",
+      "conditional": "06030504e4307f4a03"
+    },
+    "weighted": {
+      "arm": "weighted4",
+      "bits": 4,
+      "bytes": {
+        "conditional": 3,
+        "dictionary": 9
+      },
+      "chosen": "050000",
+      "conditional": "050000"
+    },
+    "zero": {
+      "arm": "angular",
+      "bits": 3,
+      "bytes": {
+        "conditional": 2,
+        "dictionary": 1
+      },
+      "chosen": "01",
+      "conditional": "0500"
+    }
+  },
+  "subset_checks": 8191
+}

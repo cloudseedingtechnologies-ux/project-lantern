@@ -1,0 +1,127 @@
+{
+  "objects": [
+    {
+      "name": "01_Desktop_Prompt.txt",
+      "bytes": 5483,
+      "sha256": "118b00b38c47ae0e71fc663b10eec3223d9cddc4ae3a1c1fecacd715009ea4b1"
+    },
+    {
+      "name": "Lantern-Evidence-Auditor-v1.3.0-rc1.zip",
+      "bytes": 3134159,
+      "sha256": "bbfe4b110d8dafa657c6ab46c45e5fc9b75b53693a0380f530ba796f8fbde279"
+    },
+    {
+      "name": "Lantern-Evidence-Auditor-v1.3.0-rc1.zip.sha256",
+      "bytes": 106,
+      "sha256": "bc8e55b3497b90605eb81e631993c8d3462b8af2a6387f20df6139478bede912"
+    },
+    {
+      "name": "Lantern-Evidence-Auditor-v1.3.0-rc1-verification.json",
+      "bytes": 2222,
+      "sha256": "71390566f30a3c59eb597f4977f2e1c8de873d85be3deed9e55d11d689bb5dac"
+    },
+    {
+      "name": "LanternInputs-20261227T193738Z-21105ae574e3ef96.zip",
+      "bytes": 300185,
+      "sha256": "1d9129571c160baef30e689b7ea9944ced40ca363664f4cc1650e2de78fdea0a"
+    },
+    {
+      "name": "LanternInputs-20261227T193738Z-21105ae574e3ef96.zip.sha256",
+      "bytes": 118,
+      "sha256": "298587bd6783e8f85677e43ca0e635367b6e448a2ef665b1274c0f03344cd546"
+    },
+    {
+      "name": "LanternReview-20261227T194154Z-83b1e14c845a0257.zip",
+      "bytes": 105203,
+      "sha256": "0552fcde850d894abbc7682bfa772994d8ee450650da93bc1e0984ee386d774b"
+    },
+    {
+      "name": "LanternReview-20261227T194154Z-83b1e14c845a0257.zip.sha256",
+      "bytes": 118,
+      "sha256": "17f9cc65e0ce91cd507cb8e9d1056ed3573d80bea62a1b596d596eae2cb36c2c"
+    },
+    {
+      "name": "Lantern_Independent_Review.txt",
+      "bytes": 11368,
+      "sha256": "5c80ef893c34b947310f98e959eaa4ad2d40a8db01fb5f665d85dcd87a57462f"
+    },
+    {
+      "name": "418_Lantern_W142_1_Carbon_V72_1_Repair_And_JointCentroid_Package.zip",
+      "bytes": 165484,
+      "sha256": "cd449925d4bb3be646c48155cc1b705ad2bee3db1344d42a999b1d2784381ccc"
+    },
+    {
+      "name": "413_w142_1_v72_1_repaired_u192_q112_divider_kulisch2304_and_joint_centroid_engine.hpp",
+      "bytes": 70195,
+      "sha256": "7bef69b52f1c8a549dd02a56779729d3908d7a20c4d4b3813173f6173c83b8fa"
+    },
+    {
+      "name": "Lantern45-20261227T184944Z-b1110bd7db404b17.zip",
+      "bytes": 186924,
+      "sha256": "799115f43d01e6288ac5fd783652150d9cfd91b829e1c7adaf9dffdf8b275968"
+    },
+    {
+      "name": "Lantern45-20261227T184944Z-b1110bd7db404b17.zip.sha256",
+      "bytes": 114,
+      "sha256": "a4c03da5e5cba2c215e3d1263438633b62d7aa56ed8f4204c7cb83b7930f7d68"
+    }
+  ],
+  "packages": {
+    "rc1": {
+      "members": 78,
+      "expanded": 118853262,
+      "crc": "PASS",
+      "records": 77,
+      "manifest": "068e2da0a859c6e757ead81353b30f03ac2262741dd28c82ae059dd4d8a3f56a"
+    },
+    "grid": {
+      "members": 8,
+      "expanded": 41626914,
+      "crc": "PASS",
+      "records": 7,
+      "manifest": "0b34c6f3e1735221ec25c38a680ec3e6e49e788b09372cd6f56ab3279380b1ef"
+    },
+    "review": {
+      "members": 31,
+      "expanded": 642549,
+      "crc": "PASS",
+      "records": 30,
+      "manifest": "af9877301d77839a8148ee868a1a9ef3fb1750836c9ad8b02740a1c8d28c2317"
+    },
+    "418": {
+      "members": 12,
+      "expanded": 570165,
+      "crc": "PASS",
+      "records": 11,
+      "manifest": "4e665c0443ed729d94e8fd65bc93c181d272348b6592bc84a54644422fec2db1"
+    },
+    "legacy": {
+      "members": 43,
+      "expanded": 10619473,
+      "crc": "PASS",
+      "records": 42,
+      "manifest": "9abe0955a41b6266bac7b7c55fb77f3a010d90cc8dee3ef443a9af4923274fa2"
+    }
+  },
+  "grid_payload": {
+    "records": 4,
+    "manifest": "720f4b6bb3265f13b84b33c9cb9c369e9505f6016667767a014b8ce924812338"
+  },
+  "checkpoint_1": {
+    "records": 6,
+    "manifest": "84e63a721453b5d59d1352c6ac6dc6acc64a69d86c7cd6f86c1c3d6987222dfb"
+  },
+  "checkpoint_2": {
+    "records": 7,
+    "manifest": "844aab449f7320a143ea5ea6aca2f02aa71887ff86b17d039e87f23b67375d96"
+  },
+  "checkpoint_3": {
+    "records": 7,
+    "manifest": "92a5836707cf3daa22eef578167199b6a27f00ef30d8c8559ad96f2b9bfc70c2"
+  },
+  "verified_reports": 17,
+  "carbon_header_match": true,
+  "prior_receipt": "lantern-v12/000006",
+  "rc1_parent": "lantern-v13/000003",
+  "sidecars": 4
+}

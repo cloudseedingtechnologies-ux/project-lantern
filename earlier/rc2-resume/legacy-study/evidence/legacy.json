@@ -1,0 +1,184 @@
+{
+  "by_cohort": {
+    "new 45": {
+      "accurate": 15,
+      "impossible_by_minpos": 30,
+      "refused": 30,
+      "refused_with_paired_legal_word": 0,
+      "routes": {
+        "fast": 12,
+        "refused": 30,
+        "tier1B": 3
+      },
+      "total": 45
+    },
+    "prior accepted": {
+      "accurate": 78,
+      "impossible_by_minpos": 0,
+      "refused": 0,
+      "refused_with_paired_legal_word": 0,
+      "routes": {
+        "fast": 42,
+        "tier1B": 36
+      },
+      "total": 78
+    },
+    "prior refusal": {
+      "accurate": 6,
+      "impossible_by_minpos": 12,
+      "refused": 51,
+      "refused_with_paired_legal_word": 39,
+      "routes": {
+        "fast": 6,
+        "refused": 51
+      },
+      "total": 57
+    }
+  },
+  "by_mode_switch": {
+    "BF16/off": {
+      "accurate": 7,
+      "impossible_by_minpos": 10,
+      "refused": 23,
+      "refused_with_paired_legal_word": 13,
+      "routes": {
+        "fast": 7,
+        "refused": 23
+      },
+      "total": 30
+    },
+    "BF16/on": {
+      "accurate": 20,
+      "impossible_by_minpos": 10,
+      "refused": 10,
+      "refused_with_paired_legal_word": 0,
+      "routes": {
+        "fast": 7,
+        "refused": 10,
+        "tier1B": 13
+      },
+      "total": 30
+    },
+    "FP32/off": {
+      "accurate": 7,
+      "impossible_by_minpos": 10,
+      "refused": 23,
+      "refused_with_paired_legal_word": 13,
+      "routes": {
+        "fast": 7,
+        "refused": 23
+      },
+      "total": 30
+    },
+    "FP32/on": {
+      "accurate": 20,
+      "impossible_by_minpos": 10,
+      "refused": 10,
+      "refused_with_paired_legal_word": 0,
+      "routes": {
+        "fast": 7,
+        "refused": 10,
+        "tier1B": 13
+      },
+      "total": 30
+    },
+    "FP64/off": {
+      "accurate": 16,
+      "impossible_by_minpos": 1,
+      "refused": 14,
+      "refused_with_paired_legal_word": 13,
+      "routes": {
+        "fast": 16,
+        "refused": 14
+      },
+      "total": 30
+    },
+    "FP64/on": {
+      "accurate": 29,
+      "impossible_by_minpos": 1,
+      "refused": 1,
+      "refused_with_paired_legal_word": 0,
+      "routes": {
+        "fast": 16,
+        "refused": 1,
+        "tier1B": 13
+      },
+      "total": 30
+    }
+  },
+  "by_reference_method": {
+    "equal group means": 20,
+    "positive singleton": 10
+  },
+  "by_switch": {
+    "off": {
+      "accurate": 30,
+      "impossible_by_minpos": 21,
+      "refused": 60,
+      "refused_with_paired_legal_word": 39,
+      "routes": {
+        "fast": 30,
+        "refused": 60
+      },
+      "total": 90
+    },
+    "on": {
+      "accurate": 69,
+      "impossible_by_minpos": 21,
+      "refused": 21,
+      "refused_with_paired_legal_word": 0,
+      "routes": {
+        "fast": 30,
+        "refused": 21,
+        "tier1B": 39
+      },
+      "total": 90
+    }
+  },
+  "captures": {
+    "inputs/cross/guard_defaults.txt": "b295ce63f2bae2750b7bb3d368d5343c7d7be8fec8c3ab04ead699393ea40866",
+    "inputs/cross/guard_router.txt": "90584210c8c4bc409339089af1870622c135b7ca639f61de0ae036bcd37b35ab",
+    "inputs/cross/original.txt": "e4105a76b5a448f59b0fe511899299e00cfa5ef49b4c654f326c50d9b68c6e2b",
+    "inputs/cross/original_router.txt": "85e98a3520ac88ff29f911de2bccbb6238e41a12c43d12dcdf3431d9ebd11765",
+    "results/O0/defaults.txt": "57a0a829ca2a507c8256ca362d3bde6e5cafa597b805d4b28e9acc053dfd7700",
+    "results/O0/router.txt": "28f85488220247e22f63e4581e1c01905df5dc73767f8fe8628c6bee68981d9b",
+    "results/O3/defaults.txt": "57a0a829ca2a507c8256ca362d3bde6e5cafa597b805d4b28e9acc053dfd7700",
+    "results/O3/router.txt": "28f85488220247e22f63e4581e1c01905df5dc73767f8fe8628c6bee68981d9b"
+  },
+  "cobalt": {
+    "gains": null,
+    "losses": null,
+    "next": "Pin original Cobalt JSONL before parsing. Obtain physical transcripts, independently decode and check shape, query, packets, ordered stored words and settings. Resolve ambiguity before any bidirectional join. Missing records are incomplete.",
+    "paired": null,
+    "sha256_required": "925c0c6a08ce0a58955687a0d5917102bdd403eab20cbb3369b1548848f8c478",
+    "status": "HOLD"
+  },
+  "fixtures": 30,
+  "folded_pages": 11,
+  "on_to_off": {
+    "NO_DELIVERY to NO_DELIVERY": 21,
+    "PASS to NO_DELIVERY": 39,
+    "PASS to PASS": 30
+  },
+  "physical_inputs": 30,
+  "refusal_note": "The reported exclusions span all cohorts. A paired ON delivery with the same physical input and format proves output attainability for some OFF refusals, without implying route availability or credit.",
+  "requests": 180,
+  "rows_csv_sha256": "3a18bd7c5a9b03ac6fadf3becd7f380bb345293e69842853de46212c3d8d8b7a",
+  "scope": "Lantern45 only. Physical inputs, observed deliveries, exact one-tenth accuracy and selected charges. Historical certified is the CSV label. No new candidate evidence or production certification.",
+  "source_manifest": "9abe0955a41b6266bac7b7c55fb77f3a010d90cc8dee3ef443a9af4923274fa2",
+  "storage": "BF16 Q, then K then V, little-endian in logical row order. Each K or V stack consists of the four sinks, repeated cold page and remaining hot rows. Multiplicities come from the saved format. Recomputed expanded wire digests match the archived commitments. Repeated pages were represented by one packet group and cannot be re-observed individually. Final requested words are recovered by exact narrowing of captured binary64 and validated by reverse widening.",
+  "totals": {
+    "accurate": 99,
+    "impossible_by_minpos": 42,
+    "refused": 81,
+    "refused_with_paired_legal_word": 39,
+    "routes": {
+      "fast": 60,
+      "refused": 81,
+      "tier1B": 39
+    },
+    "total": 180
+  },
+  "trailer_cases": 7,
+  "transcript": "O0 and O3 identical. I and P lines also byte-equal to both earlier captures. Query and packet identities are for original framed bytes including zero lengths. Expanded wire uses u32le lengths, widened Q, hot packet, seven cold packets per page and optional trailer once."
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-EE25-review-20261228",
+  "cutoffDate": "2026-12-28",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted",
+    "private-source-omitted",
+    "private-source-omitted",
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "The finite seven-bin inequalities and rank checks admit 449 additional positive ticks over v2.4 under inherited transfer assumptions. Under the scalar v2.4 resource model weighted v2.5 reduced first-gate detail paths from 235 to 45 in the designed 1,040 requests. The separate A100 resident batch comparison shows 12.35x versus V72.10 and 0.28x versus grouped dense at 128K with batch 8, as ratios of five-layer mean medians.",
+  "statement": {
+    "informal": "README.md, ticks/TICKS.md, scalar/SCALAR.md and confirm/CONFIRM.md set out scope and limitations. Hash binds README.",
+    "formalArtifact": null,
+    "statementHash": "004cc7ee8513295e8fc031e192ee63aeef2b6d0552ad8918950f177e3a1f9501",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra and independent review branches implemented the CPU comparisons, discrete anchor, scalar proof and selector. The pre-existing real measurements are from Cobalt. Carbon and Desktop provide inherited mathematical results.",
+    "humanInputs": [
+      "project lead supplied the Cobalt and Desktop handoffs for the continuing fixed-budget Lantern program."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Conditional proof draft, finite synthetic comparisons, and analysis of original GPU receipts. No independent real-model accuracy qualification.",
+  "unresolvedGates": [
+    "External observation",
+    "Independent proof and budget review",
+    "Multidimensional realistic keys, update costs, physical measurements and production validation",
+    "Timed batch identity and reference tensors",
+    "Prior seven-bin reader lemmas and mathematical review"
+  ],
+  "decision": "HOLD"
+}

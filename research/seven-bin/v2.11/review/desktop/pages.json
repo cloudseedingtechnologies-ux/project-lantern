@@ -1,0 +1,4566 @@
+{
+  "conditional_link_to_jag_interleaved": [
+    {
+      "bytes_if_route_repeats": 4653056,
+      "file": "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+      "gpu_pages": 142,
+      "pages_if_route_repeats": 142,
+      "redundant_pages_if_route_repeats": [
+        0,
+        0
+      ],
+      "repeat_group_ids": [],
+      "unique_pages_if_route_repeats": [
+        142,
+        142
+      ]
+    },
+    {
+      "bytes_if_route_repeats": 3964928,
+      "file": "qwen2_5-0_5b-instruct_needle_haystack_T32772_L16.rkv",
+      "gpu_pages": 121,
+      "pages_if_route_repeats": 121,
+      "redundant_pages_if_route_repeats": [
+        0,
+        0
+      ],
+      "repeat_group_ids": [],
+      "unique_pages_if_route_repeats": [
+        121,
+        121
+      ]
+    },
+    {
+      "bytes_if_route_repeats": 13533184,
+      "file": "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+      "gpu_pages": 98,
+      "pages_if_route_repeats": 413,
+      "redundant_pages_if_route_repeats": [
+        98,
+        98
+      ],
+      "repeat_group_ids": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unique_pages_if_route_repeats": [
+        315,
+        315
+      ]
+    },
+    {
+      "bytes_if_route_repeats": 786432,
+      "file": "smollm2-360m-instruct_needle_haystack_T8196_L15.rkv",
+      "gpu_pages": 24,
+      "pages_if_route_repeats": 24,
+      "redundant_pages_if_route_repeats": [
+        0,
+        0
+      ],
+      "repeat_group_ids": [],
+      "unique_pages_if_route_repeats": [
+        24,
+        24
+      ]
+    }
+  ],
+  "interpretation": "Unique untouched cold pages after all fallback groups read. Full reread is a traffic model, not measured disk I/O.",
+  "results": {
+    "v72_3": {
+      "detail": {
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 140,
+          "gpu_active": 140,
+          "group_counts": [
+            [
+              1,
+              1,
+              20,
+              30,
+              6,
+              2,
+              2
+            ],
+            [
+              6,
+              9,
+              10,
+              86,
+              1,
+              4,
+              1
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            116,
+            116
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 165,
+          "gpu_active": 165,
+          "group_counts": [
+            [
+              1,
+              20,
+              28,
+              21,
+              42,
+              12,
+              24
+            ],
+            [
+              102,
+              102,
+              99,
+              35,
+              47,
+              38,
+              106
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            91,
+            91
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 127,
+          "gpu_active": 127,
+          "group_counts": [
+            [
+              63,
+              18,
+              7,
+              1,
+              3,
+              9,
+              18
+            ],
+            [
+              1,
+              37,
+              38,
+              49,
+              37,
+              44,
+              39
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            129,
+            129
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 126,
+          "gpu_active": 126,
+          "group_counts": [
+            [
+              1,
+              43,
+              13,
+              64,
+              89,
+              33,
+              9
+            ],
+            [
+              6,
+              15,
+              2,
+              14,
+              12,
+              9,
+              14
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            130,
+            130
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 108,
+          "gpu_active": 108,
+          "group_counts": [
+            [
+              8,
+              5,
+              9,
+              6,
+              25,
+              2,
+              6
+            ],
+            [
+              24,
+              8,
+              13,
+              2,
+              1,
+              16,
+              80
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            148,
+            148
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 139,
+          "gpu_active": 139,
+          "group_counts": [
+            [
+              6,
+              60,
+              21,
+              8,
+              4,
+              56,
+              34
+            ],
+            [
+              31,
+              42,
+              32,
+              33,
+              29,
+              37,
+              2
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            117,
+            117
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 222,
+          "gpu_active": 222,
+          "group_counts": [
+            [
+              100,
+              1,
+              90,
+              94,
+              58,
+              86,
+              15
+            ],
+            [
+              102,
+              94,
+              100,
+              102,
+              103,
+              91,
+              100
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            34,
+            34
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": {
+          "fallback_groups": [
+            1
+          ],
+          "fallback_heads": [
+            9
+          ],
+          "full_reread_model": 416,
+          "gpu_active": 160,
+          "group_counts": [
+            [
+              1,
+              1,
+              38,
+              65,
+              8,
+              1,
+              21
+            ],
+            [
+              6,
+              13,
+              7,
+              12,
+              1,
+              16,
+              1
+            ]
+          ],
+          "pages_each": 256,
+          "untouched": [
+            121,
+            152
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 298,
+          "gpu_active": 298,
+          "group_counts": [
+            [
+              3,
+              21,
+              38,
+              30,
+              48,
+              15,
+              23
+            ],
+            [
+              214,
+              203,
+              195,
+              119,
+              105,
+              126,
+              215
+            ]
+          ],
+          "pages_each": 256,
+          "untouched": [
+            214,
+            214
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 270,
+          "gpu_active": 270,
+          "group_counts": [
+            [
+              101,
+              9,
+              4,
+              1,
+              3,
+              9,
+              21
+            ],
+            [
+              1,
+              129,
+              121,
+              138,
+              112,
+              133,
+              124
+            ]
+          ],
+          "pages_each": 256,
+          "untouched": [
+            242,
+            242
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 187,
+          "gpu_active": 187,
+          "group_counts": [
+            [
+              1,
+              56,
+              3,
+              93,
+              141,
+              26,
+              1
+            ],
+            [
+              6,
+              24,
+              5,
+              14,
+              10,
+              20,
+              16
+            ]
+          ],
+          "pages_each": 256,
+          "untouched": [
+            325,
+            325
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 160,
+          "gpu_active": 160,
+          "group_counts": [
+            [
+              11,
+              5,
+              12,
+              3,
+              18,
+              7,
+              10
+            ],
+            [
+              31,
+              1,
+              15,
+              18,
+              6,
+              15,
+              122
+            ]
+          ],
+          "pages_each": 256,
+          "untouched": [
+            352,
+            352
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 230,
+          "gpu_active": 230,
+          "group_counts": [
+            [
+              7,
+              121,
+              1,
+              34,
+              8,
+              115,
+              65
+            ],
+            [
+              27,
+              47,
+              37,
+              33,
+              36,
+              36,
+              4
+            ]
+          ],
+          "pages_each": 256,
+          "untouched": [
+            282,
+            282
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 427,
+          "gpu_active": 427,
+          "group_counts": [
+            [
+              172,
+              1,
+              154,
+              186,
+              129,
+              156,
+              28
+            ],
+            [
+              201,
+              199,
+              193,
+              205,
+              197,
+              144,
+              198
+            ]
+          ],
+          "pages_each": 256,
+          "untouched": [
+            85,
+            85
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 62,
+          "gpu_active": 62,
+          "group_counts": [
+            [
+              1,
+              1,
+              12,
+              31,
+              6,
+              2,
+              1
+            ],
+            [
+              1,
+              23,
+              2,
+              30,
+              1,
+              10,
+              1
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            2,
+            2
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 50,
+          "gpu_active": 50,
+          "group_counts": [
+            [
+              1,
+              12,
+              18,
+              10,
+              16,
+              5,
+              9
+            ],
+            [
+              29,
+              28,
+              28,
+              13,
+              18,
+              9,
+              29
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            14,
+            14
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 37,
+          "gpu_active": 37,
+          "group_counts": [
+            [
+              23,
+              10,
+              2,
+              1,
+              1,
+              1,
+              6
+            ],
+            [
+              1,
+              6,
+              10,
+              10,
+              7,
+              7,
+              9
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            27,
+            27
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 40,
+          "gpu_active": 40,
+          "group_counts": [
+            [
+              1,
+              24,
+              5,
+              27,
+              27,
+              17,
+              5
+            ],
+            [
+              1,
+              3,
+              1,
+              9,
+              6,
+              8,
+              8
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            24,
+            24
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 52,
+          "gpu_active": 52,
+          "group_counts": [
+            [
+              14,
+              11,
+              16,
+              4,
+              18,
+              4,
+              5
+            ],
+            [
+              11,
+              8,
+              15,
+              11,
+              3,
+              10,
+              28
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            12,
+            12
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 58,
+          "gpu_active": 58,
+          "group_counts": [
+            [
+              10,
+              23,
+              20,
+              21,
+              20,
+              24,
+              21
+            ],
+            [
+              14,
+              17,
+              23,
+              19,
+              11,
+              14,
+              2
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            6,
+            6
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 62,
+          "gpu_active": 62,
+          "group_counts": [
+            [
+              27,
+              1,
+              28,
+              27,
+              19,
+              26,
+              16
+            ],
+            [
+              30,
+              30,
+              29,
+              30,
+              30,
+              28,
+              30
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            2,
+            2
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 117,
+          "gpu_active": 117,
+          "group_counts": [
+            [
+              1,
+              1,
+              14,
+              51,
+              6,
+              1,
+              1
+            ],
+            [
+              6,
+              2,
+              2,
+              58,
+              1,
+              36,
+              1
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            11,
+            11
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 92,
+          "gpu_active": 92,
+          "group_counts": [
+            [
+              3,
+              18,
+              28,
+              14,
+              24,
+              10,
+              15
+            ],
+            [
+              55,
+              54,
+              54,
+              22,
+              33,
+              23,
+              54
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            36,
+            36
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 66,
+          "gpu_active": 66,
+          "group_counts": [
+            [
+              43,
+              11,
+              4,
+              1,
+              2,
+              3,
+              6
+            ],
+            [
+              1,
+              9,
+              13,
+              17,
+              12,
+              10,
+              11
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            62,
+            62
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 68,
+          "gpu_active": 68,
+          "group_counts": [
+            [
+              1,
+              32,
+              2,
+              41,
+              46,
+              15,
+              3
+            ],
+            [
+              2,
+              6,
+              2,
+              8,
+              10,
+              10,
+              7
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            60,
+            60
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 94,
+          "gpu_active": 94,
+          "group_counts": [
+            [
+              12,
+              10,
+              15,
+              3,
+              30,
+              4,
+              3
+            ],
+            [
+              14,
+              3,
+              12,
+              18,
+              1,
+              15,
+              55
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            34,
+            34
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 111,
+          "gpu_active": 111,
+          "group_counts": [
+            [
+              11,
+              46,
+              15,
+              18,
+              22,
+              46,
+              40
+            ],
+            [
+              17,
+              41,
+              32,
+              33,
+              42,
+              32,
+              3
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            17,
+            17
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 122,
+          "gpu_active": 122,
+          "group_counts": [
+            [
+              53,
+              1,
+              54,
+              55,
+              37,
+              43,
+              21
+            ],
+            [
+              61,
+              60,
+              58,
+              59,
+              60,
+              57,
+              58
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            6,
+            6
+          ]
+        },
+        "qwen2_5-0_5b-instruct_prose_summary_T16388_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 143,
+          "gpu_active": 143,
+          "group_counts": [
+            [
+              1,
+              1,
+              20,
+              30,
+              6,
+              2,
+              3
+            ],
+            [
+              4,
+              11,
+              6,
+              92,
+              6,
+              4,
+              2
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            113,
+            113
+          ]
+        },
+        "qwen2_5-0_5b-instruct_prose_summary_T16388_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 189,
+          "gpu_active": 189,
+          "group_counts": [
+            [
+              10,
+              109,
+              74,
+              95,
+              88,
+              67,
+              24
+            ],
+            [
+              20,
+              10,
+              15,
+              60,
+              69,
+              6,
+              41
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            67,
+            67
+          ]
+        },
+        "qwen2_5-0_5b-instruct_prose_summary_T16388_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 220,
+          "gpu_active": 220,
+          "group_counts": [
+            [
+              89,
+              1,
+              86,
+              78,
+              55,
+              82,
+              40
+            ],
+            [
+              98,
+              103,
+              113,
+              105,
+              99,
+              106,
+              104
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            36,
+            36
+          ]
+        },
+        "qwen2_5-0_5b-instruct_source_code_T16388_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 127,
+          "gpu_active": 127,
+          "group_counts": [
+            [
+              1,
+              1,
+              29,
+              27,
+              4,
+              3,
+              5
+            ],
+            [
+              4,
+              11,
+              3,
+              79,
+              1,
+              4,
+              1
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            129,
+            129
+          ]
+        },
+        "qwen2_5-0_5b-instruct_source_code_T16388_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 184,
+          "gpu_active": 184,
+          "group_counts": [
+            [
+              7,
+              111,
+              37,
+              110,
+              81,
+              44,
+              4
+            ],
+            [
+              5,
+              7,
+              2,
+              18,
+              60,
+              1,
+              38
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            72,
+            72
+          ]
+        },
+        "qwen2_5-0_5b-instruct_source_code_T16388_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 235,
+          "gpu_active": 235,
+          "group_counts": [
+            [
+              98,
+              1,
+              83,
+              91,
+              52,
+              98,
+              32
+            ],
+            [
+              111,
+              106,
+              116,
+              110,
+              104,
+              114,
+              112
+            ]
+          ],
+          "pages_each": 128,
+          "untouched": [
+            21,
+            21
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": {
+          "fallback_groups": [
+            1,
+            4
+          ],
+          "fallback_heads": [
+            3,
+            4,
+            12
+          ],
+          "full_reread_model": 221,
+          "gpu_active": 157,
+          "group_counts": [
+            [
+              27,
+              23,
+              29
+            ],
+            [
+              29,
+              29,
+              19
+            ],
+            [
+              32,
+              32,
+              32
+            ],
+            [
+              32,
+              30,
+              29
+            ],
+            [
+              22,
+              29,
+              28
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            0,
+            3
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": {
+          "fallback_groups": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "fallback_heads": [
+            0,
+            6,
+            9,
+            14
+          ],
+          "full_reread_model": 233,
+          "gpu_active": 105,
+          "group_counts": [
+            [
+              13,
+              9,
+              10
+            ],
+            [
+              30,
+              22,
+              19
+            ],
+            [
+              18,
+              26,
+              22
+            ],
+            [
+              25,
+              9,
+              5
+            ],
+            [
+              6,
+              6,
+              7
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            0,
+            2
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L15.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 51,
+          "gpu_active": 51,
+          "group_counts": [
+            [
+              5,
+              13,
+              7
+            ],
+            [
+              11,
+              2,
+              2
+            ],
+            [
+              13,
+              22,
+              1
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              3,
+              1,
+              1
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            109,
+            109
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 132,
+          "gpu_active": 132,
+          "group_counts": [
+            [
+              15,
+              19,
+              22
+            ],
+            [
+              7,
+              21,
+              27
+            ],
+            [
+              6,
+              25,
+              9
+            ],
+            [
+              16,
+              9,
+              7
+            ],
+            [
+              27,
+              12,
+              20
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            28,
+            28
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L31.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 98,
+          "gpu_active": 98,
+          "group_counts": [
+            [
+              7,
+              9,
+              3
+            ],
+            [
+              15,
+              23,
+              8
+            ],
+            [
+              12,
+              13,
+              7
+            ],
+            [
+              22,
+              21,
+              16
+            ],
+            [
+              24,
+              26,
+              14
+            ]
+          ],
+          "pages_each": 32,
+          "untouched": [
+            62,
+            62
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": {
+          "fallback_groups": [
+            1
+          ],
+          "fallback_heads": [
+            3,
+            4
+          ],
+          "full_reread_model": 369,
+          "gpu_active": 305,
+          "group_counts": [
+            [
+              55,
+              51,
+              58
+            ],
+            [
+              55,
+              52,
+              33
+            ],
+            [
+              63,
+              63,
+              63
+            ],
+            [
+              63,
+              59,
+              57
+            ],
+            [
+              50,
+              58,
+              56
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            6,
+            14
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": {
+          "fallback_groups": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "fallback_heads": [
+            0,
+            6,
+            9,
+            12,
+            14
+          ],
+          "full_reread_model": 390,
+          "gpu_active": 134,
+          "group_counts": [
+            [
+              14,
+              16,
+              18
+            ],
+            [
+              43,
+              25,
+              25
+            ],
+            [
+              21,
+              32,
+              26
+            ],
+            [
+              27,
+              15,
+              7
+            ],
+            [
+              8,
+              9,
+              9
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            16,
+            21
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L15.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 51,
+          "gpu_active": 51,
+          "group_counts": [
+            [
+              4,
+              12,
+              7
+            ],
+            [
+              15,
+              2,
+              3
+            ],
+            [
+              10,
+              19,
+              1
+            ],
+            [
+              2,
+              1,
+              1
+            ],
+            [
+              2,
+              1,
+              1
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            269,
+            269
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 264,
+          "gpu_active": 264,
+          "group_counts": [
+            [
+              36,
+              53,
+              47
+            ],
+            [
+              14,
+              57,
+              41
+            ],
+            [
+              20,
+              45,
+              28
+            ],
+            [
+              39,
+              7,
+              15
+            ],
+            [
+              55,
+              20,
+              16
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            56,
+            56
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L31.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 160,
+          "gpu_active": 160,
+          "group_counts": [
+            [
+              3,
+              13,
+              3
+            ],
+            [
+              17,
+              35,
+              10
+            ],
+            [
+              17,
+              19,
+              8
+            ],
+            [
+              45,
+              37,
+              27
+            ],
+            [
+              37,
+              44,
+              15
+            ]
+          ],
+          "pages_each": 64,
+          "untouched": [
+            160,
+            160
+          ]
+        }
+      },
+      "total": {
+        "cold_pages": 10656,
+        "common_pages": 10656,
+        "declines": 15,
+        "fallback_groups": 12,
+        "files": 44,
+        "full_group_reads": 768,
+        "full_reread_model": 7113,
+        "gpu_active": 6345,
+        "gpu_skipped": 4311,
+        "heads": 626,
+        "lower": 3843,
+        "missing_only_max": 6813,
+        "missing_only_min": 6764,
+        "prior_lower": 3796,
+        "upper": 3892
+      }
+    },
+    "v72_4": {
+      "detail": {
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 129,
+          "gpu_active": 129,
+          "group_counts": [
+            [
+              0,
+              0,
+              13,
+              27,
+              5,
+              0,
+              1
+            ],
+            [
+              5,
+              8,
+              8,
+              81,
+              0,
+              4,
+              0
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            125,
+            125
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 144,
+          "gpu_active": 144,
+          "group_counts": [
+            [
+              0,
+              7,
+              10,
+              8,
+              28,
+              2,
+              5
+            ],
+            [
+              98,
+              99,
+              94,
+              19,
+              24,
+              0,
+              100
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            110,
+            110
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 88,
+          "gpu_active": 88,
+          "group_counts": [
+            [
+              54,
+              8,
+              2,
+              0,
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              6,
+              17,
+              22,
+              13,
+              10,
+              8
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            166,
+            166
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 94,
+          "gpu_active": 94,
+          "group_counts": [
+            [
+              0,
+              30,
+              0,
+              56,
+              84,
+              24,
+              4
+            ],
+            [
+              0,
+              1,
+              0,
+              2,
+              4,
+              1,
+              0
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            160,
+            160
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 90,
+          "gpu_active": 90,
+          "group_counts": [
+            [
+              4,
+              4,
+              7,
+              6,
+              17,
+              1,
+              6
+            ],
+            [
+              21,
+              4,
+              12,
+              0,
+              0,
+              12,
+              69
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            164,
+            164
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 115,
+          "gpu_active": 115,
+          "group_counts": [
+            [
+              2,
+              51,
+              0,
+              1,
+              0,
+              44,
+              28
+            ],
+            [
+              24,
+              33,
+              22,
+              25,
+              25,
+              30,
+              0
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            139,
+            139
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 215,
+          "gpu_active": 215,
+          "group_counts": [
+            [
+              93,
+              0,
+              81,
+              88,
+              44,
+              80,
+              0
+            ],
+            [
+              96,
+              89,
+              95,
+              95,
+              97,
+              76,
+              95
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            39,
+            39
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": {
+          "fallback_groups": [
+            1
+          ],
+          "fallback_heads": [
+            12
+          ],
+          "full_reread_model": 404,
+          "gpu_active": 149,
+          "group_counts": [
+            [
+              0,
+              0,
+              29,
+              60,
+              7,
+              0,
+              20
+            ],
+            [
+              6,
+              11,
+              7,
+              11,
+              0,
+              15,
+              0
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            139,
+            156
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 260,
+          "gpu_active": 260,
+          "group_counts": [
+            [
+              0,
+              8,
+              13,
+              12,
+              32,
+              7,
+              6
+            ],
+            [
+              207,
+              197,
+              187,
+              90,
+              82,
+              45,
+              208
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            250,
+            250
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 216,
+          "gpu_active": 216,
+          "group_counts": [
+            [
+              86,
+              3,
+              0,
+              0,
+              0,
+              0,
+              9
+            ],
+            [
+              0,
+              73,
+              82,
+              97,
+              65,
+              80,
+              69
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            294,
+            294
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 150,
+          "gpu_active": 150,
+          "group_counts": [
+            [
+              0,
+              40,
+              0,
+              78,
+              125,
+              16,
+              0
+            ],
+            [
+              0,
+              8,
+              1,
+              6,
+              4,
+              11,
+              4
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            360,
+            360
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 133,
+          "gpu_active": 133,
+          "group_counts": [
+            [
+              5,
+              3,
+              8,
+              3,
+              11,
+              3,
+              9
+            ],
+            [
+              26,
+              0,
+              13,
+              3,
+              1,
+              11,
+              106
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            377,
+            377
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 201,
+          "gpu_active": 201,
+          "group_counts": [
+            [
+              1,
+              105,
+              0,
+              9,
+              2,
+              107,
+              44
+            ],
+            [
+              18,
+              36,
+              27,
+              25,
+              29,
+              30,
+              1
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            309,
+            309
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 415,
+          "gpu_active": 415,
+          "group_counts": [
+            [
+              157,
+              0,
+              140,
+              173,
+              106,
+              144,
+              16
+            ],
+            [
+              190,
+              189,
+              183,
+              195,
+              186,
+              131,
+              186
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            95,
+            95
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 58,
+          "gpu_active": 58,
+          "group_counts": [
+            [
+              0,
+              0,
+              8,
+              28,
+              4,
+              1,
+              0
+            ],
+            [
+              1,
+              20,
+              1,
+              29,
+              0,
+              9,
+              0
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            4,
+            4
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 41,
+          "gpu_active": 41,
+          "group_counts": [
+            [
+              0,
+              6,
+              8,
+              4,
+              10,
+              0,
+              0
+            ],
+            [
+              27,
+              27,
+              27,
+              6,
+              12,
+              0,
+              27
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            21,
+            21
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 26,
+          "gpu_active": 26,
+          "group_counts": [
+            [
+              21,
+              6,
+              0,
+              0,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              2,
+              3,
+              0,
+              0,
+              0
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            36,
+            36
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 32,
+          "gpu_active": 32,
+          "group_counts": [
+            [
+              0,
+              16,
+              0,
+              24,
+              23,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              0,
+              3,
+              0
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            30,
+            30
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 47,
+          "gpu_active": 47,
+          "group_counts": [
+            [
+              11,
+              9,
+              13,
+              4,
+              15,
+              3,
+              4
+            ],
+            [
+              9,
+              4,
+              14,
+              5,
+              0,
+              8,
+              25
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            15,
+            15
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 52,
+          "gpu_active": 52,
+          "group_counts": [
+            [
+              6,
+              21,
+              12,
+              14,
+              11,
+              22,
+              18
+            ],
+            [
+              11,
+              14,
+              20,
+              16,
+              7,
+              12,
+              0
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            10,
+            10
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 58,
+          "gpu_active": 58,
+          "group_counts": [
+            [
+              25,
+              0,
+              26,
+              25,
+              13,
+              23,
+              11
+            ],
+            [
+              29,
+              28,
+              27,
+              28,
+              28,
+              25,
+              28
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            4,
+            4
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 112,
+          "gpu_active": 112,
+          "group_counts": [
+            [
+              0,
+              0,
+              10,
+              45,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              1,
+              55,
+              0,
+              35,
+              0
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            14,
+            14
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 76,
+          "gpu_active": 76,
+          "group_counts": [
+            [
+              0,
+              11,
+              11,
+              8,
+              18,
+              4,
+              6
+            ],
+            [
+              53,
+              52,
+              51,
+              13,
+              21,
+              1,
+              51
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            50,
+            50
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 47,
+          "gpu_active": 47,
+          "group_counts": [
+            [
+              40,
+              6,
+              2,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              5,
+              5,
+              1,
+              0,
+              0
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            79,
+            79
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 58,
+          "gpu_active": 58,
+          "group_counts": [
+            [
+              0,
+              24,
+              0,
+              37,
+              42,
+              10,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              4,
+              5,
+              6,
+              2
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            68,
+            68
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 87,
+          "gpu_active": 87,
+          "group_counts": [
+            [
+              9,
+              8,
+              11,
+              3,
+              25,
+              2,
+              3
+            ],
+            [
+              12,
+              0,
+              9,
+              6,
+              0,
+              12,
+              52
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            39,
+            39
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 103,
+          "gpu_active": 103,
+          "group_counts": [
+            [
+              5,
+              41,
+              2,
+              8,
+              9,
+              43,
+              35
+            ],
+            [
+              11,
+              37,
+              26,
+              27,
+              39,
+              27,
+              0
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            23,
+            23
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 119,
+          "gpu_active": 119,
+          "group_counts": [
+            [
+              50,
+              0,
+              51,
+              52,
+              30,
+              39,
+              13
+            ],
+            [
+              59,
+              58,
+              56,
+              57,
+              58,
+              55,
+              56
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            7,
+            7
+          ]
+        },
+        "qwen2_5-0_5b-instruct_prose_summary_T16388_L00.rkv": {
+          "fallback_groups": [
+            0
+          ],
+          "fallback_heads": [
+            3
+          ],
+          "full_reread_model": 259,
+          "gpu_active": 132,
+          "group_counts": [
+            [
+              0,
+              0,
+              13,
+              28,
+              5,
+              1,
+              1
+            ],
+            [
+              4,
+              10,
+              4,
+              88,
+              3,
+              4,
+              0
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            23,
+            39
+          ]
+        },
+        "qwen2_5-0_5b-instruct_prose_summary_T16388_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 174,
+          "gpu_active": 174,
+          "group_counts": [
+            [
+              0,
+              101,
+              55,
+              88,
+              81,
+              60,
+              9
+            ],
+            [
+              6,
+              0,
+              5,
+              44,
+              63,
+              0,
+              26
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            80,
+            80
+          ]
+        },
+        "qwen2_5-0_5b-instruct_prose_summary_T16388_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 209,
+          "gpu_active": 209,
+          "group_counts": [
+            [
+              82,
+              0,
+              78,
+              69,
+              45,
+              74,
+              32
+            ],
+            [
+              90,
+              97,
+              109,
+              93,
+              92,
+              101,
+              98
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            45,
+            45
+          ]
+        },
+        "qwen2_5-0_5b-instruct_source_code_T16388_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 119,
+          "gpu_active": 119,
+          "group_counts": [
+            [
+              0,
+              0,
+              24,
+              25,
+              3,
+              2,
+              4
+            ],
+            [
+              4,
+              10,
+              2,
+              75,
+              0,
+              4,
+              0
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            135,
+            135
+          ]
+        },
+        "qwen2_5-0_5b-instruct_source_code_T16388_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 165,
+          "gpu_active": 165,
+          "group_counts": [
+            [
+              0,
+              103,
+              16,
+              104,
+              72,
+              33,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              7,
+              51,
+              0,
+              27
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            89,
+            89
+          ]
+        },
+        "qwen2_5-0_5b-instruct_source_code_T16388_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 227,
+          "gpu_active": 227,
+          "group_counts": [
+            [
+              91,
+              0,
+              75,
+              83,
+              39,
+              90,
+              25
+            ],
+            [
+              105,
+              93,
+              111,
+              105,
+              93,
+              108,
+              107
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            27,
+            27
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": {
+          "fallback_groups": [
+            1,
+            4
+          ],
+          "fallback_heads": [
+            4,
+            12
+          ],
+          "full_reread_model": 205,
+          "gpu_active": 143,
+          "group_counts": [
+            [
+              22,
+              16,
+              26
+            ],
+            [
+              25,
+              24,
+              12
+            ],
+            [
+              30,
+              30,
+              30
+            ],
+            [
+              30,
+              23,
+              22
+            ],
+            [
+              17,
+              25,
+              24
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            0,
+            7
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": {
+          "fallback_groups": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "fallback_heads": [
+            0,
+            6,
+            9,
+            14
+          ],
+          "full_reread_model": 218,
+          "gpu_active": 94,
+          "group_counts": [
+            [
+              11,
+              7,
+              7
+            ],
+            [
+              28,
+              20,
+              16
+            ],
+            [
+              16,
+              24,
+              19
+            ],
+            [
+              22,
+              5,
+              4
+            ],
+            [
+              4,
+              5,
+              6
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            0,
+            3
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L15.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 33,
+          "gpu_active": 33,
+          "group_counts": [
+            [
+              0,
+              6,
+              3
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              5,
+              17,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            122,
+            122
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 112,
+          "gpu_active": 112,
+          "group_counts": [
+            [
+              6,
+              17,
+              16
+            ],
+            [
+              0,
+              18,
+              22
+            ],
+            [
+              2,
+              22,
+              2
+            ],
+            [
+              12,
+              4,
+              2
+            ],
+            [
+              25,
+              5,
+              16
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            43,
+            43
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L31.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 77,
+          "gpu_active": 77,
+          "group_counts": [
+            [
+              0,
+              5,
+              0
+            ],
+            [
+              8,
+              18,
+              0
+            ],
+            [
+              7,
+              5,
+              3
+            ],
+            [
+              18,
+              18,
+              13
+            ],
+            [
+              21,
+              23,
+              8
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            78,
+            78
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": {
+          "fallback_groups": [
+            1
+          ],
+          "fallback_heads": [
+            3,
+            4
+          ],
+          "full_reread_model": 353,
+          "gpu_active": 290,
+          "group_counts": [
+            [
+              49,
+              43,
+              52
+            ],
+            [
+              47,
+              47,
+              24
+            ],
+            [
+              60,
+              61,
+              61
+            ],
+            [
+              60,
+              49,
+              46
+            ],
+            [
+              44,
+              53,
+              48
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            9,
+            25
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": {
+          "fallback_groups": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fallback_heads": [
+            0,
+            1,
+            2,
+            4,
+            6,
+            7,
+            9,
+            12,
+            14
+          ],
+          "full_reread_model": 431,
+          "gpu_active": 116,
+          "group_counts": [
+            [
+              12,
+              12,
+              13
+            ],
+            [
+              39,
+              22,
+              21
+            ],
+            [
+              18,
+              29,
+              23
+            ],
+            [
+              24,
+              9,
+              5
+            ],
+            [
+              6,
+              7,
+              7
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            0,
+            0
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L15.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 29,
+          "gpu_active": 29,
+          "group_counts": [
+            [
+              0,
+              5,
+              3
+            ],
+            [
+              11,
+              0,
+              0
+            ],
+            [
+              2,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            286,
+            286
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 239,
+          "gpu_active": 239,
+          "group_counts": [
+            [
+              21,
+              49,
+              39
+            ],
+            [
+              6,
+              53,
+              33
+            ],
+            [
+              13,
+              43,
+              14
+            ],
+            [
+              30,
+              2,
+              2
+            ],
+            [
+              52,
+              12,
+              9
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            76,
+            76
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L31.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 124,
+          "gpu_active": 124,
+          "group_counts": [
+            [
+              0,
+              5,
+              0
+            ],
+            [
+              7,
+              28,
+              0
+            ],
+            [
+              9,
+              7,
+              2
+            ],
+            [
+              40,
+              31,
+              19
+            ],
+            [
+              32,
+              37,
+              8
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            191,
+            191
+          ]
+        }
+      },
+      "total": {
+        "cold_pages": 10538,
+        "common_pages": 10656,
+        "declines": 19,
+        "fallback_groups": 14,
+        "files": 44,
+        "full_group_reads": 946,
+        "full_reread_model": 6544,
+        "gpu_active": 5598,
+        "gpu_skipped": 4940,
+        "heads": 626,
+        "lower": 4331,
+        "missing_only_max": 6207,
+        "missing_only_min": 6148,
+        "prior_lower": 4266,
+        "upper": 4390
+      }
+    },
+    "v72_4_1": {
+      "detail": {
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 121,
+          "gpu_active": 121,
+          "group_counts": [
+            [
+              0,
+              0,
+              11,
+              25,
+              5,
+              0,
+              1
+            ],
+            [
+              5,
+              8,
+              8,
+              78,
+              0,
+              3,
+              0
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            133,
+            133
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 131,
+          "gpu_active": 131,
+          "group_counts": [
+            [
+              0,
+              5,
+              6,
+              2,
+              22,
+              0,
+              0
+            ],
+            [
+              89,
+              97,
+              86,
+              10,
+              22,
+              0,
+              91
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            123,
+            123
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 82,
+          "gpu_active": 82,
+          "group_counts": [
+            [
+              48,
+              8,
+              1,
+              0,
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              6,
+              17,
+              21,
+              12,
+              10,
+              7
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            172,
+            172
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 84,
+          "gpu_active": 84,
+          "group_counts": [
+            [
+              0,
+              25,
+              0,
+              50,
+              73,
+              20,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              4,
+              1,
+              0
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            170,
+            170
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 85,
+          "gpu_active": 85,
+          "group_counts": [
+            [
+              4,
+              4,
+              7,
+              6,
+              17,
+              1,
+              6
+            ],
+            [
+              20,
+              4,
+              12,
+              0,
+              0,
+              12,
+              63
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            169,
+            169
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 105,
+          "gpu_active": 105,
+          "group_counts": [
+            [
+              1,
+              46,
+              0,
+              1,
+              0,
+              41,
+              28
+            ],
+            [
+              15,
+              28,
+              10,
+              21,
+              21,
+              27,
+              0
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            149,
+            149
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T16388_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 213,
+          "gpu_active": 213,
+          "group_counts": [
+            [
+              87,
+              0,
+              68,
+              79,
+              38,
+              74,
+              0
+            ],
+            [
+              91,
+              83,
+              91,
+              91,
+              91,
+              72,
+              89
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            41,
+            41
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 142,
+          "gpu_active": 142,
+          "group_counts": [
+            [
+              0,
+              0,
+              26,
+              55,
+              7,
+              0,
+              19
+            ],
+            [
+              6,
+              11,
+              7,
+              10,
+              0,
+              15,
+              0
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            368,
+            368
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 258,
+          "gpu_active": 258,
+          "group_counts": [
+            [
+              0,
+              4,
+              10,
+              5,
+              27,
+              6,
+              5
+            ],
+            [
+              183,
+              194,
+              170,
+              78,
+              78,
+              38,
+              187
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            252,
+            252
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 197,
+          "gpu_active": 197,
+          "group_counts": [
+            [
+              65,
+              3,
+              0,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              73,
+              81,
+              95,
+              64,
+              79,
+              67
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            313,
+            313
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 117,
+          "gpu_active": 117,
+          "group_counts": [
+            [
+              0,
+              32,
+              0,
+              65,
+              96,
+              11,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              3,
+              3,
+              10,
+              0
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            393,
+            393
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 121,
+          "gpu_active": 121,
+          "group_counts": [
+            [
+              5,
+              3,
+              8,
+              3,
+              11,
+              2,
+              8
+            ],
+            [
+              25,
+              0,
+              13,
+              0,
+              0,
+              11,
+              96
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            389,
+            389
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 176,
+          "gpu_active": 176,
+          "group_counts": [
+            [
+              0,
+              100,
+              0,
+              8,
+              1,
+              101,
+              43
+            ],
+            [
+              8,
+              31,
+              13,
+              22,
+              26,
+              29,
+              0
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            334,
+            334
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 408,
+          "gpu_active": 408,
+          "group_counts": [
+            [
+              141,
+              0,
+              121,
+              154,
+              96,
+              135,
+              12
+            ],
+            [
+              177,
+              177,
+              174,
+              187,
+              170,
+              124,
+              174
+            ]
+          ],
+          "pages_each": 255,
+          "untouched": [
+            102,
+            102
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 59,
+          "gpu_active": 59,
+          "group_counts": [
+            [
+              0,
+              0,
+              7,
+              27,
+              4,
+              1,
+              0
+            ],
+            [
+              1,
+              20,
+              1,
+              29,
+              0,
+              8,
+              0
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            3,
+            3
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 40,
+          "gpu_active": 40,
+          "group_counts": [
+            [
+              0,
+              5,
+              6,
+              1,
+              9,
+              0,
+              0
+            ],
+            [
+              25,
+              26,
+              24,
+              4,
+              12,
+              0,
+              25
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            22,
+            22
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 24,
+          "gpu_active": 24,
+          "group_counts": [
+            [
+              19,
+              6,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              2,
+              3,
+              0,
+              0,
+              0
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            38,
+            38
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 28,
+          "gpu_active": 28,
+          "group_counts": [
+            [
+              0,
+              12,
+              0,
+              22,
+              19,
+              10,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0,
+              3,
+              0
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            34,
+            34
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 47,
+          "gpu_active": 47,
+          "group_counts": [
+            [
+              11,
+              9,
+              13,
+              4,
+              15,
+              3,
+              4
+            ],
+            [
+              9,
+              0,
+              14,
+              2,
+              0,
+              8,
+              23
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            15,
+            15
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 47,
+          "gpu_active": 47,
+          "group_counts": [
+            [
+              5,
+              20,
+              11,
+              13,
+              9,
+              20,
+              17
+            ],
+            [
+              6,
+              13,
+              13,
+              14,
+              6,
+              11,
+              0
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            15,
+            15
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T4100_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 55,
+          "gpu_active": 55,
+          "group_counts": [
+            [
+              23,
+              0,
+              23,
+              22,
+              10,
+              22,
+              8
+            ],
+            [
+              28,
+              27,
+              26,
+              27,
+              26,
+              24,
+              26
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            7,
+            7
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 108,
+          "gpu_active": 108,
+          "group_counts": [
+            [
+              0,
+              0,
+              9,
+              40,
+              4,
+              0,
+              0
+            ],
+            [
+              5,
+              2,
+              1,
+              54,
+              0,
+              34,
+              0
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            18,
+            18
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L04.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 72,
+          "gpu_active": 72,
+          "group_counts": [
+            [
+              0,
+              8,
+              8,
+              3,
+              15,
+              3,
+              4
+            ],
+            [
+              48,
+              51,
+              47,
+              6,
+              18,
+              1,
+              46
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            54,
+            54
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L08.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 43,
+          "gpu_active": 43,
+          "group_counts": [
+            [
+              36,
+              6,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              5,
+              5,
+              1,
+              0,
+              0
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            83,
+            83
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 50,
+          "gpu_active": 50,
+          "group_counts": [
+            [
+              0,
+              19,
+              0,
+              31,
+              34,
+              8,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              5,
+              6,
+              0
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            76,
+            76
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L16.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 83,
+          "gpu_active": 83,
+          "group_counts": [
+            [
+              9,
+              8,
+              11,
+              3,
+              25,
+              2,
+              3
+            ],
+            [
+              12,
+              0,
+              9,
+              0,
+              0,
+              12,
+              47
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            43,
+            43
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L20.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 90,
+          "gpu_active": 90,
+          "group_counts": [
+            [
+              3,
+              38,
+              1,
+              8,
+              7,
+              40,
+              33
+            ],
+            [
+              4,
+              32,
+              14,
+              22,
+              34,
+              24,
+              0
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            36,
+            36
+          ]
+        },
+        "qwen2_5-0_5b-instruct_needle_haystack_T8196_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 117,
+          "gpu_active": 117,
+          "group_counts": [
+            [
+              47,
+              0,
+              46,
+              47,
+              25,
+              37,
+              6
+            ],
+            [
+              56,
+              56,
+              54,
+              55,
+              55,
+              54,
+              54
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            9,
+            9
+          ]
+        },
+        "qwen2_5-0_5b-instruct_prose_summary_T16388_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 129,
+          "gpu_active": 129,
+          "group_counts": [
+            [
+              0,
+              0,
+              13,
+              27,
+              5,
+              1,
+              1
+            ],
+            [
+              4,
+              10,
+              4,
+              85,
+              3,
+              4,
+              0
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            125,
+            125
+          ]
+        },
+        "qwen2_5-0_5b-instruct_prose_summary_T16388_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 163,
+          "gpu_active": 163,
+          "group_counts": [
+            [
+              0,
+              91,
+              46,
+              81,
+              72,
+              56,
+              5
+            ],
+            [
+              4,
+              0,
+              4,
+              39,
+              60,
+              0,
+              24
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            91,
+            91
+          ]
+        },
+        "qwen2_5-0_5b-instruct_prose_summary_T16388_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 205,
+          "gpu_active": 205,
+          "group_counts": [
+            [
+              72,
+              0,
+              64,
+              59,
+              41,
+              69,
+              23
+            ],
+            [
+              79,
+              88,
+              105,
+              83,
+              83,
+              94,
+              87
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            49,
+            49
+          ]
+        },
+        "qwen2_5-0_5b-instruct_source_code_T16388_L00.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 115,
+          "gpu_active": 115,
+          "group_counts": [
+            [
+              0,
+              0,
+              22,
+              24,
+              3,
+              2,
+              3
+            ],
+            [
+              4,
+              10,
+              2,
+              73,
+              0,
+              4,
+              0
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            139,
+            139
+          ]
+        },
+        "qwen2_5-0_5b-instruct_source_code_T16388_L12.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 145,
+          "gpu_active": 145,
+          "group_counts": [
+            [
+              0,
+              96,
+              6,
+              90,
+              54,
+              27,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              38,
+              0,
+              19
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            109,
+            109
+          ]
+        },
+        "qwen2_5-0_5b-instruct_source_code_T16388_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 228,
+          "gpu_active": 228,
+          "group_counts": [
+            [
+              82,
+              0,
+              61,
+              73,
+              32,
+              83,
+              18
+            ],
+            [
+              97,
+              83,
+              109,
+              99,
+              86,
+              103,
+              101
+            ]
+          ],
+          "pages_each": 127,
+          "untouched": [
+            26,
+            26
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": {
+          "fallback_groups": [
+            4
+          ],
+          "fallback_heads": [
+            12
+          ],
+          "full_reread_model": 170,
+          "gpu_active": 139,
+          "group_counts": [
+            [
+              20,
+              14,
+              25
+            ],
+            [
+              23,
+              23,
+              11
+            ],
+            [
+              30,
+              30,
+              30
+            ],
+            [
+              30,
+              21,
+              20
+            ],
+            [
+              16,
+              24,
+              23
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            9,
+            16
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": {
+          "fallback_groups": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fallback_heads": [
+            0,
+            4,
+            6,
+            9,
+            14
+          ],
+          "full_reread_model": 239,
+          "gpu_active": 84,
+          "group_counts": [
+            [
+              9,
+              5,
+              5
+            ],
+            [
+              26,
+              16,
+              12
+            ],
+            [
+              13,
+              23,
+              17
+            ],
+            [
+              17,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              6
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            0,
+            0
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L15.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 24,
+          "gpu_active": 24,
+          "group_counts": [
+            [
+              0,
+              3,
+              1
+            ],
+            [
+              8,
+              0,
+              0
+            ],
+            [
+              0,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            131,
+            131
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 100,
+          "gpu_active": 100,
+          "group_counts": [
+            [
+              5,
+              14,
+              14
+            ],
+            [
+              0,
+              16,
+              19
+            ],
+            [
+              2,
+              20,
+              2
+            ],
+            [
+              10,
+              1,
+              0
+            ],
+            [
+              24,
+              3,
+              14
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            55,
+            55
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T4100_L31.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 62,
+          "gpu_active": 62,
+          "group_counts": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              12,
+              0
+            ],
+            [
+              3,
+              2,
+              1
+            ],
+            [
+              17,
+              15,
+              11
+            ],
+            [
+              18,
+              19,
+              4
+            ]
+          ],
+          "pages_each": 31,
+          "untouched": [
+            93,
+            93
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": {
+          "fallback_groups": [
+            1
+          ],
+          "fallback_heads": [
+            4
+          ],
+          "full_reread_model": 345,
+          "gpu_active": 282,
+          "group_counts": [
+            [
+              46,
+              38,
+              49
+            ],
+            [
+              45,
+              44,
+              22
+            ],
+            [
+              59,
+              60,
+              60
+            ],
+            [
+              59,
+              44,
+              40
+            ],
+            [
+              43,
+              52,
+              47
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            15,
+            32
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": {
+          "fallback_groups": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "fallback_heads": [
+            0,
+            4,
+            6,
+            7,
+            9,
+            12,
+            14
+          ],
+          "full_reread_model": 413,
+          "gpu_active": 98,
+          "group_counts": [
+            [
+              9,
+              10,
+              9
+            ],
+            [
+              31,
+              19,
+              17
+            ],
+            [
+              14,
+              29,
+              22
+            ],
+            [
+              19,
+              7,
+              5
+            ],
+            [
+              6,
+              6,
+              7
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            0,
+            0
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L15.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 24,
+          "gpu_active": 24,
+          "group_counts": [
+            [
+              0,
+              3,
+              1
+            ],
+            [
+              11,
+              0,
+              0
+            ],
+            [
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            291,
+            291
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L23.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 222,
+          "gpu_active": 222,
+          "group_counts": [
+            [
+              15,
+              46,
+              35
+            ],
+            [
+              3,
+              49,
+              27
+            ],
+            [
+              12,
+              41,
+              4
+            ],
+            [
+              28,
+              0,
+              0
+            ],
+            [
+              49,
+              7,
+              5
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            93,
+            93
+          ]
+        },
+        "smollm2-360m-instruct_needle_haystack_T8196_L31.rkv": {
+          "fallback_groups": [],
+          "fallback_heads": [],
+          "full_reread_model": 98,
+          "gpu_active": 98,
+          "group_counts": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              20,
+              0
+            ],
+            [
+              3,
+              2,
+              0
+            ],
+            [
+              39,
+              26,
+              14
+            ],
+            [
+              25,
+              28,
+              3
+            ]
+          ],
+          "pages_each": 63,
+          "untouched": [
+            217,
+            217
+          ]
+        }
+      },
+      "total": {
+        "cold_pages": 10538,
+        "common_pages": 10656,
+        "declines": 14,
+        "fallback_groups": 12,
+        "files": 44,
+        "full_group_reads": 564,
+        "full_reread_model": 5785,
+        "gpu_active": 5221,
+        "gpu_skipped": 5317,
+        "heads": 626,
+        "lower": 5004,
+        "missing_only_max": 5534,
+        "missing_only_min": 5510,
+        "prior_lower": 4980,
+        "upper": 5028
+      }
+    }
+  },
+  "scope": "Both device tables match. Counts for each device, computed once.",
+  "v24_sha256": "f667cf1afaafcf05ad0ebe806512869f6cfbb7959bcc3104e8a14b7d09f984ac",
+  "v7241_minus_v723_interval": [
+    1112,
+    1185
+  ],
+  "v7241_sha256": "34ae9ea70d2afa93277e950738d7db57e5f9e8da1815cf52bd36857d3fc8573c",
+  "validation": {
+    "conditioned_states": 9772,
+    "invalid_inputs_rejected": 4,
+    "mask_tuples": 8464
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "all_cap_boxes": 28,
+  "contacts": [
+    {
+      "delta": -1,
+      "first": "YES",
+      "first_cost": 93,
+      "result": "YES",
+      "sign": -1,
+      "total": 93
+    },
+    {
+      "delta": 0,
+      "first": "YES",
+      "first_cost": 93,
+      "result": "YES",
+      "sign": -1,
+      "total": 93
+    },
+    {
+      "delta": 1,
+      "first": "MORE",
+      "first_cost": 94,
+      "result": "YES",
+      "sign": -1,
+      "total": 261
+    },
+    {
+      "delta": -1,
+      "first": "MORE",
+      "first_cost": 94,
+      "result": "IMPOSSIBLE",
+      "sign": 1,
+      "total": 354
+    },
+    {
+      "delta": 0,
+      "first": "MORE",
+      "first_cost": 94,
+      "result": "IMPOSSIBLE",
+      "sign": 1,
+      "total": 354
+    },
+    {
+      "delta": 1,
+      "first": "IMPOSSIBLE",
+      "first_cost": 94,
+      "result": "IMPOSSIBLE",
+      "sign": 1,
+      "total": 94
+    }
+  ],
+  "denied": {
+    "Add": 771,
+    "BitAnd": 224,
+    "Compare": 387,
+    "LShift": 550,
+    "Mult": 1090,
+    "RShift": 220,
+    "Sub": 493,
+    "USub": 19,
+    "abs": 260,
+    "bit_length": 60,
+    "max": 124,
+    "wide": 708
+  },
+  "panels": {
+    "budget_repeats": {
+      "branches": {
+        "factor IMPOSSIBLE": 2,
+        "factor YES": 2,
+        "fallback IMPOSSIBLE": 2,
+        "fallback YES": 1,
+        "ordinary IMPOSSIBLE": 2,
+        "ordinary YES": 3,
+        "uncertain HOLD": 4
+      },
+      "calls": 16,
+      "credits": 2363,
+      "event_sequence_sha256": "44cc10399cf5d9ab091186df77cc73bed3f1e99ce63646bc1af21eaf966766fd",
+      "maximum": 360,
+      "peak_bits": {
+        "operand": 502,
+        "product": 1004,
+        "result": 1006
+      }
+    },
+    "physical_boxes": {
+      "branches": {
+        "factor IMPOSSIBLE": 48,
+        "factor YES": 52,
+        "ordinary IMPOSSIBLE": 352,
+        "ordinary YES": 476
+      },
+      "calls": 928,
+      "credits": 35510,
+      "event_sequence_sha256": "06d9e35dbec3e8d8528dfbaa3d4c8a76e895b827f48e8f28d1458900ff4a2cc1",
+      "maximum": 102,
+      "peak_bits": {
+        "operand": 502,
+        "product": 1003,
+        "result": 1005
+      }
+    },
+    "shapes": {
+      "branches": {
+        "factor IMPOSSIBLE": 364,
+        "factor YES": 278,
+        "fallback IMPOSSIBLE": 432,
+        "fallback YES": 148,
+        "ordinary IMPOSSIBLE": 8,
+        "ordinary YES": 980,
+        "uncertain HOLD": 32
+      },
+      "calls": 2242,
+      "credits": 198091,
+      "event_sequence_sha256": "7e3a201491e8aa27663aa8013ad8d77f14f92a66687e9b9e30d1056d1337792b",
+      "maximum": 360,
+      "peak_bits": {
+        "operand": 503,
+        "product": 1005,
+        "result": 1006
+      }
+    },
+    "thresholds": {
+      "branches": {
+        "factor IMPOSSIBLE": 64,
+        "factor YES": 128,
+        "fallback IMPOSSIBLE": 128,
+        "fallback YES": 64
+      },
+      "calls": 384,
+      "credits": 80800,
+      "event_sequence_sha256": "cb2908c3ae071f8d3ce26cd28a21a5d0a13c43f017a18b3cf447439f78427588",
+      "maximum": 364,
+      "peak_bits": {
+        "operand": 502,
+        "product": 1003,
+        "result": 1003
+      }
+    }
+  },
+  "rejected": {
+    "bool as int": "event.trace[1].ok",
+    "dropped attempt": "event.attempts",
+    "false delivery": "event.words",
+    "false exclusion": "event.negative.impossible",
+    "first debit": "event.trace[0].cost",
+    "foreign source": "event.opens",
+    "free retry": "event.credits",
+    "incorrect fallback word": "event.trace[1].words[0]",
+    "inequality": "event.trace[0].verdict",
+    "mispaired": "event.outcome",
+    "moved center": "event.trace[1].centers[3]",
+    "negative debit": "event.trace[1].negative.cost",
+    "plain proof": "event.trace[0] keys",
+    "swap": "event.units.Add",
+    "total": "event.credits",
+    "wrong action": "event.reason",
+    "wrong mask": "event.trace[0].mask",
+    "wrong proof": "event.trace[0].proof",
+    "wrong radius": "event.trace[0].radius",
+    "wrong record": "event.visits[0]"
+  },
+  "short_budget": 4906,
+  "status": "PASS"
+}

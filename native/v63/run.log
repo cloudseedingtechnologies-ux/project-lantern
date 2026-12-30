@@ -1,0 +1,61 @@
+367_w132_v58_zero_libm_exact_centered_dynamically_rescaled_cross_gram_and_rank1_residual_attention_certificate.hpp: OK
+372_w133_v59_zero_libm_real_llm_gqa_sink_relative_tau_and_progressive_reopen_trace_harness.hpp: OK
+377_w134_v60_zero_libm_avx2_simd_int8_key_gate_and_rope_frequency_split_sketch.hpp: OK
+379_verify_w134_v60_avx2_simd_int8_gate_rope_frequency_split_and_cpu_amortization.py: OK
+382_w136_v61_zero_libm_project_lantern_streaming_generation_guard_combined_kv_bitplane_lut_and_shared_gqa_planner.hpp: OK
+384.py: OK
+387.hpp: OK
+388.cpp: OK
+389.py: OK
+390.json: OK
+391.md: OK
+blankrun.py: OK
+check.py: OK
+compare.py: OK
+controls.log: OK
+controls.py: OK
+dict.log: OK
+dictcheck.py: OK
+exact.log: OK
+exact.py: OK
+initial.csv: OK
+keys.py: OK
+load.py: OK
+native.cpp: OK
+original.py: OK
+paired.csv: OK
+read.py: OK
+reference.py: OK
+refine.py: OK
+run.sh: OK
+safe.cpp: OK
+self.json: OK
+shadow.py: OK
+trial.py: OK
+truth.log: OK
+truth.py: OK
+value_only.csv: OK
+value_only.py: OK
+wire.csv: OK
+wire.py: OK
+dict_keys(['gate', 'wave', 'zero_libm', 'negative_controls_v58', 'negative_controls_w133', 'negative_controls_w134', 'negative_controls_w136', 'negative_controls_w137', 'negative_controls_total', 'differential_v62_prefixes_checked', 'differential_v62_seals', 'differential_v62_rollbacks', 'differential_v62_evictions', 'differential_v62_cow_overwrites', 'constellation_seed135_400_ops_verified', 'nibble_lut_three_separate_acceptance_tests_passed', 'avx2_vs_scalar_v62_routed_cases', 'w137_controls', 'status'])
+live match ['multiregime_routed_mha_and_gqa_7jobs', 'seed816_adversarial_192_cancellation_panel_live_cpp23', 'centroid_screened_readout_512x64_live_cpp23']
+dict_keys(['gate', 'wave', 'zero_libm', 'negative_controls_v58', 'negative_controls_w133', 'negative_controls_w134', 'negative_controls_w136', 'negative_controls_w137', 'negative_controls_total', 'differential_v62_prefixes_checked', 'differential_v62_seals', 'differential_v62_rollbacks', 'differential_v62_evictions', 'differential_v62_cow_overwrites', 'constellation_seed135_400_ops_verified', 'nibble_lut_three_separate_acceptance_tests_passed', 'avx2_vs_scalar_v62_routed_cases', 'w137_controls', 'status'])
+live match ['multiregime_routed_mha_and_gqa_7jobs', 'seed816_adversarial_192_cancellation_panel_live_cpp23', 'centroid_screened_readout_512x64_live_cpp23']
+v62 (0, 1, 1, 1, 1, 0) exact target logits in 2^-30 units 5 6
+trials,passed,possible,blocks,close 3000 1971 2050 23 819
+pages 72 packed 72 max exceptions 4 controls 54 resident 1982976 2508288 0.20943049601959585
+median of page medians us copy, decode [0.15321875 0.51771484]
+256 additional BF16 pages OK
+pages dictionary/offset/raw [144, 0, 0] total 2508288 exact bytes incl directory 1833280 savings 26.91110430700143
+all finite BF16 encodings incl signed zeros pass
+native verified 144 page medians p10/50/90 us [1.38902734 1.58338672 1.84043555]
+all finite patterns passed
+pass
+smol 0.05 9 23.78 30.41 0 9
+smol 0.1 9 26.23 34.33 0 9
+smol 0.15 9 28.19 36.78 0 9
+gpt2 0.05 9 26.87 32.86 0 9
+gpt2 0.1 9 30.47 36.29 0 9
+gpt2 0.15 9 32.27 38.74 1 9
+PASS

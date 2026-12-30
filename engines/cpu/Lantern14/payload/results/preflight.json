@@ -1,0 +1,46 @@
+{
+  "builds": {},
+  "flags": [
+    "-std=c++23",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fno-fast-math",
+    "-ffp-contract=off"
+  ],
+  "frame": "synthetic-dense-full-16-only",
+  "options": {
+    "O0": [
+      "-O0"
+    ],
+    "O3": [
+      "-O3"
+    ],
+    "ubsan": [
+      "-O1",
+      "-fsanitize=undefined",
+      "-fno-sanitize-recover=undefined"
+    ]
+  },
+  "parent_grid_sha256": "bdf1f809135509efdba78fa204d121864ceb9ff1d8e0a412b4fb96f3dcb30231",
+  "scales": [
+    0,
+    4,
+    5
+  ],
+  "source": {
+    "engine.cpp": "f8c0d548af0b0d656272be38c08b68c8018fce8b7e766940dc5168832c8ca2d0",
+    "native.py": "1704a30748416f87b1c5889928883bba66e5ce51e1e87257f44bf7b6c023f06f",
+    "packwire.py": "e257b8e43a90488d22e57f6d31c239e1127cb86096112cf84b6695b8c162afc8",
+    "stream.py": "3764429759c75eab84ee3207a119241afcce22251c0ea68fc6470f38f63e1bfe",
+    "stress.py": "0e4780419a1eaccba48e1ea22a23be4b5bb2321e0441b4b314779f8721411b16",
+    "wire.hpp": "82ca83f28eb1922f46e1cd7f75d6addb74015b2e820ef1035f0b6cf0383709a8"
+  },
+  "stdin": {
+    "framed": "14b70b6e387c8e269a9d3b564ca325872862ac6b579cd0486fbc59ef16847b4e",
+    "grid": "9e899bf5444b080b7cf86b366a2bb2884cc8004b786c3c3b00d8b5610403db9f",
+    "split": "351002b553dddf2150d1714d53db8a29f23943c441beea23e2c623329f0247d2",
+    "stored": "b3dcbc954d4535418ba2a826b568cd75db174e5e95e3f936dd3ab0741d5ff1df"
+  },
+  "toolchain": "g++ (Debian 14.2.0-19) 14.2.0"
+}

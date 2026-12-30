@@ -1,0 +1,72 @@
+{
+  "archive_sha256": "854904c1d1c37e5a907106d842feed55a7f84d2fae2e24eb3fe4cf12ea7abfa2",
+  "dense_bytes": 2130298880,
+  "fixed_K8_V_only_sensitivity_bytes": 791138176,
+  "flagships": 51,
+  "manifests": {
+    "SHA256SUMS": 45,
+    "astralis_000019/SHA256SUMS": 9
+  },
+  "mode_bytes": {
+    "Cascade_K2_to_K4_to_V": 1788186496,
+    "K2_Shadow_Plus_C2V": 1800212352,
+    "K4_Shadow_Plus_C2V": 1086066560,
+    "K8_Shadow_Plus_C2V": 1024003968,
+    "Progressive_K4_K8_Vonly": 770166656
+  },
+  "new_declarations": [
+    "adaptive_mmr_subtree_skip_preserves_10pct_gate",
+    "astra_10pct_opening_threshold_iff",
+    "astra_appendable_suffix_separation",
+    "astra_binomial_moment_inversion_m2",
+    "astra_m2_block_moment_annihilation",
+    "astra_signed_sum_disjoint_10pct",
+    "direct_bin_histogram_residual_enclosure_sound",
+    "mmr_aabb_interval_merge_sound",
+    "mmr_chan_parallel_variance_exact",
+    "mmr_chan_parallel_variance_monotone"
+  ],
+  "raw_rkv_files": 0,
+  "reported_checks": 6459,
+  "reported_choice_flags": 6,
+  "reported_heads": 626,
+  "scope": "pinned aggregate arithmetic and static source comparison only",
+  "sink_bytes": 641024,
+  "subgroup": {
+    "common_page_candidates": [
+      25088,
+      50176
+    ],
+    "conditional_solution": {
+      "K2_cascade_promotions": [
+        327
+      ],
+      "dense": 822183936,
+      "endpoints_K8_rawK": [
+        [
+          15120,
+          0
+        ],
+        [
+          5188,
+          2483
+        ]
+      ],
+      "fixed_K8_V_only_sensitivity_bytes": 283758592,
+      "fixed_K8_full_KV_bytes": 352161792,
+      "nested_counter_solutions": 2484,
+      "pages": 25088,
+      "progressive_K8_plus_four_raw_K": 15120,
+      "progressive_V": 5186,
+      "progressive_bytes": 259493888,
+      "sink_bytes": 100352
+    }
+  },
+  "synthetic_bytes_per_node": [
+    64,
+    80,
+    144,
+    160,
+    320
+  ]
+}

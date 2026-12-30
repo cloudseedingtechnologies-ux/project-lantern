@@ -1,0 +1,18 @@
+Python 3.12.14 linux affinity [4] nice 19
+test_01_rom_and_invalid_inputs (__main__.TestPort.test_01_rom_and_invalid_inputs) ... ok
+test_02_all_133_geometries (__main__.TestPort.test_02_all_133_geometries) ... ok
+test_03_every_ordinary_bf16_midpoint (__main__.TestPort.test_03_every_ordinary_bf16_midpoint) ... ok
+test_04_normalized_fields_and_rejections (__main__.TestPort.test_04_normalized_fields_and_rejections) ... ok
+test_05_marked_signed_floors (__main__.TestPort.test_05_marked_signed_floors) ... ok
+test_06_all_masks_flags_and_padding (__main__.TestPort.test_06_all_masks_flags_and_padding) ... ok
+test_07_real_marked_branches_and_decimal_containment (__main__.TestPort.test_07_real_marked_branches_and_decimal_containment) ... ok
+test_08_legacy_pairs_resolve (__main__.TestPort.test_08_legacy_pairs_resolve) ... ok
+test_09_extremes_zeros_and_true_ties (__main__.TestPort.test_09_extremes_zeros_and_true_ties) ... ok
+test_10_identical_packet_nearest_pair (__main__.TestPort.test_10_identical_packet_nearest_pair) ... ok
+test_11_bounds_and_inclusive_gate (__main__.TestPort.test_11_bounds_and_inclusive_gate) ... ok
+test_12_big_integer_extremes (__main__.TestPort.test_12_big_integer_extremes) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 22.857s
+
+OK

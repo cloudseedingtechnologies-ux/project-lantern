@@ -1,0 +1,109 @@
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\barline}{\par\vspace{5pt}\color{ink!18}\hrule\vspace{8pt}\color{ink}}
+\begin{document}
+\centering
+\fontsize{14}{17}\selectfont
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{5pt}\setlength{\belowdisplayshortskip}{6pt}
+\[
+ \mathsf{Lantern}_{2.10}^{\rm Zoom}\qquad D_j\in\mathbb N_0,\quad 0<\sum_jD_j\le2^{160},\quad N_j\in\mathbb Z^{64},\quad
+ |N_{j,i}|\le2^{133}D_j,\quad 1\,{\rm unit}=2^{-133}
+\]
+\[
+ A=2^{149},\quad T\in\mathbb Z,\ |T|\le A,\quad X=\exp(|T|/A),\quad
+ (D,N)=\sum_{j=0}^{6}X^j(D_j,N_j),\quad Y=N/D,\quad \varepsilon=\tfrac1{10}
+\]
+\[
+ Z=\operatorname{RN}_{\mathrm{BF16,even}}(Y),\qquad
+ 10\n{Z-Y}_2\le \n Y_2\ \Longleftrightarrow\
+ P_Z(X)=\n N_2^2-100\n{N-DZ}_2^2\ge0
+\]
+\[
+ C_{i,s}(X)=2[N(X)]_i-sD(X),\quad s=z^-+z\ \lor\ s=z+z^+,\quad
+ \operatorname{sgn} C_{i,s}(X)=\operatorname{sgn}(Y_i-s/2)
+\]
+\barline
+\[
+ (K,g,b)=
+ \begin{cases}
+ (22,2448,280)&0<|T|\le2^{34}\\
+ (27,2366,224)&2^{34}<|T|\le2^{60}
+ \end{cases}
+ \qquad F=K!,\quad J=F2^g,\quad R=2^b,\quad r_j=j|T|/A
+\]
+\[
+ W_{j,K}=2^g,\qquad W_{j,i}=2^g \frac{F}{i!}+\lfloor r_j W_{j,i+1}\rfloor,
+ \qquad W_j=W_{j,0}=RH_j+L_j,\quad 0\le L_j<R
+\]
+\[
+ 0\le JX^j-W_j < \frac{1}{1-r_j}+\frac{2^{g+1}r_j^{K+1}}{K+1}<\tfrac98,\qquad
+ 0\le (J/R)X^j-H_j<\tfrac98
+\]
+\[
+ c_j=2N_{j,i}-sD_j,\quad
+ \tfrac98\n c_1\le\tfrac98(4+2^{-7})2^{293}<G=2^{296},\qquad
+ d_H=\sum_j D_j H_j>2^{2200}
+\]
+\[
+ z=\operatorname{RN}_{\rm even}\!\left(\frac{\sum_j N_{j,i}H_j}{d_H}\right),\qquad
+ s\in\underset{a\in\{z^-+z,z+z^+\}}{\arg\min}\,\left|\sum_j (2N_{j,i}-aD_j)H_j\right|
+\]
+\[
+ q=c\cdot H,\quad u=Rq+c\cdot L,\qquad
+ \widehat{\operatorname{sgn}}\,C_{i,s}=
+ \begin{cases}
+ 0&c=0\\
+ \operatorname{sgn} q&|q|>G\\
+ \operatorname{sgn} u&|q|\le G<|u|\\
+ \text{undetermined}&\text{otherwise, }c\ne0
+ \end{cases}
+\]
+\barline
+\[
+ |T|=0\ \lor\ |T|>2^{60}:\qquad
+ S=2^{2240},\quad 0\le SX^j-V_j<2^{55},\quad |c\cdot V|>2^{351}\ \Longrightarrow\
+ \operatorname{sgn} C_{i,s}(X)=\operatorname{sgn}(c\cdot V)
+\]
+\[
+ (x,p,e)=
+ \begin{cases}
+ (\lfloor W_1/F\rfloor,g,2)&0<|T|\le2^{60}\\
+ (V_1,2240,2^{44}\mathbf1_{T\ne0})&\text{otherwise}
+ \end{cases}
+ \quad B=2^{160},\quad a=\lfloor Bx/2^p\rfloor,\quad Q(v)=B^{12}P_Z((a+v)/B)
+\]
+\[
+ B X-a\in[Bx/2^p-a,\ B(x+e)/2^p-a],\qquad
+ \ell\le Q(BX-a)\le h,\qquad
+ \mathcal S=[P_Z\equiv-\lambda C^2\ \land\ \lambda>0\ \land\ C(X)\ne0]\ \Longrightarrow\ P_Z(X)<0
+\]
+\[
+ {\cal R}=[Z\ \text{certifiably nearest-even}],\qquad
+ \begin{cases}
+ \mathrm{YES}&{\cal R}\land\ell\ge0\\
+ \mathrm{NO}&{\cal R}\land(h<0\ \lor\ \mathcal S)\\
+ \mathrm{HOLD}&\text{otherwise}
+ \end{cases}
+\]
+\barline
+\[
+ 1\le|T|\le32,\quad |s|\le2^{134},\quad c\ne0
+ \quad\Longrightarrow\quad |C_{i,s}(X)|>2^{-1831}
+\]
+\[
+ d_{\rm Zoom}(T)=64+\mathbf1_{\{0<|T|\le2^{60}\}},\qquad
+ \sum_{\rm III}d_{\rm Zoom}=104\,448+1\,062=105\,510
+\]
+\[
+ (\#\mathcal R,\#\mathrm{YES},\#\mathrm{NO},\#\mathrm{HOLD})_{\rm III}
+ =(1632,1032,600,0),\quad
+ \#\mathrm{RN}_{\rm words}=104\,448,\quad \#\mathrm{ties}=8\,531
+\]
+\end{document}

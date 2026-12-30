@@ -1,0 +1,83 @@
+{
+  "archived": [
+    "Split"
+  ],
+  "controls": [
+    [
+      "IMPOSSIBLE",
+      4,
+      false,
+      1
+    ],
+    [
+      "IMPOSSIBLE",
+      180,
+      false,
+      2
+    ],
+    [
+      "IMPOSSIBLE",
+      268,
+      true,
+      2
+    ],
+    [
+      "IMPOSSIBLE",
+      348,
+      true,
+      2
+    ],
+    [
+      "YES",
+      4,
+      false,
+      1
+    ],
+    [
+      "YES",
+      180,
+      false,
+      2
+    ],
+    [
+      "YES",
+      268,
+      true,
+      2
+    ],
+    [
+      "YES",
+      348,
+      true,
+      2
+    ]
+  ],
+  "counts": {
+    "IMPOSSIBLE": 890,
+    "YES": 2374,
+    "added_exclusion": 0,
+    "changed": 0,
+    "changed_value": 0,
+    "gain": 0,
+    "lost": 0,
+    "nonnearest": 0,
+    "online": 426848,
+    "peak": 292,
+    "revised": 0,
+    "visits": 3680
+  },
+  "digests": {
+    "builds.jsonl": "16f66c2d6c1de5915b65eab7357f5a3b28bf57cbc9d902eac408b9b9ae9b6d2b",
+    "events.jsonl.xz": "896da82a61b725dfc6dbda6b1d91e4452540803efd07e153929c606f1a4dbd38",
+    "ledger.csv": "e33e5b0efad46cd85c19b5d8215cec5e3b65c3efe6cb7e24a818b37173e6faef",
+    "packets.bin.xz": "161063cf107256da936fac1255157fc23094fb4542538680a715d5abc344165c"
+  },
+  "key": "witness",
+  "methods": [
+    "Split"
+  ],
+  "prior": "444f257db7e6c9d13246fa95cbc0c6a2f503aacd1eedc3ca9ce481988b62a9ea",
+  "queries": 3264,
+  "status": "PASS",
+  "streams": 6
+}

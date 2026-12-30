@@ -1,0 +1,302 @@
+{
+  "baseline": "Dense",
+  "contract": {
+    "certificate_spec": "toy-exact-bound",
+    "fp_spec": "toy-fp64",
+    "gate": "certified",
+    "metric": "max per-head relative L2, zero target requires zero",
+    "oracle_spec": "toy-exact",
+    "tolerance_ppm": 100000
+  },
+  "kind": "synthetic",
+  "methods": [
+    "Dense",
+    "V71.1",
+    "V72"
+  ],
+  "pairs": [
+    {
+      "budget": {
+        "affinity": "0-7",
+        "cpu_budget_milli": 8000,
+        "device": "none",
+        "host": "fiction",
+        "io_depth": 512,
+        "locked_bytes": 6291456,
+        "memory_bytes": 2147483648,
+        "queue_depth": 512,
+        "queue_policy": "open-loop",
+        "slots_per_worker": 8,
+        "storage": "model",
+        "threads": 8
+      },
+      "cache_mode": "cold",
+      "cluster_id": "session-00",
+      "count": 1000,
+      "duration_ns": 1000000000,
+      "offered_load": 1000,
+      "pair_id": "trial-00",
+      "profile": "flat",
+      "runs": {
+        "Dense": {
+          "build_sha256": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "0-Dense"
+        },
+        "V71.1": {
+          "build_sha256": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "0-V71.1"
+        },
+        "V72": {
+          "build_sha256": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "0-V72"
+        }
+      },
+      "schedule_sha256": "15b1f1e97cb0991d103ebdb49e4d2f619b305226b50a4669b08906940edd7bd6",
+      "seed": 200,
+      "workload_id": "toy-32k",
+      "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+    },
+    {
+      "budget": {
+        "affinity": "0-7",
+        "cpu_budget_milli": 8000,
+        "device": "none",
+        "host": "fiction",
+        "io_depth": 512,
+        "locked_bytes": 6291456,
+        "memory_bytes": 2147483648,
+        "queue_depth": 512,
+        "queue_policy": "open-loop",
+        "slots_per_worker": 8,
+        "storage": "model",
+        "threads": 8
+      },
+      "cache_mode": "cold",
+      "cluster_id": "session-01",
+      "count": 1000,
+      "duration_ns": 1000000000,
+      "offered_load": 1000,
+      "pair_id": "trial-01",
+      "profile": "flat",
+      "runs": {
+        "Dense": {
+          "build_sha256": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "1-Dense"
+        },
+        "V71.1": {
+          "build_sha256": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "1-V71.1"
+        },
+        "V72": {
+          "build_sha256": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "1-V72"
+        }
+      },
+      "schedule_sha256": "34163623f20952806843415b46927f14f1589d53767a42723ba37e704363a83e",
+      "seed": 201,
+      "workload_id": "toy-32k",
+      "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+    },
+    {
+      "budget": {
+        "affinity": "0-7",
+        "cpu_budget_milli": 8000,
+        "device": "none",
+        "host": "fiction",
+        "io_depth": 512,
+        "locked_bytes": 6291456,
+        "memory_bytes": 2147483648,
+        "queue_depth": 512,
+        "queue_policy": "open-loop",
+        "slots_per_worker": 8,
+        "storage": "model",
+        "threads": 8
+      },
+      "cache_mode": "cold",
+      "cluster_id": "session-02",
+      "count": 1000,
+      "duration_ns": 1000000000,
+      "offered_load": 1000,
+      "pair_id": "trial-02",
+      "profile": "flat",
+      "runs": {
+        "Dense": {
+          "build_sha256": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "2-Dense"
+        },
+        "V71.1": {
+          "build_sha256": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "2-V71.1"
+        },
+        "V72": {
+          "build_sha256": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "2-V72"
+        }
+      },
+      "schedule_sha256": "f24bc16ba33d78b55ed514a92f5828ccb11bc6892d56537fe03c7d60cb239bca",
+      "seed": 202,
+      "workload_id": "toy-32k",
+      "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+    },
+    {
+      "budget": {
+        "affinity": "0-7",
+        "cpu_budget_milli": 8000,
+        "device": "none",
+        "host": "fiction",
+        "io_depth": 512,
+        "locked_bytes": 6291456,
+        "memory_bytes": 2147483648,
+        "queue_depth": 512,
+        "queue_policy": "open-loop",
+        "slots_per_worker": 8,
+        "storage": "model",
+        "threads": 8
+      },
+      "cache_mode": "cold",
+      "cluster_id": "session-03",
+      "count": 1000,
+      "duration_ns": 1000000000,
+      "offered_load": 1000,
+      "pair_id": "trial-03",
+      "profile": "flat",
+      "runs": {
+        "Dense": {
+          "build_sha256": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "3-Dense"
+        },
+        "V71.1": {
+          "build_sha256": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "3-V71.1"
+        },
+        "V72": {
+          "build_sha256": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "3-V72"
+        }
+      },
+      "schedule_sha256": "07f6591a5f139021fbe6dc888f2df7e985ff78e5d8c8ebd3b404ef053d1c1636",
+      "seed": 203,
+      "workload_id": "toy-32k",
+      "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+    },
+    {
+      "budget": {
+        "affinity": "0-7",
+        "cpu_budget_milli": 8000,
+        "device": "none",
+        "host": "fiction",
+        "io_depth": 512,
+        "locked_bytes": 6291456,
+        "memory_bytes": 2147483648,
+        "queue_depth": 512,
+        "queue_policy": "open-loop",
+        "slots_per_worker": 8,
+        "storage": "model",
+        "threads": 8
+      },
+      "cache_mode": "cold",
+      "cluster_id": "session-04",
+      "count": 1000,
+      "duration_ns": 1000000000,
+      "offered_load": 1000,
+      "pair_id": "trial-04",
+      "profile": "flat",
+      "runs": {
+        "Dense": {
+          "build_sha256": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "4-Dense"
+        },
+        "V71.1": {
+          "build_sha256": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "4-V71.1"
+        },
+        "V72": {
+          "build_sha256": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "4-V72"
+        }
+      },
+      "schedule_sha256": "7069f543ebd5e6ccf07c9b36f026f22a79bb4a3ee0a9d3315f7adc2fd49368d6",
+      "seed": 204,
+      "workload_id": "toy-32k",
+      "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+    },
+    {
+      "budget": {
+        "affinity": "0-7",
+        "cpu_budget_milli": 8000,
+        "device": "none",
+        "host": "fiction",
+        "io_depth": 512,
+        "locked_bytes": 6291456,
+        "memory_bytes": 2147483648,
+        "queue_depth": 512,
+        "queue_policy": "open-loop",
+        "slots_per_worker": 8,
+        "storage": "model",
+        "threads": 8
+      },
+      "cache_mode": "cold",
+      "cluster_id": "session-05",
+      "count": 1000,
+      "duration_ns": 1000000000,
+      "offered_load": 1000,
+      "pair_id": "trial-05",
+      "profile": "flat",
+      "runs": {
+        "Dense": {
+          "build_sha256": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "5-Dense"
+        },
+        "V71.1": {
+          "build_sha256": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "5-V71.1"
+        },
+        "V72": {
+          "build_sha256": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2",
+          "minimum_metadata_bytes": 128,
+          "minimum_stage0_bytes": 4096,
+          "run_id": "5-V72"
+        }
+      },
+      "schedule_sha256": "78d19e9c963a77454546414ab8885f3ae4130a6fcdb66dd4e3c9812dde665bd9",
+      "seed": 205,
+      "workload_id": "toy-32k",
+      "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+    }
+  ],
+  "schema": "lantern/1"
+}

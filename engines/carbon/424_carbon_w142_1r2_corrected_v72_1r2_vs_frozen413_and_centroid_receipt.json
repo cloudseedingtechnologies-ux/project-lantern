@@ -1,0 +1,1273 @@
+{
+  "wave": "142.1r2",
+  "gate": "Gate V72.1r2 Correction Branch",
+  "guardrails": {
+    "real_V72_qualification": "HOLD",
+    "qpu": false,
+    "clay_proof": 0,
+    "archived_407_permanently_quarantined": true,
+    "archived_407_rerun_as_separate_baseline": false,
+    "artifacts_397_to_418_untouched": true,
+    "cobalt_antigravity_untouched": true,
+    "issue_426_paused_and_prefix_unused": true,
+    "external_observer_custody": "UNRESOLVED",
+    "cpu_only_low_priority_single_core": "nice -n 19 taskset -c 0",
+    "zero_libm_zero_cfenv_zero_gmp_elf_symbols": true
+  },
+  "verified_source_pins_sha256": {
+    "397_.hpp": "80be5ba20b96c94893e75bad2e6c359c9b72a6a3ec6dc970195ff2143eb60c3a",
+    "402_.hpp": "95aae1a02be5ff72c6d9e707bf22a3db2a7b8f2c926e4920376aa8db2f03f62b",
+    "407_.hpp_quarantined": "46e64f001c346fd21c3086558ed32000e41ce9d6f6e0af7d582b55277dc1bb17",
+    "413_.hpp_frozen": "7bef69b52f1c8a549dd02a56779729d3908d7a20c4d4b3813173f6173c83b8fa",
+    "417_.md_untouched": "a867782bd3acde6fb75b548f274277dfbf1e490aad28341d377f78299497fc77",
+    "418_.zip_untouched": "cd449925d4bb3be646c48155cc1b705ad2bee3db1344d42a999b1d2784381ccc",
+    "LanternInputs_zip": "1d9129571c160baef30e689b7ea9944ced40ca363664f4cc1650e2de78fdea0a",
+    "LanternInputs_sidecar": "298587bd6783e8f85677e43ca0e635367b6e448a2ef665b1274c0f03344cd546",
+    "Builder_Instructions": "c784be4025c6b5617ee767fe2cb9e50b772a1108760e32d1440d216ec89a2e8e",
+    "Carbon_Centroid_Correction": "0c069f53113e9934c8e9fd4adacebfe63e65d8c4e84c7b8b1d2b3354f1a2e633",
+    "payload_inputs_dat": "28d5fe342103d3d2841617ff0396c8736a5c300c6229b290c7df155b71b51167",
+    "payload_wire_bin": "68698f5f223a1edf8e3dd478d31456a55a338ed1c8b17fc1f55f23cac20cfbdd",
+    "payload_fixtures_csv": "73257108f5f9b2982a3610de533549f0c2cba72197508128d7622fe48060d6a0"
+  },
+  "deliverable_code_hashes_sha256": {
+    "419_frozen413_wire_adapter_cpp": "66f2d6ccb189ee6d0e2b09f6f6d58708791a54ef08321c98fe6f8a9462a2d06e",
+    "420_frozen413_raw_summary_json": "ca562832bf431db9b0124ca38161851d2b5f66c355baae947d9e1e727de4ebd9",
+    "421_corrected_v72_1r2_engine_hpp": "4c93e27c886c215aa2b9bdc782804c1436f416a5c15419d3b45b73e8ceff6c16",
+    "422_corrected_v72_1r2_driver_cpp": "3e233c218c2f1cb41126a53bd303922bbdd4fbb574550ba5eb91e1d351ff2802"
+  },
+  "compiler_and_hardware_invariance": {
+    "cpp23_three_tier_byte_exact_o0_eq_asan_ubsan_eq_o3": true,
+    "x86_64_mxcsr_four_rounding_modes_bit_identical": true,
+    "centroid_5285_cpp_output_sha256": "be19c902c842b709fe92a17562b69e0e15af8901f774b856e36de4b8d6543dc8"
+  },
+  "dataset_geometry": {
+    "total_fixtures": 618,
+    "distinct_stored_bf16_tensors": 570,
+    "preserved_repeat_fixtures": 48,
+    "modes": [
+      "FP64",
+      "FP32",
+      "BF16"
+    ],
+    "selective_fallback_switches": [
+      true,
+      false
+    ],
+    "total_request_identities_per_matrix": 3708,
+    "call_tolerance_f64": 0.1,
+    "referee_exact_tolerance_fraction": "1/10"
+  },
+  "separate_branch_and_quarantine_matrices": {
+    "frozen_413_default_quarantine_false": {
+      "ndjson_sha256": "3ed43bff8758e1912f461ca62fce49201ce1a8410b0f94e0c0d82052693c1d3e",
+      "total_requests": 3708,
+      "accepted": 2412,
+      "refused_or_held": 1296,
+      "status_counts": {
+        "CertifiedFastPath": 2124,
+        "CertifiedRepairedKulischU192Q112": 288,
+        "UncertifiedRefused": 1296
+      },
+      "accepted_by_mode": {
+        "FP64": 804,
+        "FP32": 804,
+        "BF16": 804
+      },
+      "claim_accurate_exact_1_over_10": 1548,
+      "claim_failed_exact_1_over_10": 864,
+      "false_zero_for_nonzero_accepted": 864,
+      "true_zero_vector_accepted": 108,
+      "unsound_weight_enclosure_on_accepted": 2088,
+      "accurate_vector_but_unsound_weight_enclosure": 1224,
+      "fully_sound_claim_and_weight_proof": 324,
+      "neg_zero_widened_coords": 0,
+      "neg_zero_native_coords": 0,
+      "mathematically_representable_requests": 2748,
+      "mathematically_unrepresentable_requests": 960,
+      "representable_requests_soundly_certified": 324,
+      "unrepresentable_requests_cleanly_refused": 312,
+      "watch_fixtures_FP64_fallback_on": {
+        "fixture_000_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "3ff0000000000000",
+          "w0_hi": "3fe0000000000108",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_008_FP64_on": {
+          "status": "CertifiedRepairedKulischU192Q112",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3ff0000000000000",
+          "w0_hi": "00008000000000000000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_024_FP64_on": {
+          "status": "CertifiedRepairedKulischU192Q112",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3ff0000000000000",
+          "w0_hi": "00008000000000000000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_026_FP64_on": {
+          "status": "CertifiedRepairedKulischU192Q112",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3ff0000000000000",
+          "w0_hi": "00008000000000000000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_028_FP64_on": {
+          "status": "UncertifiedRefused",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00005555555555555555555555555556",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_030_FP64_on": {
+          "status": "UncertifiedRefused",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00005555555555555555555555555556",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_064_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_065_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_073_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_074_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_075_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_076_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_077_FP64_on": {
+          "status": "UncertifiedRefused",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_078_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000162084f29d89",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_086_FP64_on": {
+          "status": "UncertifiedRefused",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_087_FP64_on": {
+          "status": "UncertifiedRefused",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_088_FP64_on": {
+          "status": "UncertifiedRefused",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_089_FP64_on": {
+          "status": "UncertifiedRefused",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_090_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_091_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_099_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_100_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_101_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_102_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        }
+      }
+    },
+    "frozen_413_extra_quarantine_true": {
+      "ndjson_sha256": "f8f3072a4b6125cfe694d3d639882b368eb91ed41d982bcfadcc3a196c2e35b6",
+      "total_requests": 3708,
+      "accepted": 2124,
+      "refused_or_held": 1584,
+      "status_counts": {
+        "CertifiedFastPath": 2124,
+        "QuarantinedTier1BHold": 792,
+        "UncertifiedRefused": 792
+      },
+      "accepted_by_mode": {
+        "FP64": 708,
+        "FP32": 708,
+        "BF16": 708
+      },
+      "claim_accurate_exact_1_over_10": 1260,
+      "claim_failed_exact_1_over_10": 864,
+      "false_zero_for_nonzero_accepted": 864,
+      "true_zero_vector_accepted": 108,
+      "unsound_weight_enclosure_on_accepted": 2088,
+      "accurate_vector_but_unsound_weight_enclosure": 1224,
+      "fully_sound_claim_and_weight_proof": 36,
+      "neg_zero_widened_coords": 0,
+      "neg_zero_native_coords": 0,
+      "mathematically_representable_requests": 2748,
+      "mathematically_unrepresentable_requests": 960,
+      "representable_requests_soundly_certified": 36,
+      "unrepresentable_requests_cleanly_refused": 312,
+      "watch_fixtures_FP64_fallback_on": {
+        "fixture_000_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "3ff0000000000000",
+          "w0_hi": "3fe0000000000108",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_008_FP64_on": {
+          "status": "QuarantinedTier1BHold",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_024_FP64_on": {
+          "status": "QuarantinedTier1BHold",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_026_FP64_on": {
+          "status": "QuarantinedTier1BHold",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_028_FP64_on": {
+          "status": "QuarantinedTier1BHold",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_030_FP64_on": {
+          "status": "QuarantinedTier1BHold",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_064_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_065_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_073_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_074_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_075_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_076_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_077_FP64_on": {
+          "status": "QuarantinedTier1BHold",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_078_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000162084f29d89",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_086_FP64_on": {
+          "status": "QuarantinedTier1BHold",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_087_FP64_on": {
+          "status": "QuarantinedTier1BHold",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_088_FP64_on": {
+          "status": "QuarantinedTier1BHold",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_089_FP64_on": {
+          "status": "QuarantinedTier1BHold",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "",
+          "min_whi": "",
+          "pou_ok": false
+        },
+        "fixture_090_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_091_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_099_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_100_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_101_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        },
+        "fixture_102_FP64_on": {
+          "status": "CertifiedFastPath",
+          "ok": true,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000000000000000",
+          "min_whi": "",
+          "pou_ok": true
+        }
+      }
+    },
+    "corrected_v72_1r2_default_quarantine_false": {
+      "ndjson_sha256": "004d3728a26f4d5b04d38143d9ebcba5222d9d63d448912567c4195eb5b15049",
+      "total_requests": 3708,
+      "accepted": 2748,
+      "refused_or_held": 960,
+      "status_counts": {
+        "CertifiedFastPathV72_1R2": 2748,
+        "UncertifiedRefusedV72_1R2": 960
+      },
+      "accepted_by_mode": {
+        "FP64": 1140,
+        "FP32": 804,
+        "BF16": 804
+      },
+      "claim_accurate_exact_1_over_10": 2748,
+      "claim_failed_exact_1_over_10": 0,
+      "false_zero_for_nonzero_accepted": 0,
+      "true_zero_vector_accepted": 108,
+      "unsound_weight_enclosure_on_accepted": 0,
+      "accurate_vector_but_unsound_weight_enclosure": 0,
+      "fully_sound_claim_and_weight_proof": 2748,
+      "neg_zero_widened_coords": 0,
+      "neg_zero_native_coords": 0,
+      "mathematically_representable_requests": 2748,
+      "mathematically_unrepresentable_requests": 960,
+      "representable_requests_soundly_certified": 2748,
+      "unrepresentable_requests_cleanly_refused": 960,
+      "watch_fixtures_FP64_fallback_on": {
+        "fixture_000_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_008_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_024_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_026_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_028_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_030_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_064_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "008b3db254ef0000",
+          "w0_hi": "000000d9ed92a779",
+          "min_whi": "000000d9ed92a779",
+          "pou_ok": true
+        },
+        "fixture_065_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "000000d9ed92a779",
+          "min_whi": "000000d9ed92a779",
+          "pou_ok": true
+        },
+        "fixture_073_FP64_on": {
+          "status": "UncertifiedRefusedV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "00000000000000000000000000000001",
+          "pou_ok": true
+        },
+        "fixture_074_FP64_on": {
+          "status": "UncertifiedRefusedV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "00000000000000000000000000000001",
+          "pou_ok": true
+        },
+        "fixture_075_FP64_on": {
+          "status": "UncertifiedRefusedV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "00000000000000000000000000000001",
+          "pou_ok": true
+        },
+        "fixture_076_FP64_on": {
+          "status": "UncertifiedRefusedV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "00000000000000000000000000000001",
+          "pou_ok": true
+        },
+        "fixture_077_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "00d62084f29d7e00",
+          "w0_hi": "0000162084f29d7e",
+          "min_whi": "0000162084f29d7e",
+          "pou_ok": true
+        },
+        "fixture_078_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000162084f29d7e",
+          "min_whi": "0000162084f29d7e",
+          "pou_ok": true
+        },
+        "fixture_086_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000059",
+          "w0_hi": "0000162084f29d7e",
+          "min_whi": "0000162084f29d7e",
+          "pou_ok": true
+        },
+        "fixture_087_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "8000000000000059",
+          "w0_hi": "0000162084f29d7e",
+          "min_whi": "0000162084f29d7e",
+          "pou_ok": true
+        },
+        "fixture_088_FP64_on": {
+          "status": "UncertifiedRefusedV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "00000000000000000000000000000001",
+          "pou_ok": true
+        },
+        "fixture_089_FP64_on": {
+          "status": "UncertifiedRefusedV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "00000000000000000000000000000001",
+          "pou_ok": true
+        },
+        "fixture_090_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "00d60a6f7a3e3000",
+          "w0_hi": "0000160a6f7a3e30",
+          "min_whi": "0000160a6f7a3e30",
+          "pou_ok": true
+        },
+        "fixture_091_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000160a6f7a3e30",
+          "min_whi": "0000160a6f7a3e30",
+          "pou_ok": true
+        },
+        "fixture_099_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000058",
+          "w0_hi": "0000160a6f7a3e30",
+          "min_whi": "0000160a6f7a3e30",
+          "pou_ok": true
+        },
+        "fixture_100_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "8000000000000058",
+          "w0_hi": "0000160a6f7a3e30",
+          "min_whi": "0000160a6f7a3e30",
+          "pou_ok": true
+        },
+        "fixture_101_FP64_on": {
+          "status": "UncertifiedRefusedV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "00000000000000000000000000000001",
+          "pou_ok": true
+        },
+        "fixture_102_FP64_on": {
+          "status": "UncertifiedRefusedV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "00000000000000000000000000000001",
+          "min_whi": "00000000000000000000000000000001",
+          "pou_ok": true
+        }
+      }
+    },
+    "corrected_v72_1r2_extra_quarantine_true": {
+      "ndjson_sha256": "c04d3663b077f65f0ec6373fa8cadf89bbd9d32a091f2d085935ff7cd17d83af",
+      "total_requests": 3708,
+      "accepted": 2748,
+      "refused_or_held": 960,
+      "status_counts": {
+        "CertifiedFastPathV72_1R2": 2748,
+        "QuarantinedTier1BHoldV72_1R2": 480,
+        "UncertifiedRefusedV72_1R2": 480
+      },
+      "accepted_by_mode": {
+        "FP64": 1140,
+        "FP32": 804,
+        "BF16": 804
+      },
+      "claim_accurate_exact_1_over_10": 2748,
+      "claim_failed_exact_1_over_10": 0,
+      "false_zero_for_nonzero_accepted": 0,
+      "true_zero_vector_accepted": 108,
+      "unsound_weight_enclosure_on_accepted": 0,
+      "accurate_vector_but_unsound_weight_enclosure": 0,
+      "fully_sound_claim_and_weight_proof": 2748,
+      "neg_zero_widened_coords": 0,
+      "neg_zero_native_coords": 0,
+      "mathematically_representable_requests": 2748,
+      "mathematically_unrepresentable_requests": 960,
+      "representable_requests_soundly_certified": 2748,
+      "unrepresentable_requests_cleanly_refused": 960,
+      "watch_fixtures_FP64_fallback_on": {
+        "fixture_000_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_008_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_024_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_026_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_028_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_030_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "3fefffffffffff7e",
+          "w0_hi": "3fe0000000000000",
+          "min_whi": "0000000000000001",
+          "pou_ok": true
+        },
+        "fixture_064_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "008b3db254ef0000",
+          "w0_hi": "000000d9ed92a779",
+          "min_whi": "000000d9ed92a779",
+          "pou_ok": true
+        },
+        "fixture_065_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "000000d9ed92a779",
+          "min_whi": "000000d9ed92a779",
+          "pou_ok": true
+        },
+        "fixture_073_FP64_on": {
+          "status": "QuarantinedTier1BHoldV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "000000d9ed92a779",
+          "min_whi": "000000d9ed92a779",
+          "pou_ok": true
+        },
+        "fixture_074_FP64_on": {
+          "status": "QuarantinedTier1BHoldV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "000000d9ed92a779",
+          "min_whi": "000000d9ed92a779",
+          "pou_ok": true
+        },
+        "fixture_075_FP64_on": {
+          "status": "QuarantinedTier1BHoldV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "000000d9ed92a779",
+          "min_whi": "000000d9ed92a779",
+          "pou_ok": true
+        },
+        "fixture_076_FP64_on": {
+          "status": "QuarantinedTier1BHoldV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "000000d9ed92a779",
+          "min_whi": "000000d9ed92a779",
+          "pou_ok": true
+        },
+        "fixture_077_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "00d62084f29d7e00",
+          "w0_hi": "0000162084f29d7e",
+          "min_whi": "0000162084f29d7e",
+          "pou_ok": true
+        },
+        "fixture_078_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000162084f29d7e",
+          "min_whi": "0000162084f29d7e",
+          "pou_ok": true
+        },
+        "fixture_086_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000059",
+          "w0_hi": "0000162084f29d7e",
+          "min_whi": "0000162084f29d7e",
+          "pou_ok": true
+        },
+        "fixture_087_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "8000000000000059",
+          "w0_hi": "0000162084f29d7e",
+          "min_whi": "0000162084f29d7e",
+          "pou_ok": true
+        },
+        "fixture_088_FP64_on": {
+          "status": "QuarantinedTier1BHoldV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "0000162084f29d7e",
+          "min_whi": "0000162084f29d7e",
+          "pou_ok": true
+        },
+        "fixture_089_FP64_on": {
+          "status": "QuarantinedTier1BHoldV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "0000162084f29d7e",
+          "min_whi": "0000162084f29d7e",
+          "pou_ok": true
+        },
+        "fixture_090_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "00d60a6f7a3e3000",
+          "w0_hi": "0000160a6f7a3e30",
+          "min_whi": "0000160a6f7a3e30",
+          "pou_ok": true
+        },
+        "fixture_091_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000000",
+          "w0_hi": "0000160a6f7a3e30",
+          "min_whi": "0000160a6f7a3e30",
+          "pou_ok": true
+        },
+        "fixture_099_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "0000000000000058",
+          "w0_hi": "0000160a6f7a3e30",
+          "min_whi": "0000160a6f7a3e30",
+          "pou_ok": true
+        },
+        "fixture_100_FP64_on": {
+          "status": "CertifiedFastPathV72_1R2",
+          "ok": true,
+          "claim_ok_1_over_10": true,
+          "weight_proof_ok": true,
+          "z0_f64_bits": "8000000000000058",
+          "w0_hi": "0000160a6f7a3e30",
+          "min_whi": "0000160a6f7a3e30",
+          "pou_ok": true
+        },
+        "fixture_101_FP64_on": {
+          "status": "QuarantinedTier1BHoldV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "0000160a6f7a3e30",
+          "min_whi": "0000160a6f7a3e30",
+          "pou_ok": true
+        },
+        "fixture_102_FP64_on": {
+          "status": "QuarantinedTier1BHoldV72_1R2",
+          "ok": false,
+          "claim_ok_1_over_10": false,
+          "weight_proof_ok": false,
+          "z0_f64_bits": "EMPTY_ON_REFUSAL",
+          "w0_hi": "0000160a6f7a3e30",
+          "min_whi": "0000160a6f7a3e30",
+          "pou_ok": true
+        }
+      }
+    }
+  },
+  "three_challenged_predictions_audit": {
+    "challenge_1_pre_quarantine_407_fastpath_and_subnormal_tails": {
+      "prediction_confirmed_on_frozen_413": true,
+      "root_cause_in_frozen_413_and_407": "413_.hpp:567-590 called archived 407_.hpp FastPath before checking quarantine_tier1b_hold. In 397_.hpp:181-182 exp_nonpos_f64_v68 returned 0.0 whenever k = int(x*kInvLn2 - 0.5) < -1022 (gap > 708.7430084, hitting #90 at 708.74609375 and #64 at 712.0 while sparing #77/#78 at 708.7421875), and 407_.hpp:876 multiplied 2^-1022 by 1.0e-308 (underflowing kUnderflowTail to 0.0), collapsing [w_lo, w_hi] to [0.0, 0.0] and falsely certifying z = 0 on 864 nonzero-truth requests (plus 1,224 accurate vectors with unsound [0.0, 0.0] weight enclosures) identically under quarantine=false and true.",
+      "frozen_413_false_zero_for_nonzero_default": 864,
+      "frozen_413_false_zero_for_nonzero_quarantine": 864,
+      "frozen_413_unsound_fastpath_weight_proofs": 2088,
+      "frozen_413_only_sound_fastpath_requests": 36,
+      "corrected_v72_1r2_false_zero_for_nonzero": 0,
+      "corrected_v72_1r2_unsound_weight_proofs": 0,
+      "corrected_v72_1r2_smallest_subnormal_recoveries_fp64": {
+        "fixture_086_pos_89_dbl_true_min": "0x0000000000000059 (+89 * 2^-1074)",
+        "fixture_087_neg_89_dbl_true_min": "0x8000000000000059 (-89 * 2^-1074)",
+        "fixture_099_pos_88_dbl_true_min": "0x0000000000000058 (+88 * 2^-1074)",
+        "fixture_100_neg_88_dbl_true_min": "0x8000000000000058 (-88 * 2^-1074)"
+      }
+    },
+    "challenge_2_q112_2p128_carry_wrap_on_65536_minus_2m113": {
+      "prediction_confirmed_on_frozen_413": true,
+      "root_cause_in_frozen_413": "413_.hpp:411-417 extracted only 128 bits [nom_lo, nom_hi] around bit 112 of the 2304-bit gap before checking pad_q112. On fixture #28 (g = 65536 - 2^-113) and #30 (g = 65536 - 2^-120), nom_lo = 2^128 - 1 and nom_hi = nom_lo + 1 wrapped U128 to 0, inverting gap order (nom_lo > nom_hi), producing e_lo = 0 and e_hi = 2^112 (exp(-0) = 1!), bloating sum_hi to 3*2^112, and failing the runtime Partition-of-Unity Gate across 288 requests without unsafe delivery.",
+      "frozen_413_carry_wrap_pou_declines": 288,
+      "corrected_v72_1r2_direct_tier1b_audit": {
+        "near_65536_tier1b_direct_evals": 1152,
+        "near_65536_tier1b_certified": 1152,
+        "u192_carry_above_2p128_evals_certified": 576,
+        "frozen413_wrapped_288_recovered_in_tier1b": 288,
+        "all_intervals_ordered_and_pou_count": 1152,
+        "fixture_24_g_65536_ok": true,
+        "fixture_26_g_65536_minus_2m112_ok": true,
+        "fixture_28_g_65536_minus_2m113_ok": true,
+        "fixture_28_u192_carry": true,
+        "fixture_30_g_65536_minus_2m120_ok": true,
+        "fixture_30_u192_carry": true,
+        "fixture_24_sum_lo_u192": "000000000000000000020000000000000000000000000000",
+        "fixture_26_sum_lo_u192": "000000000000000000020000000000000000000000000000",
+        "fixture_28_sum_lo_u192": "000000000000000000020000000000000000000000000000",
+        "fixture_30_sum_lo_u192": "000000000000000000020000000000000000000000000000"
+      }
+    },
+    "challenge_3_stale_b_output_hi_on_box01_shrunk_retry": {
+      "prediction_confirmed_by_code_and_stored_bf16_witness": true,
+      "audit_details": {
+        "epre_zero_impossibility_proof": "When E_pre == 0, y_hat == y* identically, and componentwise nearest rounding z_unshrunk = Q_fmt(y_hat) minimizes ||z - y_hat||_2 over all z in Format^64. For every z != z_unshrunk, triangle-free Box-03 evaluates ||z - y_hat||_2 <= tau * ||y_hat||_2 with E_pre == 0, and ||z_unshrunk - y_hat||_2 <= ||z - y_hat||_2, so no shrunk z can pass when z_unshrunk failed. Hence reaching an accepted Box-01 retry strictly requires E_pre > 0.",
+        "stored_bf16_witness_all_16_nonzero_coords_changed": true,
+        "unshrunk_bf16_coords_0_and_1to15": [
+          "20.625 (0x41a5)",
+          "0.416015625 (0x3ed5) x 15"
+        ],
+        "shrunk_bf16_coords_0_and_1to15": [
+          "20.5 (0x41a4)",
+          "0.412109375 (0x3ed3) x 15"
+        ],
+        "b_weight_hi": 1.959563136100798,
+        "b_arith_hi": 1.7796064735076605e-15,
+        "stale_unshrunk_b_output_hi": 0.05533019060201345,
+        "recomputed_shrunk_b_output_hi": 0.18075140655443914,
+        "shrunk_over_stale_b_output_ratio": 3.266777,
+        "recomputed_encloses_z_shrunk_minus_yhat": true,
+        "stale_violated_z_shrunk_minus_yhat": true,
+        "true_relative_l2_error": 0.00871394
+      }
+    }
+  },
+  "joint_centroid_and_u192_width_corrections": {
+    "centroid_py_drive_attachment_status": "MISSING_IN_DRIVE_NOTED_EXPLICITLY_INDEPENDENT_CARBON_SUITE_EXECUTED",
+    "fixed_rational_cases_total": 4410,
+    "fixed_rational_strict_improvements": 203,
+    "fixed_rational_in_wedge_ties": 877,
+    "fixed_rational_drop_at_c_zero_gain_cases": 80,
+    "fixed_rational_delta_ge_r_cases": 1260,
+    "fixed_rational_cpp_zero_tolerance_outward_passed": 4410,
+    "interval_boxes_total": 875,
+    "interval_boxes_slice_eq_exhaustive_corners": 875,
+    "interval_boxes_cpp_zero_tolerance_outward_passed": 875,
+    "interval_boxes_enclosed_pivot_verified": 870,
+    "interval_boxes_conservative_unresolved_fallback_exercised": 5,
+    "named_witnesses": {
+      "two_row_2_1_r1_rho1_delta_1_4": {
+        "phi_joint": "3/2",
+        "phi_1": "3/2",
+        "phi_2": "7/4",
+        "strict_improvement": false
+      },
+      "two_row_normalized_2_3_1_3_r1_rho1_delta_1_4": {
+        "phi_joint": "1/2",
+        "phi_1": "1/2",
+        "phi_2": "7/12",
+        "strict_improvement": false
+      },
+      "four_row_2_1_1_0_r1_rho1_delta_1_4": {
+        "phi_joint": "11/4",
+        "phi_1": "3",
+        "phi_2": "3",
+        "discrete_scalar_ternary_opt": "2",
+        "c_threshold": "16/7",
+        "strict_improvement": true
+      },
+      "independent_unit_box_vs_simplex_normalized_r1_delta1": {
+        "independent_box_0_1_sq_opt": "2",
+        "simplex_normalized_pair_opt": "1"
+      }
+    },
+    "aligned_control_labels_413_vs_417": {
+      "NC_W142_1_16": "All-upper interval trap refutation (naive Phi_joint*(w_hi) = 0.0 < true max 1.0)",
+      "NC_W142_1_17": "Asymmetric 4-row interval box O(m log m) slice-majorization == 16-corner optimum",
+      "NC_W142_1_18": "Discrete ternary cube conservatism (2.0 < continuous 11/4 = 2.75)",
+      "NC_W142_1_19": "128-row fixed-weight cold page strict tightening (22.34375 < min(24.0625, 23.8125))"
+    },
+    "u192_q112_universal_max_terms": {
+      "exact_expression": "2^80 - 1",
+      "decimal": "1208925819614629174706175",
+      "hex": "0xffffffffffffffffffff",
+      "explanation": "(2^80 - 1) * 2^112 = 2^192 - 2^112 <= 2^192 - 1 (whereas 2^80 terms of 2^112 equals 2^192 and overflows U192 by 1 bit)"
+    }
+  },
+  "negative_control_epochs_strictly_separated": {
+    "fresh_w142_1r2_controls": {
+      "epoch": "Wave 142.1r2 (421_.hpp)",
+      "total": 28,
+      "passed": 28,
+      "bitmask_hex": "0x000000000fffffff"
+    },
+    "historical_epochs_untouched_not_pooled": {
+      "wave_142_1_frozen_413_controls": 24,
+      "wave_142_quarantined_407_controls": 36,
+      "waves_139_to_141_controls": 208
+    }
+  }
+}

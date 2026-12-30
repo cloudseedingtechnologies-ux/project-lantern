@@ -1,0 +1,3059 @@
+{
+  "controls": [
+    {
+      "blocks": 1,
+      "distinct_keys": 8,
+      "kind": "directions",
+      "major_rank": 7,
+      "major_remaining": 8,
+      "patterns": 1,
+      "peak": 8,
+      "physical": 8,
+      "rank": 7,
+      "width": 2
+    },
+    {
+      "blocks": 1,
+      "distinct_keys": 8,
+      "kind": "directions",
+      "major_rank": 7,
+      "major_remaining": 8,
+      "patterns": 1,
+      "peak": 8,
+      "physical": 8,
+      "rank": 7,
+      "width": 5
+    },
+    {
+      "blocks": 1,
+      "distinct_keys": 8,
+      "kind": "directions",
+      "major_rank": 7,
+      "major_remaining": 8,
+      "patterns": 1,
+      "peak": 8,
+      "physical": 8,
+      "rank": 7,
+      "width": 10
+    },
+    {
+      "blocks": 1,
+      "distinct_keys": 16,
+      "kind": "directions",
+      "major_rank": 13,
+      "major_remaining": 16,
+      "patterns": 2,
+      "peak": 16,
+      "physical": 16,
+      "rank": 13,
+      "width": 2
+    },
+    {
+      "blocks": 1,
+      "distinct_keys": 16,
+      "kind": "directions",
+      "major_rank": 13,
+      "major_remaining": 16,
+      "patterns": 2,
+      "peak": 16,
+      "physical": 16,
+      "rank": 13,
+      "width": 5
+    },
+    {
+      "blocks": 1,
+      "distinct_keys": 16,
+      "kind": "directions",
+      "major_rank": 13,
+      "major_remaining": 16,
+      "patterns": 2,
+      "peak": 16,
+      "physical": 16,
+      "rank": 13,
+      "width": 10
+    },
+    {
+      "blocks": 1,
+      "distinct_keys": 32,
+      "kind": "directions",
+      "major_rank": 22,
+      "major_remaining": 32,
+      "patterns": 4,
+      "peak": 32,
+      "physical": 32,
+      "rank": 22,
+      "width": 2
+    },
+    {
+      "blocks": 1,
+      "distinct_keys": 32,
+      "kind": "directions",
+      "major_rank": 22,
+      "major_remaining": 32,
+      "patterns": 4,
+      "peak": 32,
+      "physical": 32,
+      "rank": 22,
+      "width": 5
+    },
+    {
+      "blocks": 1,
+      "distinct_keys": 32,
+      "kind": "directions",
+      "major_rank": 22,
+      "major_remaining": 32,
+      "patterns": 4,
+      "peak": 32,
+      "physical": 32,
+      "rank": 22,
+      "width": 10
+    },
+    {
+      "blocks": 1,
+      "distinct_keys": 64,
+      "kind": "directions",
+      "major_rank": 28,
+      "major_remaining": 64,
+      "patterns": 8,
+      "peak": 64,
+      "physical": 64,
+      "rank": 28,
+      "width": 2
+    },
+    {
+      "blocks": 1,
+      "distinct_keys": 64,
+      "kind": "directions",
+      "major_rank": 28,
+      "major_remaining": 64,
+      "patterns": 8,
+      "peak": 64,
+      "physical": 64,
+      "rank": 28,
+      "width": 5
+    },
+    {
+      "blocks": 1,
+      "distinct_keys": 64,
+      "kind": "directions",
+      "major_rank": 28,
+      "major_remaining": 64,
+      "patterns": 8,
+      "peak": 64,
+      "physical": 64,
+      "rank": 28,
+      "width": 10
+    },
+    {
+      "blocks": 1,
+      "degree": 6,
+      "distinct_keys": 7,
+      "kind": "units",
+      "major_rank": 7,
+      "major_remaining": 7,
+      "peak": 7,
+      "physical": 128,
+      "rank": 7
+    },
+    {
+      "blocks": 1,
+      "degree": 7,
+      "distinct_keys": 8,
+      "kind": "units",
+      "major_rank": 7,
+      "major_remaining": 8,
+      "peak": 8,
+      "physical": 256,
+      "rank": 7
+    },
+    {
+      "blocks": 1,
+      "degree": 8,
+      "distinct_keys": 9,
+      "kind": "units",
+      "major_rank": 7,
+      "major_remaining": 9,
+      "peak": 9,
+      "physical": 512,
+      "rank": 7
+    }
+  ],
+  "streams": [
+    {
+      "blocks": 62,
+      "distinct_keys": 64,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "coherent",
+        64
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 3,
+      "physical": 64,
+      "queries": 72,
+      "rank": 64
+    },
+    {
+      "blocks": 100,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "coherent",
+        128
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 118,
+      "distinct_keys": 256,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "coherent",
+        256
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 4,
+      "physical": 256,
+      "queries": 72,
+      "rank": 256
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "coherent",
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 62,
+      "distinct_keys": 64,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "signed",
+        64
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 3,
+      "physical": 64,
+      "queries": 72,
+      "rank": 64
+    },
+    {
+      "blocks": 97,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "signed",
+        128
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 117,
+      "distinct_keys": 256,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "signed",
+        256
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 4,
+      "physical": 256,
+      "queries": 72,
+      "rank": 256
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "signed",
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 62,
+      "distinct_keys": 64,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "paired",
+        64
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 3,
+      "physical": 64,
+      "queries": 72,
+      "rank": 64
+    },
+    {
+      "blocks": 97,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "paired",
+        128
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 117,
+      "distinct_keys": 256,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "paired",
+        256
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 5,
+      "physical": 256,
+      "queries": 72,
+      "rank": 256
+    },
+    {
+      "blocks": 120,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "initial",
+        "paired",
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 72,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "plain",
+        "coherent",
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 85,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "plain",
+        "coherent",
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 11,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 75,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "plain",
+        "signed",
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 88,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "plain",
+        "signed",
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 75,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "plain",
+        "paired",
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 93,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "plain",
+        "paired",
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 72,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "two_cell",
+        "coherent",
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 85,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "two_cell",
+        "coherent",
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 11,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 75,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "two_cell",
+        "signed",
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 88,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "two_cell",
+        "signed",
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 75,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "two_cell",
+        "paired",
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 93,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "two_cell",
+        "paired",
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "first",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 120,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        23301,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 120,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        23301,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 120,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        23302,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 120,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        23302,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 120,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        23303,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 120,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        23303,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        23304,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        23304,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        372810,
+        512
+      ],
+      "major_rank": 6,
+      "major_remaining": 6,
+      "panel": "first",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        372810,
+        512
+      ],
+      "major_rank": 6,
+      "major_remaining": 6,
+      "panel": "first",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        372811,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        372811,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        372812,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        372812,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        372813,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        372813,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 120,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        372820,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 120,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        372820,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        372821,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        372821,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        372822,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        372822,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        372823,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "first",
+      "peak": 9,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        372823,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "first",
+      "peak": 9,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 511,
+      "duplicate_rows": 1,
+      "key": [
+        "original",
+        372830,
+        512
+      ],
+      "major_rank": 6,
+      "major_remaining": 6,
+      "panel": "first",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 511
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 511,
+      "duplicate_rows": 1,
+      "key": [
+        "permuted",
+        372830,
+        512
+      ],
+      "major_rank": 6,
+      "major_remaining": 6,
+      "panel": "first",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 511
+    },
+    {
+      "blocks": 119,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        372831,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 119,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        372831,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 118,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        372832,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 118,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        372832,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "first",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 119,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        372833,
+        512
+      ],
+      "major_rank": 6,
+      "major_remaining": 6,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 119,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        372833,
+        512
+      ],
+      "major_rank": 6,
+      "major_remaining": 6,
+      "panel": "first",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672201,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672201,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672202,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672202,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672203,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 9,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672203,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 9,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 120,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672204,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 120,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672204,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672205,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672205,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672206,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672206,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672207,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672207,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672208,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672208,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 78,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672209,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 78,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672209,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 90,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672210,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 90,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672210,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 79,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672211,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 79,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672211,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 92,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672212,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 13,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 92,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672212,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 13,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 76,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672213,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 76,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672213,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 89,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672214,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 13,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 89,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672214,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 13,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 81,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672215,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 81,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672215,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 87,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672216,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 87,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672216,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 78,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672217,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 78,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672217,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 93,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672218,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 93,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672218,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 77,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672219,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 77,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672219,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 90,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672220,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 13,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 90,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672220,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 13,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 78,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672221,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 78,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672221,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 87,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672222,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 11,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 87,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672222,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 11,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 80,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672223,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 80,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672223,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 87,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672224,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 87,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672224,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "challenge",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672225,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "challenge",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672225,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "challenge",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672226,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672226,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672227,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672227,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672228,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672228,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672229,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672229,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672230,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672230,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672231,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672231,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        672232,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        672232,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "challenge",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876601,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876601,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876602,
+        512
+      ],
+      "major_rank": 6,
+      "major_remaining": 6,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876602,
+        512
+      ],
+      "major_rank": 6,
+      "major_remaining": 6,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876603,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876603,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876604,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876604,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 80,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876605,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 80,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876605,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876606,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876606,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 91,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876607,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 91,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876607,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876608,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876608,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876609,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876609,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876610,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876610,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876611,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876611,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876612,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 122,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876612,
+        512
+      ],
+      "major_rank": 4,
+      "major_remaining": 4,
+      "panel": "unequal",
+      "peak": 8,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 76,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876613,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 76,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876613,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 89,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876614,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 89,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876614,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 94,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876615,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 94,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876615,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 88,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876616,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 13,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 88,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876616,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 13,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 71,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876617,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 71,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876617,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 4,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 511,
+      "duplicate_rows": 1,
+      "key": [
+        "original",
+        876618,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "unequal",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 511
+    },
+    {
+      "blocks": 121,
+      "distinct_keys": 511,
+      "duplicate_rows": 1,
+      "key": [
+        "permuted",
+        876618,
+        512
+      ],
+      "major_rank": 3,
+      "major_remaining": 3,
+      "panel": "unequal",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 511
+    },
+    {
+      "blocks": 93,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876619,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 93,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876619,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876620,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "unequal",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 123,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876620,
+        512
+      ],
+      "major_rank": 5,
+      "major_remaining": 5,
+      "panel": "unequal",
+      "peak": 7,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 79,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876621,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 79,
+      "distinct_keys": 128,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876621,
+        128
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 3,
+      "physical": 128,
+      "queries": 72,
+      "rank": 128
+    },
+    {
+      "blocks": 89,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876622,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 89,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876622,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 91,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876623,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 91,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876623,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 90,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "original",
+        876624,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    },
+    {
+      "blocks": 90,
+      "distinct_keys": 512,
+      "duplicate_rows": 0,
+      "key": [
+        "permuted",
+        876624,
+        512
+      ],
+      "major_rank": 0,
+      "major_remaining": 0,
+      "panel": "unequal",
+      "peak": 12,
+      "physical": 512,
+      "queries": 72,
+      "rank": 512
+    }
+  ],
+  "summary": {
+    "different_key_sets": 90,
+    "different_weighted_streams": 96,
+    "full_rank": 168,
+    "panels": {
+      "challenge": 64,
+      "first": 56,
+      "unequal": 48
+    },
+    "peak_block": 13,
+    "physical": 71232,
+    "physical_counts": {
+      "64": 3,
+      "128": 33,
+      "256": 3,
+      "512": 129
+    },
+    "presentations": 168,
+    "sum_distinct_keys": 71228
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "image_bytes": 466,
+  "integer_checks": {
+    "coefficient": 181,
+    "coefficient width": 1,
+    "coverage": 4,
+    "exp": 4,
+    "far": 1,
+    "gaps": 1,
+    "gram width": 2,
+    "guard": 161,
+    "high ratio": 1,
+    "interval width": 3,
+    "low width": 161,
+    "mass width": 161,
+    "midpoint": 2,
+    "midpoint width": 161,
+    "near": 2,
+    "numerator width": 161,
+    "penalty": 2,
+    "penalty width": 1,
+    "perturbation": 1,
+    "power 12": 12,
+    "power 6": 6,
+    "radix": 1,
+    "relative": 6,
+    "series width": 2,
+    "shift width": 1,
+    "source": 2,
+    "weight width": 1
+  },
+  "offline_image_sha256": "519ca359b3b9b0685284006911d437f04937670a864c765198345122ef29ed2c",
+  "source_operand_limit_bits_signed": 2560,
+  "source_sha256": {
+    "desktop.py": "c9057303364c7d2cefb254f23a60873502b3eeb29a472eeb84319dd3b1bb7250",
+    "limbs.py": "78a2175a24437381415c8d88f20fa27e4bd1e249062571c1f799b5b3acc50f73"
+  },
+  "statement": "Rational constants and inequalities only. No candidate calls or input records.",
+  "success": true,
+  "sufficient_gap_pow2": -3021
+}

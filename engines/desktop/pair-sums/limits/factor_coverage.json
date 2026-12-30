@@ -1,0 +1,2370 @@
+{
+  "streams": [
+    {
+      "alternatives": [
+        7763,
+        7703,
+        8020
+      ],
+      "key": [
+        "initial",
+        "coherent",
+        64
+      ],
+      "packet": "00",
+      "required": 7703
+    },
+    {
+      "alternatives": [
+        15547,
+        15503,
+        16062
+      ],
+      "key": [
+        "initial",
+        "coherent",
+        128
+      ],
+      "packet": "00",
+      "required": 15503
+    },
+    {
+      "alternatives": [
+        31039,
+        31063,
+        32194
+      ],
+      "key": [
+        "initial",
+        "coherent",
+        256
+      ],
+      "packet": "00",
+      "required": 31039
+    },
+    {
+      "alternatives": [
+        61995,
+        61941,
+        64430
+      ],
+      "key": [
+        "initial",
+        "coherent",
+        512
+      ],
+      "packet": "00",
+      "required": 61941
+    },
+    {
+      "alternatives": [
+        7975,
+        7927,
+        8232
+      ],
+      "key": [
+        "initial",
+        "signed",
+        64
+      ],
+      "packet": "00",
+      "required": 7927
+    },
+    {
+      "alternatives": [
+        15919,
+        15889,
+        16434
+      ],
+      "key": [
+        "initial",
+        "signed",
+        128
+      ],
+      "packet": "00",
+      "required": 15889
+    },
+    {
+      "alternatives": [
+        31811,
+        31749,
+        32966
+      ],
+      "key": [
+        "initial",
+        "signed",
+        256
+      ],
+      "packet": "00",
+      "required": 31749
+    },
+    {
+      "alternatives": [
+        63587,
+        63573,
+        66022
+      ],
+      "key": [
+        "initial",
+        "signed",
+        512
+      ],
+      "packet": "00",
+      "required": 63573
+    },
+    {
+      "alternatives": [
+        7897,
+        7897,
+        4142
+      ],
+      "key": [
+        "initial",
+        "paired",
+        64
+      ],
+      "packet": "00",
+      "required": 4142
+    },
+    {
+      "alternatives": [
+        15855,
+        15855,
+        12229
+      ],
+      "key": [
+        "initial",
+        "paired",
+        128
+      ],
+      "packet": "00",
+      "required": 12229
+    },
+    {
+      "alternatives": [
+        31859,
+        31859,
+        28857
+      ],
+      "key": [
+        "initial",
+        "paired",
+        256
+      ],
+      "packet": "00",
+      "required": 28857
+    },
+    {
+      "alternatives": [
+        63565,
+        63565,
+        60833
+      ],
+      "key": [
+        "initial",
+        "paired",
+        512
+      ],
+      "packet": "00",
+      "required": 60833
+    },
+    {
+      "alternatives": [
+        15557,
+        15469,
+        16072
+      ],
+      "key": [
+        "plain",
+        "coherent",
+        128
+      ],
+      "packet": "00",
+      "required": 15469
+    },
+    {
+      "alternatives": [
+        62139,
+        62113,
+        64574
+      ],
+      "key": [
+        "plain",
+        "coherent",
+        512
+      ],
+      "packet": "00",
+      "required": 62113
+    },
+    {
+      "alternatives": [
+        15859,
+        15895,
+        16374
+      ],
+      "key": [
+        "plain",
+        "signed",
+        128
+      ],
+      "packet": "00",
+      "required": 15859
+    },
+    {
+      "alternatives": [
+        63565,
+        63589,
+        66000
+      ],
+      "key": [
+        "plain",
+        "signed",
+        512
+      ],
+      "packet": "00",
+      "required": 63565
+    },
+    {
+      "alternatives": [
+        15885,
+        15885,
+        8328
+      ],
+      "key": [
+        "plain",
+        "paired",
+        128
+      ],
+      "packet": "00",
+      "required": 8328
+    },
+    {
+      "alternatives": [
+        63657,
+        63657,
+        33688
+      ],
+      "key": [
+        "plain",
+        "paired",
+        512
+      ],
+      "packet": "00",
+      "required": 33688
+    },
+    {
+      "alternatives": [
+        15678,
+        15611,
+        16074
+      ],
+      "key": [
+        "two_cell",
+        "coherent",
+        128
+      ],
+      "packet": "00",
+      "required": 15611
+    },
+    {
+      "alternatives": [
+        62260,
+        62123,
+        64576
+      ],
+      "key": [
+        "two_cell",
+        "coherent",
+        512
+      ],
+      "packet": "00",
+      "required": 62123
+    },
+    {
+      "alternatives": [
+        15985,
+        15982,
+        16376
+      ],
+      "key": [
+        "two_cell",
+        "signed",
+        128
+      ],
+      "packet": "00",
+      "required": 15982
+    },
+    {
+      "alternatives": [
+        63691,
+        63628,
+        66002
+      ],
+      "key": [
+        "two_cell",
+        "signed",
+        512
+      ],
+      "packet": "00",
+      "required": 63628
+    },
+    {
+      "alternatives": [
+        16011,
+        16011,
+        8330
+      ],
+      "key": [
+        "two_cell",
+        "paired",
+        128
+      ],
+      "packet": "00",
+      "required": 8330
+    },
+    {
+      "alternatives": [
+        63783,
+        63783,
+        33690
+      ],
+      "key": [
+        "two_cell",
+        "paired",
+        512
+      ],
+      "packet": "00",
+      "required": 33690
+    },
+    {
+      "alternatives": [
+        63389,
+        63389,
+        61046
+      ],
+      "key": [
+        "original",
+        23301,
+        512
+      ],
+      "packet": "00",
+      "required": 61046
+    },
+    {
+      "alternatives": [
+        63389,
+        63389,
+        61046
+      ],
+      "key": [
+        "permuted",
+        23301,
+        512
+      ],
+      "packet": "00",
+      "required": 61046
+    },
+    {
+      "alternatives": [
+        63587,
+        63587,
+        61472
+      ],
+      "key": [
+        "original",
+        23302,
+        512
+      ],
+      "packet": "00",
+      "required": 61472
+    },
+    {
+      "alternatives": [
+        63587,
+        63587,
+        61472
+      ],
+      "key": [
+        "permuted",
+        23302,
+        512
+      ],
+      "packet": "00",
+      "required": 61472
+    },
+    {
+      "alternatives": [
+        63603,
+        63603,
+        60758
+      ],
+      "key": [
+        "original",
+        23303,
+        512
+      ],
+      "packet": "00",
+      "required": 60758
+    },
+    {
+      "alternatives": [
+        63603,
+        63603,
+        60758
+      ],
+      "key": [
+        "permuted",
+        23303,
+        512
+      ],
+      "packet": "00",
+      "required": 60758
+    },
+    {
+      "alternatives": [
+        63571,
+        63571,
+        61169
+      ],
+      "key": [
+        "original",
+        23304,
+        512
+      ],
+      "packet": "00",
+      "required": 61169
+    },
+    {
+      "alternatives": [
+        63571,
+        63571,
+        61169
+      ],
+      "key": [
+        "permuted",
+        23304,
+        512
+      ],
+      "packet": "00",
+      "required": 61169
+    },
+    {
+      "alternatives": [
+        62005,
+        62083,
+        64440
+      ],
+      "key": [
+        "original",
+        372810,
+        512
+      ],
+      "packet": "00",
+      "required": 62005
+    },
+    {
+      "alternatives": [
+        62005,
+        62083,
+        64440
+      ],
+      "key": [
+        "permuted",
+        372810,
+        512
+      ],
+      "packet": "00",
+      "required": 62005
+    },
+    {
+      "alternatives": [
+        62027,
+        62105,
+        64462
+      ],
+      "key": [
+        "original",
+        372811,
+        512
+      ],
+      "packet": "00",
+      "required": 62027
+    },
+    {
+      "alternatives": [
+        62027,
+        62105,
+        64462
+      ],
+      "key": [
+        "permuted",
+        372811,
+        512
+      ],
+      "packet": "00",
+      "required": 62027
+    },
+    {
+      "alternatives": [
+        62065,
+        62067,
+        64500
+      ],
+      "key": [
+        "original",
+        372812,
+        512
+      ],
+      "packet": "00",
+      "required": 62065
+    },
+    {
+      "alternatives": [
+        62065,
+        62067,
+        64500
+      ],
+      "key": [
+        "permuted",
+        372812,
+        512
+      ],
+      "packet": "00",
+      "required": 62065
+    },
+    {
+      "alternatives": [
+        62101,
+        62047,
+        64536
+      ],
+      "key": [
+        "original",
+        372813,
+        512
+      ],
+      "packet": "00",
+      "required": 62047
+    },
+    {
+      "alternatives": [
+        62101,
+        62047,
+        64536
+      ],
+      "key": [
+        "permuted",
+        372813,
+        512
+      ],
+      "packet": "00",
+      "required": 62047
+    },
+    {
+      "alternatives": [
+        63597,
+        63543,
+        66032
+      ],
+      "key": [
+        "original",
+        372820,
+        512
+      ],
+      "packet": "00",
+      "required": 63543
+    },
+    {
+      "alternatives": [
+        63597,
+        63543,
+        66032
+      ],
+      "key": [
+        "permuted",
+        372820,
+        512
+      ],
+      "packet": "00",
+      "required": 63543
+    },
+    {
+      "alternatives": [
+        63557,
+        63553,
+        65992
+      ],
+      "key": [
+        "original",
+        372821,
+        512
+      ],
+      "packet": "00",
+      "required": 63553
+    },
+    {
+      "alternatives": [
+        63557,
+        63553,
+        65992
+      ],
+      "key": [
+        "permuted",
+        372821,
+        512
+      ],
+      "packet": "00",
+      "required": 63553
+    },
+    {
+      "alternatives": [
+        63549,
+        63517,
+        65984
+      ],
+      "key": [
+        "original",
+        372822,
+        512
+      ],
+      "packet": "00",
+      "required": 63517
+    },
+    {
+      "alternatives": [
+        63549,
+        63517,
+        65984
+      ],
+      "key": [
+        "permuted",
+        372822,
+        512
+      ],
+      "packet": "00",
+      "required": 63517
+    },
+    {
+      "alternatives": [
+        63567,
+        63575,
+        66002
+      ],
+      "key": [
+        "original",
+        372823,
+        512
+      ],
+      "packet": "00",
+      "required": 63567
+    },
+    {
+      "alternatives": [
+        63567,
+        63575,
+        66002
+      ],
+      "key": [
+        "permuted",
+        372823,
+        512
+      ],
+      "packet": "00",
+      "required": 63567
+    },
+    {
+      "alternatives": [
+        63381,
+        63381,
+        60624
+      ],
+      "key": [
+        "original",
+        372830,
+        512
+      ],
+      "packet": "00",
+      "required": 60624
+    },
+    {
+      "alternatives": [
+        63381,
+        63381,
+        60624
+      ],
+      "key": [
+        "permuted",
+        372830,
+        512
+      ],
+      "packet": "00",
+      "required": 60624
+    },
+    {
+      "alternatives": [
+        63577,
+        63577,
+        61318
+      ],
+      "key": [
+        "original",
+        372831,
+        512
+      ],
+      "packet": "00",
+      "required": 61318
+    },
+    {
+      "alternatives": [
+        63577,
+        63577,
+        61318
+      ],
+      "key": [
+        "permuted",
+        372831,
+        512
+      ],
+      "packet": "00",
+      "required": 61318
+    },
+    {
+      "alternatives": [
+        63531,
+        63531,
+        60433
+      ],
+      "key": [
+        "original",
+        372832,
+        512
+      ],
+      "packet": "00",
+      "required": 60433
+    },
+    {
+      "alternatives": [
+        63531,
+        63531,
+        60433
+      ],
+      "key": [
+        "permuted",
+        372832,
+        512
+      ],
+      "packet": "00",
+      "required": 60433
+    },
+    {
+      "alternatives": [
+        63475,
+        63475,
+        60605
+      ],
+      "key": [
+        "original",
+        372833,
+        512
+      ],
+      "packet": "00",
+      "required": 60605
+    },
+    {
+      "alternatives": [
+        63475,
+        63475,
+        60605
+      ],
+      "key": [
+        "permuted",
+        372833,
+        512
+      ],
+      "packet": "00",
+      "required": 60605
+    },
+    {
+      "alternatives": [
+        63445,
+        63445,
+        61337
+      ],
+      "key": [
+        "original",
+        672201,
+        512
+      ],
+      "packet": "00",
+      "required": 61337
+    },
+    {
+      "alternatives": [
+        63445,
+        63445,
+        61337
+      ],
+      "key": [
+        "permuted",
+        672201,
+        512
+      ],
+      "packet": "00",
+      "required": 61337
+    },
+    {
+      "alternatives": [
+        63501,
+        63501,
+        60485
+      ],
+      "key": [
+        "original",
+        672202,
+        512
+      ],
+      "packet": "00",
+      "required": 60485
+    },
+    {
+      "alternatives": [
+        63501,
+        63501,
+        60485
+      ],
+      "key": [
+        "permuted",
+        672202,
+        512
+      ],
+      "packet": "00",
+      "required": 60485
+    },
+    {
+      "alternatives": [
+        63451,
+        63451,
+        60946
+      ],
+      "key": [
+        "original",
+        672203,
+        512
+      ],
+      "packet": "00",
+      "required": 60946
+    },
+    {
+      "alternatives": [
+        63451,
+        63451,
+        60946
+      ],
+      "key": [
+        "permuted",
+        672203,
+        512
+      ],
+      "packet": "00",
+      "required": 60946
+    },
+    {
+      "alternatives": [
+        63559,
+        63559,
+        60935
+      ],
+      "key": [
+        "original",
+        672204,
+        512
+      ],
+      "packet": "00",
+      "required": 60935
+    },
+    {
+      "alternatives": [
+        63559,
+        63559,
+        60935
+      ],
+      "key": [
+        "permuted",
+        672204,
+        512
+      ],
+      "packet": "00",
+      "required": 60935
+    },
+    {
+      "alternatives": [
+        63615,
+        63615,
+        60716
+      ],
+      "key": [
+        "original",
+        672205,
+        512
+      ],
+      "packet": "00",
+      "required": 60716
+    },
+    {
+      "alternatives": [
+        63615,
+        63615,
+        60716
+      ],
+      "key": [
+        "permuted",
+        672205,
+        512
+      ],
+      "packet": "00",
+      "required": 60716
+    },
+    {
+      "alternatives": [
+        63637,
+        63637,
+        61145
+      ],
+      "key": [
+        "original",
+        672206,
+        512
+      ],
+      "packet": "00",
+      "required": 61145
+    },
+    {
+      "alternatives": [
+        63637,
+        63637,
+        61145
+      ],
+      "key": [
+        "permuted",
+        672206,
+        512
+      ],
+      "packet": "00",
+      "required": 61145
+    },
+    {
+      "alternatives": [
+        63549,
+        63549,
+        61297
+      ],
+      "key": [
+        "original",
+        672207,
+        512
+      ],
+      "packet": "00",
+      "required": 61297
+    },
+    {
+      "alternatives": [
+        63549,
+        63549,
+        61297
+      ],
+      "key": [
+        "permuted",
+        672207,
+        512
+      ],
+      "packet": "00",
+      "required": 61297
+    },
+    {
+      "alternatives": [
+        63515,
+        63515,
+        60769
+      ],
+      "key": [
+        "original",
+        672208,
+        512
+      ],
+      "packet": "00",
+      "required": 60769
+    },
+    {
+      "alternatives": [
+        63515,
+        63515,
+        60769
+      ],
+      "key": [
+        "permuted",
+        672208,
+        512
+      ],
+      "packet": "00",
+      "required": 60769
+    },
+    {
+      "alternatives": [
+        15941,
+        15941,
+        8294
+      ],
+      "key": [
+        "original",
+        672209,
+        128
+      ],
+      "packet": "00",
+      "required": 8294
+    },
+    {
+      "alternatives": [
+        15941,
+        15941,
+        8294
+      ],
+      "key": [
+        "permuted",
+        672209,
+        128
+      ],
+      "packet": "00",
+      "required": 8294
+    },
+    {
+      "alternatives": [
+        63555,
+        63555,
+        33576
+      ],
+      "key": [
+        "original",
+        672210,
+        512
+      ],
+      "packet": "00",
+      "required": 33576
+    },
+    {
+      "alternatives": [
+        63555,
+        63555,
+        33576
+      ],
+      "key": [
+        "permuted",
+        672210,
+        512
+      ],
+      "packet": "00",
+      "required": 33576
+    },
+    {
+      "alternatives": [
+        16071,
+        16071,
+        8360
+      ],
+      "key": [
+        "original",
+        672211,
+        128
+      ],
+      "packet": "00",
+      "required": 8360
+    },
+    {
+      "alternatives": [
+        16071,
+        16071,
+        8360
+      ],
+      "key": [
+        "permuted",
+        672211,
+        128
+      ],
+      "packet": "00",
+      "required": 8360
+    },
+    {
+      "alternatives": [
+        63773,
+        63773,
+        33684
+      ],
+      "key": [
+        "original",
+        672212,
+        512
+      ],
+      "packet": "00",
+      "required": 33684
+    },
+    {
+      "alternatives": [
+        63773,
+        63773,
+        33684
+      ],
+      "key": [
+        "permuted",
+        672212,
+        512
+      ],
+      "packet": "00",
+      "required": 33684
+    },
+    {
+      "alternatives": [
+        16029,
+        16029,
+        8338
+      ],
+      "key": [
+        "original",
+        672213,
+        128
+      ],
+      "packet": "00",
+      "required": 8338
+    },
+    {
+      "alternatives": [
+        16029,
+        16029,
+        8338
+      ],
+      "key": [
+        "permuted",
+        672213,
+        128
+      ],
+      "packet": "00",
+      "required": 8338
+    },
+    {
+      "alternatives": [
+        63569,
+        63569,
+        33584
+      ],
+      "key": [
+        "original",
+        672214,
+        512
+      ],
+      "packet": "00",
+      "required": 33584
+    },
+    {
+      "alternatives": [
+        63569,
+        63569,
+        33584
+      ],
+      "key": [
+        "permuted",
+        672214,
+        512
+      ],
+      "packet": "00",
+      "required": 33584
+    },
+    {
+      "alternatives": [
+        16031,
+        16031,
+        8342
+      ],
+      "key": [
+        "original",
+        672215,
+        128
+      ],
+      "packet": "00",
+      "required": 8342
+    },
+    {
+      "alternatives": [
+        16031,
+        16031,
+        8342
+      ],
+      "key": [
+        "permuted",
+        672215,
+        128
+      ],
+      "packet": "00",
+      "required": 8342
+    },
+    {
+      "alternatives": [
+        63699,
+        63699,
+        33650
+      ],
+      "key": [
+        "original",
+        672216,
+        512
+      ],
+      "packet": "00",
+      "required": 33650
+    },
+    {
+      "alternatives": [
+        63699,
+        63699,
+        33650
+      ],
+      "key": [
+        "permuted",
+        672216,
+        512
+      ],
+      "packet": "00",
+      "required": 33650
+    },
+    {
+      "alternatives": [
+        16102,
+        16102,
+        8345
+      ],
+      "key": [
+        "original",
+        672217,
+        128
+      ],
+      "packet": "00",
+      "required": 8345
+    },
+    {
+      "alternatives": [
+        16102,
+        16102,
+        8345
+      ],
+      "key": [
+        "permuted",
+        672217,
+        128
+      ],
+      "packet": "00",
+      "required": 8345
+    },
+    {
+      "alternatives": [
+        63652,
+        63652,
+        33595
+      ],
+      "key": [
+        "original",
+        672218,
+        512
+      ],
+      "packet": "00",
+      "required": 33595
+    },
+    {
+      "alternatives": [
+        63652,
+        63652,
+        33595
+      ],
+      "key": [
+        "permuted",
+        672218,
+        512
+      ],
+      "packet": "00",
+      "required": 33595
+    },
+    {
+      "alternatives": [
+        16134,
+        16134,
+        8361
+      ],
+      "key": [
+        "original",
+        672219,
+        128
+      ],
+      "packet": "00",
+      "required": 8361
+    },
+    {
+      "alternatives": [
+        16134,
+        16134,
+        8361
+      ],
+      "key": [
+        "permuted",
+        672219,
+        128
+      ],
+      "packet": "00",
+      "required": 8361
+    },
+    {
+      "alternatives": [
+        63792,
+        63792,
+        33663
+      ],
+      "key": [
+        "original",
+        672220,
+        512
+      ],
+      "packet": "00",
+      "required": 33663
+    },
+    {
+      "alternatives": [
+        63792,
+        63792,
+        33663
+      ],
+      "key": [
+        "permuted",
+        672220,
+        512
+      ],
+      "packet": "00",
+      "required": 33663
+    },
+    {
+      "alternatives": [
+        16080,
+        16080,
+        8325
+      ],
+      "key": [
+        "original",
+        672221,
+        128
+      ],
+      "packet": "00",
+      "required": 8325
+    },
+    {
+      "alternatives": [
+        16080,
+        16080,
+        8325
+      ],
+      "key": [
+        "permuted",
+        672221,
+        128
+      ],
+      "packet": "00",
+      "required": 8325
+    },
+    {
+      "alternatives": [
+        63703,
+        63703,
+        33621
+      ],
+      "key": [
+        "original",
+        672222,
+        512
+      ],
+      "packet": "00",
+      "required": 33621
+    },
+    {
+      "alternatives": [
+        63703,
+        63703,
+        33621
+      ],
+      "key": [
+        "permuted",
+        672222,
+        512
+      ],
+      "packet": "00",
+      "required": 33621
+    },
+    {
+      "alternatives": [
+        16084,
+        16084,
+        8337
+      ],
+      "key": [
+        "original",
+        672223,
+        128
+      ],
+      "packet": "00",
+      "required": 8337
+    },
+    {
+      "alternatives": [
+        16084,
+        16084,
+        8337
+      ],
+      "key": [
+        "permuted",
+        672223,
+        128
+      ],
+      "packet": "00",
+      "required": 8337
+    },
+    {
+      "alternatives": [
+        63692,
+        63692,
+        33617
+      ],
+      "key": [
+        "original",
+        672224,
+        512
+      ],
+      "packet": "00",
+      "required": 33617
+    },
+    {
+      "alternatives": [
+        63692,
+        63692,
+        33617
+      ],
+      "key": [
+        "permuted",
+        672224,
+        512
+      ],
+      "packet": "00",
+      "required": 33617
+    },
+    {
+      "alternatives": [
+        63391,
+        63391,
+        61158
+      ],
+      "key": [
+        "original",
+        672225,
+        512
+      ],
+      "packet": "00",
+      "required": 61158
+    },
+    {
+      "alternatives": [
+        63391,
+        63391,
+        61158
+      ],
+      "key": [
+        "permuted",
+        672225,
+        512
+      ],
+      "packet": "00",
+      "required": 61158
+    },
+    {
+      "alternatives": [
+        63445,
+        63445,
+        60746
+      ],
+      "key": [
+        "original",
+        672226,
+        512
+      ],
+      "packet": "00",
+      "required": 60746
+    },
+    {
+      "alternatives": [
+        63445,
+        63445,
+        60746
+      ],
+      "key": [
+        "permuted",
+        672226,
+        512
+      ],
+      "packet": "00",
+      "required": 60746
+    },
+    {
+      "alternatives": [
+        63559,
+        63559,
+        61206
+      ],
+      "key": [
+        "original",
+        672227,
+        512
+      ],
+      "packet": "00",
+      "required": 61206
+    },
+    {
+      "alternatives": [
+        63559,
+        63559,
+        61206
+      ],
+      "key": [
+        "permuted",
+        672227,
+        512
+      ],
+      "packet": "00",
+      "required": 61206
+    },
+    {
+      "alternatives": [
+        63457,
+        63457,
+        61245
+      ],
+      "key": [
+        "original",
+        672228,
+        512
+      ],
+      "packet": "00",
+      "required": 61245
+    },
+    {
+      "alternatives": [
+        63457,
+        63457,
+        61245
+      ],
+      "key": [
+        "permuted",
+        672228,
+        512
+      ],
+      "packet": "00",
+      "required": 61245
+    },
+    {
+      "alternatives": [
+        63537,
+        63473,
+        65972
+      ],
+      "key": [
+        "original",
+        672229,
+        512
+      ],
+      "packet": "00",
+      "required": 63473
+    },
+    {
+      "alternatives": [
+        63537,
+        63473,
+        65972
+      ],
+      "key": [
+        "permuted",
+        672229,
+        512
+      ],
+      "packet": "00",
+      "required": 63473
+    },
+    {
+      "alternatives": [
+        63479,
+        63505,
+        65914
+      ],
+      "key": [
+        "original",
+        672230,
+        512
+      ],
+      "packet": "00",
+      "required": 63479
+    },
+    {
+      "alternatives": [
+        63479,
+        63505,
+        65914
+      ],
+      "key": [
+        "permuted",
+        672230,
+        512
+      ],
+      "packet": "00",
+      "required": 63479
+    },
+    {
+      "alternatives": [
+        61981,
+        62119,
+        64416
+      ],
+      "key": [
+        "original",
+        672231,
+        512
+      ],
+      "packet": "00",
+      "required": 61981
+    },
+    {
+      "alternatives": [
+        61981,
+        62119,
+        64416
+      ],
+      "key": [
+        "permuted",
+        672231,
+        512
+      ],
+      "packet": "00",
+      "required": 61981
+    },
+    {
+      "alternatives": [
+        62055,
+        61927,
+        64490
+      ],
+      "key": [
+        "original",
+        672232,
+        512
+      ],
+      "packet": "00",
+      "required": 61927
+    },
+    {
+      "alternatives": [
+        62055,
+        61927,
+        64490
+      ],
+      "key": [
+        "permuted",
+        672232,
+        512
+      ],
+      "packet": "00",
+      "required": 61927
+    },
+    {
+      "alternatives": [
+        63561,
+        63561,
+        60935
+      ],
+      "key": [
+        "original",
+        876601,
+        512
+      ],
+      "packet": "00",
+      "required": 60935
+    },
+    {
+      "alternatives": [
+        63561,
+        63561,
+        60935
+      ],
+      "key": [
+        "permuted",
+        876601,
+        512
+      ],
+      "packet": "00",
+      "required": 60935
+    },
+    {
+      "alternatives": [
+        63617,
+        63617,
+        60997
+      ],
+      "key": [
+        "original",
+        876602,
+        512
+      ],
+      "packet": "00",
+      "required": 60997
+    },
+    {
+      "alternatives": [
+        63617,
+        63617,
+        60997
+      ],
+      "key": [
+        "permuted",
+        876602,
+        512
+      ],
+      "packet": "00",
+      "required": 60997
+    },
+    {
+      "alternatives": [
+        63551,
+        63551,
+        61179
+      ],
+      "key": [
+        "original",
+        876603,
+        512
+      ],
+      "packet": "00",
+      "required": 61179
+    },
+    {
+      "alternatives": [
+        63551,
+        63551,
+        61179
+      ],
+      "key": [
+        "permuted",
+        876603,
+        512
+      ],
+      "packet": "00",
+      "required": 61179
+    },
+    {
+      "alternatives": [
+        63569,
+        63569,
+        60434
+      ],
+      "key": [
+        "original",
+        876604,
+        512
+      ],
+      "packet": "00",
+      "required": 60434
+    },
+    {
+      "alternatives": [
+        63569,
+        63569,
+        60434
+      ],
+      "key": [
+        "permuted",
+        876604,
+        512
+      ],
+      "packet": "00",
+      "required": 60434
+    },
+    {
+      "alternatives": [
+        15949,
+        15949,
+        8360
+      ],
+      "key": [
+        "original",
+        876605,
+        128
+      ],
+      "packet": "00",
+      "required": 8360
+    },
+    {
+      "alternatives": [
+        15949,
+        15949,
+        8360
+      ],
+      "key": [
+        "permuted",
+        876605,
+        128
+      ],
+      "packet": "00",
+      "required": 8360
+    },
+    {
+      "alternatives": [
+        63587,
+        63587,
+        61221
+      ],
+      "key": [
+        "original",
+        876606,
+        512
+      ],
+      "packet": "00",
+      "required": 61221
+    },
+    {
+      "alternatives": [
+        63587,
+        63587,
+        61221
+      ],
+      "key": [
+        "permuted",
+        876606,
+        512
+      ],
+      "packet": "00",
+      "required": 61221
+    },
+    {
+      "alternatives": [
+        63605,
+        63605,
+        33662
+      ],
+      "key": [
+        "original",
+        876607,
+        512
+      ],
+      "packet": "00",
+      "required": 33662
+    },
+    {
+      "alternatives": [
+        63605,
+        63605,
+        33662
+      ],
+      "key": [
+        "permuted",
+        876607,
+        512
+      ],
+      "packet": "00",
+      "required": 33662
+    },
+    {
+      "alternatives": [
+        63611,
+        63611,
+        61635
+      ],
+      "key": [
+        "original",
+        876608,
+        512
+      ],
+      "packet": "00",
+      "required": 61635
+    },
+    {
+      "alternatives": [
+        63611,
+        63611,
+        61635
+      ],
+      "key": [
+        "permuted",
+        876608,
+        512
+      ],
+      "packet": "00",
+      "required": 61635
+    },
+    {
+      "alternatives": [
+        63353,
+        63581,
+        61377
+      ],
+      "key": [
+        "original",
+        876609,
+        512
+      ],
+      "packet": "00",
+      "required": 61377
+    },
+    {
+      "alternatives": [
+        63353,
+        63581,
+        61377
+      ],
+      "key": [
+        "permuted",
+        876609,
+        512
+      ],
+      "packet": "00",
+      "required": 61377
+    },
+    {
+      "alternatives": [
+        63611,
+        63823,
+        61217
+      ],
+      "key": [
+        "original",
+        876610,
+        512
+      ],
+      "packet": "00",
+      "required": 61217
+    },
+    {
+      "alternatives": [
+        63611,
+        63823,
+        61217
+      ],
+      "key": [
+        "permuted",
+        876610,
+        512
+      ],
+      "packet": "00",
+      "required": 61217
+    },
+    {
+      "alternatives": [
+        63471,
+        63709,
+        60690
+      ],
+      "key": [
+        "original",
+        876611,
+        512
+      ],
+      "packet": "00",
+      "required": 60690
+    },
+    {
+      "alternatives": [
+        63471,
+        63709,
+        60690
+      ],
+      "key": [
+        "permuted",
+        876611,
+        512
+      ],
+      "packet": "00",
+      "required": 60690
+    },
+    {
+      "alternatives": [
+        63535,
+        63847,
+        61175
+      ],
+      "key": [
+        "original",
+        876612,
+        512
+      ],
+      "packet": "00",
+      "required": 61175
+    },
+    {
+      "alternatives": [
+        63535,
+        63847,
+        61175
+      ],
+      "key": [
+        "permuted",
+        876612,
+        512
+      ],
+      "packet": "00",
+      "required": 61175
+    },
+    {
+      "alternatives": [
+        15999,
+        15999,
+        8326
+      ],
+      "key": [
+        "original",
+        876613,
+        128
+      ],
+      "packet": "00",
+      "required": 8326
+    },
+    {
+      "alternatives": [
+        15999,
+        15999,
+        8326
+      ],
+      "key": [
+        "permuted",
+        876613,
+        128
+      ],
+      "packet": "00",
+      "required": 8326
+    },
+    {
+      "alternatives": [
+        63803,
+        63803,
+        33700
+      ],
+      "key": [
+        "original",
+        876614,
+        512
+      ],
+      "packet": "00",
+      "required": 33700
+    },
+    {
+      "alternatives": [
+        63803,
+        63803,
+        33700
+      ],
+      "key": [
+        "permuted",
+        876614,
+        512
+      ],
+      "packet": "00",
+      "required": 33700
+    },
+    {
+      "alternatives": [
+        63767,
+        63767,
+        33682
+      ],
+      "key": [
+        "original",
+        876615,
+        512
+      ],
+      "packet": "00",
+      "required": 33682
+    },
+    {
+      "alternatives": [
+        63767,
+        63767,
+        33682
+      ],
+      "key": [
+        "permuted",
+        876615,
+        512
+      ],
+      "packet": "00",
+      "required": 33682
+    },
+    {
+      "alternatives": [
+        63679,
+        63679,
+        33642
+      ],
+      "key": [
+        "original",
+        876616,
+        512
+      ],
+      "packet": "00",
+      "required": 33642
+    },
+    {
+      "alternatives": [
+        63679,
+        63679,
+        33642
+      ],
+      "key": [
+        "permuted",
+        876616,
+        512
+      ],
+      "packet": "00",
+      "required": 33642
+    },
+    {
+      "alternatives": [
+        15865,
+        15921,
+        8290
+      ],
+      "key": [
+        "original",
+        876617,
+        128
+      ],
+      "packet": "00",
+      "required": 8290
+    },
+    {
+      "alternatives": [
+        15865,
+        15921,
+        8290
+      ],
+      "key": [
+        "permuted",
+        876617,
+        128
+      ],
+      "packet": "00",
+      "required": 8290
+    },
+    {
+      "alternatives": [
+        63414,
+        63517,
+        61353
+      ],
+      "key": [
+        "original",
+        876618,
+        512
+      ],
+      "packet": "00",
+      "required": 61353
+    },
+    {
+      "alternatives": [
+        63414,
+        63517,
+        61353
+      ],
+      "key": [
+        "permuted",
+        876618,
+        512
+      ],
+      "packet": "00",
+      "required": 61353
+    },
+    {
+      "alternatives": [
+        63621,
+        63593,
+        33639
+      ],
+      "key": [
+        "original",
+        876619,
+        512
+      ],
+      "packet": "00",
+      "required": 33639
+    },
+    {
+      "alternatives": [
+        63621,
+        63593,
+        33639
+      ],
+      "key": [
+        "permuted",
+        876619,
+        512
+      ],
+      "packet": "00",
+      "required": 33639
+    },
+    {
+      "alternatives": [
+        63658,
+        63656,
+        60083
+      ],
+      "key": [
+        "original",
+        876620,
+        512
+      ],
+      "packet": "00",
+      "required": 60083
+    },
+    {
+      "alternatives": [
+        63658,
+        63656,
+        60083
+      ],
+      "key": [
+        "permuted",
+        876620,
+        512
+      ],
+      "packet": "00",
+      "required": 60083
+    },
+    {
+      "alternatives": [
+        16347,
+        16376,
+        8339
+      ],
+      "key": [
+        "original",
+        876621,
+        128
+      ],
+      "packet": "00",
+      "required": 8339
+    },
+    {
+      "alternatives": [
+        16347,
+        16376,
+        8339
+      ],
+      "key": [
+        "permuted",
+        876621,
+        128
+      ],
+      "packet": "00",
+      "required": 8339
+    },
+    {
+      "alternatives": [
+        64043,
+        64076,
+        33653
+      ],
+      "key": [
+        "original",
+        876622,
+        512
+      ],
+      "packet": "00",
+      "required": 33653
+    },
+    {
+      "alternatives": [
+        64043,
+        64076,
+        33653
+      ],
+      "key": [
+        "permuted",
+        876622,
+        512
+      ],
+      "packet": "00",
+      "required": 33653
+    },
+    {
+      "alternatives": [
+        64089,
+        64104,
+        33674
+      ],
+      "key": [
+        "original",
+        876623,
+        512
+      ],
+      "packet": "00",
+      "required": 33674
+    },
+    {
+      "alternatives": [
+        64089,
+        64104,
+        33674
+      ],
+      "key": [
+        "permuted",
+        876623,
+        512
+      ],
+      "packet": "00",
+      "required": 33674
+    },
+    {
+      "alternatives": [
+        63984,
+        64006,
+        33632
+      ],
+      "key": [
+        "original",
+        876624,
+        512
+      ],
+      "packet": "00",
+      "required": 33632
+    },
+    {
+      "alternatives": [
+        63984,
+        64006,
+        33632
+      ],
+      "key": [
+        "permuted",
+        876624,
+        512
+      ],
+      "packet": "00",
+      "required": 33632
+    }
+  ],
+  "summary": {
+    "eligible": {
+      "axis": 0,
+      "endpoint": 0,
+      "factor": 0,
+      "group": 0,
+      "sparse": 0
+    },
+    "required": [
+      4142,
+      63628
+    ],
+    "streams": 168
+  }
+}

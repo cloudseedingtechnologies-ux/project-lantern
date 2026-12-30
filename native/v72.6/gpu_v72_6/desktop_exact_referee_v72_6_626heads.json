@@ -1,0 +1,37 @@
+{
+  "engine": "V72.6-Exact2m149-IntervalG8-GpuT15T2",
+  "desktop_linear_py_sha256": "c9110e46ea970102d501efac6b55165d5f30cb9d52000e246d31694f06a708da",
+  "desktop_referee_py_sha256": "0b81e848c5522ea6cbf549f16c639f4169b746a836e9dd95409de3cdb2e37fd3",
+  "perhead_jag_sha256": "60e0c4ada9376ebb891e75938f45d5af9673e3dc4cc39ebb9f601b9b5a98fe48",
+  "perhead_cth_sha256": "bb764c996a761b3ad50163fd1b67d7ac48a44e1edafd8b822c9503baa9e84c75",
+  "total_real_heads": 626,
+  "cross_gpu_parity": {
+    "delivered_word_mismatches_of_40064": 0,
+    "nominal_word_mismatches_of_40064": 0,
+    "metadata_and_bitmask_mismatches": 0,
+    "bit_exact_across_rtx3090_and_rtx3080ti": true
+  },
+  "genuine_nominal_neq_delivered_heads": 626,
+  "by_final_status": {
+    "STAGE0_CERT": 158,
+    "STAGE1_CERT": 454,
+    "TIER1_5_GPU_FP32_RESCUE_CERT": 14
+  },
+  "independent_bitmask_untouched_kv_pages": 5007,
+  "common_denom_kv_pages": 10656,
+  "independent_bitmask_untouched_pct": 46.9876,
+  "desktop_exact_integer_referee": {
+    "counts": {
+      "PASS": 626,
+      "FAIL": 0,
+      "HOLD": 0,
+      "REFUSAL": 0
+    },
+    "precision_bits_histogram": {
+      "64": 626
+    },
+    "all_626_pass": true,
+    "votes_digest_sha256": "accc7948b4289c06a3f057ba72cb1c20e28a8dbd6567b60225b25b1530b2450f"
+  },
+  "real_v72_gate": "HOLD (external_observer_custody = MISSING_PENDING_EXTERNAL_CUSTODY)"
+}

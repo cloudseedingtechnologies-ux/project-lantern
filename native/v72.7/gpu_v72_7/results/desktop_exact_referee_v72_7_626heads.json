@@ -1,0 +1,69 @@
+{
+  "engine": "V72.7-GpuExactSealer-2m149-IntervalG8-GpuT15T2",
+  "seal_mode": "gpu",
+  "desktop_linear_py_sha256": "c9110e46ea970102d501efac6b55165d5f30cb9d52000e246d31694f06a708da",
+  "desktop_referee_py_sha256": "0b81e848c5522ea6cbf549f16c639f4169b746a836e9dd95409de3cdb2e37fd3",
+  "perhead_v72_7_gpu_sha256": "c62f0528b740549dfd495d2e64ee5b92383039619b5dc9f3cd34857577deb4a5",
+  "total_real_heads": 626,
+  "genuine_nominal_neq_delivered_heads": 626,
+  "by_final_status": {
+    "STAGE0_CERT": 162,
+    "STAGE1_CERT": 447,
+    "TIER1_5_GPU_FP32_RESCUE_CERT": 17
+  },
+  "independent_bitmask_untouched_kv_pages": 4831,
+  "common_denom_kv_pages": 10656,
+  "independent_bitmask_untouched_pct": 45.336,
+  "multi_device_rtx3090_vs_rtx3080ti_parity": {
+    "all_8_multi_device_checks_bit_exact": true,
+    "checks": {
+      "g1_d64_parity": {
+        "match": true,
+        "digest": "497ab8259d45d8f6"
+      },
+      "g1_d128_parity": {
+        "match": true,
+        "digest": "c098c9718d26638f"
+      },
+      "sealer_d64_l07_parity": {
+        "match": true,
+        "digest": "05c56ac571c683bd/1ba60ef88de238de"
+      },
+      "sealer_d64_l16_parity": {
+        "match": true,
+        "digest": "31b0c43065d63a7c/db80a388c654968a"
+      },
+      "sealer_d128_3b_32k_parity": {
+        "match": true,
+        "digest": "d1a9bdb09b72f341/06936217f0edd566"
+      },
+      "sealer_d128_7b_32k_parity": {
+        "match": true,
+        "digest": "4dc9a9f088f451ce/8ea7324876344516"
+      },
+      "infer_d64_2files_parity": {
+        "match": true,
+        "digest": "7c92703dbcb2d3de"
+      },
+      "infer_d128_3b7b_parity": {
+        "match": true,
+        "digest": "2a37ec9f937744ea"
+      }
+    }
+  },
+  "desktop_exact_integer_referee": {
+    "counts": {
+      "PASS": 626,
+      "FAIL": 0,
+      "HOLD": 0,
+      "REFUSAL": 0
+    },
+    "precision_bits_histogram": {
+      "64": 626
+    },
+    "all_626_pass": true,
+    "votes_digest_sha256": "20c2af5bc6193e5736827db03db2625767bea38f8577625863bf750c54e51a00"
+  },
+  "cumulative_desktop_referee_real_heads_passed": "3756/3756 (V72.3 + V72.4 + V72.5 + V72.6 + V72.6-v26exp + V72.7-GPU-sealed)",
+  "real_v72_gate": "HOLD (external_observer_custody = MISSING_PENDING_EXTERNAL_CUSTODY)"
+}

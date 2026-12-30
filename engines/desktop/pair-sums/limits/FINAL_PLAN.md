@@ -1,0 +1,5 @@
+# Final optional encoding
+
+The earlier repeated-direction test was read and is now development. The extra packet can encode distinct signed key means using the multiplicities already available at the receiver. Eligibility requires every such mean to be integral. The shorter existing alternative remains available. Keep exactly 64 bytes including the tag. Do not change rounding, tolerance, primary decisions, the limit or the selector after the final panel.
+
+For a final numerical test take 12 streams from `final_panel.py`, with one, two, four or eight independent patterns and two, five or ten occupied coordinates per pattern, allowing overlaps. Use three query directions for each. These 36 observations are separate from the earlier multi-pattern test and the benchmark. Construct each packet before checking any outputs. Count a missing answer as HOLD. Separately test whether the optional data would be available on the main streams. This final test concerns byte limits in a synthetic construction. No system or real-model claims follow.

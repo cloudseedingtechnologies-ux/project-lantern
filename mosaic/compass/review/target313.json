@@ -1,0 +1,392 @@
+{
+  "artifacts": 12,
+  "components": {
+    "arc_blind/deliver": {
+      "digest": "e2bb65a96f268a0f6afa24d01d3b03808bd56f27064f549cec10e8fd0e64b513",
+      "files": 4
+    },
+    "beam_pressure/deliver": {
+      "digest": "41b03ada85666dad984320c1015b62424126a0ab54f1535f59a568d9f19063d7",
+      "files": 17
+    },
+    "breakwater_blind/deliver": {
+      "digest": "a94d6243ce9a46607908f736a95f53178b2035fb9d1c86a9e5f0d627763287e3",
+      "files": 3
+    },
+    "budget480/deliver": {
+      "digest": "1dda2a6f0508320fabed4390f3ff58fceb0533236609567edaddbd8088cda455",
+      "files": 10
+    },
+    "cell_lemma/deliver": {
+      "digest": "ddb3cccf4d308c2fcceaf19903786c38228c743b1cf6eb5abcfb7ea50c96291f",
+      "files": 4
+    },
+    "crest_audit": {
+      "digest": "371113a255c95d6584dbca3ab5bf64b9f0ca414ac93600d49870bda46510be93",
+      "files": 5
+    },
+    "dense_accuracy/deliver": {
+      "digest": "58bf19b5af141d4cd27605d0918c5a70be5140f0d2ec277fe8e1b7170d5f50fb",
+      "files": 29
+    },
+    "dense_blind/deliver": {
+      "digest": "af116606a60d4115844c9d66379e23715eb37f121e1a0dbce95af008fc8b9b0a",
+      "files": 3
+    },
+    "dense_design/deliver": {
+      "digest": "b3c72f080854799514e87baa7f284123df4c6b2b9b9508f2eb7104a493a4a159",
+      "files": 13
+    },
+    "direction_draw/deliver": {
+      "digest": "c1420d22e858e0bf0d4ac6692de62515f3c5f0463d7a1c1f83ae8b62c04d272c",
+      "files": 7
+    },
+    "far_hold/deliver": {
+      "digest": "8af11fe9f906799bbf2035d414f9eb2635b6f93e5c26bcd08181715c5d99ad44",
+      "files": 6
+    },
+    "homogeneous_audit": {
+      "digest": "6696852da71598f43b7a6e718458e0251923ba5ce4b080863ac72c0bb536011b",
+      "files": 5
+    },
+    "homogeneous_audit/medium": {
+      "digest": "2ae28eddf427bf378ecf8071b921ceee3d8e19bc49310ce07bc0eddce352ebb9",
+      "files": 6
+    },
+    "horizon_audit/deliver": {
+      "digest": "d204781599f309cb7ceaa55642dc31f8010313e3e6684775a0a15000766a3633",
+      "files": 10
+    },
+    "meter_speed/deliver": {
+      "digest": "608ba10989514cbfe7f740b1431f7b817a141a43d3b5d1319d7f9ad3c74a42fd",
+      "files": 9
+    },
+    "orbit_split/deliver": {
+      "digest": "7e5a413408761a114795d11ec549f9ff032fd2c3c76e82fee5bbd1203b2b7bbb",
+      "files": 26
+    },
+    "portable": {
+      "digest": "347b012888965b84006f9498b751d49d3f13847895773d4e9ecedc8ed0b39c32",
+      "files": 89
+    },
+    "radial_audit/deliver": {
+      "digest": "307e0104953e48de1200be331ce3c2f1edbbbd4aec8860037b9e8184573e5b45",
+      "files": 8
+    },
+    "radial_audit/parallel": {
+      "digest": "e73c56b2eac429d8c7169086c4872a169490b34a91f77be61cad29579d1deaad",
+      "files": 4
+    },
+    "radial_hold/deliver": {
+      "digest": "77624831968e718e6ec2d0206c4d8ac010953a456778663b4b201dc9609b92d5",
+      "files": 4
+    },
+    "rapid_audit/deliver": {
+      "digest": "30b8b937216f09c135b9078e2ae7f8f675e5ae2c3e708f3ac093cc6b5aaa16cd",
+      "files": 8
+    },
+    "reuse_plan/deliver": {
+      "digest": "9dc0ba16abfdab30b97313aee31018d386a99800403c10f3abebcb5a090e599f",
+      "files": 20
+    },
+    "ripple_audit": {
+      "digest": "22fb84cf31b0f74d86b5044ee8f5ee5738f4cb5293d0db9d1ccdb20e23e0a6f3",
+      "files": 7
+    },
+    "scoped_roll/deliver": {
+      "digest": "2ccdbdf0428c19d86df6ed776e0ad8c543c31066c8eb9883d3acaecdcb378a2b",
+      "files": 4
+    },
+    "sky_referee": {
+      "digest": "5089ddf625dd34fca6d8a6c56f24e73f2b752e4e65aa30eeb42c8d10c08b2bd4",
+      "files": 5
+    },
+    "snapshot50": {
+      "digest": "8922dddc7cee222a05aa204060abceb68019341995548b1baf2fbdad8c1e131a",
+      "files": 14
+    },
+    "snapshot51": {
+      "digest": "bc2a64918a25f9adf3e4bbb4166407a2917f13b81c3962fccbfa489d7b74181a",
+      "files": 14
+    },
+    "snapshot52": {
+      "digest": "351874a6481bbf50bba3ee15e9a20bd420b7b0c421652973bec82677c1007cc5",
+      "files": 16
+    },
+    "stripe_study/deliver": {
+      "digest": "50996d9568301542ee6230752b03284ce57523f51a61c9b23067cfc605d8ca2c",
+      "files": 28
+    },
+    "summit_blind/deliver": {
+      "digest": "d52d94996d6f4ed905719184ba552009ff0547fb7ef22871bfefb8c8c24095bb",
+      "files": 3
+    },
+    "tide_audit": {
+      "digest": "5d95c617f2346d63c68c542e54aab0bc60f64abe17e5894f4f2290d7d9fd625d",
+      "files": 5
+    },
+    "valley_blind/deliver": {
+      "digest": "51e51e5b2a83219424d572ad7695c2b3d4b72caf3365d1396c08008375e36353",
+      "files": 3
+    }
+  },
+  "elapsed_s": 273.573,
+  "jobs": 1,
+  "manifest": {
+    "checkpoints": {},
+    "digest": "f7d704e7012d30964d9cf932acf9c32a7cdf6be510905c29c5792e13057a3724",
+    "files": 1255
+  },
+  "platform": "Linux",
+  "python": "3.13.5",
+  "scope": "targeted",
+  "scope_note": "Full regenerates all primary physical inputs and per-method ledgers, checks captured controls and recreates the comparison tables. Panel mode regenerates its panel and checks its physical calls and side evidence. Targeted mode checks all archived inputs, regenerates Tide and Harbor on Valley and Breakwater and recomputes the main study tables. Timings are historical.",
+  "status": "PASS",
+  "steps": {
+    "balign": {
+      "args": [
+        "after13/valign.py",
+        "work/fbreakwater",
+        "logs/prebreakwater.out"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.084,
+      "stdout_sha256": "ccbb55c3e94c1be6bb3c5b608966932f899ba7926055554320d23cc7e29018d7"
+    },
+    "board": {
+      "args": [
+        "harbor15/board.py",
+        "work",
+        "work/board"
+      ],
+      "cwd": ".",
+      "elapsed_s": 22.576,
+      "stdout_sha256": "ff15d942c93a3e7d0f86cc11992c74d3aba0217e5e2060ad48a46506a559081b"
+    },
+    "clock13report": {
+      "args": [
+        "delivery10/clock_table.py",
+        "work/fmain",
+        "work/zmain",
+        "logs/clocks13.out"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.069,
+      "stdout_sha256": "de88796e188a9ac44f7c97a7eb92cc2a254f569088a2888cd7004597424b0b28"
+    },
+    "clock15": {
+      "args": [
+        "meter_speed/deliver/bench.py",
+        "summarize",
+        "orig/controls/bench15.out"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.271,
+      "stdout_sha256": "83729d058ab4cff8b2728db7e7d972e0a23ecb2ed32c1988f948c304ce7b5ac0"
+    },
+    "freeze": {
+      "args": [
+        "harbor15/lock15.py",
+        "check"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.257,
+      "stdout_sha256": "6860b1a6c96d5dcae446dd25cf953341162f073ae68597f9ee68f669193d3a3d"
+    },
+    "habreakwater": {
+      "args": [
+        "after13/harborcheck.py",
+        "work/fbreakwater",
+        "work/zbreakwater",
+        "work/qbreakwater",
+        "work/rvbreakwater",
+        "work/habreakwater"
+      ],
+      "cwd": ".",
+      "elapsed_s": 54.549,
+      "stdout_sha256": "c59494b3b9f1635ee46a450ab47dcc28882599b1d5628530ebb4d1caed5d8ef2"
+    },
+    "havalley": {
+      "args": [
+        "after13/harborcheck.py",
+        "work/fvalley",
+        "work/zvalley",
+        "work/qvalley",
+        "work/rvvalley",
+        "work/havalley"
+      ],
+      "cwd": ".",
+      "elapsed_s": 41.121,
+      "stdout_sha256": "5128f761f9b89e78b6cbc4b729879c6d9e0dda865a9dadd792635e8f09bc8f37"
+    },
+    "hide": {
+      "args": [
+        "harbor15/nohelper.py",
+        "work"
+      ],
+      "cwd": ".",
+      "elapsed_s": 6.085,
+      "stdout_sha256": "0edbc441c7ef6459468c42110a23c37268a140497992f89855ebb2117f5c67aa"
+    },
+    "newcert": {
+      "args": [
+        "after13/contact_check.py",
+        "work",
+        "breakwater"
+      ],
+      "cwd": ".",
+      "elapsed_s": 5.251,
+      "stdout_sha256": "02ce37d2c4c2df0df7e9e5d306718487b4ab845e486079eaf1026359e0f12e7f"
+    },
+    "pairs15": {
+      "args": [
+        "harbor15/pairs.py",
+        "work/fbreakwater"
+      ],
+      "cwd": ".",
+      "elapsed_s": 3.023,
+      "stdout_sha256": "a851e22a0c2c4c9338dca466d40d4589b8fd6119738524c0acda6a997b7fff01"
+    },
+    "panel15": {
+      "args": [
+        "harbor15/address_report.py",
+        "work"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.152,
+      "stdout_sha256": "cbdbfc3914dd8fdcf683ddd91c8b04c5591a2587c59893442cc5534ac69e1552"
+    },
+    "prebreakwater": {
+      "args": [
+        "harbor15/challenge.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 2.913,
+      "stdout_sha256": "e4f24213b652925c300be92121709b106c9b8b9fc3b426bf1964420ff981b1da"
+    },
+    "prefixes": {
+      "args": [
+        "delivery10/prefixes.py",
+        "work"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.054,
+      "stdout_sha256": "1a559249231659ca712cb6873a60c08d9202bfbd56905d99bfbd8d637775d343"
+    },
+    "prevalley": {
+      "args": [
+        "after13/valley.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 2.07,
+      "stdout_sha256": "cc8c88967ca94ddea68d4454dcb948d2492c2689a689165d90d6b5ad7e19a0c9"
+    },
+    "rtbreakwater": {
+      "args": [
+        "delivery10/refcheck.py",
+        "work/fbreakwater"
+      ],
+      "cwd": ".",
+      "elapsed_s": 1.404,
+      "stdout_sha256": "096d90c81ec6aa1a2478683b34b7accf319e3dc324b773aad18e73ab76f7dc00"
+    },
+    "rtvalley": {
+      "args": [
+        "delivery10/refcheck.py",
+        "work/fvalley"
+      ],
+      "cwd": ".",
+      "elapsed_s": 1.262,
+      "stdout_sha256": "32e2ff608a9ab8840886f2902ff5ad3471eedac1f91727654399c0a733e120be"
+    },
+    "smoke": {
+      "args": [
+        "portable/smoke.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 8.813,
+      "stdout_sha256": "fd7f49802a037fd6676a9e4a986063d058c0a831ecca067d06e95165ef4aaa02"
+    },
+    "sprint_peer": {
+      "args": [
+        "meter_speed/deliver/verify_sprint.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 8.734,
+      "stdout_sha256": "7d260ade136589d6e16b58e52dbe83b4658da1469aabcf74df7c95b466d11670"
+    },
+    "tab15": {
+      "args": [
+        "delivery10/tables.py",
+        "work",
+        "work/tab15",
+        "pa0",
+        "pa1",
+        "pa2",
+        "orbit",
+        "ext",
+        "controls",
+        "main",
+        "angles",
+        "radial",
+        "reserve",
+        "fog",
+        "arcs",
+        "sky",
+        "valley",
+        "breakwater"
+      ],
+      "cwd": ".",
+      "elapsed_s": 27.517,
+      "stdout_sha256": "f8e7d0d02a4dcfe366f208ef78b5d1db61d91ea2db4d0589ed5682b97d709567"
+    },
+    "tdbreakwater": {
+      "args": [
+        "after13/tidetest.py",
+        "work/fbreakwater",
+        "work/zbreakwater",
+        "work/qbreakwater",
+        "work/rvbreakwater",
+        "work/tdbreakwater"
+      ],
+      "cwd": ".",
+      "elapsed_s": 50.08,
+      "stdout_sha256": "ef858ed82fd35a7da73d18fc3ed5072e10adec835fb532638828e04e57abc4a6"
+    },
+    "tdvalley": {
+      "args": [
+        "after13/tidetest.py",
+        "work/fvalley",
+        "work/zvalley",
+        "work/qvalley",
+        "work/rvvalley",
+        "work/tdvalley"
+      ],
+      "cwd": ".",
+      "elapsed_s": 35.857,
+      "stdout_sha256": "63b397615f7807e7bf1f5e3f49ff025426952098914c071fd6cad1a650622f5b"
+    },
+    "valign": {
+      "args": [
+        "after13/valign.py",
+        "work/fvalley",
+        "logs/prevalley.out"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.079,
+      "stdout_sha256": "fd51a0cea470524b387c6792e0a852605a8554592239fe58d1cb8efee9280336"
+    }
+  },
+  "stored_decisions": 67181,
+  "table_groups": {
+    "board": 6,
+    "tab15": 11
+  },
+  "table_matches": 17,
+  "verification_groups": {
+    "habreakwater": 3,
+    "havalley": 3,
+    "tdbreakwater": 3,
+    "tdvalley": 3
+  }
+}

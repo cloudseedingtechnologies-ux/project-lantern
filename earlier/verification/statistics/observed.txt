@@ -1,0 +1,12 @@
+n 512 empirical late limit 5 one-sided 95% upper for late fraction 2.042288269% largest late count giving upper <= 1% 1
+n 1000 empirical late limit 10 one-sided 95% upper for late fraction 1.690317512% largest late count giving upper <= 1% 4
+n 10000 empirical late limit 100 one-sided 95% upper for late fraction 1.179723397% largest late count giving upper <= 1% 83
+true late 0.005 chance time quantile clears in one run 98.653099067% all 6 independent 92.185877883%
+true late 0.01 chance time quantile clears in one run 58.304080330% all 6 independent 3.928200946%
+true late 0.011 chance time quantile clears in one run 45.922798481% all 6 independent 0.937929236%
+6/6 successful independent sessions, one-sided 95% lower pass probability 60.696223100%
+median range coverage (6 independent continuous draws) 31/32
+max positive QPS delta ratio over matched, qualified baseline 1/99
+slow 1000 p99_ns 1792000 drain_ns 800000 in_window 999 correct_QPS 999.200639 outstanding (delta, mean change, end) (0, Fraction(2, 5), 1) waiting (0, Fraction(2, 5), 0) run_time_screens_2ms True
+slow 10000 p99_ns 8920000 drain_ns 8000000 in_window 9992 correct_QPS 999.200639 outstanding (delta, mean change, end) (5, Fraction(1249001, 312500), 8) waiting (5, Fraction(1249001, 312500), 7) run_time_screens_2ms False
+phase 1000 p99_ns 100000 drain_ns 50000 in_window 999 correct_QPS 999.950002 outstanding (delta, mean change, end) (1, Fraction(0, 1), 1) waiting (0, Fraction(0, 1), 0) run_time_screens_2ms False

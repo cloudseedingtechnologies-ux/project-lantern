@@ -1,0 +1,562 @@
+[
+  {
+    "fingerprint_ns": 11921605,
+    "key": [
+      "initial",
+      "coherent",
+      64
+    ],
+    "seal_ns": 102404388,
+    "trial_ns": 113648405
+  },
+  {
+    "fingerprint_ns": 11564369,
+    "key": [
+      "initial",
+      "coherent",
+      128
+    ],
+    "seal_ns": 133949584,
+    "trial_ns": 143776173
+  },
+  {
+    "fingerprint_ns": 13090613,
+    "key": [
+      "initial",
+      "coherent",
+      256
+    ],
+    "seal_ns": 186838211,
+    "trial_ns": 167487330
+  },
+  {
+    "fingerprint_ns": 12235965,
+    "key": [
+      "initial",
+      "coherent",
+      512
+    ],
+    "seal_ns": 294197270,
+    "trial_ns": 198588776
+  },
+  {
+    "fingerprint_ns": 10270896,
+    "key": [
+      "initial",
+      "signed",
+      64
+    ],
+    "seal_ns": 105017003,
+    "trial_ns": 108600263
+  },
+  {
+    "fingerprint_ns": 11888651,
+    "key": [
+      "initial",
+      "signed",
+      128
+    ],
+    "seal_ns": 133925027,
+    "trial_ns": 142436761
+  },
+  {
+    "fingerprint_ns": 11823844,
+    "key": [
+      "initial",
+      "signed",
+      256
+    ],
+    "seal_ns": 199431751,
+    "trial_ns": 190342089
+  },
+  {
+    "fingerprint_ns": 11920493,
+    "key": [
+      "initial",
+      "signed",
+      512
+    ],
+    "seal_ns": 300723622,
+    "trial_ns": 253619909
+  },
+  {
+    "fingerprint_ns": 11442046,
+    "key": [
+      "initial",
+      "paired",
+      64
+    ],
+    "seal_ns": 79159239,
+    "trial_ns": 109344389
+  },
+  {
+    "fingerprint_ns": 11964941,
+    "key": [
+      "initial",
+      "paired",
+      128
+    ],
+    "seal_ns": 109543145,
+    "trial_ns": 147105214
+  },
+  {
+    "fingerprint_ns": 12437534,
+    "key": [
+      "initial",
+      "paired",
+      256
+    ],
+    "seal_ns": 163608369,
+    "trial_ns": 189578217
+  },
+  {
+    "fingerprint_ns": 12438003,
+    "key": [
+      "initial",
+      "paired",
+      512
+    ],
+    "seal_ns": 253461634,
+    "trial_ns": 272577700
+  },
+  {
+    "fingerprint_ns": 12227123,
+    "key": [
+      "plain",
+      "coherent",
+      128
+    ],
+    "seal_ns": 147756184,
+    "trial_ns": 154071857
+  },
+  {
+    "fingerprint_ns": 12270550,
+    "key": [
+      "plain",
+      "coherent",
+      512
+    ],
+    "seal_ns": 347422939,
+    "trial_ns": 208879164
+  },
+  {
+    "fingerprint_ns": 12194457,
+    "key": [
+      "plain",
+      "signed",
+      128
+    ],
+    "seal_ns": 153053474,
+    "trial_ns": 173542584
+  },
+  {
+    "fingerprint_ns": 12903467,
+    "key": [
+      "plain",
+      "signed",
+      512
+    ],
+    "seal_ns": 363165684,
+    "trial_ns": 273766019
+  },
+  {
+    "fingerprint_ns": 11790652,
+    "key": [
+      "plain",
+      "paired",
+      128
+    ],
+    "seal_ns": 118984845,
+    "trial_ns": 178154184
+  },
+  {
+    "fingerprint_ns": 12083727,
+    "key": [
+      "plain",
+      "paired",
+      512
+    ],
+    "seal_ns": 305722567,
+    "trial_ns": 296937267
+  },
+  {
+    "fingerprint_ns": 13217881,
+    "key": [
+      "two_cell",
+      "coherent",
+      128
+    ],
+    "seal_ns": 184489105,
+    "trial_ns": 192534044
+  },
+  {
+    "fingerprint_ns": 13159296,
+    "key": [
+      "two_cell",
+      "coherent",
+      512
+    ],
+    "seal_ns": 371347616,
+    "trial_ns": 218529192
+  },
+  {
+    "fingerprint_ns": 12202963,
+    "key": [
+      "two_cell",
+      "signed",
+      128
+    ],
+    "seal_ns": 188890108,
+    "trial_ns": 174814429
+  },
+  {
+    "fingerprint_ns": 14268255,
+    "key": [
+      "two_cell",
+      "signed",
+      512
+    ],
+    "seal_ns": 404999184,
+    "trial_ns": 267282002
+  },
+  {
+    "fingerprint_ns": 12319133,
+    "key": [
+      "two_cell",
+      "paired",
+      128
+    ],
+    "seal_ns": 145422881,
+    "trial_ns": 165002065
+  },
+  {
+    "fingerprint_ns": 12896778,
+    "key": [
+      "two_cell",
+      "paired",
+      512
+    ],
+    "seal_ns": 326337642,
+    "trial_ns": 258066250
+  },
+  {
+    "fingerprint_ns": 12935437,
+    "key": [
+      "original",
+      23301,
+      512
+    ],
+    "seal_ns": 276780038,
+    "trial_ns": 259147239
+  },
+  {
+    "fingerprint_ns": 12236014,
+    "key": [
+      "permuted",
+      23301,
+      512
+    ],
+    "seal_ns": 259200048,
+    "trial_ns": 258709396
+  },
+  {
+    "fingerprint_ns": 13005992,
+    "key": [
+      "original",
+      23302,
+      512
+    ],
+    "seal_ns": 264889785,
+    "trial_ns": 267124054
+  },
+  {
+    "fingerprint_ns": 13020366,
+    "key": [
+      "permuted",
+      23302,
+      512
+    ],
+    "seal_ns": 258121883,
+    "trial_ns": 266667535
+  },
+  {
+    "fingerprint_ns": 12274356,
+    "key": [
+      "original",
+      23303,
+      512
+    ],
+    "seal_ns": 262303136,
+    "trial_ns": 271274224
+  },
+  {
+    "fingerprint_ns": 12479187,
+    "key": [
+      "permuted",
+      23303,
+      512
+    ],
+    "seal_ns": 260598848,
+    "trial_ns": 295558322
+  },
+  {
+    "fingerprint_ns": 13876975,
+    "key": [
+      "original",
+      23304,
+      512
+    ],
+    "seal_ns": 348428689,
+    "trial_ns": 261205246
+  },
+  {
+    "fingerprint_ns": 12889564,
+    "key": [
+      "permuted",
+      23304,
+      512
+    ],
+    "seal_ns": 266751782,
+    "trial_ns": 266637365
+  },
+  {
+    "fingerprint_ns": 17072958,
+    "key": [
+      "original",
+      372810,
+      512
+    ],
+    "seal_ns": 292928266,
+    "trial_ns": 231304682
+  },
+  {
+    "fingerprint_ns": 12316391,
+    "key": [
+      "permuted",
+      372810,
+      512
+    ],
+    "seal_ns": 294121301,
+    "trial_ns": 203058683
+  },
+  {
+    "fingerprint_ns": 12194673,
+    "key": [
+      "original",
+      372811,
+      512
+    ],
+    "seal_ns": 298185762,
+    "trial_ns": 210182783
+  },
+  {
+    "fingerprint_ns": 12144890,
+    "key": [
+      "permuted",
+      372811,
+      512
+    ],
+    "seal_ns": 307252772,
+    "trial_ns": 222234254
+  },
+  {
+    "fingerprint_ns": 12888028,
+    "key": [
+      "original",
+      372812,
+      512
+    ],
+    "seal_ns": 296332835,
+    "trial_ns": 293731419
+  },
+  {
+    "fingerprint_ns": 12412987,
+    "key": [
+      "permuted",
+      372812,
+      512
+    ],
+    "seal_ns": 522329531,
+    "trial_ns": 208218959
+  },
+  {
+    "fingerprint_ns": 12540676,
+    "key": [
+      "original",
+      372813,
+      512
+    ],
+    "seal_ns": 346688973,
+    "trial_ns": 243552274
+  },
+  {
+    "fingerprint_ns": 12714302,
+    "key": [
+      "permuted",
+      372813,
+      512
+    ],
+    "seal_ns": 514930098,
+    "trial_ns": 202433572
+  },
+  {
+    "fingerprint_ns": 13581654,
+    "key": [
+      "original",
+      372820,
+      512
+    ],
+    "seal_ns": 314079583,
+    "trial_ns": 262617786
+  },
+  {
+    "fingerprint_ns": 14046728,
+    "key": [
+      "permuted",
+      372820,
+      512
+    ],
+    "seal_ns": 326738903,
+    "trial_ns": 256335326
+  },
+  {
+    "fingerprint_ns": 12425111,
+    "key": [
+      "original",
+      372821,
+      512
+    ],
+    "seal_ns": 303073763,
+    "trial_ns": 259259411
+  },
+  {
+    "fingerprint_ns": 12113108,
+    "key": [
+      "permuted",
+      372821,
+      512
+    ],
+    "seal_ns": 311575631,
+    "trial_ns": 257123964
+  },
+  {
+    "fingerprint_ns": 13158436,
+    "key": [
+      "original",
+      372822,
+      512
+    ],
+    "seal_ns": 309331190,
+    "trial_ns": 277911368
+  },
+  {
+    "fingerprint_ns": 16002426,
+    "key": [
+      "permuted",
+      372822,
+      512
+    ],
+    "seal_ns": 330898782,
+    "trial_ns": 276858336
+  },
+  {
+    "fingerprint_ns": 12290015,
+    "key": [
+      "original",
+      372823,
+      512
+    ],
+    "seal_ns": 318679316,
+    "trial_ns": 270396275
+  },
+  {
+    "fingerprint_ns": 12544055,
+    "key": [
+      "permuted",
+      372823,
+      512
+    ],
+    "seal_ns": 326820240,
+    "trial_ns": 272940128
+  },
+  {
+    "fingerprint_ns": 17463952,
+    "key": [
+      "original",
+      372830,
+      512
+    ],
+    "seal_ns": 289736782,
+    "trial_ns": 291059930
+  },
+  {
+    "fingerprint_ns": 12989979,
+    "key": [
+      "permuted",
+      372830,
+      512
+    ],
+    "seal_ns": 281980157,
+    "trial_ns": 278442848
+  },
+  {
+    "fingerprint_ns": 18654153,
+    "key": [
+      "original",
+      372831,
+      512
+    ],
+    "seal_ns": 292187917,
+    "trial_ns": 293740448
+  },
+  {
+    "fingerprint_ns": 13075390,
+    "key": [
+      "permuted",
+      372831,
+      512
+    ],
+    "seal_ns": 277239898,
+    "trial_ns": 320386207
+  },
+  {
+    "fingerprint_ns": 12940058,
+    "key": [
+      "original",
+      372832,
+      512
+    ],
+    "seal_ns": 319356089,
+    "trial_ns": 282723143
+  },
+  {
+    "fingerprint_ns": 13271413,
+    "key": [
+      "permuted",
+      372832,
+      512
+    ],
+    "seal_ns": 274406173,
+    "trial_ns": 281405679
+  },
+  {
+    "fingerprint_ns": 14138629,
+    "key": [
+      "original",
+      372833,
+      512
+    ],
+    "seal_ns": 272585293,
+    "trial_ns": 299745389
+  },
+  {
+    "fingerprint_ns": 14196321,
+    "key": [
+      "permuted",
+      372833,
+      512
+    ],
+    "seal_ns": 288220471,
+    "trial_ns": 292310836
+  }
+]

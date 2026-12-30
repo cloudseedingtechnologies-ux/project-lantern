@@ -1,0 +1,49 @@
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\DD}{\overline D}
+\newcommand{\NN}{\overline N}
+\newcommand{\cp}{\mathcal C}
+\newcommand{\RN}{\operatorname{RN}}
+\newcommand{\V}{\mathcal V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\bit}{\operatorname{bitlen}}
+\newcommand{\gapline}{\vfil{\color[gray]{.71}\hrule height .38pt}\vfil}
+\newcommand{\row}[1]{\setbox0=\hbox{$\displaystyle #1$}\ifdim\wd0>\linewidth\errmessage{Equation too wide}\fi\hbox to\linewidth{\hfil\box0\hfil}\vfil}
+\newcommand{\hero}[1]{{\fontsize{14.4}{17}\selectfont\row{#1}}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-2pt\relax{\offinterlineskip
+\fontsize{11.8}{14}\selectfont\vfil
+\newcommand{\bfq}{\mathrm{BF16}}
+\hero{X=e^{|T|/2^{149}},\quad y=2^{-133}\frac{N(X)}{D(X)},\quad Z=2^{133}z,\quad z\in(\FF_{\bfq}\cap[-1,1])^{64},\quad\varepsilon=\frac1{10}}
+\hero{P_Z=\n N_2^2-100\n{N-ZD}_2^2,\qquad P_Z(X)\ge0\iff10\n{z-y}_2\le\n y_2}
+\hero{\eta=\frac1{10}-3\cdot10^{-13},\quad y\ne0,\quad\min_{v\in\FF_{\bfq}^{64}}\n{v-y}_2\le\eta\n y_2\quad\Longrightarrow\quad 10\lceil R\rceil+11B\le\lfloor C\rfloor}
+\gapline
+\row{1\le\sum_i c_i\le2^{16},\quad c_i\in\mathbb N_{>0},\quad j_i\in[-144,0]\cap\mathbb Z,\quad b_i\in\{0,\ldots,6\},\quad |T|\le2^{149},\ T\in\mathbb Z,\quad v_i\in(\FF_{\bfq}\cap[-1,1])^{64}}
+\row{\tilde b_i=b_i\mathbf1_{T\ge0}+(6-b_i)\mathbf1_{T<0},\qquad(D,N)(x)=\sum_i c_i\,2^{144+j_i}x^{\tilde b_i}(1,2^{133}v_i),\qquad \deg P_Z\le12,\quad\sum_j|[x^j]P_Z|<2^{601}}
+\row{Q=2^{184},\quad Q\le\ell\le QX\le h\le3Q,\quad Q\le c\le3Q,\quad\max(c-\ell,h-c)\le11,\quad \ell\le c\le h,\quad y_c=2^{-133}N(c/Q)/D(c/Q),\quad z=\RN_{\bfq}(y_c)}
+\row{H=2^{96},\quad S=2^{133}H,\quad u=\lfloor S y_c\rfloor,\quad C=\n u_2,\quad R=\n{u-HZ}_2,\quad \n{y-y_c}_2\le24\left|\log\frac{QX}c\right|\le264/Q,\quad\n{u-Sy}_2\le B=8+264\cdot2^{45}}
+\row{(1-10\eta)\frac{10H}{11}\ge22B+11,\qquad 10\lceil R\rceil+11B\le\lfloor C\rfloor\quad\Longrightarrow\quad 10S\n{z-y}_2\le10(R+B)\le C-B\le S\n y_2}
+\gapline
+\row{T\ne0,\quad 0\not\equiv P\in\mathbb Z[x],\quad\deg P\le12,\quad r=1+\mathbf1_{2c\ge3Q},\quad\sigma=\operatorname{sgn}(X-r),\quad U=\sigma(X-r)>0,\quad P(r+\sigma U)=U^m g(U),\quad g(0)\ne0}
+\row{p=2^{24}\RN_{\mathbb Z}(c/2^{24}),\quad u_0=\sigma(p/Q-r),\quad [a,b]=\sigma[\ell-p,h-p],\quad \rho=\max(|a|,|b|),\quad Q(U-u_0)\in[a,b]}
+\row{|V-Q^2g(u_0)|\le6,\quad |W-Q^2g'(u_0)|\le6,\quad |u_0|\vee|U|\le1,\qquad E=6+\lceil6\rho/Q\rceil+\rho^2\sum_{j\ge2}\binom j2|g_j|}
+\hero{V+\left\lfloor\frac{\min(Wa,Wb)}Q\right\rfloor-E\le Q^2g(U)\le V+\left\lceil\frac{\max(Wa,Wb)}Q\right\rceil+E}
+\gapline
+\row{h_k=kN-10ZD,\qquad 11P_Z=20D\langle Z,h_{11}\rangle-9\n{h_{11}}_2^2,\qquad 9P_Z=-20D\langle Z,h_9\rangle-11\n{h_9}_2^2}
+\row{i\in\operatorname*{arg\,max}_j|Z_j|,\quad a/b=\operatorname{LastCF}_{b\le2^{16}}\left(\frac{N_i(c/Q)}{D(c/Q)}\right),\quad v=\operatorname{prim}(bN_i-aD),\quad P_Z=vq\ \Longrightarrow\ \operatorname{sgn}P_Z(X)=\operatorname{sgn}v(X)\operatorname{sgn}q(X)}
+\row{T\ne0,\quad F\in\mathbb Z[x]\setminus\{0\}\ \Longrightarrow\ F(X)\ne0,\qquad P_Z=\lambda F^2G\ \Longrightarrow\ \operatorname{sgn}P_Z(X)=\operatorname{sgn}(\lambda G(X))}
+\row{z_*=\RN_{\bfq}(y),\quad Z_*=2^{133}z_*,\qquad\exists z'\in\FF_{\bfq}^{64}\ \ 10\n{z'-y}_2\le\n y_2\quad\iff\quad P_{Z_*}(X)\ge0,\qquad p_k=184\cdot2^k}
+\gapline
+\row{T=2^{149},\quad m=\lfloor Qe\rfloor,\quad K=\lfloor 2^{200}e\rfloor,\qquad \frac mQ<\frac K{2^{200}}<e<\frac{K+1}{2^{200}}<\frac{m+1}Q}
+\row{k\in\{K,K+1\},\quad H_k(x)=x+\sum_{i:\,\operatorname{bit}_i(k)=1}2^{\min(0,i-144)},\quad Y_k(x)=\frac{10H_k(x)+2^{56}x-k\,2^{-144}}{11H_k(x)}}
+\row{x\in[m/Q,(m+1)/Q]\quad\Longrightarrow\quad \big(10|1-Y_k(x)|\le|Y_k(x)|\quad\iff\quad 2^{200}x\ge k\big)}
+\vfil}
+\end{document}

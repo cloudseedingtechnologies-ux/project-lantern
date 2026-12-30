@@ -1,0 +1,226 @@
+{
+  "checks": {
+    "constant": 15,
+    "corner_comparisons": 8192,
+    "dev_boxes": 206,
+    "extremes": 2056,
+    "midpoints": 32512,
+    "referee": 33,
+    "weights": 4097,
+    "withdrawal_tests": 80
+  },
+  "rom": "04efe285eb4f016b80ca50886b08d0b9005f05ec007b58e19217de3f67fa075a",
+  "widths": {
+    "chord": {
+      "state_bits": {
+        "count": 22,
+        "second_sums": 36,
+        "sum_per_axis": 29
+      },
+      "work_bits": {
+        "conservative_box_correction": 165,
+        "covariance_numerator": 186,
+        "covariance_radicand": 369,
+        "rounded_root_square": 369,
+        "secant_correction": 184,
+        "secant_terms": 172
+      }
+    },
+    "grids": [
+      {
+        "degree": 6,
+        "gate_bits": {
+          "finite_range": {
+            "squared_left": 884,
+            "squared_right": 878
+          },
+          "unit_range": {
+            "squared_left": 630,
+            "squared_right": 622
+          }
+        },
+        "histogram": {
+          "bytes_per_bin": 64,
+          "max_abs_delta": 32,
+          "state_bits": {
+            "count": 22,
+            "delta_sum": 27,
+            "delta_value_sum": 34,
+            "square_sum": 32,
+            "value_endpoint": 9,
+            "value_sum": 29
+          },
+          "work_bits": {
+            "combined_before_rounding": 183,
+            "first_order": 172,
+            "second_order": 180
+          }
+        },
+        "histogram_data_bytes": 448,
+        "moment_data_bytes": 440,
+        "moment_state_bits": [
+          {
+            "mass": 22,
+            "value": 29
+          },
+          {
+            "mass": 29,
+            "value": 36
+          },
+          {
+            "mass": 37,
+            "value": 44
+          },
+          {
+            "mass": 44,
+            "value": 51
+          },
+          {
+            "mass": 51,
+            "value": 58
+          },
+          {
+            "mass": 58,
+            "value": 65
+          },
+          {
+            "mass": 64,
+            "value": 71
+          },
+          {
+            "mass": 69,
+            "value": 76
+          }
+        ],
+        "numerator_scale": 133879089789354441808281600,
+        "raw_product_bounds": [
+          1,
+          224,
+          43008,
+          6881280,
+          880803840,
+          84557168640,
+          5411658792960,
+          173173081374720
+        ],
+        "work_bits": {
+          "before_division": 261,
+          "denominator": 88,
+          "endpoint_product": 186,
+          "forward_differences": 141,
+          "gate_argument": 442,
+          "interval_D": 167,
+          "interval_N": 174,
+          "midpoint_comparison": 438,
+          "priority": 178,
+          "scaled_coefficient": 175,
+          "transient_replace_sum": 176
+        }
+      },
+      {
+        "degree": 7,
+        "gate_bits": {
+          "finite_range": {
+            "squared_left": 886,
+            "squared_right": 879
+          },
+          "unit_range": {
+            "squared_left": 632,
+            "squared_right": 623
+          }
+        },
+        "histogram": {
+          "bytes_per_bin": 64,
+          "max_abs_delta": 16,
+          "state_bits": {
+            "count": 22,
+            "delta_sum": 26,
+            "delta_value_sum": 33,
+            "square_sum": 30,
+            "value_endpoint": 9,
+            "value_sum": 29
+          },
+          "work_bits": {
+            "combined_before_rounding": 183,
+            "first_order": 172,
+            "second_order": 178
+          }
+        },
+        "histogram_data_bytes": 512,
+        "moment_data_bytes": 500,
+        "moment_state_bits": [
+          {
+            "mass": 22,
+            "value": 29
+          },
+          {
+            "mass": 29,
+            "value": 36
+          },
+          {
+            "mass": 37,
+            "value": 44
+          },
+          {
+            "mass": 45,
+            "value": 52
+          },
+          {
+            "mass": 52,
+            "value": 59
+          },
+          {
+            "mass": 59,
+            "value": 66
+          },
+          {
+            "mass": 65,
+            "value": 72
+          },
+          {
+            "mass": 70,
+            "value": 77
+          },
+          {
+            "mass": 74,
+            "value": 81
+          }
+        ],
+        "numerator_scale": 1507645899890367707813511168000,
+        "raw_product_bounds": [
+          1,
+          240,
+          49920,
+          8785920,
+          1265172480,
+          141699317760,
+          11335945420800,
+          544125380198400,
+          8706006083174400
+        ],
+        "work_bits": {
+          "before_division": 275,
+          "denominator": 102,
+          "endpoint_product": 194,
+          "forward_differences": 142,
+          "gate_argument": 443,
+          "interval_D": 168,
+          "interval_N": 175,
+          "midpoint_comparison": 439,
+          "priority": 178,
+          "scaled_coefficient": 183,
+          "transient_replace_sum": 177
+        }
+      }
+    ],
+    "key_and_value_bound": 128,
+    "max_abs_query": 16,
+    "max_tokens": 1048576,
+    "rom": {
+      "horner_divisor": 17,
+      "horner_product": 178,
+      "horner_sum": 167,
+      "table_endpoint": 135
+    }
+  }
+}

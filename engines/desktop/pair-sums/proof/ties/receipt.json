@@ -1,0 +1,70 @@
+{
+  "expectation": {
+    "even_largest_eigenvalue_of_expectation": "208/363",
+    "even_mean": "1/33",
+    "ratio": "307/13",
+    "same_second_moment": "17/33",
+    "upper_largest_eigenvalue_of_expectation": "4912/363",
+    "upper_mean": "-5/11"
+  },
+  "pairs_per_trial": 256,
+  "scope": "Synthetic opposite pairs, uniform integer values, four bits",
+  "trials": [
+    {
+      "even_ties": {
+        "lower_integer": 269,
+        "trace": 8415,
+        "upper_integer": 294
+      },
+      "proved_lower_ratio": "3365/294",
+      "seed": 71233,
+      "upper_ties": {
+        "lower_integer": 3365,
+        "trace": 8415,
+        "upper_integer": 3366
+      }
+    },
+    {
+      "even_ties": {
+        "lower_integer": 250,
+        "trace": 8320,
+        "upper_integer": 290
+      },
+      "proved_lower_ratio": "3333/290",
+      "seed": 71234,
+      "upper_ties": {
+        "lower_integer": 3333,
+        "trace": 8320,
+        "upper_integer": 3334
+      }
+    },
+    {
+      "even_ties": {
+        "lower_integer": 250,
+        "trace": 8380,
+        "upper_integer": 275
+      },
+      "proved_lower_ratio": "3394/275",
+      "seed": 71235,
+      "upper_ties": {
+        "lower_integer": 3394,
+        "trace": 8380,
+        "upper_integer": 3395
+      }
+    },
+    {
+      "even_ties": {
+        "lower_integer": 251,
+        "trace": 8409,
+        "upper_integer": 284
+      },
+      "proved_lower_ratio": "1727/142",
+      "seed": 71236,
+      "upper_ties": {
+        "lower_integer": 3454,
+        "trace": 8409,
+        "upper_integer": 3455
+      }
+    }
+  ]
+}

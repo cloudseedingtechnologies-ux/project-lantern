@@ -1,0 +1,389 @@
+{
+  "bounds": {
+    "compact_scratch_with_second_packet": 47106,
+    "max_packet_bytes": 7680,
+    "one_direction_all_lanes_upper": 906326,
+    "raw_residual_sum_absolute_limit": 1073741824,
+    "sign_uncertainty_limit": 72057594037927936
+  },
+  "encoding": {
+    "half_masks_at_radius8": 512,
+    "interface_calls": 8832,
+    "opposite_copy_checks": 128
+  },
+  "extremes": [
+    {
+      "mult": 492,
+      "ray": [
+        1,
+        0
+      ],
+      "span": 256,
+      "width": 1000
+    },
+    {
+      "mult": 492,
+      "ray": [
+        1,
+        -1
+      ],
+      "span": 512,
+      "width": 1000
+    },
+    {
+      "mult": 492,
+      "ray": [
+        15,
+        -1
+      ],
+      "span": 4096,
+      "width": 1000
+    }
+  ],
+  "powers": {
+    "maximum_power_ticks_upper": 4373412,
+    "maximum_seed_millionths_of_tick": 1010956,
+    "mult": 492,
+    "powers": 25600,
+    "result_bits": 972,
+    "steps": 32
+  },
+  "runs": {
+    "mid": {
+      "after": [
+        [
+          0,
+          257,
+          9,
+          0,
+          1,
+          2,
+          41347
+        ]
+      ],
+      "alternative": false,
+      "before": [],
+      "bill": {
+        "additional": 379452,
+        "denied": null,
+        "mult": 491,
+        "packet": "184bcc22341e60d0bc10e1a2e9756a10498184f0e425563a500f6394bac8d305",
+        "plus": 1,
+        "prior": 33037,
+        "radials": [
+          [
+            0,
+            1,
+            0,
+            "complete",
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 412489,
+        "used": 231,
+        "width": 971
+      },
+      "consumer_calls": 384,
+      "exact_and_short_caps": true,
+      "notes": [
+        [
+          0,
+          0,
+          1,
+          "uncertain",
+          "linear"
+        ]
+      ],
+      "sites": 21,
+      "wire": "92704de131c78bc96ab58c26003d272b86c1e477cd5882ca4305f328ac83d4a4"
+    },
+    "negative_mid": {
+      "after": [
+        [
+          0,
+          -257,
+          9,
+          1,
+          0,
+          2,
+          41347
+        ]
+      ],
+      "alternative": false,
+      "before": [],
+      "bill": {
+        "additional": 379416,
+        "denied": null,
+        "mult": 491,
+        "packet": "c36288cc01910fc4975ed432dbee976823da91a18785c7619ed7dfdf0561cf3a",
+        "plus": 1,
+        "prior": 33047,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "complete",
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 412463,
+        "used": 231,
+        "width": 971
+      },
+      "consumer_calls": 384,
+      "exact_and_short_caps": true,
+      "notes": [
+        [
+          0,
+          1,
+          0,
+          "uncertain",
+          "linear"
+        ]
+      ],
+      "sites": 21,
+      "wire": "e122eb692baebc3677d4ea0531ac2647dd9176a3fc7879f68b5cb4d49341f55e"
+    },
+    "prior": {
+      "after": [
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          41347
+        ]
+      ],
+      "alternative": false,
+      "before": [
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "bill": {
+        "additional": 379414,
+        "denied": null,
+        "mult": 491,
+        "packet": "7af41039cb9b23c0dff18307be59d2c1cbae3f06a74f53fe2ee1dd505aee3c1b",
+        "plus": 1,
+        "prior": 33254,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "complete",
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 412668,
+        "used": 245,
+        "width": 971
+      },
+      "consumer_calls": 384,
+      "exact_and_short_caps": true,
+      "notes": [
+        [
+          0,
+          1,
+          0,
+          "uncertain",
+          "linear"
+        ],
+        [
+          1,
+          1,
+          0,
+          "identity",
+          "linear"
+        ]
+      ],
+      "sites": 22,
+      "wire": "d5f9420ff48ded5763f3bb5be7fe509617bb9cb34d2ef53230100777f47710ec"
+    },
+    "siblings": {
+      "after": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          41347
+        ]
+      ],
+      "alternative": true,
+      "before": [],
+      "bill": {
+        "additional": 379404,
+        "denied": null,
+        "mult": 491,
+        "packet": "713682b5a7d41f2c506cbf8df0ec043b2369ce1b394478c62e464f9b3f93dbe9",
+        "plus": 1,
+        "prior": 34277,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "complete",
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 413681,
+        "used": 231,
+        "width": 971
+      },
+      "consumer_calls": 384,
+      "exact_and_short_caps": true,
+      "notes": [
+        [
+          0,
+          1,
+          0,
+          "uncertain",
+          "linear"
+        ]
+      ],
+      "sites": 21,
+      "wire": "446b9817b9e3ad9a68779aa96bc68f7879e6c89321cabd15d84c096f6fc4c39d"
+    },
+    "too_many": {
+      "after": [],
+      "alternative": true,
+      "before": [],
+      "bill": {
+        "additional": 377007,
+        "denied": null,
+        "mult": 491,
+        "packet": "b7bb990623b516a1879be6f28d5ed6696ef2d46f668a3c82baf19dcd2271f86e",
+        "plus": 0,
+        "prior": 32170,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "withheld"
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 409177,
+        "used": 179,
+        "width": 976
+      },
+      "consumer_calls": 384,
+      "exact_and_short_caps": true,
+      "notes": [
+        [
+          0,
+          1,
+          0,
+          "uncertain",
+          "linear"
+        ]
+      ],
+      "sites": 16,
+      "wire": "e108dd8f80e88208a0235da501a9e66ff6d868d2846a5f46ee1fce260d1dab00"
+    },
+    "x": {
+      "after": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          41347
+        ]
+      ],
+      "alternative": false,
+      "before": [],
+      "bill": {
+        "additional": 379404,
+        "denied": null,
+        "mult": 491,
+        "packet": "8dff87170fae3221f3984e5621db5f435ea3da027a5f0f6e30115e32fac332da",
+        "plus": 1,
+        "prior": 33035,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "complete",
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 412439,
+        "used": 231,
+        "width": 971
+      },
+      "consumer_calls": 384,
+      "exact_and_short_caps": true,
+      "notes": [
+        [
+          0,
+          1,
+          0,
+          "uncertain",
+          "linear"
+        ]
+      ],
+      "sites": 21,
+      "wire": "7ae2ef973f9b027c31c4338deb096cb860a3b78f0d6e0e397574e6ee015cdc94"
+    }
+  },
+  "source_inventory": "fd5ff03f6ae250fb5d7e492e88fe53d401f738f2c125ec33389c015cbfe256b9"
+}

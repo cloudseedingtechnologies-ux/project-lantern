@@ -1,0 +1,26 @@
+{
+  "enclosed_coordinates": 960,
+  "exponential_boxes_crosschecked": 42,
+  "full_geometry_bytes": 48266656,
+  "known_heads": 15,
+  "recorded_numerical_targets_tested": 0,
+  "rejected": [
+    "false GPU success",
+    "switched GPU threshold",
+    "unexpected refinement",
+    "undercharged output",
+    "oversized weight",
+    "two incorrect ties",
+    "nonfinite BF16",
+    "truncated input",
+    "bad header with new SHA",
+    "mispaired identity",
+    "altered coordinate 63",
+    "zero pre-delivery charge on accurate answer",
+    "wrong input SHA",
+    "missing captures"
+  ],
+  "score_value_pairs": 118844,
+  "synthetic_only": true,
+  "thresholds": "exact edges, over-edge, exact zero, nonzero on zero, straddling HOLD"
+}

@@ -1,0 +1,181 @@
+{
+  "as_of": "2026-12-28 04:56:50 UTC",
+  "environment": "OpenAI Codex Cloud, researcher owner-only Google Drive, read-only source audit",
+  "scope": "Lantern handoffs, linked project versions, adjacent archive listings and targeted Drive name and content searches. No account-wide absence conclusion. Only the four relevant version ZIPs and their sidecars were downloaded for this search.",
+  "known_positive_zip_search_hits": 0,
+  "known_positive_checksum_search_hits": 1,
+  "folder_pages_complete_for": 53,
+  "listed_child_entries": 812,
+  "entries_ending_dot_rkv": 0,
+  "entries_matching_any_of_five_input_sizes": 0,
+  "selected_listings": [
+    {
+      "id": "[private reference]",
+      "folder": "Constellation Crew Handoffs",
+      "private": true,
+      "checked": "2026-12-28 04:56:14 UTC",
+      "children": 37,
+      "url": "[private source]"
+    },
+    {
+      "id": "[private reference]",
+      "folder": "02_Project_Versions",
+      "private": true,
+      "checked": "2026-12-28 04:56:15 UTC",
+      "children": 11,
+      "url": "[private source]"
+    },
+    {
+      "id": "[private reference]",
+      "folder": "Project_Lantern_V72_4_1_Spectral_DesktopReferee_Audit_20261228T0436Z",
+      "private": true,
+      "checked": "2026-12-28 04:56:17 UTC",
+      "children": 2,
+      "url": "[private source]"
+    },
+    {
+      "id": "[private reference]",
+      "folder": "Project_Lantern_V72_3_RealKV_FasterThanDense_Lean4_20261228T0305Z",
+      "private": true,
+      "checked": "2026-12-28 04:56:16 UTC",
+      "children": 2,
+      "url": "[private source]"
+    },
+    {
+      "id": "[private reference]",
+      "folder": "Project_Lantern_V72_4_Pilot_Moment_CS_OGd_RealLLM_20261228T0402Z",
+      "private": true,
+      "checked": "2026-12-28 04:41:02 UTC",
+      "children": 2,
+      "url": "[private source]"
+    },
+    {
+      "id": "[private reference]",
+      "folder": "Project_Lantern_V72_2_Build5_Unified_CPU_GPU_20261228T0221Z",
+      "private": true,
+      "checked": "2026-12-28 04:41:03 UTC",
+      "children": 2,
+      "url": "[private source]"
+    }
+  ],
+  "index_queries": {
+    "rkv1": {
+      "raw": "trashed = false and (name contains '.rkv' or name contains 'real_llm_eval' or name contains 'real_kv' or name contains 'rkv1' or name contains 'per_head' or name contains 'per-head' or name contains 'fallback')",
+      "query": null,
+      "lim": 250,
+      "hits": 4,
+      "pages": 1,
+      "utc": "2026-12-28 04:38:42 UTC"
+    },
+    "version": {
+      "raw": "trashed=false and (name contains 'V72' or name contains '72.3' or name contains 'v73' or name contains 'V7_2' or name contains 'Spectral' or name contains 'RealKV')",
+      "query": null,
+      "lim": 250,
+      "hits": 22,
+      "pages": 1,
+      "utc": "2026-12-28 04:40:12 UTC"
+    },
+    "heads": {
+      "raw": "trashed=false and (name contains 'perhead' or name contains 'per head' or name contains 'needle_haystack' or name contains 'smollm' or name contains 'qwen2_5' or name contains '626head' or name contains 'kv_capture' or name contains 'RKV' or name contains 'T32772' or name contains 'L07.rkv')",
+      "query": null,
+      "lim": 250,
+      "hits": 0,
+      "pages": 1,
+      "utc": "2026-12-28 04:40:12 UTC"
+    },
+    "lantern": {
+      "raw": "trashed=false and name contains 'Lantern'",
+      "query": null,
+      "lim": 250,
+      "hits": 97,
+      "pages": 1,
+      "utc": "2026-12-28 04:40:13 UTC"
+    },
+    "targets": {
+      "raw": "trashed=false and (fullText contains 'v72_3_perhead' or fullText contains 'jag_real_llm_eval' or fullText contains 'smollm2-360m-instruct_needle_haystack_T4100_L07' or fullText contains '15FallbackAudit')",
+      "query": null,
+      "lim": 250,
+      "hits": 0,
+      "pages": 1,
+      "utc": "2026-12-28 04:40:14 UTC"
+    },
+    "zip-positive": {
+      "raw": "trashed=false and name = 'Lantern_V72_3_RealKV_FasterThanDense_Lean4_2026-12-28.zip'",
+      "query": null,
+      "lim": 250,
+      "hits": 0,
+      "pages": 1,
+      "utc": "2026-12-28 04:42:48 UTC"
+    },
+    "sidecar-positive": {
+      "raw": "trashed=false and name = 'Lantern_V72_3_RealKV_FasterThanDense_Lean4_2026-12-28.zip.sha256'",
+      "query": null,
+      "lim": 250,
+      "hits": 1,
+      "pages": 1,
+      "utc": "2026-12-28 04:42:48 UTC"
+    },
+    "exact-inputs-0": {
+      "raw": "trashed=false and (name = 'qwen2_5-0_5b-instruct_needle_haystack_T4100_L00.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T4100_L04.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T4100_L08.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T4100_L12.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T4100_L16.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T4100_L20.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T4100_L23.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T8196_L00.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T8196_L04.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T8196_L08.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T8196_L12.rkv')",
+      "query": null,
+      "lim": 250,
+      "hits": 0,
+      "pages": 1,
+      "utc": "2026-12-28 04:43:06 UTC"
+    },
+    "exact-inputs-11": {
+      "raw": "trashed=false and (name = 'qwen2_5-0_5b-instruct_needle_haystack_T8196_L16.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T8196_L20.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T8196_L23.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T16388_L00.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T16388_L04.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T16388_L08.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T16388_L12.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T16388_L16.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T16388_L20.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T16388_L23.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv')",
+      "query": null,
+      "lim": 250,
+      "hits": 0,
+      "pages": 1,
+      "utc": "2026-12-28 04:43:07 UTC"
+    },
+    "exact-inputs-22": {
+      "raw": "trashed=false and (name = 'qwen2_5-0_5b-instruct_needle_haystack_T32772_L04.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T32772_L08.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T32772_L12.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T32772_L16.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T32772_L20.rkv' or name = 'qwen2_5-0_5b-instruct_needle_haystack_T32772_L23.rkv' or name = 'qwen2_5-0_5b-instruct_source_code_T16388_L00.rkv' or name = 'qwen2_5-0_5b-instruct_source_code_T16388_L12.rkv' or name = 'qwen2_5-0_5b-instruct_source_code_T16388_L23.rkv' or name = 'qwen2_5-0_5b-instruct_prose_summary_T16388_L00.rkv' or name = 'qwen2_5-0_5b-instruct_prose_summary_T16388_L12.rkv')",
+      "query": null,
+      "lim": 250,
+      "hits": 0,
+      "pages": 1,
+      "utc": "2026-12-28 04:43:07 UTC"
+    },
+    "exact-inputs-33": {
+      "raw": "trashed=false and (name = 'qwen2_5-0_5b-instruct_prose_summary_T16388_L23.rkv' or name = 'smollm2-360m-instruct_needle_haystack_T4100_L00.rkv' or name = 'smollm2-360m-instruct_needle_haystack_T4100_L07.rkv' or name = 'smollm2-360m-instruct_needle_haystack_T4100_L15.rkv' or name = 'smollm2-360m-instruct_needle_haystack_T4100_L23.rkv' or name = 'smollm2-360m-instruct_needle_haystack_T4100_L31.rkv' or name = 'smollm2-360m-instruct_needle_haystack_T8196_L00.rkv' or name = 'smollm2-360m-instruct_needle_haystack_T8196_L07.rkv' or name = 'smollm2-360m-instruct_needle_haystack_T8196_L15.rkv' or name = 'smollm2-360m-instruct_needle_haystack_T8196_L23.rkv' or name = 'smollm2-360m-instruct_needle_haystack_T8196_L31.rkv')",
+      "query": null,
+      "lim": 250,
+      "hits": 0,
+      "pages": 1,
+      "utc": "2026-12-28 04:43:08 UTC"
+    },
+    "audit-original": {
+      "raw": "trashed=false and (name contains 'V72.3' or name contains 'V72_3' or name contains 'dump_perhead' or name contains 'node-a' or name contains 'rkv_capture' or name contains 'rkv_files' or name contains 'real-llm' or name contains 'real llm' or name contains '624heads' or name contains '626_heads' or name contains 'per_head' or name contains 'real-kv' or name contains 'fallback_heads')",
+      "query": null,
+      "lim": 250,
+      "hits": 10,
+      "pages": 1,
+      "utc": "2026-12-28 04:43:08 UTC"
+    },
+    "lineage-extra": {
+      "raw": "trashed = false and (name contains 'feature_e_build5' or name contains 'gqa_replay' or name contains 'v72_3_audit' or name contains '626' or name contains 'RKV1' or name contains 'lantern_v72_3_gpu' or name contains 'SmolLM2-360M' or name contains 'real_kv_manifest' or name contains 'v72-3' or name contains '32k_energy_eval' or name contains 'smollm8k' or name contains 'V72.3-Audit')",
+      "query": null,
+      "lim": 250,
+      "hits": 5,
+      "pages": 1,
+      "utc": "2026-12-28 04:49:08 UTC"
+    },
+    "content-alias": {
+      "raw": "trashed = false and (fullText contains '5733bd4d3041e7523d21db1057edf01748e9526315a9fdb52d26432d3b4d9130' or fullText contains '79b985e5eeb0fc7e8ca1944afc68c29d28dff953ba267f5aedd6a75af5df7914' or fullText contains '96bc8fcda15d753c14ea8b7cb634221b5a4fef74e2abfa6bfffff27d77eae17a' or fullText contains 'd944949e1b7fa892c06fdeeab9abe614c4d40f3fd461917903b026d1d869d9b1' or fullText contains '13657e97d539c1f2673554e28b5730acf0b8cf4ea23caff5e27f90685fd38809' or fullText contains '70d176984e8be4be' or fullText contains 'TIER2_CPU_B5_CERT' or fullText contains 'cpu_b5_certified')",
+      "query": null,
+      "lim": 250,
+      "hits": 0,
+      "pages": 1,
+      "utc": "2026-12-28 04:49:08 UTC"
+    }
+  },
+  "workspace_scope": "Standalone files in the existing authorized Lantern workspace trees checked against exact five names and sizes. No candidates. Previous synthetic files are explicitly distinguished.",
+  "limits": [
+    "Known original binary absent from indexed search even though direct listing returned it. Keyword misses alone cannot prove absence.",
+    "Folder entries are metadata. No claim about contents of unrelated or opaque archives, other accounts or workstation disks.",
+    "Each of the four retrieved ZIPs had one original revision visible. Each source directory was listed directly. See inputs.json for file IDs and bytes."
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "baseline": "Dense",
+  "contract": {
+    "certificate_spec": null,
+    "fp_spec": null,
+    "gate": "certified",
+    "metric": null,
+    "oracle_spec": null,
+    "tolerance_ppm": 100000
+  },
+  "kind": "measured",
+  "methods": [
+    "Dense",
+    "V71.1",
+    "V72"
+  ],
+  "pairs": [
+    {
+      "budget": {
+        "affinity": null,
+        "cpu_budget_milli": null,
+        "device": null,
+        "host": null,
+        "io_depth": null,
+        "locked_bytes": null,
+        "memory_bytes": null,
+        "queue_depth": null,
+        "queue_policy": null,
+        "slots_per_worker": null,
+        "storage": null,
+        "threads": null
+      },
+      "cache_mode": null,
+      "cluster_id": null,
+      "count": null,
+      "duration_ns": null,
+      "offered_load": null,
+      "pair_id": null,
+      "profile": null,
+      "runs": {
+        "Dense": {
+          "build_sha256": null,
+          "minimum_metadata_bytes": null,
+          "minimum_stage0_bytes": null,
+          "run_id": null
+        },
+        "V71.1": {
+          "build_sha256": null,
+          "minimum_metadata_bytes": null,
+          "minimum_stage0_bytes": null,
+          "run_id": null
+        },
+        "V72": {
+          "build_sha256": null,
+          "minimum_metadata_bytes": null,
+          "minimum_stage0_bytes": null,
+          "run_id": null
+        }
+      },
+      "schedule_sha256": null,
+      "seed": null,
+      "workload_id": null,
+      "workload_sha256": null
+    }
+  ],
+  "schema": "lantern/1"
+}

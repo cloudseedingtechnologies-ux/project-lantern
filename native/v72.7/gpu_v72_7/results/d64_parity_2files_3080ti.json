@@ -1,0 +1,17 @@
+{
+  "mode": "real_llm_v72_7_omp_v26exp_gput15t2",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "deliv_fmt": 2,
+  "bench_batch_seqs": 16,
+  "files": [
+    {"file": "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv", "T": 8196, "H_q": 15, "H_kv": 5, "P_cold": 63, "B_seq": 16, "one_time_seal_ms": 2.0152, "s0_instant": 0, "s1_cert": 7, "t15_gpu_fp32_rescue_cert": 8, "t2_gpu_dekker_cert": 0, "t2_cpu_b5_cert": 0, "t3_cert": 0, "refused": 0, "cold_hSkip_pct": 36.6138, "cold_kvSkip_pct": 69.2063, "exact_untouched_kv_pages": 0, "common_denom_kv_pages": 320, "max_true_rel_err": 0.0338984, "sound_violations": 0, "hbm_dense_fast_p50_ms": 0.225376, "hbm_dense_fast_p99_ms": 0.262144, "hbm_v72_5_incl_gput2_p50_ms": 0.568128, "hbm_v72_5_incl_gput2_p99_ms": 0.570336, "hbm_speedup_vs_fast_dense": 0.396699},
+    {"file": "qwen2_5-0_5b-instruct_needle_haystack_T32772_L16.rkv", "T": 32772, "H_q": 14, "H_kv": 2, "P_cold": 255, "B_seq": 16, "one_time_seal_ms": 3.72429, "s0_instant": 3, "s1_cert": 11, "t15_gpu_fp32_rescue_cert": 0, "t2_gpu_dekker_cert": 0, "t2_cpu_b5_cert": 0, "t3_cert": 0, "refused": 0, "cold_hSkip_pct": 94.8179, "cold_kvSkip_pct": 76.2745, "exact_untouched_kv_pages": 389, "common_denom_kv_pages": 512, "max_true_rel_err": 0.0207789, "sound_violations": 0, "hbm_dense_fast_p50_ms": 1.47306, "hbm_dense_fast_p99_ms": 1.50496, "hbm_v72_5_incl_gput2_p50_ms": 0.764928, "hbm_v72_5_incl_gput2_p99_ms": 0.772608, "hbm_speedup_vs_fast_dense": 1.92574}
+  ],
+  "summary": {
+    "total_real_heads": 29, "s0_instant_heads": 3, "s1_active_fp32_heads": 18, "t15_gpu_fp32_rescue_heads": 8, "t2_gpu_dekker_certified_heads": 0, "t2_cpu_b5_certified_heads": 0, "t3_cpu_kulisch_certified_heads": 0, "refused_heads": 0,
+    "overall_cold_hSkip_pct": 82.6357, "overall_cold_kvSkip_pct": 73.5758,
+    "exact_untouched_kv_pages_after_all_t2": 389, "common_denom_kv_pages": 832, "exact_untouched_kv_pct_common_denom": 46.7548,
+    "max_true_rel_err": 0.0338984, "total_sound_violations": 0,
+    "cross_gpu_digest_hex": "7c92703dbcb2d3de"
+  }
+}

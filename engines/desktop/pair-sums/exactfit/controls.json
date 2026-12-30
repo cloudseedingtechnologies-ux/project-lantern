@@ -1,0 +1,42 @@
+{
+  "after_terminal_MISS": "proof after terminal outcome",
+  "after_terminal_PASS": "proof after terminal outcome",
+  "duplicated_MISS": "proposal",
+  "duplicated_PASS": "proposal",
+  "missing_MISS": "HOLD",
+  "missing_PASS": "HOLD",
+  "original_MISS": {
+    "key": [
+      "plain",
+      "paired",
+      512,
+      0,
+      1,
+      8
+    ],
+    "terms": 157
+  },
+  "original_PASS": {
+    "key": [
+      "plain",
+      "signed",
+      512,
+      4,
+      1,
+      16
+    ],
+    "terms": 236
+  },
+  "oversized_MISS": "proposal",
+  "oversized_PASS": "proposal",
+  "unaccounted_MISS": "unaccounted pivots",
+  "unaccounted_PASS": "unaccounted pivots",
+  "word_MISS": "decision bytes",
+  "word_PASS": "decision bytes",
+  "wrong_key_MISS": "proof key",
+  "wrong_key_PASS": "proof key",
+  "wrong_length_MISS": "rung order",
+  "wrong_length_PASS": "rung order",
+  "zero_MISS": "HOLD",
+  "zero_PASS": "HOLD"
+}

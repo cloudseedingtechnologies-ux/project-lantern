@@ -1,0 +1,690 @@
+{
+  "baseline": "Dense",
+  "comparisons": [
+    {
+      "achieved_qps": {
+        "maximum": 997.6087318697083,
+        "median": 997.6087318697083,
+        "median_ci95": null,
+        "minimum": 997.6087318697083,
+        "runs": 1
+      },
+      "baseline_also_qualified_ms": [],
+      "certified_qps": {
+        "maximum": 997.6087318697083,
+        "median": 997.6087318697083,
+        "median_ci95": null,
+        "minimum": 997.6087318697083,
+        "runs": 1
+      },
+      "correct_qps": {
+        "maximum": 997.6087318697083,
+        "median": 997.6087318697083,
+        "median_ci95": null,
+        "minimum": 997.6087318697083,
+        "runs": 1
+      },
+      "holds": [
+        "growing sampled backlog",
+        "sustained backlog growth",
+        "fewer than six independent run clusters"
+      ],
+      "method": "Dense",
+      "offered_qps": 1000,
+      "paired_delta_correct_qps": null,
+      "qualified_limits_ms": [],
+      "run_p99_ns": {
+        "maximum": 3367000,
+        "median": 3367000,
+        "median_ci95": null,
+        "minimum": 3367000,
+        "runs": 1
+      },
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "achieved_qps": {
+        "maximum": 997.6087318697083,
+        "median": 997.6087318697083,
+        "median_ci95": null,
+        "minimum": 997.6087318697083,
+        "runs": 1
+      },
+      "baseline_also_qualified_ms": [],
+      "certified_qps": {
+        "maximum": 997.6087318697083,
+        "median": 997.6087318697083,
+        "median_ci95": null,
+        "minimum": 997.6087318697083,
+        "runs": 1
+      },
+      "correct_qps": {
+        "maximum": 997.6087318697083,
+        "median": 997.6087318697083,
+        "median_ci95": null,
+        "minimum": 997.6087318697083,
+        "runs": 1
+      },
+      "holds": [
+        "growing sampled backlog",
+        "sustained backlog growth",
+        "fewer than six independent run clusters"
+      ],
+      "method": "V72",
+      "offered_qps": 1000,
+      "paired_delta_correct_qps": null,
+      "qualified_limits_ms": [],
+      "run_p99_ns": {
+        "maximum": 3367000,
+        "median": 3367000,
+        "median_ci95": null,
+        "minimum": 3367000,
+        "runs": 1
+      },
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    }
+  ],
+  "contract": {
+    "certificate_spec": "toy-exact-bound",
+    "fp_spec": "toy-fp64",
+    "gate": "certified",
+    "metric": "max per-head relative L2, zero target requires zero",
+    "oracle_spec": "toy-exact",
+    "tolerance_ppm": 100000
+  },
+  "evidence": {
+    "events.jsonl": "2edb8243b48bd0e223fe14a0959b40c97db59bac78eb3e83bd7aa3b12fb6d51f",
+    "plan.json": "cb7e0ccb62b4ffbdf04ae5ad86f0b348c309808da0f2573b36689858a7ea0afd",
+    "runs.jsonl": "08ccf83b138a72600df9a04527ae7d2af64c2477b3c18a80de7d3fb84102e6c1",
+    "witness.jsonl": "ca5268dba20eb8bf2e65ff6a40218aba6178a8d2852c48da0e5164d167f98ef1"
+  },
+  "has_qualified_point": false,
+  "highest_observed": [
+    {
+      "limit_ms": 1,
+      "method": "Dense",
+      "point": null,
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 2,
+      "method": "Dense",
+      "point": null,
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 5,
+      "method": "Dense",
+      "point": null,
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 1,
+      "method": "V72",
+      "point": null,
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 2,
+      "method": "V72",
+      "point": null,
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 5,
+      "method": "V72",
+      "point": null,
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "achieved_qps": 997.6087318697083,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          3
+        ],
+        "end": 3,
+        "growth_per_s": 3.0,
+        "late_minus_early": 2,
+        "mean_early": 1.14651,
+        "mean_late": 2.6421966666666665,
+        "peak": 4
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 997.6087318697083,
+      "cluster_id": "session-00",
+      "correct_qps": 997.6087318697083,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 799,
+          "miss_or_noncompletion": 799
+        },
+        "2": {
+          "late_completed": 466,
+          "miss_or_noncompletion": 466
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 2397000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 3307000,
+        "p50": 1768000,
+        "p95": 3307000,
+        "p99": 3307000
+      },
+      "fp_agreement_qps": 997.6087318697083,
+      "high_precision_qps": 997.6087318697083,
+      "holds": [
+        "growing sampled backlog",
+        "sustained backlog growth"
+      ],
+      "in_window_correct_qps": 997.0,
+      "last_terminal_tail_ns": 2397000,
+      "method": "Dense",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-00",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 3397000,
+        "p50": 1897000,
+        "p95": 3247000,
+        "p99": 3367000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "0-Dense",
+      "seed": 200,
+      "service_ns": {
+        "max": 3347000,
+        "p50": 1847000,
+        "p95": 3197000,
+        "p99": 3317000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 997.6087318697083,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          3,
+          3,
+          3,
+          4,
+          3
+        ],
+        "end": 3,
+        "growth_per_s": 3.0,
+        "late_minus_early": 2,
+        "mean_early": 1.14651,
+        "mean_late": 2.6421966666666665,
+        "peak": 4
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 997.6087318697083,
+      "cluster_id": "session-00",
+      "correct_qps": 997.6087318697083,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 799,
+          "miss_or_noncompletion": 799
+        },
+        "2": {
+          "late_completed": 466,
+          "miss_or_noncompletion": 466
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 2397000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 3307000,
+        "p50": 1768000,
+        "p95": 3307000,
+        "p99": 3307000
+      },
+      "fp_agreement_qps": 997.6087318697083,
+      "high_precision_qps": 997.6087318697083,
+      "holds": [
+        "growing sampled backlog",
+        "sustained backlog growth"
+      ],
+      "in_window_correct_qps": 997.0,
+      "last_terminal_tail_ns": 2397000,
+      "method": "V72",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-00",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 3397000,
+        "p50": 1897000,
+        "p95": 3247000,
+        "p99": 3367000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "0-V72",
+      "seed": 200,
+      "service_ns": {
+        "max": 3347000,
+        "p50": 1847000,
+        "p95": 3197000,
+        "p99": 3317000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    }
+  ],
+  "scope": "synthetic",
+  "status": "evaluated",
+  "valid_structure": true,
+  "warning": "Synthetic estimates are test fixtures only."
+}

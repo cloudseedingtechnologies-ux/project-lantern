@@ -1,0 +1,9 @@
+{
+  "mode": "gpu_centroid_audit_v72_7_D64",
+  "witness_e0_2p56_cancel_exact_mean_0x3f7c0000": true,
+  "witness_nondyadic_2m40_exact_delta_0x28000000": true,
+  "control_exact_zero": true,
+  "control_min_bf16_last_axis": true,
+  "control_nonfinite_refusals": 3,
+  "all_pass": true
+}

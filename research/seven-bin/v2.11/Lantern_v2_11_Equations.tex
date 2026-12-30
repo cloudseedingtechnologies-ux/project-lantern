@@ -1,0 +1,94 @@
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\barline}{\par\vspace{5pt}\color{ink!18}\hrule\vspace{8pt}\color{ink}}
+\begin{document}
+\centering
+\fontsize{14}{17}\selectfont
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{5pt}\setlength{\belowdisplayshortskip}{6pt}
+{\fontsize{17}{21}\selectfont
+\[
+ X=e^{|T|/2^{149}},\qquad (D,N)=\sum_{j=0}^6 X^j(D_j,N_j),\qquad Y=N/D,\quad Z=\operatorname{RN}_{\mathrm{BF16}}(Y)
+\]
+\[
+ 10\n{Y-Z}_2\le\n{Y}_2\quad\Longleftrightarrow\quad
+ P_Z(X)=\n{N}_2^2-100\n{N-DZ}_2^2\ge0
+\]
+\[
+ Z\in\underset{z\in\mathbb F_{\mathrm{BF16}}^{64}\cap[-1,1]^{64}}{\arg\min}\,\n{Y-z}_2
+ \quad\Longrightarrow\quad \left(P_Z(X)<0\iff\forall z\in\mathbb F_{\mathrm{BF16}}^{64}:\ 10\n{Y-z}_2>\n Y_2\right)
+\]}
+\barline
+\[
+ u=2^{-133},\quad d_j=D_j,\quad n_j=N_j/u,\quad z=Z/u,\quad
+ 0<\sum d_j\le2^{160},\quad |n_{ji}|\le 2^{133}d_j
+\]
+\[
+ 1\le|T|\le2^{38},\qquad
+ \tau=|T|2^{-149},\quad r_j=j\tau<2^{-107}\quad(0\le j\le12),\quad
+ R=2^{1950},\quad J=52!\,2^{5616}
+\]
+\[
+ U_{52,j}=2^{5616},\qquad U_{i,j}=2^{5616}\prod_{h=i+1}^{52}h+
+ \left\lfloor 2^{-149}j|T|\,U_{i+1,j}\right\rfloor,\qquad i=51,\dots,0
+\]
+\[
+ W_j=U_{0,j}=w_{j0}+Rw_{j1}+R^2w_{j2},\quad
+ 0\le JX^j-W_j<\frac1{1-r_j}+\frac{2^{5617}r_j^{53}}{53}<\frac98
+\]
+\barline
+\[
+ H_j=\lfloor 2^{-3620}W_j\rfloor,\quad L_j=\lfloor2^{-2360}W_j\rfloor-2^{1260}H_j,\quad
+ D_H=d^\top H,\quad q_i=n_{:i}^\top H,\quad k_i=\operatorname{RN}_{\mathrm{even}}^{(u)}(q_i/D_H)
+\]
+\[
+ s_i=\underset{s\in\{k_i+k_i^-,k_i+k_i^+\}}{\arg\min}\ |2q_i-sD_H|,\qquad c_i=2n_{:i}-s_i d,\quad
+ b_i=c_i^\top H,\quad a_i=2^{1260}b_i+c_i^\top L
+\]
+\[
+ C_i(X)=\sum_{j=0}^6 c_{ij}X^j,\qquad
+ \widehat{\operatorname{sgn}}\,C_i(X)=
+ \begin{cases}
+ 0 & c_i=0,\\
+ \operatorname{sgn} b_i & |b_i|>2^{296},\\
+ \operatorname{sgn} a_i & |b_i|\le2^{296},\ |a_i|>2^{296},\\
+ ? & \text{otherwise}.
+ \end{cases}
+ \quad D_H\ge 2^{2221}
+\]
+\barline
+\[
+ B=2^{608},\quad n_7=0,\qquad A_i(v)=\sum_{j=0}^3(n_{2j,i}+B n_{2j+1,i})v^j,\qquad
+ G(v)=\sum_{i=1}^{64} A_i(v)^2
+\]
+\[
+ \gamma_m=\sum_{j+k=m}\langle n_j,n_k\rangle,\quad
+ f_m=-99\gamma_m+\sum_{j+k=m}d_j\left(200\langle n_k,z\rangle-100d_k\n z_2^2\right),\quad
+ \sum_{m=0}^{12}|f_m|<2^{601}
+\]
+\[
+ S=\sum_{b=0}^2 R^b\sum_{m=0}^{12}f_m w_{mb},\qquad
+ |Ju^{-2}P_Z(X)-S|<2^{602},\qquad
+ |S|>2^{602}\Longrightarrow\operatorname{sgn}P_Z(X)=\operatorname{sgn}S
+\]
+\[
+ f\equiv0\Longrightarrow P_Z(X)=0,\qquad
+ (N_{\rm divmod},N_\times,N_\pm,M_{\rm scratch})\preceq (64,3989,4267,24512\,\mathrm B)
+\]
+\barline
+\[
+ n=1432,\quad (n_{+\,\mathrm{or}\,0},n_-,n_?)=(779,653,0),\qquad
+ 64n=91648=92876-1228,\qquad \varepsilon=\frac1{10}
+\]
+\[
+ (N_{\rm divmod},N_\times,N_\pm)_{|T|\le2^{149}}\preceq(64,4414,4502),\qquad
+ \max |a_{\rm lane}|<2^{2559},\quad
+ M_{\rm bank}+M_{\rm ROM}+M_{\rm scratch}\le49495\,\mathrm{B}
+\]
+\end{document}

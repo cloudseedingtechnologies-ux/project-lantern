@@ -1,0 +1,107 @@
+{
+  "implementation": "CPython",
+  "python": "3.12.16",
+  "system": "Linux",
+  "architecture": "x86_64",
+  "units": "ms per resident cohort",
+  "setup_excludes": "generating fixtures, loading and CSV writes",
+  "rounds": 5,
+  "sets": {
+    "multi": {
+      "old": {
+        "wall_ms": 387.973117,
+        "cpu_ms": 387.96804,
+        "passes": 5528,
+        "cases": 12000
+      },
+      "quick": {
+        "wall_ms": 431.834637,
+        "cpu_ms": 431.751822,
+        "passes": 6588,
+        "cases": 12000
+      },
+      "exact": {
+        "wall_ms": 682.246951,
+        "cpu_ms": 681.51714,
+        "passes": 6588,
+        "cases": 12000
+      },
+      "staged": {
+        "wall_ms": 425.00272,
+        "cpu_ms": 424.997484,
+        "passes": 6588,
+        "cases": 12000
+      },
+      "corners": {
+        "wall_ms": 377.658109,
+        "cpu_ms": 377.631065,
+        "passes": 6588,
+        "cases": 12000
+      }
+    },
+    "heads": {
+      "old": {
+        "wall_ms": 173.206932,
+        "cpu_ms": 173.19982,
+        "passes": 384,
+        "cases": 588
+      },
+      "quick": {
+        "wall_ms": 121.145016,
+        "cpu_ms": 121.136505,
+        "passes": 500,
+        "cases": 588
+      },
+      "exact": {
+        "wall_ms": 185.662136,
+        "cpu_ms": 185.64449,
+        "passes": 500,
+        "cases": 588
+      },
+      "staged": {
+        "wall_ms": 118.658177,
+        "cpu_ms": 118.645031,
+        "passes": 500,
+        "cases": 588
+      },
+      "corners": {
+        "wall_ms": 358.52041,
+        "cpu_ms": 358.506243,
+        "passes": 500,
+        "cases": 588
+      }
+    },
+    "fresh": {
+      "old": {
+        "wall_ms": 160.848047,
+        "cpu_ms": 160.473341,
+        "passes": 0,
+        "cases": 768
+      },
+      "quick": {
+        "wall_ms": 280.468628,
+        "cpu_ms": 280.463507,
+        "passes": 341,
+        "cases": 768
+      },
+      "exact": {
+        "wall_ms": 356.725004,
+        "cpu_ms": 356.721277,
+        "passes": 384,
+        "cases": 768
+      },
+      "staged": {
+        "wall_ms": 359.321324,
+        "cpu_ms": 359.303293,
+        "passes": 384,
+        "cases": 768
+      },
+      "corners": {
+        "wall_ms": 4859.497869,
+        "cpu_ms": 4856.980806,
+        "passes": 384,
+        "cases": 768
+      }
+    }
+  }
+}

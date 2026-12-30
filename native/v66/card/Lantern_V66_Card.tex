@@ -1,0 +1,107 @@
+% Lantern V66. Standalone square card. Compile with pdfLaTeX.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=706pt,paperheight=706pt,margin=27pt]{geometry}
+\usepackage{amsmath,xcolor}
+\definecolor{paper}{HTML}{FCFBF6}
+\definecolor{ink}{HTML}{142932}
+\definecolor{teal}{HTML}{00695F}
+\definecolor{sea}{HTML}{E8F3EF}
+\definecolor{amber}{HTML}{A55A19}
+\pagecolor{paper}\color{ink}
+\pagestyle{empty}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\band}[3]{\par\vspace{6pt}{\color{teal}\hrule height .45pt}
+  \vspace*{5pt}{\sffamily\bfseries\footnotesize\color{teal}
+  {\color{amber}#1}\quad #2\hfill\mdseries #3}\par}
+\begin{document}
+\setlength{\parindent}{0pt}
+\setlength{\abovedisplayskip}{2pt}
+\setlength{\belowdisplayskip}{2pt}
+\setlength{\abovedisplayshortskip}{2pt}
+\setlength{\belowdisplayshortskip}{2pt}
+{\sffamily\bfseries\color{teal}PROJECT LANTERN\quad / \quad V66\hfill
+ \footnotesize CONSTELLATION\quad $\cdot$\quad 26 DEC 2026}\par
+\vspace{6pt}
+{\LARGE When can cached attention stop reading?}\par
+\[
+ w_i=e^{x^\top k_i-s_0},\quad (D,N)=\sum_i w_i(1,v_i),\quad
+ y=N/D,\quad 0<t<1,\quad a=1-t^2,\quad \n{\cdot}=\n{\cdot}_2
+\]
+{\setlength{\fboxsep}{7pt}\colorbox{sea}{\makebox[\dimexpr\linewidth-14pt\relax]{%
+ \large\color{teal}\(\displaystyle
+ \n{y-z}\le t\n{y}
+ \quad\Longleftrightarrow\quad
+ \n{aN-Dz}\le tD\n{z}\qquad (D>0,\ z\ne0)
+ \)}}}\par
+\band{01}{INDEPENDENT ERRORS}{Sharp threshold for the full ball and mass interval}
+\[
+ \n{N-M}\le E<\n M,\qquad 0<L\le D\le U,\qquad
+ r=\frac{E}{\n M},\quad q=\frac{U-L}{U+L},\quad
+ t_*=\min_z\max_{N,D}\frac{\n{y-z}}{\n y}=\frac{r+q}{1+rq}
+\]
+\[
+ A=U+L,\quad B=U-L,\quad
+ t\ge t_*\ \Longleftrightarrow\
+ tA\ge B\ \ \text{and}\ \ E^2(A-tB)^2\le\n M^2(tA-B)^2
+\]
+\[
+ {\color{teal}\boxed{\displaystyle z_t=\frac{2(1-t^2)M}{(1+t)L+(1-t)U}}}
+ \qquad t\ge t_*\ \Longrightarrow\ \n{y-z_t}\le t\n y
+ \quad\text{in exact arithmetic}
+\]
+\band{02}{SHARED MASS ERROR}{Exact two-endpoint solution when the mass shift is the only uncertainty}
+\[
+ y(s)=\frac{M+s c}{D_0+s},\qquad |s|\le h<D_0,\qquad
+ y_\pm=y(\pm h),\qquad b_\pm=\n{y_\pm}>0
+\]
+\[
+ t_{\rm seg}=\frac{\n{y_+-y_-}}{b_++b_-},\qquad
+ z_{\rm seg}=\frac{b_-y_++b_+y_-}{b_++b_-},\qquad
+ t_{\rm seg}<1\ \Longrightarrow\
+ \max_s\frac{\n{y(s)-z_{\rm seg}}}{\n{y(s)}}=t_{\rm seg}
+\]
+\band{03}{CHECK THE ROUNDED RETURN}{Test both endpoints in 01 or all four corners below}
+\[
+ N=M+s c+f,\quad D=D_0+s+e,\quad
+ \n f\le E,\quad |s|\le h,\quad |e|\le E_D,\quad D_0>h+E_D
+\]
+\[
+ (m,d)\in\{(M,L),(M,U)\}\quad\text{or}\quad
+ (m,d)=(M+s c,D_0+s+e),\quad (s,e)\in\{\pm h\}\times\{\pm E_D\}
+\]
+\[
+ X=\n{am-dz}^{2},\quad Y=a^2E^2,\quad H=t^2d^2\n z^2-X-Y,
+ \qquad{\color{teal}\boxed{H\ge0\ \ \text{and}\ \ H^2\ge4XY}}
+\]
+\band{04}{PAGE ERROR BUDGET}{Disjoint pages $P$, finite nonempty $\Lambda_P$, rows $F_{i,:}=(v_i-\hat v_i)^\top$}
+\[
+ 0\le l_i\le w_i\le u_i,\quad p=(l_i)_{i\in P},\quad
+ g=\min(p,\lambda\mathbf1),\quad b=\operatorname{mean}(g),
+ \quad\lambda\in\Lambda_P\subset[0,\infty),\quad R=\max_{i\in P}\n{F_{i,:}}
+\]
+\[
+ \n{F^\top p}\le C_P(\lambda)=
+ \n{g-b\mathbf1}\,[\operatorname{tr}((F^\top F)^4)]^{1/8}
+ +b\n{F^\top\mathbf1}+R\n{p-g}_1
+\]
+\[
+ L=\sum_i l_i,\quad U=\sum_i u_i,\quad M=\sum_i l_i\hat v_i,\qquad
+ E=(U-L)\max_i\n{v_i}+\sum_P\min_{\lambda\in\Lambda_P} C_P(\lambda)
+\]
+\band{05}{OPTIONAL SAMPLING}{One correction from $m\ge2$ unseen planes with geometric error radii}
+\[
+ y=b_0+\sum_{i=0}^{m-1}\delta_i,\quad
+ \n{\delta_i}\le r_i=2^i R_0,\quad R_0>0,\quad
+ I\sim\pi,\quad \pi_i>0,\quad z=b_0+\delta_I/\pi_I,\quad \mathrm E[z]=y
+\]
+\[
+ \pi_i^{\rm MSE}=\frac{r_i}{\sum_j r_j},\qquad
+ \pi_i^{\rm peak}=\frac{r_i}{\lambda_*+2r_i},\qquad
+ \sum_i \pi_i^{\rm peak}=1,\quad\lambda_*\ge0
+ \qquad\text{(worst case over independent balls)}
+\]
+\vfill
+{\color{teal}\hrule height .6pt}\vspace{5pt}
+{\sffamily\footnotesize
+\textbf{Apply 03 to every head after rounding.}\quad Check the active cache with outward bounds. If any check fails, refine or use dense attention.}
+\end{document}

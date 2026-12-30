@@ -1,0 +1,4 @@
+384_smollm21 1 0_8_8_8 5 31 BF16 fails, FP16 and FP32 pass, BF16 recasts fail
+384_smollm21 0 0_0_0_4 10 124 BF16 fails, FP16 and FP32 pass, BF16 recasts fail
+379_smol14_0 1 8_8_8_8 5 30 BF16 fails, FP16 and FP32 pass, BF16 recasts fail
+379_gpt25_0 0 8_8_4_8 5 34 BF16 fails, FP16 and FP32 pass, BF16 recasts fail

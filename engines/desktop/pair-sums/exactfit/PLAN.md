@@ -1,0 +1,9 @@
+# Independent fixed-vector research pass
+
+Goal: decide all 1,728 existing D64 vectors with an exact 10% test in fewer feature attempts. Expected totals supplied before the experiment are 1,678 accurate cases and 50 strict misses. Preserve every BF16 word. A substitution, unresolved call, oracle in the route, or inconsistent independent decision invalidates the proposed full-coverage result.
+
+Allowed inputs are the original scalar cohorts and fixed moment bank built by the Desktop scripts, plus adaptive feature proposals as inert data. No archive programs, new value features, returned replacements, score labels, extension data, candidate compilation, accelerator, installations or external access. Re-use the weighted row order of the frozen main cohort. Recompute complete input keys. Query solvers receive the key histogram and available column map. An exact integer check alone may grant a decision.
+
+Compare three effects. First remeasure the legacy and stronger fixed guards on the original supplied proposal paths, excluding the unused old dictionary arm. Then fit a new path from scratch, so an archived terminal rung cannot reveal the prior pass threshold. Try a sparse schedule with skipped proof steps, refit centered residuals when useful and remove the nuisance channel when paired covariance proves it is exactly zero. A more aggressive route may fall back to another proof only after including the cost of every failed attempt. Final feature support, sum of proof attempts, search pivots, matrix preparation, projection, certificate and replay costs are distinct metrics.
+
+Development set only. A route tuned on these 1,728 known examples is a finite experiment, with no unseen accuracy claim. Retain negative trials and compare all final statuses against the known archive only after the proposals and verdicts have been recorded. Real V72 remains HOLD.

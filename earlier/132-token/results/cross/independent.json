@@ -1,0 +1,3349 @@
+{
+  "input_id": "217c62cf7fa52f8d79c6175c05fc95c35ae87dcd22a593614a84d8607c92ed7e",
+  "positive_tail_approx": "4.8490593814722568856930501E-306",
+  "results": {
+    "both_defaults.txt": {
+      "changes": {
+        "accurate -> accurate": 30,
+        "refused -> refused": 30,
+        "wrong -> accurate": 6,
+        "wrong -> refused": 42
+      },
+      "counts": {
+        "accurate": 36,
+        "refused": 72
+      },
+      "matching_accurate": 30,
+      "rows": {
+        "constant_23/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "positive_tail/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "true_zero/0/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/0/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "uniform/0/0": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/0/1": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/1/0": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/1/1": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/2/0": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "uniform/2/1": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "unit_tail/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/2/1": [
+          "refused",
+          null,
+          null
+        ]
+      },
+      "sha256": "b295ce63f2bae2750b7bb3d368d5343c7d7be8fec8c3ab04ead699393ea40866"
+    },
+    "gap_defaults.txt": {
+      "changes": {
+        "accurate -> accurate": 30,
+        "refused -> refused": 30,
+        "wrong -> accurate": 6,
+        "wrong -> wrong": 42
+      },
+      "counts": {
+        "accurate": 36,
+        "pre_miss": 42,
+        "refused": 30,
+        "wrong": 42
+      },
+      "matching_accurate": 30,
+      "rows": {
+        "constant_23/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "positive_tail/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "positive_tail/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "positive_tail/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "positive_tail/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "positive_tail/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "positive_tail/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_704/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_708_threequarters/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_708_threequarters/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_708_threequarters/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_708_threequarters/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_708_threequarters/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "true_zero/0/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/0/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "uniform/0/0": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/0/1": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/1/0": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/1/1": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/2/0": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "uniform/2/1": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "unit_tail/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "unit_tail/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "unit_tail/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "unit_tail/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "unit_tail/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "unit_tail/2/1": [
+          "wrong",
+          "0",
+          false
+        ]
+      },
+      "sha256": "00128ac113c702c6e438b80daded05b5c59983e54d8229d26c104ec9c53ac638"
+    },
+    "guard_defaults.txt": {
+      "changes": {
+        "accurate -> accurate": 30,
+        "refused -> refused": 30,
+        "wrong -> accurate": 6,
+        "wrong -> refused": 42
+      },
+      "counts": {
+        "accurate": 36,
+        "refused": 72
+      },
+      "matching_accurate": 30,
+      "rows": {
+        "constant_23/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "positive_tail/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "true_zero/0/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/0/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "uniform/0/0": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/0/1": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/1/0": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/1/1": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/2/0": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "uniform/2/1": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "unit_tail/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/2/1": [
+          "refused",
+          null,
+          null
+        ]
+      },
+      "sha256": "b295ce63f2bae2750b7bb3d368d5343c7d7be8fec8c3ab04ead699393ea40866"
+    },
+    "original.txt": {
+      "changes": {
+        "accurate -> accurate": 30,
+        "refused -> refused": 30,
+        "wrong -> wrong": 48
+      },
+      "counts": {
+        "accurate": 30,
+        "pre_miss": 48,
+        "refused": 30,
+        "wrong": 48
+      },
+      "matching_accurate": 30,
+      "rows": {
+        "constant_23/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/0/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_28/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/1/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_28/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/2/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_edge/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/0/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_shift/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/1/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_shift/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/2/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_threshold/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "positive_tail/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "positive_tail/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "positive_tail/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "positive_tail/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "positive_tail/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "positive_tail/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_704/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_708_threequarters/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_708_threequarters/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_708_threequarters/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_708_threequarters/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_708_threequarters/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_709/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_720/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_744/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "tail_768/2/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "true_zero/0/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/0/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "uniform/0/0": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/0/1": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/1/0": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/1/1": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/2/0": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "uniform/2/1": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "unit_tail/0/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "unit_tail/0/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "unit_tail/1/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "unit_tail/1/1": [
+          "wrong",
+          "0",
+          false
+        ],
+        "unit_tail/2/0": [
+          "wrong",
+          "0",
+          false
+        ],
+        "unit_tail/2/1": [
+          "wrong",
+          "0",
+          false
+        ]
+      },
+      "sha256": "e4105a76b5a448f59b0fe511899299e00cfa5ef49b4c654f326c50d9b68c6e2b"
+    },
+    "tail_defaults.txt": {
+      "changes": {
+        "accurate -> accurate": 30,
+        "refused -> refused": 30,
+        "wrong -> refused": 42,
+        "wrong -> wrong": 6
+      },
+      "counts": {
+        "accurate": 30,
+        "pre_miss": 6,
+        "refused": 72,
+        "wrong": 6
+      },
+      "matching_accurate": 30,
+      "rows": {
+        "constant_23/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/0/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_28/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/1/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_28/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/2/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_edge/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/0/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_shift/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/1/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_shift/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/2/1": [
+          "wrong",
+          "5/4",
+          false
+        ],
+        "constant_threshold/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "positive_tail/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "true_zero/0/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/0/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "uniform/0/0": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/0/1": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/1/0": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/1/1": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/2/0": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "uniform/2/1": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "unit_tail/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/2/1": [
+          "refused",
+          null,
+          null
+        ]
+      },
+      "sha256": "fb8286b8bf0bc12ca3d9ddbed2ec9f3e7ca58a173ac03371c123852268182a8c"
+    },
+    "triple_defaults.txt": {
+      "changes": {
+        "accurate -> accurate": 30,
+        "refused -> refused": 30,
+        "wrong -> accurate": 6,
+        "wrong -> refused": 42
+      },
+      "counts": {
+        "accurate": 36,
+        "refused": 72
+      },
+      "matching_accurate": 30,
+      "rows": {
+        "constant_23/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_23/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_28/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_28/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_edge/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_edge/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/0": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_neutral/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_shift/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_shift/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/0/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/1/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "constant_threshold/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "constant_threshold/2/1": [
+          "accurate",
+          "1",
+          true
+        ],
+        "positive_tail/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "positive_tail/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_704/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_half/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_708_threequarters/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_709/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_720/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_744/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "tail_768/2/1": [
+          "refused",
+          null,
+          null
+        ],
+        "true_zero/0/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/0/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/1/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/0": [
+          "accurate",
+          "0",
+          true
+        ],
+        "true_zero/2/1": [
+          "accurate",
+          "0",
+          true
+        ],
+        "uniform/0/0": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/0/1": [
+          "accurate",
+          "1091781727847393/144115188075855872",
+          true
+        ],
+        "uniform/1/0": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/1/1": [
+          "accurate",
+          "1016801/134217728",
+          true
+        ],
+        "uniform/2/0": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "uniform/2/1": [
+          "accurate",
+          "31/4096",
+          true
+        ],
+        "unit_tail/0/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/0/1": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/1/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/1/1": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/2/0": [
+          "refused",
+          null,
+          null
+        ],
+        "unit_tail/2/1": [
+          "refused",
+          null,
+          null
+        ]
+      },
+      "sha256": "b295ce63f2bae2750b7bb3d368d5343c7d7be8fec8c3ab04ead699393ea40866"
+    }
+  },
+  "target_lower": "35803165573507025678672703370696388933290727861993459929697629937587171120640328815430600359528435450904955730688924441647029343468553917247177955663346003555741356514709084201188290432613453570424226022686720/7383527970456937523305859386938638894738056337855189257192717467837816949267954551632250726538604617715794320252550926411220678655430682693491050144945724431725659700371792413732807354897337336898796270194908702952743826120342885307529380035664227828041834051765285419179958207061755476227582626170346673653583193403779494009204588701032167325395329064982858376070818330188209688562090789767623497470610468162391653172853110372867942062237166257431908559625958729697583154562804563808009233303117441450770934417351",
+  "target_upper": "2237697848344189104917043960668524308330670491374591245606101871099198195040020574660474942524416933892761092826122606377494361420815595554982065675254835840160184244580224419746167454720215740582410088087552/461470498153558595206616211683664930921128521115949328574544841739863559329247159477015670408662788607237145015784432900701292415964417668343190634059107776982853731273237025858300459681083583556174766887181793934546489132521430331720586252229014239252614628235330338698747387941359717264223914135646667103348949587736218375575286793814510457837208066561428648504426145636763105535130674360499066918043118983467779716201552873826072698610524138281616776282399298687056289641275759506586899769836222188768534521043"
+}

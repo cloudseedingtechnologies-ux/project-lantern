@@ -1,0 +1,3033 @@
+{
+  "abstract": {
+    "HOLD": 6,
+    "IMPOSSIBLE": 6,
+    "YES": 6
+  },
+  "invalid": 11,
+  "packing": {
+    "all_j_p": 524800,
+    "layout_only_fields": 16,
+    "maxima_fee_scratch_live": {
+      "dual348": [
+        24576,
+        62505,
+        559
+      ],
+      "dual532": [
+        24576,
+        64841,
+        308
+      ],
+      "single105": [
+        22604,
+        59436,
+        1024
+      ],
+      "single348": [
+        24576,
+        63181,
+        897
+      ],
+      "single532": [
+        24576,
+        65029,
+        402
+      ]
+    },
+    "used": 7680
+  },
+  "pins": {
+    "budget480/deliver/contact.py": "7f53fcdf8e3028f0aa796b1f604c1c4f22d27c58a261afa5a07189c14c8aed3f",
+    "demand6/charge_gate.py": "adb77d169b8234faecee1ed91d7c33cdc39b6101ce92c46ae1cda0c985b40b66",
+    "horizon10/compact.py": "6321d3a7a2b83255656decdaa2b7b9b1d4da0d32c85708c5fe5f22c9c8e6975a",
+    "horizon10/moment.py": "193f1fc98fd1501e0fee451e0b1b09c83d5c86629c6083aa85d8e6e2b207708a",
+    "horizon10/reach.py": "ac3619c9905f81475280966f6848f915a0703937904f72bee59fa0c12475791d",
+    "horizon10/repair.py": "d2e4491a205b523e18c5951bacbc1d41a235e663d819b5bde7df72dad2a4a908",
+    "horizon10/scatter.py": "765f2a9dc12224aed930c9c3da51b2403b3df4af5aba5783c1c8d05920bec0cc",
+    "horizon10/spectrum.py": "8d12f11edf92e5d5223b8b779bfd9a1295b9b827e5ba4e89e527cb9ac5fa259d",
+    "orbit9/kernel.py": "a6cff9d578b3199633eaab100ff3277eb418cbc8ad8c87964b9ac7205f8a2f15",
+    "orbit9/powers.py": "583a538544a4c398390b1688d90f9a05a9b6db4e6bf8c061b7cc93b479fdc8f5",
+    "orbit9/reader.py": "d26b8558ce10ef06139096a0beaa7187fcea29dd87be033a73bcdad4980232ad"
+  },
+  "study": {
+    "by_mode": {
+      "Lift": {
+        "IMPOSSIBLE": 5,
+        "YES": 42,
+        "flagged": 22,
+        "numeric": 3,
+        "sign_only": 8
+      },
+      "Light": {
+        "IMPOSSIBLE": 5,
+        "YES": 42,
+        "flagged": 23,
+        "numeric": 2,
+        "sign_only": 2
+      },
+      "Mono": {
+        "IMPOSSIBLE": 5,
+        "YES": 42,
+        "flagged": 23,
+        "numeric": 3,
+        "sign_only": 8
+      },
+      "Plain": {
+        "IMPOSSIBLE": 5,
+        "YES": 42,
+        "flagged": 23,
+        "numeric": 3,
+        "sign_only": 8
+      },
+      "Ray": {
+        "IMPOSSIBLE": 5,
+        "YES": 42,
+        "denials": 94,
+        "flagged": 10,
+        "numeric": 2,
+        "sign_only": 3
+      }
+    },
+    "cliff_projection_pins": {
+      "(-4, -1)": "c329ccf1b91a7f88d8ad3a14106e3d973757ead85f05696824f6eb1185ef45f3",
+      "(4, 1)": "f352d86fbd7817542eb3b12d1073b4327a01d894bfc9ed83ecda1fcaffd10b09"
+    },
+    "columns": [
+      "decision",
+      "delivered",
+      "uncertain_mask",
+      "credits",
+      "stages",
+      "public_read_bytes"
+    ],
+    "depth": {
+      "105": 97,
+      "105,532": 1,
+      "348": 118,
+      "532": 15,
+      "zero": 4
+    },
+    "distinct_truth": {
+      "IMPOSSIBLE": 5,
+      "YES": 42
+    },
+    "external_direction": [
+      [
+        "fold-638_0",
+        77,
+        176469
+      ]
+    ],
+    "peak": {
+      "attempts": 2,
+      "credits": 23896,
+      "mult": 503,
+      "public_reads": 11993,
+      "visits": 15,
+      "width": 1020
+    },
+    "records": [
+      {
+        "additional": 0,
+        "bytes": 46,
+        "id": "allzero",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "0000 0000 0000 0000",
+            "occupied": 1,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "0000 0000 0000 0000",
+                0,
+                4,
+                "",
+                0
+              ],
+              "Light": [
+                "YES",
+                "0000 0000 0000 0000",
+                0,
+                4,
+                "",
+                0
+              ],
+              "Mono": [
+                "YES",
+                "0000 0000 0000 0000",
+                0,
+                4,
+                "",
+                0
+              ],
+              "Plain": [
+                "YES",
+                "0000 0000 0000 0000",
+                0,
+                36,
+                "105",
+                128
+              ],
+              "Ray": [
+                "YES",
+                "0000 0000 0000 0000",
+                0,
+                4,
+                "",
+                0
+              ]
+            }
+          }
+        ],
+        "setup": 59039,
+        "setup_reads": 0,
+        "sites": 1,
+        "wire": "cbec03588f60652d0d13bfaa76c72dc5fdbcd2cb64e41507e260bb807229537e"
+      },
+      {
+        "additional": 0,
+        "bytes": 46,
+        "id": "ends",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f80 bf80 3c00 bc00",
+            "occupied": 1,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f80 bf80 3c00 bc00",
+                0,
+                208,
+                "105",
+                128
+              ],
+              "Light": [
+                "YES",
+                "3f80 bf80 3c00 bc00",
+                0,
+                198,
+                "105",
+                128
+              ],
+              "Mono": [
+                "YES",
+                "3f80 bf80 3c00 bc00",
+                0,
+                209,
+                "348",
+                126
+              ],
+              "Plain": [
+                "YES",
+                "3f80 bf80 3c00 bc00",
+                0,
+                206,
+                "105",
+                128
+              ],
+              "Ray": [
+                "YES",
+                "3f80 bf80 3c00 bc00",
+                0,
+                208,
+                "105",
+                128
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f80 bf80 3c00 bc00",
+            "occupied": 1,
+            "query": [
+              -15,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f80 bf80 3c00 bc00",
+                0,
+                204,
+                "105",
+                64
+              ],
+              "Light": [
+                "YES",
+                "3f80 bf80 3c00 bc00",
+                0,
+                194,
+                "105",
+                64
+              ],
+              "Mono": [
+                "YES",
+                "3f80 bf80 3c00 bc00",
+                0,
+                209,
+                "348",
+                126
+              ],
+              "Plain": [
+                "YES",
+                "3f80 bf80 3c00 bc00",
+                0,
+                202,
+                "105",
+                64
+              ],
+              "Ray": [
+                "YES",
+                "3f80 bf80 3c00 bc00",
+                0,
+                204,
+                "105",
+                64
+              ]
+            }
+          }
+        ],
+        "setup": 59043,
+        "setup_reads": 0,
+        "sites": 1,
+        "wire": "81df9a06baa7cb93b5e50167f9f87e7b91d78300d8d5e0404e5078c97a5bdab1"
+      },
+      {
+        "additional": 585,
+        "bytes": 58,
+        "id": "projected",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 bf02 0000 0000",
+            "occupied": 1,
+            "query": [
+              1,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 bf02 0000 0000",
+                0,
+                219,
+                "105",
+                128
+              ],
+              "Light": [
+                "YES",
+                "3f00 bf02 0000 0000",
+                3,
+                199,
+                "105",
+                128
+              ],
+              "Mono": [
+                "YES",
+                "3f00 bf02 0000 0000",
+                3,
+                210,
+                "348",
+                126
+              ],
+              "Plain": [
+                "YES",
+                "3f00 bf02 0000 0000",
+                3,
+                589,
+                "105,532",
+                426
+              ],
+              "Ray": [
+                "YES",
+                "3f00 bf02 0000 0000",
+                0,
+                219,
+                "105",
+                128
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f01 bf02 ba80 0000",
+            "occupied": 2,
+            "query": [
+              0,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f01 bf02 ba80 0000",
+                0,
+                237,
+                "105",
+                128
+              ],
+              "Light": [
+                "YES",
+                "3f01 bf02 ba80 0000",
+                0,
+                227,
+                "105",
+                128
+              ],
+              "Mono": [
+                "YES",
+                "3f01 bf02 ba80 0000",
+                0,
+                247,
+                "348",
+                189
+              ],
+              "Plain": [
+                "YES",
+                "3f01 bf02 ba80 0000",
+                0,
+                224,
+                "105",
+                128
+              ],
+              "Ray": [
+                "YES",
+                "3f01 bf02 ba80 0000",
+                0,
+                237,
+                "105",
+                128
+              ]
+            }
+          }
+        ],
+        "setup": 59072,
+        "setup_reads": 960,
+        "sites": 2,
+        "wire": "cb51ed828c85a3e4086ea7fd063169b4dbcd9a0c44e191bd4a0105af673356d2"
+      },
+      {
+        "additional": 1358,
+        "bytes": 188,
+        "id": "dense14",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "be99 3dbc be9c 3f80",
+            "occupied": 14,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "be99 3dbc be9c 3f80",
+                0,
+                650,
+                "105",
+                1664
+              ],
+              "Light": [
+                "YES",
+                "be99 3dbc be9c 3f80",
+                0,
+                640,
+                "105",
+                1664
+              ],
+              "Mono": [
+                "YES",
+                "be99 3dbc be9c 3f80",
+                0,
+                718,
+                "348",
+                1701
+              ],
+              "Plain": [
+                "YES",
+                "be99 3dbc be9c 3f80",
+                0,
+                636,
+                "105",
+                1664
+              ],
+              "Ray": [
+                "YES",
+                "be99 3dbc be9c 3f80",
+                0,
+                650,
+                "105",
+                1664
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "bd5f 3cc6 be21 3f80",
+            "occupied": 14,
+            "query": [
+              1,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "bd5f 3cc6 be21 3f80",
+                0,
+                597,
+                "105",
+                832
+              ],
+              "Light": [
+                "YES",
+                "bd5f 3cc6 be21 3f80",
+                0,
+                587,
+                "105",
+                832
+              ],
+              "Mono": [
+                "YES",
+                "bd5f 3cc6 be21 3f80",
+                0,
+                688,
+                "348",
+                1197
+              ],
+              "Plain": [
+                "YES",
+                "bd5f 3cc6 be21 3f80",
+                0,
+                583,
+                "105",
+                832
+              ],
+              "Ray": [
+                "YES",
+                "bd5f 3cc6 be21 3f80",
+                0,
+                597,
+                "105",
+                832
+              ]
+            }
+          }
+        ],
+        "setup": 59266,
+        "setup_reads": 320,
+        "sites": 14,
+        "wire": "6f0cbf8434abcdfcd5617797170f20ea9a8aaaf6c35404361b592952eb9bb08e"
+      },
+      {
+        "additional": 75,
+        "bytes": 199,
+        "id": "dense15",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3e8f 3eef bdc8 3f80",
+            "occupied": 15,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3e8f 3eef bdc8 3f80",
+                0,
+                648,
+                "105",
+                2372
+              ],
+              "Light": [
+                "YES",
+                "3e8f 3eef bdc8 3f80",
+                0,
+                638,
+                "105",
+                2372
+              ],
+              "Mono": [
+                "YES",
+                "3e8f 3eef bdc8 3f80",
+                0,
+                724,
+                "348",
+                2414
+              ],
+              "Plain": [
+                "YES",
+                "3e8f 3eef bdc8 3f80",
+                0,
+                634,
+                "105",
+                2372
+              ],
+              "Ray": [
+                "YES",
+                "3e8f 3eef bdc8 3f80",
+                0,
+                648,
+                "105",
+                2372
+              ]
+            }
+          }
+        ],
+        "setup": 59282,
+        "setup_reads": 0,
+        "sites": 15,
+        "wire": "8064fb5155aa57c186ce9cabb567ff6e5aba5f9a877808d644fede9c03db8476"
+      },
+      {
+        "additional": 5474,
+        "bytes": 2496,
+        "id": "dense308",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "bc56 3c58 bd05 3f80",
+            "occupied": 308,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "bc56 3c58 bd05 3f80",
+                0,
+                6978,
+                "105",
+                5156
+              ],
+              "Light": [
+                "YES",
+                "bc56 3c58 bd05 3f80",
+                0,
+                6968,
+                "105",
+                5156
+              ],
+              "Mono": [
+                "YES",
+                "bc56 3c58 bd05 3f80",
+                0,
+                8771,
+                "348",
+                9155
+              ],
+              "Plain": [
+                "YES",
+                "bc56 3c58 bd05 3f80",
+                0,
+                6964,
+                "105",
+                5156
+              ],
+              "Ray": [
+                "YES",
+                "bc56 3c58 bd05 3f80",
+                0,
+                6978,
+                "105",
+                5156
+              ]
+            }
+          }
+        ],
+        "setup": 63967,
+        "setup_reads": 320,
+        "sites": 308,
+        "wire": "0a9e7fe4c5fecd3fcd277eed260ce0c84ed9b4f31f98448e4e3e9f89fe3d49e5"
+      },
+      {
+        "additional": 957,
+        "bytes": 2504,
+        "id": "dense309",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3c53 3c4a bc94 3f80",
+            "occupied": 309,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3c53 3c4a bc94 3f80",
+                0,
+                18357,
+                "532",
+                11993
+              ],
+              "Light": [
+                "YES",
+                "3c53 3c4a bc94 3f80",
+                0,
+                6989,
+                "105",
+                5156
+              ],
+              "Mono": [
+                "YES",
+                "3c53 3c4a bc94 3f80",
+                0,
+                8795,
+                "348",
+                9155
+              ],
+              "Plain": [
+                "YES",
+                "3c53 3c4a bc94 3f80",
+                0,
+                18351,
+                "532",
+                11993
+              ],
+              "Ray": [
+                "YES",
+                "3c53 3c4a bc94 3f80",
+                0,
+                18357,
+                "532",
+                11993
+              ]
+            }
+          }
+        ],
+        "setup": 63983,
+        "setup_reads": 0,
+        "sites": 309,
+        "wire": "6b6d29aaa5f4ee386cddfccd24f57751b069625f457182e4ab83f3c93edc56ad"
+      },
+      {
+        "additional": 6790,
+        "bytes": 3248,
+        "id": "dense402",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "bc23 3cb7 3ce8 3f80",
+            "occupied": 402,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "bc23 3cb7 3ce8 3f80",
+                0,
+                23561,
+                "532",
+                11993
+              ],
+              "Light": [
+                "YES",
+                "bc23 3cb7 3ce8 3f80",
+                0,
+                8942,
+                "105",
+                5156
+              ],
+              "Mono": [
+                "YES",
+                "bc23 3cb7 3ce8 3f80",
+                0,
+                11213,
+                "348",
+                9155
+              ],
+              "Plain": [
+                "YES",
+                "bc23 3cb7 3ce8 3f80",
+                0,
+                23555,
+                "532",
+                11993
+              ],
+              "Ray": [
+                "YES",
+                "bc23 3cb7 3ce8 3f80",
+                0,
+                23561,
+                "532",
+                11993
+              ]
+            }
+          }
+        ],
+        "setup": 65471,
+        "setup_reads": 320,
+        "sites": 402,
+        "wire": "268a3bf10b14411bf668ca8855e60628b3d79a7e8b34d3411009a79406d23d1b"
+      },
+      {
+        "additional": 1239,
+        "bytes": 3256,
+        "id": "dense403",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3c23 3c1d 3c41 3f80",
+            "occupied": 403,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3c23 3c1d 3c41 3f80",
+                0,
+                8979,
+                "105",
+                5156
+              ],
+              "Light": [
+                "YES",
+                "3c23 3c1d 3c41 3f80",
+                0,
+                8961,
+                "105",
+                5156
+              ],
+              "Mono": [
+                "YES",
+                "3c23 3c1d 3c41 3f80",
+                0,
+                11238,
+                "348",
+                9155
+              ],
+              "Plain": [
+                "YES",
+                "3c23 3c1d 3c41 3f80",
+                0,
+                8965,
+                "105",
+                5156
+              ],
+              "Ray": [
+                "YES",
+                "3c23 3c1d 3c41 3f80",
+                0,
+                8979,
+                "105",
+                5156
+              ]
+            }
+          }
+        ],
+        "setup": 65487,
+        "setup_reads": 0,
+        "sites": 403,
+        "wire": "38e4a53c4b94ad3b1905717da616514ecfbd0ae89a8542881ec1b6fa843abe91"
+      },
+      {
+        "additional": 1707,
+        "bytes": 4387,
+        "id": "dense559",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3bec 3c16 3aea 3f80",
+            "occupied": 559,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3bec 3c16 3aea 3f80",
+                0,
+                12257,
+                "105",
+                5156
+              ],
+              "Light": [
+                "YES",
+                "3bec 3c16 3aea 3f80",
+                0,
+                12239,
+                "105",
+                5156
+              ],
+              "Mono": [
+                "YES",
+                "3bec 3c16 3aea 3f80",
+                0,
+                15293,
+                "348",
+                9155
+              ],
+              "Plain": [
+                "YES",
+                "3bec 3c16 3aea 3f80",
+                0,
+                12243,
+                "105",
+                5156
+              ],
+              "Ray": [
+                "YES",
+                "3bec 3c16 3aea 3f80",
+                0,
+                12257,
+                "105",
+                5156
+              ]
+            }
+          }
+        ],
+        "setup": 67981,
+        "setup_reads": 0,
+        "sites": 559,
+        "wire": "be4c09d737d6a66255027d919f86c6a2f369b4e57590aaee2e36690849c1f2ce"
+      },
+      {
+        "additional": 9002,
+        "bytes": 4392,
+        "id": "dense560",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "bbeb 3c8b bc33 3f80",
+            "occupied": 560,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "bbeb 3c8b bc33 3f80",
+                0,
+                15334,
+                "348",
+                9155
+              ],
+              "Light": [
+                "YES",
+                "bbeb 3c8b bc33 3f80",
+                0,
+                12260,
+                "105",
+                5156
+              ],
+              "Mono": [
+                "YES",
+                "bbeb 3c8b bc33 3f80",
+                0,
+                15322,
+                "348",
+                9155
+              ],
+              "Plain": [
+                "YES",
+                "bbeb 3c8b bc33 3f80",
+                0,
+                15320,
+                "348",
+                9155
+              ],
+              "Ray": [
+                "YES",
+                "bbeb 3c8b bc33 3f80",
+                0,
+                15334,
+                "348",
+                9155
+              ]
+            }
+          }
+        ],
+        "setup": 67997,
+        "setup_reads": 320,
+        "sites": 560,
+        "wire": "8b3537d60bd354b851cb1a926e62922bf1863999c89bef699ec57072e58bd53e"
+      },
+      {
+        "additional": 2721,
+        "bytes": 6648,
+        "id": "dense897",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3b92 3c3d bb7c 3f80",
+            "occupied": 897,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3b92 3c3d bb7c 3f80",
+                0,
+                23896,
+                "348",
+                6005
+              ],
+              "Light": [
+                "YES",
+                "3b92 3c3d bb7c 3f80",
+                0,
+                19261,
+                "105",
+                3972
+              ],
+              "Mono": [
+                "YES",
+                "3b92 3c3d bb7c 3f80",
+                0,
+                23884,
+                "348",
+                6005
+              ],
+              "Plain": [
+                "YES",
+                "3b92 3c3d bb7c 3f80",
+                0,
+                23882,
+                "348",
+                6005
+              ],
+              "Ray": [
+                "YES",
+                "3b92 3c3d bb7c 3f80",
+                0,
+                23896,
+                "348",
+                6005
+              ]
+            }
+          }
+        ],
+        "setup": 73387,
+        "setup_reads": 0,
+        "sites": 897,
+        "wire": "049f5d5856fee8072c23d2a40ff56f4e7c033138a10c0dcce8a50b0eeec34574"
+      },
+      {
+        "additional": 35772,
+        "bytes": 6655,
+        "id": "dense898",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "bb92 3c89 bbde 3f80",
+            "occupied": 898,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "bb92 3c89 bbde 3f80",
+                0,
+                19377,
+                "105",
+                5156
+              ],
+              "Light": [
+                "YES",
+                "bb92 3c89 bbde 3f80",
+                0,
+                19359,
+                "105",
+                5156
+              ],
+              "Mono": [
+                "YES",
+                "bb92 3c89 bbde 3f80",
+                0,
+                19365,
+                "105",
+                5156
+              ],
+              "Plain": [
+                "YES",
+                "bb92 3c89 bbde 3f80",
+                0,
+                19363,
+                "105",
+                5156
+              ],
+              "Ray": [
+                "YES",
+                "bb92 3c89 bbde 3f80",
+                0,
+                19377,
+                "105",
+                5156
+              ]
+            }
+          }
+        ],
+        "setup": 73403,
+        "setup_reads": 960,
+        "sites": 898,
+        "wire": "8ff521b71a5f6268ae5caba0cf80e264d53ce926a762dc32c3cc5b471d5dbf9a"
+      },
+      {
+        "additional": 15493,
+        "bytes": 7584,
+        "id": "dense1024",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "bb80 bc43 bb09 3f80",
+            "occupied": 1024,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "bb80 bc43 bb09 3f80",
+                0,
+                22024,
+                "105",
+                5156
+              ],
+              "Light": [
+                "YES",
+                "bb80 bc43 bb09 3f80",
+                0,
+                22006,
+                "105",
+                5156
+              ],
+              "Mono": [
+                "YES",
+                "bb80 bc43 bb09 3f80",
+                0,
+                22012,
+                "105",
+                5156
+              ],
+              "Plain": [
+                "YES",
+                "bb80 bc43 bb09 3f80",
+                0,
+                22010,
+                "105",
+                5156
+              ],
+              "Ray": [
+                "YES",
+                "bb80 bc43 bb09 3f80",
+                0,
+                22024,
+                "105",
+                5156
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "ba12 bac6 bac3 3f80",
+            "occupied": 215,
+            "query": [
+              1,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "ba12 bac6 bac3 3f80",
+                0,
+                10554,
+                "105",
+                2914
+              ],
+              "Light": [
+                "YES",
+                "ba12 bac6 bac3 3f80",
+                0,
+                10544,
+                "105",
+                2914
+              ],
+              "Mono": [
+                "YES",
+                "ba12 bac6 bac3 3f80",
+                0,
+                11764,
+                "348",
+                5113
+              ],
+              "Plain": [
+                "YES",
+                "ba12 bac6 bac3 3f80",
+                0,
+                10540,
+                "105",
+                2914
+              ],
+              "Ray": [
+                "YES",
+                "ba12 bac6 bac3 3f80",
+                0,
+                10554,
+                "105",
+                2914
+              ]
+            }
+          }
+        ],
+        "setup": 75418,
+        "setup_reads": 320,
+        "sites": 1024,
+        "wire": "92d30e3a3e7de0dc69a4a2ba853b3da881eed7f2750595f17b12b587b72dbf61"
+      },
+      {
+        "additional": 2859,
+        "bytes": 2174,
+        "id": "small250_-1024",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "IMPOSSIBLE",
+            "nearest": "8001 0000 0000 0000",
+            "occupied": 250,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                2988,
+                "105",
+                3300
+              ],
+              "Light": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                2978,
+                "105",
+                3300
+              ],
+              "Mono": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                4401,
+                "348",
+                5375
+              ],
+              "Plain": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                4188,
+                "105",
+                3300
+              ],
+              "Ray": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                2988,
+                "105",
+                3300
+              ]
+            }
+          }
+        ],
+        "setup": 65711,
+        "setup_reads": 0,
+        "sites": 250,
+        "wire": "678bd474576eb717670f425c4ada1256e8139bd002cedc7a0451accd28f5d920"
+      },
+      {
+        "additional": 3639,
+        "bytes": 3066,
+        "id": "small380_-1960",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "8004 0000 0000 0000",
+            "occupied": 380,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "8004 0000 0000 0000",
+                0,
+                13448,
+                "532",
+                7262
+              ],
+              "Light": [
+                "YES",
+                "8004 0000 0000 0000",
+                0,
+                4234,
+                "105",
+                3428
+              ],
+              "Mono": [
+                "YES",
+                "8004 0000 0000 0000",
+                0,
+                6287,
+                "348",
+                5564
+              ],
+              "Plain": [
+                "YES",
+                "8004 0000 0000 0000",
+                0,
+                16396,
+                "532",
+                7262
+              ],
+              "Ray": [
+                "YES",
+                "8004 0000 0000 0000",
+                0,
+                13448,
+                "532",
+                7262
+              ]
+            }
+          }
+        ],
+        "setup": 69221,
+        "setup_reads": 0,
+        "sites": 380,
+        "wire": "f39388bd1975160014a2d8baa6d037ab2ed25a127109cb4eb55c06db6c8b6a4b"
+      },
+      {
+        "additional": 3639,
+        "bytes": 3066,
+        "id": "small380_-1600",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "IMPOSSIBLE",
+            "nearest": "8003 0000 0000 0000",
+            "occupied": 380,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                13723,
+                "532",
+                7179
+              ],
+              "Light": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                4286,
+                "105",
+                3428
+              ],
+              "Mono": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                6359,
+                "348",
+                5501
+              ],
+              "Plain": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                16671,
+                "532",
+                7179
+              ],
+              "Ray": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                13723,
+                "532",
+                7179
+              ]
+            }
+          }
+        ],
+        "setup": 69221,
+        "setup_reads": 0,
+        "sites": 380,
+        "wire": "f8d3c436f30b11fe69769f628ad17abb6d12293f606f46220916487e0b558e54"
+      },
+      {
+        "additional": 3639,
+        "bytes": 3066,
+        "id": "small380_17",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "IMPOSSIBLE",
+            "nearest": "8000 0000 0000 0000",
+            "occupied": 380,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                12981,
+                "532",
+                7096
+              ],
+              "Light": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                4122,
+                "105",
+                3300
+              ],
+              "Mono": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                6164,
+                "348",
+                5438
+              ],
+              "Plain": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                15929,
+                "532",
+                7096
+              ],
+              "Ray": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                12981,
+                "532",
+                7096
+              ]
+            }
+          }
+        ],
+        "setup": 67396,
+        "setup_reads": 0,
+        "sites": 380,
+        "wire": "1f360d9dd9e29a201f9ea9d4fb01dea1e7788b0f2e0b27001b8a1337b5680b97"
+      },
+      {
+        "additional": 4479,
+        "bytes": 4155,
+        "id": "small520_-1370",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "IMPOSSIBLE",
+            "nearest": "8002 0000 0000 0000",
+            "occupied": 520,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                5708,
+                "105",
+                3492
+              ],
+              "Light": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                5690,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                8470,
+                "348",
+                5690
+              ],
+              "Plain": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                8258,
+                "105",
+                3492
+              ],
+              "Ray": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                5708,
+                "105",
+                3492
+              ]
+            }
+          }
+        ],
+        "setup": 73001,
+        "setup_reads": 0,
+        "sites": 520,
+        "wire": "c3fc0df1947606cdc7235dee13c6b5ab569465df154cb595bfc82df165c21e92"
+      },
+      {
+        "additional": 5751,
+        "bytes": 5433,
+        "id": "small732_-1600",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "8002 0000 0000 0000",
+            "occupied": 732,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "8002 0000 0000 0000",
+                0,
+                11599,
+                "348",
+                5879
+              ],
+              "Light": [
+                "YES",
+                "8002 0000 0000 0000",
+                0,
+                7765,
+                "105",
+                3620
+              ],
+              "Mono": [
+                "YES",
+                "8002 0000 0000 0000",
+                0,
+                11587,
+                "348",
+                5879
+              ],
+              "Plain": [
+                "YES",
+                "8002 0000 0000 0000",
+                0,
+                15209,
+                "348",
+                5879
+              ],
+              "Ray": [
+                "YES",
+                "8002 0000 0000 0000",
+                0,
+                11599,
+                "348",
+                5879
+              ]
+            }
+          }
+        ],
+        "setup": 78725,
+        "setup_reads": 0,
+        "sites": 732,
+        "wire": "4f4f391e06b3e7a1104c050af41f84a7cedaaf7dad42ad6899a39eda1761419f"
+      },
+      {
+        "additional": 6999,
+        "bytes": 6967,
+        "id": "small940_-1024",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "IMPOSSIBLE",
+            "nearest": "8001 0000 0000 0000",
+            "occupied": 940,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                9920,
+                "105",
+                3684
+              ],
+              "Light": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                9902,
+                "105",
+                3684
+              ],
+              "Mono": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                9908,
+                "105",
+                3684
+              ],
+              "Plain": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                14570,
+                "105",
+                3684
+              ],
+              "Ray": [
+                "IMPOSSIBLE",
+                "",
+                0,
+                9920,
+                "105",
+                3684
+              ]
+            }
+          }
+        ],
+        "setup": 84341,
+        "setup_reads": 0,
+        "sites": 940,
+        "wire": "852ac157a5b481e3d00f0829ede537491c1a4de9217d93a6b56963ca8dfb05ff"
+      },
+      {
+        "additional": 186404,
+        "bytes": 5486,
+        "id": "original0",
+        "proofs": [
+          [
+            0,
+            131584,
+            15,
+            1,
+            77
+          ]
+        ],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 0000 0000 0000",
+            "occupied": 732,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                12962,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                9136,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                12950,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                15149,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 0000 0000",
+                0,
+                12992,
+                "348",
+                5816
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f01 0000 0000 0000",
+            "occupied": 732,
+            "query": [
+              -15,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                12966,
+                "348",
+                5879
+              ],
+              "Light": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                9136,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                12954,
+                "348",
+                5879
+              ],
+              "Plain": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                15153,
+                "348",
+                5879
+              ],
+              "Ray": [
+                "YES",
+                "3f01 0000 0000 0000",
+                0,
+                12995,
+                "348",
+                5879
+              ]
+            }
+          }
+        ],
+        "setup": 75858,
+        "setup_reads": 320,
+        "sites": 732,
+        "wire": "a0647981858af55729ebd30c443a4006a975e3091a627d9c553016f9e44b3c67"
+      },
+      {
+        "additional": 73252,
+        "bytes": 5480,
+        "id": "fold-638_0",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 0000 0000 0000",
+            "occupied": 732,
+            "query": [
+              4,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                12962,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 0000 0000 0000",
+                1,
+                9135,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                12950,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                15149,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                12962,
+                "348",
+                5816
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f01 0000 0000 0000",
+            "occupied": 732,
+            "query": [
+              -4,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                12962,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 0000 0000 0000",
+                1,
+                9135,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                12950,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                15149,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                12962,
+                "348",
+                5816
+              ]
+            }
+          }
+        ],
+        "setup": 75858,
+        "setup_reads": 0,
+        "sites": 732,
+        "wire": "111d91ee0a49b7423624476f8ca5f2170429421bd111654f0c7be87ab585da3f"
+      },
+      {
+        "additional": 73252,
+        "bytes": 5480,
+        "id": "fold-630_0",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 0000 0000 0000",
+            "occupied": 732,
+            "query": [
+              4,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 0000 0000",
+                1,
+                12961,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 0000 0000 0000",
+                1,
+                9135,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 0000 0000",
+                1,
+                12949,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 0000 0000",
+                1,
+                15148,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 0000 0000",
+                1,
+                12961,
+                "348",
+                5816
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f01 0000 0000 0000",
+            "occupied": 732,
+            "query": [
+              -4,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 0000 0000",
+                1,
+                12961,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f01 0000 0000 0000",
+                1,
+                9136,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 0000 0000",
+                1,
+                12949,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 0000 0000",
+                1,
+                15148,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 0000 0000",
+                1,
+                12961,
+                "348",
+                5816
+              ]
+            }
+          }
+        ],
+        "setup": 75858,
+        "setup_reads": 0,
+        "sites": 732,
+        "wire": "b8af4b7e7a272905c6bc57f4442b5a14b07248b6fafc726923a0fada6c297484"
+      },
+      {
+        "additional": 372791,
+        "bytes": 5367,
+        "id": "original1",
+        "proofs": [
+          [
+            1,
+            0,
+            15,
+            1,
+            77
+          ],
+          [
+            2,
+            0,
+            15,
+            1,
+            -77
+          ]
+        ],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 8000 0000 0000",
+            "occupied": 732,
+            "query": [
+              15,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17363,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                13537,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17351,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18084,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 8000 0000 0000",
+                0,
+                17390,
+                "348",
+                5816
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 0000 8000 0000",
+            "occupied": 732,
+            "query": [
+              -15,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17367,
+                "348",
+                5879
+              ],
+              "Light": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                13537,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17355,
+                "348",
+                5879
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18088,
+                "348",
+                5879
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 8000 0000",
+                0,
+                17392,
+                "348",
+                5879
+              ]
+            }
+          }
+        ],
+        "setup": 73672,
+        "setup_reads": 640,
+        "sites": 732,
+        "wire": "1efe71efbd6540c59b3669342d1c3e7a0ae09b084352814ecefc6e73bd01c9d3"
+      },
+      {
+        "additional": 146486,
+        "bytes": 5355,
+        "id": "fold-638_1",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 8000 0000 0000",
+            "occupied": 732,
+            "query": [
+              4,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17363,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                13537,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17351,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18084,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17363,
+                "348",
+                5816
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 0000 8000 0000",
+            "occupied": 732,
+            "query": [
+              -4,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17363,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                13537,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17351,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18084,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17363,
+                "348",
+                5816
+              ]
+            }
+          }
+        ],
+        "setup": 73672,
+        "setup_reads": 0,
+        "sites": 732,
+        "wire": "8bb5713db5a7b76a6dee7ce9e58b67da8ffaadb0baf62fc7849bff46687e3f5a"
+      },
+      {
+        "additional": 146486,
+        "bytes": 5355,
+        "id": "fold-630_1",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 8000 0000 0000",
+            "occupied": 732,
+            "query": [
+              4,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                17363,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                13537,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                17351,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                18084,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                17363,
+                "348",
+                5816
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 0000 8000 0000",
+            "occupied": 732,
+            "query": [
+              -4,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                17363,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                13537,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                17351,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                18084,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                17363,
+                "348",
+                5816
+              ]
+            }
+          }
+        ],
+        "setup": 73672,
+        "setup_reads": 0,
+        "sites": 732,
+        "wire": "0fe0f81e211411fe4fa09c4322693927f2c9238f1cd0aa0a6880b3e21c39c4df"
+      },
+      {
+        "additional": 371645,
+        "bytes": 5401,
+        "id": "cliff1",
+        "proofs": [
+          [
+            1,
+            0,
+            4,
+            1,
+            77
+          ],
+          [
+            2,
+            0,
+            4,
+            1,
+            -77
+          ]
+        ],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 8000 0000 0000",
+            "occupied": 732,
+            "query": [
+              4,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                13572,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17386,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18119,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 8000 0000 0000",
+                0,
+                17425,
+                "348",
+                5816
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 0000 8000 0000",
+            "occupied": 732,
+            "query": [
+              -4,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                13572,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17386,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18119,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 8000 0000",
+                0,
+                17423,
+                "348",
+                5816
+              ]
+            }
+          }
+        ],
+        "setup": 73764,
+        "setup_reads": 640,
+        "sites": 737,
+        "wire": "71e177663a5090d077ce90e428f42e2034135f2d8562c8ab5da35548eccbfe99"
+      },
+      {
+        "additional": 397847,
+        "bytes": 5401,
+        "id": "cliff2",
+        "proofs": [
+          [
+            1,
+            0,
+            4,
+            1,
+            77
+          ],
+          [
+            2,
+            0,
+            4,
+            1,
+            -77
+          ]
+        ],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 8000 0000 0000",
+            "occupied": 732,
+            "query": [
+              4,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                13572,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17386,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18119,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 8000 0000 0000",
+                0,
+                17425,
+                "348",
+                5816
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 0000 8000 0000",
+            "occupied": 732,
+            "query": [
+              -4,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                13572,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17386,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18119,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 8000 0000",
+                0,
+                17423,
+                "348",
+                5816
+              ]
+            }
+          }
+        ],
+        "setup": 73766,
+        "setup_reads": 640,
+        "sites": 737,
+        "wire": "a0207524718b26a482c1c2bc04ebc3f34a8e11acbbdbeacb99415d3e234ed0f1"
+      },
+      {
+        "additional": 443259,
+        "bytes": 5401,
+        "id": "cliff3",
+        "proofs": [
+          [
+            1,
+            0,
+            4,
+            1,
+            77
+          ],
+          [
+            2,
+            0,
+            4,
+            1,
+            -77
+          ]
+        ],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 8000 0000 0000",
+            "occupied": 732,
+            "query": [
+              4,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                13572,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17386,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18119,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 8000 0000 0000",
+                0,
+                17425,
+                "348",
+                5816
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 0000 8000 0000",
+            "occupied": 732,
+            "query": [
+              -4,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                13572,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17386,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18119,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 8000 0000",
+                0,
+                17423,
+                "348",
+                5816
+              ]
+            }
+          }
+        ],
+        "setup": 73768,
+        "setup_reads": 640,
+        "sites": 737,
+        "wire": "eac3716d8f0ceec10813cbed8899ca9ada9ae259b0507f20f87b4b4f9f3bada3"
+      },
+      {
+        "additional": 515093,
+        "bytes": 5401,
+        "id": "cliff4",
+        "proofs": [
+          [
+            1,
+            0,
+            4,
+            1,
+            77
+          ],
+          [
+            2,
+            0,
+            4,
+            1,
+            -77
+          ]
+        ],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 8000 0000 0000",
+            "occupied": 732,
+            "query": [
+              4,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                13572,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17386,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18119,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 8000 0000 0000",
+                0,
+                17425,
+                "348",
+                5816
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 0000 8000 0000",
+            "occupied": 732,
+            "query": [
+              -4,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                13572,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17386,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18119,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 8000 0000",
+                0,
+                17423,
+                "348",
+                5816
+              ]
+            }
+          }
+        ],
+        "setup": 73770,
+        "setup_reads": 640,
+        "sites": 737,
+        "wire": "126ecfd4603a9575d310747320fa14ba05abbb6b6a31b3c091c6f46294b1e092"
+      },
+      {
+        "additional": 147486,
+        "bytes": 5389,
+        "id": "cliff5",
+        "proofs": [],
+        "queries": [
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 8000 0000 0000",
+            "occupied": 732,
+            "query": [
+              4,
+              1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 8000 0000 0000",
+                6,
+                13572,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17386,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18119,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ]
+            }
+          },
+          {
+            "feasibility": "YES",
+            "nearest": "3f00 0000 8000 0000",
+            "occupied": 732,
+            "query": [
+              -4,
+              -1
+            ],
+            "readers": {
+              "Lift": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ],
+              "Light": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                13572,
+                "105",
+                3492
+              ],
+              "Mono": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17386,
+                "348",
+                5816
+              ],
+              "Plain": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                18119,
+                "348",
+                5816
+              ],
+              "Ray": [
+                "YES",
+                "3f00 0000 8000 0000",
+                6,
+                17398,
+                "348",
+                5816
+              ]
+            }
+          }
+        ],
+        "setup": 73772,
+        "setup_reads": 0,
+        "sites": 737,
+        "wire": "89ae0a480804c833787e8cdd4d6fcbc77f64e823da0e472c295f0b020f87e3ee"
+      }
+    ],
+    "requests": 47,
+    "undercuts": 94,
+    "wires": 32
+  },
+  "weights": {
+    "axes": 8481,
+    "fields": 387,
+    "grid": 4097,
+    "paths": [
+      {
+        "digest": "7bb6534028f3f655bd28fd980b8ba2f66884b52d2f64540bc9d57abe297f0d28",
+        "f": 105,
+        "loss": 45,
+        "loss_scale": 243,
+        "mul": 492,
+        "width": 492
+      },
+      {
+        "digest": "658a56cea93a4c76391a1b6510f331d80d387f219cd0f94c3abb5fe719159bbe",
+        "f": 348,
+        "loss": 51,
+        "loss_scale": 486,
+        "mul": 502,
+        "width": 998
+      },
+      {
+        "digest": "29489b9837fe654ebd397360a80b9beae0799a2f7d515900d3e63ed2f7bf4f59",
+        "f": 532,
+        "loss": 162,
+        "loss_scale": 672,
+        "mul": 425,
+        "width": 849
+      }
+    ],
+    "public_with_directions": 41062,
+    "setup": 15963
+  }
+}

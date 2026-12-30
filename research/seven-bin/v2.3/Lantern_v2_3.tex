@@ -1,0 +1,230 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.7in,paperheight=10.45in,top=.87in,bottom=.86in,left=.72in,right=.72in,headheight=16pt,headsep=15pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{navy}{HTML}{162B3A}
+\definecolor{dim}{HTML}{496271}
+\definecolor{light}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Certifying the frozen D64 answers},pdfauthor={Constellation Crew}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{teal}PROJECT LANTERN\enspace / \enspace V2.3}
+\fancyhead[R]{\sffamily\footnotesize\color{dim}THEORY NOTE\enspace / \enspace 27 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{dim}CONSTELLATION CREW\enspace / \enspace Research draft\enspace / \enspace Real V72 HOLD}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.38pt}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries #1}\par\vspace{1pt}{\color{navy}\sffamily\fontsize{22}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sshead}[1]{\par\vspace{5pt}{\color{teal}\sffamily\large\bfseries #1}\par\nobreak}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\R}{\mathbb R}\newcommand{\F}{\mathcal F}
+\newcommand{\haty}{\widehat y}\newcommand{\hatN}{\widehat N}\newcommand{\hatD}{\widehat D}
+\newcommand{\Prob}{\mathbb P}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\smin}{\operatorname{dist}}
+\newcommand{\bfmt}{\mathrm{BF16}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{navy}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\lab}[1]{{\color{teal}\sffamily\bfseries #1}}
+\hd{01 \quad RESULT \quad / \quad ONE ATTENTION HEAD}{All 335 accurate refusals certified}
+\highlight{\textbf{The answers stayed fixed.} On 1,728 synthetic queries, Lantern v2.3 certified 1,678 original BF16 vectors. For each of the other 50 vectors it proved that the relative error exceeds $1/10$. All 64 coordinates stayed byte-identical to v2.2.}
+\begin{center}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabular}{lrrrrr}
+\toprule
+Cohort & Calls & Kept & Recovered & Proved wrong & Certified\\
+\midrule
+Initial & 864 & 725 & 124 & 15 & 849\\
+Plain & 432 & 298 & 104 & 30 & 402\\
+Two cells & 432 & 320 & 107 & 5 & 427\\
+\midrule
+\textbf{All} & \textbf{1,728} & \textbf{1,343} & \textbf{335} & \textbf{50} & \textbf{1,678}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\sshead{What changed}
+The old D64 approximation still determines the answer. The new verifier fits the part of the attention weights it missed. A covariance bound asks how far those residuals could move the returned vector. When adjacent values nearly cancel, separating sums and differences makes that bound much tighter.
+
+The same geometry gives a second test. If the correction needed to reach the allowed region is larger than every possible residual correction in one direction, the current answer is provably wrong. The verifier can stop and ask for a different answer.
+\sshead{Two queries on opposite sides of the line}
+\begin{center}
+\begin{tabular}{rlrrl}
+\toprule
+Receipt & Cohort & Relative error & Terms & Decision\\
+\midrule
+1283 & Plain paired, 512 & $9.923999\%$ & 256 & Deliver\\
+750 & Initial paired, 256 & $10.152416\%$ & 96 & Reject\\
+\bottomrule
+\end{tabular}
+\end{center}
+Both rows are the closest deferred examples on their respective sides. Decimal percentages are for display. The integer tests compare to exactly $1/10$, with equality admitted and no absolute-error exception.
+
+\highlight{\textbf{Scope.} This closes the frozen development set. The scalar verifier visits every distinct stored key here. General flat inference remains open. The work gives no production throughput or hardware qualification.}
+\newpage
+\hd{02 \quad ABLATION}{What bought coverage}
+The table counts previously accurate deferrals certified by each cap. A term is a selected scalar feature with a stored value moment. The last column counts separate proofs that a fixed candidate is wrong.
+\begin{center}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular}{rrrrrr}
+\toprule
+Cap & Old features & Mixed & Paired fit & \textbf{Routed} & Proved wrong\\
+\midrule
+0 &144&144&177&\textbf{177}&0\\
+16&200&200&233&\textbf{233}&12\\
+32&236&236&270&\textbf{271}&18\\
+64&257&260&290&\textbf{291}&20\\
+96&279&278&305&\textbf{305}&38\\
+128&290&294&317&\textbf{318}&45\\
+192&301&303&321&\textbf{321}&50\\
+256&313&314&330&\textbf{330}&50\\
+320&329&329&335&\textbf{335}&50\\
+480&335&335&335&\textbf{335}&50\\
+\bottomrule
+\end{tabular}
+\end{center}
+\lab{Directional covariance.} With no fitted terms, a trace bound certified 34, a spectral bound 140 and the directional test 144. All three use the scalar residual and the mean correction. The paired bound raised this to 177. Zero terms still costs work.
+
+\lab{Adaptive selection.} At 64 terms a fixed mixed QR ordering recovered 166. Selecting channels for each query reached 260. Keeping the old channels with the same adaptive method reached 257. New products helped 17 queries pass earlier, delayed two and tied on 316. At 96 terms the old channels led by one.
+
+\lab{Paired routing.} Choose the paired fit only when the sum-mode spectral cap is at most $1/100$ of the positive difference-mode cap. This selects 8 of 24 prefixes. Across 335 recoveries the choice saved terms on 123, tied on 212 and reduced total terminal terms from 18,474 to 10,166. The rule was developed on these data.
+
+\highlight{\textbf{A practical checkpoint.} At 128 terms, 318 pass and 45 are proven wrong. Only 22 of the 385 remain unresolved. Those are 17 good answers and five misses. At 320 terms the unresolved count reaches zero.}
+\newpage
+\hd{03 \quad PROOF DRAFT}{An exact test for the delivered vector}
+Each row has a positive integer multiplicity. Write sums over expanded rows, with total count $n$. Stored values are $V_i/16$ for integer vectors $V_i$. Let $z=Z/S$ be the actual rounded BF16 vector with $S=2^{133}$. For $w_i=e^{s_i}$ define $y=\sum_i w_i V_i/(16\sum_i w_i)$. Completing the square gives
+\[
+ 100\norm{y-z}^2\le\norm y^2
+ \quad\Longleftrightarrow\quad \norm{99y-100z}\le 10\norm z .
+\]
+This includes $y=0$, which requires $z=0$. All norms are Euclidean unless marked.
+\sshead{Separate the known mass from the unknown direction}
+For $C=2^{85}$, $|s_i|\le3$, compute $P_i=\lfloor C\sum_{j=0}^{30}s_i^j/j!\rfloor$. The first omitted term and the geometric ratio $3/32$ give
+\[
+ Cw_i=P_i+e_i,\quad |e_i|\le E=1+\ceil{\frac{32C\,3^{31}}{29\cdot31!}}=3{,}206{,}557,
+ \qquad D=\sum_iP_i>nE .
+\]
+Let $q$ be the frozen proxy weights in the same units. Fit $f=q+2^{35}F\theta$ using integer coefficients and stored moment columns. Write $r=P-f$, $a=\sum_i r_i$, $U=\sum_i V_i$, $K=99S$. Compute
+\[
+ B=K\left(n\sum_i f_iV_i+a U\right)-1600 n D Z,\qquad L=KU-1600 nZ .
+\]
+Let $V_c$ have rows $(V_i-U/n)\T$. After clearing the positive denominator the left side becomes the norm of
+\[
+ W=B+K n V_c\T(r+e)+L\sum_i e_i,
+ \qquad \norm W\le 160n\left(D+\sum_i e_i\right)\norm Z .
+\]
+The inequality on the right is the test to prove. This decomposition keeps the common residual exactly, even for values of opposite sign.
+\sshead{A directional bound}
+Put $G=nV_c\T V_c=n\sum_i V_iV_i\T-UU\T$ and
+\[
+ A=\ceil{\sqrt{n\sum_i r_i^2-a^2}}+nE,\quad
+ \Lambda=\min\{\operatorname{tr}G,\ceil{\norm{G^8}_\infty^{1/8}}\}.
+\]
+Cauchy--Schwarz on centered rows bounds $|u\T n V_c\T(r+e)|$ by $A\sqrt{u\T Gu}$ for every $u$. The maximum absolute row sum bounds the spectral radius of $G^8$. Thus the residual norm is at most $A\sqrt{\Lambda}$.
+\newpage
+\hd{04 \quad TWO DIRECTIONS OF PROOF}{When to pass and when to stop}
+For a residual vector $J=n V_c\T(r+e)$ choose bounds $|B\T J|\le h$ and $\norm J\le l$. The ordinary choice is $h=A\sqrt{B\T G B}$, $l=A\sqrt{\Lambda}$. Put
+\[
+ b=\norm B,\quad M=nE\norm L,\quad R_\pm=160n(D\pm nE)\norm Z.
+\]
+Expanding the square, or applying the triangle inequality, proves sufficiency of
+\[
+ \text{\lab{PASS}}\qquad
+ \min\left\{b+Kl,\ \sqrt{b^2+2Kh+K^2l^2}\right\}+M\le R_- .
+\]
+Project $W$ onto $B$ instead. Then $B\T W\ge b^2-Kh-bM$. A strict separation from every allowed point proves
+\[
+ \text{\lab{MISS}}\qquad b^2-Kh>b(R_++M).
+\]
+The strict test cannot fire at $B=0$. If neither inequality holds, refine or defer. A miss applies only to the tested output bytes.
+\sshead{Exploit two orthogonal modes}
+For each adjacent pair of equal multiplicity, let $P_+$ project onto the shared average and $P_-$ onto the half-difference with opposite signs. Pair each copy once. Let $r_c=r-(a/n)\mathbf 1$. For $j\in\{+,-\}$ use
+\[
+ G_j=2nV_c\T P_jV_c,\quad
+ A_j=\ceil{\sqrt{2n}\,\norm{P_jr_c}}+\ceil{\sqrt 2\,nE},\quad
+ \Lambda_j=\Lambda(G_j).
+\]
+Since $P_++P_-=I$, the sum of the two scatter matrices is $2G$. Apply Cauchy--Schwarz to each component, sum the charges and take
+\[
+ h=\tfrac12\sum_j A_j\sqrt{B\T G_j B},\qquad
+ l=\tfrac12\sum_j A_j\sqrt{\Lambda_j}.
+\]
+The implementation checks the ordinary bound as well. It doubles the split expressions to clear halves. Upper roots round up and the pass threshold rounds down. The rejection test rounds its right side up.
+
+\highlight{At the saved rejection trial, all 50 strict proofs needed the paired bound. The ordinary projection was inconclusive on all 50 at those same fits. A second implementation matched each integer margin directly from raw rows.}
+\newpage
+\hd{05 \quad COMPUTATION}{What the verifier has to read}
+\sshead{Inputs and summary}
+In the orthogonal basis fixed in v2.2, store integer keys $(a_i,b_i)$ in 3 and 61 dimensions. Use $\norm{a_i}_\infty\le8$, $\norm{b_i}_1\le4$, $\norm{V_i}_\infty\le16$. For $T\in\{1,2\}$, $\norm u_1\le4T$, $\norm d_\infty\le4$, $0\le g\le16$, the logits are $s_i=u\T a_i/32+gd\T b_i/256$. Each lies on a grid of $1/256$ within $[-3,3]$.
+
+Store $\sum_i F_{ij}(1,V_i)$ per channel. The 6,489 old features include 84 monomials in $a$ through degree six and 35 lower-degree monomials times 183 residual features. Add up to 64 products $b_{ij}b_{ik}$, $j<k$, on first co-occurrence, in index order within each row. Earlier contributions to a newly admitted product are zero. Each product costs 65 more signed scalars.
+
+The centroid and two symmetric scatter arrays carry the value geometry. The second array stores pair differences, adding 2,080 entries plus pending-row state. The scalar key table retains multiplicities and insertion order. The paired path needs distinct consecutive keys in equal-mass pairs. Outside that contract use the ordinary path or defer.
+\sshead{What a small proof leaves out}
+Even a zero-term test needs $P$, $q$, residual energy and mass. The query visits up to 512 distinct key signatures. All prefixes in this study had as many distinct signatures as stored rows before multiplicities. The 385 deferred calls alone cost 129,664 key visits in one scalar scan.
+
+The fitting code builds a feature matrix and uses floating-point QR. It can inspect many more columns than enter a proof. The integer verifier checks its proposed weights, decoded moment lanes and exact residuals. The selected count is neither a minimum rank nor a timing estimate.
+
+\highlight{At a cap of 320, the 50 wrong candidates consumed 51,737 term occurrences over repeated checks without early rejection. The strict test stopped at 11,854, a 77.1\% reduction in this count. Extra projection arithmetic, solver time and memory traffic still need measurement.}
+\newpage
+\hd{06 \quad LIMITS AND CONTROLS}{What mixed moments can distinguish}
+Take four equally weighted sign combinations $\alpha,\beta\in\{-1,1\}$. Set $a=0$, $b=(2\alpha,2\beta,0,\ldots)$, $u=0$, $d=(4,4,0,\ldots)$, $g=16$. Let the stored value be $16\zeta\alpha\beta\, e_j$, with $\zeta=\pm1$. Then
+\[
+ s=(\alpha+\beta)/2,\qquad y=\zeta\tanh^2(1/2)e_j,\qquad
+ \sum_i b_{i1}b_{i2} V_i=256\zeta e_j .
+\]
+Every old value channel vanishes by symmetry. The scatter and scalar key table are unchanged when $\zeta$ flips. Yet the mixed product carries the sign needed for a good answer.
+
+We exercised both signs, both row orders and coordinates 0 and 63. A four-feature witness on $1,b_1,b_2,b_1b_2$ certified $\zeta(219/1024)e_j$ in all eight trials. The fit omitting the cross product certified none. The zero and reversed-sign controls received no credit. This test changes the candidate, so it is outside the 335.
+\sshead{The boundary of a flat-cost claim}
+A stream with at most $M$ distinct signatures, fixed feature count and output dimension admits an unsplit verification attempt independent of the number of repeated rows in a unit-cost arithmetic model. The same fixed caps may be applied to a bounded search for coefficients. Integer bit costs depend on multiplicities. The implementation guards $n\le 2^{20}$ and stops at a 513th distinct signature. It cannot guarantee a delivery in every such stream.
+
+If a bounded attempt costs $\Theta(1)$ and the other path costs $\Theta(n)$, the expected cost is $\Theta(1+n p_n)$, with $p_n$ the probability of invoking that path. The data here give no $p_n=O(1/n)$ result. A proven miss still requires a replacement if a delivery is mandatory.
+\sshead{Next experiment}
+Freeze the 128-term policy before new data arrive. Shuffle pair order and compare with the original ordering, including unmatched rows, repeated signatures and saturation. Evaluate wider logits only with a valid new enclosure. Price the scalar scan, coefficient fit, proof, replacement and final readout against the same dense answer path.
+\newpage
+\hd{07 \quad INDEPENDENT CHECKS}{Three different sets of evidence}
+\sshead{Desktop \quad / \quad historical reporting}
+The archived rc1 replay reproduced 62 reports byte for byte. Of 1,116 historical errors, the modeled V72.3 reporter missed 864. Each answer was zero with nonzero truth. In 720 cases the squared reference norm vanished. In 144 the reference had already rounded to zero. The ordered digest of those 864 raw records matched.
+
+Desktop's subsequent \href{private-source-omitted}{Reporting Fix.1} Python oracle flagged all 1,116, kept 1,584 accurate passes and left 1,008 refusals intact. All 2,592 reported relative upper bounds checked out. The other 108 delivered targets were exactly zero. We checked an additional 144 signed cancellation votes. These are historical grades. Native deployment remains unverified.
+\sshead{Carbon \quad / \quad repaired synthetic outputs}
+Across four logs we checked 14,832 rows. Both corrected policies yielded the same 2,748 accurate deliveries and 960 format-forced refusals. Of the 864 overlapping bad historical requests, 216 were corrected and 648 had no allowable representable answer. In the full 960, 24 FP64 cases fall between three and four subnormal units throughout the allowed interval. Describing all 960 as below one unit would be inaccurate.
+
+The 4,410 fixed-weight and 875 interval controls passed independently. Modules 427 and 431 still await kernel verification. The crew review includes a tighter capacity bound for Carbon's centroid calculation.
+\sshead{Cobalt \quad / \quad captured real heads}
+On each machine V72.3 leaves 15 Tier 2 outcomes ambiguous, V72.4 leaves 19. The counters permit 611--626 and 607--626 actual deliveries respectively. Missing per-head output bytes prevent a final accuracy or coverage verdict.
+\highlight{\textbf{Keep Real V72 on HOLD.} No incorrect native V72.3 delivery follows from the historical test. Keep 407 quarantined and campaign 426 paused. The synthetic D64 experiment is separate from both native candidates.}
+\newpage
+\hd{08 \quad DECISIONS}{What to measure next}
+\sshead{Cobalt's page result survives a fairer count}
+On common denominators the fraction of physical KV pages skipped by GPU masks rose from $4{,}311/10{,}656$ to $4{,}940/10{,}656$, or $40.46\%$ to $46.36\%$. For a file let $S_0$ denote pages skipped by GPU masks, $P$ cold pages per group, $K_0$ groups, $g_0$ query heads per group, and $t$ Tier 2 entries. If each such group is read fully on the CPU, the number still untouched by those two stages lies between
+\[
+ \max(0,S_0-P\min(t,K_0))\quad\text{and}\quad
+ \min(S_0,P(K_0-\ceil{t/g_0})) .
+\]
+The file bounds sum to $[3796,4215]$ and $[4266,4761]$. The implied gain is at least 51 pages in this model. Setup, shadow reads, transport and reference scans are outside it.
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+FastDense time divided by V72.4 time & Jaguarshark & Cthulu\\
+\midrule
+Seven Qwen 32K files & $1.606\times$ & $1.267\times$\\
+All 44 files, equal file weights & $0.977\times$ & $0.739\times$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Ratios use sums of file medians and exclude CPU fallback. The reported NVMe staging measurement transfers a pre-existing pinned buffer. A disk-to-answer test must consume the checked read bytes.
+\sshead{The next receipt}
+Save the machine, source hash, file, layer, query head, KV group, format, GPU mask, CPU attempts and final decision. Bind all nominal and delivered words, the full budget and the proof ID to that record. Any new capture gets a separate version.
+
+\sshead{Reproduce this study}
+Run \texttt{bash verify.sh} in a fresh extraction. The kit contains its parent, integer witnesses, an independent dense reader and raw-row checks for 5,184 terminal tests, 1,728 routes and 50 strict rejection margins. These are same-session code cross-checks. External custody and formal review remain open.
+
+\textcolor{teal}{\href{private-source-omitted}{Private research folder}}\quad / \quad Exact limit $1/10$\quad / \quad 27 December 2026
+\end{document}

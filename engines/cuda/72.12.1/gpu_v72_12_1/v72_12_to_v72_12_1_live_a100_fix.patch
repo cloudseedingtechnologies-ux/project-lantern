@@ -1,0 +1,294 @@
+--- gpu_v72_12/lantern_v72_12_d128_gpu.cu
++++ gpu_v72_12_1/lantern_v72_12_1_d128_gpu.cu
+@@ -6944,7 +6944,7 @@
+ // - Uses compact PageScalarV712, batched 1-barrier M_p, register-computed piv, and exact
+ //   trivial-exp bypass [0, 128] / 128*r_v when M_p <= M_lo_glob - 22.0f && r_v <= 1000.0f!
+ // ============================================================================
+-__global__ __launch_bounds__(128, 4) void v712_s0_active_subtrees_gqa_kernel(
++__global__ void v712_s0_active_subtrees_gqa_kernel(
+     const uint16_t* __restrict__ Q_bf16,
+     const uint32_t* __restrict__ k8_packed,
+     const PageMetaV74* __restrict__ meta,
+@@ -6958,7 +6958,7 @@
+   const int p = static_cast<int>(blockIdx.x);
+   const int hk = static_cast<int>(blockIdx.y);
+   const int g_sup = p >> 4;
+-  uint32_t sup_mask = d_kv_super_mask[size_t(hk) * size_t(P_sup) + size_t(g_sup)];
++  const uint32_t sup_mask = d_kv_super_mask[size_t(hk) * size_t(P_sup) + size_t(g_sup)];
+   if (sup_mask == 0u) return;  // LINE-1 EXIT: 0 k8 reads, 0 PageMeta reads, 0 ALU!
+ 
+   const int tid = threadIdx.x;
+@@ -6981,15 +6981,15 @@
+   __shared__ float s_kmin[128], s_kstep[128], s_keps[128];
+   __shared__ float s_qs_mid[8][128];
+   __shared__ float s_sc[8][3];
+-  __shared__ float s_Mlo[8];
+   __shared__ float s_red_p1[8][4][5];
+-  __shared__ float s_red_p3[8][4][5];
+-  __shared__ float s_max4[8][4];
++  __shared__ float s_red[4][5];
++  __shared__ float s_max4[4];
+   __shared__ float s_meta3[3];
++  __shared__ float s_piv_shared;
++  __shared__ int s_meta_ok;
+   __shared__ int s_act_h[8];
++  __shared__ float s_act_Mlo[8];
+   __shared__ int s_n_act;
+-  __shared__ int s_meta_ok;
+-  __shared__ uint32_t s_next_mask;
+ 
+   s_kmin[tid] = pm.k_min[tid];
+   s_kstep[tid] = pm.k_step[tid];
+@@ -7002,33 +7002,33 @@
+     s_meta_ok = (isfinite(scv.r_v_hi) && isfinite(scv.sqrt_n_sigma_v_hi) && isfinite(scv.delta_v_hi) &&
+                  scv.r_v_hi >= 0.0f && scv.sqrt_n_sigma_v_hi >= 0.0f && scv.delta_v_hi >= 0.0f) ? 1 : 0;
+   }
+-
+-  // Extract active heads (supports any gqa_rep <= 32 in chunks of up to 8!)
+-  while (sup_mask != 0u) {
++  __syncthreads();
++
++  // Process active heads in chunks of <= 8 (0 local stack arrays -> 0 B stack frame, 0 spills!)
++  for (int g_base = 0; g_base < gqa_rep; g_base += 8) {
++    const uint32_t chunk_mask = (sup_mask >> g_base) & 0xFFu;
++    if (chunk_mask == 0u) continue;
++    const int chunk_n = (g_base + 8 <= gqa_rep) ? 8 : (gqa_rep - g_base);
+     if (tid == 0) {
+       int cnt = 0;
+-      uint32_t m = sup_mask;
+-      while (m != 0u && cnt < 8) {
+-        const int g = __ffs(m) - 1;
+-        m &= (m - 1u);
+-        if (g < gqa_rep) {
+-          const int h = h0 + g;
++      for (int gg = 0; gg < chunk_n; ++gg) {
++        if (((chunk_mask >> gg) & 1u) != 0u) {
++          const int h = h0 + g_base + gg;
+           if (h < H_q && d_head_poison[h] == 0) {
+             s_act_h[cnt] = h;
+-            s_Mlo[cnt] = d_head_M_lo[h];
++            s_act_Mlo[cnt] = d_head_M_lo[h];
+             ++cnt;
+           }
+         }
+       }
+       s_n_act = cnt;
+-      s_next_mask = m;
+     }
+     __syncthreads();
+-    sup_mask = s_next_mask;
++
+     const int n_act = s_n_act;
+     if (n_act == 0) { __syncthreads(); continue; }
+ 
+-    // 1. Setup scaled queries & exact outward bounds ONLY for n_act active heads (1 barrier!)
++    // 1. Setup scaled queries & exact outward bounds ONLY for n_act active heads
+     for (int k = 0; k < n_act; ++k) {
+       const int h = s_act_h[k];
+       const float q = d_bf16_to_f32(Q_bf16[size_t(h) * 128U + size_t(tid)]);
+@@ -7057,7 +7057,6 @@
+       const float rad_eps = __fadd_ru(__fadd_ru(s_red_p1[k][0][2], s_red_p1[k][1][2]), __fadd_ru(s_red_p1[k][2][2], s_red_p1[k][3][2]));
+       const float sum_qse = __fadd_ru(__fadd_ru(s_red_p1[k][0][3], s_red_p1[k][1][3]), __fadd_ru(s_red_p1[k][2][3], s_red_p1[k][3][3]));
+       const float abs_ub = __fmul_ru(255.0f, __fadd_ru(__fadd_ru(s_red_p1[k][0][4], s_red_p1[k][1][4]), __fadd_ru(s_red_p1[k][2][4], s_red_p1[k][3][4])));
+-      // Exact IEEE-754 single-rounded __fmaf_rn Higham bound: gamma_128 = 7.6295e-6 < 7.76e-6 & 65*min_sub < 128*min_sub!
+       const float higham_ub = __fadd_ru(__fmul_ru(7.76e-6f, abs_ub), __fmul_ru(128.0f, min_sub));
+       const float rad_tot = __fadd_ru(rad_eps, __fadd_ru(__fmul_ru(255.0f, sum_qse), higham_ub));
+       if (!s_meta_ok || !isfinite(blo) || !isfinite(bhi) || !isfinite(rad_tot) || abs_ub > 1.0e30f) {
+@@ -7096,91 +7095,74 @@
+       if (n_act > 7) fma4(7, d7);
+     }
+ 
+-    // Batched M_p warp-max reduction across ALL n_act heads BEFORE 1 single barrier (also closes s_qs_mid reads!)
+-    auto stage_max = [&](int k, float dk) {
++    // 3. Proven V72.10-structure per-head reduction + exact zero-exp bypass (0 s_qs_mid reuse, 0 stack!)
++    const float r_v = s_meta3[0], sq_sig_v = s_meta3[1], delta_v = s_meta3[2];
++    auto finish_s0_active = [&](int k, float dot) {
+       if (k >= n_act) return;
+-      const float shi_k = __fadd_ru(__fadd_ru(s_sc[k][1], dk), s_sc[k][2]);
+-      const float wm = warp_max_f32(shi_k);
+-      if (lane == 0) s_max4[k][warp] = wm;
+-    };
+-    stage_max(0, d0); stage_max(1, d1); stage_max(2, d2); stage_max(3, d3);
+-    stage_max(4, d4); stage_max(5, d5); stage_max(6, d6); stage_max(7, d7);
+-    __syncthreads();
+-
+-    // Safe to reuse s_qs_mid[k][tid] (thread-private after barrier -> 0 WAR hazards!)
+-    s_qs_mid[0][tid] = d0;
+-    if (n_act > 1) s_qs_mid[1][tid] = d1;
+-    if (n_act > 2) s_qs_mid[2][tid] = d2;
+-    if (n_act > 3) s_qs_mid[3][tid] = d3;
+-    if (n_act > 4) s_qs_mid[4][tid] = d4;
+-    if (n_act > 5) s_qs_mid[5][tid] = d5;
+-    if (n_act > 6) s_qs_mid[6][tid] = d6;
+-    if (n_act > 7) s_qs_mid[7][tid] = d7;
+-
+-    // 3. Folded #pragma unroll 1 outward exp-interval + dual min(B_C2, B_CS) (0 register duplication!)
+-    const float r_v = s_meta3[0], sq_sig_v = s_meta3[1], delta_v = s_meta3[2];
+-    #pragma unroll 1
+-    for (int k = 0; k < n_act; ++k) {
+       const int h = s_act_h[k];
+-      const float dot = s_qs_mid[k][tid];
+       const float slo = __fsub_rd(__fadd_rd(s_sc[k][0], dot), s_sc[k][2]);
+       const float shi = __fadd_ru(__fadd_ru(s_sc[k][1], dot), s_sc[k][2]);
+-      if (!isfinite(slo) || !isfinite(shi) || slo > shi) atomicOr(&d_head_poison[h], 1);
+-
+-      const float M_p = fmaxf(fmaxf(s_max4[k][0], s_max4[k][1]), fmaxf(s_max4[k][2], s_max4[k][3]));
+-      const float M_lo_h = s_Mlo[k];
+-
+-      // Exact zero-exp fast path for deep-background pages (0 exp calls, 0 barriers!)
++
++      const float wmax = warp_max_f32(shi);
++      if (lane == 0) s_max4[warp] = wmax;
++      __syncthreads();
++      const float M_p = fmaxf(fmaxf(s_max4[0], s_max4[1]), fmaxf(s_max4[2], s_max4[3]));
++      const float M_lo_h = s_act_Mlo[k];
++
++      if (!isfinite(slo) || !isfinite(shi) || slo > shi) {
++        atomicOr(&d_head_poison[h], 1);
++      }
++
+       if (isfinite(M_p) && isfinite(M_lo_h) && M_p <= __fsub_rd(M_lo_h, 22.0f) && r_v <= 1000.0f) {
+         if (tid == 0) {
+           const float B_triv = __fmul_ru(128.0f, r_v);
+           if (!isfinite(B_triv)) atomicOr(&d_head_poison[h], 1);
+           d_page_s0[size_t(h) * size_t(P_cold) + size_t(p)] = make_float4(M_p, 0.0f, 128.0f, B_triv);
+         }
+-        continue;
++        __syncthreads();
++        return;
+       }
+ 
+       const float x_lo = __fsub_rd(slo, M_p);
+       float x_hi = __fsub_ru(shi, M_p);
+       if (x_hi > 0.0f) x_hi = 0.0f;
+       float li = 0.0f, ui = 0.0f;
+-      if (!d_exp_interval_nodiv_f32(x_lo, x_hi, li, ui)) atomicOr(&d_head_poison[h], 1);
++      if (!d_exp_interval_nodiv_f32(x_lo, x_hi, li, ui)) {
++        atomicOr(&d_head_poison[h], 1);
++      }
+ 
+       const float wL = warp_sum_rd_f32(li);
+       const float wU = warp_sum_ru_f32(ui);
+       const float wM = warp_sum_rn_f32(__fmul_rn(0.5f, __fadd_rn(li, ui)));
+-      if (lane == 0) {
+-        s_red_p3[k][warp][0] = wL; s_red_p3[k][warp][1] = wU; s_red_p3[k][warp][2] = wM;
+-      }
++      if (lane == 0) { s_red[warp][0] = wL; s_red[warp][1] = wU; s_red[warp][2] = wM; }
+       __syncthreads();
+ 
+-      // All 128 threads compute identical piv in registers (eliminates s_piv_shared barrier!)
+-      const float sum_M = __fadd_rn(__fadd_rn(s_red_p3[k][0][2], s_red_p3[k][1][2]),
+-                                    __fadd_rn(s_red_p3[k][2][2], s_red_p3[k][3][2]));
+-      float piv = 0.0f;
+-      if (r_v > 0.0f) {
+-        const float sw = r_v / (r_v + delta_v);
+-        if (isfinite(sw) && isfinite(sum_M)) piv = sw * (sum_M * (1.0f / 128.0f));
+-        if (!isfinite(piv) || piv < 0.0f) piv = 0.0f;
+-      }
+-
++      if (tid == 0) {
++        const float sum_M = __fadd_rn(__fadd_rn(s_red[0][2], s_red[1][2]), __fadd_rn(s_red[2][2], s_red[3][2]));
++        float piv = 0.0f;
++        if (r_v > 0.0f) {
++          const float sw = r_v / (r_v + delta_v);
++          if (isfinite(sw) && isfinite(sum_M)) piv = sw * (sum_M * (1.0f / 128.0f));
++          if (!isfinite(piv) || piv < 0.0f) piv = 0.0f;
++        }
++        s_piv_shared = piv;
++      }
++      __syncthreads();
++
++      const float piv = s_piv_shared;
+       const float d_up = __fsub_ru(ui, piv), d_lo = __fsub_ru(piv, li);
+       float ei = (d_up >= d_lo) ? d_up : d_lo;
+       if (ei < 0.0f) ei = 0.0f;
+       const float wEnv1 = warp_sum_ru_f32(ei);
+       const float wEnv2 = warp_sum_ru_f32(__fmul_ru(ei, ei));
+-      if (lane == 0) { s_red_p3[k][warp][3] = wEnv1; s_red_p3[k][warp][4] = wEnv2; }
++      if (lane == 0) { s_red[warp][3] = wEnv1; s_red[warp][4] = wEnv2; }
+       __syncthreads();
+ 
+       if (tid == 0) {
+-        const float L_loc = __fadd_rd(__fadd_rd(s_red_p3[k][0][0], s_red_p3[k][1][0]),
+-                                      __fadd_rd(s_red_p3[k][2][0], s_red_p3[k][3][0]));
+-        const float U_loc = __fadd_ru(__fadd_ru(s_red_p3[k][0][1], s_red_p3[k][1][1]),
+-                                      __fadd_ru(s_red_p3[k][2][1], s_red_p3[k][3][1]));
+-        const float env1  = __fadd_ru(__fadd_ru(s_red_p3[k][0][3], s_red_p3[k][1][3]),
+-                                      __fadd_ru(s_red_p3[k][2][3], s_red_p3[k][3][3]));
+-        const float env2  = __fadd_ru(__fadd_ru(s_red_p3[k][0][4], s_red_p3[k][1][4]),
+-                                      __fadd_ru(s_red_p3[k][2][4], s_red_p3[k][3][4]));
++        const float L_loc = __fadd_rd(__fadd_rd(s_red[0][0], s_red[1][0]), __fadd_rd(s_red[2][0], s_red[3][0]));
++        const float U_loc = __fadd_ru(__fadd_ru(s_red[0][1], s_red[1][1]), __fadd_ru(s_red[2][1], s_red[3][1]));
++        const float env1  = __fadd_ru(__fadd_ru(s_red[0][3], s_red[1][3]), __fadd_ru(s_red[2][3], s_red[3][3]));
++        const float env2  = __fadd_ru(__fadd_ru(s_red[0][4], s_red[1][4]), __fadd_ru(s_red[2][4], s_red[3][4]));
+         const float del_term = __fmul_ru(__fmul_ru(128.0f, piv), delta_v);
+         const float B0_loc = __fmul_ru(r_v, U_loc);
+         const float Bc2_loc = __fadd_ru(__fmul_ru(r_v, env1), del_term);
+@@ -7193,12 +7175,12 @@
+         }
+         d_page_s0[size_t(h) * size_t(P_cold) + size_t(p)] = make_float4(M_p, L_loc, U_loc, B_best);
+       }
+-      // NO trailing barrier: s_red_p3[k] is disjoint per head k!
+-    }
+-    if (sup_mask != 0u) __syncthreads();
+-  }
+-}
+-
++      __syncthreads();
++    };
++    finish_s0_active(0, d0); finish_s0_active(1, d1); finish_s0_active(2, d2); finish_s0_active(3, d3);
++    finish_s0_active(4, d4); finish_s0_active(5, d5); finish_s0_active(6, d6); finish_s0_active(7, d7);
++  }
++}
+ // ============================================================================
+ // V72.12 SoA BLOCK-COOPERATIVE O(Gd) PROJECTION CERTIFICATE (512 B CONTIGUOUS c_v STRIDE!)
+ // Mathematically identical to d_ogd_proj_cert_block_f32; reads contiguous d_cv_soa instead of
+@@ -7472,8 +7454,8 @@
+ 
+   __shared__ float s_hot_wm[140];
+   __shared__ float s_pMu[1040], s_pH[1040], s_pB[1040], s_cost[1040];
+-  __shared__ uint8_t s_act[1040];
+-  __shared__ uint8_t s_sup_skip[68];
++  __shared__ uint32_t s_act[1040];
++  __shared__ uint32_t s_sup_skip[68];
+   __shared__ float s_all_N[128], s_all_E[128], s_z0[128], s_zraw[128], s_zcand[128];
+   __shared__ OgdSharedScratch s_ogd;
+   __shared__ float s_wshift[4];
+@@ -7481,7 +7463,7 @@
+   __shared__ float s_wsup[4][4];
+   __shared__ float s_ws0[4][4];
+   __shared__ float s_wcost[4][2];
+-  __shared__ float s_bs_w[2][4];
++  __shared__ float s_bs_w[12][4];
+   __shared__ float s_wcov[4];
+   __shared__ float s_scan_w[4];
+   __shared__ float s_wbase[4][3];
+@@ -7854,9 +7836,9 @@
+           if (cp > mid) loc_gt += cp;
+         }
+         const float ws = warp_sum_rn_f32(loc_gt);
+-        if (lane == 0) s_bs_w[it & 1][warp] = ws;  // Double-buffered: 1 barrier/iter, 0 WAR hazards!
++        if (lane == 0) s_bs_w[it][warp] = ws;  // Dedicated per-iter slot: 0 WAR hazards!
+         __syncthreads();
+-        const float tot_gt = s_bs_w[it & 1][0] + s_bs_w[it & 1][1] + s_bs_w[it & 1][2] + s_bs_w[it & 1][3];
++        const float tot_gt = s_bs_w[it][0] + s_bs_w[it][1] + s_bs_w[it][2] + s_bs_w[it][3];
+         if (tot_gt >= bs_need) bs_lo = mid;
+         else bs_hi = mid;
+       }
+@@ -7895,6 +7877,7 @@
+         __syncthreads();
+         float warp_off = 0.0f;
+         for (int w = 0; w < warp; ++w) warp_off += s_scan_w[w];
++        __syncthreads();
+         float pref = warp_off + w_excl;
+         for (int p = p0; p < p1; ++p) {
+           const float cp = s_cost[p];
+@@ -7914,7 +7897,7 @@
+   float loc_bDbar = 0.0f, loc_bEn = 0.0f, loc_bHvm = 0.0f;
+   int loc_act = 0, loc_om = 0, loc_bvnz = 0;
+   for (int p = tid; p < P_cold; p += 128) {
+-    const uint8_t a = s_act[p];
++    const uint8_t a = static_cast<uint8_t>(s_act[p]);
+     d_page_active[size_t(h) * size_t(P_cold) + size_t(p)] = a;
+     if (a != 0U) {
+       ++loc_act;

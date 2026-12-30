@@ -1,0 +1,29 @@
+{
+  "alphabet": {
+    "nonnegative_64_bits": 475,
+    "nonnegative_pairs": 958,
+    "positive_states": 9821,
+    "seed": 136617
+  },
+  "counts": {
+    "cut": 33003,
+    "envelope_upper_bits": 131553,
+    "lower_bits": 131073,
+    "lower_bytes": 16385,
+    "lower_ratio_over_16KiB_floor_times_1e9": 1200993793,
+    "mixed_bytes": 16457,
+    "original_bits": [
+      131018,
+      70939
+    ],
+    "shift_bytes": 16505
+  },
+  "digit_checks": 18464,
+  "probes": {
+    "large_vectors": 4,
+    "small_pair_ticks": 21,
+    "zero_residual_replacements": 2
+  },
+  "python": "3.12.14",
+  "status": "PASS"
+}

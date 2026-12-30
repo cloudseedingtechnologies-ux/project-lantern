@@ -1,0 +1,557 @@
+{
+  "artifacts": {
+    "Checks/ChallengeSpecs.lean": {
+      "bytes": 165539,
+      "path": "/opt/lantern/scratch/v72_14_1_gln_gems_lanterncore_ee_2026-12-29/lean_v72_14_1/Checks/ChallengeSpecs.lean",
+      "sha256": "ea1c03ce8f313870bd2041ea9689e9581b327d00b2aafa8fffaf555ffd016603"
+    },
+    "Checks/Comparator.lean": {
+      "bytes": 10233,
+      "path": "/opt/lantern/scratch/v72_14_1_gln_gems_lanterncore_ee_2026-12-29/lean_v72_14_1/Checks/Comparator.lean",
+      "sha256": "963d04204be0a76a179278914d86b6fdf1b1e0ac7b4d1621029fa60ddd27a48a"
+    },
+    "ConstantTermGems.lean": {
+      "bytes": 56888,
+      "path": "/opt/lantern/scratch/v72_14_1_gln_gems_lanterncore_ee_2026-12-29/lean_v72_14_1/LanternCore/ConstantTermGems.lean",
+      "sha256": "aae5028d21607253f1820eada5b62ba326472b03be15b885830027188fd06fd0"
+    },
+    "LanternChallenge.lean": {
+      "bytes": 166361,
+      "path": "/opt/lantern/scratch/v72_14_1_gln_gems_lanterncore_ee_2026-12-29/lean_v72_14_1/LanternChallenge.lean",
+      "sha256": "f6f1eb0a40da1d1a3ec2dd2e0039705b84f80ac3c5591b5e101bfec38875ebad"
+    },
+    "evidence_engine_gln_bridge.py": {
+      "ast_assert_count": 0,
+      "bytes": 19860,
+      "path": "/opt/lantern/scratch/v72_14_1_gln_gems_lanterncore_ee_2026-12-29/evidence_engine/evidence_engine_gln_bridge.py",
+      "sha256": "272a1f526980fd45097e1e3e62053d10be08193d6f7b32c890b8135c72c20c66"
+    },
+    "formal_checks_graph_v72_14_1.json": {
+      "bytes": 73180,
+      "path": "/opt/lantern/scratch/v72_14_1_gln_gems_lanterncore_ee_2026-12-29/lean_v72_14_1/formal_checks_graph_v72_14_1.json",
+      "sha256": "77eed68d356c28beee27134015ca82fb33590265dafe98619775a4ef75a9dffe"
+    },
+    "lake_build_checks_stdout.txt": {
+      "bytes": 139215,
+      "path": "/opt/lantern/scratch/v72_14_1_gln_gems_lanterncore_ee_2026-12-29/lean_v72_14_1/lake_build_checks_stdout.txt",
+      "sha256": "a895f01237f3d8984a79dfaf1a033a523554897e965f79acd19f88080252018b"
+    },
+    "lantern_comparator.json": {
+      "bytes": 47882,
+      "path": "/opt/lantern/scratch/v72_14_1_gln_gems_lanterncore_ee_2026-12-29/lean_v72_14_1/lantern_comparator.json",
+      "sha256": "94205743cea1ae18e7f16529fe0e0333536c5b0ba75193b382f9558ebb3f3e85"
+    }
+  },
+  "constructive_zero_choice_count": 113,
+  "dependency_withdrawal_report": {
+    "top_shared_project_decls": [
+      {
+        "decl": "LanternBuild5Soundness.absInt",
+        "dependents_count": 7,
+        "dependents_sample": [
+          "LanternBuild5Soundness.absInt_mul",
+          "LanternBuild5Soundness.absInt_nonneg",
+          "LanternBuild5Soundness.absInt_triangle",
+          "LanternBuild5Soundness.c2_interval_pivot_distance_bound",
+          "LanternBuild5Soundness.c2_scale_homogeneity",
+          "LanternBuild5Soundness.c2_zero_mean_omission_bound",
+          "LanternBuild5Soundness.page_dev_bound"
+        ]
+      },
+      {
+        "decl": "LanternV26AdaptiveMoments.boxInteriorCoords",
+        "dependents_count": 5,
+        "dependents_sample": [
+          "LanternV26AdaptiveMoments.v26_compact_gate_endpoint_convexity_sound",
+          "LanternV26AdaptiveMoments.v26_hybrid_signed_refinement_box_sound",
+          "LanternV26AdaptiveMoments.v26_nonpositive_denominator_breaks_gate_witness",
+          "LanternV26AdaptiveMoments.v26_zero_target_and_tiny_bf16_exclusion_sound",
+          "LanternV26AdaptiveMoments.v27_causal_nearmiss_deg18_futility_sound"
+        ]
+      },
+      {
+        "decl": "LanternV26AdaptiveMoments.compactRhsSq",
+        "dependents_count": 5,
+        "dependents_sample": [
+          "LanternV26AdaptiveMoments.v26_compact_gate_endpoint_convexity_sound",
+          "LanternV26AdaptiveMoments.v26_compact_relative_10pct_algebraic_equivalence",
+          "LanternV26AdaptiveMoments.v26_hybrid_signed_refinement_box_sound",
+          "LanternV26AdaptiveMoments.v26_nonpositive_denominator_breaks_gate_witness",
+          "LanternV26AdaptiveMoments.v27_causal_nearmiss_deg18_futility_sound"
+        ]
+      },
+      {
+        "decl": "LanternV26AdaptiveMoments.origSigSq",
+        "dependents_count": 5,
+        "dependents_sample": [
+          "LanternV26AdaptiveMoments.v26_compact_gate_endpoint_convexity_sound",
+          "LanternV26AdaptiveMoments.v26_compact_relative_10pct_algebraic_equivalence",
+          "LanternV26AdaptiveMoments.v26_hybrid_signed_refinement_box_sound",
+          "LanternV26AdaptiveMoments.v26_nonpositive_denominator_breaks_gate_witness",
+          "LanternV26AdaptiveMoments.v26_zero_target_and_tiny_bf16_exclusion_sound"
+        ]
+      },
+      {
+        "decl": "LanternV728AdaptiveMmrTree.absZ",
+        "dependents_count": 5,
+        "dependents_sample": [
+          "LanternV728AdaptiveMmrTree.adaptive_mmr_subtree_skip_preserves_10pct_gate",
+          "LanternV728AdaptiveMmrTree.astra_10pct_opening_threshold_iff",
+          "LanternV728AdaptiveMmrTree.astra_appendable_suffix_separation",
+          "LanternV728AdaptiveMmrTree.astra_signed_sum_disjoint_10pct",
+          "LanternV728AdaptiveMmrTree.direct_bin_histogram_residual_enclosure_sound"
+        ]
+      },
+      {
+        "decl": "LanternAbelPrefix.homEval",
+        "dependents_count": 4,
+        "dependents_sample": [
+          "LanternAbelPrefix.abel_iterated_difference_extraction_sound",
+          "LanternAbelPrefix.abel_prefix_with_boundary_sound",
+          "LanternAbelPrefix.abel_v24_selector_and_factor_shrink_sound",
+          "LanternAbelPrefix.abel_zero_sum_terminal_cancellation"
+        ]
+      },
+      {
+        "decl": "LanternAbelPrefix.listSum",
+        "dependents_count": 4,
+        "dependents_sample": [
+          "LanternAbelPrefix.abel_general_weight_summation_by_parts",
+          "LanternAbelPrefix.abel_prefix_with_boundary_sound",
+          "LanternAbelPrefix.abel_v24_selector_and_factor_shrink_sound",
+          "LanternAbelPrefix.abel_zero_sum_terminal_cancellation"
+        ]
+      },
+      {
+        "decl": "LanternAbelPrefix.polyEval",
+        "dependents_count": 4,
+        "dependents_sample": [
+          "LanternAbelPrefix.abel_iterated_difference_extraction_sound",
+          "LanternAbelPrefix.abel_prefix_with_boundary_sound",
+          "LanternAbelPrefix.abel_v24_selector_and_factor_shrink_sound",
+          "LanternAbelPrefix.abel_zero_sum_terminal_cancellation"
+        ]
+      },
+      {
+        "decl": "LanternOutwardInterval.Box5",
+        "dependents_count": 4,
+        "dependents_sample": [
+          "LanternOutwardInterval.box_32corner_delivered_word_rel_err_sound",
+          "LanternOutwardInterval.outward_execution_width_1023bit_sound",
+          "LanternOutwardInterval.separated_seal_containment_width_composition",
+          "LanternOutwardInterval.unsound_seal_passes_layout_and_gate_witness"
+        ]
+      },
+      {
+        "decl": "LanternOutwardInterval.Vec4",
+        "dependents_count": 4,
+        "dependents_sample": [
+          "LanternOutwardInterval.box_32corner_delivered_word_rel_err_sound",
+          "LanternOutwardInterval.outward_execution_width_1023bit_sound",
+          "LanternOutwardInterval.separated_seal_containment_width_composition",
+          "LanternOutwardInterval.unsound_seal_passes_layout_and_gate_witness"
+        ]
+      },
+      {
+        "decl": "LanternV26AdaptiveMoments.compactEndpointResSq",
+        "dependents_count": 4,
+        "dependents_sample": [
+          "LanternV26AdaptiveMoments.v26_compact_gate_endpoint_convexity_sound",
+          "LanternV26AdaptiveMoments.v26_hybrid_signed_refinement_box_sound",
+          "LanternV26AdaptiveMoments.v26_nonpositive_denominator_breaks_gate_witness",
+          "LanternV26AdaptiveMoments.v27_causal_nearmiss_deg18_futility_sound"
+        ]
+      },
+      {
+        "decl": "LanternV26AdaptiveMoments.origErrSq128",
+        "dependents_count": 4,
+        "dependents_sample": [
+          "LanternV26AdaptiveMoments.v26_compact_gate_endpoint_convexity_sound",
+          "LanternV26AdaptiveMoments.v26_compact_relative_10pct_algebraic_equivalence",
+          "LanternV26AdaptiveMoments.v26_hybrid_signed_refinement_box_sound",
+          "LanternV26AdaptiveMoments.v26_zero_target_and_tiny_bf16_exclusion_sound"
+        ]
+      },
+      {
+        "decl": "LanternAbelPrefix.abelPrefixDropLast",
+        "dependents_count": 3,
+        "dependents_sample": [
+          "LanternAbelPrefix.abel_general_weight_summation_by_parts",
+          "LanternAbelPrefix.abel_prefix_with_boundary_sound",
+          "LanternAbelPrefix.abel_zero_sum_terminal_cancellation"
+        ]
+      },
+      {
+        "decl": "LanternBuild5Soundness.PageTok",
+        "dependents_count": 3,
+        "dependents_sample": [
+          "LanternBuild5Soundness.c2_zero_mean_omission_bound",
+          "LanternBuild5Soundness.page_dev_bound",
+          "LanternBuild5Soundness.page_pivot_identity"
+        ]
+      },
+      {
+        "decl": "LanternHistogramNesting.maxZ",
+        "dependents_count": 3,
+        "dependents_sample": [
+          "LanternHistogramNesting.checked_intersection_unconditional_nesting_sound",
+          "LanternHistogramNesting.common_scale_monotone_hull_unconditional_nesting_sound",
+          "LanternHistogramNesting.conditional_subinterval_hull_nesting_preserved"
+        ]
+      }
+    ],
+    "total_flagships": 119,
+    "withdraw_Classical_choice": {
+      "affected_count": 6,
+      "affected_flagships": [
+        "LanternBuild5Soundness.absInt_mul",
+        "LanternBuild5Soundness.c2_scale_homogeneity",
+        "LanternBuild5Soundness.c2_zero_mean_omission_bound",
+        "LanternBuild5Soundness.page_dev_bound",
+        "LanternV726V28Proofs.v28_abel_prefix_ge_zero",
+        "LanternV726V28Proofs.v28_abel_prefix_nonneg"
+      ],
+      "surviving_count": 113,
+      "surviving_pct": 94.96
+    },
+    "withdraw_Quot_sound": {
+      "affected_count": 104,
+      "surviving_count": 15
+    },
+    "withdraw_domain_hypotheses": {
+      "LanternConstantTermGems.HasSmallCarryBudget": {
+        "affected_count": 1,
+        "affected_flagships": [
+          "LanternConstantTermGems.gln_small_carry_hom_and_prod_subadd"
+        ],
+        "surviving_count": 118
+      },
+      "LanternOutwardInterval.Gate32Certificate": {
+        "affected_count": 2,
+        "affected_flagships": [
+          "LanternOutwardInterval.box_32corner_delivered_word_rel_err_sound",
+          "LanternOutwardInterval.separated_seal_containment_width_composition"
+        ],
+        "surviving_count": 117
+      },
+      "LanternOutwardInterval.SealContainmentPremise": {
+        "affected_count": 2,
+        "affected_flagships": [
+          "LanternOutwardInterval.box_32corner_delivered_word_rel_err_sound",
+          "LanternOutwardInterval.separated_seal_containment_width_composition"
+        ],
+        "surviving_count": 117
+      },
+      "LanternOutwardInterval.WidthExecutionPremise": {
+        "affected_count": 2,
+        "affected_flagships": [
+          "LanternOutwardInterval.outward_execution_width_1023bit_sound",
+          "LanternOutwardInterval.separated_seal_containment_width_composition"
+        ],
+        "surviving_count": 117
+      },
+      "LanternV7212SuperPageAndTick127.V7212TwoLevelGateCertificate": {
+        "affected_count": 1,
+        "affected_flagships": [
+          "LanternV7212SuperPageAndTick127.v72_12_two_level_budget_composition_sound"
+        ],
+        "surviving_count": 118
+      },
+      "LanternV7212SuperPageAndTick127.V7212TwoLevelSealPremise": {
+        "affected_count": 1,
+        "affected_flagships": [
+          "LanternV7212SuperPageAndTick127.v72_12_two_level_budget_composition_sound"
+        ],
+        "surviving_count": 118
+      },
+      "Membership.mem": {
+        "affected_count": 3,
+        "affected_flagships": [
+          "LanternV7212SuperPageAndTick127.superpage_axis_box_encloses_all_children",
+          "LanternV7212SuperPageAndTick127.superpage_zero_center_omission_and_needle_safety",
+          "LanternV7214HbmBreakerSoundness.v7214_gqa_shared_t15_mask_noninterference"
+        ],
+        "surviving_count": 116
+      }
+    },
+    "withdraw_propext": {
+      "affected_count": 112,
+      "surviving_count": 7
+    }
+  },
+  "flagship_count": 119,
+  "gate_tests_negative_self_tests": "7/7 PASS",
+  "governance": {
+    "campaign_426": "PAUSED",
+    "real_v72_gate": "HOLD_OPEN",
+    "zero_407_paths": true
+  },
+  "historical_classical_choice_count": 6,
+  "lean_version": "4.36.0",
+  "new_8_gln_flagships": [
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "binder_heads_whnfR": [],
+      "frozen_spec": "Checks.ChallengeSpecs.spec_LanternConstantTermGems_gln_method_of_types_perm_invariance",
+      "module": "LanternCore.ConstantTermGems",
+      "name": "LanternConstantTermGems.gln_method_of_types_perm_invariance",
+      "p2m_type_eq_verified": true,
+      "uses_classical_choice": false,
+      "uses_project_decls": [
+        "LanternConstantTermGems.letterCountFin",
+        "LanternConstantTermGems.prodFinNat",
+        "LanternConstantTermGems.sumFinInt"
+      ],
+      "uses_sorryAx": false
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "binder_heads_whnfR": [],
+      "frozen_spec": "Checks.ChallengeSpecs.spec_LanternConstantTermGems_gln_method_of_types_multinomial_bound",
+      "module": "LanternCore.ConstantTermGems",
+      "name": "LanternConstantTermGems.gln_method_of_types_multinomial_bound",
+      "p2m_type_eq_verified": true,
+      "uses_classical_choice": false,
+      "uses_project_decls": [
+        "LanternConstantTermGems.sumFinNat",
+        "LanternConstantTermGems.typeClassCard",
+        "LanternConstantTermGems.wordListProd"
+      ],
+      "uses_sorryAx": false
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "binder_heads_whnfR": [],
+      "frozen_spec": "Checks.ChallengeSpecs.spec_LanternConstantTermGems_gln_tensor_power_nat_elimination",
+      "module": "LanternCore.ConstantTermGems",
+      "name": "LanternConstantTermGems.gln_tensor_power_nat_elimination",
+      "p2m_type_eq_verified": true,
+      "uses_classical_choice": false,
+      "uses_project_decls": [],
+      "uses_sorryAx": false
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "binder_heads_whnfR": [],
+      "frozen_spec": "Checks.ChallengeSpecs.spec_LanternConstantTermGems_gln_crossing_tensor_square_capacity_bound",
+      "module": "LanternCore.ConstantTermGems",
+      "name": "LanternConstantTermGems.gln_crossing_tensor_square_capacity_bound",
+      "p2m_type_eq_verified": true,
+      "uses_classical_choice": false,
+      "uses_project_decls": [
+        "LanternConstantTermGems.SquareTensorNet",
+        "LanternConstantTermGems.SquareTensorNet.A",
+        "LanternConstantTermGems.SquareTensorNet.B",
+        "LanternConstantTermGems.SquareTensorNet.C",
+        "LanternConstantTermGems.SquareTensorNet.D",
+        "LanternConstantTermGems.crossingTensor",
+        "LanternConstantTermGems.squareEval",
+        "LanternConstantTermGems.sumFinNat"
+      ],
+      "uses_sorryAx": false
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "binder_heads_whnfR": [
+        "Eq",
+        "LT.lt"
+      ],
+      "frozen_spec": "Checks.ChallengeSpecs.spec_LanternConstantTermGems_gln_monotone_complexity_block_subadd",
+      "module": "LanternCore.ConstantTermGems",
+      "name": "LanternConstantTermGems.gln_monotone_complexity_block_subadd",
+      "p2m_type_eq_verified": true,
+      "uses_classical_choice": false,
+      "uses_project_decls": [
+        "LanternConstantTermGems.blockDiagList",
+        "LanternConstantTermGems.iterUnitDiag",
+        "LanternConstantTermGems.listSumNat"
+      ],
+      "uses_sorryAx": false
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "binder_heads_whnfR": [
+        "Eq",
+        "LT.lt",
+        "LanternConstantTermGems.HasSmallCarryBudget"
+      ],
+      "frozen_spec": "Checks.ChallengeSpecs.spec_LanternConstantTermGems_gln_small_carry_hom_and_prod_subadd",
+      "module": "LanternCore.ConstantTermGems",
+      "name": "LanternConstantTermGems.gln_small_carry_hom_and_prod_subadd",
+      "p2m_type_eq_verified": true,
+      "uses_classical_choice": false,
+      "uses_project_decls": [
+        "LanternConstantTermGems.HasSmallCarryBudget"
+      ],
+      "uses_sorryAx": false
+    },
+    {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "binder_heads_whnfR": [],
+      "frozen_spec": "Checks.ChallengeSpecs.spec_LanternConstantTermGems_gln_witness_counting_injective_bijection",
+      "module": "LanternCore.ConstantTermGems",
+      "name": "LanternConstantTermGems.gln_witness_counting_injective_bijection",
+      "p2m_type_eq_verified": true,
+      "uses_classical_choice": false,
+      "uses_project_decls": [
+        "LanternConstantTermGems.countFin"
+      ],
+      "uses_sorryAx": false
+    },
+    {
+      "axioms": [
+        "propext"
+      ],
+      "binder_heads_whnfR": [],
+      "frozen_spec": "Checks.ChallengeSpecs.spec_LanternConstantTermGems_gln_gems_constructive_witness",
+      "module": "LanternCore.ConstantTermGems",
+      "name": "LanternConstantTermGems.gln_gems_constructive_witness",
+      "p2m_type_eq_verified": true,
+      "uses_classical_choice": false,
+      "uses_project_decls": [
+        "LanternConstantTermGems.crossingTensor",
+        "LanternConstantTermGems.fin2_0",
+        "LanternConstantTermGems.fin2_1",
+        "LanternConstantTermGems.fin3_0",
+        "LanternConstantTermGems.letterCountFin",
+        "LanternConstantTermGems.squareEval",
+        "LanternConstantTermGems.witnessCycle4",
+        "LanternConstantTermGems.witnessThinNet2",
+        "LanternConstantTermGems.witnessWord4"
+      ],
+      "uses_sorryAx": false
+    }
+  ],
+  "p2m_type_eq_verified": "119/119",
+  "prior_16_modules": [
+    {
+      "bytes": 30811,
+      "module": "LanternCore/AbelPrefix.lean",
+      "sha256": "7facef655b513dc7ef678a57bc1b4348769816ac7b7d03962daf77034f5b65dc"
+    },
+    {
+      "bytes": 15296,
+      "module": "LanternCore/Build5Soundness.lean",
+      "sha256": "8ff86fe723412ca4aabb13d0163d2254a30d3027a1b1861aecc7784418d76bda"
+    },
+    {
+      "bytes": 27087,
+      "module": "LanternCore/HistogramNesting.lean",
+      "sha256": "712c2862d0b2e651f6639bf428c26f31413e0ab4896632590f1f404b7061712c"
+    },
+    {
+      "bytes": 83001,
+      "module": "LanternCore/OutwardInterval.lean",
+      "sha256": "ef94aa0e99286ded9acc99d688aa5047ddbb2942700e0412d17118aa5163440e"
+    },
+    {
+      "bytes": 107214,
+      "module": "LanternCore/V26AdaptiveMoments.lean",
+      "sha256": "b928df02b51473eba346b5cb0f1c86091508b0d8815c2a3a9cfaa9a2d67eb2e3"
+    },
+    {
+      "bytes": 125020,
+      "module": "LanternCore/V7212SuperPageAndTick127.lean",
+      "sha256": "7ae9567b51a084d41a4fc079f58dc7b49a588aa56aaf678da4a0c3d15642654e"
+    },
+    {
+      "bytes": 87904,
+      "module": "LanternCore/V7213SlayerSoundness.lean",
+      "sha256": "4b2c2b6b2d9dee72d138c91da52fa9aa3e862ab95867aaf95d8a443b2f0eb297"
+    },
+    {
+      "bytes": 86731,
+      "module": "LanternCore/V7214HbmBreakerSoundness.lean",
+      "sha256": "808137a6b709bbd83d40bb86cc202279975ab5b8a2b5a447af8f4380fac2b396"
+    },
+    {
+      "bytes": 2949,
+      "module": "LanternCore/V7241Spectral.lean",
+      "sha256": "d5812f98949593a14fb56f631a12bd4fb58edc569ded38feb1e2352df38f0114"
+    },
+    {
+      "bytes": 8007,
+      "module": "LanternCore/V724Soundness.lean",
+      "sha256": "e4f5c903230678794e77f94fbfac5049c773a3bae49bcc87ce1a91f219bc3ad1"
+    },
+    {
+      "bytes": 6587,
+      "module": "LanternCore/V725AffineMultiAnchor.lean",
+      "sha256": "29d52de810fc2b8aa213bd9dcc7cc630ce0e040fb79f189474bd73b63cb8be8c"
+    },
+    {
+      "bytes": 10221,
+      "module": "LanternCore/V726V28Proofs.lean",
+      "sha256": "37a830e1bca7312888f0dd7ae07e8f7fc8304b04f5b926eef5fd88ae371af89d"
+    },
+    {
+      "bytes": 11414,
+      "module": "LanternCore/V727V210V211Proofs.lean",
+      "sha256": "301e781dc2ea39b64248a1b2cbb6aabe9a353212df87fbf6145779485d5b25a8"
+    },
+    {
+      "bytes": 20088,
+      "module": "LanternCore/V728AdaptiveMmrTree.lean",
+      "sha256": "2850824af52529d1fb4edabfede9afd83f8d45eae4fdb2118ed1aed07ba3b06c"
+    },
+    {
+      "bytes": 13597,
+      "module": "LanternCore/V7291CrewSynergyProofs.lean",
+      "sha256": "9d51bfcde8640259da56befb83c7e6bdcfe83daea67ba00023c1f3da8f3b825a"
+    },
+    {
+      "bytes": 17280,
+      "module": "LanternCore/V729CrossPageCancellation.lean",
+      "sha256": "83e8b8ef95f35639173cbe808c94ce185d6c2f81731892fd2576c4132a997e94"
+    }
+  ],
+  "prior_16_modules_byte_identical": true,
+  "schema": "constellation.v72_14_1.gln_gems_ee_receipt.v1",
+  "sorryAx_count": 0,
+  "static_trust_scan_hits": {
+    "admit_word": 0,
+    "axiom_decl": 0,
+    "compiler_trust_ax": 0,
+    "env_mutation": 0,
+    "extern_attr": 0,
+    "implemented_by": 0,
+    "native_decide": 0,
+    "opaque_decl": 0,
+    "sorry_word": 0,
+    "unsafe_decl": 0
+  },
+  "status": "PASS",
+  "trust_gates_8_of_8": {
+    "axiom_scan_constructive_modules_clean": true,
+    "axiom_scan_standard_clean": true,
+    "challenge_spec_parity_clean": true,
+    "comparator_type_and_univ_clean": true,
+    "core_path_guard_clean": true,
+    "no_project_axioms_clean": true,
+    "roots_guard_init_only_clean": true,
+    "trust_escape_scan_clean": true
+  },
+  "upstream_attribution": "constantterm/gln@9924a353b78b2920c20fdf585ae0e302d6206451 (Apache License 2.0)",
+  "zero_axiom_count": 7
+}

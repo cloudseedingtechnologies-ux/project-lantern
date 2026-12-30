@@ -1,0 +1,40 @@
+{
+  "commands": [
+    "python3 -IBS replay.py (inside original v1.0.0)",
+    "PYTHON=python3 sh replay.sh (inside Astra kit)",
+    "python3 -IBS performance/reconcile.py performance/Cobalt.txt /path/to/lantern-audit (Astra kit, static)",
+    "Repeat with python3.13"
+  ],
+  "cpu_only": true,
+  "dashboard_check": "Offline headless Chromium, GPU disabled, 1250px and 375px, no horizontal overflow and disclosure opened",
+  "dashboard_sha256": "a69fe2012f6db122da5d13a29f4ecad632a6b0d8f6261f1921a0447ba6e9172a",
+  "distribution": "Debian 13",
+  "entry": "suite.build(new_private_directory)",
+  "host": "Codex Cloud",
+  "identical_result_files": {
+    "controls.json": "70b857e008c6d244b3981b2c6718cfd6b214cc80290baa86b59cb9c13b824343",
+    "example-result.json": "1a9b5302ed585df279b1f16c2e51f2d93e65a1a60fc55883152c1c386acf4e34",
+    "inputs.json": "6569a9dd17111af6462c6fb94092dffa994acd478acf98ef5188643e05a42a3b",
+    "legacy-timing.json": "d7a103413d31a557da20dcf8cb1bf0b9c50498302f5a5df3f776b076d41ecf66",
+    "legacy.json": "d558e4890cb1bc7fb888921232c1c2703d6cb640d7e335f9ecab47f533e63b65",
+    "reconstructed.json": "e7549fae8bb52426bc899579f3484ce195e15d129b747fe3d4775be2b4c57d2e",
+    "recovery.json": "1bffc83edb164ac01a837efa1a1990f5f1260fbece0ff7fe662aa01240b315e6",
+    "summary.json": "de6f46d7c7b81f1db04f1eed64782ef5b96741bf60662ee1ddafb42b3631b54e",
+    "timing.json": "87c6d15f52adb6ff54e289130081addf785639e304de1586a4f4b6a247f9b8a9"
+  },
+  "input_checks": "Two external pins, each exact inventory and SHA256SUMS, separate PDF and handoff preserved",
+  "limitations": [
+    "Shared Cloud host and common frozen data",
+    "Synthetic arithmetic and clocks only",
+    "No real V72 qualification",
+    "Trusted custody cannot be established from the bundle alone"
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": [
+    "3.12.14",
+    "3.13.5"
+  ],
+  "random_state": "Deterministic. Astra LCG seeds (trial+1)*2654435761. Paired session seeds in timing.json. v1 seeds in original fixtures.",
+  "release": "1.1.0",
+  "resource_note": "One process per replay, serial runs. Limits observed in cgroup cpu.max 400000/100000. No exclusive access assumed."
+}

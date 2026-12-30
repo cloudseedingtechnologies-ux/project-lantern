@@ -1,0 +1,109 @@
+% Project Lantern | Constellation Crew | standalone pdfLaTeX
+\documentclass{article}
+\usepackage[paperwidth=864pt,paperheight=864pt,margin=29pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,lmodern,xcolor,graphicx}
+\definecolor{paper}{HTML}{FCFBF7}
+\definecolor{ink}{HTML}{12232A}
+\definecolor{lagoon}{HTML}{006A63}
+\definecolor{soft}{HTML}{DFEFEB}
+\definecolor{rulecolor}{HTML}{A4BCB8}
+\definecolor{grey}{HTML}{40565A}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\pdfinfo{/Title (Project Lantern - Which attention pages can stay unread?) /Author (Constellation Crew)}
+\newcommand{\nn}[1]{\lVert#1\rVert}
+\newcommand{\B}{\mathcal B}
+\newcommand{\K}{\mathcal K}
+\newcommand{\I}{\mathcal I}
+\newcommand{\D}{\displaystyle}
+\newcommand{\sizeat}[1]{\fontsize{#1}{#1}\selectfont}
+\newcommand{\barrow}[2]{\hbox to \linewidth{\sffamily\bfseries\sizeat{10.2}\color{lagoon}#1\hfill\color{grey}#2}}
+\newcommand{\lineof}[2]{\hbox to\linewidth{\hfil{\sizeat{#1}#2}\hfil}}
+\newcommand{\eq}[2][15.2]{\lineof{#1}{$\D #2$}}
+\newcommand{\sep}[2]{{\color{rulecolor}\hrule height .55pt}\vskip 7.8pt\barrow{#1}{#2}}
+\newcommand{\highlight}[2]{\hbox{\begingroup\setlength{\fboxsep}{0pt}%
+ \colorbox{soft}{\vbox{\vskip 9pt\eq[#1]{#2}\vskip 9pt}}\endgroup}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-1pt\relax{\offinterlineskip
+\barrow{P R O J E C T\ \ L A N T E R N\quad /\quad CONSTELLATION CREW}{ATTENTION\quad $\cdot$\quad ONE HEAD\quad $\cdot$\quad EUCLIDEAN NORM}
+\vfil
+\lineof{27}{\bfseries Which attention pages can stay unread?}
+\vfil
+\eq[19]{\color{lagoon}\boxed{\;\;10\nn{z-y}\le\nn y
+\quad\Longleftrightarrow\quad \nn{99y-100z}\le 10\nn z\;\;}}
+\vfil
+\lineof{13.2}{\itshape $y$ is the dense answer at the original positions. \qquad $z$ is the vector actually returned, after rounding.}
+\vfil\vfil
+\sep{01\quad KEEP THE DENSE RoPE TARGET}{LOCAL + RETRIEVED TOKENS IN $A$\qquad OMITTED PAGES IN $\B$}
+\vfil
+\eq{A=\mathcal L_i\sqcup\mathcal U_i\ne\varnothing,\qquad
+\I=A\sqcup\bigsqcup_{b\in\B}b,\qquad
+a_t=\frac{\langle \mathcal R(p_i)q_i,\mathcal R(p_t)k_t\rangle}{\sqrt{d}},\qquad Z_J=\sum_{t\in J}e^{a_t}}
+\vfil
+\eq[16]{y_J=Z_J^{-1}\sum_{t\in J}e^{a_t}v_t,\qquad
+r_b=\frac{Z_b}{Z_A},\qquad y=y_{\I}=\frac{y_A+\sum_b r_b y_b}{1+\sum_b r_b}}
+\vfil\vfil
+\sep{02\quad BOUND REBASING, QUANTIZATION AND MISSING MASS}{TILDES MARK APPROXIMATIONS\quad $\cdot$\quad ROUND BOUNDS OUTWARD}
+\vfil
+\eq{\delta_t=a_t-\widetilde a_t,\quad s=\max_A\delta-\min_A\delta,\quad
+\widetilde\pi=\operatorname{softmax}_A(\widetilde a),\quad
+m=\sum_{t\in A}\widetilde\pi_t\widetilde v_t}
+\vfil
+\eq{\nn{y_A-m}\le E:=\max_{j,k\in A}\nn{v_j-v_k}\tanh(s/4)
++\sum_{t\in A}\widetilde\pi_t\nn{v_t-\widetilde v_t},\qquad
+\widetilde Z_A=\sum_{t\in A}e^{\widetilde a_t}}
+\vfil
+\eq[14.6]{a_b^-\le a_t\le a_b^+,\quad\nn{v_t-c_b}\le R_b\quad(t\in b)
+\qquad\text{choose}\quad
+0\le l_b\le \frac{|b|e^{a_b^- -\max_A\delta}}{\widetilde Z_A}\le r_b\le 
+\frac{|b|e^{a_b^+ -\min_A\delta}}{\widetilde Z_A}\le u_b}
+\vfil\vfil
+\sep{03\quad GIVE EACH OMITTED PAGE A SHARE OF THE MARGIN}{SUFFICIENT TEST\quad $\cdot$\quad $O((1+|\B|)\dim v)$ GIVEN BOUNDS}
+\vfil
+\eq{\K=\{(g,t):\nn g\le t\},\qquad \kappa=10\nn z,\qquad
+W_b=(g_b,t_b)=(99c_b-100z,\ \kappa-99R_b)}
+\vfil
+\eq{C=(x,\tau)=(99m-100z,\ \kappa-99E)+\sum_b l_b W_b,\qquad
+w_b=u_b-l_b}
+\vfil
+\highlight{16}{C\in\K,\quad \lambda_b\ge0,\quad\sum_b\lambda_b\le1,\quad
+\forall b:\ \lambda_b C+w_b W_b\in\K\quad\Longrightarrow\quad
+\boldsymbol{10\nn{z-y}\le\nn y}}
+\vfil
+\eq[14.1]{r_b=l_b+\theta_b w_b,\quad 0\le\theta_b\le1:\qquad
+C+\sum_b\theta_b w_bW_b=
+\Big(1-\sum_b\theta_b\lambda_b\Big)C+\sum_b\theta_b(\lambda_b C+w_b W_b)\in\K}
+\vfil
+\eq[14.1]{\left\|\Big(1+\sum_b r_b\Big)(99y-100z)-x-\sum_b\theta_b w_b g_b\right\|\le 99\Big(E+\sum_b r_bR_b\Big)}
+\vfil\vfil
+\sep{04\quad SMALLEST SHARE FOR EACH PAGE}{IF THE TEST FAILS, REFINE THE BOUNDS OR READ MORE PAGES}
+\vfil
+\eq{\tau>\nn x,\qquad \Delta=\tau^2-\nn{x}^2,\qquad
+H_b=\langle x,g_b\rangle-\tau t_b,\qquad [u]_+=\max(0,u)}
+\vfil
+\eq[16.3]{\lambda_b^\star=\min\{\lambda\ge0:\lambda C+w_bW_b\in\K\}
+=\frac{w_b}{\Delta}\left[H_b+\sqrt{H_b^2+\Delta(\nn{g_b}^2-t_b^2)}\right]_+}
+\vfil
+\eq[14.4]{\nn{99c_b-100z}+99R_b\le10\nn z
+\quad\Longrightarrow\quad \lambda_b^\star=0\quad
+\text{for every mass interval }[l_b,u_b]}
+\vfil\vfil
+\sep{05\quad SCALAR VALUES\quad /\quad EXACT FOR THE INTERVAL MODEL}{TWO DIRECTIONS SUFFICE FOR ANY NUMBER OF PAGES}
+\vfil
+\eq[14.6]{\forall\theta\in[0,1]^{|\B|}:\ C+\sum_b\theta_b w_b W_b\in\K
+\quad\Longleftrightarrow\quad
+\forall\sigma\in\{-1,1\}:\ \sum_b w_b[\sigma g_b-t_b]_+\le\tau-\sigma x}
+\vfil
+\eq[15.3]{m=z=1,\quad E=R_b=l_b=0,\quad c_b=2\ \text{(one page)}:\quad
+y=\frac{1+2r}{1+r},\quad
+\color{lagoon}\max_{0\le r\le u}\frac{|z-y|}{|y|}=\frac{u}{1+2u}\le\frac1{10}
+\quad\Longleftrightarrow\quad u\le\frac18}
+\vfil\vfil
+\sep{SEPARATE GPU MEASUREMENT\quad /\quad COBALT MISSION 7}{V72.13\quad $\cdot$\quad PROPOSED TEST ABOVE HAS NO GPU TIMING}
+\vfil
+\lineof{12.3}{\textbf{A100 40 GB}\quad Qwen2.5-7B-Instruct\quad $T=131{,}076$\quad $B=8$\quad $1{,}120$ head instances\quad $0$ refusals\quad $5.296\%$ peak reported error}
+\vfil
+\lineof{12.3}{Mean of five layer medians, 15 trials each\qquad V72.12.1 $\to$ V72.13\quad $9.451\to5.813$ ms\qquad Dense GQA\quad $2.827$ ms}
+}
+\end{document}

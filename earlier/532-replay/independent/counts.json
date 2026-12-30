@@ -1,0 +1,51 @@
+{
+  "counts": {
+    "collinear": {
+      "false_pass": 0,
+      "held": 0,
+      "optimized": 20518,
+      "safe": 20518,
+      "total": 32805
+    },
+    "orthogonal": {
+      "false_pass": 0,
+      "held": 532,
+      "optimized": 19514,
+      "safe": 20046,
+      "total": 32805
+    }
+  },
+  "held_structure": {
+    "active_mass": {
+      "1": 82,
+      "2": 118,
+      "4": 144,
+      "8": 188
+    },
+    "both_lower_twice": {
+      "0,0": 102,
+      "0,1": 76,
+      "0,2": 66,
+      "1,0": 100,
+      "1,1": 48,
+      "1,2": 28,
+      "2,0": 86,
+      "2,1": 26
+    },
+    "nonzero_k_count": {
+      "2": 532
+    },
+    "swing_count": {
+      "1": 206,
+      "2": 326
+    },
+    "tightest_corner": {
+      "equality": 30,
+      "strict": 502
+    },
+    "variable_mass_count": {
+      "1": 206,
+      "2": 326
+    }
+  }
+}

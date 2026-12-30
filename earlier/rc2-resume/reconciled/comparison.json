@@ -1,0 +1,178 @@
+{
+  "scope": "Archived 407 finite grid. A is accurate, W wrong and R refused. All status labels and full passes refer to rc1. New provenance and rounding are separate.",
+  "counts": {
+    "fixtures": 618,
+    "tensors": 570,
+    "indexed_requests": 3708,
+    "settings": 3420,
+    "full_passes": 324,
+    "full_settings": 252,
+    "settings_by_multiplicity": {
+      "1": 180,
+      "2": 72
+    },
+    "full_on": 306,
+    "full_off": 18,
+    "full_by_family": {
+      "max": 288,
+      "tail": 36
+    },
+    "unique_full_by_family": {
+      "max": 216,
+      "tail": 36
+    },
+    "outcomes": {
+      "A": 1584,
+      "R": 1008,
+      "W": 1116
+    },
+    "outcomes_unique": {
+      "A": 1368,
+      "R": 936,
+      "W": 1116
+    },
+    "accurate_false_proxy": 36,
+    "negative_zero_refusal": 36,
+    "intersection": 0,
+    "accurate_proxy_bad_weights": 1224
+  },
+  "coverage": {
+    "compare": "actual full keys from rc1 rows, archived keys re-read by frozen receiver, precommitted guard keys and independent fixture slots",
+    "missing": [],
+    "extra": [],
+    "duplicate_indexed_keys": 0,
+    "repeated_status_disagreements": 0,
+    "comparison_unique_settings": "exact set equality on stored SHA-256, format and boolean fallback",
+    "indexed_key_sha256": "af0e4a88eb9f2193c2eaf581860f7472f8516b1b721ae054bb80f96e3059411a",
+    "setting_key_sha256": "cae1419311eb84a0c2e406816b4aeb7f535bb69e9e72b63c86c7f6b5ad74c8d5",
+    "indexed_order": "request order",
+    "setting_order": "lexicographic [stored, format, fallback] with false before true",
+    "encoding": "Compact JSON arrays ending with LF, boolean switches. Unique settings omit index."
+  },
+  "astra": {
+    "input_sha256": "8565366983ecf794b6cfc2bbbe95cd60c2ea9c10fe41e338b4131bff494c6d69",
+    "matched": 3708,
+    "shared_fields": [
+      "accuracy",
+      "attainable",
+      "axis",
+      "fallback",
+      "family",
+      "index",
+      "mode",
+      "proxy",
+      "reversed_weights",
+      "route",
+      "stored_sha256"
+    ],
+    "constructive_format_witnesses": 2748,
+    "negative_zero_ids_matched": 36,
+    "scope": "Astra calls.csv supplies request keys and individual checks, without a separate full-pass label. The full-pass set is from verified rc1 evidence."
+  },
+  "digest_rc1_rows": "ba6317db41ec342248368bab658e6aa5cb6cd1e054fa41036996d5948771b34d",
+  "receipt_rc2_rounding": "HOLD on the 2700 archived deliveries. The old fixture evidence label does not answer this new question.",
+  "switches": {
+    "all": {
+      "ON_to_OFF": {
+        "A->A": 630,
+        "A->W": 0,
+        "A->R": 324,
+        "W->A": 0,
+        "W->W": 432,
+        "W->R": 252,
+        "R->A": 0,
+        "R->W": 0,
+        "R->R": 216
+      },
+      "OFF_to_ON": {
+        "A->A": 630,
+        "A->W": 0,
+        "A->R": 0,
+        "W->A": 0,
+        "W->W": 432,
+        "W->R": 0,
+        "R->A": 324,
+        "R->W": 252,
+        "R->R": 216
+      }
+    },
+    "FP64": {
+      "ON_to_OFF": {
+        "A->A": 210,
+        "A->W": 0,
+        "A->R": 108,
+        "W->A": 0,
+        "W->W": 144,
+        "W->R": 84,
+        "R->A": 0,
+        "R->W": 0,
+        "R->R": 72
+      },
+      "OFF_to_ON": {
+        "A->A": 210,
+        "A->W": 0,
+        "A->R": 0,
+        "W->A": 0,
+        "W->W": 144,
+        "W->R": 0,
+        "R->A": 108,
+        "R->W": 84,
+        "R->R": 72
+      }
+    },
+    "FP32": {
+      "ON_to_OFF": {
+        "A->A": 210,
+        "A->W": 0,
+        "A->R": 108,
+        "W->A": 0,
+        "W->W": 144,
+        "W->R": 84,
+        "R->A": 0,
+        "R->W": 0,
+        "R->R": 72
+      },
+      "OFF_to_ON": {
+        "A->A": 210,
+        "A->W": 0,
+        "A->R": 0,
+        "W->A": 0,
+        "W->W": 144,
+        "W->R": 0,
+        "R->A": 108,
+        "R->W": 84,
+        "R->R": 72
+      }
+    },
+    "BF16": {
+      "ON_to_OFF": {
+        "A->A": 210,
+        "A->W": 0,
+        "A->R": 108,
+        "W->A": 0,
+        "W->W": 144,
+        "W->R": 84,
+        "R->A": 0,
+        "R->W": 0,
+        "R->R": 72
+      },
+      "OFF_to_ON": {
+        "A->A": 210,
+        "A->W": 0,
+        "A->R": 0,
+        "W->A": 0,
+        "W->W": 144,
+        "W->R": 0,
+        "R->A": 108,
+        "R->W": 84,
+        "R->R": 72
+      }
+    }
+  },
+  "paired_calls": 1854,
+  "full_to_no_delivery": 288,
+  "accurate_false_proxy_to_refusal": 36,
+  "full_both": 18,
+  "newly_full_when_off": 0,
+  "methods": "Merge on all four fields, including index despite repeated stored words. Independently compare rc1 opaque keys to its raw ledger and archived raw transcript row commitments. Exact fractions for the 36 false bounds."
+}

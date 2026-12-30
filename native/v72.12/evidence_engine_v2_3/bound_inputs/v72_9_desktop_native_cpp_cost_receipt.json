@@ -1,0 +1,47 @@
+{
+  "benchmark": "Native C++20 Zero-GMP BigInt42 Benchmark of Codex Desktop Centered vs Integral Sign Kernels",
+  "bit_exact_parity_13coeff_seq": 285,
+  "bit_exact_parity_direct": 285,
+  "bit_exact_parity_integral": 285,
+  "bit_exact_parity_lift": 285,
+  "desktop_python_cloud_reference_us": {
+    "F_query_checked_centered_us": 2302.4,
+    "F_query_integral_us": 2101.8,
+    "F_query_optimized_centered_us": 1211.1,
+    "pressure_query_integral_us": 2725.6,
+    "pressure_query_optimized_centered_us": 1724.1
+  },
+  "node-b_python_us_per_call": {
+    "panel_F": {
+      "count": 207,
+      "python_direct_us": 13.84,
+      "python_lift_plus_integral_us": 175.6,
+      "python_lift_us": 173.69
+    },
+    "pressure": {
+      "count": 78,
+      "python_direct_us": 15.31,
+      "python_lift_plus_integral_us": 191.72,
+      "python_lift_us": 184.41
+    }
+  },
+  "native_cpp_median_us_per_call": {
+    "panel_F_256": {
+      "direct_centered_us": 9.1556,
+      "integral_first_term_overhead_us": 0.5036,
+      "lift_plus_integral_us": 78.2583,
+      "lift_us": 77.7547
+    },
+    "pressure_120": {
+      "direct_centered_us": 8.8858,
+      "integral_first_term_overhead_us": 1.7371,
+      "lift_plus_integral_us": 88.5778,
+      "lift_us": 86.8407
+    }
+  },
+  "speedup_cpp_vs_node-b_python": {
+    "panel_F_lift_plus_integral": 2.24,
+    "pressure_120_lift_plus_integral": 2.16
+  },
+  "total_cases": 285
+}

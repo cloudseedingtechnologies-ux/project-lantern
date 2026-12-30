@@ -1,0 +1,2986 @@
+{
+  "by_block": {
+    "0": {
+      "A": 5,
+      "A2": 6,
+      "B": 32,
+      "B0": 28,
+      "C": 28
+    },
+    "1": {
+      "A": 4,
+      "A2": 6,
+      "B": 32,
+      "B0": 30,
+      "C": 29
+    },
+    "10": {
+      "A": 4,
+      "A2": 6,
+      "B": 32,
+      "B0": 27,
+      "C": 25
+    },
+    "11": {
+      "A": 4,
+      "A2": 6,
+      "B": 32,
+      "B0": 30,
+      "C": 28
+    },
+    "2": {
+      "A": 6,
+      "A2": 6,
+      "B": 32,
+      "B0": 28,
+      "C": 27
+    },
+    "3": {
+      "A": 4,
+      "A2": 6,
+      "B": 32,
+      "B0": 30,
+      "C": 28
+    },
+    "4": {
+      "A": 3,
+      "A2": 6,
+      "B": 32,
+      "B0": 27,
+      "C": 25
+    },
+    "5": {
+      "A": 3,
+      "A2": 5,
+      "B": 32,
+      "B0": 30,
+      "C": 28
+    },
+    "6": {
+      "A": 4,
+      "A2": 6,
+      "B": 32,
+      "B0": 27,
+      "C": 25
+    },
+    "7": {
+      "A": 3,
+      "A2": 5,
+      "B": 32,
+      "B0": 30,
+      "C": 28
+    },
+    "8": {
+      "A": 4,
+      "A2": 6,
+      "B": 32,
+      "B0": 27,
+      "C": 26
+    },
+    "9": {
+      "A": 3,
+      "A2": 7,
+      "B": 32,
+      "B0": 30,
+      "C": 28
+    }
+  },
+  "by_family": {
+    "broad": {
+      "A": {
+        "bytes": 368640,
+        "completed": 384,
+        "completion": 48,
+        "cost": 805161,
+        "dense_cost": 3760254,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            16773,
+            16806,
+            16821,
+            16821
+          ],
+          "nodes": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            95112,
+            95148,
+            95166,
+            95166
+          ]
+        },
+        "div": 18816,
+        "first_correct": 22,
+        "gates": 384,
+        "held_last_accurate": 22,
+        "n": 48,
+        "nodes": 720,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": null,
+        "rom": 2160,
+        "rom_requested": 36720,
+        "root": 0,
+        "split": 0,
+        "sqrt": 2880,
+        "stops": {
+          "structural_cap": 48
+        },
+        "structural": 0,
+        "wide": 13056,
+        "with_dense_bytes": 1351680,
+        "with_dense_cost": 4565415,
+        "yes": 0
+      },
+      "A2": {
+        "bytes": 319488,
+        "completed": 288,
+        "completion": 48,
+        "cost": 1179530,
+        "dense_cost": 3760254,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            24576,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            13,
+            13,
+            13,
+            13
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            102913,
+            102918,
+            102921,
+            102921
+          ]
+        },
+        "div": 31065,
+        "first_correct": 26,
+        "gates": 288,
+        "held_last_accurate": 26,
+        "n": 48,
+        "nodes": 624,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": null,
+        "rom": 3744,
+        "rom_requested": 63648,
+        "root": 0,
+        "split": 0,
+        "sqrt": 4991,
+        "stops": {
+          "arithmetic_cap": 48
+        },
+        "structural": 0,
+        "wide": 9792,
+        "with_dense_bytes": 1302528,
+        "with_dense_cost": 4939784,
+        "yes": 0
+      },
+      "B": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 74755,
+        "dense_cost": 3760254,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1505,
+            1618,
+            1620,
+            1620
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1505,
+            1618,
+            1620,
+            1620
+          ]
+        },
+        "div": 1032,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.016878156562571335,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1632,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 74755,
+        "yes": 48
+      },
+      "B0": {
+        "bytes": 124928,
+        "completed": 146,
+        "completion": 48,
+        "cost": 220527,
+        "dense_cost": 3760254,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1503,
+            12549,
+            12582,
+            12582
+          ],
+          "nodes": [
+            1,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1503,
+            90888,
+            90923,
+            90923
+          ]
+        },
+        "div": 3480,
+        "first_correct": 42,
+        "gates": 146,
+        "held_last_accurate": 8,
+        "n": 48,
+        "nodes": 244,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.006368970713013341,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 34,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 34,
+          "structural_cap": 14
+        },
+        "structural": 34,
+        "wide": 4964,
+        "with_dense_bytes": 411648,
+        "with_dense_cost": 1317269,
+        "yes": 34
+      },
+      "C": {
+        "bytes": 212992,
+        "completed": 204,
+        "completion": 48,
+        "cost": 735952,
+        "dense_cost": 3760254,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            24575,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            13,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            102912,
+            102918,
+            102919,
+            102919
+          ]
+        },
+        "div": 4864,
+        "first_correct": 48,
+        "gates": 216,
+        "held_last_accurate": 28,
+        "n": 48,
+        "nodes": 416,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.003524833785124556,
+        "rom": 1080,
+        "rom_requested": 18360,
+        "root": 20,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "arithmetic_cap": 28,
+          "root": 20
+        },
+        "structural": 20,
+        "wide": 7159,
+        "with_dense_bytes": 786432,
+        "with_dense_cost": 2929430,
+        "yes": 20
+      }
+    },
+    "grid": {
+      "A": {
+        "bytes": 368640,
+        "completed": 384,
+        "completion": 48,
+        "cost": 805160,
+        "dense_cost": 3760283,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            16773,
+            16814,
+            16822,
+            16822
+          ],
+          "nodes": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            95111,
+            95159,
+            95168,
+            95168
+          ]
+        },
+        "div": 18816,
+        "first_correct": 21,
+        "gates": 384,
+        "held_last_accurate": 21,
+        "n": 48,
+        "nodes": 720,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": null,
+        "rom": 2160,
+        "rom_requested": 36720,
+        "root": 0,
+        "split": 0,
+        "sqrt": 2880,
+        "stops": {
+          "structural_cap": 48
+        },
+        "structural": 0,
+        "wide": 13056,
+        "with_dense_bytes": 1351680,
+        "with_dense_cost": 4565443,
+        "yes": 0
+      },
+      "A2": {
+        "bytes": 301056,
+        "completed": 273,
+        "completion": 48,
+        "cost": 1112177,
+        "dense_cost": 3760283,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            24575,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            13,
+            13,
+            13,
+            13
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            102912,
+            102918,
+            102923,
+            102923
+          ]
+        },
+        "div": 29273,
+        "first_correct": 24,
+        "gates": 273,
+        "held_last_accurate": 21,
+        "n": 48,
+        "nodes": 588,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.0025920052725240325,
+        "rom": 3528,
+        "rom_requested": 59976,
+        "root": 3,
+        "split": 0,
+        "sqrt": 4702,
+        "stops": {
+          "arithmetic_cap": 45,
+          "root": 3
+        },
+        "structural": 3,
+        "wide": 9282,
+        "with_dense_bytes": 1222656,
+        "with_dense_cost": 4637438,
+        "yes": 3
+      },
+      "B": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 74771,
+        "dense_cost": 3760283,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1509,
+            1618,
+            1618,
+            1618
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1509,
+            1618,
+            1618,
+            1618
+          ]
+        },
+        "div": 1032,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.003467800852071411,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1632,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 74771,
+        "yes": 48
+      },
+      "B0": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 69827,
+        "dense_cost": 3760283,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1412,
+            1509,
+            1509,
+            1509
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1412,
+            1509,
+            1509,
+            1509
+          ]
+        },
+        "div": 1128,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.003467800852071411,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1632,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 69827,
+        "yes": 48
+      },
+      "C": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 113699,
+        "dense_cost": 3760283,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            2261,
+            2488,
+            2488,
+            2488
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            2261,
+            2488,
+            2488,
+            2488
+          ]
+        },
+        "div": 672,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.003467800852071411,
+        "rom": 1080,
+        "rom_requested": 18360,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1632,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 113699,
+        "yes": 48
+      }
+    },
+    "jitter": {
+      "A": {
+        "bytes": 368640,
+        "completed": 384,
+        "completion": 48,
+        "cost": 805124,
+        "dense_cost": 3760288,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            16773,
+            16806,
+            16830,
+            16830
+          ],
+          "nodes": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            95112,
+            95151,
+            95174,
+            95174
+          ]
+        },
+        "div": 18816,
+        "first_correct": 21,
+        "gates": 384,
+        "held_last_accurate": 22,
+        "n": 48,
+        "nodes": 720,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": null,
+        "rom": 2160,
+        "rom_requested": 36720,
+        "root": 0,
+        "split": 0,
+        "sqrt": 2880,
+        "stops": {
+          "structural_cap": 48
+        },
+        "structural": 0,
+        "wide": 13056,
+        "with_dense_bytes": 1351680,
+        "with_dense_cost": 4565412,
+        "yes": 0
+      },
+      "A2": {
+        "bytes": 319488,
+        "completed": 288,
+        "completion": 48,
+        "cost": 1179573,
+        "dense_cost": 3760288,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            24575,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            13,
+            13,
+            13,
+            13
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            102914,
+            102920,
+            102923,
+            102923
+          ]
+        },
+        "div": 31059,
+        "first_correct": 24,
+        "gates": 288,
+        "held_last_accurate": 24,
+        "n": 48,
+        "nodes": 624,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": null,
+        "rom": 3744,
+        "rom_requested": 63648,
+        "root": 0,
+        "split": 0,
+        "sqrt": 4992,
+        "stops": {
+          "arithmetic_cap": 48
+        },
+        "structural": 0,
+        "wide": 9792,
+        "with_dense_bytes": 1302528,
+        "with_dense_cost": 4939861,
+        "yes": 0
+      },
+      "B": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 74775,
+        "dense_cost": 3760288,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1509,
+            1618,
+            1618,
+            1618
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1509,
+            1618,
+            1618,
+            1618
+          ]
+        },
+        "div": 1032,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.003028650907165461,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1632,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 74775,
+        "yes": 48
+      },
+      "B0": {
+        "bytes": 110592,
+        "completed": 132,
+        "completion": 48,
+        "cost": 199535,
+        "dense_cost": 3760288,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1504,
+            12564,
+            12574,
+            12574
+          ],
+          "nodes": [
+            1,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1504,
+            90905,
+            90915,
+            90915
+          ]
+        },
+        "div": 3144,
+        "first_correct": 48,
+        "gates": 132,
+        "held_last_accurate": 12,
+        "n": 48,
+        "nodes": 216,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.0033161040530270184,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 36,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 36,
+          "structural_cap": 12
+        },
+        "structural": 36,
+        "wide": 4488,
+        "with_dense_bytes": 356352,
+        "with_dense_cost": 1139616,
+        "yes": 36
+      },
+      "C": {
+        "bytes": 124928,
+        "completed": 131,
+        "completion": 48,
+        "cost": 446925,
+        "dense_cost": 3760288,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            2484,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            1,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            2484,
+            102917,
+            102918,
+            102918
+          ]
+        },
+        "div": 2912,
+        "first_correct": 48,
+        "gates": 138,
+        "held_last_accurate": 15,
+        "n": 48,
+        "nodes": 244,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.002377916643061043,
+        "rom": 1080,
+        "rom_requested": 18360,
+        "root": 33,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "arithmetic_cap": 15,
+          "root": 33
+        },
+        "structural": 34,
+        "wide": 4573,
+        "with_dense_bytes": 432128,
+        "with_dense_cost": 1622012,
+        "yes": 33
+      }
+    },
+    "local": {
+      "A": {
+        "bytes": 387072,
+        "completed": 381,
+        "completion": 48,
+        "cost": 877056,
+        "dense_cost": 3760303,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            16797,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "with_dense_cost": [
+            95139,
+            102918,
+            102922,
+            102922
+          ]
+        },
+        "div": 17988,
+        "first_correct": 18,
+        "gates": 381,
+        "held_last_accurate": 21,
+        "n": 48,
+        "nodes": 686,
+        "open_win": 0,
+        "pages": 28,
+        "peak_error": 0.002582482019970349,
+        "rom": 4733,
+        "rom_requested": 80461,
+        "root": 0,
+        "split": 3,
+        "sqrt": 2744,
+        "stops": {
+          "arithmetic_cap": 14,
+          "split": 3,
+          "structural_cap": 31
+        },
+        "structural": 3,
+        "wide": 12954,
+        "with_dense_bytes": 1308672,
+        "with_dense_cost": 4402347,
+        "yes": 3
+      },
+      "A2": {
+        "bytes": 246272,
+        "completed": 228,
+        "completion": 48,
+        "cost": 910347,
+        "dense_cost": 3760303,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            24573,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            13,
+            13,
+            13,
+            13
+          ],
+          "pages": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "with_dense_cost": [
+            102910,
+            102921,
+            102922,
+            102922
+          ]
+        },
+        "div": 23725,
+        "first_correct": 28,
+        "gates": 228,
+        "held_last_accurate": 20,
+        "n": 48,
+        "nodes": 476,
+        "open_win": 0,
+        "pages": 2,
+        "peak_error": 0.0025296699921120054,
+        "rom": 3025,
+        "rom_requested": 51425,
+        "root": 12,
+        "split": 0,
+        "sqrt": 3806,
+        "stops": {
+          "arithmetic_cap": 36,
+          "root": 12
+        },
+        "structural": 12,
+        "wide": 7752,
+        "with_dense_bytes": 983552,
+        "with_dense_cost": 3730573,
+        "yes": 12
+      },
+      "B": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 74790,
+        "dense_cost": 3760303,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1507,
+            1620,
+            1621,
+            1621
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1507,
+            1620,
+            1621,
+            1621
+          ]
+        },
+        "div": 1032,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.003176609808519054,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1632,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 74790,
+        "yes": 48
+      },
+      "B0": {
+        "bytes": 41728,
+        "completed": 64,
+        "completion": 48,
+        "cost": 105716,
+        "dense_cost": 3760303,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1499,
+            12804,
+            14401,
+            14401
+          ],
+          "nodes": [
+            1,
+            9,
+            11,
+            11
+          ],
+          "pages": [
+            0,
+            1,
+            1,
+            1
+          ],
+          "with_dense_cost": [
+            1499,
+            12804,
+            14401,
+            14401
+          ]
+        },
+        "div": 1452,
+        "first_correct": 48,
+        "gates": 64,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 74,
+        "open_win": 3,
+        "pages": 3,
+        "peak_error": 0.010435762103124182,
+        "rom": 840,
+        "rom_requested": 14280,
+        "root": 45,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "open": 3,
+          "root": 45
+        },
+        "structural": 48,
+        "wide": 2176,
+        "with_dense_bytes": 41728,
+        "with_dense_cost": 105716,
+        "yes": 48
+      },
+      "C": {
+        "bytes": 65792,
+        "completed": 84,
+        "completion": 48,
+        "cost": 256610,
+        "dense_cost": 3760303,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            2480,
+            22714,
+            24576,
+            24576
+          ],
+          "nodes": [
+            1,
+            9,
+            11,
+            11
+          ],
+          "pages": [
+            0,
+            1,
+            2,
+            2
+          ],
+          "with_dense_cost": [
+            2480,
+            22714,
+            102922,
+            102922
+          ]
+        },
+        "div": 1396,
+        "first_correct": 48,
+        "gates": 84,
+        "held_last_accurate": 2,
+        "n": 48,
+        "nodes": 106,
+        "open_win": 5,
+        "pages": 9,
+        "peak_error": 0.0059357240110172625,
+        "rom": 2074,
+        "rom_requested": 35258,
+        "root": 41,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "arithmetic_cap": 2,
+          "open": 5,
+          "root": 41
+        },
+        "structural": 48,
+        "wide": 2856,
+        "with_dense_bytes": 106752,
+        "with_dense_cost": 413289,
+        "yes": 46
+      }
+    },
+    "parity": {
+      "A": {
+        "bytes": 368640,
+        "completed": 384,
+        "completion": 48,
+        "cost": 737760,
+        "dense_cost": 3759126,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            15370,
+            15370,
+            15370,
+            15370
+          ],
+          "nodes": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            93703,
+            93710,
+            93713,
+            93713
+          ]
+        },
+        "div": 17280,
+        "first_correct": 0,
+        "gates": 384,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 720,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": null,
+        "rom": 2160,
+        "rom_requested": 36720,
+        "root": 0,
+        "split": 0,
+        "sqrt": 2880,
+        "stops": {
+          "structural_cap": 48
+        },
+        "structural": 0,
+        "wide": 6912,
+        "with_dense_bytes": 1351680,
+        "with_dense_cost": 4496886,
+        "yes": 0
+      },
+      "A2": {
+        "bytes": 319488,
+        "completed": 288,
+        "completion": 48,
+        "cost": 1179610,
+        "dense_cost": 3759126,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            24576,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            13,
+            13,
+            13,
+            13
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            102908,
+            102916,
+            102917,
+            102917
+          ]
+        },
+        "div": 31069,
+        "first_correct": 0,
+        "gates": 288,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 624,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": null,
+        "rom": 3744,
+        "rom_requested": 63648,
+        "root": 0,
+        "split": 0,
+        "sqrt": 4992,
+        "stops": {
+          "arithmetic_cap": 48
+        },
+        "structural": 0,
+        "wide": 9792,
+        "with_dense_bytes": 1302528,
+        "with_dense_cost": 4938736,
+        "yes": 0
+      },
+      "B": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 73614,
+        "dense_cost": 3759126,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1502,
+            1615,
+            1618,
+            1618
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1502,
+            1615,
+            1618,
+            1618
+          ]
+        },
+        "div": 1032,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.0029499818230587613,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1098,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 73614,
+        "yes": 48
+      },
+      "B0": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 68670,
+        "dense_cost": 3759126,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1405,
+            1506,
+            1509,
+            1509
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1405,
+            1506,
+            1509,
+            1509
+          ]
+        },
+        "div": 1128,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.0029499818230587613,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1098,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 68670,
+        "yes": 48
+      },
+      "C": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 112542,
+        "dense_cost": 3759126,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            2254,
+            2485,
+            2488,
+            2488
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            2254,
+            2485,
+            2488,
+            2488
+          ]
+        },
+        "div": 672,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.0029499818230587613,
+        "rom": 1080,
+        "rom_requested": 18360,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1098,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 112542,
+        "yes": 48
+      }
+    },
+    "scatter": {
+      "A": {
+        "bytes": 365568,
+        "completed": 381,
+        "completion": 48,
+        "cost": 798398,
+        "dense_cost": 3760303,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            16770,
+            16825,
+            16828,
+            16828
+          ],
+          "nodes": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            95109,
+            95169,
+            95173,
+            95173
+          ]
+        },
+        "div": 18660,
+        "first_correct": 18,
+        "gates": 381,
+        "held_last_accurate": 18,
+        "n": 48,
+        "nodes": 714,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.002582482019970349,
+        "rom": 2142,
+        "rom_requested": 36414,
+        "root": 0,
+        "split": 2,
+        "sqrt": 2856,
+        "stops": {
+          "split": 2,
+          "structural_cap": 46
+        },
+        "structural": 2,
+        "wide": 12954,
+        "with_dense_bytes": 1307648,
+        "with_dense_cost": 4402022,
+        "yes": 2
+      },
+      "A2": {
+        "bytes": 245760,
+        "completed": 228,
+        "completion": 48,
+        "cost": 910317,
+        "dense_cost": 3760303,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            24574,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            13,
+            13,
+            13,
+            13
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            102910,
+            102920,
+            102922,
+            102922
+          ]
+        },
+        "div": 23917,
+        "first_correct": 28,
+        "gates": 228,
+        "held_last_accurate": 18,
+        "n": 48,
+        "nodes": 480,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.0025296699921120054,
+        "rom": 2880,
+        "rom_requested": 48960,
+        "root": 12,
+        "split": 0,
+        "sqrt": 3837,
+        "stops": {
+          "arithmetic_cap": 36,
+          "root": 12
+        },
+        "structural": 12,
+        "wide": 7752,
+        "with_dense_bytes": 983040,
+        "with_dense_cost": 3730543,
+        "yes": 12
+      },
+      "B": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 74790,
+        "dense_cost": 3760303,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1507,
+            1620,
+            1621,
+            1621
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1507,
+            1620,
+            1621,
+            1621
+          ]
+        },
+        "div": 1032,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.003176609808519054,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1632,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 74790,
+        "yes": 48
+      },
+      "B0": {
+        "bytes": 47360,
+        "completed": 70,
+        "completion": 48,
+        "cost": 106989,
+        "dense_cost": 3760303,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1499,
+            11910,
+            17435,
+            17435
+          ],
+          "nodes": [
+            1,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "with_dense_cost": [
+            1499,
+            17435,
+            90360,
+            90360
+          ]
+        },
+        "div": 1636,
+        "first_correct": 48,
+        "gates": 70,
+        "held_last_accurate": 2,
+        "n": 48,
+        "nodes": 90,
+        "open_win": 1,
+        "pages": 1,
+        "peak_error": 0.012370870692951456,
+        "rom": 584,
+        "rom_requested": 9928,
+        "root": 45,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "open": 1,
+          "root": 45,
+          "structural_cap": 2
+        },
+        "structural": 46,
+        "wide": 2380,
+        "with_dense_bytes": 88320,
+        "with_dense_cost": 263668,
+        "yes": 46
+      },
+      "C": {
+        "bytes": 71936,
+        "completed": 87,
+        "completion": 48,
+        "cost": 269281,
+        "dense_cost": 3760303,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            2480,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            1,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "with_dense_cost": [
+            2480,
+            102918,
+            102922,
+            102922
+          ]
+        },
+        "div": 1710,
+        "first_correct": 48,
+        "gates": 90,
+        "held_last_accurate": 7,
+        "n": 48,
+        "nodes": 138,
+        "open_win": 0,
+        "pages": 1,
+        "peak_error": 0.0056668834007485135,
+        "rom": 1139,
+        "rom_requested": 19363,
+        "root": 41,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "arithmetic_cap": 7,
+          "root": 41
+        },
+        "structural": 41,
+        "wide": 3017,
+        "with_dense_bytes": 215296,
+        "with_dense_cost": 817654,
+        "yes": 41
+      }
+    },
+    "shuffle": {
+      "A": {
+        "bytes": 296960,
+        "completed": 314,
+        "completion": 48,
+        "cost": 650914,
+        "dense_cost": 3760225,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            16772,
+            16803,
+            16826,
+            16826
+          ],
+          "nodes": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            95110,
+            95143,
+            95160,
+            95160
+          ]
+        },
+        "div": 15176,
+        "first_correct": 12,
+        "gates": 314,
+        "held_last_accurate": 2,
+        "n": 48,
+        "nodes": 580,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.01484669629190365,
+        "rom": 1740,
+        "rom_requested": 29580,
+        "root": 10,
+        "split": 0,
+        "sqrt": 2320,
+        "stops": {
+          "root": 10,
+          "structural_cap": 38
+        },
+        "structural": 10,
+        "wide": 10676,
+        "with_dense_bytes": 1075200,
+        "with_dense_cost": 3627769,
+        "yes": 10
+      },
+      "A2": {
+        "bytes": 245760,
+        "completed": 228,
+        "completion": 48,
+        "cost": 910446,
+        "dense_cost": 3760225,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            24572,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            13,
+            13,
+            13,
+            13
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            102911,
+            102916,
+            102916,
+            102916
+          ]
+        },
+        "div": 23926,
+        "first_correct": 28,
+        "gates": 228,
+        "held_last_accurate": 18,
+        "n": 48,
+        "nodes": 480,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.0030416789109682235,
+        "rom": 2880,
+        "rom_requested": 48960,
+        "root": 12,
+        "split": 0,
+        "sqrt": 3840,
+        "stops": {
+          "arithmetic_cap": 36,
+          "root": 12
+        },
+        "structural": 12,
+        "wide": 7752,
+        "with_dense_bytes": 983040,
+        "with_dense_cost": 3730623,
+        "yes": 12
+      },
+      "B": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 74719,
+        "dense_cost": 3760225,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1503,
+            1615,
+            1615,
+            1615
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1503,
+            1615,
+            1615,
+            1615
+          ]
+        },
+        "div": 1032,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.004688311661491007,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1632,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 74719,
+        "yes": 48
+      },
+      "B0": {
+        "bytes": 67584,
+        "completed": 90,
+        "completion": 48,
+        "cost": 133078,
+        "dense_cost": 3760225,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1503,
+            11956,
+            11967,
+            11967
+          ],
+          "nodes": [
+            1,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1503,
+            90294,
+            90306,
+            90306
+          ]
+        },
+        "div": 2136,
+        "first_correct": 44,
+        "gates": 90,
+        "held_last_accurate": 2,
+        "n": 48,
+        "nodes": 132,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.030176784631623134,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 42,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 42,
+          "structural_cap": 6
+        },
+        "structural": 42,
+        "wide": 3060,
+        "with_dense_bytes": 190464,
+        "with_dense_cost": 603102,
+        "yes": 42
+      },
+      "C": {
+        "bytes": 86016,
+        "completed": 101,
+        "completion": 48,
+        "cost": 311800,
+        "dense_cost": 3760225,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            2483,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            1,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            2483,
+            102914,
+            102915,
+            102915
+          ]
+        },
+        "div": 2053,
+        "first_correct": 48,
+        "gates": 104,
+        "held_last_accurate": 7,
+        "n": 48,
+        "nodes": 168,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.017944096077062505,
+        "rom": 1080,
+        "rom_requested": 18360,
+        "root": 38,
+        "split": 3,
+        "sqrt": 0,
+        "stops": {
+          "arithmetic_cap": 7,
+          "root": 38,
+          "split": 3
+        },
+        "structural": 41,
+        "wide": 3468,
+        "with_dense_bytes": 229376,
+        "with_dense_cost": 860163,
+        "yes": 41
+      }
+    },
+    "smooth": {
+      "A": {
+        "bytes": 248320,
+        "completed": 242,
+        "completion": 48,
+        "cost": 607303,
+        "dense_cost": 3760225,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            7934,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            7,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "with_dense_cost": [
+            7934,
+            102915,
+            102915,
+            102915
+          ]
+        },
+        "div": 10562,
+        "first_correct": 12,
+        "gates": 242,
+        "held_last_accurate": 16,
+        "n": 48,
+        "nodes": 400,
+        "open_win": 2,
+        "pages": 34,
+        "peak_error": 0.01484669629190365,
+        "rom": 5042,
+        "rom_requested": 85714,
+        "root": 10,
+        "split": 20,
+        "sqrt": 1598,
+        "stops": {
+          "arithmetic_cap": 16,
+          "open": 2,
+          "root": 10,
+          "split": 20
+        },
+        "structural": 33,
+        "wide": 8228,
+        "with_dense_bytes": 576000,
+        "with_dense_cost": 1860709,
+        "yes": 32
+      },
+      "A2": {
+        "bytes": 207616,
+        "completed": 204,
+        "completion": 48,
+        "cost": 601528,
+        "dense_cost": 3760225,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            6597,
+            24576,
+            24576,
+            24576
+          ],
+          "nodes": [
+            5,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "with_dense_cost": [
+            6597,
+            102915,
+            102915,
+            102915
+          ]
+        },
+        "div": 11266,
+        "first_correct": 28,
+        "gates": 209,
+        "held_last_accurate": 16,
+        "n": 48,
+        "nodes": 333,
+        "open_win": 2,
+        "pages": 29,
+        "peak_error": 0.011764609566289662,
+        "rom": 4690,
+        "rom_requested": 79730,
+        "root": 12,
+        "split": 18,
+        "sqrt": 1737,
+        "stops": {
+          "arithmetic_cap": 16,
+          "open": 2,
+          "root": 12,
+          "split": 18
+        },
+        "structural": 33,
+        "wide": 6979,
+        "with_dense_bytes": 535296,
+        "with_dense_cost": 1854934,
+        "yes": 32
+      },
+      "B": {
+        "bytes": 24576,
+        "completed": 48,
+        "completion": 48,
+        "cost": 74719,
+        "dense_cost": 3760225,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1503,
+            1615,
+            1615,
+            1615
+          ],
+          "nodes": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "pages": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "with_dense_cost": [
+            1503,
+            1615,
+            1615,
+            1615
+          ]
+        },
+        "div": 1032,
+        "first_correct": 48,
+        "gates": 48,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 48,
+        "open_win": 0,
+        "pages": 0,
+        "peak_error": 0.004688311661491007,
+        "rom": 456,
+        "rom_requested": 7752,
+        "root": 48,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "root": 48
+        },
+        "structural": 48,
+        "wide": 1632,
+        "with_dense_bytes": 24576,
+        "with_dense_cost": 74719,
+        "yes": 48
+      },
+      "B0": {
+        "bytes": 82944,
+        "completed": 102,
+        "completion": 48,
+        "cost": 198117,
+        "dense_cost": 3760225,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            1503,
+            22799,
+            22809,
+            22809
+          ],
+          "nodes": [
+            1,
+            15,
+            15,
+            15
+          ],
+          "pages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "with_dense_cost": [
+            1503,
+            101137,
+            101148,
+            101148
+          ]
+        },
+        "div": 2184,
+        "first_correct": 44,
+        "gates": 102,
+        "held_last_accurate": 5,
+        "n": 48,
+        "nodes": 132,
+        "open_win": 0,
+        "pages": 12,
+        "peak_error": 0.030176784631623134,
+        "rom": 1992,
+        "rom_requested": 33864,
+        "root": 42,
+        "split": 0,
+        "sqrt": 0,
+        "stops": {
+          "gate_cap": 6,
+          "root": 42
+        },
+        "structural": 42,
+        "wide": 3468,
+        "with_dense_bytes": 205824,
+        "with_dense_cost": 668141,
+        "yes": 42
+      },
+      "C": {
+        "bytes": 92672,
+        "completed": 111,
+        "completion": 48,
+        "cost": 281982,
+        "dense_cost": 3760225,
+        "dense_yes": 48,
+        "distribution": {
+          "cost": [
+            2483,
+            22558,
+            23205,
+            23205
+          ],
+          "nodes": [
+            1,
+            11,
+            11,
+            11
+          ],
+          "pages": [
+            0,
+            2,
+            2,
+            2
+          ],
+          "with_dense_cost": [
+            2483,
+            22558,
+            23205,
+            23205
+          ]
+        },
+        "div": 1904,
+        "first_correct": 48,
+        "gates": 111,
+        "held_last_accurate": 0,
+        "n": 48,
+        "nodes": 146,
+        "open_win": 8,
+        "pages": 14,
+        "peak_error": 0.017242898432844794,
+        "rom": 2872,
+        "rom_requested": 48824,
+        "root": 38,
+        "split": 2,
+        "sqrt": 0,
+        "stops": {
+          "open": 8,
+          "root": 38,
+          "split": 2
+        },
+        "structural": 48,
+        "wide": 3774,
+        "with_dense_bytes": 92672,
+        "with_dense_cost": 281982,
+        "yes": 48
+      }
+    }
+  },
+  "by_m": {
+    "6": {
+      "A": 26,
+      "A2": 36,
+      "B": 192,
+      "B0": 164,
+      "C": 156
+    },
+    "7": {
+      "A": 21,
+      "A2": 35,
+      "B": 192,
+      "B0": 180,
+      "C": 169
+    }
+  },
+  "by_q": {
+    "1": {
+      "A": 27,
+      "A2": 51,
+      "B": 96,
+      "B0": 96,
+      "C": 96
+    },
+    "12": {
+      "A": 1,
+      "A2": 1,
+      "B": 32,
+      "B0": 30,
+      "C": 25
+    },
+    "16": {
+      "A": 0,
+      "A2": 0,
+      "B": 96,
+      "B0": 58,
+      "C": 56
+    },
+    "4": {
+      "A": 12,
+      "A2": 12,
+      "B": 96,
+      "B0": 96,
+      "C": 92
+    },
+    "8": {
+      "A": 7,
+      "A2": 7,
+      "B": 64,
+      "B0": 64,
+      "C": 56
+    }
+  },
+  "locality": {
+    "local_scatter": {
+      "A": {
+        "00": 45,
+        "10": 1,
+        "11": 2
+      },
+      "A2": {
+        "00": 36,
+        "11": 12
+      },
+      "B": {
+        "11": 48
+      },
+      "B0": {
+        "10": 2,
+        "11": 46
+      },
+      "C": {
+        "00": 2,
+        "10": 5,
+        "11": 41
+      }
+    },
+    "smooth_shuffle": {
+      "A": {
+        "00": 16,
+        "10": 22,
+        "11": 10
+      },
+      "A2": {
+        "00": 16,
+        "10": 20,
+        "11": 12
+      },
+      "B": {
+        "11": 48
+      },
+      "B0": {
+        "00": 6,
+        "11": 42
+      },
+      "C": {
+        "10": 7,
+        "11": 41
+      }
+    }
+  },
+  "masks": {
+    "010": 59,
+    "011": 278,
+    "111": 47
+  },
+  "overall": {
+    "A": {
+      "bytes": 2772480,
+      "completed": 2854,
+      "completion": 384,
+      "cost": 6086876,
+      "dense_cost": 30081007,
+      "dense_yes": 384,
+      "distribution": {
+        "cost": [
+          16770,
+          24575,
+          24576,
+          24576
+        ],
+        "nodes": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "pages": [
+          0,
+          2,
+          2,
+          2
+        ],
+        "with_dense_cost": [
+          95108,
+          102914,
+          102918,
+          102922
+        ]
+      },
+      "div": 136114,
+      "first_correct": 124,
+      "gates": 2854,
+      "held_last_accurate": 122,
+      "n": 384,
+      "nodes": 5260,
+      "open_win": 2,
+      "pages": 62,
+      "peak_error": 0.01484669629190365,
+      "rom": 22297,
+      "rom_requested": 379049,
+      "root": 20,
+      "split": 25,
+      "sqrt": 21038,
+      "stops": {
+        "arithmetic_cap": 30,
+        "open": 2,
+        "root": 20,
+        "split": 25,
+        "structural_cap": 307
+      },
+      "structural": 48,
+      "wide": 90892,
+      "with_dense_bytes": 9674240,
+      "with_dense_cost": 32486003,
+      "yes": 47
+    },
+    "A2": {
+      "bytes": 2204928,
+      "completed": 2025,
+      "completion": 384,
+      "cost": 7983528,
+      "dense_cost": 30081007,
+      "dense_yes": 384,
+      "distribution": {
+        "cost": [
+          24575,
+          24576,
+          24576,
+          24576
+        ],
+        "nodes": [
+          13,
+          13,
+          15,
+          15
+        ],
+        "pages": [
+          0,
+          1,
+          2,
+          2
+        ],
+        "with_dense_cost": [
+          102911,
+          102919,
+          102922,
+          102923
+        ]
+      },
+      "div": 205300,
+      "first_correct": 186,
+      "gates": 2030,
+      "held_last_accurate": 143,
+      "n": 384,
+      "nodes": 4229,
+      "open_win": 2,
+      "pages": 31,
+      "peak_error": 0.011764609566289662,
+      "rom": 28235,
+      "rom_requested": 479995,
+      "root": 51,
+      "split": 18,
+      "sqrt": 32897,
+      "stops": {
+        "arithmetic_cap": 313,
+        "open": 2,
+        "root": 51,
+        "split": 18
+      },
+      "structural": 72,
+      "wide": 68893,
+      "with_dense_bytes": 8615168,
+      "with_dense_cost": 32502492,
+      "yes": 71
+    },
+    "B": {
+      "bytes": 196608,
+      "completed": 384,
+      "completion": 384,
+      "cost": 596933,
+      "dense_cost": 30081007,
+      "dense_yes": 384,
+      "distribution": {
+        "cost": [
+          1509,
+          1618,
+          1621,
+          1621
+        ],
+        "nodes": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "pages": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "with_dense_cost": [
+          1509,
+          1618,
+          1621,
+          1621
+        ]
+      },
+      "div": 8256,
+      "first_correct": 384,
+      "gates": 384,
+      "held_last_accurate": 0,
+      "n": 384,
+      "nodes": 384,
+      "open_win": 0,
+      "pages": 0,
+      "peak_error": 0.016878156562571335,
+      "rom": 3648,
+      "rom_requested": 62016,
+      "root": 384,
+      "split": 0,
+      "sqrt": 0,
+      "stops": {
+        "root": 384
+      },
+      "structural": 384,
+      "wide": 12522,
+      "with_dense_bytes": 196608,
+      "with_dense_cost": 596933,
+      "yes": 384
+    },
+    "B0": {
+      "bytes": 524288,
+      "completed": 700,
+      "completion": 384,
+      "cost": 1102459,
+      "dense_cost": 30081007,
+      "dense_yes": 384,
+      "distribution": {
+        "cost": [
+          1501,
+          12540,
+          22791,
+          22809
+        ],
+        "nodes": [
+          1,
+          15,
+          15,
+          15
+        ],
+        "pages": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "with_dense_cost": [
+          1501,
+          90332,
+          101130,
+          101148
+        ]
+      },
+      "div": 16288,
+      "first_correct": 370,
+      "gates": 700,
+      "held_last_accurate": 29,
+      "n": 384,
+      "nodes": 984,
+      "open_win": 4,
+      "pages": 16,
+      "peak_error": 0.030176784631623134,
+      "rom": 5696,
+      "rom_requested": 96832,
+      "root": 340,
+      "split": 0,
+      "sqrt": 0,
+      "stops": {
+        "gate_cap": 6,
+        "open": 4,
+        "root": 340,
+        "structural_cap": 34
+      },
+      "structural": 344,
+      "wide": 23266,
+      "with_dense_bytes": 1343488,
+      "with_dense_cost": 4236009,
+      "yes": 344
+    },
+    "C": {
+      "bytes": 703488,
+      "completed": 814,
+      "completion": 384,
+      "cost": 2528791,
+      "dense_cost": 30081007,
+      "dense_yes": 384,
+      "distribution": {
+        "cost": [
+          2482,
+          24576,
+          24576,
+          24576
+        ],
+        "nodes": [
+          1,
+          15,
+          15,
+          15
+        ],
+        "pages": [
+          0,
+          0,
+          2,
+          2
+        ],
+        "with_dense_cost": [
+          2482,
+          102916,
+          102919,
+          102922
+        ]
+      },
+      "div": 16183,
+      "first_correct": 384,
+      "gates": 839,
+      "held_last_accurate": 59,
+      "n": 384,
+      "nodes": 1314,
+      "open_win": 13,
+      "pages": 24,
+      "peak_error": 0.017944096077062505,
+      "rom": 11485,
+      "rom_requested": 195245,
+      "root": 307,
+      "split": 5,
+      "sqrt": 0,
+      "stops": {
+        "arithmetic_cap": 59,
+        "open": 13,
+        "root": 307,
+        "split": 5
+      },
+      "structural": 328,
+      "wide": 27577,
+      "with_dense_bytes": 1911808,
+      "with_dense_cost": 7150771,
+      "yes": 325
+    }
+  },
+  "pair": {
+    "A2_B0": {
+      "block_delta": [
+        -22,
+        -24,
+        -22,
+        -24,
+        -21,
+        -25,
+        -21,
+        -25,
+        -21,
+        -23,
+        -21,
+        -24
+      ],
+      "votes": {
+        "00": 40,
+        "01": 273,
+        "11": 71
+      }
+    },
+    "A_A2": {
+      "block_delta": [
+        -1,
+        -2,
+        0,
+        -2,
+        -3,
+        -2,
+        -2,
+        -2,
+        -2,
+        -4,
+        -2,
+        -2
+      ],
+      "votes": {
+        "00": 313,
+        "01": 24,
+        "11": 47
+      }
+    },
+    "A_B": {
+      "block_delta": [
+        -27,
+        -28,
+        -26,
+        -28,
+        -29,
+        -29,
+        -28,
+        -29,
+        -28,
+        -29,
+        -28,
+        -28
+      ],
+      "votes": {
+        "01": 337,
+        "11": 47
+      }
+    },
+    "A_B0": {
+      "block_delta": [
+        -23,
+        -26,
+        -22,
+        -26,
+        -24,
+        -27,
+        -23,
+        -27,
+        -23,
+        -27,
+        -23,
+        -26
+      ],
+      "votes": {
+        "00": 40,
+        "01": 297,
+        "11": 47
+      }
+    },
+    "A_C": {
+      "block_delta": [
+        -23,
+        -25,
+        -21,
+        -24,
+        -22,
+        -25,
+        -21,
+        -25,
+        -22,
+        -25,
+        -21,
+        -24
+      ],
+      "votes": {
+        "00": 59,
+        "01": 278,
+        "11": 47
+      }
+    },
+    "B_A2": {
+      "block_delta": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        27,
+        26,
+        27,
+        26,
+        25,
+        26,
+        26
+      ],
+      "votes": {
+        "10": 313,
+        "11": 71
+      }
+    },
+    "B_B0": {
+      "block_delta": [
+        4,
+        2,
+        4,
+        2,
+        5,
+        2,
+        5,
+        2,
+        5,
+        2,
+        5,
+        2
+      ],
+      "votes": {
+        "10": 40,
+        "11": 344
+      }
+    },
+    "B_C": {
+      "block_delta": [
+        4,
+        3,
+        5,
+        4,
+        7,
+        4,
+        7,
+        4,
+        6,
+        4,
+        7,
+        4
+      ],
+      "votes": {
+        "10": 59,
+        "11": 325
+      }
+    },
+    "C_A2": {
+      "block_delta": [
+        22,
+        23,
+        21,
+        22,
+        19,
+        23,
+        19,
+        23,
+        20,
+        21,
+        19,
+        22
+      ],
+      "votes": {
+        "00": 59,
+        "10": 254,
+        "11": 71
+      }
+    },
+    "C_B0": {
+      "block_delta": [
+        0,
+        -1,
+        -1,
+        -2,
+        -2,
+        -2,
+        -2,
+        -2,
+        -1,
+        -2,
+        -2,
+        -2
+      ],
+      "votes": {
+        "00": 34,
+        "01": 25,
+        "10": 6,
+        "11": 319
+      }
+    }
+  }
+}

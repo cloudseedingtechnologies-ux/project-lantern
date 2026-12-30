@@ -1,0 +1,9 @@
+# EE3.3 scalar confirmation • before reveal
+
+Pin the unmodified EE3.2 size_tree.py (305523307824a184959c954c43fcc75aded5b66c5fd7027ceba8c70046a9b42c), both integer referees, EE3.2 scalar generator and Strand. Draw one 32-byte OS seed. No re-draw, tuning, cherry-picking or changing acceptance. Check disjointness against all 96 v3.2 physical streams plus older hashes and development samples. Include every case. A collision would remove the freshness claim, not a sample. The generator and design are known. Record within-panel similarities.
+
+The 96 streams retain their 32 signed query permutation. Use exact inclusive 100 ||N − Dz||² ≤ ||N||² for D > 0, coordinatewise nearest BF16, signed underflow zero and strict exclusion. Withhold unsupported claims. Compare Strand, Branch102 and EagerReuse actual numerical identity, price and containment. Require 24,576 numerical credits, at most 15 summary visits and ten attempts per call. No post-seal raw opens. Report structural costs separately.
+
+Evaluate the size tree on Strand outputs calculated on demand at prefix lengths 1, 2, 4, 8, 16 and 32 of draw, sorted, hot and bursts orders. Compare every length against explicit materialization of all six indexed widths plus flat, then require exact identity of winning bytes. Flat wins ties, then smallest width. Compare a three-width shortcut (8,16,32 plus flat) on minimal length separately. Keep control failures and all prefixed records. Measure per-run bytes, charges and end-to-end process CPU (three rotations) for all 32 queries and hot four repeated eight times, plus 12 isolated export rotations for the full grid. Test whether the complete 96-frame unique export exceeds 10,624 bytes excluding collection wrapper. Do not treat repeated prefixes as independent.
+
+Instrumentation and analysis can follow. This is local prior registration without independent timestamp or external observership. Mathematical CPU research only.

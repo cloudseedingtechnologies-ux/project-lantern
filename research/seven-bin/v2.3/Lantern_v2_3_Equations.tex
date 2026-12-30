@@ -1,0 +1,53 @@
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\DD}{\overline D}
+\newcommand{\NN}{\overline N}
+\newcommand{\cp}{\mathcal C}
+\newcommand{\RN}{\operatorname{RN}}
+\newcommand{\V}{\mathcal V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\bit}{\operatorname{bitlen}}
+\newcommand{\gapline}{\vfil{\color[gray]{.71}\hrule height .38pt}\vfil}
+\newcommand{\row}[1]{\setbox0=\hbox{$\displaystyle #1$}\ifdim\wd0>\linewidth\errmessage{Equation too wide}\fi\hbox to\linewidth{\hfil\box0\hfil}\vfil}
+\newcommand{\hero}[1]{{\fontsize{14.4}{17}\selectfont\row{#1}}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-2pt\relax{\offinterlineskip
+\fontsize{11.8}{14}\selectfont\vfil
+\hero{w_i=e^{s_i},\quad y=\frac{\sum_i w_i V_i}{16\sum_i w_i},\quad z=\frac ZS\in\mathrm{BF16}^{64},\quad S=2^{133},\quad \n{\cdot}=\n{\cdot}_2,\quad\varepsilon=\frac1{10}}
+\hero{100\n{y-z}^2\le\n y^2\quad\Longleftrightarrow\quad\n{99y-100z}\le10\n z}
+\hero{\min\left\{b+Kl,\sqrt{b^2+2Kh+K^2l^2}\right\}+M\le R_-\quad\Longrightarrow\quad\n{z-y}\le\frac1{10}\n y}
+\hero{b^2-Kh>b(R_++M)\quad\Longrightarrow\quad\n{z-y}>\frac1{10}\n y}
+\gapline
+\row{[n]=\{1,\ldots,n\},\quad |s_i|\le3,\quad V_i\in\mathbb Z^{64},\quad C=2^{85},\quad K=99S,\quad P_i=\left\lfloor C\sum_{j=0}^{30}\frac{s_i^j}{j!}\right\rfloor}
+\row{e_i=Cw_i-P_i,\quad \n e_\infty\le E=1+\left\lceil\frac{32C\,3^{31}}{29\cdot31!}\right\rceil=3{,}206{,}557,\qquad D=\sum_i P_i>nE}
+\row{F\in\mathbb Z^{n\times m},\quad \theta\in\mathbb Z^m,\quad q\in\mathbb Z^n,\quad f=q+2^{35}F\theta,\quad r=P-f,\quad a=\mathbf1^\top r,\quad U=\sum_i V_i}
+\row{V=(V_i^\top)_{i=1}^n,\qquad V_c=V-\tfrac1n\mathbf1U^\top,\qquad r_c=r-\tfrac an\mathbf1,\qquad G=nV_c^\top V_c=nV^\top V-UU^\top}
+\row{B=K(nV^\top f+aU)-1600nDZ,\qquad b=\n B,\qquad L=KU-1600nZ,\quad M=nE\n L}
+\row{J=nV_c^\top(r+e),\quad W=B+KJ+(\mathbf1^\top e)L,\qquad R_\pm=160n(D\pm nE)\n Z}
+\row{\n{99y-100z}\le 10\n z\quad\Longleftrightarrow\quad\n W\le160n(D+\mathbf1^\top e)\n Z}
+\gapline
+\row{\Lambda(H)=\min\left\{\operatorname{tr}H,\left\lceil\n{H^8}_\infty^{1/8}\right\rceil\right\}\ge\lambda_{\max}(H),\qquad H\succeq0,\quad \n H_\infty=\max_i\sum_j |H_{ij}|}
+\row{A=\left\lceil\sqrt{n\n r^2-a^2}\right\rceil+nE,\qquad |u^\top J|\le A\sqrt{u^\top G u},\qquad(h_0,l_0)=A\left(\sqrt{B^\top G B},\sqrt{\Lambda(G)}\right)}
+\row{n\in2\mathbb N_{>0},\quad \Pi_\pm=I_{n/2}\otimes\tfrac12\begin{pmatrix}1&\pm1\\\pm1&1\end{pmatrix},\quad\Pi_++\Pi_-=I_n,\quad \Pi_+\Pi_-=0}
+\row{G_j=2nV_c^\top\Pi_j V_c,\qquad A_j=\left\lceil\sqrt{2n}\,\n{\Pi_j r_c}\right\rceil+\left\lceil\sqrt2\, n E\right\rceil,\qquad j\in\{+,-\},\qquad G_++G_-=2G}
+\row{(h_1,l_1)=\tfrac12\sum_{j\in\{+,-\}} A_j\left(\sqrt{B^\top G_j B},\sqrt{\Lambda(G_j)}\right),\quad |B^\top J|\le h_i,\quad\n J\le l_i,\quad i=0,1}
+\row{(h,l)\in\{(h_0,l_0),(h_1,l_1)\},\qquad b^2-Kh-bM\le B^\top W\le b\n W\le b\left(\sqrt{b^2+2Kh+K^2l^2}+M\right)}
+\gapline
+\row{\chi=\mathbf1\{100\Lambda(G_+)\le\Lambda(G_-),\ \Lambda(G_-)>0\},\qquad k=\n{\theta}_0\ \text{(support)}\ \le\ \#\{\text{selected columns}\}}
+\row{\begin{array}{c|rrrrrrrr}
+\#\mathrm{columns}\le &0&16&32&64&128&192&256&320\\ \hline
+\mathrm{PASS}_{\rm new}&177&233&271&291&318&321&330&335\\
+\mathrm{MISS}_{\rm strict}&0&12&18&20&45&50&50&50\\
+\mathrm{unresolved}&208&140&96&74&22&14&5&0
+\end{array}}
+\hero{1{,}343+335=1{,}678,\qquad1{,}678+50=1{,}728,\qquad \varepsilon=1/10}
+\vfil}
+\end{document}

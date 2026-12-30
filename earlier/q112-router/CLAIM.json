@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-W142-Public-Router-2026-12-27",
+  "claimText": "A build of Carbon package 412's unchanged public W142 V72 router accepted a Tier 1B vector with the opposite sign to the exact positive first coordinate on a valid input at 10 percent relative tolerance.",
+  "cutoffDate": "2026-12-27",
+  "resultKind": "EXACT_CONSTRUCTION",
+  "scope": "FINITE_INSTANCE",
+  "novelty": "UNCERTAIN",
+  "primarySources": ["[private source]"],
+  "statement": {
+    "informal": "For 04_pair the true first coordinate is (1-exp(-2^-40))/(32803+exp(-2^-40)) > 0, with all other coordinates zero. The public result was success with a negative first coordinate. The error norm therefore exceeds the norm of the target.",
+    "formalArtifact": null, "statementHash": null, "fidelityReviewed": true
+  },
+  "agency": {
+    "aiRole": "Built targeted synthetic inputs, checked the full router through two entry points, derived sign and rational tests and ran repair controls on one CPU host.",
+    "humanInputs": ["Cloud Seeder requested a full-router test of a previously identified Q112 arithmetic error and supplied project context."],
+    "humanRepairs": [],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": false, "independentKernel": false, "exactChecker": true,
+    "expertReview": false, "peerReview": false, "independentReplay": false
+  },
+  "claimCeiling": "Finite counterexample for the identified build and inputs. Incidence, different executables, and general correctness of proposed repairs remain open.",
+  "unresolvedGates": [],
+  "decision": "ELIGIBLE_FOR_STATED_CEILING"
+}

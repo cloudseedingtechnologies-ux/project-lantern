@@ -1,0 +1,1030 @@
+{
+  "bounds": {
+    "compact": 4139,
+    "delivered": 4096,
+    "dense": 4013,
+    "grid": 3595,
+    "grid_by_min_records": [
+      561,
+      1039,
+      1502,
+      1961,
+      2389,
+      2804,
+      3232,
+      3595
+    ],
+    "temporary": 4229
+  },
+  "cases": {
+    "alias-rescues-page": {
+      "arms": {
+        "Local": {
+          "attempt": 518,
+          "fallback": 1,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 41,
+          "packet": "48849855a5de3b8415dfacaba0a16d429641f5585021ca546787df3daea4f077",
+          "query_sha256": "ea26e33fd275a3f8b5a278f24afb6ac33724af39b4177072a98ac61b09edbdb3",
+          "used": 508,
+          "wide": 0
+        },
+        "Strand": {
+          "attempt": 433,
+          "fallback": 0,
+          "links": 1,
+          "max_credit_saving": 94,
+          "min_credit_saving": 94,
+          "min_record_saving": 0,
+          "nodes": 39,
+          "packet": "3ac1bbe0afbd6a8ef06032b5a948dfca3919142d3b9d39514cdbe2b75baf6312",
+          "query_sha256": "095b015eadfa109513d374479fe845af8722af631d59a692210f2a8f03747677",
+          "used": 433,
+          "wide": 0
+        },
+        "StrandGrid": {
+          "attempt": 392,
+          "fallback": 0,
+          "links": 1,
+          "max_credit_saving": 307,
+          "min_credit_saving": 307,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "4400db35e340b4492699ccfaf900e50acb680658e5acda1a03ebf2fb3465e299",
+          "query_sha256": "ddcfe56fc17039699a3dd53e98c4c892c94f31b299621662e002a86ad58d0a1a",
+          "used": 392,
+          "wide": 0
+        }
+      },
+      "raw": "8ea46360dde0559a6de4289e9abbcad20d6f24467c6c7e9168a414398005e40a"
+    },
+    "attempt-511": {
+      "arms": {
+        "Local": {
+          "attempt": 511,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 24,
+          "min_credit_saving": 24,
+          "min_record_saving": 0,
+          "nodes": 39,
+          "packet": "559a7edf4e767700d0e186d1aabc27c13015ee448225d721516ad29625762202",
+          "query_sha256": "eb50887c99b07117d20a9bfa6766b87323ddd18ee1e52e827ed2ffc334664d8d",
+          "used": 511,
+          "wide": 0
+        },
+        "Strand": {
+          "attempt": 511,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 24,
+          "min_credit_saving": 24,
+          "min_record_saving": 0,
+          "nodes": 39,
+          "packet": "559a7edf4e767700d0e186d1aabc27c13015ee448225d721516ad29625762202",
+          "query_sha256": "eb50887c99b07117d20a9bfa6766b87323ddd18ee1e52e827ed2ffc334664d8d",
+          "used": 511,
+          "wide": 0
+        },
+        "StrandGrid": {
+          "attempt": 470,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 237,
+          "min_credit_saving": 237,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "da23a19a56e9f00ec01e36ad7bbd2745f2ef0a3a58321384971dec6f3cf0c410",
+          "query_sha256": "0d363c7d692558d8d4d495ca2e0cc7d87dda7e69fd8a1112ba74e60f73712b3f",
+          "used": 470,
+          "wide": 0
+        }
+      },
+      "raw": "bed68ce52336ff8d5894c6cf413800130debfea1daf78c458306722be3653fff"
+    },
+    "attempt-512": {
+      "arms": {
+        "Local": {
+          "attempt": 512,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 22,
+          "min_credit_saving": 22,
+          "min_record_saving": 0,
+          "nodes": 39,
+          "packet": "cf20b11bfdc457f26721248714392747c6ef9399b562eede0ae035a806432210",
+          "query_sha256": "3171397a23eacee4e9f2068dcb2a870ed499a1cc53a28c68486d667710fada2e",
+          "used": 512,
+          "wide": 0
+        },
+        "Strand": {
+          "attempt": 512,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 22,
+          "min_credit_saving": 22,
+          "min_record_saving": 0,
+          "nodes": 39,
+          "packet": "cf20b11bfdc457f26721248714392747c6ef9399b562eede0ae035a806432210",
+          "query_sha256": "3171397a23eacee4e9f2068dcb2a870ed499a1cc53a28c68486d667710fada2e",
+          "used": 512,
+          "wide": 0
+        },
+        "StrandGrid": {
+          "attempt": 471,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 235,
+          "min_credit_saving": 235,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "1b8642abb1d21fc3815611630c65fe69229c14cb823d0037667ad0333deadf46",
+          "query_sha256": "8fadeb5d3e9c5d727eca0fa6d788ea26015823a35c9c44cc5e84aca2a8c0e229",
+          "used": 471,
+          "wide": 0
+        }
+      },
+      "raw": "b616e32a04c2850c79c48dcaef3eae68b938bf21d3b51e0f38307969b74dffdd"
+    },
+    "attempt-513": {
+      "arms": {
+        "Local": {
+          "attempt": 513,
+          "fallback": 1,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 41,
+          "packet": "534f856d479435debf92f9555d011dc9077d4c7e15e02b406c40643317a95095",
+          "query_sha256": "2e3d099afcb1799fe5440c08656e1828c91baabcb266b9f28e6272779b2a5eca",
+          "used": 508,
+          "wide": 0
+        },
+        "Strand": {
+          "attempt": 513,
+          "fallback": 1,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 41,
+          "packet": "534f856d479435debf92f9555d011dc9077d4c7e15e02b406c40643317a95095",
+          "query_sha256": "2e3d099afcb1799fe5440c08656e1828c91baabcb266b9f28e6272779b2a5eca",
+          "used": 508,
+          "wide": 0
+        },
+        "StrandGrid": {
+          "attempt": 472,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 233,
+          "min_credit_saving": 233,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "f452e44356ea31705c800ec2b805a0f838e357514606bb5009482321d03ee992",
+          "query_sha256": "1b4b4d1531e84e532f0c658cf0b053d22b72b454d3c7255744f7ba070fc4f271",
+          "used": 472,
+          "wide": 0
+        }
+      },
+      "raw": "09a8ed69d22c680dbb2033e5551b8153943826594f32743de6fb00b1bae6afe9"
+    },
+    "attempt-518": {
+      "arms": {
+        "Local": {
+          "attempt": 518,
+          "fallback": 1,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 41,
+          "packet": "e7029d5435b47b924a6b1645abdb9ea8e9a0b852f8fd209af7d9bd844d90d9a7",
+          "query_sha256": "5c3ac4b02f036ae35505e8e90bf8c95204d367f51759a17104885d70beca35cc",
+          "used": 508,
+          "wide": 0
+        },
+        "Strand": {
+          "attempt": 518,
+          "fallback": 1,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 41,
+          "packet": "e7029d5435b47b924a6b1645abdb9ea8e9a0b852f8fd209af7d9bd844d90d9a7",
+          "query_sha256": "5c3ac4b02f036ae35505e8e90bf8c95204d367f51759a17104885d70beca35cc",
+          "used": 508,
+          "wide": 0
+        },
+        "StrandGrid": {
+          "attempt": 477,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 227,
+          "min_credit_saving": 227,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "204a0d35e2913da059d3fac68e4deb082c66a558133ce2358901d5ee2e54738f",
+          "query_sha256": "a526c1c3c067d543a0b27a4c27313e695c2699d50e6526f0000016d89bcdb8e2",
+          "used": 477,
+          "wide": 0
+        }
+      },
+      "raw": "830ac19884f5c3d56427bd3cba33d689a930e079ea0156bc11232123e1a5c5fd"
+    },
+    "eight-heavy": {
+      "arms": {
+        "Local": {
+          "attempt": 264,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 21,
+          "min_credit_saving": 21,
+          "min_record_saving": 0,
+          "nodes": 40,
+          "packet": "2e36cab30066318745098a1ab83a2a91a663425531ac0e8669cf507bb16c35bc",
+          "query_sha256": "8161e858dafe342ddb86db5b21d95ce4a18bf565aba5d57d72a7bb8b83e09a95",
+          "used": 264,
+          "wide": 8
+        },
+        "Strand": {
+          "attempt": 264,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 21,
+          "min_credit_saving": 21,
+          "min_record_saving": 0,
+          "nodes": 40,
+          "packet": "2e36cab30066318745098a1ab83a2a91a663425531ac0e8669cf507bb16c35bc",
+          "query_sha256": "8161e858dafe342ddb86db5b21d95ce4a18bf565aba5d57d72a7bb8b83e09a95",
+          "used": 264,
+          "wide": 8
+        },
+        "StrandGrid": {
+          "attempt": 199,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 291,
+          "min_credit_saving": 291,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "32462f34629f59a0678c9a561227b5fdcad51b2cb6b20e0c2e56cb65917f2ef5",
+          "query_sha256": "daedb35b7c6584716004c619784727abc211b178688f6f6f6c987806c25cc36d",
+          "used": 199,
+          "wide": 8
+        }
+      },
+      "raw": "9ad010d38ac7288adda188fe10693d8b8f718d0a17a533eb153d575ca86cb2c5"
+    },
+    "fits-last-byte": {
+      "arms": {
+        "Local": {
+          "attempt": 4096,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 494,
+          "min_credit_saving": 494,
+          "min_record_saving": 0,
+          "nodes": 252,
+          "packet": "6259fe8ee3828e8eb428fcd93955a51a39b173f0f6a4d0d1197b4c8dba6a3bdd",
+          "query_sha256": "5311511669d288fff05748f403a3859989456afc1cc8c52c8092b9a7673fa08d",
+          "used": 4096,
+          "wide": 4
+        },
+        "Strand": {
+          "attempt": 4096,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 494,
+          "min_credit_saving": 494,
+          "min_record_saving": 0,
+          "nodes": 252,
+          "packet": "6259fe8ee3828e8eb428fcd93955a51a39b173f0f6a4d0d1197b4c8dba6a3bdd",
+          "query_sha256": "5311511669d288fff05748f403a3859989456afc1cc8c52c8092b9a7673fa08d",
+          "used": 4096,
+          "wide": 4
+        },
+        "StrandGrid": {
+          "attempt": 3525,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 2011,
+          "min_credit_saving": 2011,
+          "min_record_saving": 1,
+          "nodes": 0,
+          "packet": "324bf8c33be412ec3e1e730338ca9311d617073c3e5c75427957e6855fa56c7a",
+          "query_sha256": "f93ebc0d9978f5e0116a6370fc1ff8b5e031d4992134e4a80764d34d4a7db368",
+          "used": 3525,
+          "wide": 4
+        }
+      },
+      "raw": "9716489ef8ddc4703dbd0077a6abda8bb1323cbdd9d7531e59b5e1f4332ebff7"
+    },
+    "gaps": {
+      "arms": {
+        "Local": {
+          "attempt": 379,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 212,
+          "min_credit_saving": 212,
+          "min_record_saving": 0,
+          "nodes": 50,
+          "packet": "b8140d49e098fa05e23cc04edf142cf3b12e88d891e772d75bcd057f5e7189a0",
+          "query_sha256": "3d5b46aacb3c207199b222194119aead57fbf40736f3214b416b0ce44e985b37",
+          "used": 379,
+          "wide": 2
+        },
+        "Strand": {
+          "attempt": 379,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 212,
+          "min_credit_saving": 212,
+          "min_record_saving": 0,
+          "nodes": 50,
+          "packet": "b8140d49e098fa05e23cc04edf142cf3b12e88d891e772d75bcd057f5e7189a0",
+          "query_sha256": "3d5b46aacb3c207199b222194119aead57fbf40736f3214b416b0ce44e985b37",
+          "used": 379,
+          "wide": 2
+        },
+        "StrandGrid": {
+          "attempt": 305,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 517,
+          "min_credit_saving": 517,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "bcb7451c12435e2ddae9c9b48090fcecaa03f24ff848ab0721e2c0d47dc65d41",
+          "query_sha256": "2f47b4a4adbebc53e18aca639fef0c29078d3bcd28dc567d985e2c578aa49a7d",
+          "used": 305,
+          "wide": 2
+        }
+      },
+      "raw": "7fffece993d04f3c7e9227f36269a0ae4b977979d10657e253e03cdc7f6d9eb7"
+    },
+    "grid-cross-1": {
+      "arms": {
+        "Local": {
+          "attempt": 483,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 31,
+          "packet": "d79ef04eaffee2a00e2a98f59f5d445134382d1dbb01b84496f289c2c28da02e",
+          "query_sha256": "28d8662f9aff25b15c058234803a46ab85946c16d8145f92880e00f61e0040d4",
+          "used": 483,
+          "wide": 0
+        },
+        "Strand": {
+          "attempt": 483,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 31,
+          "packet": "d79ef04eaffee2a00e2a98f59f5d445134382d1dbb01b84496f289c2c28da02e",
+          "query_sha256": "28d8662f9aff25b15c058234803a46ab85946c16d8145f92880e00f61e0040d4",
+          "used": 483,
+          "wide": 0
+        },
+        "StrandGrid": {
+          "attempt": 513,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 127,
+          "min_credit_saving": 127,
+          "min_record_saving": -1,
+          "nodes": 0,
+          "packet": "9cbc93c881f93ec35552d51e18afb763bac825d9301c95e3f80089d861e4e20e",
+          "query_sha256": "620af82cf7c8fe153b70fb214096727ff460feb11937c56f1a31ba71f8d16cbe",
+          "used": 513,
+          "wide": 0
+        }
+      },
+      "raw": "6fe1da4ff85df62d8c63f998012595b960a1d2810406c3a84a05006f328ecae6"
+    },
+    "grid-cross-2": {
+      "arms": {
+        "Local": {
+          "attempt": 963,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 62,
+          "min_credit_saving": 62,
+          "min_record_saving": 0,
+          "nodes": 64,
+          "packet": "dc787475641fa621159f7b4be20e8936ea6a557c357e873ce9a19b0eb3357666",
+          "query_sha256": "202e02beb4c342d0e1175d2dd1453979dcb3262a8a13e6e30672d29377d3a972",
+          "used": 963,
+          "wide": 3
+        },
+        "Strand": {
+          "attempt": 963,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 62,
+          "min_credit_saving": 62,
+          "min_record_saving": 0,
+          "nodes": 64,
+          "packet": "dc787475641fa621159f7b4be20e8936ea6a557c357e873ce9a19b0eb3357666",
+          "query_sha256": "202e02beb4c342d0e1175d2dd1453979dcb3262a8a13e6e30672d29377d3a972",
+          "used": 963,
+          "wide": 3
+        },
+        "StrandGrid": {
+          "attempt": 1026,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 321,
+          "min_credit_saving": 321,
+          "min_record_saving": -1,
+          "nodes": 0,
+          "packet": "d56c78c59c2110b0d9122c36d47cba2a094c0da21d72d31ea52e31c161d9bbc2",
+          "query_sha256": "74a29ae9ebc1715e3e4897ac6b0c502e5363836f46c1a9a71463d2879a3adb5f",
+          "used": 1026,
+          "wide": 3
+        }
+      },
+      "raw": "745d593d7c5be439e67dae07f893a25ff9ec8c26b3131293e35b9ec959078c28"
+    },
+    "max-attempt": {
+      "arms": {
+        "Local": {
+          "attempt": 4139,
+          "fallback": 1,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 254,
+          "packet": "5a759db5702147b89e39ab35a0b4631c41a0ff65923c2f3998ba1ee4cc1e446f",
+          "query_sha256": "732d1b09877c76a532f750f2d6a426fe960605916f408898bdc8cf06f89be6c0",
+          "used": 3988,
+          "wide": 4
+        },
+        "Strand": {
+          "attempt": 4139,
+          "fallback": 1,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 254,
+          "packet": "5a759db5702147b89e39ab35a0b4631c41a0ff65923c2f3998ba1ee4cc1e446f",
+          "query_sha256": "732d1b09877c76a532f750f2d6a426fe960605916f408898bdc8cf06f89be6c0",
+          "used": 3988,
+          "wide": 4
+        },
+        "StrandGrid": {
+          "attempt": 3568,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 1967,
+          "min_credit_saving": 1967,
+          "min_record_saving": 1,
+          "nodes": 0,
+          "packet": "3e9da3f9762952e650c9d9da6681eacf307bb226f05fa73add6d7ea64de38c0a",
+          "query_sha256": "d3b2bc39507d99afd9af8a9633a554be5ab5eadfabb74733b9fb096e49cf2c42",
+          "used": 3568,
+          "wide": 4
+        }
+      },
+      "raw": "0e10192269402874b5857ea1213fee7e0164a6019216525fec89d08a3abdb738"
+    },
+    "max-grid": {
+      "arms": {
+        "Local": {
+          "attempt": 3469,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 440,
+          "min_credit_saving": 440,
+          "min_record_saving": 1,
+          "nodes": 254,
+          "packet": "2029721abd741d0802ec0347aff23e5067eff7d2438dc9c4f1e2200a5cc62b19",
+          "query_sha256": "a64734acefcfe9978702e48dfe3fce6d7c20bbaa4396da4f8f7042d95c4517ff",
+          "used": 3469,
+          "wide": 4
+        },
+        "Strand": {
+          "attempt": 3469,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 440,
+          "min_credit_saving": 440,
+          "min_record_saving": 1,
+          "nodes": 254,
+          "packet": "2029721abd741d0802ec0347aff23e5067eff7d2438dc9c4f1e2200a5cc62b19",
+          "query_sha256": "a64734acefcfe9978702e48dfe3fce6d7c20bbaa4396da4f8f7042d95c4517ff",
+          "used": 3469,
+          "wide": 4
+        },
+        "StrandGrid": {
+          "attempt": 3595,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 1969,
+          "min_credit_saving": 1969,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "0d0e71369a03ccf4bbe42310320eeb64d64c2b0209f199fad755276ebb66d213",
+          "query_sha256": "d847c26866db38fcf1dd7f47752106922acedcee73f93b1f91b8f999aaa7f674",
+          "used": 3595,
+          "wide": 4
+        }
+      },
+      "raw": "23bcf0ea0d3331463664b81191c0c734e51a33af2f82a0388be514277f5c5857"
+    },
+    "midpoint": {
+      "arms": {
+        "Local": {
+          "attempt": 1876,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 6373,
+          "min_credit_saving": 1116,
+          "min_record_saving": 2,
+          "nodes": 173,
+          "packet": "16518cb43cb63078dd8ac918a96ede426a47bed4e7711c1a5848576111f57a55",
+          "query_sha256": "228eef659e29248322cb46bec92cbf91841ce1381d9af9e3210573a3d1a54da0",
+          "used": 1876,
+          "wide": 1
+        },
+        "Strand": {
+          "attempt": 1068,
+          "fallback": 0,
+          "links": 2,
+          "max_credit_saving": 8317,
+          "min_credit_saving": 1764,
+          "min_record_saving": 3,
+          "nodes": 173,
+          "packet": "626e452bb820bfefbc711b50aaedb694b2cd870d0fac16ba1bdf774ef2f8e986",
+          "query_sha256": "82b2902ec8855e28d78121ba0f9d41d20fe041162c39e88139ac1843905f4cb0",
+          "used": 1068,
+          "wide": 1
+        },
+        "StrandGrid": {
+          "attempt": 1194,
+          "fallback": 0,
+          "links": 2,
+          "max_credit_saving": 9198,
+          "min_credit_saving": 2645,
+          "min_record_saving": 3,
+          "nodes": 0,
+          "packet": "5175404fb772b02a2124ce718c5f175579a8e04adf15c1c46683a434f1eb583f",
+          "query_sha256": "c13c5206f4c069eca770d4967d46ecbfe7616fe573009d8f85fcfec4a1b23c8a",
+          "used": 1194,
+          "wide": 1
+        }
+      },
+      "raw": "01ab764aba182ca8c250fdc396c81c28f8d0b67ff1a521bd1ea48158b34f8974"
+    },
+    "over-last-byte": {
+      "arms": {
+        "Local": {
+          "attempt": 4097,
+          "fallback": 1,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 254,
+          "packet": "5d7a95e74d9bc90b6c6c6906bb7dd7319c64b798bca69504665e64c92c7b80ef",
+          "query_sha256": "2cf82f7196f3d89202b4032eafe30bd4d60cecfd019a0e7442cbc29bfb5ca1e0",
+          "used": 3988,
+          "wide": 4
+        },
+        "Strand": {
+          "attempt": 4097,
+          "fallback": 1,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 254,
+          "packet": "5d7a95e74d9bc90b6c6c6906bb7dd7319c64b798bca69504665e64c92c7b80ef",
+          "query_sha256": "2cf82f7196f3d89202b4032eafe30bd4d60cecfd019a0e7442cbc29bfb5ca1e0",
+          "used": 3988,
+          "wide": 4
+        },
+        "StrandGrid": {
+          "attempt": 3526,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 2011,
+          "min_credit_saving": 2011,
+          "min_record_saving": 1,
+          "nodes": 0,
+          "packet": "9ef206f27f80eb6ff52583f73bb83f03944f58b0695362edd9643b0b07c3f47d",
+          "query_sha256": "8f2a6495caf7b93ba42b442b0827eea0df9541331b82b1ad7eb5dd09593b1e00",
+          "used": 3526,
+          "wide": 4
+        }
+      },
+      "raw": "2a648e72f306fb19bc664922a2fac98a5bc90232b2d53076c19c2ed35b151d57"
+    },
+    "repeat-256": {
+      "arms": {
+        "Local": {
+          "attempt": 1090,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 2808,
+          "min_credit_saving": 2808,
+          "min_record_saving": 5,
+          "nodes": 254,
+          "packet": "627ca9fe22bf57c5f6f9116b4a5ceaf6132e577023d28097e8b708e1d0d5c4dd",
+          "query_sha256": "18dcc7ef68f8e7c81a2b77bc13a80e87ba1cbbb3f2098591d102756a364cc121",
+          "used": 1090,
+          "wide": 1
+        },
+        "Strand": {
+          "attempt": 328,
+          "fallback": 0,
+          "links": 3,
+          "max_credit_saving": 3561,
+          "min_credit_saving": 3561,
+          "min_record_saving": 7,
+          "nodes": 254,
+          "packet": "707dc0492799e928edcd235757309493b6aebad3e3287453066cb0247da20195",
+          "query_sha256": "3a54420598301df1b403409d2b484393ba6cd1a47780c1cd6b1704e8347fe126",
+          "used": 328,
+          "wide": 1
+        },
+        "StrandGrid": {
+          "attempt": 454,
+          "fallback": 0,
+          "links": 3,
+          "max_credit_saving": 5090,
+          "min_credit_saving": 5090,
+          "min_record_saving": 7,
+          "nodes": 0,
+          "packet": "68719c2555a5b2fd9e887deb4c1a2026d29d59b1deec987a8e4fc1ed5a3921c5",
+          "query_sha256": "9da2e113a74e604ae92b4a74a9275be401f86681912047b0166fc145ed96a16d",
+          "used": 454,
+          "wide": 1
+        }
+      },
+      "raw": "58b940ecc5230b4a508bbce0ce6837458167719bef7da4e33df656d68984cc55"
+    },
+    "signed-link-7": {
+      "arms": {
+        "Local": {
+          "attempt": 205,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 12,
+          "min_credit_saving": 12,
+          "min_record_saving": 0,
+          "nodes": 25,
+          "packet": "201a552458909ad962b4e074533d10b6fb8acad6fef6068bc81b62231d49e0cb",
+          "query_sha256": "03c5682f08e0955d7a8a1a647944e3e37ce585c744a41fb2394836f741a528d5",
+          "used": 205,
+          "wide": 1
+        },
+        "Strand": {
+          "attempt": 205,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 12,
+          "min_credit_saving": 12,
+          "min_record_saving": 0,
+          "nodes": 25,
+          "packet": "201a552458909ad962b4e074533d10b6fb8acad6fef6068bc81b62231d49e0cb",
+          "query_sha256": "03c5682f08e0955d7a8a1a647944e3e37ce585c744a41fb2394836f741a528d5",
+          "used": 205,
+          "wide": 1
+        },
+        "StrandGrid": {
+          "attempt": 154,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 169,
+          "min_credit_saving": 169,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "bbc26b0f28c3271bed4691d2b4c79613f7135c0b5edfc15f083ef70ffa1752ff",
+          "query_sha256": "b7f2e59b4b3b7071a889d5e95b48b82660b95a3f9b42d8e904aad8ffcc3636bb",
+          "used": 154,
+          "wide": 1
+        }
+      },
+      "raw": "f3841c52654b3e00bd196036b94a071a0a0552b7a6c2933f0185729e47c4fff1"
+    },
+    "signed-link-8": {
+      "arms": {
+        "Local": {
+          "attempt": 212,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 28,
+          "min_credit_saving": 28,
+          "min_record_saving": 0,
+          "nodes": 29,
+          "packet": "117e9127b675a06ffb6945abd8fe35dd72f344029f85fe5e209e1930332d1dc8",
+          "query_sha256": "e423daa183c7b7de9f4e82b573b3912f7f128c503e8603005dd41f813b6da34c",
+          "used": 212,
+          "wide": 1
+        },
+        "Strand": {
+          "attempt": 174,
+          "fallback": 0,
+          "links": 2,
+          "max_credit_saving": 62,
+          "min_credit_saving": 62,
+          "min_record_saving": 0,
+          "nodes": 29,
+          "packet": "0be8b64ee3c5f362c5c281cf88a76890166478e864d22fc0abb80c745ab0bf1f",
+          "query_sha256": "1d602ddfe45124048b836ef2afb69c8da49e7232a58a3c2a02fc7d8b5d44d169",
+          "used": 174,
+          "wide": 1
+        },
+        "StrandGrid": {
+          "attempt": 130,
+          "fallback": 0,
+          "links": 2,
+          "max_credit_saving": 244,
+          "min_credit_saving": 244,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "717b759effceaf0ab67dcaef12b1f5d665f17ab7d015a79720b81e7d0cbc548e",
+          "query_sha256": "83a9d0957df1c9557a67ecbe2ba291b43b3cf6a68d9d3b3420e7e192e3f36cb6",
+          "used": 130,
+          "wide": 1
+        }
+      },
+      "raw": "6f75ea9246475a283b135b9db8e7e95922036374ea801ecc558a59a21b4b918c"
+    },
+    "signed-link-9": {
+      "arms": {
+        "Local": {
+          "attempt": 225,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 44,
+          "min_credit_saving": 44,
+          "min_record_saving": 0,
+          "nodes": 29,
+          "packet": "0fad78dc7655767fdb62a490a960e35c9521f892bdcdd61b8239d9b2a8b21a0a",
+          "query_sha256": "a479c1655f64a2ae36267555d0a8f3a1aa7d5266e9a7b4f1677e0bb389aa2b0b",
+          "used": 225,
+          "wide": 1
+        },
+        "Strand": {
+          "attempt": 203,
+          "fallback": 0,
+          "links": 1,
+          "max_credit_saving": 64,
+          "min_credit_saving": 64,
+          "min_record_saving": 0,
+          "nodes": 29,
+          "packet": "727ecbe3bb32940a6a1eda57c1578aa0197a22f7b9e6d47683ee01bcc9a51b95",
+          "query_sha256": "26cf564a00c77196101c0e3779408077c52b063d5c8b5eb7de58b628251b72e0",
+          "used": 203,
+          "wide": 1
+        },
+        "StrandGrid": {
+          "attempt": 160,
+          "fallback": 0,
+          "links": 1,
+          "max_credit_saving": 243,
+          "min_credit_saving": 243,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "764f563f46cf335d9959b4b607171a9407601312e24e9ffbdbfe60c61f839dbf",
+          "query_sha256": "81cc4cb45fa00915cf10dcd24229f8402d1d31f46b57b770d0c977ee2bc60e33",
+          "used": 160,
+          "wide": 1
+        }
+      },
+      "raw": "8b3a110df0525d94c4d45cec4f8efaf10868be8d6b052104b6cc67930bc5071b"
+    },
+    "single-end": {
+      "arms": {
+        "Local": {
+          "attempt": 73,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 7,
+          "packet": "07b60b431b973cda4f54f1b3771839165316eb3e65eab75b29a1e66c8f3c4009",
+          "query_sha256": "dffff4a79c8353516e34bd9ed3b79336ec99796c3e42da4440674b756afe11b1",
+          "used": 73,
+          "wide": 1
+        },
+        "Strand": {
+          "attempt": 73,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 7,
+          "packet": "07b60b431b973cda4f54f1b3771839165316eb3e65eab75b29a1e66c8f3c4009",
+          "query_sha256": "dffff4a79c8353516e34bd9ed3b79336ec99796c3e42da4440674b756afe11b1",
+          "used": 73,
+          "wide": 1
+        },
+        "StrandGrid": {
+          "attempt": 54,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 52,
+          "min_credit_saving": 52,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "3b5d99ea6f6a05636ffe4bb2bff6608105886138123900b953204739069882f3",
+          "query_sha256": "e5a4f6bfbaffd5029f345a9131dba879ffd0973ae3495e49e2cfb34b27f74017",
+          "used": 54,
+          "wide": 1
+        }
+      },
+      "raw": "6d34189f4a54a842a14af79eebaa9eee6c2d4a05248434291770c6d3d246ef4e"
+    },
+    "small-1": {
+      "arms": {
+        "Local": {
+          "attempt": 305,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 9075,
+          "min_credit_saving": 28,
+          "min_record_saving": 0,
+          "nodes": 33,
+          "packet": "ea09d06417d9ba8ce4b804e36f0ba7a898b384231b72be0c86672cddcb24d1dc",
+          "query_sha256": "c90a665d97baf1d95599dbeaed4fe28d51f68c3fb1ac0bc5132fdcf8185027d4",
+          "used": 305,
+          "wide": 1
+        },
+        "Strand": {
+          "attempt": 203,
+          "fallback": 0,
+          "links": 3,
+          "max_credit_saving": 9363,
+          "min_credit_saving": 124,
+          "min_record_saving": 0,
+          "nodes": 33,
+          "packet": "aecc237fd1e13aefe4d26df967cbe891bbfcaab56711ee5de97f65b1c2db3f5a",
+          "query_sha256": "68b975925c063a42b09ca9bc84653863bc7c46421b3b367e4ffc02b42146af42",
+          "used": 203,
+          "wide": 1
+        },
+        "StrandGrid": {
+          "attempt": 146,
+          "fallback": 0,
+          "links": 3,
+          "max_credit_saving": 9558,
+          "min_credit_saving": 319,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "ae61f085f25a1f0c93c22445968b87ccd0e509d09cddad2887a48aef64005693",
+          "query_sha256": "273836098b0a6493695e7d109a18486ab8f9e14da9d0d11cc7eba35513cbfae6",
+          "used": 146,
+          "wide": 1
+        }
+      },
+      "raw": "34e39f8067033861c9207d38eb3e0143300c90b4a2d4728d93a3bacefb75b8d0"
+    },
+    "small-4": {
+      "arms": {
+        "Local": {
+          "attempt": 343,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 9019,
+          "min_credit_saving": 51,
+          "min_record_saving": 0,
+          "nodes": 36,
+          "packet": "4cfd7ad0a875e30afe82ba49dfd811444e8e815ed57a6a12e523cddbadfd2bce",
+          "query_sha256": "e6dfe59bfe72478bbdd2ceca6e9e98a1c8dfc3147aefb7c6a04bae493e9d1452",
+          "used": 343,
+          "wide": 1
+        },
+        "Strand": {
+          "attempt": 223,
+          "fallback": 0,
+          "links": 3,
+          "max_credit_saving": 9361,
+          "min_credit_saving": 165,
+          "min_record_saving": 0,
+          "nodes": 36,
+          "packet": "6eba9d0733e08ff8c6b5512a89622a39e536bae9cbadee084cd3f1ef850088a2",
+          "query_sha256": "ce76406cdbcfc453fba416a7c8ad51f32591e056b37b06c735ddea2779ac890b",
+          "used": 223,
+          "wide": 1
+        },
+        "StrandGrid": {
+          "attempt": 160,
+          "fallback": 0,
+          "links": 3,
+          "max_credit_saving": 9568,
+          "min_credit_saving": 372,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "fc1c706269d217be5fbf52aae1ff696378ee98233f2c0f6eaf15ab092ab424d7",
+          "query_sha256": "5c0bd1133c67985154cc5e895bf3e3bf3000672ca192fc8ce8a6ef0cf36da57c",
+          "used": 160,
+          "wide": 1
+        }
+      },
+      "raw": "29bdae08d83fbe7d931abcad486aab752d9864494a7c121cf468087ce5ce383b"
+    },
+    "zero-wide": {
+      "arms": {
+        "Local": {
+          "attempt": 73,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 7,
+          "packet": "2ab17e08cfcec063dee023eceda97266c7b253384898bf73c2022d9c72755bc1",
+          "query_sha256": "1df178b0140f245b2e9ff236e0efc43d98daca33742c34a375b46f7d6048e054",
+          "used": 73,
+          "wide": 1
+        },
+        "Strand": {
+          "attempt": 73,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 7,
+          "packet": "2ab17e08cfcec063dee023eceda97266c7b253384898bf73c2022d9c72755bc1",
+          "query_sha256": "1df178b0140f245b2e9ff236e0efc43d98daca33742c34a375b46f7d6048e054",
+          "used": 73,
+          "wide": 1
+        },
+        "StrandGrid": {
+          "attempt": 54,
+          "fallback": 0,
+          "links": 0,
+          "max_credit_saving": 0,
+          "min_credit_saving": 0,
+          "min_record_saving": 0,
+          "nodes": 0,
+          "packet": "8a32940de2102b3531d95524c72fb4f40027b3f8d70ecfc236697e1569f567a6",
+          "query_sha256": "1df178b0140f245b2e9ff236e0efc43d98daca33742c34a375b46f7d6048e054",
+          "used": 54,
+          "wide": 1
+        }
+      },
+      "raw": "ee19ff145f2dc24a5ee19b6619d2ffcf5d20aa578d7bfb971de18424071d1bc1"
+    }
+  },
+  "checks": {
+    "Local_equal_cost": 256,
+    "Local_saving": 448,
+    "StrandGrid_equal_cost": 32,
+    "StrandGrid_saving": 672,
+    "Strand_equal_cost": 224,
+    "Strand_saving": 480,
+    "denials": 264,
+    "exact_caps": 132,
+    "grid_extra_reads": 64,
+    "packet_reuses": 9,
+    "stage_marked": 4,
+    "stage_mask": 32,
+    "stage_ordinary": 666,
+    "stage_refined": 2,
+    "truth_IMPOSSIBLE": 2,
+    "truth_YES": 702
+  },
+  "grid": {
+    "nonzero": 4096,
+    "prices": [
+      31,
+      37
+    ],
+    "steps": 16
+  },
+  "negative": [
+    "signed-link-8 parser mutation",
+    "signed-link-8 client mutation",
+    "length",
+    "tag",
+    "high endpoint",
+    "chain",
+    "truncated packet",
+    "wrong input",
+    "attempt-513 parser mutation",
+    "attempt-513 client mutation",
+    "midpoint parser mutation",
+    "midpoint client mutation"
+  ],
+  "status": "PASS"
+}

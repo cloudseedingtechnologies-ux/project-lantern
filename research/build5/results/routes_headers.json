@@ -1,0 +1,76 @@
+{
+  "archive_metadata": {
+    "inputs/418_Lantern_W142_1_Carbon_V72_1_Repair_And_JointCentroid_Package.zip": {
+      "matched_32bit_local_rule": 12,
+      "matched_after_resolution": 12,
+      "ordinary": 12,
+      "zip64": 0
+    },
+    "inputs/Lantern-Evidence-Auditor-v1.3.0-rc1.zip": {
+      "matched_32bit_local_rule": 78,
+      "matched_after_resolution": 78,
+      "ordinary": 78,
+      "zip64": 0
+    },
+    "inputs/Lantern45-20261227T184944Z-b1110bd7db404b17.zip": {
+      "matched_32bit_local_rule": 3,
+      "matched_after_resolution": 43,
+      "ordinary": 3,
+      "zip64": 40
+    },
+    "inputs/LanternInputs-20261227T193738Z-21105ae574e3ef96.zip": {
+      "matched_32bit_local_rule": 3,
+      "matched_after_resolution": 8,
+      "ordinary": 3,
+      "zip64": 5
+    },
+    "inputs/LanternReview-20261227T194154Z-83b1e14c845a0257.zip": {
+      "matched_32bit_local_rule": 3,
+      "matched_after_resolution": 31,
+      "ordinary": 3,
+      "zip64": 28
+    }
+  },
+  "combined": {
+    "matched_32bit_local_rule": 99,
+    "matched_after_resolution": 172,
+    "ordinary": 99,
+    "zip64": 73
+  },
+  "limits": "Header comparison is metadata-only. The fixed input grid is the only ZIP opened for payload data. Scopes here are illustrative. Independent capture pins and numerical review remain necessary.",
+  "observed_in_resume_1": {
+    "archived_passing_keys": 324,
+    "archived_passing_settings": 252,
+    "native_candidate_pairings": null,
+    "packet_hashes": 4944,
+    "physical_frames": 618,
+    "pinned_requests": 3708,
+    "status": "HOLD",
+    "unique_settings": 3420,
+    "unpaired_per_acquisition": 3708
+  },
+  "original_synthetic_sample": {
+    "acquisition_route": null,
+    "codec": "kv8",
+    "index": 28,
+    "internal_answer_paths": [
+      "synthetic",
+      "refused"
+    ],
+    "linked_calls": 2,
+    "observed_native_provenance": false
+  },
+  "simulated_associations": {
+    "same_tensor_other_index": "FAIL",
+    "scope": "Synthetic controls only. A shared proof is checked against a distinct anchor per acquisition and fixture.",
+    "tests": {
+      "complete_scoped_shared_proof_PASS": 1236,
+      "mismatched_physical_capture_FAIL": 1236,
+      "missing_proof_HOLD": 1236,
+      "missing_scope_HOLD": 1236,
+      "other_route_FAIL": 1236,
+      "repeated_setting_FAIL": 1236,
+      "wire_equals_store_output_no_anchor_HOLD": 1236
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "controls": {
+    "binary64_loss": "detected",
+    "guard": "held",
+    "malformed": 7,
+    "random": {
+      "checked_upper": 939,
+      "full_pair_cases": 298,
+      "gram_pass": 593,
+      "negative_h": 61,
+      "safe": 593,
+      "tests": 1000
+    }
+  },
+  "heads": {
+    "added": 0,
+    "all_ten_individual": 38,
+    "direct": 38,
+    "direct_fail": 22,
+    "heads": 60,
+    "new_group": 25,
+    "old_group": 25
+  }
+}

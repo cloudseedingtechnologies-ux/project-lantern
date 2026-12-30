@@ -1,0 +1,28 @@
+{
+  "input_range_checks_included": 20480,
+  "marked_upper": 17680,
+  "max_query_multiplier": 506,
+  "max_query_result": 1014,
+  "max_setup_multiplier": 351,
+  "max_setup_result": 991,
+  "phase_max": {
+    "grid": 32768,
+    "group": 10240,
+    "keys": 1541,
+    "mask": 1041,
+    "range": 20480,
+    "steps": 1309,
+    "survey": 65696,
+    "tests": 384,
+    "validation": 96
+  },
+  "query_argument_range_outside_tariff": 3,
+  "query_short_upper": 106,
+  "query_with_fallback_upper": 388,
+  "ratio_upper": 55,
+  "scratch_upper": 65022,
+  "setup_upper": 699315,
+  "spare": 514,
+  "status": "PASS",
+  "walk": 9473
+}

@@ -1,0 +1,114 @@
+{
+  "codec": {
+    "rejected": {
+      "mixed_digit": "out-of-domain digit",
+      "mixed_extra": "length",
+      "mixed_pad": "denominator header",
+      "mixed_short": "length",
+      "shift_digit": "out-of-domain digit",
+      "shift_extra": "length",
+      "shift_pad": "denominator header",
+      "shift_short": "length"
+    },
+    "round_trips": 142,
+    "seed": 19260413
+  },
+  "limits": {
+    "capacity_count": 65536,
+    "label_bits": 70939,
+    "label_bytes": 8868,
+    "retained_bytes": {
+      "mixed": 16457,
+      "shift": 16505
+    },
+    "state_bits": 131018,
+    "state_bytes": 16378
+  },
+  "witnesses": [
+    {
+      "T": 1,
+      "axis": 0,
+      "case": "denominator",
+      "cases": [
+        {
+          "count": 65536,
+          "rows": 3892,
+          "sha256": "4fa593c2a88cabd86dc10830487060ea3959d8e166ad3f54f0f97a81625d6bfd",
+          "verdict": "unique signed unit"
+        },
+        {
+          "count": 65536,
+          "rows": 3892,
+          "sha256": "d6ba9948559be14f2f407bff6b022432a86162e130b9c423615f76e27ba21729",
+          "verdict": "infeasible"
+        }
+      ],
+      "sign": 1,
+      "suffix": "c8e5d44613e08ad92bbe34e02cbed9cce6464937f7343e397040fcc38b31280b"
+    },
+    {
+      "T": 7,
+      "axis": 63,
+      "case": "numerator",
+      "cases": [
+        {
+          "count": 65536,
+          "rows": 3899,
+          "sha256": "86bfa5a710593d3aa27a5dc2e14410c85fd24d5976908a9966e5749396522dbd",
+          "verdict": "unique signed unit"
+        },
+        {
+          "count": 65536,
+          "rows": 3899,
+          "sha256": "724e48336295d871ee93d452acaba56602bb6dea9dd9505ed32aaa36f02f8473",
+          "verdict": "infeasible"
+        }
+      ],
+      "sign": -1,
+      "suffix": "b48535650823be844c2d5db1c098876de0b9ea18511282173876f91f4665c8d8"
+    },
+    {
+      "T": 3,
+      "axis": 31,
+      "case": "full_signed",
+      "cases": [
+        {
+          "count": 65536,
+          "rows": 3899,
+          "sha256": "bc4d5c14257287484b58afbaf6da8be61bf115238cea974321e20a8d508ead89",
+          "verdict": "unique signed unit"
+        },
+        {
+          "count": 65536,
+          "rows": 3892,
+          "sha256": "a052f850b91b2f2d88b3c00f52b6e8bdcd5f09a3f4d5fb87acc3df667ba4a3eb",
+          "verdict": "preferred word excluded"
+        }
+      ],
+      "sign": 1,
+      "suffix": "8801fff103242769b0e760b06515aa06734840cfc99b5c3e8d93c916019bc27a"
+    },
+    {
+      "T": 6,
+      "axis": 1,
+      "case": "full_reflected",
+      "cases": [
+        {
+          "count": 65536,
+          "rows": 3899,
+          "sha256": "fcb49e40280c963648d61a78a19583871cbfcb33dbc7f3477b29408a3e85e008",
+          "verdict": "unique signed unit"
+        },
+        {
+          "count": 65536,
+          "rows": 3906,
+          "sha256": "1cea56acfe6833aad6eb79027e9a4c32abb94eabc68b48fcf74e19a287fc118f",
+          "verdict": "preferred word excluded"
+        }
+      ],
+      "sign": -1,
+      "suffix": "dcc102c116c82d443a42892f286595b378f14485dbc1aef96216e98a4e5cc762"
+    }
+  ],
+  "zero_tick_false_claim": "rejected"
+}

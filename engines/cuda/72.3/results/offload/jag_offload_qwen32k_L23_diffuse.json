@@ -1,0 +1,27 @@
+{
+  "mode": "offloaded_serving_bench_v72_3_v3_zerocopy_qd8",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "rkv_file": "qwen2_5-0_5b-instruct_needle_haystack_T32772_L23.rkv",
+  "T": 32772, "H_q": 14, "H_kv": 2, "P": 256,
+  "total_physical_kv_pages": 512,
+  "unique_kv_pages_fetched": 427,
+  "coalesced_active_runs": 37,
+  "physical_kv_traffic_reduction_pct": 16.6016,
+  "pcie_pinned_dram": {
+    "dense_bulk_copy_p50_ms": 0.961507, "dense_bulk_copy_p99_ms": 1.18565,
+    "dense_zerocopy_p50_ms": 14.3878, "dense_zerocopy_p99_ms": 15.2712,
+    "v72_3_coalesced_copy_p50_ms": 1.19805, "v72_3_coalesced_copy_p99_ms": 1.66191,
+    "v72_3_zerocopy_p50_ms": 8.40509, "v72_3_zerocopy_p95_ms": 9.01945, "v72_3_zerocopy_p99_ms": 9.09841,
+    "speedup_zerocopy_vs_dense_bulk_p50": 0.114396,
+    "speedup_zerocopy_vs_dense_bulk_p99": 0.130314,
+    "speedup_zerocopy_vs_dense_zc_p50": 1.7118
+  },
+  "nvme_odirect_ro_qd8": {
+    "measured": true,
+    "single_write_bytes": 16777216,
+    "dense_p50_ms": 3.37101, "dense_p95_ms": 3.77846, "dense_p99_ms": 3.77846,
+    "v72_3_p50_ms": 3.23538, "v72_3_p95_ms": 3.32939, "v72_3_p99_ms": 3.32939,
+    "speedup_p50": 1.04192,
+    "speedup_p99": 1.13488
+  }
+}

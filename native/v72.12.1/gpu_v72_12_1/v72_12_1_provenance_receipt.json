@@ -1,0 +1,32 @@
+{
+  "frozen_v72_12_cu_sha256": "1932eba25f7a8f9fe9b4c41d8fa8e849ae240a1a242e25cdefb82235dc25ddd6",
+  "v72_12_1_cu_sha256": "8b0ed54afb59718393c6fb964ee15abb7d75da0ac4a672babbc216728be6ebf1",
+  "v72_12_1_cu_bytes": 507311,
+  "patch_sha256": "098961a1f400e9cff0a4b023aec8ee68352971bb31a2d7b91e1dfbbc3857bd07",
+  "patch_bytes": 13730,
+  "live_a100_notebook_sha256": "0bddbb5b1eb79fddfff1892642ed14e5b1ce10179947753a8e90d20b5ed8b7f7",
+  "live_a100_verification": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "sm_arch": "sm_80",
+    "nvcc": "Build cuda_13.0.r13.0/compiler.36424714_0",
+    "zero_spill_kernels": "31/31",
+    "launch_bounds_relaxed": false,
+    "gpu_centroid_audit_all_pass": true,
+    "g1_attack_calls": 66,
+    "g1_false_accepts_v10_v11_v12": [
+      0,
+      0,
+      0
+    ],
+    "g1_v26_eq_taylor_parity": true,
+    "sanitizer_memcheck_initcheck_racecheck": [
+      0,
+      0,
+      0
+    ],
+    "real_qwen7b_heads_certified": "840/840",
+    "real_qwen7b_sound_violations": 0,
+    "real_qwen7b_max_true_rel_err": 0.048963
+  },
+  "note_on_summary_receipt_cu_sha": "SUMMARY_RECEIPT recorded v72_12_cu_sha256=1932eba2... from Cell [1] (the pristine pinned V72.12 ZIP member) before Cell [2] wrote and compiled the live-patched copy lantern_v72_12_d128_gpu_v72_12_1_fix.cu (SHA-256=8b0ed54afb59718393c6fb964ee15abb7d75da0ac4a672babbc216728be6ebf1); both hashes are pinned and distinguished here explicitly."
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "Synthetic transport stress only. 324 deliberately constructed positive controls, all other slots explicitly refused. No 407, Carbon or Cobalt measurements.",
+  "transport": "PASS",
+  "anchors": 3708,
+  "proofs": 324,
+  "order": "reverse",
+  "codecs": [
+    "kv8",
+    "row8"
+  ],
+  "positive_keys": "af0e4a88eb9f2193c2eaf581860f7472f8516b1b721ae054bb80f96e3059411a",
+  "report": {
+    "n": 3708,
+    "stored": 570,
+    "uniqueSettings": 3420,
+    "outcomes": {
+      "R": 3384,
+      "A": 324
+    },
+    "evidence": {
+      "NO_DELIVERY": 3384,
+      "PASS": 324
+    },
+    "uniqueOutcomes": {
+      "R": 3168,
+      "A": 252
+    },
+    "repeatDisagreements": []
+  }
+}

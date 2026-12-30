@@ -1,0 +1,246 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=1248pt,paperheight=1872pt,margin=34pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools,lmodern,xcolor,graphicx}
+\pagestyle{empty}
+\definecolor{paper}{HTML}{FCFBF7}
+\definecolor{ink}{HTML}{151916}
+\definecolor{hair}{HTML}{AAAFA6}
+\pagecolor{paper}\color{ink}
+\setlength\parindent{0pt}
+\setlength\fboxrule{.65pt}
+\setlength\fboxsep{6.4pt}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\avg}[1]{\langle#1\rangle}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\cl}[1]{\left\lceil #1\right\rceil}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\A}{\mathcal A}
+\newcommand{\B}{\mathcal B}
+\newcommand{\LL}{\mathcal L}
+\newcommand{\U}{\mathcal U}
+\newcommand{\T}{\mathcal T}
+\newcommand{\G}{\mathcal G}
+\newcommand{\J}{\mathcal J}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\Y}{\mathcal Y}
+\newcommand{\OO}{\mathcal O}
+\newcommand{\PP}{\mathcal P}
+\newcommand{\SSS}{\mathcal S}
+\newcommand{\II}{\mathcal I}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\amax}{\operatorname*{arg\,max}}
+\newcommand{\amin}{\operatorname*{arg\,min}}
+\newcommand{\ds}{\displaystyle}
+\newcommand{\sm}{\mathfrak s}
+\newcommand{\topk}{\mathfrak t}
+\newcommand{\pr}{\mathfrak p}
+\newcommand{\rr}{\mathcal R}
+\newcommand{\w}{\widehat}
+\newcommand{\f}{\widetilde}
+\newcommand{\hh}{\hspace{1.45em}}
+\newcommand{\boxeq}[1]{\boxed{\;\ds #1\;}}
+\newsavebox{\formula}
+\newcommand{\row}[2][16.8]{%
+\sbox{\formula}{{\fontsize{#1}{#1}\selectfont$\textstyle #2$}}%
+\vfil\hbox to\textwidth{\hfil\ifdim\wd\formula>\textwidth\resizebox{\textwidth}{!}{\usebox\formula}\else\usebox\formula\fi\hfil}\vfil}
+\newcommand{\cut}{\vfil\vskip 2pt{\color{hair}\hrule height .65pt}\vskip 2pt\vfil}
+\newsavebox{\sheet}
+\begin{document}
+\setbox\sheet=\vbox{\offinterlineskip
+\row[18]{\T_i=\{0,\dots,i\}=\A_i\sqcup\bigsqcup_{b\in\B} b,\quad\varnothing\notin\B,\quad
+\varnothing\ne\A_i=\LL_i\sqcup\U_i,\quad\LL_i=\SSS_i\sqcup\mathcal W_i^{\le i},\quad
+a_t=\frac{\ip{\rr(p_i)q}{\rr(p_t)k_t}}{\sqrt d}=\frac{q^\top\rr(p_t-p_i)k_t}{\sqrt d},\quad \norm{\cdot}=\norm{\cdot}_2}
+\row[18.1]{(Z_J,N_J)=\sum_{t\in J}e^{a_t}(1,v_t),\qquad
+\ell_J=\log Z_J,\quad y_J=N_J/Z_J\ (J\ne\varnothing),\qquad
+(\ell_\varnothing,y_\varnothing)=(-\infty,0),\qquad m=\max(\ell_{\LL_i},\ell_{\U_i})}
+\row[20.2]{\boxeq{y_{\A_i}=\frac{e^{\ell_{\LL_i}-m}y_{\LL_i}+e^{\ell_{\U_i}-m}y_{\U_i}}{e^{\ell_{\LL_i}-m}+e^{\ell_{\U_i}-m}},
+\qquad y=\frac{Z_{\A_i}y_{\A_i}+\sum_{b\in\B}Z_b y_b}{Z_{\A_i}+\sum_{b\in\B}Z_b}}
+\qquad \substack{\A_i=\T_i,\ \w v_t=v_t\\\w k_t=k_t,\ \f p(t)-p_t\equiv\xi}\ \Longrightarrow\ \f y_{\A_i}=y}
+\row[17.4]{\rr(t)=\left(\bigoplus_{j=0}^{d_r/2-1}
+\begin{pmatrix}\cos(t\theta_j)&-\sin(t\theta_j)\\\sin(t\theta_j)&\cos(t\theta_j)\end{pmatrix}_{j,j+d_r/2}\right)\oplus I_{d-d_r},\quad
+I=\{0\le j<d_r/2:\abs{\theta_j}\max(B-1,1)<\pi/2\},\quad
+\mathcal M=I\cup(I+d_r/2)\cup[d_r,d)_{\Z},\quad \Pi=P_{\mathcal M},\ \Pi\Pi^\top=I_{|\mathcal M|}}
+\row[17.25]{\f p(t)=\abs{\{j\in\SSS_i:j<t\}}\ (t\in\SSS_i),\quad S=\abs{\SSS_i},\qquad
+\f p(t)=S+\abs{\{t'\in\U_i:t'<t\}}\ (t\in\U_i),\qquad
+\eta_i=\chi B\fl{\frac{[W_0+\iota-W]_+}{B}},\qquad 0\le\iota<L,\quad\chi\in\{0,1\}}
+\row{t\in\mathcal W_i^{\le i}:\quad
+\f p(t)=S+\abs{\U_i}+W_0+\iota-\eta_i+t-i\le\f p(i)
+\le S+k_{\max}(B+2h_s)+\chi(W+B-1)+(1-\chi)(W_0+L-1),
+\quad \f a_t=\frac{q^\top\rr(\f p(t)-\f p(i))\w k_t}{\sqrt d},\quad \f y_{\A_i}=\frac{\sum_{t\in\A_i} e^{\f a_t}\w v_t}{\sum_{t\in\A_i}e^{\f a_t}}}
+\cut
+\row[17.5]{\w K_{b,:,j}=\Q_3(K_{b,:,j}),\qquad \w v_t=\Q_3(v_t),\qquad x_t=\Pi k_t,\quad r_t=\max(\norm{x_t},10^{-6}),\quad
+\nu(x)=\frac{x}{\max(\norm x,10^{-6})},\quad
+c_{bs}=\Q_4\!\left(\langle x_t/r_t\rangle_{bs}\,\langle r_t\rangle_{bs}\right)}
+\row[17.25]{\langle f\rangle_{bs}=\frac MB\sum_{t\in b_s}f_t,\quad [bB,(b+1)B)_\Z=\bigsqcup_{s=1}^{M} b_s,\quad\abs{b_s}=B/M,\quad
+x_b^-=\Q_\downarrow(\min_{t\in\cup_s b_s}x_t),\quad x_b^+=\Q_\uparrow(\max_{t\in\cup_s b_s}x_t),\qquad
+ w^\top x_t\le [w]_+^\top x_b^+-[-w]_+^\top x_b^-}
+\row[17.45]{[x]_+=\max(x,0),\quad[x]_a^b=\min(b,\max(a,x)),\quad
+\sm(x)_j=\frac{\exp(x_j-\max x)}{\sum_k\exp(x_k-\max x)},\quad
+\topk_k(x)\in\amax_{\abs{J}=k}\sum_{j\in J}x_j,\quad
+\pr(x)=\frac{(\sum_j x_j)^2}{\max(\sum_jx_j^2,10^{-12})}}
+\row{N\ge1:\ N_a=\begin{cases}(C+1)2^{\fl{\log_2(N/(C+1))}}&N>C\\N&N\le C\end{cases},\quad
+\mu_h=\frac1{MN_a}\sum_{b<N_a,s}c_{hbs},\quad \f c_{hbs}=\nu(c_{hbs}-\mu_h),\quad
+A_{hbs}^{(j)}\in\amax_{1\le r\le C}\ip{\f c_{hbs}}{u_{hr}^{(j)}},\quad
+u_{hr}^{(j+1)}=\nu\!\left(\sum_{b<N_a,s}\one_{A_{hbs}^{(j)}=r}\f c_{hbs}\right)}
+\row{w_g=\Pi q_g,\qquad
+\mathcal C_h=\{0\le b<N:\exists s,\ A_{hbs}^{(10)}\in
+\topk_{[n_p]_1^C}\big((\max_{g\in\G_h}\ip{\nu(w_g)}{u_{hr}^{(10)}})_{r=1}^C\big)\},
+\quad
+K=\min(N,k_{\max}),\qquad F_h=\begin{cases}\mathcal C_h& N>C,\ \abs{\mathcal C_h}\ge K,\\{}[0,N)_{\Z}&\textstyle N\le C\ \lor\ \abs{\mathcal C_h}<K.\end{cases}}
+\row{s_{hb}=\max_{g\in\G_h,s}\alpha_\ell\, w_g^\top\f c_{hbs},\quad
+z_b^\circ=\max_{h:\,b\in F_h}\frac{s_{hb}-\bar s_{h,F_h}}{\max(\sigma_{h,F_h},10^{-6})},\quad
+\max\varnothing=-\infty,\quad\sigma_i^2=\overline{(z^\circ-\bar z^\circ)^2}_{1:K},\quad
+\pi=\sm\!\left(\frac{(z^\circ_{(j)}-z^\circ_{(1)})_{j=1}^K}{\max(\tau\sigma_i,10^{-4})}\right),\quad
+ k=\big[\cl{\gamma\pr(\pi)}\big]_{\min(k_{\min},K)}^K}
+\row{z^\circ_{(1)}\ge\cdots\ge z^\circ_{(K)},\quad K>0:\quad
+\U_i=\left(\T_i\setminus\LL_i\right)\cap\ds\bigcup_{b\in\topk_k(z^\circ)}\![bB-h_s,(b+1)B+h_s)_{\Z},\qquad
+\abs{\U_i}\le k(B+2h_s),\qquad K=0\ \Longrightarrow\ (k,\U_i)=(0,\varnothing)}
+\cut
+\row{\abs{\mathcal D}\ge2:\quad m=\mathfrak q_{1/2}(s),\quad D=1.4826\,\mathfrak q_{1/2}(\abs{s-m}),\qquad
+\sigma=\begin{cases}D&D>10^{-6}\\\max(\sqrt{\overline{(s-\bar s)^2}},10^{-6})&D\le10^{-6},\end{cases}\quad
+\zeta=\Big[\frac{s-m}{\sigma}\Big]_{-20}^{20},\quad
+p=\sm\!\left(\max(\tfrac14,\beta)\,\zeta\right),\quad \sm(\varnothing)=\varnothing,\ \sm((s_1))=(1)}
+\row{s=(s_{hub})_{b\in\mathcal D},\quad
+Q(x)=\one_{L\ge4}\mathfrak q_{3/4,u}(x),\qquad
+(e_u,f_u)=\mathfrak a_{r,h}\!\left([p-Q(p)]_+,\,[\zeta-[Q(\zeta)]_+]_+\right),\qquad
+\mathfrak a_{kk}(x)=x_{(1)},\quad\mathfrak a_{qk}(x)=\frac1{m_q}\sum_{j=1}^{m_q}x_{(j)},\quad m_q=\min(2,n_q)}
+\row{j_u\in\amax_b e_{ub},\quad a_u=\norm{f_u}_\infty,\quad P_u=\norm{e_u}_\infty,\quad
+D_u=\max\big(\{0\}\cup\{e_{ub}:b\in\mathcal D,\ \abs{b-j_u}>h_s\}\big),\quad
+\omega_u=\Big[\frac{P_u-D_u}{P_u+10^{-12}}\Big]_0^1,\quad \vartheta_u=[f_u-T]_+,\quad T=\max(\tfrac14,\zeta_0)}
+\row{U=\sum_u\frac{a_u^2}{a_u^2+T^2}\,\omega_u^4e_u,\quad
+V=\sum_u\Big[1-\frac{\pr(\vartheta_u^2)}{\max(2,\abs{\mathcal D}/4)}\Big]_+ \vartheta_u^2,\qquad
+(\bar U_r,\bar V_r)=\mathcal N\!\left(\sum_{\ell}(U_{\ell r},V_{\ell r})\right),\qquad
+E_1=\bar U_{kk}+\bar U_{qk}+\tfrac12\bar V_{kk}+\tfrac14\bar V_{qk},\quad B_1=\bar V_{kk}+\tfrac12\bar V_{qk}}
+\row{n_2\ge2,\ \chi_2\in\{0,1\},\ \abs{\mathcal C^{(1)}}\le M_1:\quad
+E_2=\sum_{\ell:\,m_\ell>10^{-9}}\frac{f_\ell}{m_\ell},\quad
+M_2=\frac{E_{2,(1)}-E_{2,(2)}}{E_{2,(1)}+10^{-12}},\quad
+P_2=\begin{cases}n_2&\norm{E_2}_\infty^2\le10^{-12}\\\pr(E_2^2)&\norm{E_2}_\infty^2>10^{-12},\end{cases}
+\quad\Lambda=\one_{\overline m\ge0.15-0.07\chi_2}\one_{M_2\ge\tau_M}\one_{\chi_2=1\ \lor\ P_2\le\tau_P}}
+\row{\delta_0\in\{0,1\},\quad\mathfrak m=\delta_0(1-\Lambda)\one_{N_\Sigma>2}\one_{\abs{\mathcal L_3}>0}\one_{\abs{\mathcal D_3}\ge2},\quad
+\mathfrak m=1\ \Longrightarrow\
+\varpi\in\mathfrak S_{N_\Sigma},\quad g_b=\sqrt{[s_b^\to]_+[s_{\varpi^{-1}(b)}^\gets]_+},\quad g'=g-\min_b g_b,\qquad
+ M_3=\one_{g'_{(1)}>10^{-9}}\frac{g'_{(1)}-g'_{(2)}}{g'_{(1)}+10^{-9}}}
+\row{K_{a:b}=\sum_{t=a}^{b-1}x_t,\qquad
+\rho_t=\cos(K_{t-2w:t-w},K_{t-w:t}),\qquad
+\mathfrak c_t=\one_{\Delta t\ge L_+\,\lor\,(\Delta t\ge L_-\ \land\ \upsilon_t=1\ \land\ n_{t-1}\ge4\ \land\ \rho_t<\mu_{t-1}-z_c\sigma_{t-1})},\qquad
+\bar\rho_x=\overline{\cos(K_{x-w:x}^\ell,K_{x:x+w}^\ell)}_{\ell},\quad
+(\bar\rho_{x^\star}+10^{-4}<\bar\rho_x)\ \Longrightarrow\ x\gets x^\star}
+\cut
+\row[16.8]{P^\top\!P=I,\quad Px=(x,0),\quad
+H=I_m\otimes H_B=H^\top\!=H^{-1},\quad D=\diag(\pm1),\quad T=HDP,\quad
+\boxeq{\f W=WT^\top,\quad \f WTx=Wx,\quad
+\w W=\Q_b(\f W)T,\quad \w W-W=(\Q_b(\f W)-\f W)T}}
+\row{\sigma_{16}=\left\langle\max(10^{-8},\norm{\f w}/\sqrt B)\right\rangle_{\mathbb F_{5,10}},\quad
+\sigma_e=\max(\sigma_{16},10^{-7}),\qquad c_j=-c_{2^b-1-j},\quad
+k_i\in\amin_{0\le j<2^b}\abs{\f w_i/\sigma_e-c_j},\quad
+\Q_b(\f w)_i=\sigma_{16}c_{k_i},\quad b\in\{3,4\}}
+\row{W=[W_\parallel\ \ W_\perp],\quad W_\perp=U\Sigma V^\top,\quad\sigma_j=\Sigma_{jj}\searrow0,\quad
+(F,G)=(U_r\Sigma_r^{1/2},\Sigma_r^{1/2}V_r^\top),\qquad
+\norm{W_\perp-(F+\delta F)(G+\delta G)}
+\le\sigma_{r+1}+\sqrt{\sigma_1}(\norm{\delta F}+\norm{\delta G})+\norm{\delta F}\norm{\delta G}}
+\row{\kappa_h=\mathbb E\frac{\max(\norm{W_h y_h},10^{-8})}{\max(\norm x,10^{-8})},\qquad
+\HH=\mathcal K\sqcup\mathcal D_0,\quad M_h=0\ (h\in\mathcal D_0),\qquad
+\f b=b+\sum_{h\in\mathcal D_0}\mathbb E[W_h y_h],\qquad
+(R_2,z_2)\circ(R_1,z_1)=(R_2R_1,R_2z_1+z_2)}
+\row{X\in\R^{n_X\times d_X},\quad G_X=X^\top X,\quad
+\lambda=\alpha\max\!\left(\frac{\tr G_X}{d_X},10^{-6}\right)>0,\qquad
+A=Y-XM_{\mathcal K}^\top-\one\f b^\top,\qquad
+\Delta M_{\mathcal K}^\top=(G_X+\lambda I)^{-1}X^\top A,\quad
+A-X\Delta M_{\mathcal K}^\top=\lambda(XX^\top+\lambda I)^{-1}A}
+\cut
+\row{v_t\in2^{-7}\{-128,\ldots,128\}^4,\quad H_p=\sum_{t:\,p_t^\star=p}(1,v_t),\quad C_p=H_p-B_p,\quad \mathcal P=\{p:C_p\ne0\},\qquad
+s_p=512a(p)\in\Z,\quad a_t=a(p_t^\star),\qquad
+G_s=\sum_{p\in\mathcal P:\,s_p=s}C_p,\quad \mathcal S_\star=\{s:G_s\ne0\}}
+\row[16.7]{\boxeq{\sum_p e^{s_p/512} H_p
+=\sum_p e^{s_p/512} B_p+\sum_{s\in\mathcal S_\star} e^{s/512}G_s}
+\qquad
+p_{rx}=(x+\xi_r,b_r),\ b_1<\dots<b_4,\quad \sum_p e^{s_p/512}B_p=\sum_{r=1}^4e^{t_r/512}\sum_{x=-128}^{127} e^{ux/512}B_{p_{rx}}
+\quad(B_p\ne0\Rightarrow p\in\{p_{rx}\},\ s_{p_{rx}}=t_r+ux)}
+\row{\lambda_0=2^{408},\quad S_0=\lambda_0^2,\quad s=256j+i,\quad 0\le i<256,\quad
+\w e_s=\fl{\frac{\fl{S_0 e^{i/512}}\fl{S_0 e^{j/2}}}{S_0}}=\lambda_0 a'_s+b'_s,\qquad
+0\le b'_s<\lambda_0,\quad
+0\le S_0e^{s/512}-\w e_s<58\quad(\abs s\le2048)}
+\row{\sum_{p\in\mathcal P}\w e_{s_p}C_p
+=\lambda_0\sum_{s\in\mathcal S_\star}a'_sG_s+\sum_{s\in\mathcal S_\star}b'_sG_s,\quad
+1\le n=\abs{\mathcal P}\le32,\quad R=n-\abs{\mathcal S_\star},\qquad
+J=\sum_{p\in\mathcal P}\norm{C_p}_0,\quad
+K=\sum_{s\in\mathcal S_\star}\norm{G_s}_0,\quad 0\le K\le J,\quad n\le J\le5n}
+\row{\gamma_\tau(m)=\begin{cases}11m&m<10\\6m+\tau&m\ge10\end{cases},\quad
+15\le\tau\le35,\quad w_s\ge 3+17+6=26,\quad
+\Delta=\sum_{p\in\mathcal P}w_{s_p}-\sum_{s\in\mathcal S_\star}w_s+\gamma_\tau(J)-\gamma_\tau(K)-(n-1)+\delta,\quad
+\delta\ge0,\qquad
+\boxed{R\ge2\ \Longrightarrow\ \Delta\ge19}}
+\cut
+\row[17.7]{\Delta_t=p_t-p_i,\qquad\f\Delta_t=\f p(t)-\f p(i),\qquad
+\omega_t^*=\frac{q^\top(\rr(\Delta_t)-\rr(\f\Delta_t))\w k_t}{\sqrt d},\quad
+\norm{k_t-\w k_t}\le\epsilon_t,\quad
+\delta_t^\pm=\omega_t^*\pm\frac{\norm q\,\epsilon_t}{\sqrt d},\qquad
+\delta_t^-\le a_t-\f a_t\le\delta_t^+\quad(t\in\A_i)}
+\row[17.6]{\abs{\omega_t^*}\le\frac{2}{\sqrt d}\sum_{0\le j<d_r/2}\norm{q_{[j]}}\norm{\w k_{t,[j]}}
+ \left|\sin\frac{\theta_j(\Delta_t-\f\Delta_t)}2\right|,\qquad
+ [j]=(j,j+d_r/2),\quad \pi_t=\sm_{\A_i}(\f a)_t,\qquad c_{\A_i}=\sum_{t\in\A_i}\pi_t\w v_t,\quad
+ Z_{\A_i}^\pm=\sum_{t\in\A_i}e^{\f a_t+\delta_t^\pm}}
+\row[18.5]{\ds \norm{y_{\A_i}-c_{\A_i}}\le r_{\A_i}:=
+\max_{j,k\in\A_i}\norm{v_j-v_k}
+\tanh\!\left(\frac{\max_{t\in\A_i}\delta_t^+-\min_{t\in\A_i}\delta_t^-}{4}\right)
++\sum_{t\in\A_i}\pi_t\norm{v_t-\w v_t}}
+\row[17.7]{Q=\rr(p_i)q/\sqrt d,\quad K_t=\rr(p_t)k_t,\quad
+\mu_b-\rho_b\le\Pi K_t\le\mu_b+\rho_b,\quad
+\norm{(I_d-\Pi^\top\Pi) K_t}\le d_b,\quad
+\norm{v_t-c_b}\le r_b\quad(t\in b,\ b\in\B)}
+\row[17.7]{a_b^\pm=(\Pi Q)^\top\mu_b\pm\left(\abs{\Pi Q}^\top\rho_b+\norm{(I_d-\Pi^\top\Pi)Q}\,d_b\right),\qquad
+a_b^-\le a_t\le a_b^+\ (t\in b),\qquad
+Z_b^\pm=\abs b e^{a_b^\pm},\quad
+\J=\{\A_i\}\sqcup\B,\quad 0<L_J\le Z_J^-\le Z_J\le Z_J^+\le U_J<\infty}
+\row[18.55]{\norm{y_J-c_J}\le r_J\quad(J\in\J),\qquad\boxeq{y\in\Y=\left\{\frac{\sum_{J\in\J}m_J x_J}{\sum_{J\in\J}m_J}:\ 
+m_J\in[L_J,U_J],\quad\norm{x_J-c_J}\le r_J\quad(\forall J\in\J)\right\}}}
+\cut
+\row[19.3]{\boxeq{10\norm{y-z}\le\norm y\quad\Longleftrightarrow\quad
+\norm{99y-100z}\le10\norm z}\qquad
+z\in\mathbb F^{d_v},\quad\mathbb F\subset\R,\qquad
+y=0\ \Longrightarrow\ \left(10\norm{y-z}\le\norm y\ \Longleftrightarrow\ z=0\right)}
+\row[17.45]{\Gamma_J=(99c_J-100z,\,10\norm z-99r_J),\qquad
+V_J=(U_J-L_J)\Gamma_J,\qquad V_0=\sum_{J\in\J}(U_J+L_J)\Gamma_J,\qquad
+V_j=(g_j,t_j),\quad j\in\{0\}\sqcup\J}
+\row[17.8]{\sigma_j\in\{-1,1\},\qquad
+2m_J^{\sigma}=L_J+U_J+\sigma_0\sigma_J(U_J-L_J),\qquad
+\sigma_0 V_0+\sum_{J\in\J}\sigma_J V_J=2\sigma_0\sum_{J\in\J}m_J^\sigma \Gamma_J}
+\row[18.2]{D_{jk}=\ip{g_j}{g_k}-t_jt_k,\qquad
+\Psi=\max_{\sigma\in\{\pm1\}^{1+\abs\J}}\sigma^\top D\sigma,\qquad
+\boxeq{\big(\forall y'\in\Y:\ 10\norm{y'-z}\le\norm{y'}\big)\
+\Longleftrightarrow\ t_0\ge\sum_{J\in\J}\abs{t_J}\ \land\ \Psi\le0}}
+\row[17.5]{\mathcal C_-=\{C:\prod_{\{j,k\}\in C}D_{jk}<0\},\qquad
+\Psi\le\tr D+2\sum_{j<k}\abs{D_{jk}}-4\max_{\substack{\alpha_C\ge0\\
+ \sum_{C\ni e}\alpha_C\le\abs{D_e}}}\sum_{C\in\mathcal C_-}\alpha_C,
+\quad C=\{\{j_a,j_{a+1}\}\}_{a=1}^m,\quad j_{m+1}=j_1,\quad\abs{\{j_1,\ldots,j_m\}}=m\ge3}
+\cut
+\row[18.6]{\sigma_{\mathcal X}(p)=\max_{x\in\mathcal X}p^\top x,\quad
+b_J(p)=p^\top c_J+r_J\norm p,\qquad b_{(1)}\ge\cdots\ge b_{(\abs\J)},\qquad
+m_{(j)}^{(k)}=L_{(j)}+\one_{j\le k}(U_{(j)}-L_{(j)})}
+\row[19]{\boxeq{\sigma_{\Y}(p)=
+\max_{0\le k\le\abs\J}\frac{\sum_{j=1}^{\abs\J}m_{(j)}^{(k)} b_{(j)}(p)}{\sum_{j=1}^{\abs\J}m_{(j)}^{(k)}}
+=\min\left\{s:\sum_{J\in\J}\big[L_J(b_J-s)+(U_J-L_J)[b_J-s]_+\big]\le0\right\}}}
+\row[17.9]{o=b+\sum_{h\in\HH}W_h y_h\in\OO=b+\sum_{h\in\HH}W_h\Y_h,\qquad
+\w o=\f b+\sum_{h\in\mathcal K}(M_h+\Delta M_h)z_h+\delta_{\mathbb F}\in\mathbb F^{d_o},\qquad
+\sigma_{\OO}(p)=p^\top b+\sum_{h\in\HH}\sigma_{\Y_h}(W_h^\top p)}
+\row[17.2]{\psi\in\{z^\circ,E_1,B_1,E_2,g\},\quad b^\star\in\amax_{b\in\B^{(r)}}\psi_b,\qquad
+\A_i^{(r+1)}=\A_i^{(r)}\sqcup b^\star,\qquad
+o\in\OO_\cap^{(r)}=\bigcap_{a=0}^{r}\OO^{(a)},\quad
+\sigma_{\OO_\cap^{(r)}}(p)\le\inf_{\sum_{a=0}^r p_a=p}\sum_{a=0}^{r}\sigma_{\OO^{(a)}}(p_a)\le\min_{a\le r}\sigma_{\OO^{(a)}}(p)}
+\row[20.6]{\boxeq{\bigl(\forall o'\in\OO:\ 10\norm{o'-\w o}\le\norm{o'}\bigr)
+\quad\Longleftrightarrow\quad
+\max_{\norm p=1}\left(99\sigma_{\OO}(p)-100p^\top\w o\right)\le10\norm{\w o}}}
+\row[18.8]{\ell_j(x)=w_j^\top x+\beta_j\ \ (1\le j\le V,\ 2\le V<\infty),\quad
+k\in\amax_j\ell_j(\w o),\qquad
+\max_{j\ne k}\left(\sigma_{\OO}(w_j-w_k)+\beta_j-\beta_k\right)<0
+\quad\Longleftrightarrow\quad
+\forall o'\in\OO:\ \amax_j\ell_j(o')=\{k\}}
+}
+\noindent\vbox to\dimexpr\textheight-1pt\relax{\unvbox\sheet}\par
+\end{document}

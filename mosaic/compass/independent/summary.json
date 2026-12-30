@@ -1,0 +1,71 @@
+{
+  "controls": {
+    "signed_midpoints": 32512,
+    "threshold_and_neighbors": 3,
+    "zero_and_sign": 4
+  },
+  "disagreements": 0,
+  "held": {
+    "IMPOSSIBLE": 36,
+    "POSSIBLE": 24
+  },
+  "methods": {
+    "harbor": {
+      "HOLD": 60,
+      "IMPOSSIBLE": 35,
+      "YES": 289,
+      "nearest_match": 228,
+      "proved": 224
+    },
+    "harbor64": {
+      "HOLD": 57,
+      "IMPOSSIBLE": 35,
+      "YES": 292,
+      "nearest_match": 235,
+      "proved": 229
+    },
+    "horner": {
+      "IMPOSSIBLE": 71,
+      "YES": 313,
+      "nearest_match": 235,
+      "proved": 224
+    },
+    "ripple": {
+      "HOLD": 57,
+      "IMPOSSIBLE": 35,
+      "YES": 292,
+      "nearest_match": 235,
+      "proved": 229
+    },
+    "shore": {
+      "HOLD": 60,
+      "IMPOSSIBLE": 35,
+      "YES": 289,
+      "nearest_match": 228,
+      "proved": 224
+    },
+    "tide": {
+      "HOLD": 60,
+      "IMPOSSIBLE": 35,
+      "YES": 289,
+      "nearest_match": 228,
+      "proved": 224
+    },
+    "tide64": {
+      "HOLD": 57,
+      "IMPOSSIBLE": 35,
+      "YES": 292,
+      "nearest_match": 235,
+      "proved": 229
+    }
+  },
+  "negative_zero_words": 110,
+  "precision": {
+    "1280": 384
+  },
+  "rows": 384,
+  "truth": {
+    "IMPOSSIBLE": 71,
+    "POSSIBLE": 313
+  }
+}

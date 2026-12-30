@@ -1,0 +1,425 @@
+{
+  "new1": {
+    "target_sha256": "9b3f08367ae3e841134457483d0c0f03899885e5d57fbea00432bec20bff720c",
+    "threads": {
+      "fast": {
+        "all_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "both": {
+          "IMPOSSIBLE": 13,
+          "YES": 1115
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "either": {
+          "IMPOSSIBLE": 30,
+          "YES": 2554
+        },
+        "flat": {
+          "IMPOSSIBLE": 19,
+          "YES": 1610
+        },
+        "mixed": {
+          "IMPOSSIBLE": 24,
+          "YES": 2059
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 0,
+          "YES": 0
+        },
+        "push_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        }
+      },
+      "flood": {
+        "all_union": {
+          "IMPOSSIBLE": 31,
+          "YES": 2519
+        },
+        "both": {
+          "IMPOSSIBLE": 3,
+          "YES": 381
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "either": {
+          "IMPOSSIBLE": 24,
+          "YES": 1548
+        },
+        "flat": {
+          "IMPOSSIBLE": 12,
+          "YES": 839
+        },
+        "mixed": {
+          "IMPOSSIBLE": 15,
+          "YES": 1090
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 4,
+          "YES": 518
+        },
+        "push_union": {
+          "IMPOSSIBLE": 31,
+          "YES": 2467
+        }
+      },
+      "hot": {
+        "all_union": {
+          "IMPOSSIBLE": 10,
+          "YES": 3062
+        },
+        "both": {
+          "IMPOSSIBLE": 8,
+          "YES": 2641
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 10,
+          "YES": 3062
+        },
+        "either": {
+          "IMPOSSIBLE": 10,
+          "YES": 3055
+        },
+        "flat": {
+          "IMPOSSIBLE": 8,
+          "YES": 2657
+        },
+        "mixed": {
+          "IMPOSSIBLE": 10,
+          "YES": 3039
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 0,
+          "YES": 0
+        },
+        "push_union": {
+          "IMPOSSIBLE": 10,
+          "YES": 3062
+        }
+      },
+      "regular": {
+        "all_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "both": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "either": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "flat": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "mixed": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 0,
+          "YES": 0
+        },
+        "push_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        }
+      }
+    }
+  },
+  "new2": {
+    "target_sha256": "f97e70c15670a574a425cd409dd19d31111bbe0f9815ad0eee300865641a7b29",
+    "threads": {
+      "fast": {
+        "all_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "both": {
+          "IMPOSSIBLE": 13,
+          "YES": 1068
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "either": {
+          "IMPOSSIBLE": 30,
+          "YES": 2563
+        },
+        "flat": {
+          "IMPOSSIBLE": 21,
+          "YES": 1581
+        },
+        "mixed": {
+          "IMPOSSIBLE": 22,
+          "YES": 2050
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 0,
+          "YES": 0
+        },
+        "push_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        }
+      },
+      "flood": {
+        "all_union": {
+          "IMPOSSIBLE": 33,
+          "YES": 2677
+        },
+        "both": {
+          "IMPOSSIBLE": 2,
+          "YES": 349
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "either": {
+          "IMPOSSIBLE": 17,
+          "YES": 1526
+        },
+        "flat": {
+          "IMPOSSIBLE": 9,
+          "YES": 836
+        },
+        "mixed": {
+          "IMPOSSIBLE": 10,
+          "YES": 1039
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 2,
+          "YES": 360
+        },
+        "push_union": {
+          "IMPOSSIBLE": 33,
+          "YES": 2656
+        }
+      },
+      "hot": {
+        "all_union": {
+          "IMPOSSIBLE": 9,
+          "YES": 3063
+        },
+        "both": {
+          "IMPOSSIBLE": 9,
+          "YES": 2562
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 9,
+          "YES": 3063
+        },
+        "either": {
+          "IMPOSSIBLE": 9,
+          "YES": 3041
+        },
+        "flat": {
+          "IMPOSSIBLE": 9,
+          "YES": 2600
+        },
+        "mixed": {
+          "IMPOSSIBLE": 9,
+          "YES": 3003
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 0,
+          "YES": 0
+        },
+        "push_union": {
+          "IMPOSSIBLE": 9,
+          "YES": 3063
+        }
+      },
+      "regular": {
+        "all_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "both": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "either": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "flat": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "mixed": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 0,
+          "YES": 0
+        },
+        "push_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        }
+      }
+    }
+  },
+  "new3": {
+    "target_sha256": "b570ee89198ef7e10d0bf6952877d1565fdbbce3b71a75fd805b404a3d0b4d3a",
+    "threads": {
+      "fast": {
+        "all_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "both": {
+          "IMPOSSIBLE": 15,
+          "YES": 1092
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "either": {
+          "IMPOSSIBLE": 26,
+          "YES": 2526
+        },
+        "flat": {
+          "IMPOSSIBLE": 20,
+          "YES": 1605
+        },
+        "mixed": {
+          "IMPOSSIBLE": 21,
+          "YES": 2013
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 0,
+          "YES": 0
+        },
+        "push_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        }
+      },
+      "flood": {
+        "all_union": {
+          "IMPOSSIBLE": 30,
+          "YES": 2526
+        },
+        "both": {
+          "IMPOSSIBLE": 2,
+          "YES": 313
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "either": {
+          "IMPOSSIBLE": 17,
+          "YES": 1598
+        },
+        "flat": {
+          "IMPOSSIBLE": 8,
+          "YES": 837
+        },
+        "mixed": {
+          "IMPOSSIBLE": 11,
+          "YES": 1074
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 5,
+          "YES": 511
+        },
+        "push_union": {
+          "IMPOSSIBLE": 30,
+          "YES": 2483
+        }
+      },
+      "hot": {
+        "all_union": {
+          "IMPOSSIBLE": 10,
+          "YES": 3062
+        },
+        "both": {
+          "IMPOSSIBLE": 6,
+          "YES": 2491
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 10,
+          "YES": 3062
+        },
+        "either": {
+          "IMPOSSIBLE": 10,
+          "YES": 3048
+        },
+        "flat": {
+          "IMPOSSIBLE": 7,
+          "YES": 2548
+        },
+        "mixed": {
+          "IMPOSSIBLE": 9,
+          "YES": 2991
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 0,
+          "YES": 0
+        },
+        "push_union": {
+          "IMPOSSIBLE": 10,
+          "YES": 3062
+        }
+      },
+      "regular": {
+        "all_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "both": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "ceiling": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "either": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "flat": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "mixed": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        },
+        "new_over_all": {
+          "IMPOSSIBLE": 0,
+          "YES": 0
+        },
+        "push_union": {
+          "IMPOSSIBLE": 35,
+          "YES": 3037
+        }
+      }
+    }
+  }
+}

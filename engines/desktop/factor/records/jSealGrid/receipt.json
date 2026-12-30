@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "grades": 27648,
+    "queries": 1536
+  },
+  "files": {
+    "builds.csv": "798cb0b7fb24e7aaa3a472593fbb347e4fd18aa431984480e98142fd1fc3235c",
+    "counts.json": "e6f16f05094afc991b198e53e6dbffda1b0ebbd7ce843b1ec302ef0547a67d55",
+    "events.jsonl.xz": "0350c89f073c99138813ccd021aadfa82afec73497371ee841bd0b394735b3da",
+    "ledger.csv": "5688a2f99b80c867fecf6d2005078b9d9b815191ef4913dd76f4dd085f01f242",
+    "packets.xz": "b836567a2326bde7fe097cd1c6879275e9078985d86c01e05a90c3f01f5cba71",
+    "setup.jsonl": "2022187e19b6982756764162c75f096f9f1033c40522dcebcea6ee577aeb1806"
+  },
+  "inputs": {
+    "streams.json": "4cedcdd699dd1e2fdc4dcaf44efc59a074a3eec6ae5b59ff25e376efa489894b",
+    "streams.xz": "038b01636a6aff9fa4aa08753446cc79dc3bf5620bc0dd437bf6ebda6ebbcca1"
+  },
+  "legacy": "00e9716d2344f5baf6bcccebb29c79fecee076592e4a7f61394559ee0ba51ff7",
+  "methods": [
+    "HTight",
+    "P",
+    "S31",
+    "Astra13",
+    "Local13",
+    "E31",
+    "D344",
+    "MixU",
+    "Tab32",
+    "Root32",
+    "Deep32",
+    "Fold32",
+    "Lens32",
+    "Beam32",
+    "Round32",
+    "Shelf32",
+    "Swift",
+    "Port32"
+  ],
+  "status": "PASS",
+  "streams": 48,
+  "tariff_tests": 138
+}

@@ -1,0 +1,42 @@
+{
+  "agency": {
+    "aiRole": "Codex CLI derived and implemented the signed search, comparison methods, independent checkers, post-selection grouping proof and experiments solo.",
+    "attemptsDisclosed": true,
+    "humanInputs": [
+      "Cloud Seeder provided the parent pins, resource constraints, objectives, Astra conditioning proposal and controls."
+    ],
+    "humanRepairs": []
+  },
+  "claimCeiling": "Finite exact arithmetic synthetic results with supporting Lean lemmas. No production or novelty claim.",
+  "claimId": "lantern-six-stars.v1.3",
+  "claimText": "On each pinned 240-decision suite the signed search at budget 256 certified 160 safe rows and zero of 80 unsafe controls. The six original holds were all resolved.",
+  "cutoffDate": "2026-12-27",
+  "decision": "HOLD",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "https://github.com/leanprover/lean4/tree/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"
+  ],
+  "resultKind": "EXACT_CONSTRUCTION",
+  "schemaVersion": "evidence-gated-claim.v1",
+  "scope": "FINITE_INSTANCE",
+  "statement": {
+    "fidelityReviewed": false,
+    "formalArtifact": "SixStars.lean",
+    "informal": "The primary numerical sources are local parent.zip, inputs.sha256, selection.sha256, the truth and proof JSONL files and the campaign CSVs. The HTTPS entry identifies the compiler source revision only. The kernel checked supporting rational inequalities. The overall argument is in REPORT.md. Real V72 stays on HOLD.",
+    "statementHash": "1e72b3d6ad72b45e51b0c56dfd09f2e5f3f1314d9bba08036e06068b50abb173"
+  },
+  "unresolvedGates": [
+    "External review of the exact construction and theorem fidelity",
+    "Independent external replay",
+    "Implementation arithmetic and routing qualification",
+    "Broader distribution and model validation"
+  ],
+  "verification": {
+    "exactChecker": true,
+    "expertReview": false,
+    "formalKernel": true,
+    "independentKernel": false,
+    "independentReplay": false,
+    "peerReview": false
+  }
+}

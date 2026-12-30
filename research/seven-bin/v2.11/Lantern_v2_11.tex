@@ -1,0 +1,345 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.7in,paperheight=10.45in,top=.87in,bottom=.86in,left=.72in,right=.72in,headheight=16pt,headsep=15pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{navy}{HTML}{162B3A}
+\definecolor{dim}{HTML}{496271}
+\definecolor{light}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Cancellation with 64 divisions},pdfauthor={Constellation Crew}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{teal}PROJECT LANTERN\enspace / \enspace V2.11}
+\fancyhead[R]{\sffamily\footnotesize\color{dim}THEORY NOTE\enspace / \enspace 28 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{dim}CONSTELLATION CREW\enspace / \enspace Research draft\enspace / \enspace Real V72 HOLD}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.38pt}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries #1}\par\vspace{1pt}{\color{navy}\sffamily\fontsize{22}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sshead}[1]{\par\vspace{5pt}{\color{teal}\sffamily\large\bfseries #1}\par\nobreak}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\R}{\mathbb R}\newcommand{\F}{\mathcal F}
+\newcommand{\haty}{\widehat y}\newcommand{\hatN}{\widehat N}\newcommand{\hatD}{\widehat D}
+\newcommand{\Prob}{\mathbb P}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\smin}{\operatorname{dist}}
+\newcommand{\bfmt}{\mathrm{BF16}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{navy}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\bs}{\bar\sigma}
+\newcommand{\bb}{\mathbb B}
+\newcommand{\nn}[1]{\lVert#1\rVert_2}
+\newcommand{\rn}{\operatorname{RN}}
+\hd{01 \quad PROJECT LANTERN}{Cancellation with 64 divisions}
+\highlight{\textbf{All 1,432 fresh confirmation requests were decided.} Of these, 779 have a nearest-even BF16 vector inside the exact $1/10$ limit. The other 653 admit no finite BF16 solution. Every one of 91,648 proposed coordinates matched both reference readers.}
+
+\sshead{Where the extra division went}
+The old Zoom reader divided an integer approximation to an exponential by a factorial before testing accuracy. The new reader keeps the factorial in the scale of the entire test. Because that scale is positive, it cannot change the sign. A paired encoding of the numerator coefficients pays for the extra precision by reducing the work needed to square a vector polynomial.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Confirmation & Delivered & Impossible & Held & Divmods & Wrong words$^*$\\
+\midrule
+v2.10 Zoom &399&216&817&92,876&613\\
+v2.11 Tangent &415&278&739&91,648&613\\
+\textbf{v2.11 Limbs} &\textbf{779}&\textbf{653}&\textbf{0}&\textbf{91,648}&\textbf{0}\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small $^*$Includes provisional coordinates on held requests. No incorrect delivery or incorrect impossibility proof was observed from these three readers.}
+
+\sshead{What changed after the first draw}
+Our first registered design removed the extra division but left 790 cases undecided. We studied them, developed Limbs, froze it, and tested it on separately generated inputs. On that second draw, Limbs added 380 certified vectors and 437 impossibility proofs relative to Zoom. It retained all conclusive decisions. The new draw shares the ten stress families of the first.
+
+\sshead{What this establishes}
+A fixed arithmetic ceiling is compatible with full coverage on these two synthetic panels. It is still possible for the verifier to hold on other inputs. The result applies to a seven-bin summary with 64 coordinates. It establishes no timing advantage, no general flat-inference theorem and no deployment qualification.
+\newpage
+\hd{02 \quad CONTRACT}{The word and the error are separate}
+Each request has 1 to 65,536 physical tokens. A compressed row has multiplicity $m$, exponent $e\in\{-144,\dots,0\}$, slope $j\in\{0,\dots,6\}$ and 64 finite BF16 values in $[-1,1]$. Use minimum-subnormal units $u=2^{-133}$ throughout these proofs. On the equation poster, lowercase vectors and $f$ use these units while the opening display uses real units.
+
+Let $T$ be an integer, $|T|\le2^{149}$. For negative $T$ reverse the slope order, canceling the common exponential. Add each mass $m2^{144+e}$ to $d_j$ and its product with the value vector in integer units to $n_j$. Then
+\[
+ \tau=|T|2^{-149},\quad X=e^\tau,\quad
+ (D,N)=\sum_{j=0}^6 X^j(d_j,n_j),\quad Y=N/D,
+\]
+\[
+ 1\le \sum_jd_j\le2^{160},\qquad |n_{ji}|\le2^{133}d_j,\qquad D>0.
+\]
+\sshead{The exact feasibility predicate}
+Select $z$ by nearest-even componentwise BF16 rounding in those units, mapping either zero to positive zero. The Euclidean squared error is a sum over coordinates, so this also minimizes the norm over all finite BF16 vectors. At a tie, either neighbor gives the same minimum. Since $Y$ is inside the value cube, values outside it cannot improve the minimum.
+\[
+ f(X)=\nn{N}^2-100\nn{N-Dz}^2.
+\]
+\highlight{If $f(X)\ge0$, the nearest vector passes $10\nn{Y-z}\le\nn Y$. If $f(X)<0$, no BF16 vector passes. If either proof is missing, hold. A zero target requires exact zero.}
+There is no additive tolerance or special small-norm exemption. An accurate proposal can still lack a correct rounding proof. A hold gives no verdict on feasibility and earns no delivery credit.
+
+\sshead{Boundaries}
+For adjacent BF16 values in integer units with sum $s$, define $C_i(X)=2N_i-sD$. Its sign selects the side. If all seven coefficients vanish, the boundary is exact at every query. At $T=0$ the ordinary route also recognizes equality of the coefficient sum.
+\newpage
+\hd{03 \quad FIRST DRAW}{Removing the quotient in isolation}
+The v2.10 archive and all 266 internal hashes were checked. Its cofactor checker is imported unchanged. On the 4,896 historical calls the new dyadic input alone preserved every Zoom decision. Adding the cofactor made the three outstanding holds into deliveries, giving 3,096 deliveries and 1,800 negative proofs.
+
+\sshead{A separate argument for the sign polynomial}
+Zoom constructed weights scaled by $K!\,2^g$ and used one extra quotient for $\lfloor W_1/K!\rfloor$. Grid leaves the rounding path identical and builds a dyadic argument for the sign from the existing 8,096-byte ROM. For $0<|T|\le2^{34}$ set $(K,p,h)=(22,2472,115)$. For $2^{34}<|T|\le2^{60}$ use $(27,2394,89)$. Here $\tau\le2^{-h}$.
+\[
+ a_i=2^{p-2240+35i}\left\lfloor 2^{2240-35i}/i!\right\rfloor,\qquad
+ x_K=a_K,\quad x_i=a_i+\lfloor\tau x_{i+1}\rfloor .
+\]
+The first three coefficients are exact. Floors, ROM truncation from degree three, and the tail give
+\[
+ 0\le 2^pX-x_0<
+ \frac1{1-\tau}+\frac{2^{p-2240-3(h-35)}}{1-2^{35-h}}
+ +\frac{2^{p+1-h(K+1)}}{(K+1)!}<2.
+\]
+The existing translated Horner test encloses the margin over this interval. Grid retains the negative-square shortcut. Factor adds the pinned cofactor. Tangent also exploits contact geometry. Zero and large ticks inherit Wide.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+First draw & YES & NO & HOLD & All words proved & Extra divmods\\
+\midrule
+Wide &340&184&908&988&0\\
+Zoom &386&206&840&1,098&1,228\\
+Grid &386&206&840&1,098&0\\
+Factor &386&206&840&1,098&0\\
+Tangent &386&256&790&1,098&0\\
+\midrule
+Limbs, retrospective &769&663&0&1,432&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Tangent left 334 requests without a rounding proof and 456 without a sign proof after rounding. The cofactor alone added no fresh decisions here.
+\newpage
+\hd{04 \quad GEOMETRY}{Exact contact and negative curvature}
+\sshead{A small boundary can witness the margin}
+Let $C$ be a selected midpoint polynomial proved strictly nonzero at $X$. The old square test can prove $f=-a C^2$ for $a>0$ by coefficient comparison. The frozen cofactor test instead checks, for a nonzero integer $h$,
+\[
+ hf=aCD+b C^2,\qquad |b|<2^{32}|a|,\qquad |C(X)|<2^{-32}D .
+\]
+The last guard uses an upper bound on the signed midpoint gap and a lower bound on mass. The second factor $aD+bC$ has the sign of $a$, so $f$ has the sign of $aC/h$. All 13 coefficient identities use cross products. There is no factor search and no division.
+
+\sshead{A real boundary case with a vanishing derivative}
+Let $\delta_i\in\{-1,0,1\}$ denote a selected half-unit direction from the rounded word. The code selects the closer unit-spaced edge if its high gap is at most half the high mass, correcting the direction after a flip. Take $P=z+\delta/2$ and $M(y)=\nn y^2-100\nn{y-z}^2$. With $w=2\langle z,\delta\rangle$, check
+\[
+ 4M(P)=4\nn z^2+2w-99\nn\delta^2=0.
+\]
+Then expansion at $P$ gives the exact identity
+\[
+ 2M(Y)=(4z-198\delta)\cdot Y+100w-198\nn{Y-P}^2.
+\]
+If the seven coefficients of the linear part times $D$ are nonpositive and one is negative, the margin is negative. With all zero, a proven strict displacement on one selected edge also suffices. This last argument needs a genuine nonidentity boundary. A tie cannot provide it.
+
+\sshead{One packed accumulation}
+With stride $2^{512}$, the dot product with $z+2^{512}\delta$ stores both projections, and its squared norm stores the three norm terms. Centered extraction recovers signed fields, each smaller than half the stride. This route proved 50 extra negative decisions on the first draw. Its reliance on half-unit geometry motivated a more general numerical approach.
+\newpage
+\hd{05 \quad THREE-LIMB METHOD}{Keep the scale positive}
+For $1\le|T|\le2^{38}$ the new route replaces both the old weights and the sign test. Else it uses Tangent, including its inherited Wide range. There is no second attempt. The branch is fixed by the query before seeing the data.
+
+\sshead{Exponential enclosures without factorial division}
+Set $J=52!\,2^{5616}$ and $R=2^{1950}$. For $0\le j\le12$, take $r_j=j\tau<2^{-107}$. Form integer weights backwards,
+\[
+ U_{52,j}=2^{5616},\qquad
+ U_{i,j}=2^{5616}\prod_{h=i+1}^{52}h+
+ \left\lfloor\frac{j|T|\,U_{i+1,j}}{2^{149}}\right\rfloor,\quad
+ W_j=U_{0,j}.
+\]
+Without floors this is the degree-52 Taylor sum times $J$. A floor loses less than one unit at that step. Later steps damp it by powers of $r_j$. Successive omitted terms have ratio below $1/2$. Thus
+\[
+ 0\le J X^j-W_j<
+ \frac1{1-r_j}+\frac{2^{5617}r_j^{53}}{53}<\frac98 .
+\]
+In particular $W_0=J$. The same coefficients serve all powers. Only shifts, additions and products are needed.
+
+\sshead{How a 5,842-bit weight fits}
+Represent $U=x+Ry+R^2z$ with $0\le x,y<R$. Multiply each digit by $j|T|$, pass the high bits from $x$ into the middle product and then into the top product. Splice the low 149 bits of each normalized higher digit into the next digit below while shifting. Insert the new coefficient in the top digit with the remaining $5616-3900=1716$ bits of shift.
+\[
+ \nu_2(U)\ \ge\ \max(0,5616-149i)
+ \quad\text{before zero-based iteration }i .
+\]
+So the first 12 middle and first 25 low multiplies have zero input. The breakpoints follow from 3,977 trailing zeros at $i=11$ and 2,040 at $i=24$. The saving is fixed in advance. The implementation checks each arithmetic lane, and an unrestricted replay reconstructs every weight used on the new branch.
+\newpage
+\hd{06 \quad ROUNDING}{One division per coordinate}
+For $0\le j\le6$ write
+\[
+ H_j=W_j\gg3620,\qquad
+ L_j=(W_j\gg2360)-2^{1260}H_j,
+ \qquad D_H=d\cdot H.
+\]
+The first seven weights supply all 64 coordinates. At scale $J/2^b$ for $b=3620$ or 2360, the downward error per weight is below $1+2^{-b}(9/8)<9/8$. Also $L_0=0$ and $D_H\ge2^{2221}$.
+
+For each column use $q=n_{:i}\cdot H$ to provisionally round $q/D_H$. A bit-length comparison picks the binade. One integer division by a shifted $D_H$ gives quotient and remainder, including the bit needed for nearest-even. No exact rational object is built in the online path.
+\sshead{Choose the nearer boundary}
+For each adjacent sum $s$ compute $b=2q-sD_H$. Choose the smaller absolute gap, retaining its sign and coefficients $c=2n_{:i}-sd$. Even with the one-step sentinel past 1, in the chosen integer units
+\[
+ \|c\|_1\le(4+1/128)2^{293},\qquad
+ \tfrac98\|c\|_1<G=2^{296}.
+\]
+The larger gap is at least $D_H$ and cannot be crossed. When $|b|>G$ the closer boundary is safe too. Otherwise check for the polynomial identity $c=0$ and retain the even word on a tie. For any remaining close boundary compute
+\[
+ a=2^{1260}b+\sum_{j=1}^6 c_j L_j .
+\]
+This is the signed slack at the refined scale. If $|a|\le G$, hold. Otherwise its sign decides the correct side, possibly moving the candidate one rank. The next boundary on that side is at least $2D_H-G$ away in the original high slack units, so a second move is impossible.
+
+\highlight{The confirmation run used 2,165 single-rank corrections within the new branch. It emitted only the final vector. Nothing was charged as a successful delivery until both proofs had passed.}
+\newpage
+\hd{07 \quad PACKED POLYNOMIALS}{Make space for the sign proof}
+The 64-coordinate contraction normally accumulates 28 distinct pair products per coordinate. We can sum the needed convolution with ten. Pair adjacent powers, using $n_7=0$ and a signed field of stride $B=2^{608}$,
+\[
+ A_i(v)=\sum_{j=0}^3(n_{2j,i}+B n_{2j+1,i})v^j,\qquad
+ G(v)=\sum_i A_i(v)^2 .
+\]
+Each of seven output coefficients contains three fields at offsets 0, 608 and 1,216. Extract two centered fields, passing the remaining signed field into the next coefficient. This reconstructs
+$\gamma_m=\sum_{j+k=m}n_j\cdot n_k$. Indeed terms from pair degree $q$ contribute to ordinary degrees $2q,2q+1,2q+2$. The last of these coincides with the first of the next group. The same packing needs four products per coordinate to recover the seven projections $n_k\cdot z$.
+
+Every partial Gram field is bounded by $64(2^{293})^2=2^{592}$. The projection fields are bounded by $2^{432}$. Both leave ample room for sign. For a signed total $V$, the centered low field is $((V+B/2)\bmod B)-B/2$. An arithmetic shift of $V+B/2$ gives the carry.
+\sshead{Evaluate the margin on the full weights}
+\[
+ f_m=-99\gamma_m+\sum_{j+k=m}d_j(200\,n_k\cdot z-100d_k\nn z^2),
+ \qquad \|f\|_1\le399\cdot2^{592}<2^{601}.
+\]
+Writing $W_m=\sum_{\ell=0}^2 R^\ell w_{m\ell}$, keep three signed accumulators,
+\[
+ S=\sum_{\ell=0}^2 R^\ell\sum_{m=0}^{12}f_m w_{m\ell},
+ \qquad |Jf(X)-S|<\tfrac98\,2^{601}<2^{602}.
+\]
+Pass signed carries from low to high. Accept $S\ge2^{602}$ or a zero polynomial. Prove impossibility for $S<-2^{602}$. Hold otherwise. Both decisions require certified rounding. Each accumulator is below $2^{2552}$ in magnitude after carries. The full $S$ is never needed as a single online integer. A separate calculation checks its exact value and independently expands $f$.
+\newpage
+\hd{08 \quad ACCOUNTING}{What the fixed budget buys}
+The model charges binary integer products, sums or differences, and paired quotient--remainder operations separately. It starts with a validated bank. As in v2.10, fixed shifts, masks, bit lengths, comparisons, indexing, encoding and the internal rounding rule are separate primitives. Arithmetic inside the offline verifier, input preparation and the experiment recorder is outside this budget.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Three-limb branch, worst case & Products & Adds\\
+\midrule
+Coefficient chain and 12 nonconstant weights &1,492&1,428\\
+High denominator &7&6\\
+64 coordinates, all active and moving &2,368&2,688\\
+Unpack and carry the signed fields &0&36\\
+Margin coefficients &83&56\\
+Three accumulators and final carries &39&41\\
+Diagnostic coefficient height check &0&12\\
+\midrule
+\textbf{Three-limb branch} &\textbf{3,989}&\textbf{4,267}\\
+Maximum across all routes &4,414&4,502\\
+Allowed &5,158&4,522\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each nonconstant weight costs $1+52+40+27$ products. Every query costs 64 divmods. The full confirmation observed up to 2,534-bit dividends and 2,526-bit divisors. The upper lane bound across routes is 2,555 magnitude bits with 2,559 available. In the three-limb branch the largest observed magnitude was 2,540 bits.
+
+\sshead{A concrete logical scratch layout}
+With 320-byte slots, reserve 21 for weights, 14 for their high and middle parts, seven for Gram, four for projections, two for norm and denominator, and five for the 52 factorial coefficients in 29 bytes each. Restore their common shift on read. Of 75 slots, 22 remain for the current coordinate and temporaries. Reuse high and middle slots for $f$, streaming later weights. With 512 extra bytes scratch is 24,512 of 24,576. The 16,727-byte state and 8,192-byte ROM reservation give 49,431 of 49,495 bytes.
+
+This is a layout bound. The Python prototype materializes shifted coefficients and uses arbitrary precision objects. An implementation would have to pack and recycle the indicated slots to realize the bound.
+\newpage
+\hd{09 \quad CONFIRMATION}{New inputs after the method freeze}
+A separate input author varied the dyadic ticks, signed directions, order and mass geometry. Both protocols retain every row and use one recorded 32-byte random seed each. The confirmation contains 1,432 different raw inputs and 1,432 distinct oriented bank--tick keys. No raw identity matched the older identity lists, and no bank--tick key matched the three v2.10 panels or the first v2.11 draw.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Family & Cases & Zoom holds & Tangent holds & Limbs YES & Limbs NO\\
+\midrule
+Pencil &256&186&170&192&64\\
+Wedge &192&38&38&144&48\\
+Horizon &192&156&94&48&144\\
+Normal &192&149&149&95&97\\
+Codimension &160&160&160&0&160\\
+Matched series &128&128&128&96&32\\
+Sphere &96&0&0&64&32\\
+Knots &80&0&0&80&0\\
+Ties &72&0&0&60&12\\
+Sparse &64&0&0&0&64\\
+\midrule
+All &1,432&817&739&779&653\\
+\bottomrule
+\end{tabular}
+\end{center}
+The three-limb branch handled 1,170 cases. The other 262 used the unchanged routes. The hardest families cancel leading terms in a midpoint polynomial or balance a displacement along the margin normal against squared tangential motion. In the matched family, every Tangent result was held even though its nearest words were proved. Limbs established all 128 signs.
+
+\sshead{Independent numerical checks}
+An integer Taylor reader and a directed Euler reader agreed on every nearest vector and feasibility decision. Both reached 6,144 fractional bits on some inputs. These are offline costs. Exact identities account for 7,259 tied coordinates and 80 equality requests. Separate tests checked 1,469 weight enclosures against a rational series and 310 endpoint, threshold and other controls. All passed.
+
+The two readers share a project specification and were run in the same environment. This is internal replication. New draws test transfer within the same design, with no statistical claim about other distributions.
+\newpage
+\hd{10 \quad DESKTOP}{What eight surviving words prove}
+Both original Desktop ZIPs matched their owner-provided hashes, sidecars and 596 plus 76 internal checks. The released replay passed. A separately written checker used integer bounds for $\exp(1/256)$, propagated through all 1,537 ticks, and checked the neighboring BF16 cells, the threshold, signed cancellation, preserved vectors and the distinct replacement limit of $1/200$.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Synthetic set & Kept & Corrected & Nearest coordinates$^*$ & Max. error$^*$\\
+\midrule
+Original &1,678&50&3,200&$<0.19597\%$\\
+New, both orders &188&100&6,400&$<0.22460\%$\\
+Reuse &1,623&105&6,720&$<0.20245\%$\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small $^*$Only replacement vectors. Each order pair counts once. Reuse shares the 24 new streams. Kept vectors need to pass 10\% and remain byte-identical.}
+
+\sshead{The suffix constraint changes two answers}
+For the eight known coordinates $I$ of a historical vector $a$, the best possible squared error with a finite BF16 suffix is
+\[
+ \sum_{i\in I}(a_i-Y_i)^2+
+ \sum_{i\notin I}\operatorname{dist}(Y_i,\mathbb F_{\rm BF16})^2.
+\]
+For a real suffix the second sum vanishes. Version 1.1 beats every finite completion on all 50 records. Against arbitrary real suffixes the number is 48. Lines 1644 and 1674 explain the difference. Their missing words remain unknown.
+
+At line 1644 the upper relative error for 1.1 is $1{,}208{,}782{,}197{,}197$ units of $10^{-15}$, below the finite lower bound $1{,}212{,}563{,}110{,}818$. The real lower bound is only $398{,}834{,}066{,}607$ units. Version 1.0 could guarantee 49 finite wins. The retrospective extra 192 terms close that comparison but prove just three nearest vectors. The full alternative proved 50.
+
+The independent script checks 32,512 signed midpoint boundaries and both sides, plus the 32 rejected oversized fits. The 1,408 cases described in Desktop's separate work in progress are outside these releases and scores.
+\newpage
+\hd{11 \quad SYSTEMS}{Pairing and measured reuse}
+The weighted residual identity for $a=m_iw_i$, $b=m_jw_j$ and $\delta=V_i+V_j$ is
+\[
+ aV_i+bV_j=(a-b)V_i+b\delta.
+\]
+For $|V_i|\le16$ componentwise, the omitted representative costs up to $16|a-b|$ per coordinate. For $V_i=16$, $V_j=-16$, masses 3 and 1 and equal factors 5, the correction is 160 despite identical factors. Pairwise cancellation before applying mass would lose it. Exact tests covered 1,935 pairs, both orientations and 24 permutations. Unmatched contributions retain their own terms.
+
+\sshead{Storage and CPU time}
+The fresh weighted packet used 403,328 bytes against 675,712 ordinary bytes, a 40.31\% reduction with exact reconstruction. This lossless representation retains the physical values. The stored-moment method has a separate fitting and certification cost.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Local, 24 streams &12 queries &24 queries &72 queries\\
+\midrule
+Resident paired saving &5.80\%&11.33\%&19.42\%\\
+Serialized paired saving & $-13.15\%$ & $-1.03\%$ &14.45\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+The rerun includes preparation and digesting. At 24, serialized pairing beat direct memory in two of four rotations here and four of four in Desktop's archive. At 36 it won all four here. Both timing files reconcile over 4,608 block digests. Select a route using local reuse measurements.
+
+\sshead{What a page count needs}
+The historical V72.4.1 improvement over V72.3 remains conditional at 1,112--1,185 untouched pages. A gain of 1,184 is possible. A receiver needs matched input, generation, layer, KV group, head and page universe, plus final read masks including rescue reads and per-head outcomes. Union the reads within each group and count the complement. We tested this on 1,024 synthetic masks, including full rescue. Missing historical masks or fallback outcomes cannot be reconstructed from totals.
+\newpage
+\hd{12 \quad CREW REVIEW}{Where to put the next experiment}
+\sshead{Cobalt \quad Sealing sets the reuse threshold}
+The T4 files identify Qwen2.5-3B-Instruct despite 7B in their names. All 40,960 nominal-to-output pairs match BF16 rounding. The archive reports 320 certified heads and a worst relative error of 5.819\%. It lacks the model tensors and dense oracle needed to rederive accuracy here. Ratios below use five-layer sums of per-file medians. The seal column is time per layer.
+
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Context & Dense ms & Lantern ms & Ratio & Seal s & Break-even calls\\
+\midrule
+4,100&2.277&2.637&0.86&8.04&none\\
+8,196&4.316&3.825&1.13&16.36&33,331\\
+16,388&9.120&5.994&1.52&37.92&12,133\\
+32,772&18.312&11.052&1.66&66.21&9,119\\
+\bottomrule
+\end{tabular}
+\end{center}
+For one unchanged seal of cost $S$ and batch-16 savings $D-L>0$, strict break-even needs $\lfloor S/(D-L)\rfloor+1$ equivalent calls. Counts use unrounded receipts. At 32K, 1,000 calls would allow about 7.26 seconds of sealing. Measure incremental updates and transfers first. A sub-5-ms GPU seal remains a forecast. None of the 710 tested chronological pages satisfied the earlier affine range guard.
+
+\sshead{Carbon \quad Charge factor discovery separately}
+On seven single-token slopes at $T=1$, choose first components $1,3/4,u,2u,3u,4u,5u$ and all other components zero. The nearest first component is $1/4$. Replaying the header's primitive pseudo-remainder arithmetic on the associated margin gave a product width of 11,472 bits. The reported narrow evaluation stages exclude this factor discovery. This observation concerns cost. It supplies no incorrect sign. The bounded route here avoids polynomial GCDs.
+
+\highlight{\textbf{Next test.} Freeze this three-limb reader. Put the hardest inputs just above $2^{38}$, where the schedule changes. Include distant signed ticks, mixed masses, exact ties and a budget-matched control. Charge shifts and memory traffic in a separate physical implementation study.}
+\end{document}

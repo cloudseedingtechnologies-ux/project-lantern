@@ -1,0 +1,38 @@
+{
+  "negative_guard": 6,
+  "passes": 1310,
+  "rejected_bad_forcing": 1,
+  "rejected_change": 1,
+  "rejected_missing": 1,
+  "rejected_swap": 1,
+  "rejected_trailing": 1,
+  "symmetric_16": {
+    "cutoff": 1,
+    "exact": 0,
+    "graph": 224,
+    "nodes": 255,
+    "square_fallback": 0
+  },
+  "symmetric_32": {
+    "cutoff": 1,
+    "exact": 0,
+    "graph": 960,
+    "nodes": 256,
+    "square_fallback": 0
+  },
+  "symmetric_4": {
+    "cutoff": 0,
+    "exact": 0,
+    "graph": 0,
+    "nodes": 7,
+    "square_fallback": 0
+  },
+  "symmetric_8": {
+    "cutoff": 0,
+    "exact": 0,
+    "graph": 0,
+    "nodes": 99,
+    "square_fallback": 0
+  },
+  "upper": 2874
+}

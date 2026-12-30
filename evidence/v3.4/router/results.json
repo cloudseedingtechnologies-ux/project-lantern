@@ -1,0 +1,145 @@
+{
+  "rows_hash": "9651b2d47fd46aa174f1598688ced6022e88ee389f4c7f59981f12ca05f4bf9c",
+  "stats": {
+    "general/late26": {
+      "bytes_read": 200704,
+      "corner_checks": 12320,
+      "credits": 250120,
+      "delivery": 384,
+      "early_tried": 0,
+      "early_wins": 0,
+      "impossible": 0,
+      "integer_unpacks": 45445,
+      "max_adjusted": 2656,
+      "plus_one": 295565,
+      "requests": 384,
+      "visits": 392
+    },
+    "general/pair": {
+      "gained": 0,
+      "lost": 0,
+      "route_higher": 0,
+      "route_lower": 0,
+      "word_differences": 0
+    },
+    "general/route27": {
+      "bytes_read": 200704,
+      "corner_checks": 12320,
+      "credits": 250120,
+      "delivery": 384,
+      "early_tried": 0,
+      "early_wins": 0,
+      "impossible": 0,
+      "integer_unpacks": 45445,
+      "max_adjusted": 2656,
+      "plus_one": 295565,
+      "requests": 384,
+      "visits": 392
+    },
+    "ridge/late26": {
+      "bytes_read": 446464,
+      "corner_checks": 14240,
+      "credits": 341595,
+      "delivery": 384,
+      "early_tried": 0,
+      "early_wins": 0,
+      "impossible": 0,
+      "integer_unpacks": 122545,
+      "max_adjusted": 3463,
+      "plus_one": 464140,
+      "requests": 384,
+      "visits": 872
+    },
+    "ridge/pair": {
+      "gained": 0,
+      "lost": 0,
+      "route_higher": 51,
+      "route_lower": 0,
+      "word_differences": 0
+    },
+    "ridge/route27": {
+      "bytes_read": 446464,
+      "corner_checks": 14240,
+      "credits": 344297,
+      "delivery": 384,
+      "early_tried": 0,
+      "early_wins": 0,
+      "impossible": 0,
+      "integer_unpacks": 122545,
+      "max_adjusted": 3520,
+      "plus_one": 466842,
+      "requests": 384,
+      "visits": 872
+    },
+    "target_range/late26": {
+      "bytes_read": 458752,
+      "corner_checks": 14336,
+      "credits": 750003,
+      "delivery": 384,
+      "early_tried": 0,
+      "early_wins": 0,
+      "impossible": 0,
+      "integer_unpacks": 126400,
+      "max_adjusted": 12001,
+      "plus_one": 876403,
+      "requests": 384,
+      "visits": 896
+    },
+    "target_range/pair": {
+      "gained": 0,
+      "lost": 0,
+      "route_higher": 60,
+      "route_lower": 4,
+      "word_differences": 0
+    },
+    "target_range/route27": {
+      "bytes_read": 442368,
+      "corner_checks": 16256,
+      "credits": 789686,
+      "delivery": 384,
+      "early_tried": 64,
+      "early_wins": 4,
+      "impossible": 0,
+      "integer_unpacks": 121260,
+      "max_adjusted": 13073,
+      "plus_one": 910946,
+      "requests": 384,
+      "visits": 864
+    },
+    "total/late26": {
+      "bytes_read": 1105920,
+      "corner_checks": 40896,
+      "credits": 1341718,
+      "delivery": 1152,
+      "early_tried": 0,
+      "early_wins": 0,
+      "impossible": 0,
+      "integer_unpacks": 294390,
+      "max_adjusted": 12001,
+      "plus_one": 1636108,
+      "requests": 1152,
+      "visits": 2160
+    },
+    "total/pair": {
+      "gained": 0,
+      "lost": 0,
+      "route_higher": 111,
+      "route_lower": 4,
+      "word_differences": 0
+    },
+    "total/route27": {
+      "bytes_read": 1089536,
+      "corner_checks": 42816,
+      "credits": 1384103,
+      "delivery": 1152,
+      "early_tried": 64,
+      "early_wins": 4,
+      "impossible": 0,
+      "integer_unpacks": 289250,
+      "max_adjusted": 13073,
+      "plus_one": 1673353,
+      "requests": 1152,
+      "visits": 2128
+    }
+  }
+}

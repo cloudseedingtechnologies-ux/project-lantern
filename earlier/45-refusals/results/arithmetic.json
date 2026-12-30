@@ -1,0 +1,23 @@
+{
+  "division_pairs": 2111,
+  "invalid_division_checks": 2,
+  "mass_intervals": 917,
+  "max_relative_interval_width": 2.1487939245819095e-20,
+  "numeric_stdout_sha256": "1bea0eea009f790d96bba0b562011bb3c3acdfaa4c066037079521b345125f86",
+  "program_sha256": "595a3aee2a1e3652facc926974223c02bef6f0ae2f983b1ef19b893be676263c",
+  "seed": 4596,
+  "signed_permuted_sparse_check": true,
+  "sparse_decline_checks": 5,
+  "sum_boundaries": [
+    0,
+    1,
+    32768,
+    32769,
+    65535,
+    65536,
+    65537,
+    524288
+  ],
+  "ubsan": true,
+  "variant_407": "4f6f663a9c2aab70dc3fdb02f3073317dce0f2a0c2f6a6d34b80f242a192b221"
+}

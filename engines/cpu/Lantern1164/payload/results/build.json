@@ -1,0 +1,67 @@
+{
+  "build": "g++ (Debian 14.2.0-19) 14.2.0",
+  "gmp_header_version": [
+    "#define __GNU_MP_VERSION 6",
+    "#define __GNU_MP_VERSION_MINOR 3",
+    "#define __GNU_MP_VERSION_PATCHLEVEL 0"
+  ],
+  "inputs": {
+    "fixtures.csv": "73257108f5f9b2982a3610de533549f0c2cba72197508128d7622fe48060d6a0",
+    "inputs.dat": "28d5fe342103d3d2841617ff0396c8736a5c300c6229b290c7df155b71b51167",
+    "wire.bin": "68698f5f223a1edf8e3dd478d31456a55a338ed1c8b17fc1f55f23cac20cfbdd"
+  },
+  "runs": {
+    "O0": {
+      "capture": "bdf1f809135509efdba78fa204d121864ceb9ff1d8e0a412b4fb96f3dcb30231",
+      "executable": "edb24c1734c033107992b14d29ea7755b54df8c9dbf660e01c0ec5cba9c796d3",
+      "options": [
+        "-std=c++23",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "-O0"
+      ],
+      "size": 50402980
+    },
+    "O3": {
+      "capture": "bdf1f809135509efdba78fa204d121864ceb9ff1d8e0a412b4fb96f3dcb30231",
+      "executable": "fde399ae0e83df8f8e10b5f1c2353e91ccbf70b6d0c8c3c17c8dc95c2910d18d",
+      "options": [
+        "-std=c++23",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "-O3"
+      ],
+      "size": 50402980
+    },
+    "ubsan": {
+      "capture": "bdf1f809135509efdba78fa204d121864ceb9ff1d8e0a412b4fb96f3dcb30231",
+      "executable": "ef2034e6490b4a76e2a63376e0989edfa8943edb00a2d16b224a4e7b9c8a3a94",
+      "options": [
+        "-std=c++23",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "-O1",
+        "-fsanitize=undefined",
+        "-fno-sanitize-recover=undefined"
+      ],
+      "size": 50402980
+    }
+  },
+  "sources": {
+    "engine.cpp": "04d04675c144463dd2c35c8e4f0e99d2518ca0ef23566c2e1d8dd82c9171c6e5",
+    "stream.py": "3764429759c75eab84ee3207a119241afcce22251c0ea68fc6470f38f63e1bfe",
+    "test_wire.cpp": "e174921c6bac733e534b369fcf16756ad8169b4d1f9062daa4a8669a74d096ae",
+    "wire.hpp": "82ca83f28eb1922f46e1cd7f75d6addb74015b2e820ef1035f0b6cf0383709a8"
+  },
+  "stdin_sha256": "9e899bf5444b080b7cf86b366a2bb2884cc8004b786c3c3b00d8b5610403db9f",
+  "wire_tests": "PASS 618/618 BF16 records, 10,481,280 words. Four layout counts 78 12 52 476. Rejected 50 negative controls."
+}

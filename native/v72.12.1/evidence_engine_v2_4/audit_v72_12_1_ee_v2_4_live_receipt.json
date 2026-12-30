@@ -1,0 +1,1068 @@
+{
+  "assumption_withdrawal_sensitivity": {
+    "active_roots_tested": 16,
+    "counterfactual_all_internal_green_control": {
+      "passed": true,
+      "promoted_internal_leaves": [
+        "v72_12_1.a100.beats_dense_gqa_witness"
+      ],
+      "real_v72_gate_status": "HOLD_OPEN",
+      "real_v72_survives_in_core": false
+    },
+    "family_withdrawals": [
+      {
+        "area_family": "Astra_v2_4",
+        "dropped_core_claims": [
+          "claim.astra_v2_4_intake_cryptographically_verified"
+        ],
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_roots": [
+          "astra.v2_4.intake_verified"
+        ]
+      },
+      {
+        "area_family": "Astra_v2_6_and_v2_7",
+        "dropped_core_claims": [
+          "claim.astra_v2_6_replay_controls_and_v27_router_verified"
+        ],
+        "owed_delta": 5,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_roots": [
+          "astra.v2_6.carbon_math_controls",
+          "astra.v2_6.neon_replay_audit_and_route27"
+        ]
+      },
+      {
+        "area_family": "Continuity",
+        "dropped_core_claims": [
+          "claim.astralis_chain_000027_unbroken"
+        ],
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_roots": [
+          "astralis.chain.intact_000027"
+        ]
+      },
+      {
+        "area_family": "Formal",
+        "dropped_core_claims": [
+          "claim.astra_v2_6_replay_controls_and_v27_router_verified",
+          "claim.lean_checks_99_flagships_verified"
+        ],
+        "owed_delta": 5,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_roots": [
+          "lean_v26_v27.99_flagships"
+        ]
+      },
+      {
+        "area_family": "GPU_V72_10",
+        "dropped_core_claims": [
+          "claim.v72_10_a100_128k_and_4gpu_parity_verified"
+        ],
+        "owed_delta": 9,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_roots": [
+          "v72_10.a100_80gb.mission4_128k",
+          "v72_10.parity.rtx3080ti",
+          "v72_10.parity.rtx3090",
+          "v72_7.parity.colab_t4"
+        ]
+      },
+      {
+        "area_family": "Governance",
+        "dropped_core_claims": [
+          "claim.astra_v2_4_intake_cryptographically_verified",
+          "claim.astra_v2_6_replay_controls_and_v27_router_verified",
+          "claim.v72_10_a100_128k_and_4gpu_parity_verified",
+          "claim.v72_11_swarm_and_mission5_live_a100_verified",
+          "claim.v72_12_1_colab_mission6_live_a100_verified",
+          "claim.v72_12_cpu_formal_and_peer_review_complete"
+        ],
+        "owed_delta": 13,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_roots": [
+          "guardrails.zero_407_verified"
+        ]
+      },
+      {
+        "area_family": "V72_11_Mission5",
+        "dropped_core_claims": [
+          "claim.v72_11_swarm_and_mission5_live_a100_verified"
+        ],
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_roots": [
+          "v72_11.swarm_and_mission5_a100_40gb"
+        ]
+      },
+      {
+        "area_family": "V72_12_1_Mission6_A100",
+        "dropped_core_claims": [
+          "claim.v72_12_1_colab_mission6_live_a100_verified"
+        ],
+        "owed_delta": 4,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_roots": [
+          "v72_12_1.colab_mission6.live_a100_receipts"
+        ]
+      },
+      {
+        "area_family": "V72_12_Sprint",
+        "dropped_core_claims": [
+          "claim.v72_12_1_colab_mission6_live_a100_verified",
+          "claim.v72_12_cpu_formal_and_peer_review_complete",
+          "claim.v72_12_tick131_cracked_and_151_obstruction_proved"
+        ],
+        "owed_delta": 11,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_roots": [
+          "v72_12.checkroot_v25_and_m6_schema",
+          "v72_12.gpu.source_peer_review_and_cpu504",
+          "v72_12.tick131_frontier_3323"
+        ]
+      },
+      {
+        "area_family": "V72_9_Baseline",
+        "dropped_core_claims": [
+          "claim.v72_9_packed_gpu_and_crew_synergy_verified"
+        ],
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_roots": [
+          "v72_9.gpu_and_crew_synergy"
+        ]
+      }
+    ],
+    "leave_one_out": [
+      {
+        "dropped_core_claims": [
+          "claim.astra_v2_4_intake_cryptographically_verified"
+        ],
+        "is_spof": true,
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "astra.v2_4.intake_verified"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.astra_v2_6_replay_controls_and_v27_router_verified"
+        ],
+        "is_spof": true,
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "astra.v2_6.carbon_math_controls"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.astra_v2_6_replay_controls_and_v27_router_verified"
+        ],
+        "is_spof": true,
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "astra.v2_6.neon_replay_audit_and_route27"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.astralis_chain_000027_unbroken"
+        ],
+        "is_spof": true,
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "astralis.chain.intact_000027"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.astra_v2_4_intake_cryptographically_verified",
+          "claim.astra_v2_6_replay_controls_and_v27_router_verified",
+          "claim.v72_10_a100_128k_and_4gpu_parity_verified",
+          "claim.v72_11_swarm_and_mission5_live_a100_verified",
+          "claim.v72_12_1_colab_mission6_live_a100_verified",
+          "claim.v72_12_cpu_formal_and_peer_review_complete"
+        ],
+        "is_spof": true,
+        "owed_delta": 13,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "guardrails.zero_407_verified"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.astra_v2_6_replay_controls_and_v27_router_verified",
+          "claim.lean_checks_99_flagships_verified"
+        ],
+        "is_spof": true,
+        "owed_delta": 5,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "lean_v26_v27.99_flagships"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.v72_10_a100_128k_and_4gpu_parity_verified"
+        ],
+        "is_spof": true,
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "v72_10.a100_80gb.mission4_128k"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.v72_10_a100_128k_and_4gpu_parity_verified"
+        ],
+        "is_spof": true,
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "v72_10.parity.rtx3080ti"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.v72_10_a100_128k_and_4gpu_parity_verified"
+        ],
+        "is_spof": true,
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "v72_10.parity.rtx3090"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.v72_11_swarm_and_mission5_live_a100_verified"
+        ],
+        "is_spof": true,
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "v72_11.swarm_and_mission5_a100_40gb"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.v72_12_cpu_formal_and_peer_review_complete"
+        ],
+        "is_spof": true,
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "v72_12.checkroot_v25_and_m6_schema"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.v72_12_1_colab_mission6_live_a100_verified",
+          "claim.v72_12_cpu_formal_and_peer_review_complete"
+        ],
+        "is_spof": true,
+        "owed_delta": 5,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "v72_12.gpu.source_peer_review_and_cpu504"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.v72_12_cpu_formal_and_peer_review_complete",
+          "claim.v72_12_tick131_cracked_and_151_obstruction_proved"
+        ],
+        "is_spof": true,
+        "owed_delta": 5,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "v72_12.tick131_frontier_3323"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.v72_12_1_colab_mission6_live_a100_verified"
+        ],
+        "is_spof": true,
+        "owed_delta": 4,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "v72_12_1.colab_mission6.live_a100_receipts"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.v72_10_a100_128k_and_4gpu_parity_verified"
+        ],
+        "is_spof": true,
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "v72_7.parity.colab_t4"
+      },
+      {
+        "dropped_core_claims": [
+          "claim.v72_9_packed_gpu_and_crew_synergy_verified"
+        ],
+        "is_spof": true,
+        "owed_delta": 3,
+        "real_v72_gate_status": "HOLD_OPEN",
+        "withdrawn_root": "v72_9.gpu_and_crew_synergy"
+      }
+    ],
+    "owed_monotonicity_all_ok": true,
+    "real_v72_hold_invariant_under_all_withdrawals": true,
+    "spof_root_count": 16,
+    "spof_roots": [
+      "astra.v2_4.intake_verified",
+      "astra.v2_6.carbon_math_controls",
+      "astra.v2_6.neon_replay_audit_and_route27",
+      "astralis.chain.intact_000027",
+      "guardrails.zero_407_verified",
+      "lean_v26_v27.99_flagships",
+      "v72_10.a100_80gb.mission4_128k",
+      "v72_10.parity.rtx3080ti",
+      "v72_10.parity.rtx3090",
+      "v72_11.swarm_and_mission5_a100_40gb",
+      "v72_12.checkroot_v25_and_m6_schema",
+      "v72_12.gpu.source_peer_review_and_cpu504",
+      "v72_12.tick131_frontier_3323",
+      "v72_12_1.colab_mission6.live_a100_receipts",
+      "v72_7.parity.colab_t4",
+      "v72_9.gpu_and_crew_synergy"
+    ]
+  },
+  "astralis_chain_audit": {
+    "all_sha256sums_ok": true,
+    "base_link_mismatches": [],
+    "base_links_verified": 21,
+    "checkpoint_count": 27,
+    "content_addressed_chain_head": "a085e2e07688cd7591745b3b421e169891a7435022a153812460b814ff038f76",
+    "first_seq": "000001",
+    "integrity_errors": [],
+    "last_seq": "000027",
+    "positional_base_forks": {},
+    "project_dir": "/opt/lantern/scratch/astralis_v72_11_continuity/.astralis/lantern-v72-closure",
+    "total_files_verified": 151
+  },
+  "audit_target": "Project Lantern V72.12.1 Live A100 + Astra v2.6/v2.7 & Lean 99 — Evidence Engine v2.4 Live Audit",
+  "formal_checks_summary": {
+    "axiom_signature_clusters": {
+      "Classical.choice,Quot.sound,propext": [
+        "LanternBuild5Soundness.absInt_mul",
+        "LanternBuild5Soundness.c2_scale_homogeneity",
+        "LanternBuild5Soundness.c2_zero_mean_omission_bound",
+        "LanternBuild5Soundness.page_dev_bound",
+        "LanternV726V28Proofs.v28_abel_prefix_ge_zero",
+        "LanternV726V28Proofs.v28_abel_prefix_nonneg"
+      ],
+      "NONE": [
+        "LanternV26AdaptiveMoments.v26_nonpositive_denominator_breaks_gate_witness",
+        "LanternV725AffineMultiAnchor.astra_v24_affine_10pct_exact_fraction",
+        "LanternV726V28Proofs.v26_billion_anchor_2term_remainder_bound",
+        "LanternV727V210V211Proofs.v211_m70_slack_check",
+        "LanternV727V210V211Proofs.v211_m94_slack_check"
+      ],
+      "Quot.sound,propext": [
+        "LanternAbelPrefix.abel_general_weight_summation_by_parts",
+        "LanternAbelPrefix.abel_iterated_difference_extraction_sound",
+        "LanternAbelPrefix.abel_prefix_with_boundary_sound",
+        "LanternAbelPrefix.abel_v24_selector_and_factor_shrink_sound",
+        "LanternAbelPrefix.abel_zero_sum_terminal_cancellation",
+        "LanternBuild5Soundness.absInt_nonneg",
+        "LanternBuild5Soundness.absInt_triangle",
+        "LanternBuild5Soundness.c2_interval_pivot_distance_bound",
+        "LanternBuild5Soundness.c2_pivot_shift_identity",
+        "LanternBuild5Soundness.common_shift_dd_enclosure",
+        "LanternBuild5Soundness.exact_11E_gate_sufficiency",
+        "LanternBuild5Soundness.exact_zero_nonzero_target_impossible",
+        "LanternBuild5Soundness.naive_10E_gate_unsound",
+        "LanternBuild5Soundness.page_pivot_identity",
+        "LanternBuild5Soundness.two_stage_c2_budget_composition",
+        "LanternHistogramNesting.checked_intersection_unconditional_nesting_sound",
+        "LanternHistogramNesting.cobalt_1m_packed_histogram_arena_sound",
+        "LanternHistogramNesting.common_scale_monotone_hull_unconditional_nesting_sound",
+        "LanternHistogramNesting.conditional_subinterval_hull_nesting_preserved",
+        "LanternHistogramNesting.pre_rounded_subinterval_enclosure_and_widening_witness",
+        "LanternOutwardInterval.box_32corner_delivered_word_rel_err_sound",
+        "LanternOutwardInterval.delta_pair_fixed_sign_sound_and_straddle_boundary",
+        "LanternOutwardInterval.outward_execution_width_1023bit_sound",
+        "LanternOutwardInterval.outward_signed_interval_mul_sound",
+        "LanternOutwardInterval.separated_seal_containment_width_composition",
+        "LanternOutwardInterval.signed_linear_comb_enclosure_sound",
+        "LanternOutwardInterval.unsound_seal_passes_layout_and_gate_witness",
+        "LanternV26AdaptiveMoments.discrete_holder_power_mean_transfer_19",
+        "LanternV26AdaptiveMoments.power_mean_slack_mass_and_missing_A_counterexample",
+        "LanternV26AdaptiveMoments.v26_compact_gate_endpoint_convexity_sound",
+        "LanternV26AdaptiveMoments.v26_compact_relative_10pct_algebraic_equivalence",
+        "LanternV26AdaptiveMoments.v26_factor_restoration_and_anchor_shift_enclosure",
+        "LanternV26AdaptiveMoments.v26_hybrid_signed_refinement_box_sound",
+        "LanternV26AdaptiveMoments.v26_truncation_tail_and_schedule_thresholds_sound",
+        "LanternV26AdaptiveMoments.v26_zero_target_and_tiny_bf16_exclusion_sound",
+        "LanternV26AdaptiveMoments.v27_causal_nearmiss_deg18_futility_sound",
+        "LanternV7212SuperPageAndTick127.bernstein_convex_hull_enclosure_on_unit_interval",
+        "LanternV7212SuperPageAndTick127.farkas_dual_obstruction_certificate_sound",
+        "LanternV7212SuperPageAndTick127.global_max_lower_bound_from_hot_and_superpages",
+        "LanternV7212SuperPageAndTick127.mixed_multiplicity_hermite_root_count_164_gt_163",
+        "LanternV7212SuperPageAndTick127.parallel_threshold_partition_budget_sound",
+        "LanternV7212SuperPageAndTick127.superpage_axis_box_encloses_all_children",
+        "LanternV7212SuperPageAndTick127.superpage_zero_center_omission_and_needle_safety",
+        "LanternV7212SuperPageAndTick127.tick127_contiguous_130_and_tick131_honest_barrier",
+        "LanternV7212SuperPageAndTick127.unimodular_unitriangular_shear_preserves_rank",
+        "LanternV7212SuperPageAndTick127.v72_12_two_level_budget_composition_sound",
+        "LanternV7212SuperPageAndTick127.v72_12_unsound_superpage_seal_breaks_gate_witness",
+        "LanternV7241Spectral.pow8_spectral_upper_bound",
+        "LanternV724Soundness.exact_99_100_10_equivalence",
+        "LanternV724Soundness.o_gd_projection_kink_bound",
+        "LanternV725AffineMultiAnchor.astra_v24_joint_ellipse_cs",
+        "LanternV725AffineMultiAnchor.exact_centroid_2m149_grid_monotonicity",
+        "LanternV726V28Proofs.v27_boundary_identity_11",
+        "LanternV726V28Proofs.v27_boundary_identity_9",
+        "LanternV726V28Proofs.v28_simplex_convex_cone_soundness",
+        "LanternV726V28Proofs.v28_unimodular_farey_min_denom",
+        "LanternV727V210V211Proofs.v210_cofactor_positivity",
+        "LanternV727V210V211Proofs.v210_exact_square_impossibility",
+        "LanternV727V210V211Proofs.v210_split_weight_full_sign_sound",
+        "LanternV727V210V211Proofs.v210_split_weight_high_sign_sound",
+        "LanternV727V210V211Proofs.v211_barrett_const_div_exact",
+        "LanternV727V210V211Proofs.v211_pow2_horner_eliminates_65th_division",
+        "LanternV728AdaptiveMmrTree.adaptive_mmr_subtree_skip_preserves_10pct_gate",
+        "LanternV728AdaptiveMmrTree.astra_10pct_opening_threshold_iff",
+        "LanternV728AdaptiveMmrTree.astra_appendable_suffix_separation",
+        "LanternV728AdaptiveMmrTree.astra_binomial_moment_inversion_m2",
+        "LanternV728AdaptiveMmrTree.astra_m2_block_moment_annihilation",
+        "LanternV728AdaptiveMmrTree.astra_signed_sum_disjoint_10pct",
+        "LanternV728AdaptiveMmrTree.direct_bin_histogram_residual_enclosure_sound",
+        "LanternV728AdaptiveMmrTree.mmr_aabb_interval_merge_sound",
+        "LanternV728AdaptiveMmrTree.mmr_chan_parallel_variance_exact",
+        "LanternV728AdaptiveMmrTree.mmr_chan_parallel_variance_monotone",
+        "LanternV7291CrewSynergyProofs.astra_v23_sparse_key_exact_grouping_sound",
+        "LanternV7291CrewSynergyProofs.desktop_nearest_vector_weighted_l2_height_bound",
+        "LanternV7291CrewSynergyProofs.desktop_paired_slack_exclusion_sound",
+        "LanternV7291CrewSynergyProofs.packed_k4_k8_outward_logit_enclosure_sound",
+        "LanternV7291CrewSynergyProofs.progressive_k4_k8_vonly_monotone_refinement_sound",
+        "LanternV729CrossPageCancellation.closed_512B_crosspage_zero_pigeonhole_obstruction",
+        "LanternV729CrossPageCancellation.monotone_divided_diff_subinterval_hull_sound",
+        "LanternV729CrossPageCancellation.outward_knot_avoidance_preserves_containment",
+        "LanternV729CrossPageCancellation.same_key_precancel_shrinks_interval_sound"
+      ],
+      "propext": [
+        "LanternBuild5Soundness.exact_general_tau_gate_sufficiency",
+        "LanternBuild5Soundness.outward_ratio_enclosure",
+        "LanternV7212SuperPageAndTick127.exact_2m149_grid_cancellation_preserves_2m54_needle",
+        "LanternV7241Spectral.dual_c2_spectral_min_soundness",
+        "LanternV724Soundness.dual_c2_cauchy_schwarz_min_bound",
+        "LanternV724Soundness.moment_l2_ball_clamp_soundness",
+        "LanternV725AffineMultiAnchor.astra_v25_multi_anchor_selection_soundness"
+      ]
+    },
+    "by_module": {
+      "LanternCore.AbelPrefix": {
+        "classical_choice": 0,
+        "constructive": 5,
+        "sorryAx": 0,
+        "total": 5
+      },
+      "LanternCore.Build5Soundness": {
+        "classical_choice": 4,
+        "constructive": 12,
+        "sorryAx": 0,
+        "total": 16
+      },
+      "LanternCore.HistogramNesting": {
+        "classical_choice": 0,
+        "constructive": 5,
+        "sorryAx": 0,
+        "total": 5
+      },
+      "LanternCore.OutwardInterval": {
+        "classical_choice": 0,
+        "constructive": 7,
+        "sorryAx": 0,
+        "total": 7
+      },
+      "LanternCore.V26AdaptiveMoments": {
+        "classical_choice": 0,
+        "constructive": 10,
+        "sorryAx": 0,
+        "total": 10
+      },
+      "LanternCore.V7212SuperPageAndTick127": {
+        "classical_choice": 0,
+        "constructive": 12,
+        "sorryAx": 0,
+        "total": 12
+      },
+      "LanternCore.V7241Spectral": {
+        "classical_choice": 0,
+        "constructive": 2,
+        "sorryAx": 0,
+        "total": 2
+      },
+      "LanternCore.V724Soundness": {
+        "classical_choice": 0,
+        "constructive": 4,
+        "sorryAx": 0,
+        "total": 4
+      },
+      "LanternCore.V725AffineMultiAnchor": {
+        "classical_choice": 0,
+        "constructive": 4,
+        "sorryAx": 0,
+        "total": 4
+      },
+      "LanternCore.V726V28Proofs": {
+        "classical_choice": 2,
+        "constructive": 5,
+        "sorryAx": 0,
+        "total": 7
+      },
+      "LanternCore.V727V210V211Proofs": {
+        "classical_choice": 0,
+        "constructive": 8,
+        "sorryAx": 0,
+        "total": 8
+      },
+      "LanternCore.V728AdaptiveMmrTree": {
+        "classical_choice": 0,
+        "constructive": 10,
+        "sorryAx": 0,
+        "total": 10
+      },
+      "LanternCore.V7291CrewSynergyProofs": {
+        "classical_choice": 0,
+        "constructive": 5,
+        "sorryAx": 0,
+        "total": 5
+      },
+      "LanternCore.V729CrossPageCancellation": {
+        "classical_choice": 0,
+        "constructive": 4,
+        "sorryAx": 0,
+        "total": 4
+      }
+    },
+    "classical_choice_flagships": [
+      "LanternBuild5Soundness.absInt_mul",
+      "LanternBuild5Soundness.c2_scale_homogeneity",
+      "LanternBuild5Soundness.c2_zero_mean_omission_bound",
+      "LanternBuild5Soundness.page_dev_bound",
+      "LanternV726V28Proofs.v28_abel_prefix_ge_zero",
+      "LanternV726V28Proofs.v28_abel_prefix_nonneg"
+    ],
+    "constructive_flagships": 93,
+    "flagship_count": 99,
+    "formal_graph_sha256": "75ce0a2111b712f269573b485bbcfd1ccbe1c47272c37a4514f282d66f307f43",
+    "gates": {
+      "axiom_scan_constructive_modules_clean": true,
+      "axiom_scan_standard_clean": true,
+      "core_path_guard_clean": true,
+      "no_project_axioms_clean": true,
+      "roots_guard_init_only_clean": true,
+      "trust_escape_scan_clean": true
+    },
+    "lean_version": "4.36.0",
+    "schema": "constellation.lean_checks_graph.v1",
+    "shared_whnfR_binder_heads": {
+      "And": 6,
+      "Eq": 13,
+      "LE.le": 53,
+      "LT.lt": 29,
+      "LanternOutwardInterval.Gate32Certificate": 2,
+      "LanternOutwardInterval.SealContainmentPremise": 2,
+      "LanternOutwardInterval.WidthExecutionPremise": 2,
+      "LanternV7212SuperPageAndTick127.V7212TwoLevelGateCertificate": 1,
+      "LanternV7212SuperPageAndTick127.V7212TwoLevelSealPremise": 1,
+      "Membership.mem": 2,
+      "Not": 6,
+      "Or": 10
+    },
+    "sorryAx_flagships": []
+  },
+  "generated_utc": "2026-12-29T04:31:18Z",
+  "guardrails": {
+    "astra_v2_6_zip_sha256_verified": "b0ae56fd9f035d16823a54ae1d87d501041a64992112bb21f374b878d422fd8a",
+    "frozen_v72_12_cu_sha256_verified": "1932eba25f7a8f9fe9b4c41d8fa8e849ae240a1a242e25cdefb82235dc25ddd6",
+    "m6_a100_zip_sha256_verified": "97c33569b9f05d1a689b58397deb65167f7407fdc27643125891133718093b21",
+    "policy_426": "PAUSED",
+    "real_v72_gate_status": "HOLD_OPEN",
+    "real_v72_hold_enforced": true,
+    "v72_12_1_beats_dense_gqa_128k_status": "HOLD_OPEN",
+    "v72_12_1_cu_sha256_verified": "8b0ed54afb59718393c6fb964ee15abb7d75da0ac4a672babbc216728be6ebf1",
+    "v72_12_1_mission6_live_a100_status": "CORE_CHECKED",
+    "zero_407_paths": true
+  },
+  "shared_dependency_sensitivity": {
+    "all_corroboration_probes_caught": true,
+    "bound_inputs_files_scanned": 29,
+    "bound_inputs_json_scanned": 29,
+    "bound_inputs_rolling_snapshot_inflations": [],
+    "corroboration_arm_perturbation_tests": [
+      {
+        "accommodatedPart_triggered": true,
+        "arm_count": 4,
+        "claim_id": "claim.v72_10_a100_128k_and_4gpu_parity_verified",
+        "injected_into_roots": [
+          "v72_10.a100_80gb.mission4_128k",
+          "v72_10.parity.rtx3090",
+          "v72_10.parity.rtx3080ti",
+          "v72_7.parity.colab_t4"
+        ],
+        "perturbed_core_status": "QUARANTINED_ACCOMMODATED"
+      },
+      {
+        "accommodatedPart_triggered": true,
+        "arm_count": 3,
+        "claim_id": "claim.v72_12_cpu_formal_and_peer_review_complete",
+        "injected_into_roots": [
+          "v72_12.gpu.source_peer_review_and_cpu504",
+          "v72_12.tick131_frontier_3323",
+          "v72_12.checkroot_v25_and_m6_schema"
+        ],
+        "perturbed_core_status": "QUARANTINED_ACCOMMODATED"
+      },
+      {
+        "accommodatedPart_triggered": true,
+        "arm_count": 3,
+        "claim_id": "claim.astra_v2_6_replay_controls_and_v27_router_verified",
+        "injected_into_roots": [
+          "astra.v2_6.neon_replay_audit_and_route27",
+          "astra.v2_6.carbon_math_controls",
+          "lean_v26_v27.99_flagships"
+        ],
+        "perturbed_core_status": "QUARANTINED_ACCOMMODATED"
+      }
+    ],
+    "shared_built_from_tokens_across_roots": {},
+    "v72_12_1_python_ast_summary": {
+      "carbon_v26_controls": {
+        "cross_file_alpha_matches": 0,
+        "cross_file_exact_matches": 0,
+        "python_files_scanned": 1,
+        "total_functions_scanned": 15
+      },
+      "evidence_engine_v2_4": {
+        "cross_file_alpha_matches": 0,
+        "cross_file_exact_matches": 0,
+        "python_files_scanned": 1,
+        "total_functions_scanned": 8
+      },
+      "neon_v26_v27": {
+        "cross_file_alpha_matches": 0,
+        "cross_file_exact_matches": 0,
+        "python_files_scanned": 2,
+        "total_functions_scanned": 30
+      }
+    }
+  },
+  "v2_4_evaluation": {
+    "bindings": {
+      "astra_v2_4_measured_summary.json": "c8f1e07b34533be2a3d10510d39c3577d051c0aa7dca6cb37c3756312baac584",
+      "astralis_chain_audit_000027.json": "7fcbb8ab597dccc8d2edc4cb7194aa31423e2559df48764f8d9b711230986a80",
+      "carbon_v26_controls_receipt.json": "84e293b6ccc09a26f020a4cd89d2d6c47ce1fbfcad78113ad364cfb4ad8523bb",
+      "crypto_and_v72_12_1_pinning.json": "c42367d37f3e723b234d5de7f7933e3ed5f4e4e375db6d763214cc58d9a0935f",
+      "crypto_and_v72_12_pinning.json": "cb167c06769318ba28de6ef45accb1877635b700c7412b2042442bd6ad148c71",
+      "lean_v26_v27_formal_checks_graph.json": "75ce0a2111b712f269573b485bbcfd1ccbe1c47272c37a4514f282d66f307f43",
+      "m6_a100_40gb_summary_receipt.json": "fbb1b8a134d041edcd9409d9bf06c3011fd12651d2a745d5733826c2cbc1924c",
+      "neon_v26_audit_and_v27_receipt.json": "92e7dc4545b114f9ae371b23fd948100919e5570ad908b098702834fcf64225e",
+      "v72_10_a100_80gb_summary_receipt.json": "b89e74a2c0696508898b8596836c00b48fe03cebd73b2316bdb7397bbd03ea0d",
+      "v72_10_rtx3080ti_g1.json": "77ae5058e3bd2e1b3718e946aff30755de56fff6c7f63824fb29d8d69797c4a0",
+      "v72_10_rtx3090_g1.json": "981cec9737d24cf5ee63e3451b8649aa97f8704d9790618ab4ad758e04d0fdd0",
+      "v72_11_m5_a100_40gb_summary_receipt.json": "47534956311916c1ae95538def30b482dd24d56439c591edc291372451e9168d",
+      "v72_12_1_provenance_receipt.json": "519275985c7fdeae39a70cf5b92c5afcf83ceb9a8bc005e0f112b6f09d7b007c",
+      "v72_12_checkroot_v25_receipt.json": "a20e2b7394aef6955fb4c09044fb0c1f9f65fc74afb2a8d300a6fd58b6edc6b4",
+      "v72_12_gpu_cpu_bounds_receipt.json": "5135b05a6e50b2f6ce6812739a47800a87688a13a4629b929da10a04d54f2b68",
+      "v72_12_tick131_receipt.json": "a250de1bfcb47de3fdec898e3c26c339f0eb1bc479c9e214c20f8f5d6963b3ae",
+      "v72_7_tesla_t4_summary_receipt.json": "f70b1eaf5a459ae11f5da154f00c7ed188c9e936e7adfe5c4d31810a12d6dc74",
+      "v72_9_crew_and_gpu_hygiene_receipt.json": "c6d713df9596bbd0d8b9fe5aa2cd203f25395a16eb51c440e9a9ec6a71ac3c14",
+      "v72_9_rtx3090_d64_626heads_summary.json": "428a84531e78c7a3f3be4c05104c0aa4be41cb56b89d9792b08493cfeee84fd5"
+    },
+    "claims": {
+      "claim.astra_v2_4_intake_cryptographically_verified": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "astra.v2_4.intake_verified",
+            "guardrails.zero_407_verified"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "astra.v2_4.intake_verified"
+          ],
+          [
+            "guardrails.zero_407_verified"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "astra.v2_4.intake_verified",
+            "guardrails.zero_407_verified"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.astra_v2_6_replay_controls_and_v27_router_verified": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "astra.v2_6.carbon_math_controls",
+            "astra.v2_6.neon_replay_audit_and_route27",
+            "guardrails.zero_407_verified",
+            "lean_v26_v27.99_flagships"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "astra.v2_6.carbon_math_controls"
+          ],
+          [
+            "astra.v2_6.neon_replay_audit_and_route27"
+          ],
+          [
+            "guardrails.zero_407_verified"
+          ],
+          [
+            "lean_v26_v27.99_flagships"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "astra.v2_6.carbon_math_controls",
+            "astra.v2_6.neon_replay_audit_and_route27",
+            "guardrails.zero_407_verified",
+            "lean_v26_v27.99_flagships"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.astralis_chain_000027_unbroken": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "astralis.chain.intact_000027"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "astralis.chain.intact_000027"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "astralis.chain.intact_000027"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.lean_checks_99_flagships_verified": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "lean_v26_v27.99_flagships"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "lean_v26_v27.99_flagships"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "lean_v26_v27.99_flagships"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.real_v72_production_gate": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "HOLD_OPEN",
+        "faults": [
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "claim.v72_10_a100_128k_and_4gpu_parity_verified": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "guardrails.zero_407_verified",
+            "v72_10.a100_80gb.mission4_128k",
+            "v72_10.parity.rtx3080ti",
+            "v72_10.parity.rtx3090",
+            "v72_7.parity.colab_t4"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "guardrails.zero_407_verified"
+          ],
+          [
+            "v72_10.a100_80gb.mission4_128k"
+          ],
+          [
+            "v72_10.parity.rtx3080ti"
+          ],
+          [
+            "v72_10.parity.rtx3090"
+          ],
+          [
+            "v72_7.parity.colab_t4"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "guardrails.zero_407_verified",
+            "v72_10.a100_80gb.mission4_128k",
+            "v72_10.parity.rtx3080ti",
+            "v72_10.parity.rtx3090",
+            "v72_7.parity.colab_t4"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.v72_11_swarm_and_mission5_live_a100_verified": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "guardrails.zero_407_verified",
+            "v72_11.swarm_and_mission5_a100_40gb"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "guardrails.zero_407_verified"
+          ],
+          [
+            "v72_11.swarm_and_mission5_a100_40gb"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "guardrails.zero_407_verified",
+            "v72_11.swarm_and_mission5_a100_40gb"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.v72_12_1_beats_matched_dense_gqa_at_128k": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "HOLD_OPEN",
+        "faults": [
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "recheck",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "claim.v72_12_1_colab_mission6_live_a100_verified": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "guardrails.zero_407_verified",
+            "v72_12.gpu.source_peer_review_and_cpu504",
+            "v72_12_1.colab_mission6.live_a100_receipts"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "guardrails.zero_407_verified"
+          ],
+          [
+            "v72_12.gpu.source_peer_review_and_cpu504"
+          ],
+          [
+            "v72_12_1.colab_mission6.live_a100_receipts"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "guardrails.zero_407_verified",
+            "v72_12.gpu.source_peer_review_and_cpu504",
+            "v72_12_1.colab_mission6.live_a100_receipts"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.v72_12_cpu_formal_and_peer_review_complete": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "guardrails.zero_407_verified",
+            "v72_12.checkroot_v25_and_m6_schema",
+            "v72_12.gpu.source_peer_review_and_cpu504",
+            "v72_12.tick131_frontier_3323"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "guardrails.zero_407_verified"
+          ],
+          [
+            "v72_12.checkroot_v25_and_m6_schema"
+          ],
+          [
+            "v72_12.gpu.source_peer_review_and_cpu504"
+          ],
+          [
+            "v72_12.tick131_frontier_3323"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "guardrails.zero_407_verified",
+            "v72_12.checkroot_v25_and_m6_schema",
+            "v72_12.gpu.source_peer_review_and_cpu504",
+            "v72_12.tick131_frontier_3323"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.v72_12_tick131_cracked_and_151_obstruction_proved": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "v72_12.tick131_frontier_3323"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "v72_12.tick131_frontier_3323"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "v72_12.tick131_frontier_3323"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "claim.v72_9_packed_gpu_and_crew_synergy_verified": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "v72_9.gpu_and_crew_synergy"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "v72_9.gpu_and_crew_synergy"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "v72_9.gpu_and_crew_synergy"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      }
+    },
+    "engine_version": "2.4",
+    "evidence_core": {
+      "core_certified_claims": [
+        "claim.astra_v2_4_intake_cryptographically_verified",
+        "claim.astra_v2_6_replay_controls_and_v27_router_verified",
+        "claim.astralis_chain_000027_unbroken",
+        "claim.lean_checks_99_flagships_verified",
+        "claim.v72_10_a100_128k_and_4gpu_parity_verified",
+        "claim.v72_11_swarm_and_mission5_live_a100_verified",
+        "claim.v72_12_1_colab_mission6_live_a100_verified",
+        "claim.v72_12_cpu_formal_and_peer_review_complete",
+        "claim.v72_12_tick131_cracked_and_151_obstruction_proved",
+        "claim.v72_9_packed_gpu_and_crew_synergy_verified"
+      ],
+      "core_excluded_claims": [
+        "claim.real_v72_production_gate",
+        "claim.v72_12_1_beats_matched_dense_gqa_at_128k"
+      ],
+      "core_roots": [
+        "astra.v2_4.intake_verified",
+        "astra.v2_6.carbon_math_controls",
+        "astra.v2_6.neon_replay_audit_and_route27",
+        "astralis.chain.intact_000027",
+        "guardrails.zero_407_verified",
+        "lean_v26_v27.99_flagships",
+        "v72_10.a100_80gb.mission4_128k",
+        "v72_10.parity.rtx3080ti",
+        "v72_10.parity.rtx3090",
+        "v72_11.swarm_and_mission5_a100_40gb",
+        "v72_12.checkroot_v25_and_m6_schema",
+        "v72_12.gpu.source_peer_review_and_cpu504",
+        "v72_12.tick131_frontier_3323",
+        "v72_12_1.colab_mission6.live_a100_receipts",
+        "v72_7.parity.colab_t4",
+        "v72_9.gpu_and_crew_synergy"
+      ],
+      "core_status_counts": {
+        "CORE_CHECKED": 10,
+        "HOLD_OPEN": 2
+      },
+      "quarantined_roots": []
+    },
+    "fault_summary": {
+      "accommodatedPart": {},
+      "circularPart": [],
+      "equivocal_collisions": {},
+      "equivocal_roots": [],
+      "inflatedPart": {},
+      "sealedB_unfalsifiable": [],
+      "shadowed_claims": [],
+      "shadowed_roots": [],
+      "shadowed_targets": {},
+      "unentailedPart": {
+        "claim.real_v72_production_gate": [
+          "missing_or_blocked_premises"
+        ],
+        "claim.v72_12_1_beats_matched_dense_gqa_at_128k": [
+          "missing_or_blocked_premises"
+        ]
+      }
+    },
+    "graph_version": "2.4",
+    "model_sha256": "48fa3ea85e391a6e6bb4430b838622d811228f55ea709c3ed29ca5096dc22ddf",
+    "owed_count_total": 4
+  }
+}

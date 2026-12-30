@@ -1,0 +1,69 @@
+{
+  "controls": {
+    "base": {
+      "HOLD": 28,
+      "old": 6
+    },
+    "factor": {
+      "prior": 6,
+      "replaced": 28
+    },
+    "lost_correct": 0,
+    "max_corrected_ppq": 1295068717896,
+    "required": [
+      5,
+      32
+    ],
+    "sparse": {
+      "prior": 6,
+      "replaced": 28
+    },
+    "total": 34,
+    "uncapped_means": 34
+  },
+  "negative": {
+    "malformed": 52,
+    "preparation binding": 65
+  },
+  "new": {
+    "base": {
+      "HOLD": 36
+    },
+    "factor": {
+      "HOLD": 15,
+      "replaced": 21
+    },
+    "lost_correct": 0,
+    "max_corrected_ppq": 2455078207222,
+    "required": [
+      21,
+      122
+    ],
+    "sparse": {
+      "HOLD": 27,
+      "replaced": 9
+    },
+    "total": 36,
+    "uncapped_means": 36
+  },
+  "width": {
+    "base": {
+      "HOLD": 36
+    },
+    "factor": {
+      "replaced": 36
+    },
+    "lost_correct": 0,
+    "max_corrected_ppq": 2385443366378,
+    "required": [
+      23,
+      44
+    ],
+    "sparse": {
+      "HOLD": 18,
+      "replaced": 18
+    },
+    "total": 36,
+    "uncapped_means": 36
+  }
+}

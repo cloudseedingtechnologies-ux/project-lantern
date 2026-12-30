@@ -1,0 +1,99 @@
+\documentclass[12pt]{article}
+\usepackage[paperwidth=5.65in,paperheight=7.9in,margin=.42in,top=.44in,bottom=.60in,footskip=22pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,xcolor,amsmath,amssymb,fancyhdr}
+\definecolor{pine}{HTML}{00675F}
+\definecolor{ink}{HTML}{122D3E}
+\definecolor{fog}{HTML}{EAF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyfoot[L]{\color{pine}\sffamily\fontsize{10}{11}\selectfont PROJECT LANTERN\enspace / \enspace EQUATIONS}
+\fancyfoot[R]{\color{pine}\sffamily\bfseries\thepage\quad/ 6}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\topic}[2]{{\color{pine}\sffamily\fontsize{12}{14}\selectfont\bfseries #1\par}\vspace{6pt}{\color{ink}\sffamily\fontsize{22}{25}\selectfont\bfseries #2\par}\vspace{7pt}}
+\newcommand{\eq}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering$\displaystyle #1$}}\endgroup\par}
+\newcommand{\nn}[1]{\lVert#1\rVert_2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+\raggedbottom
+\begin{document}
+\color{ink}
+\topic{V2.9 \quad / \quad 01 \quad THE RESULT}{707 more answers}
+The best of the two frozen readers already chose the closest BF16 words. It could prove only 817 of the 1,524 possible answers on the new challenge.
+
+The new method certified the same 817, plus every one of the remaining 707.
+\eq{817+707=1{,}524}
+
+A further 876 requests had no BF16 answer within the limit. The verifier proved all 876 impossible.
+
+\textbf{A good test can still miss a weakness.} Later we built ten cases almost exactly between two rounding choices. The frozen method held eight of them. Page 6 explains why.
+
+\smallskip
+{\color{pine}\sffamily\bfseries Test scope}\par
+Seven groups of attention weights, 64 output coordinates and synthetic inputs. One proposal per request. The relative limit is exactly one tenth.
+\newpage
+\topic{V2.9 \quad / \quad 02 \quad THE SIGN}{One inequality decides}
+Let $Y$ be the exact attention result and $Z$ the actual returned vector. Measure both in the same units. The accuracy rule is
+\eq{10\nn{Y-Z}\le\nn Y.}
+
+Each group contributes a power of $X=e^t$. Write $Y=N(X)/D(X)$ with $D(X)>0$. Squaring and clearing the denominator gives
+\[
+ P(x)=\nn{N(x)}^2-100\nn{N(x)-D(x)Z}^2 .
+\]
+\eq{P(X)\ge0\quad\Longleftrightarrow\quad\text{pass}.}
+
+The seven groups use powers zero through six, so the degree of $P$ is at most twelve.
+
+Equality passes. When $Y=0$, only $Z=0$ passes. No extra numerical allowance enters either decision.
+\newpage
+\topic{V2.9 \quad / \quad 03 \quad THE SHIFT}{Move the origin}
+Imagine evaluating $(x-1)^6$ just above one. Expanding it in powers of $x$ gives seven terms. Large terms almost cancel.
+\[
+ x^6-6x^5+15x^4-20x^3+15x^2-6x+1
+\]
+With $u=x-1$, the same expression is simply $u^6$.
+
+Lantern places the origin $c$ close to the point of interest. With $B=2^{160}$, take the integer $a$ just below or at $B$ times the lower estimate for $X$. Then $c=a/B$.
+\eq{u=BX-a,\qquad 0\le u<2}
+\eq{G(u)=B^{12}P\big((a+u)/B\big)}
+
+All new coefficients are integers. The positive factor $B^{12}$ keeps the sign and preserves 1,920 fractional bits of resolution in the margin.
+\newpage
+\topic{V2.9 \quad / \quad 04 \quad THE VERDICT}{Three honest outcomes}
+A fixed number of integer operations gives two bounds.
+\eq{L\le B^{12}P(X)\le H}
+
+\textbf{YES.} If $L\ge0$, send the proposed vector.
+
+\textbf{NO.} If $H<0$, the proposal fails. To rule out every other vector, first prove this one is nearest. The checker compares each coordinate against both neighboring rounding boundaries.
+
+\textbf{HOLD.} Otherwise the available evidence cannot decide the request.
+
+\smallskip
+\textbf{Example.} Suppose just one coordinate is active and the target is halfway between 0 and 1 in minimum BF16 units. Either word has error $1/2$ against a target of $1/2$. Both miss by 100\%. Every other word is farther away.
+\newpage
+\topic{V2.9 \quad / \quad 05 \quad THE EVIDENCE}{What actually helped?}
+At 963 fractional bits, keeping the extra scale without shifting left 964 signs open. Moving the origin settled all 964. Forty negative signs still needed a better nearest-word proof.
+
+At 1,936 bits, scaling alone and scaling with the shift both resolved all 2,400 requests.
+\eq{1{,}044\ (+)\quad 480\ (=0)\quad 876\ (-)}
+
+On a separate set designed to distinguish them, the scaled method settled two signs and the shifted method settled all eighteen.
+
+\smallskip
+The proof gives a guarantee when a nonzero target has a BF16 witness with relative error
+\eq{\eta\le\tfrac1{10}-2^{-1761}.}
+That is a sufficient condition. The actual acceptance rule still includes the full 10\%.
+\newpage
+\topic{V2.9 \quad / \quad 06 \quad THE LIMIT}{When rounding flips}
+In a later test, the true first coordinate was just below $1/2$ in minimum BF16 units. Other coordinates put the full vector almost exactly at the tolerance limit.
+
+In three cases, the estimated first coordinate rounded up to 1. The nearest choice was 0. Only the latter would pass. The frozen verifier withheld the answer.
+
+\eq{2\ \text{answered}\quad+\quad8\ \text{held}=10}
+
+An experimental calculation for tiny query ticks recovered all five accurate answers and proved the other five impossible. It needs seven extra short division steps on this route. These controls helped develop the repair.
+
+\smallskip
+{\color{pine}\sffamily\bfseries Next test}\par
+Freeze the repair, then challenge it with new rounding cases. Real V72 remains on hold.
+\end{document}

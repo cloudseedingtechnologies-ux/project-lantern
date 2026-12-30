@@ -1,0 +1,109 @@
+{
+  "grouped": {
+    "common_classes": 2,
+    "distinct_by_panel": [
+      64,
+      32
+    ],
+    "fresh_outside_demand": {
+      "IMPOSSIBLE": 65,
+      "YES": 895,
+      "streams": 30
+    },
+    "matches": {
+      "fresh06": [
+        "demand06"
+      ],
+      "fresh07": [
+        "demand07"
+      ]
+    }
+  },
+  "ordered_by_signed_q_status_and_words": {
+    "common_classes": 3,
+    "distinct_by_panel": [
+      63,
+      32
+    ],
+    "fresh_outside_demand": {
+      "IMPOSSIBLE": 65,
+      "YES": 863,
+      "streams": 29
+    },
+    "matches": {
+      "fresh06": [
+        "demand06"
+      ],
+      "fresh07": [
+        "demand07"
+      ],
+      "fresh33": [
+        "demand33",
+        "demand35"
+      ]
+    }
+  },
+  "raw": {
+    "common_classes": 0,
+    "distinct_by_panel": [
+      64,
+      32
+    ],
+    "fresh_outside_demand": {
+      "IMPOSSIBLE": 70,
+      "YES": 954,
+      "streams": 32
+    },
+    "matches": {}
+  },
+  "signed_permutations_and_key_shift_or_reflection": {
+    "common_classes": 12,
+    "distinct_by_panel": [
+      56,
+      28
+    ],
+    "fresh_outside_demand": {
+      "IMPOSSIBLE": 22,
+      "YES": 618,
+      "streams": 20
+    },
+    "matches": {
+      "fresh00": [
+        "demand00"
+      ],
+      "fresh01": [
+        "demand01"
+      ],
+      "fresh02": [
+        "demand02"
+      ],
+      "fresh03": [
+        "demand03"
+      ],
+      "fresh06": [
+        "demand06"
+      ],
+      "fresh07": [
+        "demand07"
+      ],
+      "fresh10": [
+        "demand10"
+      ],
+      "fresh11": [
+        "demand11"
+      ],
+      "fresh14": [
+        "demand14"
+      ],
+      "fresh15": [
+        "demand15"
+      ],
+      "fresh18": [
+        "demand18"
+      ],
+      "fresh19": [
+        "demand19"
+      ]
+    }
+  }
+}

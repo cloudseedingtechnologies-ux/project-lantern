@@ -1,0 +1,6 @@
+COBALT_V72 four_entry_T32804      mode=HotK      ok=1 fb=1 y_ref=2.772508e-17 z0=2.772508e-17 exact=2.772512e-17 within_10pct=1 WRONG_ACCEPT=0
+COBALT_V72 four_entry_T32804      mode=HotShadow ok=1 fb=1 y_ref=2.772508e-17 z0=2.772508e-17 exact=2.772512e-17 within_10pct=1 WRONG_ACCEPT=0
+COBALT_V72 gap_65536_T544         mode=HotK      ok=1 fb=0 y_ref=1.597351e-21 z0=1.597351e-21 exact=1.597351e-21 within_10pct=1 WRONG_ACCEPT=0
+COBALT_V72 gap_65536_T544         mode=HotShadow ok=1 fb=0 y_ref=1.597351e-21 z0=1.597351e-21 exact=1.597351e-21 within_10pct=1 WRONG_ACCEPT=0
+COBALT_V72 underflow_752_T544     mode=HotK      ok=1 fb=0 y_ref=0.000000e+00 z0=0.000000e+00 exact=6.300126e-294 within_10pct=0 WRONG_ACCEPT=1
+COBALT_V72 underflow_752_T544     mode=HotShadow ok=1 fb=0 y_ref=0.000000e+00 z0=0.000000e+00 exact=6.300126e-294 within_10pct=0 WRONG_ACCEPT=1

@@ -1,0 +1,30 @@
+{
+  "scope": "Consistency of archived 407 tables with pinned mathematical weight intervals, logged public helpers and rounded basis centers. Internal tier1b endpoints remain rc1 reconstruction. No native proof or exact execution order inferred.",
+  "calls": 2700,
+  "weight_positions": 356400,
+  "physical_cases": 618,
+  "routes": {
+    "fast": 2124,
+    "tier1b": 576
+  },
+  "partition": {
+    "outside": 2088,
+    "contained": 324,
+    "reversed": 288
+  },
+  "matched_full_key_sha256": "af0e4a88eb9f2193c2eaf581860f7472f8516b1b721ae054bb80f96e3059411a",
+  "full_key_count": 324,
+  "sources_for_passing_calls": {
+    "integer_reconstruction_plus_basis": 288,
+    "public_fast_helper": 36
+  },
+  "interval_normalization_feasible_on_passes": 324,
+  "reported_center_equals_one_on_primary_model": {
+    "FAIL": 324
+  },
+  "archived_order_envelope_equals_one": {
+    "FAIL": 180,
+    "HOLD": 144
+  },
+  "interpretation": "Center sum is a separate diagnostic. The primary model has 324 nonunit sums. The archived envelope excludes one for 180 and leaves 144 unresolved. Neither an exact center sum nor a separate experimental rule has been added to the frozen gates."
+}

@@ -1,0 +1,627 @@
+{
+  "D_overlap": {
+    "oriented": 0,
+    "physical": 0
+  },
+  "cohorts": {
+    "archive": {
+      "count": 2400,
+      "methods": {
+        "astra": {
+          "NO": 876,
+          "YES": 1524,
+          "claimed_nearest": 2400,
+          "different_words": 0,
+          "equality": 480,
+          "true_tie_words": 0,
+          "zero": 0
+        },
+        "compact": {
+          "NO": 876,
+          "YES": 1524,
+          "claimed_nearest": 2400,
+          "different_words": 0,
+          "equality": 480,
+          "true_tie_words": 0,
+          "zero": 0
+        },
+        "direct": {
+          "NO": 876,
+          "YES": 1524,
+          "claimed_nearest": 2400,
+          "different_words": 0,
+          "equality": 480,
+          "true_tie_words": 0,
+          "zero": 0
+        },
+        "fixed": {
+          "NO": 876,
+          "YES": 1524,
+          "claimed_nearest": 2400,
+          "different_words": 0,
+          "equality": 480,
+          "true_tie_words": 0,
+          "zero": 0
+        },
+        "limbs": {
+          "NO": 876,
+          "YES": 1524,
+          "claimed_nearest": 2400,
+          "different_words": 0,
+          "equality": 480,
+          "true_tie_words": 0,
+          "zero": 0
+        },
+        "no_geo": {
+          "NO": 876,
+          "YES": 1524,
+          "claimed_nearest": 2400,
+          "different_words": 0,
+          "equality": 480,
+          "true_tie_words": 0,
+          "zero": 0
+        },
+        "patch": {
+          "NO": 876,
+          "YES": 1524,
+          "claimed_nearest": 2400,
+          "different_words": 0,
+          "equality": 480,
+          "true_tie_words": 0,
+          "zero": 0
+        },
+        "polar": {
+          "NO": 876,
+          "YES": 1524,
+          "claimed_nearest": 2400,
+          "different_words": 0,
+          "equality": 480,
+          "true_tie_words": 0,
+          "zero": 0
+        },
+        "wide": {
+          "NO": 876,
+          "YES": 1524,
+          "claimed_nearest": 2400,
+          "different_words": 0,
+          "equality": 480,
+          "true_tie_words": 0,
+          "zero": 0
+        }
+      },
+      "oriented": 2400,
+      "stage_projections": 4
+    },
+    "fourth": {
+      "count": 768,
+      "methods": {
+        "astra": {
+          "HOLD": 459,
+          "NO": 32,
+          "YES": 277,
+          "claimed_nearest": 661,
+          "different_words": 2048,
+          "equality": 96,
+          "true_tie_words": 2048,
+          "zero": 32
+        },
+        "compact": {
+          "HOLD": 451,
+          "NO": 32,
+          "YES": 285,
+          "claimed_nearest": 697,
+          "different_words": 1984,
+          "equality": 96,
+          "true_tie_words": 2048,
+          "zero": 32
+        },
+        "direct": {
+          "HOLD": 451,
+          "NO": 32,
+          "YES": 285,
+          "claimed_nearest": 698,
+          "different_words": 1984,
+          "equality": 96,
+          "true_tie_words": 2048,
+          "zero": 32
+        },
+        "fixed": {
+          "HOLD": 451,
+          "NO": 32,
+          "YES": 285,
+          "claimed_nearest": 698,
+          "different_words": 1984,
+          "equality": 96,
+          "true_tie_words": 2048,
+          "zero": 32
+        },
+        "limbs": {
+          "HOLD": 384,
+          "NO": 48,
+          "YES": 336,
+          "claimed_nearest": 738,
+          "different_words": 0,
+          "equality": 96,
+          "true_tie_words": 2048,
+          "zero": 32
+        },
+        "no_geo": {
+          "HOLD": 384,
+          "NO": 48,
+          "YES": 336,
+          "claimed_nearest": 738,
+          "different_words": 0,
+          "equality": 96,
+          "true_tie_words": 2048,
+          "zero": 32
+        },
+        "patch": {
+          "HOLD": 456,
+          "NO": 32,
+          "YES": 280,
+          "claimed_nearest": 661,
+          "different_words": 2048,
+          "equality": 96,
+          "true_tie_words": 2048,
+          "zero": 32
+        },
+        "polar": {
+          "HOLD": 128,
+          "NO": 304,
+          "YES": 336,
+          "claimed_nearest": 768,
+          "different_words": 0,
+          "equality": 96,
+          "true_tie_words": 2048,
+          "zero": 32
+        },
+        "series": {
+          "NO": 368,
+          "YES": 400,
+          "claimed_nearest": 768,
+          "different_words": 0,
+          "equality": 96,
+          "true_tie_words": 2048,
+          "zero": 32
+        },
+        "wide": {
+          "HOLD": 92,
+          "NO": 322,
+          "YES": 354,
+          "claimed_nearest": 768,
+          "different_words": 0,
+          "equality": 96,
+          "true_tie_words": 2048,
+          "zero": 32
+        }
+      },
+      "oriented": 768,
+      "stage_projections": 0
+    },
+    "fresh": {
+      "count": 1408,
+      "methods": {
+        "astra": {
+          "HOLD": 663,
+          "NO": 55,
+          "YES": 690,
+          "claimed_nearest": 720,
+          "different_words": 847,
+          "equality": 192,
+          "true_tie_words": 5503,
+          "zero": 64
+        },
+        "compact": {
+          "HOLD": 191,
+          "NO": 308,
+          "YES": 909,
+          "claimed_nearest": 1315,
+          "different_words": 466,
+          "equality": 192,
+          "true_tie_words": 5503,
+          "zero": 64
+        },
+        "direct": {
+          "HOLD": 185,
+          "NO": 308,
+          "YES": 915,
+          "claimed_nearest": 1324,
+          "different_words": 300,
+          "equality": 192,
+          "true_tie_words": 5503,
+          "zero": 64
+        },
+        "fixed": {
+          "HOLD": 185,
+          "NO": 308,
+          "YES": 915,
+          "claimed_nearest": 1324,
+          "different_words": 300,
+          "equality": 192,
+          "true_tie_words": 5503,
+          "zero": 64
+        },
+        "limbs": {
+          "HOLD": 124,
+          "NO": 322,
+          "YES": 962,
+          "claimed_nearest": 968,
+          "different_words": 0,
+          "equality": 192,
+          "true_tie_words": 5503,
+          "zero": 64
+        },
+        "no_geo": {
+          "HOLD": 124,
+          "NO": 322,
+          "YES": 962,
+          "claimed_nearest": 968,
+          "different_words": 0,
+          "equality": 192,
+          "true_tie_words": 5503,
+          "zero": 64
+        },
+        "patch": {
+          "HOLD": 562,
+          "NO": 72,
+          "YES": 774,
+          "claimed_nearest": 780,
+          "different_words": 847,
+          "equality": 192,
+          "true_tie_words": 5503,
+          "zero": 64
+        },
+        "polar": {
+          "NO": 446,
+          "YES": 962,
+          "claimed_nearest": 1408,
+          "different_words": 0,
+          "equality": 192,
+          "true_tie_words": 5503,
+          "zero": 64
+        },
+        "wide": {
+          "NO": 446,
+          "YES": 962,
+          "claimed_nearest": 1408,
+          "different_words": 0,
+          "equality": 192,
+          "true_tie_words": 5503,
+          "zero": 64
+        }
+      },
+      "oriented": 1408,
+      "stage_projections": 4
+    },
+    "post": {
+      "count": 28,
+      "methods": {
+        "astra": {
+          "HOLD": 8,
+          "NO": 9,
+          "YES": 11,
+          "claimed_nearest": 18,
+          "different_words": 6,
+          "equality": 0,
+          "true_tie_words": 15,
+          "zero": 0
+        },
+        "compact": {
+          "NO": 14,
+          "YES": 14,
+          "claimed_nearest": 28,
+          "different_words": 0,
+          "equality": 0,
+          "true_tie_words": 15,
+          "zero": 0
+        },
+        "direct": {
+          "NO": 14,
+          "YES": 14,
+          "claimed_nearest": 28,
+          "different_words": 0,
+          "equality": 0,
+          "true_tie_words": 15,
+          "zero": 0
+        },
+        "fixed": {
+          "NO": 14,
+          "YES": 14,
+          "claimed_nearest": 28,
+          "different_words": 0,
+          "equality": 0,
+          "true_tie_words": 15,
+          "zero": 0
+        },
+        "limbs": {
+          "NO": 14,
+          "YES": 14,
+          "claimed_nearest": 23,
+          "different_words": 0,
+          "equality": 0,
+          "true_tie_words": 15,
+          "zero": 0
+        },
+        "no_geo": {
+          "NO": 14,
+          "YES": 14,
+          "claimed_nearest": 23,
+          "different_words": 0,
+          "equality": 0,
+          "true_tie_words": 15,
+          "zero": 0
+        },
+        "patch": {
+          "NO": 14,
+          "YES": 14,
+          "claimed_nearest": 28,
+          "different_words": 0,
+          "equality": 0,
+          "true_tie_words": 15,
+          "zero": 0
+        },
+        "polar": {
+          "NO": 14,
+          "YES": 14,
+          "claimed_nearest": 28,
+          "different_words": 0,
+          "equality": 0,
+          "true_tie_words": 15,
+          "zero": 0
+        },
+        "wide": {
+          "NO": 14,
+          "YES": 14,
+          "claimed_nearest": 28,
+          "different_words": 0,
+          "equality": 0,
+          "true_tie_words": 15,
+          "zero": 0
+        }
+      },
+      "oriented": 28,
+      "stage_projections": 4
+    },
+    "second": {
+      "count": 1440,
+      "methods": {
+        "astra": {
+          "HOLD": 578,
+          "NO": 254,
+          "YES": 608,
+          "claimed_nearest": 1337,
+          "different_words": 1016,
+          "equality": 240,
+          "true_tie_words": 4531,
+          "zero": 96
+        },
+        "compact": {
+          "HOLD": 553,
+          "NO": 262,
+          "YES": 625,
+          "claimed_nearest": 1393,
+          "different_words": 384,
+          "equality": 240,
+          "true_tie_words": 4531,
+          "zero": 96
+        },
+        "direct": {
+          "HOLD": 552,
+          "NO": 263,
+          "YES": 625,
+          "claimed_nearest": 1398,
+          "different_words": 360,
+          "equality": 240,
+          "true_tie_words": 4531,
+          "zero": 96
+        },
+        "fixed": {
+          "HOLD": 553,
+          "NO": 262,
+          "YES": 625,
+          "claimed_nearest": 1398,
+          "different_words": 360,
+          "equality": 240,
+          "true_tie_words": 4531,
+          "zero": 96
+        },
+        "limbs": {
+          "HOLD": 311,
+          "NO": 376,
+          "YES": 753,
+          "claimed_nearest": 890,
+          "different_words": 0,
+          "equality": 240,
+          "true_tie_words": 4531,
+          "zero": 96
+        },
+        "no_geo": {
+          "HOLD": 311,
+          "NO": 376,
+          "YES": 753,
+          "claimed_nearest": 890,
+          "different_words": 0,
+          "equality": 240,
+          "true_tie_words": 4531,
+          "zero": 96
+        },
+        "patch": {
+          "HOLD": 578,
+          "NO": 254,
+          "YES": 608,
+          "claimed_nearest": 1337,
+          "different_words": 1016,
+          "equality": 240,
+          "true_tie_words": 4531,
+          "zero": 96
+        },
+        "polar": {
+          "HOLD": 300,
+          "NO": 387,
+          "YES": 753,
+          "claimed_nearest": 1440,
+          "different_words": 0,
+          "equality": 240,
+          "true_tie_words": 4531,
+          "zero": 96
+        },
+        "wide": {
+          "NO": 548,
+          "YES": 892,
+          "claimed_nearest": 1440,
+          "different_words": 0,
+          "equality": 240,
+          "true_tie_words": 4531,
+          "zero": 96
+        }
+      },
+      "oriented": 1440,
+      "stage_projections": 1
+    },
+    "third": {
+      "count": 768,
+      "methods": {
+        "astra": {
+          "HOLD": 624,
+          "NO": 24,
+          "YES": 120,
+          "claimed_nearest": 264,
+          "different_words": 948,
+          "equality": 24,
+          "true_tie_words": 1180,
+          "zero": 0
+        },
+        "compact": {
+          "HOLD": 624,
+          "NO": 24,
+          "YES": 120,
+          "claimed_nearest": 360,
+          "different_words": 738,
+          "equality": 24,
+          "true_tie_words": 1180,
+          "zero": 0
+        },
+        "direct": {
+          "HOLD": 624,
+          "NO": 24,
+          "YES": 120,
+          "claimed_nearest": 360,
+          "different_words": 738,
+          "equality": 24,
+          "true_tie_words": 1180,
+          "zero": 0
+        },
+        "fixed": {
+          "HOLD": 624,
+          "NO": 24,
+          "YES": 120,
+          "claimed_nearest": 360,
+          "different_words": 738,
+          "equality": 24,
+          "true_tie_words": 1180,
+          "zero": 0
+        },
+        "limbs": {
+          "HOLD": 544,
+          "NO": 24,
+          "YES": 200,
+          "claimed_nearest": 371,
+          "different_words": 0,
+          "equality": 24,
+          "true_tie_words": 1180,
+          "zero": 0
+        },
+        "no_geo": {
+          "HOLD": 544,
+          "NO": 24,
+          "YES": 200,
+          "claimed_nearest": 371,
+          "different_words": 0,
+          "equality": 24,
+          "true_tie_words": 1180,
+          "zero": 0
+        },
+        "patch": {
+          "HOLD": 624,
+          "NO": 24,
+          "YES": 120,
+          "claimed_nearest": 264,
+          "different_words": 948,
+          "equality": 24,
+          "true_tie_words": 1180,
+          "zero": 0
+        },
+        "polar": {
+          "HOLD": 288,
+          "NO": 280,
+          "YES": 200,
+          "claimed_nearest": 768,
+          "different_words": 0,
+          "equality": 24,
+          "true_tie_words": 1180,
+          "zero": 0
+        },
+        "wide": {
+          "NO": 376,
+          "YES": 392,
+          "claimed_nearest": 768,
+          "different_words": 0,
+          "equality": 24,
+          "true_tie_words": 1180,
+          "zero": 0
+        }
+      },
+      "oriented": 768,
+      "stage_projections": 0
+    }
+  },
+  "older_with_stress": {
+    "keys": 16098,
+    "oriented": 15453
+  },
+  "primary": {
+    "NO": 5354,
+    "YES": 10724,
+    "equalities": 1150,
+    "oriented": 15433,
+    "physical": 16078,
+    "requests": 16078
+  },
+  "series": {
+    "archive": {
+      "NO:NO": 876,
+      "YES:YES": 1524
+    },
+    "fresh": {
+      "NO:NO": 446,
+      "YES:YES": 962
+    },
+    "legacy": {
+      "NO:NO": 3094,
+      "YES:YES": 6940
+    },
+    "pairs": {
+      "HOLD:NO": 3,
+      "NO:NO": 3
+    },
+    "post": {
+      "NO:NO": 14,
+      "YES:YES": 14
+    },
+    "second": {
+      "NO:NO": 548,
+      "YES:YES": 892
+    },
+    "stress": {
+      "HOLD:NO": 7,
+      "HOLD:YES": 5,
+      "NO:NO": 1,
+      "YES:YES": 1
+    },
+    "third": {
+      "NO:NO": 376,
+      "YES:YES": 392
+    }
+  },
+  "stress": 20
+}

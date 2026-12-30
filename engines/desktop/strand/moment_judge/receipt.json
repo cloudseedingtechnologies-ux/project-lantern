@@ -1,0 +1,151 @@
+{
+  "count": 2048,
+  "degree": 256,
+  "endpoint": {
+    "duals": 770,
+    "nodes": 397,
+    "trees": 66
+  },
+  "inputs": {
+    "certificate.json": "d4a287df9d114f93a424b6ea8e08841a1f0458cbe2b7f885329e2d369a6d2d25",
+    "duals.json.xz": "57ebf60c0acb38a7f28d9978e0bcefd95e79b7d23c7922ea7c8fc4d33c34b86f",
+    "witnesses.json": "b727c4f9fcb7b2097924533185c7b85e3222da0ba8b77bb9f4ba73de8d439a0b"
+  },
+  "linear": {
+    "degree": 223,
+    "duals": 238,
+    "l1": 21600,
+    "max_ratio_floor_ppb": 999916081,
+    "norm_steps": 33,
+    "residue_tests": {
+      "10": 0,
+      "11": 55,
+      "17": 0,
+      "19": 0,
+      "5": 15,
+      "7": 105,
+      "8": 8,
+      "9": 36
+    },
+    "terminal": [
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        4
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        2
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        17,
+        1
+      ],
+      [
+        19,
+        1
+      ]
+    ]
+  },
+  "matching_degree_bounds": [
+    38,
+    40
+  ],
+  "maximum_difference_l1": 4096,
+  "moments_sufficient_through": 41,
+  "pairs": [
+    {
+      "count_l1": 2380,
+      "first_different": 37,
+      "nonzero": 328,
+      "raw_sha256": [
+        "b04e387b48bd7203190a75b7d16744bd2ed08d9fa9ad5b4d0f60b9c3c7c1cc29",
+        "b6a4cbc02871a2eedafdf7a682f636cd3bf8144306cbacb61d61ce320ee262a2"
+      ],
+      "shared_rows": 858,
+      "verdicts": [
+        "YES",
+        "IMPOSSIBLE"
+      ]
+    },
+    {
+      "count_l1": 2800,
+      "first_different": 38,
+      "nonzero": 260,
+      "raw_sha256": [
+        "6298d0d46a57eeffe2d1e642a66ccdeb8956a7a74f60cafbc4c267309a13d482",
+        "ee2237f09bf833f97b491348e7f11f6fbe12f94e0eb0ac0145d925cdafd43a18"
+      ],
+      "shared_rows": 648,
+      "verdicts": [
+        "YES",
+        "IMPOSSIBLE"
+      ]
+    },
+    {
+      "count_l1": 3388,
+      "first_different": 39,
+      "nonzero": 266,
+      "raw_sha256": [
+        "f38ba25fb38a8b5991078bdc1221d6949802290a75150f24a2db5e861647b443",
+        "4091920e7708fc6fd5fb3629325d2d4a33cfd0eebfad149f62dae5036b5e929e"
+      ],
+      "shared_rows": 354,
+      "verdicts": [
+        "YES",
+        "IMPOSSIBLE"
+      ]
+    }
+  ],
+  "rejected": [
+    "non-strict dual",
+    "missing dual",
+    "excess dual norm",
+    "invalid residue scale",
+    "feasible equality at t0 = 2",
+    "missing degree",
+    "missing branch",
+    "asymmetric divisor",
+    "nonzero unexplored coefficient",
+    "overstated agreement",
+    "reversed evidence",
+    "mismatched raw data",
+    "relative gap off one unit"
+  ],
+  "status": "PASS"
+}

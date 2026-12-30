@@ -1,0 +1,286 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.7in,paperheight=10.45in,top=.87in,bottom=.86in,left=.72in,right=.72in,headheight=16pt,headsep=15pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{navy}{HTML}{162B3A}
+\definecolor{dim}{HTML}{496271}
+\definecolor{light}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Resolving the last exponential cell},pdfauthor={Constellation Crew}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{teal}PROJECT LANTERN\enspace / \enspace V2.8}
+\fancyhead[R]{\sffamily\footnotesize\color{dim}THEORY NOTE\enspace / \enspace 27 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{dim}CONSTELLATION CREW\enspace / \enspace Research draft\enspace / \enspace Real V72 HOLD}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.38pt}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries #1}\par\vspace{1pt}{\color{navy}\sffamily\fontsize{22}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sshead}[1]{\par\vspace{5pt}{\color{teal}\sffamily\large\bfseries #1}\par\nobreak}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\R}{\mathbb R}\newcommand{\F}{\mathcal F}
+\newcommand{\haty}{\widehat y}\newcommand{\hatN}{\widehat N}\newcommand{\hatD}{\widehat D}
+\newcommand{\Prob}{\mathbb P}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\smin}{\operatorname{dist}}
+\newcommand{\bfmt}{\mathrm{BF16}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{navy}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\bs}{\bar\sigma}
+\newcommand{\bb}{\mathbb B}
+\newcommand{\nn}[1]{\lVert#1\rVert_2}
+\newcommand{\rn}{\operatorname{RN}}
+\hd{01 \quad QUESTION AND ANSWER}{Resolving the last exponential cell}
+The two Lantern v2.7 requests put opposite accuracy decisions inside the same cell of a 184-bit exponential grid. Both received a hold. Could we separate them with the existing memory and verification budgets?
+
+\highlight{\textbf{Yes, for this pair.} Four small integers specify a symbolic interval containing $e$. At the endpoint the verifier uses 9 of 12 narrow front-end slots, zero online continued-fraction steps, one BF16 proposal and exactly seven margin tests. All seven pass for the feasible request. All seven fail for its neighbor. Page 2 proves the stronger impossibility statement for the neighbor.}
+
+\sshead{Two experiments with different arithmetic}
+The \textbf{anchor table} keeps the v2.7 projective proof. It adds four rational intervals compiled without data or answer labels. The same input grid can now resolve differences much smaller than one dyadic tick. Away from the anchors, the old proof runs unchanged except for an exact zero shortcut.
+
+The \textbf{polynomial verifier} spends the existing wide integer budget differently. It constructs a small simplex for the seven weights. Exact polynomial signs recover contacts where any interval proof based on a moving convex combination can fail. This second design uses more precision inside verification. It has no adaptive precision or retry.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Synthetic panel & Inputs & Feasible & Anchors & Polynomial\\\midrule
+Original disputed pair & 2 & 1 & 1 & 1\\
+Previous main and rotated sets & 8,804 & 6,312 & 6,312 & 6,312\\
+New subcell probes & 1,152 & 576 & 324 & 576\\
+Circular contacts and neighbors & 72 & 48 & 24 & 48\\
+Higher-order contacts & 4 & 3 & 0 & 3\\\midrule
+Total & 10,034 & 6,940 & 6,661 & 6,940\\
+\bottomrule
+\end{tabular}
+\end{center}
+An independent implementation checked the nearest BF16 words and feasibility at exactly $1/10$. Neither design delivered an incorrect answer on these inputs. The polynomial design was revised after inspecting misses. These results establish regression coverage. They cannot predict real-head performance or uniform completeness.
+
+\smallskip{\small\color{dim}Scope \enspace Seven dyadically weighted slope bins, 64 coordinates, offline integer arithmetic. The general flat-inference question remains open.}
+\newpage
+\hd{02 \quad THE ORIGINAL PAIR}{Two decisions between adjacent ticks}
+A stored row has multiplicity $c_i>0$, exponent $j_i\in\{-144,\ldots,0\}$, slope $b_i\in\{0,\ldots,6\}$ and BF16 values $v_i\in[-1,1]^{64}$. Multiplicities sum to at most $65,536$. The query is an integer $|T|\le A=2^{149}$. Weights are $c_i2^{j_i}\exp(b_i T/A)$. For $T<0$ replace each slope by $6-b_i$ so that a common exponential factor cancels. Write $t=|T|/A$, $X=e^t$, and accumulate seven exact bins
+\[
+ (D_j,N_j)=\sum_{i:b_i=j}c_i2^{144+j_i}(1,2^{133}v_i),\quad
+ (D,N)(x)=\sum_{j=0}^6(D_j,N_j)x^j.
+\]
+Measure values in BF16 minimum-subnormal units. Thus $Y=N(X)/D(X)$, and the actual output has integer coordinates $Z=2^{133}z$. Equality passes. A zero target requires a zero answer.
+\[
+ P_Z(X)=\nn{N(X)}^2-100\nn{N(X)-D(X)Z}^2\ge0
+ \iff 10\nn{Z-Y}\le\nn Y .
+\]
+\sshead{The query magnitude is exactly one}
+Let $K=\lfloor 2^{200}e\rfloor$ and $k\in\{K,K+1\}$. The actual v2.7 bank, after removing its common factor of $2^{144}$, has only its last output coordinate active and satisfies
+\[
+ D=11H,\quad N=10H+2^{56}x-k2^{-144},\quad
+ H=x+\sum_{i:\,\mathrm{bit}_i(k)=1}2^{\min(0,i-144)}.
+\]
+For $x$ in the original grid cell containing $e$, $H>2$ and the perturbation is smaller than $2^{-128}$. Thus the nearest word is always $Z=1$. By substitution
+\[
+ 10|1-Y|\le|Y| \quad\Longleftrightarrow\quad 2^{200}x\ge k.
+\]
+The rational pins on page 3 prove, by integer comparison alone,
+\[
+ K < 2^{200}p/q < 2^{200} e < 2^{200}r/s < K+1 .
+\]
+For $k=K$ the smallest positive word passes. For $k=K+1$, $0<Y<10/11$. Every nonzero output has norm at least one, whereas any accurate output would have norm at most $1.1\nn Y<1$. Zero fails as well.
+\highlight{The second conclusion uses the geometry of this bank. Negative corner margins alone only withhold approval for a particular candidate.}
+\newpage
+\hd{03 \quad ANALYTIC COMPILATION}{Four integers replace a grid cell}
+For $0<x\le1$, define the diagonal Pad\'e pair
+\[
+ A_n(x)=\sum_{j=0}^n\frac{(2n-j)!}{j!(n-j)!}\,x^j,\qquad B_n(x)=A_n(-x).
+\]
+Integrating by parts $2n$ times, or expanding the antiderivative as the alternating sum of derivatives of $u^n(x-u)^n/n!$ multiplied by $e^u$, gives
+\[
+ \int_0^x e^u\frac{u^n(x-u)^n}{n!}\,du
+ =(-1)^n\{e^x B_n(x)-A_n(x)\}>0 .
+\]
+With denominators checked positive, even orders give lower bounds and odd orders give upper bounds. At $x=1$ the compiler verifies the following exact identities:
+\[
+ (A_{29},B_{29})=(r,s),\qquad
+ (A_{30},B_{30})=2(p,q)+101(r,s),\qquad rq-ps=1.
+\]
+\begin{center}\small
+\begin{tabular}{@{}cl@{}}
+\toprule
+$p$ & \texttt{3719380331305866286216058739108733446369618362050}\\
+$q$ & \texttt{1368283557784856088289715768754670004710413315681}\\
+$r$ & \texttt{437348504594245859633526280153270150891066129171}\\
+$s$ & \texttt{160891523467297141632514216552248655879527569849}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Consequently $p/q<A_{30}/B_{30}<e<r/s$ and the interval width $1/(qs)$ is below $2^{-316}$. The exact values fit the same 192-bit lanes. No decision threshold or request record appears in the compiler.
+
+\sshead{What else is settled?}
+If a fraction $b/a$ lies strictly inside this interval, with positive denominator, the integers $h=ra-sb$ and $k=qb-pa$ are at least one. Thus $a=qh+sk\ge q+s>2^{160}$. Both endpoints are optimal one-sided neighbors under that denominator cap.
+
+The integer test $\lfloor 2^j p/q\rfloor=\lceil 2^j r/s\rceil-1$ holds for every $0\le j\le314$. At $315$ the two integers differ by one. Therefore these same four integers settle every sign $2^j e-k$ through 314 fractional bits for integer $k$. The 315-bit obstruction concerns this interval representation alone.
+
+\smallskip{\small\color{dim}The compiler repeats the containment and adjacency checks at $1/4,1/2,3/4$. The four resulting records form the complete anchor table.}
+\newpage
+\hd{04 \quad MATCHED VERIFICATION}{One proposal and seven corner tests}
+Write the two positive rational bounds as $p/q$ and $r/s$. At an anchor, take the upper endpoint as the proposal argument. Otherwise, use the parent outward conversion, retaining its separate center. For $w\ge0$ put
+\[
+ x=\frac{p+rw}{q+sw},\qquad
+ C_{kj}=[w^k](p+rw)^j(q+sw)^{6-j}.
+\]
+The proposal uses nearest-even rounding of the exact ratio at the center. Apply all seven columns $C_{k\bullet}$ to the same stored bank. Each yields $D'_k>0$ and $N'_k$. For the actual returned words compute
+\[
+ M_k=\nn{N'_k}^2-100\nn{N'_k-D'_kZ}^2,\qquad k=0,\ldots,6.
+\]
+As $w$ runs from zero to infinity, the target is a convex combination of $N'_k/D'_k$ with weights proportional to $w^kD'_k$. For fixed $Z$ the allowed targets are exactly the closed ball $\nn{99Y-100Z}\le10\nn Z$. Hence all $M_k\ge0$ suffice, including both endpoints. A test on just the two ends would be unsound.
+
+\sshead{Fixed limits from the projective reader}
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Logical charge & Allowance & Anchor design\\\midrule
+Seven-bin bank & 16,727 B & 16,727 B\\
+Policy table and header & 8,192 B & 8,183 B\\
+Proof and query scratch & 24,576 B & 21,952 B\\
+Total & 49,495 B & \textbf{46,862 B}\\\midrule
+Narrow front slots & 12 & 9 pinned, 12 elsewhere\\
+Euclidean iterations & 699 & 0 pinned, 699 cap elsewhere\\
+Proposal count / proof tests & 1 / 7 & 1 / 7\\
+Proof lane & 2,560 bits & at most 2,549 magnitude bits\\
+\bottomrule
+\end{tabular}
+\end{center}
+The quarter test is a mask on the absolute tick. The image uses 23 header bytes, four records of four 21-byte integers, then the original 326 coefficients of 24 bytes each. The packed verifier builds reusable powers. It needs 5,154 products and 4,522 additions, plus four validation products and 64 rounding divmods. The original uncached arithmetic uses 5,300 products and 4,562 additions before validation. Neither count is a latency measurement.
+\newpage
+\hd{05 \quad EXPLORATORY ALLOCATION}{A simplex for all seven weights}
+The anchor method has a sharp limitation. Of 576 feasible new probes it certifies all 288 endpoint cases and 36 at other selected fractions. It leaves 252 feasible cases open. This second design changes how the proof arithmetic is spent. It computes a fixed polynomial once and never refines its precision.
+
+\sshead{Generate integer lower weights}
+Let $S=2^{963}$ and $t=|T|/2^{149}$. Precompute $C_i=\lfloor S/(4096^i i!)\rfloor$ for $0\le i\le58$. Starting at $h=C_{58}$, replace $h$ by $C_i+\lfloor th\rfloor$ for $i=57,\ldots,0$. Perform twelve updates $h\gets\lfloor h^2/S\rfloor$. Then
+\[
+ L_0=S,\qquad L_1=h,\qquad
+ L_j=\lfloor L_{j-1}h/S\rfloor\quad(2\le j\le6).
+\]
+Every operation rounds down on nonnegative inputs. Define the integer axis increment
+\[
+ d=\begin{cases}0&t=0,\\2^{25}&0<t\le5/8,\\2^{32}&5/8<t\le1.\end{cases}
+ \quad\quad
+ \boxed{S(1,X,\ldots,X^6)\in
+ \operatorname{conv}\{L,L+d e_1,\ldots,L+d e_6\}.}
+\]
+Indeed, it suffices that the six nonnegative deficits sum to at most $d$. For $d>0$, divide each deficit by $d$ to obtain its vertex weight. The leftover mass belongs to $L$. The positive denominator then gives the same convex combination argument as on page 4.
+
+\sshead{Proof of the total deficit}
+The Taylor tail in ticks is at most $2S/(4096^{59}59!)<1$. The other losses are bounded by 58 coefficient floors and 58 multiply floors. This gives $E_0\le117$. For $t\le5/8$, weight the floors geometrically to obtain $E_0\le1+2/(1-t)<7$.
+
+Let $B=2$ in the smaller range and $B=3$ elsewhere, so $X<B$. Propagating errors through the twelve squares, each initial error tick grows by at most $4096B$. The twelve rounding losses contribute at most $4095B$. Thus $E_1\le B(4096 E_0+4095)$, below $65,536$ or $1,450,000$ respectively.
+
+The error in power $j$ is bounded by $jB^{j-1}E_1+(j-1)B^{j-2}$, from telescoping the power and adding the subsequent floors. Summing for $j=1,\ldots,6$ gives less than $2^{25}$ or $2^{32}$ respectively. At zero all powers are exact.
+\newpage
+\hd{06 \quad SYMBOLIC PROOF}{Keep the exact contact polynomial}
+Use the same proposal throughout, rounded at the integer weights $L$. Define
+\[
+ G_{ij}=-99\langle N_i,N_j\rangle+
+ D_i u_j+D_j u_i,\qquad
+ u_i=100\langle N_i,Z\rangle-50D_i\nn Z^2 .
+\]
+For any weight vector $a$, the signed accuracy margin is exactly $a^\top Ga$. For the true monomials it equals $P_Z(X)=\sum_{k=0}^{12}f_k X^k$ with $f_k=\sum_{i+j=k}G_{ij}$. The full matrix follows from just 28 distinct bin pairs. We use it in two ways.
+
+\sshead{First, certify a whole range symbolically}
+Translate $P_Z(1+u)=\sum_{j=0}^{12}b_j u^j$ using 78 Pascal additions. Form $s_j=\sum_{i=0}^j2^i b_i$. With $r=(X-1)/2\in[0,1)$, telescoping gives
+\highlight{\centering$\displaystyle
+P_Z(X)=(1-r)\sum_{j=0}^{11}s_jr^j+s_{12}r^{12}.$}
+A single accumulated sign mask detects whether any $s_j$ is negative. If none is negative, the actual words are certified throughout $[1,3]$. This includes the case where every coefficient vanishes. The mask is a separate scalar branch, with 13 sign contributions. It requires no additional vector comparison.
+
+\sshead{Otherwise, check the seven vertices}
+Let $v=GL$ and $m=L^\top v$. Evaluate the signs of
+\[
+ m,\qquad m+2d v_i+d^2G_{ii}\quad (1\le i\le6).
+\]
+Each is the exact margin of a vertex on page 5. The Gram formula replaces seven repeated vector contractions. A negative sign merely withholds delivery. Every one of these margins was compared with a separate expanded-ball calculation on the replayed branch.
+
+\sshead{Resource distinction}
+The proof allocation uses 7,680 bytes of policy data and a 21,952-byte logical scratch allowance. It spends up to 2,995 products including the weight generator and 64 rounding divmods separate from those products. Its weight generator uses 58 Horner steps, 12 squares and five power updates inside the wide verifier. It reads 7,552 coefficient bytes. Those are wider operations and more table traffic than the narrow anchor front end. This is a separate design under the aggregate caps. See \texttt{COST.md}.
+\newpage
+\hd{07 \quad GUARANTEE}{How much slack remains?}
+\textbf{Sufficient condition.} In the seven-bin model, take $y=2^{-133}Y\ne0$. Suppose a BF16 witness has relative error
+\[
+ \eta\le\frac1{10}-2^{-792}.
+\]
+Then the final polynomial verifier must certify its own rounded proposal under the exact $10\%$ rule. The small difference here is a sufficient-condition gap. The rule always includes equality.
+
+\sshead{Proof}
+In ordinary value units, every row has Euclidean norm at most eight. Each of the seven vertex weights differs from its corresponding exact monomial by at most $d/S$ after rescaling. Because $X^j\ge1$, each multiplicative change is $1+\theta_j$ with $|\theta_j|\le\delta=2^{-931}$. Under the true normalized weights $\pi_i$, a vertex answer $y'$ therefore satisfies
+\[
+ \nn{y'-y}=\left\|\frac{\sum_i\pi_i\theta_{b_i}(v_i-y)}
+ {1+\sum_i\pi_i\theta_{b_i}}\right\|_2
+ \le\frac{16\delta}{1-\delta}<17\delta=:\alpha .
+\]
+This includes the proposal center $y_L$. Since nearest-even rounding minimizes Euclidean error, comparing to the witness gives
+\[
+ \nn{z-y_L}\le\eta\nn y+\alpha,\qquad
+ \nn{z-y'}\le\eta\nn y+3\alpha,\qquad
+ \nn{y'}\ge\nn y-\alpha .
+\]
+It suffices that $(1-10\eta)\nn y\ge31\alpha$. A successful nonzero-target witness cannot be zero. Every nonzero BF16 vector has norm at least $2^{-133}$. Hence $\nn y\ge(10/11)2^{-133}$, and the stated condition suffices because
+\[
+ \frac{100}{11}\,2^{-925}>31\cdot17\cdot2^{-931}
+ \quad\Longleftrightarrow\quad 6400>5797 .
+\]
+The symbolic route may already have certified the proposal. Otherwise every vertex passes. At $t=0$ the weights are exact. For $t>0$ an exactly zero target forces all numerator coefficients to vanish, by the separation argument in the archived parent. Zero is therefore handled exactly too.
+
+\highlight{The bound leaves less than $3.84\times10^{-237}$ percentage points of sufficient slack. It gives no conclusion about every closer case. In particular, the region of uncertainty is distinct from an extra tolerance.}
+\newpage
+\hd{08 \quad FAILURE ANALYSIS}{What forced the final revision?}
+\sshead{Two losses near a repeated root}
+The first simplex used the single conservative offset $6\cdot2^{34}$. It passed all 576 feasible new probes but lost two previous deliveries at a sixth-order root near $7/4$. The smaller-query estimate on page 5 restored them at the same arithmetic precision.
+
+\sshead{Moving around the accuracy circle}
+Take $Z=(1,0)$ in minimum-subnormal units, $D=99(1+x)(1+x^2)$ and
+\[
+ N=(1+x)\big(100(1+x^2)+10(1-x^2),\,20x\big).
+\]
+Then $\nn{99N-100DZ}=10D$. This is a moving target at exact equality. Interior convex combinations of distinct points in a closed Euclidean ball lie strictly inside. Thus if every control belongs to the ball and every control has positive weight, the combination cannot move on its boundary. Checking the polynomial identity recovers all 24 such contacts separately from 48 adjacent controls.
+
+\sshead{An eighth-order contact}
+Set $u=x-1$, $g=2(1+x)^3$ and choose a degree-six polynomial $W$. Let
+\[
+ H=u^2+g^2+W,\quad F=H-2u^2,\quad J=2ug,\qquad
+ D=99H,\quad N=(100H+10F,10J).
+\]
+All four choices below have positive integer mass coefficients. Each expansion uses 25,344 legal tokens. At $T=1$ the exact proposal is $Z=(1,0)$ on the active coordinates. Up to the positive common squared bank scale, the margin is $39,600 u^2W$.
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+$W$ & Feasible & Tight simplex + identity & With prefixes\\\midrule
+$u^6$ & Yes & Hold & Pass\\
+$-u^6$ & No & Hold & Hold\\
+$0$ & Yes & Pass & Pass\\
+$(3-x)u^5$ & Yes & Hold & Pass\\\bottomrule
+\end{tabular}
+\end{center}
+For the last row, $u^2W=2u^7-u^8$. A plain coefficient-sign test fails. The weighted prefixes are nonnegative. The prefix test was developed after inspecting these failures. The full replay checked every prefix decision by a separate binomial expansion for nonzero queries.
+\newpage
+\hd{09 \quad REPLAY}{What the evidence establishes}
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+New probe family & Requests & Feasible & Anchors & Polynomial\\\midrule
+Endpoint $|T|=2^{149}$ & 576 & 288 & 288 & 288\\
+Other dyadic fractions & 192 & 96 & 36 & 96\\
+Near endpoint & 192 & 96 & 0 & 96\\
+Interior & 192 & 96 & 0 & 96\\\bottomrule
+\end{tabular}
+\end{center}
+The new probes are 288 related groups of four. Each uses two adjacent thresholds and both query orientations. The power and mixed families include six slopes and perturbation depths through 275. The generator proves that the relevant thresholds share one old cell. The original projective reader declined every new probe.
+
+\sshead{Separate the claims}
+\textbf{Strict endpoint result.} The original pair is resolved with no extra proof checks, increase in lane width, retry or high-precision runtime exponential. The anchor design preserves all 6,312 previous main and rotated deliveries. Its full table and logical scratch fit with 2,633 bytes left.
+
+\textbf{Exploratory result.} The final polynomial design certified 6,940 of 6,940 feasible cases. Of those, 136 used the exact identity, 370 used nonzero positive-prefix proofs and 6,434 used simplex margins. All 3,094 infeasible cases were withheld. Its design was informed by failures on the panels. The feasibility labels came from a separate, variable-precision referee that has no role in the online policy.
+
+\textbf{Verification.} The release includes the original input generators, source pins, seven compressed ledgers, a second numerical reader and the recorded replay command. The main comparison checks all 64 returned words across the 9,958 requests common to the previous reader and both new methods. The final verifier separately checks nearest words for all 10,034.
+
+\sshead{What remains open}
+A comparison on a fixed abstract integer machine does not give latency, physical memory consumption, cache behavior or energy. Independent programs here share the same research session. There is no external review or formal kernel certification. Next test an untouched set of nonradial high-order contacts and add matched memory-traffic accounting.
+\highlight{\textbf{Real V72 remains HOLD.} This work assumes the exact input model on page 2. General attention and constant-time inference remain open. Archived 407 is quarantined and campaign 426 is paused.}
+\end{document}

@@ -1,0 +1,47 @@
+{
+  "observed": {
+    "Astra13": {
+      "cost": 529741,
+      "max_cost": 13223,
+      "mult_operand_bits": 353,
+      "mult_result_bits": 705,
+      "mult_sum_bits": 706,
+      "numerical_calls": 329229,
+      "operand_bits": 706,
+      "queries": 256,
+      "result_bits": 706,
+      "wide_Add": 2768,
+      "wide_Compare": 360,
+      "wide_Mult": 2720
+    },
+    "HTight": {
+      "cost": 98303,
+      "max_cost": 24576,
+      "mult_operand_bits": 280,
+      "mult_result_bits": 560,
+      "mult_sum_bits": 560,
+      "numerical_calls": 64379,
+      "operand_bits": 561,
+      "queries": 4,
+      "result_bits": 561,
+      "wide_Add": 144,
+      "wide_Compare": 18,
+      "wide_Mult": 144
+    },
+    "Local13": {
+      "cost": 557796,
+      "max_cost": 13376,
+      "mult_operand_bits": 353,
+      "mult_result_bits": 705,
+      "mult_sum_bits": 706,
+      "numerical_calls": 345088,
+      "operand_bits": 706,
+      "queries": 256,
+      "result_bits": 706,
+      "wide_Add": 2768,
+      "wide_Compare": 360,
+      "wide_Mult": 2718
+    }
+  },
+  "original_meter": "near/upstream/old"
+}

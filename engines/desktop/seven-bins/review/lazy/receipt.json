@@ -1,0 +1,66 @@
+{
+  "centered_margin_positive_given_wide_proof": true,
+  "combined_logical_bytes": 41021,
+  "constructed_cases": {
+    "all_changed": {
+      "final": 513,
+      "guard": true,
+      "low": 512,
+      "resolutions": 64,
+      "strict_lower_margin": true,
+      "tick": 562949953421312
+    },
+    "all_identities": {
+      "final": 512,
+      "guard": true,
+      "low": 512,
+      "resolutions": 64,
+      "strict_lower_margin": true,
+      "tick": 22300745198530623141535718272648361505980416
+    }
+  },
+  "filtered_scratch_bytes": 19744,
+  "low_to_high_distance_lt": "2^-39",
+  "lower_endpoint_over_low_squared_numerator_norm_gt": "56/81",
+  "maximum_divmods": 64,
+  "products_then_additions": {
+    "combined_upper": [
+      4480,
+      4517
+    ],
+    "general_all_64": [
+      3622,
+      3646
+    ],
+    "general_powers": [
+      996,
+      1079
+    ],
+    "no_high_base": [
+      816,
+      1077
+    ],
+    "small_all_64": [
+      3082,
+      3083
+    ],
+    "small_powers": [
+      456,
+      516
+    ]
+  },
+  "reviewed_sha256": {
+    "branch/lazy.py": "53821a7fcf27c25098ca235c61c60282a53cb25080984f7a9ce7671818d71a1e",
+    "branch/quick.py": "4f341661e05d2df400457b82b40c579783c99dac111d5d32bee2d044c1f19bf6",
+    "engineering/fast_center.py": "688530a599ae48d7771381ca075588b71524e98e4dfee9939d7928f99cf7033f",
+    "engineering/lean_cpu.py": "267c4ab8acaeb63e36d0384cb76ae0f824fc4254938bb998c0549388245b7674",
+    "post/centered.py": "085f0c4ec8e52291e01ce11514787c95c9fa97344fa4c2c327a9522c23783707",
+    "scripts/desktop.py": "c9057303364c7d2cefb254f23a60873502b3eeb29a472eeb84319dd3b1bb7250",
+    "scripts/series.py": "25fb26fb57f7c69eb67262e1f7d2cdd76b8cfee37a392c16c8f817686905856f",
+    "scripts/wide.py": "71a94166a50b99affc44251abbf096d2ab7acde33a2fda35f1de02199e870c99"
+  },
+  "scope": "standalone exact arithmetic, no reader execution",
+  "signed_midpoint_tests": 357632,
+  "signed_slack_tests": 3381,
+  "true_relative_error_lt": "1/18"
+}

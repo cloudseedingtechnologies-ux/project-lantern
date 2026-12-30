@@ -1,0 +1,7 @@
+# v3.5 fresh challenge
+
+Keep the v3.4 producer, twelve synthetic families, two independent numerical readers, four frame policies, exact relative gate and all controls unchanged. Recheck 96 physical streams of 2,048 rows at every nonzero integer query from −16 through 16 on each of three panels. D must be positive. At zero numerator only zero is correct. The gate is 100 ||N − Dz||² ≤ ||N||² in Euclidean norm. Each signed BF16 word must be nearest-even. A strict failure of the nearest vector excludes every BF16 answer. Diagnostic words for exclusions receive no delivery credit.
+
+Hash this plan, runner and inputs before three independent 32-byte OS draws. Write all three draws before generating any stream. No redraws, outcome filtering or tuning. A failed certification halts release and must remain associated with these seeds. The original numerical budgets and validation remain active. A renewed plan or timing claims require separate versioning. No real-model or live GPU inference is part of this test.
+
+Count raw identity overlap with the parent raw digest catalog, v3.2, v3.3, development seed zero, v3.4 and every earlier new panel. Compare normalized response functions with the same panels except the raw-only catalog. Report both all generated cases and the first occurrence of each new normalized class. Fresh inputs use known family generators. The only change to paired.batch is its prior catalog provider. Novelty does not change any numerical operation or which cases enter the complete ledger. Keep new1, new2 and new3 in draw order.

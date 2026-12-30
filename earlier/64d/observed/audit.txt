@@ -1,0 +1,5 @@
+box 0 [('mid', 508), ('global', 503), ('adapt', 503), ('real', 503), ('ball_real', 503)]
+box 1 [('mid', 495), ('global', 490), ('adapt', 490), ('real', 487), ('ball_real', 487)]
+joint 0 [('fixed', 441), ('global', 431), ('sphere', 431), ('joint', 431), ('ball_real', 428), ('joint_real', 428)]
+precision 0 [('global', 431), ('joint', 431), ('ball_real', 428), ('fp16', 428), ('fp16_back_bf16', 431), ('fp32', 428), ('fp32_back_bf16', 431)]
+PASS common-prefix audit

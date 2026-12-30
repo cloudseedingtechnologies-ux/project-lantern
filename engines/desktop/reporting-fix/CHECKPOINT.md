@@ -1,0 +1,9 @@
+# Lantern V72.3 Reporting Fix.1 • 2026-12-28 UTC
+
+The corrected host reporter passed the archived regression in Codex Cloud on Debian 13 x86-64 with one CPU worker per build. The private evidence chain begins with Desktop Exact Referee.1 (`6b13df177aa3444c7db0b6f6aa674562982a08ae9f4fabb64dd581ee2edd5a34`). The original V72.3 driver is `d88cb24daf2d13e2aa6cab8ef7607140c6e1ac888e408b53c4b60d680bd834f7`. Both are included as immutable evidence. No prior working tree was changed.
+
+- Verified 3,708 calls with independent exact or enclosed answers. All 864 prior misses now fail, 252 previously caught wrong answers remain flagged, 1,584 accurate responses remain accurate and 1,008 remain refusals. There are zero disagreements, new refusals or lost accurate responses.
+- The primary report SHA-256 is `f2c0752c23f951393e57fa5eb344e4bf18e32b9d643b84f078347b6d357dcae5`. The deterministic results manifest SHA-256 is `1ce2f6a4f184a654371d65726cce815980983be27e24fae28cec5e95892d5a37`.
+- The integrated host adapters have synthetic event coverage. Original device and benchmark code is unchanged. The CUDA driver itself remains uncompiled. The five original files associated with 15 ambiguous outcomes are identified in `expected/native-fallback-unresolved.csv`. None of those outcomes is resolved by a simulation.
+- Resume by checking the ZIP digest, `SHA256SUMS`, `README.md` and `HANDOFF.md`. Use a new private replay output and compare its receipt. If interrupted, preserve the old output and use another new path. No actor needs to edit a previous release.
+- The next evidence-dependent step is a native per-head comparison if the original records become available. Keep any new rerun separate from historical claims. No hardware qualification, GPU job, deployment or #426 action is authorized by this checkpoint. Real V72 remains HOLD.

@@ -1,0 +1,30 @@
+{
+  "archived_control_matches": 237,
+  "causes": {
+    "reference_zero": 144,
+    "squares_zero": 720
+  },
+  "exact_checks": 3708,
+  "inconclusive": [],
+  "independent_144": {
+    "FAIL to FAIL": 24,
+    "FAIL to PASS": 48,
+    "PASS to FAIL": 48,
+    "PASS to PASS": 24
+  },
+  "manifest": "6820cd4e69a00fc455b03b37a1527da23006af5c6027e9535119559d605e8ade",
+  "missed_pin": "4a98fcf5a0e414e2011b67faa83ce6aec541700e303ceb392915e5930c77e01b",
+  "native_replay": false,
+  "oracle": "9b2b2c0944af8dc032ff59dec93501c00ad64d3200a8ba2a7e0a17f6ce4eefb9",
+  "tolerance": "1/10",
+  "upper": {
+    "exact_zero_target": 108,
+    "proved": 2592
+  },
+  "votes": {
+    "FAIL to FAIL": 252,
+    "PASS to FAIL": 864,
+    "PASS to PASS": 1584,
+    "REFUSAL to REFUSAL": 1008
+  }
+}

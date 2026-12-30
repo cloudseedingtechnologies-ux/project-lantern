@@ -1,0 +1,302 @@
+{
+  "archived_618_matches": {
+    "6": "constant_neutral",
+    "8": "constant_threshold",
+    "10": "constant_edge",
+    "14": "constant_shift",
+    "24": "constant_threshold",
+    "64": "positive_tail",
+    "65": "true_zero",
+    "67": "unit_tail"
+  },
+  "attainable_declines_with_paired_on_word": 47,
+  "build1_to_feature_e": {
+    "all": {
+      "AA": 54,
+      "AR": 0,
+      "AW": 0,
+      "RA": 4,
+      "RR": 53,
+      "RW": 0,
+      "WA": 33,
+      "WR": 36,
+      "WW": 0
+    },
+    "by_setting": {
+      "BF16/OFF": {
+        "AA": 7,
+        "AR": 0,
+        "AW": 0,
+        "RA": 0,
+        "RR": 16,
+        "RW": 0,
+        "WA": 0,
+        "WR": 7,
+        "WW": 0
+      },
+      "BF16/ON": {
+        "AA": 11,
+        "AR": 0,
+        "AW": 0,
+        "RA": 0,
+        "RR": 3,
+        "RW": 0,
+        "WA": 9,
+        "WR": 7,
+        "WW": 0
+      },
+      "FP32/OFF": {
+        "AA": 7,
+        "AR": 0,
+        "AW": 0,
+        "RA": 0,
+        "RR": 16,
+        "RW": 0,
+        "WA": 0,
+        "WR": 7,
+        "WW": 0
+      },
+      "FP32/ON": {
+        "AA": 11,
+        "AR": 0,
+        "AW": 0,
+        "RA": 0,
+        "RR": 3,
+        "RW": 0,
+        "WA": 9,
+        "WR": 7,
+        "WW": 0
+      },
+      "FP64/OFF": {
+        "AA": 7,
+        "AR": 0,
+        "AW": 0,
+        "RA": 1,
+        "RR": 15,
+        "RW": 0,
+        "WA": 0,
+        "WR": 7,
+        "WW": 0
+      },
+      "FP64/ON": {
+        "AA": 11,
+        "AR": 0,
+        "AW": 0,
+        "RA": 3,
+        "RR": 0,
+        "RW": 0,
+        "WA": 15,
+        "WR": 1,
+        "WW": 0
+      }
+    }
+  },
+  "by_version": {
+    "build1": {
+      "delivered_nearest_to_true_target": 80,
+      "failed_output_charge": 0,
+      "failed_pre_sum": 0,
+      "proxy": {
+        "FAIL": 69,
+        "PASS": 54
+      },
+      "states": {
+        "A": 54,
+        "R": 57,
+        "W": 69
+      }
+    },
+    "feature_e": {
+      "delivered_nearest_to_true_target": 85,
+      "failed_output_charge": null,
+      "failed_pre_sum": null,
+      "proxy": null,
+      "states": {
+        "A": 91,
+        "R": 89
+      }
+    },
+    "lantern45": {
+      "delivered_nearest_to_true_target": 95,
+      "failed_output_charge": 0,
+      "failed_pre_sum": 0,
+      "proxy": {
+        "PASS": 99
+      },
+      "states": {
+        "A": 99,
+        "R": 81
+      }
+    }
+  },
+  "common_accurate_changed": [
+    "tail_704 FP64 ON",
+    "tail_704 FP64 OFF"
+  ],
+  "common_accurate_equal": 89,
+  "controls": {
+    "different producer digest": "rejected: vector binding",
+    "different query-inclusive digest": "rejected: query plus expanded packets",
+    "duplicate replacing one record": "rejected: 180 unique keys",
+    "exact one tenth equality": "accurate",
+    "exact zero": "accurate",
+    "integer fallback": "rejected: typed key",
+    "mismatch to recorded path": "rejected: map feature_e_route",
+    "missing": "rejected: 180 unique keys",
+    "off-grid BF16": "rejected: BF16 format",
+    "off-grid FP32": "rejected: format roundtrip",
+    "refusal with a return": "rejected: refusal fields",
+    "reordered": "accepted",
+    "self-consistent wrong last coordinate": "wrong",
+    "signed zero in only one representation": "rejected: vector binding",
+    "wrong switch link": "rejected: map key",
+    "zero for tiny positive": "wrong"
+  },
+  "digest_matches": 180,
+  "feature_e_legal_declines": 47,
+  "feature_e_not_nearest": [
+    "tail_704 FP64 ON",
+    "tail_704 FP64 OFF",
+    "divider_constant FP64 ON",
+    "divider_constant FP64 OFF",
+    "sum_constant FP64 ON",
+    "sum_constant FP64 OFF"
+  ],
+  "folded_page_cases": 11,
+  "historical_fixtures_with_multiple_indices": 1,
+  "impossible": 42,
+  "independently_witnessed_pairs": 0,
+  "lantern45_to_feature_e": {
+    "all": {
+      "AA": 91,
+      "AR": 8,
+      "AW": 0,
+      "RA": 0,
+      "RR": 81,
+      "RW": 0,
+      "WA": 0,
+      "WR": 0,
+      "WW": 0
+    },
+    "by_setting": {
+      "BF16/OFF": {
+        "AA": 7,
+        "AR": 0,
+        "AW": 0,
+        "RA": 0,
+        "RR": 23,
+        "RW": 0,
+        "WA": 0,
+        "WR": 0,
+        "WW": 0
+      },
+      "BF16/ON": {
+        "AA": 20,
+        "AR": 0,
+        "AW": 0,
+        "RA": 0,
+        "RR": 10,
+        "RW": 0,
+        "WA": 0,
+        "WR": 0,
+        "WW": 0
+      },
+      "FP32/OFF": {
+        "AA": 7,
+        "AR": 0,
+        "AW": 0,
+        "RA": 0,
+        "RR": 23,
+        "RW": 0,
+        "WA": 0,
+        "WR": 0,
+        "WW": 0
+      },
+      "FP32/ON": {
+        "AA": 20,
+        "AR": 0,
+        "AW": 0,
+        "RA": 0,
+        "RR": 10,
+        "RW": 0,
+        "WA": 0,
+        "WR": 0,
+        "WW": 0
+      },
+      "FP64/OFF": {
+        "AA": 8,
+        "AR": 8,
+        "AW": 0,
+        "RA": 0,
+        "RR": 14,
+        "RW": 0,
+        "WA": 0,
+        "WR": 0,
+        "WW": 0
+      },
+      "FP64/ON": {
+        "AA": 29,
+        "AR": 0,
+        "AW": 0,
+        "RA": 0,
+        "RR": 1,
+        "RW": 0,
+        "WA": 0,
+        "WR": 0,
+        "WW": 0
+      }
+    }
+  },
+  "lost_lantern45": [
+    "positive_tail FP64 OFF",
+    "unit_tail FP64 OFF",
+    "tail_708 FP64 OFF",
+    "tail_708_half FP64 OFF",
+    "tail_708_threequarters FP64 OFF",
+    "tail_709 FP64 OFF",
+    "tail_720 FP64 OFF",
+    "tail_744 FP64 OFF"
+  ],
+  "native_feature_e_transcript_pairs": 0,
+  "overlap_618_indexed_settings": 48,
+  "overlap_legacy_settings": 42,
+  "pins": {
+    "build5_container": "8eea433ccb50058707c926f0caf407773152554623e68b6525f7800ee5391a3b",
+    "feature_e_180_jsonl": "925c0c6a08ce0a58955687a0d5917102bdd403eab20cbb3369b1548848f8c478",
+    "feature_e_map": "e65b832d708a4fd7dfa10f08e602d8c4caa8673ca2f01896ed6237d69a4cbb4d",
+    "lantern45_inputs": "9a6023207981bd1b9f50175b7bc84c24fdf1b97f036139feda4575c390dfc156",
+    "lantern45_ledger": "42f38004516b78d3b04df30a1acb93c80d4e051fdfe072fb4b98dd82c6fc74f2",
+    "lantern45_transcripts_original_guard_O0_O3": {
+      "defaults": [
+        "e4105a76b5a448f59b0fe511899299e00cfa5ef49b4c654f326c50d9b68c6e2b",
+        "b295ce63f2bae2750b7bb3d368d5343c7d7be8fec8c3ab04ead699393ea40866",
+        "57a0a829ca2a507c8256ca362d3bde6e5cafa597b805d4b28e9acc053dfd7700",
+        "57a0a829ca2a507c8256ca362d3bde6e5cafa597b805d4b28e9acc053dfd7700"
+      ],
+      "router": [
+        "85e98a3520ac88ff29f911de2bccbb6238e41a12c43d12dcdf3431d9ebd11765",
+        "90584210c8c4bc409339089af1870622c135b7ca639f61de0ae036bcd37b35ab",
+        "28f85488220247e22f63e4581e1c01905df5dc73767f8fe8628c6bee68981d9b",
+        "28f85488220247e22f63e4581e1c01905df5dc73767f8fe8628c6bee68981d9b"
+      ]
+    },
+    "lantern45_zip": "799115f43d01e6288ac5fd783652150d9cfd91b829e1c7adaf9dffdf8b275968",
+    "rc1_frames": "579401056fee3ad4100d21319cb921ab8b6d69ad71da97353766d59e5133b6cf",
+    "rc1_zip": "bbfe4b110d8dafa657c6ab46c45e5fc9b75b53693a0380f530ba796f8fbde279"
+  },
+  "qualification": "HOLD",
+  "requests": 180,
+  "scope": "Comparisons of the supplied addendum vectors conditional on the producer commitments. No new native execution. No candidate nominal or rounding proof, independent capture or complete Build 4 archive inferred.",
+  "states": "A accurate, W wrong, R refused. Matrix pairs from row state to Feature E state. Absent evidence is separate.",
+  "trailers": 7,
+  "triplets": {
+    "AAA": 54,
+    "RAA": 4,
+    "RAR": 2,
+    "RRR": 51,
+    "WAA": 33,
+    "WAR": 6,
+    "WRR": 30
+  },
+  "unique_inputs": 30
+}

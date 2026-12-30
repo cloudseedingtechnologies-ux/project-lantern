@@ -1,0 +1,25 @@
+{
+  "scope": "Private research. Direct read of two messages, local V68 pilot and replay of Carbon verifier only.",
+  "cobalt_report_sha256": "7b618e77ddc4ce06fe595b588ab25d87f665126c7793c6839ae4e781cf455bfe",
+  "carbon_report_sha256": "05ee0f347b79068f32902e5805e70f3be32cf96056aa0d0e1f74fee1a4cb3121",
+  "carbon_drive_hashes": {
+    "397_w140_v68_zero_libm_project_lantern_causal_second_read_exact_four_page_window_and_incremental_delta_engine.hpp": "80be5ba20b96c94893e75bad2e6c359c9b72a6a3ec6dc970195ff2143eb60c3a",
+    "398_w140_v68_lantern_causal_second_read_heldout_direct_io_and_window_cli_profiler.cpp": "8f1b2b0e55bf0b780a309c83eb3b65d8391ae24e56e36f47fcb4029868aed68e",
+    "399_w140_v68_cleanroom_causal_second_read_heldout_and_window_verifier.py": "325163b158856961d62cab0d0f1860569626ad348eda6899da43ee6c169bdd07",
+    "400_carbon_w140_v68_project_lantern_causal_second_read_and_four_page_window_receipt.json": "f129916683bdc3651d7dc4feed2ea4e494c5a9b57d6040eed10bc685e89bcd53",
+    "401_START_HERE_WAVE140_V68_PROJECT_LANTERN_CAUSAL_SECOND_READ_FOUR_PAGE_WINDOWS_AND_CROSSOVER_REPORT.md": "740f5a13cf3a40a2dccc5c785a85a28775bd32915743ec626e10041fbcb36724"
+  },
+  "carbon_400_regenerated_sha256": "f129916683bdc3651d7dc4feed2ea4e494c5a9b57d6040eed10bc685e89bcd53",
+  "carbon_live_groups": [
+    "w140_u1_music_lilypond_counterpoint_smol_L14_kv2",
+    "w140_u1_music_lilypond_counterpoint_gpt2_L5_h5",
+    "w140_u2_verilog_riscv_pipeline_rtl_smol_L14_kv0",
+    "w140_u3_seismic_crustal_tomography_gpt2_L5_h11"
+  ],
+  "v68_zip": "4af25ad07ecf1ab886089eb48cbd7ea9f9bb83eb6f27ca50978318cd54c4a924",
+  "v67_zip": "07339b13d017b9084e4257e21df91a29829947cbe04d812455a74a6ea32c5cf1",
+  "v69": "Sender-reported V69 only, no reproduction on node-b.",
+  "v68_reader": "stock reader and hooked copy. GCC 14.2 O0/O3, Python 3.12.16, NumPy 2.3.5, local buffered pread",
+  "validation": "Rebuilt both original and hooked readers under both optimization levels, matched both receipts with cmp. Additional independent count check in summarize.py.",
+  "v66_zip": "b9d43638666cd7d045ca54c787598764c4aea0e6424663d1a649f5d839c5f98f"
+}

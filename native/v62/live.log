@@ -1,0 +1,2 @@
+replay equals 385 True
+[('embedded_heldout_real_llm_slices', 6), ('heldout_replay_bound_violations', 0), ('nibble_lut_equals_packed_unpack_ledger', True), ('max_nibble_lut_u16_vs_packed_q30_l2_diff', 0.00034689), ('exhaustive_5p_oracle_checks', 12), ('exhaustive_5p_oracle_exact_matches', 7), ('patched_v60_shared_gqa_sound_heads', 9)]

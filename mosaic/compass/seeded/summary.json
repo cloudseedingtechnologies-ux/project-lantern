@@ -1,0 +1,189 @@
+{
+  "results": {
+    "Compass": {
+      "hold": 0,
+      "impossible": 72,
+      "init": 939816,
+      "maxima": {
+        "attempts": 2,
+        "mul": 504,
+        "reads": 36392,
+        "v": 20903,
+        "visits": 15,
+        "width": 994
+      },
+      "nearest": 312,
+      "query": 6718938,
+      "query_bytes": 12243289,
+      "read": 13172057,
+      "routes": {
+        "Fold": 8,
+        "Shore": 16
+      },
+      "setup": 2695032,
+      "setup_bytes": 928768,
+      "signed": 312,
+      "total": 10353786,
+      "transition_to_Compass": {
+        "kept": 312
+      },
+      "yes": 312
+    },
+    "Fold": {
+      "hold": 0,
+      "impossible": 72,
+      "init": 939816,
+      "maxima": {
+        "attempts": 2,
+        "mul": 504,
+        "reads": 36392,
+        "v": 20898,
+        "visits": 15,
+        "width": 994
+      },
+      "nearest": 312,
+      "query": 6717908,
+      "query_bytes": 12243289,
+      "read": 13049177,
+      "routes": {
+        "Fold": 8,
+        "Shore": 16
+      },
+      "setup": 1931264,
+      "setup_bytes": 805888,
+      "signed": 306,
+      "total": 9588988,
+      "transition_to_Compass": {
+        "kept": 312
+      },
+      "yes": 312
+    },
+    "Harbor": {
+      "hold": 60,
+      "impossible": 35,
+      "init": 939816,
+      "maxima": {
+        "attempts": 2,
+        "mul": 504,
+        "reads": 36392,
+        "v": 21503,
+        "visits": 15,
+        "width": 994
+      },
+      "nearest": 232,
+      "query": 7026642,
+      "query_bytes": 12736586,
+      "read": 13767986,
+      "routes": {
+        "Shore": 24
+      },
+      "setup": 2444746,
+      "setup_bytes": 1031400,
+      "signed": 223,
+      "total": 10411204,
+      "transition_to_Compass": {
+        "changed": 57,
+        "kept": 232,
+        "to_IMPOSSIBLE": 37,
+        "to_YES": 23
+      },
+      "yes": 289
+    },
+    "Horner": {
+      "hold": 0,
+      "impossible": 72,
+      "init": 2184792,
+      "maxima": {
+        "attempts": 1,
+        "mul": 267,
+        "reads": 1026,
+        "v": 851,
+        "visits": 2,
+        "width": 790
+      },
+      "nearest": 225,
+      "query": 127346,
+      "query_bytes": 279296,
+      "read": 32193150,
+      "routes": {
+        "Horner": 24
+      },
+      "setup": 92861457,
+      "setup_bytes": 31913854,
+      "signed": 221,
+      "total": 95173595,
+      "transition_to_Compass": {
+        "changed": 87,
+        "kept": 225
+      },
+      "yes": 312
+    },
+    "Ripple": {
+      "hold": 57,
+      "impossible": 35,
+      "init": 798024,
+      "maxima": {
+        "attempts": 2,
+        "mul": 503,
+        "reads": 19995,
+        "v": 23412,
+        "visits": 15,
+        "width": 992
+      },
+      "nearest": 233,
+      "query": 7240059,
+      "query_bytes": 5512365,
+      "read": 6154413,
+      "routes": {
+        "Ripple": 24
+      },
+      "setup": 1701165,
+      "setup_bytes": 642048,
+      "signed": 229,
+      "total": 9739248,
+      "transition_to_Compass": {
+        "changed": 59,
+        "kept": 233,
+        "to_IMPOSSIBLE": 37,
+        "to_YES": 20
+      },
+      "yes": 292
+    },
+    "Shore": {
+      "hold": 60,
+      "impossible": 35,
+      "init": 939816,
+      "maxima": {
+        "attempts": 2,
+        "mul": 504,
+        "reads": 36392,
+        "v": 21503,
+        "visits": 15,
+        "width": 994
+      },
+      "nearest": 232,
+      "query": 7025202,
+      "query_bytes": 12736586,
+      "read": 13378634,
+      "routes": {
+        "Shore": 24
+      },
+      "setup": 1701165,
+      "setup_bytes": 642048,
+      "signed": 223,
+      "total": 9666183,
+      "transition_to_Compass": {
+        "changed": 57,
+        "kept": 232,
+        "to_IMPOSSIBLE": 37,
+        "to_YES": 23
+      },
+      "yes": 289
+    }
+  },
+  "rows": 384,
+  "truth": {
+    "IMPOSSIBLE": 72,
+    "POSSIBLE": 312
+  }
+}

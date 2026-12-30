@@ -1,0 +1,17 @@
+{
+  "counterexamples": {
+    "combined_half_range_t0": "1/2",
+    "correct_proposal_margin_multiple_2pow592": 1,
+    "separate_midrange_lower_bound_positive_t": "1-32*2^-64",
+    "separate_midrange_magnitude_t0": 1,
+    "wrong_proposal_height_multiple_2pow592": 399
+  },
+  "mutations_at_113": {
+    "G2_full_residual_log2_floor": -71,
+    "first_shear_sign_rejected": "global equation entry",
+    "missing_residual_rejected": "global equation entry",
+    "residual_sign_rejected": "global equation entry",
+    "singular_matrix_rejected": "zero modular determinant",
+    "wrong_divisor_rejected": "nonintegral or nonpositive entry"
+  }
+}

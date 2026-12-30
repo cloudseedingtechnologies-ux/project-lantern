@@ -1,0 +1,113 @@
+{
+  "draws": 33,
+  "failure": [],
+  "metered": 2112,
+  "queries": 1056,
+  "results": {
+    "all": {
+      "beats_branch": 10,
+      "beats_eager": 11,
+      "completed": 33,
+      "lost_to_other": 12,
+      "regret_max": 15800,
+      "totals": {
+        "Branch102": 3512232,
+        "EagerReuse": 3564241,
+        "YES": 1051,
+        "best": 3406664,
+        "regret": 79436,
+        "selector": 3486100,
+        "wrong_arm": 12
+      },
+      "worst": "cluster066",
+      "wrong": [
+        "cancel060",
+        "scatter061",
+        "scatter062",
+        "scatter063",
+        "cluster064",
+        "cancel064",
+        "cluster065",
+        "cancel065",
+        "cluster066",
+        "cluster067",
+        "cancel067",
+        "cluster068"
+      ]
+    },
+    "cancel": {
+      "beats_branch": 3,
+      "beats_eager": 4,
+      "completed": 11,
+      "lost_to_other": 4,
+      "regret_max": 2678,
+      "totals": {
+        "Branch102": 1385189,
+        "EagerReuse": 1371050,
+        "YES": 347,
+        "best": 1346950,
+        "regret": 9715,
+        "selector": 1356665,
+        "wrong_arm": 4
+      },
+      "worst": "cancel060",
+      "wrong": [
+        "cancel060",
+        "cancel064",
+        "cancel065",
+        "cancel067"
+      ]
+    },
+    "cluster": {
+      "beats_branch": 1,
+      "beats_eager": 5,
+      "completed": 11,
+      "lost_to_other": 5,
+      "regret_max": 15800,
+      "totals": {
+        "Branch102": 990344,
+        "EagerReuse": 1087171,
+        "YES": 352,
+        "best": 967650,
+        "regret": 56539,
+        "selector": 1024189,
+        "wrong_arm": 5
+      },
+      "worst": "cluster066",
+      "wrong": [
+        "cluster064",
+        "cluster065",
+        "cluster066",
+        "cluster067",
+        "cluster068"
+      ]
+    },
+    "scatter": {
+      "beats_branch": 6,
+      "beats_eager": 2,
+      "completed": 11,
+      "lost_to_other": 3,
+      "regret_max": 4124,
+      "totals": {
+        "Branch102": 1136699,
+        "EagerReuse": 1106020,
+        "YES": 352,
+        "best": 1092064,
+        "regret": 13182,
+        "selector": 1105246,
+        "wrong_arm": 3
+      },
+      "worst": "scatter061",
+      "wrong": [
+        "scatter061",
+        "scatter062",
+        "scatter063"
+      ]
+    }
+  },
+  "sha256": {
+    "calls.csv": "39871fa157eeb3c10162b65041ac8d0a382581218b1c233b2ea870b7e1ee8dc0",
+    "scan.csv": "49b7f65a4d03d0174d5aa885fd5bafcf40bfb364a4f6910bc9cc16c8fa02d360",
+    "truth.csv": "e5502c41a974c90ff32d2a4e8c4eb0ac40c534909afc5be95538b0d8a33c99e4"
+  }
+}

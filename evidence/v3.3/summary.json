@@ -1,0 +1,493 @@
+{
+  "bounded": {
+    "all": {
+      "count": {
+        "bytes": 60383221,
+        "capacity_issues": 0,
+        "configs": 104,
+        "eligible": 48,
+        "late": 62689,
+        "max_finish": 47307,
+        "max_reserved": 10624,
+        "rows": 401408
+      },
+      "immediate": {
+        "bytes": 32391397,
+        "capacity_issues": 0,
+        "configs": 52,
+        "eligible": 52,
+        "late": 0,
+        "max_finish": 17,
+        "max_reserved": 10620,
+        "rows": 200704
+      },
+      "overload": {
+        "bytes": 49941045,
+        "capacity_issues": 40,
+        "configs": 40,
+        "eligible": 0,
+        "late": 154756,
+        "max_finish": 38098,
+        "max_reserved": 10624,
+        "rows": 163840
+      },
+      "timer": {
+        "bytes": 64586919,
+        "capacity_issues": 0,
+        "configs": 104,
+        "eligible": 104,
+        "late": 0,
+        "max_finish": 2004,
+        "max_reserved": 10624,
+        "rows": 401408
+      }
+    },
+    "firefly": {
+      "count": {
+        "bytes": 51906539,
+        "capacity_issues": 0,
+        "configs": 80,
+        "eligible": 40,
+        "late": 48864,
+        "max_finish": 47307,
+        "max_reserved": 10624,
+        "rows": 327680
+      },
+      "immediate": {
+        "bytes": 28255589,
+        "capacity_issues": 0,
+        "configs": 40,
+        "eligible": 40,
+        "late": 0,
+        "max_finish": 17,
+        "max_reserved": 10620,
+        "rows": 163840
+      },
+      "overload": {
+        "bytes": 49941045,
+        "capacity_issues": 40,
+        "configs": 40,
+        "eligible": 0,
+        "late": 154756,
+        "max_finish": 38098,
+        "max_reserved": 10624,
+        "rows": 163840
+      },
+      "timer": {
+        "bytes": 55521974,
+        "capacity_issues": 0,
+        "configs": 80,
+        "eligible": 80,
+        "late": 0,
+        "max_finish": 2004,
+        "max_reserved": 10624,
+        "rows": 327680
+      }
+    },
+    "lantern": {
+      "count": {
+        "bytes": 8476682,
+        "capacity_issues": 0,
+        "configs": 24,
+        "eligible": 8,
+        "late": 13825,
+        "max_finish": 47131,
+        "max_reserved": 10622,
+        "rows": 73728
+      },
+      "immediate": {
+        "bytes": 4135808,
+        "capacity_issues": 0,
+        "configs": 12,
+        "eligible": 12,
+        "late": 0,
+        "max_finish": 10,
+        "max_reserved": 10618,
+        "rows": 36864
+      },
+      "timer": {
+        "bytes": 9064945,
+        "capacity_issues": 0,
+        "configs": 24,
+        "eligible": 24,
+        "late": 0,
+        "max_finish": 1964,
+        "max_reserved": 10622,
+        "rows": 73728
+      }
+    }
+  },
+  "frozen_single_window_excess": 840,
+  "parent_hashes": {
+    "size_tree.py": "305523307824a184959c954c43fcc75aded5b66c5fd7027ceba8c70046a9b42c",
+    "slots.py": "906edf2014aa8603fa496a7fa34b9689872714222b4bae2ce006ad7f8dd58de9"
+  },
+  "primary_rows": 1344,
+  "reserve": {
+    "packed": {
+      "ordered": {
+        "count": {
+          "bytes": 60531,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1408,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 60531,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 2031,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      },
+      "overload": {
+        "count": {
+          "bytes": 3329324,
+          "capacity_issues": 3,
+          "configs": 3,
+          "eligible": 0,
+          "late": 11703,
+          "max_finish": 31155,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 3329324,
+          "capacity_issues": 3,
+          "configs": 3,
+          "eligible": 0,
+          "late": 11703,
+          "max_finish": 31155,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      },
+      "rotating": {
+        "count": {
+          "bytes": 1745795,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1716,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 1591792,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 2025,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      },
+      "stalls": {
+        "count": {
+          "bytes": 1850339,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1903,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 1850339,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 2037,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      },
+      "striped": {
+        "count": {
+          "bytes": 2901502,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1895,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 2509160,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 2002,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      },
+      "uniform": {
+        "count": {
+          "bytes": 3637004,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1909,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 3592460,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1984,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      }
+    },
+    "slot": {
+      "ordered": {
+        "count": {
+          "bytes": 101657,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1422,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 94503,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 2044,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      },
+      "overload": {
+        "count": {
+          "bytes": 3326750,
+          "capacity_issues": 3,
+          "configs": 3,
+          "eligible": 0,
+          "late": 11703,
+          "max_finish": 31134,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 3326750,
+          "capacity_issues": 3,
+          "configs": 3,
+          "eligible": 0,
+          "late": 11703,
+          "max_finish": 31134,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      },
+      "rotating": {
+        "count": {
+          "bytes": 1073926,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1666,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 1124786,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 2017,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      },
+      "stalls": {
+        "count": {
+          "bytes": 1054353,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1837,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 1054353,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 2030,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      },
+      "striped": {
+        "count": {
+          "bytes": 2881133,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1895,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 2492571,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 2002,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      },
+      "uniform": {
+        "count": {
+          "bytes": 3624893,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1909,
+          "max_reserved": 10618,
+          "rows": 12288
+        },
+        "distinct": {
+          "bytes": 3583378,
+          "capacity_issues": 0,
+          "configs": 3,
+          "eligible": 3,
+          "late": 0,
+          "max_finish": 1984,
+          "max_reserved": 10618,
+          "rows": 12288
+        }
+      }
+    }
+  },
+  "storage": {
+    "b0": {
+      "body": 53793,
+      "encoded_chunks": 1208,
+      "hash_input": 171881,
+      "index": 19816,
+      "raw": 98304,
+      "sha_calls": 578,
+      "size": 73609,
+      "sizing_nodes": 32256,
+      "widths": {
+        "16": 19,
+        "2": 17,
+        "32": 390,
+        "4": 41,
+        "8": 45
+      }
+    },
+    "b1": {
+      "body": 70292,
+      "encoded_chunks": 16384,
+      "hash_input": 188380,
+      "index": 19816,
+      "raw": 98304,
+      "sha_calls": 578,
+      "size": 90108,
+      "sizing_nodes": 0,
+      "widths": {
+        "1": 512
+      }
+    },
+    "b16": {
+      "body": 55242,
+      "encoded_chunks": 1024,
+      "hash_input": 173330,
+      "index": 19816,
+      "raw": 98304,
+      "sha_calls": 578,
+      "size": 75058,
+      "sizing_nodes": 0,
+      "widths": {
+        "16": 512
+      }
+    },
+    "b2": {
+      "body": 63994,
+      "encoded_chunks": 8192,
+      "hash_input": 182082,
+      "index": 19816,
+      "raw": 98304,
+      "sha_calls": 578,
+      "size": 83810,
+      "sizing_nodes": 0,
+      "widths": {
+        "2": 512
+      }
+    },
+    "b32": {
+      "body": 55230,
+      "encoded_chunks": 512,
+      "hash_input": 173318,
+      "index": 19816,
+      "raw": 98304,
+      "sha_calls": 578,
+      "size": 75046,
+      "sizing_nodes": 0,
+      "widths": {
+        "32": 512
+      }
+    },
+    "b4": {
+      "body": 58068,
+      "encoded_chunks": 4096,
+      "hash_input": 176156,
+      "index": 19816,
+      "raw": 98304,
+      "sha_calls": 578,
+      "size": 77884,
+      "sizing_nodes": 0,
+      "widths": {
+        "4": 512
+      }
+    },
+    "b8": {
+      "body": 55445,
+      "encoded_chunks": 2048,
+      "hash_input": 173533,
+      "index": 19816,
+      "raw": 98304,
+      "sha_calls": 578,
+      "size": 75261,
+      "sizing_nodes": 0,
+      "widths": {
+        "8": 512
+      }
+    }
+  }
+}

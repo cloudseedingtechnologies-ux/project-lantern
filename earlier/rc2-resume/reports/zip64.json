@@ -1,0 +1,76 @@
+{
+  "scope": "Only these five pinned archives. The frozen JS sources command remains unchanged and fails on local ZIP64 placeholders. Its rc1 compare operation works independently.",
+  "checked": 172,
+  "local_zip64": 73,
+  "standard_local": 99,
+  "results": {
+    "rc1": {
+      "ordinary": 78,
+      "local_zip64": 0,
+      "sha256": "bbfe4b110d8dafa657c6ab46c45e5fc9b75b53693a0380f530ba796f8fbde279",
+      "expanded": 118853262,
+      "CRC": "PASS",
+      "local_vs_central": "PASS",
+      "raw_deflate_vs_zipfile_extraction": "byte-equal"
+    },
+    "grid": {
+      "ordinary": 3,
+      "local_zip64": 5,
+      "sha256": "1d9129571c160baef30e689b7ea9944ced40ca363664f4cc1650e2de78fdea0a",
+      "expanded": 41626914,
+      "CRC": "PASS",
+      "local_vs_central": "PASS",
+      "raw_deflate_vs_zipfile_extraction": "byte-equal"
+    },
+    "review": {
+      "ordinary": 3,
+      "local_zip64": 28,
+      "sha256": "0552fcde850d894abbc7682bfa772994d8ee450650da93bc1e0984ee386d774b",
+      "expanded": 642549,
+      "CRC": "PASS",
+      "local_vs_central": "PASS",
+      "raw_deflate_vs_zipfile_extraction": "byte-equal"
+    },
+    "418": {
+      "ordinary": 12,
+      "local_zip64": 0,
+      "sha256": "cd449925d4bb3be646c48155cc1b705ad2bee3db1344d42a999b1d2784381ccc",
+      "expanded": 570165,
+      "CRC": "PASS",
+      "local_vs_central": "PASS",
+      "raw_deflate_vs_zipfile_extraction": "byte-equal"
+    },
+    "legacy": {
+      "ordinary": 3,
+      "local_zip64": 40,
+      "sha256": "799115f43d01e6288ac5fd783652150d9cfd91b829e1c7adaf9dffdf8b275968",
+      "expanded": 10619473,
+      "CRC": "PASS",
+      "local_vs_central": "PASS",
+      "raw_deflate_vs_zipfile_extraction": "byte-equal"
+    }
+  },
+  "synthetic_valid_accepted": 1,
+  "synthetic_invalid_rejected": [
+    [
+      "missing extra",
+      "ZIP64 extra length"
+    ],
+    [
+      "short field",
+      "ZIP64 extra length"
+    ],
+    [
+      "wrong compressed",
+      "central and local size disagreement"
+    ],
+    [
+      "wrong expanded",
+      "central and local size disagreement"
+    ],
+    [
+      "fields swapped",
+      "central and local size disagreement"
+    ]
+  ]
+}

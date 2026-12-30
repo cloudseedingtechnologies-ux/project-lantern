@@ -1,0 +1,98 @@
+{
+  "atlas": {
+    "max_bits": 3072,
+    "primary_overlap": {
+      "HOLD_NO": 876,
+      "HOLD_YES": 1225,
+      "YES_YES": 299
+    },
+    "true_signs": {
+      "NEG": 876,
+      "POS": 1044,
+      "ZERO": 480
+    }
+  },
+  "low": {
+    "max_bits": 3072,
+    "primary_overlap": {
+      "HOLD_NO": 775,
+      "HOLD_YES": 745,
+      "NO_NO": 101,
+      "YES_YES": 779
+    },
+    "true_signs": {
+      "NEG": 876,
+      "POS": 1044,
+      "ZERO": 480
+    }
+  },
+  "low_shift": {
+    "max_bits": 3072,
+    "primary_overlap": {
+      "HOLD_NO": 40,
+      "NO_NO": 836,
+      "YES_YES": 1524
+    },
+    "true_signs": {
+      "NEG": 876,
+      "POS": 1044,
+      "ZERO": 480
+    }
+  },
+  "max_tokens": 49787,
+  "nearest_multiple": {
+    "11": 2400
+  },
+  "paired_signs": {
+    "NEG NEG NEG NEG": 141,
+    "OPEN NEG OPEN NEG": 735,
+    "OPEN POS OPEN POS": 745,
+    "POS POS POS POS": 299,
+    "ZERO ZERO ZERO ZERO": 480
+  },
+  "peak_ref_bits": {
+    "full_bits": 3072,
+    "reader_bits": 3072
+  },
+  "prefix": {
+    "max_bits": 3072,
+    "primary_overlap": {
+      "HOLD_NO": 876,
+      "HOLD_YES": 707,
+      "YES_YES": 817
+    },
+    "true_signs": {
+      "NEG": 876,
+      "POS": 1044,
+      "ZERO": 480
+    }
+  },
+  "priorOverlap": 0,
+  "shift": {
+    "max_bits": 3072,
+    "primary_overlap": {
+      "NO_NO": 876,
+      "YES_YES": 1524
+    },
+    "true_signs": {
+      "NEG": 876,
+      "POS": 1044,
+      "ZERO": 480
+    }
+  },
+  "unique_physical": 2400,
+  "wide": {
+    "max_bits": 3072,
+    "primary_overlap": {
+      "HOLD_NO": 735,
+      "HOLD_YES": 745,
+      "NO_NO": 141,
+      "YES_YES": 779
+    },
+    "true_signs": {
+      "NEG": 876,
+      "POS": 1044,
+      "ZERO": 480
+    }
+  }
+}

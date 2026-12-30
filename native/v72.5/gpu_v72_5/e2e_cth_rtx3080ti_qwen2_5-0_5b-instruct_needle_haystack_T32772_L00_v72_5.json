@@ -1,0 +1,11 @@
+{
+  "mode": "true_disk_to_answer_e2e_v72_5_gput2",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "rkv_file": "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+  "T": 32772, "H_q": 14, "H_kv": 2, "P_cold": 255,
+  "one_time_seal_ms": 2926.37, "t2_gpu_dekker_heads": 0,
+  "total_cold_kv_pages": 510, "fetched_kv_pages": 142, "runs": 28, "kv_saved_pct": 72.1569,
+  "integrity": {"o_direct_strict": false, "cold_gpu_poisoned_every_iter": true, "short_reads": 0, "pcie_dense_digest_matches": "25/25", "pcie_lan_digest_matches": "25/25", "pcie_zc_digest_matches": "25/25", "nvme_dense_digest_matches": "0/0", "nvme_lan_digest_matches": "0/0"},
+  "pcie": {"dense_p50_ms": 1.50486, "dense_p95_ms": 1.75885, "dense_p99_ms": 1.95113, "v75_copy_p50_ms": 0.819269, "v75_copy_p95_ms": 0.85238, "v75_copy_p99_ms": 0.880013, "v75_zc_p50_ms": 0.899878, "v75_zc_p95_ms": 0.922783, "v75_zc_p99_ms": 0.931269, "speedup_copy_p50": 1.83683, "speedup_copy_p99": 2.21716, "speedup_zc_p50": 1.6723, "speedup_zc_p99": 2.09513},
+  "true_nvme_o_direct_e2e": {"measured": false, "dense_p50_ms": 0, "dense_p95_ms": 0, "dense_p99_ms": 0, "v75_p50_ms": 0, "v75_p95_ms": 0, "v75_p99_ms": 0, "speedup_p50": 0, "speedup_p99": 0}
+}

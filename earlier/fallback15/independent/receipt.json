@@ -1,0 +1,208 @@
+{
+  "device_tables": {
+    "cth": {
+      "batches_original_replay": [
+        8,
+        0
+      ],
+      "device": "NVIDIA GeForce RTX 3080 Ti",
+      "linked_output_word_count": 40064,
+      "old_summary_forward": "70d176984e8be4be",
+      "original_t2": 15,
+      "replay_counts": {
+        "STAGE1_CERT": 611,
+        "TIER2_CPU_B5_CERT": 15
+      },
+      "replay_query_kv": {
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": [
+          [
+            9,
+            1
+          ]
+        ],
+        "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            12,
+            4
+          ]
+        ],
+        "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            14,
+            4
+          ]
+        ]
+      },
+      "replay_refinement_attempts": 0,
+      "replay_refusals": 0
+    },
+    "jag": {
+      "batches_original_replay": [
+        16,
+        0
+      ],
+      "device": "NVIDIA GeForce RTX 3090",
+      "linked_output_word_count": 40064,
+      "old_summary_forward": "70d176984e8be4be",
+      "original_t2": 15,
+      "replay_counts": {
+        "STAGE1_CERT": 611,
+        "TIER2_CPU_B5_CERT": 15
+      },
+      "replay_query_kv": {
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": [
+          [
+            9,
+            1
+          ]
+        ],
+        "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            12,
+            4
+          ]
+        ],
+        "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            14,
+            4
+          ]
+        ],
+        "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": [
+          [
+            0,
+            0
+          ],
+          [
+            6,
+            2
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            14,
+            4
+          ]
+        ]
+      },
+      "replay_refinement_attempts": 0,
+      "replay_refusals": 0
+    }
+  },
+  "equal_checkpoint_members": 68,
+  "independent_attention_recalculation": false,
+  "linked_jag_referee_labels": 626,
+  "negative_controls_rejected": [
+    "missing",
+    "duplicate",
+    "layer",
+    "input_sha",
+    "wrong_device",
+    "false_return",
+    "substituted_vector"
+  ],
+  "original": {
+    "nested_hashes": 57,
+    "nested_lists": 11,
+    "root_hashes": 96,
+    "zip_sha256": "66f3a5f21b064d6cbe625d168780ca2d866acc7fc9ce5328732d0c122c235e90"
+  },
+  "original_per_head_returns_observed": 0,
+  "original_source_sha256": "d88cb24daf2d13e2aa6cab8ef7607140c6e1ac888e408b53c4b60d680bd834f7",
+  "replay": {
+    "nested_hashes": 63,
+    "nested_lists": 13,
+    "root_hashes": 112,
+    "zip_sha256": "34ae9ea70d2afa93277e950738d7db57e5f9e8da1815cf52bd36857d3fc8573c"
+  },
+  "replay_source_sha256": "b919a328e7b7af9ffd17d538a600c05b291f3abd60dc165fb8a639567db460b4",
+  "rkv_bytes_present": false
+}

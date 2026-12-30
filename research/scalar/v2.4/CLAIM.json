@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v24-Near-Keys-20261228",
+  "cutoffDate": "2026-12-28",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "At the fixed scalar contract in RULES24.md, A13 certified all 34 reconstructed H-Tight refusals with the same words as the previous tree. It also passed all 256 fresh requests using one root and the exact inclusive 1/10 gate. The separate translated repair and seven-bin conditional proof extension are exploratory.",
+  "statement": {
+    "informal": "PROOF.md specifies the correct seal premise, accuracy gate and scope. DESKTOP.md covers a separate proof draft.",
+    "formalArtifact": null,
+    "statementHash": "9dcb8669ecabaf50d7661adf4aca6fff43c54961ef57d3c4ece3e6e7f2c40c8a",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra developed the factor reader, experiment and analysis. Other review passes built a separate challenge and physical checker, audited Cobalt and tested the Desktop proof extension. Prior numerical code and evidence are reused.",
+    "humanInputs": [
+      "project lead supplied the Cobalt and Desktop handoffs for the continuing fixed-budget Lantern program."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Proof draft and reproducible synthetic benchmark with logical resource limits.",
+  "unresolvedGates": [
+    "External observation",
+    "Independent proof and budget review",
+    "Multidimensional realistic keys, update costs, physical measurements and production validation"
+  ],
+  "decision": "HOLD"
+}

@@ -1,0 +1,7 @@
+# Supplementary independent tests
+
+Read-only parent ZIPs and their pinned source manifests are the evidence. No CUDA execution, imported producer code, Drive access, hardware probe or real input generation. Use one CPU thread in the Cloud workspace. The review will check three questions.
+
+1. Can physical untouched-page bounds be tightened from head counts and physical unions alone? Compare a closed form against explicit page masks on all tiny cases. Both device totals and feasible file-level counts must agree.
+2. Can a special antipodal preprocessing path avoid the quadratic Gram and global sorting used by V2.4, while preserving its exact canonical greedy result? Test an exact complementary half-key index with squared radius 1. Require the same matching in canonical indices as all-edge greedy, including the comparison with the similarity match. Admit only unique keys, bounded 64-dimensional integer values and even sizes. Use published seeds 23301 to 23304, a further eight streams 24501 to 24508 in the same family, signed control 23399, and structured collisions. Compare a NumPy integer all-pairs reference and an optimized single-Gram alternative, charging unsuccessful probes. Time preprocessing only. A wrong matching is a failure.
+3. Do the delivered status and timing claims follow from the evidence? Recompute data joins, account for observed and missing fields, and retain limitations on the scalar accounting. No earlier results are to be altered.

@@ -1,0 +1,7 @@
+# Independent seven-bin numerical check
+
+I saw the headline totals in the request and the mathematical description. The test is an independent implementation on shared inputs. It is not a blinded external review. No recorded labels or solver implementations have been opened to construct this referee. The parent already verified the archive. This referee uses only the seven-bin data model, BF16 encoding, binary integer arithmetic and the exact inclusive 10% rule. It evaluates the original signed exponential, preserving slope order on negative ticks.
+
+Pin the referee, controls and this plan before inspecting any reported words. Verify the original 2,400 unique requests in generation order from input bytes. Regenerate each bank. Write the 64 nearest words, sign and threshold equality for every row into a separate file before opening archived outputs. Compare identities, actual words, feasibility, exact contacts and any abstentions. Distinguish a successful delivery of a valid nonnearest vector from a verified nearest-vector claim. Never interpret held diagnostic words as delivered. Reject a changed coordinate, a flipped decision, a missing entry and a swapped identity. Do not edit historical evidence or tune after scoring.
+
+The referee runs offline with one CPU thread, under CPython 3.12 and 3.13 where available. Its adaptive precision is for reference only. No latency, general attention result, fixed-width implementation, resource ceiling or real model is asserted. Real V72 stays on HOLD. Negative controls and scope limits are retained.

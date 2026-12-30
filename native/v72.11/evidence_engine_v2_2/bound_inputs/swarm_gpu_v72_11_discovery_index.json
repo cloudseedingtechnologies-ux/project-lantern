@@ -1,0 +1,41 @@
+{
+  "failure_count": 0,
+  "failures": [],
+  "has_live_gpu_timing": false,
+  "json_receipt_count": 1,
+  "landed": true,
+  "receipts": [
+    {
+      "bound_rel": "swarm_gpu_v72_11/verify_v72_11_bounds_cpu_receipt.json",
+      "bytes": 2854,
+      "failures": [],
+      "highlights": {
+        "all_pass": true,
+        "part_a_dp4a_stage0.soundness_violations": 0,
+        "part_a_dp4a_stage0.tightness_vs_v710_fp32.corner_zero_subnormal_1hot.count": 40,
+        "part_a_dp4a_stage0.tightness_vs_v710_fp32.extreme_scale_subnormal.count": 38,
+        "part_a_dp4a_stage0.tightness_vs_v710_fp32.gaussian_d128.count": 180,
+        "part_a_dp4a_stage0.tightness_vs_v710_fp32.huge_cancellation_needle.count": 50,
+        "part_a_dp4a_stage0.tightness_vs_v710_fp32.qwen_outlier_1000x.count": 20,
+        "part_a_dp4a_stage0.tightness_vs_v710_fp32.qwen_outlier_10x.count": 20,
+        "part_a_dp4a_stage0.tightness_vs_v710_fp32.qwen_outlier_50x.count": 20,
+        "part_b_splitk_tier2.certified": 387,
+        "part_b_splitk_tier2.soundness_violations": 0,
+        "total_soundness_violations": 0
+      },
+      "sha256": "2b8304a7bfe56d7517ab59db666ec5735a7154f02479c05c941e04e28588eaa7",
+      "source_rel": "verify_v72_11_bounds_cpu_receipt.json"
+    }
+  ],
+  "source_file_count": 1,
+  "sources": [
+    {
+      "bytes": 390838,
+      "sha256": "18db0a425d006fd9edb5305a7b14df4eeb9d53f34de2b12df4787ed05388ecf9",
+      "source_rel": "lantern_v72_11_d128_gpu.cu"
+    }
+  ],
+  "status": "LANDED_CLEAN",
+  "workspace": "gpu_v72_11",
+  "workspace_dir": "/opt/lantern/scratch/v72_11_convergence_swarm_2026-12-28/gpu_v72_11"
+}

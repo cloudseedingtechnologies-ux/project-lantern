@@ -1,0 +1,27 @@
+{
+  "mode": "offloaded_serving_bench_v72_3_v3_zerocopy_qd8",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "rkv_file": "smollm2-360m-instruct_needle_haystack_T8196_L15.rkv",
+  "T": 8196, "H_q": 15, "H_kv": 5, "P": 64,
+  "total_physical_kv_pages": 320,
+  "unique_kv_pages_fetched": 51,
+  "coalesced_active_runs": 15,
+  "physical_kv_traffic_reduction_pct": 84.0625,
+  "pcie_pinned_dram": {
+    "dense_bulk_copy_p50_ms": 0.893369, "dense_bulk_copy_p99_ms": 0.950576,
+    "dense_zerocopy_p50_ms": 5.3808, "dense_zerocopy_p99_ms": 5.44793,
+    "v72_3_coalesced_copy_p50_ms": 0.304356, "v72_3_coalesced_copy_p99_ms": 0.398151,
+    "v72_3_zerocopy_p50_ms": 0.25611, "v72_3_zerocopy_p95_ms": 0.259406, "v72_3_zerocopy_p99_ms": 0.259908,
+    "speedup_zerocopy_vs_dense_bulk_p50": 3.48822,
+    "speedup_zerocopy_vs_dense_bulk_p99": 3.65735,
+    "speedup_zerocopy_vs_dense_zc_p50": 21.0097
+  },
+  "nvme_odirect_ro_qd8": {
+    "measured": false,
+    "single_write_bytes": 10485760,
+    "dense_p50_ms": 0, "dense_p95_ms": 0, "dense_p99_ms": 0,
+    "v72_3_p50_ms": 0, "v72_3_p95_ms": 0, "v72_3_p99_ms": 0,
+    "speedup_p50": 0,
+    "speedup_p99": 0
+  }
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "kind": "rays",
+    "n": 32,
+    "D": 192,
+    "group_ns": 1235805,
+    "graph_ns": 264645,
+    "oracle_ns_per_profile": 21029737,
+    "peak_kib": 20164
+  },
+  {
+    "kind": "rays",
+    "n": 32,
+    "D": 193,
+    "group_ns": 1217495,
+    "graph_ns": 240393,
+    "oracle_ns_per_profile": 21029737,
+    "peak_kib": 20420
+  },
+  {
+    "kind": "rays",
+    "n": 32,
+    "D": 217,
+    "group_ns": 1216952,
+    "graph_ns": 201422,
+    "oracle_ns_per_profile": 21029737,
+    "peak_kib": 20420
+  },
+  {
+    "kind": "rays",
+    "n": 64,
+    "D": 643,
+    "group_ns": 2345136,
+    "graph_ns": 246557,
+    "oracle_ns_per_profile": 20994237,
+    "peak_kib": 20420
+  },
+  {
+    "kind": "rays",
+    "n": 64,
+    "D": 644,
+    "group_ns": 2343337,
+    "graph_ns": 243106,
+    "oracle_ns_per_profile": 20994237,
+    "peak_kib": 20420
+  },
+  {
+    "kind": "rays",
+    "n": 64,
+    "D": 724,
+    "group_ns": 2325659,
+    "graph_ns": 210763,
+    "oracle_ns_per_profile": 20994237,
+    "peak_kib": 20420
+  },
+  {
+    "kind": "rays",
+    "n": 128,
+    "D": 2319,
+    "group_ns": 4608127,
+    "graph_ns": 245845,
+    "oracle_ns_per_profile": 21963041,
+    "peak_kib": 20420
+  },
+  {
+    "kind": "rays",
+    "n": 128,
+    "D": 2320,
+    "group_ns": 4596056,
+    "graph_ns": 244609,
+    "oracle_ns_per_profile": 21963041,
+    "peak_kib": 20420
+  },
+  {
+    "kind": "rays",
+    "n": 128,
+    "D": 2610,
+    "group_ns": 4605745,
+    "graph_ns": 211093,
+    "oracle_ns_per_profile": 21963041,
+    "peak_kib": 20420
+  },
+  {
+    "kind": "rays",
+    "n": 256,
+    "D": 8762,
+    "group_ns": 8375985,
+    "graph_ns": 228156,
+    "oracle_ns_per_profile": 22582091,
+    "peak_kib": 20932
+  },
+  {
+    "kind": "rays",
+    "n": 256,
+    "D": 8763,
+    "group_ns": 8324100,
+    "graph_ns": 226485,
+    "oracle_ns_per_profile": 22582091,
+    "peak_kib": 20932
+  },
+  {
+    "kind": "rays",
+    "n": 256,
+    "D": 9858,
+    "group_ns": 8445022,
+    "graph_ns": 194916,
+    "oracle_ns_per_profile": 22582091,
+    "peak_kib": 20932
+  },
+  {
+    "kind": "rays",
+    "n": 512,
+    "D": 34022,
+    "group_ns": 16790692,
+    "graph_ns": 224655,
+    "oracle_ns_per_profile": 22459769,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "rays",
+    "n": 512,
+    "D": 34023,
+    "group_ns": 16785462,
+    "graph_ns": 227173,
+    "oracle_ns_per_profile": 22459769,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "rays",
+    "n": 512,
+    "D": 38275,
+    "group_ns": 16991583,
+    "graph_ns": 195304,
+    "oracle_ns_per_profile": 22459769,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 32,
+    "D": 612,
+    "group_ns": 1031255,
+    "graph_ns": 145579,
+    "oracle_ns_per_profile": 59259,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 32,
+    "D": 613,
+    "group_ns": 1037659,
+    "graph_ns": 141026,
+    "oracle_ns_per_profile": 59259,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 32,
+    "D": 689,
+    "group_ns": 1036868,
+    "graph_ns": 138094,
+    "oracle_ns_per_profile": 59259,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 64,
+    "D": 1216,
+    "group_ns": 2042784,
+    "graph_ns": 159115,
+    "oracle_ns_per_profile": 96501,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 64,
+    "D": 1217,
+    "group_ns": 2067194,
+    "graph_ns": 158283,
+    "oracle_ns_per_profile": 96501,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 64,
+    "D": 1369,
+    "group_ns": 2040546,
+    "graph_ns": 158545,
+    "oracle_ns_per_profile": 96501,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 128,
+    "D": 2465,
+    "group_ns": 3990188,
+    "graph_ns": 171439,
+    "oracle_ns_per_profile": 181196,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 128,
+    "D": 2466,
+    "group_ns": 3930930,
+    "graph_ns": 149802,
+    "oracle_ns_per_profile": 181196,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 128,
+    "D": 2774,
+    "group_ns": 3965075,
+    "graph_ns": 153620,
+    "oracle_ns_per_profile": 181196,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 256,
+    "D": 4846,
+    "group_ns": 7890235,
+    "graph_ns": 165369,
+    "oracle_ns_per_profile": 355505,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 256,
+    "D": 4847,
+    "group_ns": 7978123,
+    "graph_ns": 151708,
+    "oracle_ns_per_profile": 355505,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 256,
+    "D": 5452,
+    "group_ns": 7788242,
+    "graph_ns": 153038,
+    "oracle_ns_per_profile": 355505,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 512,
+    "D": 9767,
+    "group_ns": 15724947,
+    "graph_ns": 154115,
+    "oracle_ns_per_profile": 681282,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 512,
+    "D": 9768,
+    "group_ns": 15609583,
+    "graph_ns": 157115,
+    "oracle_ns_per_profile": 681282,
+    "peak_kib": 21700
+  },
+  {
+    "kind": "distinct",
+    "n": 512,
+    "D": 10989,
+    "group_ns": 15634976,
+    "graph_ns": 170332,
+    "oracle_ns_per_profile": 681282,
+    "peak_kib": 21700
+  }
+]

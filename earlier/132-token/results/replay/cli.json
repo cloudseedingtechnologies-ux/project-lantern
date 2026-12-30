@@ -1,0 +1,94 @@
+{
+  "commands": [
+    {
+      "exit": 0,
+      "test": "make-clean"
+    },
+    {
+      "exit": 0,
+      "test": "read-clean"
+    },
+    {
+      "exit": 0,
+      "test": "make-equality"
+    },
+    {
+      "exit": 0,
+      "test": "read-equality"
+    },
+    {
+      "exit": 0,
+      "test": "make-missing-conflict"
+    },
+    {
+      "exit": 3,
+      "test": "read-missing-conflict"
+    },
+    {
+      "exit": 0,
+      "test": "make-proved-conflict"
+    },
+    {
+      "exit": 3,
+      "test": "read-proved-conflict"
+    },
+    {
+      "exit": 0,
+      "test": "make-known-wrong"
+    },
+    {
+      "exit": 3,
+      "test": "read-known-wrong"
+    },
+    {
+      "exit": 0,
+      "test": "make-timing-conflict"
+    },
+    {
+      "exit": 3,
+      "test": "read-timing-conflict"
+    },
+    {
+      "exit": 2,
+      "test": "preserve-example"
+    },
+    {
+      "exit": 2,
+      "test": "preserve-file"
+    },
+    {
+      "exit": 0,
+      "test": "restore-clean"
+    },
+    {
+      "exit": 3,
+      "test": "restore-missing-conflict"
+    },
+    {
+      "exit": 0,
+      "test": "make-bridge"
+    },
+    {
+      "exit": 0,
+      "test": "read-bridge"
+    },
+    {
+      "exit": 0,
+      "test": "direct"
+    },
+    {
+      "exit": 3,
+      "test": "route"
+    },
+    {
+      "exit": 0,
+      "test": "adapter"
+    }
+  ],
+  "matched": 21,
+  "python": "3.13.5",
+  "real_V72": "HOLD",
+  "scope": "CLI and output identity",
+  "tested": 21,
+  "upstream_legacy": true
+}

@@ -1,0 +1,37 @@
+{
+  "bindings": {
+    "quartz/builder.py": "7f6843346591f0990dff8bd513edc75843b4e6915c2371070556b60c7ee0bb8c",
+    "quartz/compare.py": "3fee219c0d2b491368646cecb18af481a3ca87d57c989f4a6f9eb7d0bce84e0a",
+    "quartz_review/audit.py": "6f0a57483500a1c8953240444c7060d2633a66769f50faa6cd50001651d200ee"
+  },
+  "builds": 160,
+  "counts": {
+    "confirm_IMPOSSIBLE": 36,
+    "confirm_YES": 4316,
+    "confirm_changed": 0,
+    "confirm_lost": 0,
+    "control_HOLD": 7,
+    "control_IMPOSSIBLE": 2,
+    "control_YES": 2194,
+    "control_changed": 0,
+    "control_lost": 0,
+    "grid_YES": 4352,
+    "grid_changed": 0,
+    "grid_lost": 0,
+    "repeat_YES": 4352,
+    "repeat_changed": 0,
+    "repeat_lost": 0
+  },
+  "feasibility": {
+    "confirm_IMPOSSIBLE": 36,
+    "confirm_POSSIBLE": 4316,
+    "control_IMPOSSIBLE": 5,
+    "control_POSSIBLE": 2198,
+    "grid_POSSIBLE": 4352,
+    "repeat_POSSIBLE": 4352
+  },
+  "records": 15259,
+  "rom": "8f44ecee3892a7c4332d2fc153209993f1d34659c64baeec3718a6ae8b3775e1",
+  "status": "PASS",
+  "trees": 40
+}

@@ -1,0 +1,109 @@
+{
+  "KiB_four_shadows": 5920,
+  "bytes_per_context_shadow": 1515520,
+  "conditional_32k_10ms": {
+    "ColdAll": {
+      "exact_10000_duration_ns_is_integer": false,
+      "jobs_per_20s": 18000,
+      "offer_qps": 900,
+      "percent_of_offer": "100.855556",
+      "shown_qps": "907.7",
+      "v1_drain_screen_if_same_run": "above offer"
+    },
+    "Dense": {
+      "exact_10000_duration_ns_is_integer": false,
+      "jobs_per_20s": 11000,
+      "offer_qps": 550,
+      "percent_of_offer": "98.363636",
+      "shown_qps": "541.0",
+      "v1_drain_screen_if_same_run": "below floor"
+    },
+    "Shadow": {
+      "exact_10000_duration_ns_is_integer": false,
+      "jobs_per_20s": 35000,
+      "offer_qps": 1750,
+      "percent_of_offer": "99.731429",
+      "shown_qps": "1745.3",
+      "v1_drain_screen_if_same_run": "inside range only"
+    }
+  },
+  "dense_828_requested_decimal_GBs_if_2051_blocks": "6.955942",
+  "flat_extra_percent": "27.108727",
+  "flat_more_blocks": 556,
+  "four_exact_key_MiB_if_BF16_at_32804": "16.017578",
+  "isolated_4bit_ratio": "1.348837",
+  "isolated_8bit_ratio": "0.761669",
+  "ms_at_32k_250qps": {
+    "dense": "4.75",
+    "excess_over_5": "0.540000",
+    "hypothetical_headroom_if_shifted_down_593us": "0.053000",
+    "shadow": "5.54"
+  },
+  "rates": {
+    "coldall_16k_cold_5ms": {
+      "qps": [
+        "2408.8",
+        "1113.3"
+      ],
+      "ratio": "2.163658"
+    },
+    "coldall_32k_cold_10ms": {
+      "qps": [
+        "907.7",
+        "541.0"
+      ],
+      "ratio": "1.677819"
+    },
+    "shadow_16k_cold_5ms": {
+      "qps": [
+        "4190.6",
+        "1113.3"
+      ],
+      "ratio": "3.764125"
+    },
+    "shadow_32k_cold_10ms": {
+      "qps": [
+        "1745.3",
+        "541.0"
+      ],
+      "ratio": "3.226063"
+    },
+    "v71d_16k_hot_2ms_final": {
+      "qps": [
+        "4838",
+        "2015"
+      ],
+      "ratio": "2.400993"
+    },
+    "v71d_16k_hot_2ms_progress": {
+      "qps": [
+        "4553",
+        "1480"
+      ],
+      "ratio": "3.076351"
+    },
+    "v71d_32k_hot_5ms": {
+      "qps": [
+        "2511",
+        "1208"
+      ],
+      "ratio": "2.078642"
+    },
+    "v72_32k_hot_5ms": {
+      "qps": [
+        "1966",
+        "1208"
+      ],
+      "ratio": "1.627483"
+    }
+  },
+  "scope": "display arithmetic only",
+  "serial_cpu_ratio_if_all_unpack_4bit": "1.011510",
+  "source_pins": {
+    "auditor/lantern.py": "fb3e840fd357e15143a11eec90a6885dbf31944caeb1a24e945779b8faa71597",
+    "originals/Lantern_V71_Frozen_2026-12-26.zip": "b39cd25df54d70cda138747613eca3f9f8c6d9aa2fd1204a28ef14dc4e460c1e",
+    "originals/V71_CODEX_HANDOFF_NOTE.md": "360cd5eb4c9ad286ab05ede28d4986a4515b1b40b537cd86e6fa3df26eb2b1e9",
+    "transcript": "bb64351bf255c43b79136cb5f44b9c16a87e6aef7ce8d01797a3d3d34e72fb33"
+  },
+  "tiny_reported_max_error_percent": "1.006000"
+}

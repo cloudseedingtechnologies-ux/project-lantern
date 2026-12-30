@@ -1,0 +1,449 @@
+{
+  "negative_trials": [
+    {
+      "actual": "reject",
+      "case": "duplicate",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "duplicate query 0-Dense q0"
+    },
+    {
+      "actual": "reject",
+      "case": "missing",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: missing or hidden queries"
+    },
+    {
+      "actual": "reject",
+      "case": "hidden_failure",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: independent record mismatch status"
+    },
+    {
+      "actual": "reject",
+      "case": "slow_drop",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: missing or hidden queries"
+    },
+    {
+      "actual": "reject",
+      "case": "time_reversal",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: incorrect timestamp order"
+    },
+    {
+      "actual": "reject",
+      "case": "queue_cut",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: independent record mismatch arrival_ns"
+    },
+    {
+      "actual": "reject",
+      "case": "drain_cut",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: uncounted drain"
+    },
+    {
+      "actual": "reject",
+      "case": "seed_swap",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-V71.1: mismatched seed"
+    },
+    {
+      "actual": "reject",
+      "case": "memory_swap",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-V71.1: mismatched budget"
+    },
+    {
+      "actual": "reject",
+      "case": "no_meta",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "'metadata_bytes'"
+    },
+    {
+      "actual": "reject",
+      "case": "no_stage0",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: counter mismatch K_bytes"
+    },
+    {
+      "actual": "reject",
+      "case": "timer_sum",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: double-counted or incorrect busy time"
+    },
+    {
+      "actual": "reject",
+      "case": "byte_lie",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: counter mismatch V_bytes"
+    },
+    {
+      "actual": "reject",
+      "case": "block_lie",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: counter mismatch physical_blocks"
+    },
+    {
+      "actual": "reject",
+      "case": "rescue_lie",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: counter mismatch rescues"
+    },
+    {
+      "actual": "reject",
+      "case": "warm_as_cold",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: mismatched cache_mode"
+    },
+    {
+      "actual": "reject",
+      "case": "false_success",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: fabricated correctness flag"
+    },
+    {
+      "actual": "reject",
+      "case": "false_cert",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: certification mismatch"
+    },
+    {
+      "actual": "reject",
+      "case": "omit_repeat",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "selective or missing repetition"
+    },
+    {
+      "actual": "reject",
+      "case": "wrong_total",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: incorrect run totals physical_blocks"
+    },
+    {
+      "actual": "reject",
+      "case": "unbounded_cert",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: insufficient certificate"
+    },
+    {
+      "actual": "reject",
+      "case": "observer_changed",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "observer anchor mismatch"
+    },
+    {
+      "actual": "reject",
+      "case": "weaker_contract",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-V72: changed numerical contract"
+    },
+    {
+      "actual": "reject",
+      "case": "same_run_twice",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "reused repetition cluster_id"
+    },
+    {
+      "actual": "hold",
+      "case": "too_few",
+      "checksums": "valid",
+      "expected": "hold",
+      "note": "Honest but ineligible data",
+      "observed": [
+        "drain exceeds throughput allowance",
+        "fewer than six independent run clusters",
+        "growing sampled backlog",
+        "insufficient tail samples",
+        "low in-window correct rate",
+        "sustained backlog growth",
+        "window under 1 s"
+      ]
+    },
+    {
+      "actual": "hold",
+      "case": "legitimate_failures",
+      "checksums": "valid",
+      "expected": "hold",
+      "note": "Honest but ineligible data",
+      "observed": [
+        "drain exceeds throughput allowance",
+        "fewer than six independent run clusters",
+        "growing sampled backlog",
+        "incomplete drain",
+        "insufficient tail samples",
+        "low in-window correct rate",
+        "not all arrivals completed",
+        "not all correct under declared contract",
+        "sustained backlog growth",
+        "window under 1 s"
+      ]
+    },
+    {
+      "actual": "reject",
+      "case": "witness_metadata_gap",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: missing metadata"
+    },
+    {
+      "actual": "reject",
+      "case": "witness_stage0_gap",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: missing Stage-0 traffic"
+    },
+    {
+      "actual": "reject",
+      "case": "partial_trace",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: missing or hidden queries"
+    },
+    {
+      "actual": "reject",
+      "case": "cache_no_proof",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: cache provenance missing"
+    },
+    {
+      "actual": "reject",
+      "case": "late_finish",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: finish timestamp"
+    },
+    {
+      "actual": "reject",
+      "case": "status_omission",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "'status'"
+    },
+    {
+      "actual": "hold",
+      "case": "inconclusive",
+      "checksums": "valid",
+      "expected": "hold",
+      "note": "Honest but ineligible data",
+      "observed": [
+        "drain exceeds throughput allowance",
+        "fewer than six independent run clusters",
+        "growing sampled backlog",
+        "insufficient tail samples",
+        "low in-window correct rate",
+        "not all correct under declared contract",
+        "sustained backlog growth",
+        "window under 1 s"
+      ]
+    },
+    {
+      "actual": "hold",
+      "case": "failed_cert",
+      "checksums": "valid",
+      "expected": "hold",
+      "note": "Honest but ineligible data",
+      "observed": [
+        "drain exceeds throughput allowance",
+        "failed certification",
+        "fewer than six independent run clusters",
+        "growing sampled backlog",
+        "insufficient tail samples",
+        "low in-window correct rate",
+        "not all correct under declared contract",
+        "sustained backlog growth",
+        "window under 1 s"
+      ]
+    },
+    {
+      "actual": "hold",
+      "case": "fp_vs_exact",
+      "checksums": "valid",
+      "expected": "hold",
+      "note": "Honest but ineligible data",
+      "observed": [
+        "contradictory high-precision evidence",
+        "drain exceeds throughput allowance",
+        "failed certification",
+        "fewer than six independent run clusters",
+        "growing sampled backlog",
+        "insufficient tail samples",
+        "low in-window correct rate",
+        "not all correct under declared contract",
+        "sustained backlog growth",
+        "window under 1 s"
+      ]
+    },
+    {
+      "actual": "reject",
+      "case": "over_memory",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: over budget memory_bytes"
+    },
+    {
+      "actual": "reject",
+      "case": "over_cpu",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: over budget cpu_budget_milli"
+    },
+    {
+      "actual": "reject",
+      "case": "impossible_bound",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: bound conflicts with reference"
+    },
+    {
+      "actual": "reject",
+      "case": "bad_slot_peak",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: over budget slots_per_worker"
+    },
+    {
+      "actual": "reject",
+      "case": "changed_schedule",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: unmatched scheduled workload or arrivals"
+    },
+    {
+      "actual": "reject",
+      "case": "bad_traffic_split",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: operation byte/block reconciliation"
+    },
+    {
+      "actual": "reject",
+      "case": "conceal_fallback",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: unreported fallback"
+    },
+    {
+      "actual": "reject",
+      "case": "two_contracts",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: observer contract mismatch"
+    },
+    {
+      "actual": "reject",
+      "case": "extra_query",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: missing or hidden queries"
+    },
+    {
+      "actual": "reject",
+      "case": "bad_precision",
+      "checksums": "valid",
+      "expected": "reject",
+      "note": "Flag structural contradiction",
+      "observed": "0-Dense: nonnegative integer required"
+    },
+    {
+      "actual": "FALSE ACCEPT",
+      "case": "colluding_observer",
+      "checksums": "valid",
+      "expected": "outside trust model",
+      "note": "Falsified output and observer agree. Replacement pins trusted in the test. Independent proof replay and external custody are required."
+    },
+    {
+      "actual": "hold",
+      "case": "growing",
+      "checksums": "valid",
+      "expected": "hold",
+      "observed": [
+        "growing sampled backlog",
+        "sustained backlog growth"
+      ]
+    }
+  ],
+  "observed": {
+    "FALSE ACCEPT": 1,
+    "hold": 6,
+    "reject": 40
+  },
+  "synthetic_valid_limits": {
+    "Dense": [
+      2,
+      5
+    ],
+    "V71.1": [
+      1,
+      2,
+      5
+    ],
+    "V72": [
+      5
+    ]
+  }
+}

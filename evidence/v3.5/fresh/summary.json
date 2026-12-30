@@ -1,0 +1,87 @@
+{
+  "catalog": [
+    {
+      "IMPOSSIBLE": 35,
+      "YES": 3037,
+      "controls": {
+        "bit_flip": 384,
+        "wrong_identity": 768
+      },
+      "dual_verdict_tuples": 5,
+      "first_new_class": 80,
+      "old_function": 12,
+      "panel": "new1",
+      "raw_prior": 0,
+      "sha256": {
+        "calls.csv": "353f8fec427e4f6b727cce3260d27abab1a1a22e8b5d9925429bbed74fdd3282",
+        "costs.csv": "880ecc27d624c5252a5c6bb239bef6d3c557d704de3a62fb98d169f0fb579f35",
+        "frames.bin": "afc27a1a7d6c64ee47f94c45bdb6595b712511d29bd7640596a54eaf36c7b451",
+        "summary.json": "12511c28d1ce85aea911be531296f07268c242534fe86dd471091cac53f6dd78"
+      }
+    },
+    {
+      "IMPOSSIBLE": 35,
+      "YES": 3037,
+      "controls": {
+        "bit_flip": 384,
+        "wrong_identity": 768
+      },
+      "dual_verdict_tuples": 6,
+      "first_new_class": 80,
+      "old_function": 12,
+      "panel": "new2",
+      "raw_prior": 0,
+      "sha256": {
+        "calls.csv": "bb46e5c2bd717023313391de2948e7d8373a29bcb396308f78f8db630bf2cb6b",
+        "costs.csv": "b1551cca442f690b1aee85b4720f7e0774a01adff56597e341acd25c88f64ac2",
+        "frames.bin": "b4b26452a97568fa43665cfd1049ca1c4d221342c4acb9463d231d2eff3bc806",
+        "summary.json": "894f50a8d6811aff3ecdec11a133890506954c105ecf252f012e7bff38574d13"
+      }
+    },
+    {
+      "IMPOSSIBLE": 35,
+      "YES": 3037,
+      "controls": {
+        "bit_flip": 384,
+        "wrong_identity": 768
+      },
+      "dual_verdict_tuples": 7,
+      "first_new_class": 80,
+      "old_function": 12,
+      "panel": "new3",
+      "raw_prior": 0,
+      "sha256": {
+        "calls.csv": "7067f5436e82d3e8b95cd87a0a9f380893007d6201a7a5d96eb6cc99e99177b4",
+        "costs.csv": "b13a2699a94ba9bba35ecbce9421494575e9548dd3da45253ead22dcb90281c0",
+        "frames.bin": "8d0ecd14c6cb7fa258c243441032e9c63af45f96049d5c7a2b254f7782ad1ffd",
+        "summary.json": "44ebf60c43372bcfb12df84bd78b4f32b8bf188e25389b1a1f29dadad51da82f"
+      }
+    }
+  ],
+  "combined": {
+    "IMPOSSIBLE": 105,
+    "YES": 9111,
+    "any": 48200,
+    "distinct": 240,
+    "flat": 91008,
+    "n": 288,
+    "novel": 252,
+    "prior": 0
+  },
+  "dual_verdict_tuples": 13,
+  "first_new_class": {
+    "IMPOSSIBLE": 78,
+    "YES": 7602,
+    "any": 40155,
+    "distinct": 240,
+    "flat": 75840,
+    "n": 240,
+    "novel": 240,
+    "prior": 0
+  },
+  "historical_classes": 329,
+  "new_classes": 240,
+  "raw_catalog": 2384,
+  "raw_distinct": 288,
+  "raw_historical_overlap": 0
+}

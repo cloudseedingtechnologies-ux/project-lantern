@@ -1,0 +1,4 @@
+# Confirmation protocol
+One 256-bit OS seed after freezing this plan, generator, comparison source, v2.5 program and Chebyshev proof. No redraws. Four families, 32 streams each, four correlated queries apiece. Exact physical row values are integer ticks. The synthetic numerical matching ratios only shape input. Include every result.
+
+Compare unchanged centered and weighted readers with and without fold. The first attempt is identical in each pair. Retry fold on every first gate failure, then original detail on failure. No extra slot for retry, charge all operations. Primary endpoint is the number of newly resolved first-gate failures without any shard access. Report extension cost, detail cost, final answers, word changes, losses and unresolved cases. Check cap 24,576, original 171,665 logical bytes, exact delivered BF16 error at most one tenth. Testing in Python only. Posterior estimates of natural frequencies are out of scope.

@@ -1,0 +1,104 @@
+{
+  "a1_original": "FAIL",
+  "checkpoint_manifests_verified": [
+    {
+      "checkpoint": "000001",
+      "manifest": "6808e52a9de736d8b207d04fb5cfb8ce55a2d0f781e67cd3168e8d3fb6d5ffc1",
+      "members": 6
+    },
+    {
+      "checkpoint": "000002",
+      "manifest": "fa545755e30d3fcd274fd743a6007314871d8a6e1e096fa12deddac7014908c3",
+      "members": 7
+    },
+    {
+      "checkpoint": "000003",
+      "manifest": "489cbdb3bfb667acf030794304331063ac9bec0876486810338959bbd2286946",
+      "members": 8
+    },
+    {
+      "checkpoint": "000004",
+      "manifest": "a43431750120f8532e25bbc9674be75638d874ed7ff3f57d192293069aa2b704",
+      "members": 9
+    },
+    {
+      "checkpoint": "000005",
+      "manifest": "3534e16a70d68741952dab8458b76bca3e63e3093da84b325bdc2ac298eccd34",
+      "members": 9
+    },
+    {
+      "checkpoint": "000006",
+      "manifest": "810d2d823c009cefb603ce5296ac7c643b52e60512d68704e4b5fc4dee220c8f",
+      "members": 9
+    }
+  ],
+  "cpp_census_matched_ubsan": true,
+  "cpu_only": true,
+  "date_local": "2026-12-27",
+  "desktop_receipt_sha256": "b82ee7901adef3723c8773848e7972374f44c5765866970d91e1cbda791e2491",
+  "full_python_census_repeated": false,
+  "matched_examples": 6,
+  "matched_selected_python_cases": 49152,
+  "native_byte_comparisons": 16,
+  "outer": {
+    "archive": "Lantern-Evidence-Auditor-v1.2.0.zip",
+    "internal_manifest": "not_checked",
+    "original_bytes_compared": false,
+    "remote_permissions": "not_checked",
+    "research_replay": "not_run",
+    "sha256": "30b26171efbaba5ee11189a259ca93d7054eeda1334e9a051e037dbf83fda5d5",
+    "sidecar_sha256": "de26ce5dc09fc3eef002dc5b8325cdb6316c9ddd5e1837f2f5af615322350638",
+    "size": 32491080,
+    "stage": "local_verification",
+    "utc": "20261227T181315Z"
+  },
+  "outer_scope": "Initial transfer check only. Internal checks and execution are recorded separately here.",
+  "q1": {
+    "clean": {
+      "certificate": "PASS",
+      "certified_numerical_acceptance": true,
+      "claim": "PASS",
+      "proof_verification": "PASS",
+      "reference_consistency": "PASS"
+    },
+    "equality": {
+      "certificate": "PASS",
+      "certified_numerical_acceptance": true,
+      "claim": "PASS",
+      "proof_verification": "PASS",
+      "reference_consistency": "PASS"
+    },
+    "known-wrong": {
+      "certificate": "PASS",
+      "certified_numerical_acceptance": false,
+      "claim": "FAIL",
+      "proof_verification": "PASS",
+      "reference_consistency": "PASS"
+    },
+    "missing-conflict": {
+      "certificate": "FAIL",
+      "certified_numerical_acceptance": false,
+      "claim": "HOLD",
+      "proof_verification": "HOLD",
+      "reference_consistency": "FAIL"
+    },
+    "proved-conflict": {
+      "certificate": "FAIL",
+      "certified_numerical_acceptance": false,
+      "claim": "PASS",
+      "proof_verification": "PASS",
+      "reference_consistency": "FAIL"
+    },
+    "timing-conflict": {
+      "certificate": "PASS",
+      "certified_numerical_acceptance": true,
+      "claim": "PASS",
+      "proof_verification": "PASS",
+      "reference_consistency": "PASS"
+    }
+  },
+  "real_V72": "HOLD",
+  "regenerated_reports": 14,
+  "replay": "PASS",
+  "source_412_sha256": "60be159d02dfb88452a66d75168122f9ac0f08f03270da12f44c38f38b47f5fd"
+}

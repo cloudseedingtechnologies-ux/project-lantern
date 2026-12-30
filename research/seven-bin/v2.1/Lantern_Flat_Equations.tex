@@ -1,0 +1,85 @@
+% Project Lantern v2.1 | exact tolerance 1/10 | 2026-12-27
+% Formula sheet accompanying Lantern_Flat_v2_1.tex. Assumptions and proofs in the note.
+% All polynomial moments use exact arithmetic or enclosures. Real-RAM operation counts.
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\DD}{\overline D}
+\newcommand{\NN}{\overline N}
+\newcommand{\cp}{\mathcal C}
+\newcommand{\RN}{\operatorname{RN}}
+\newcommand{\V}{\mathcal V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\bit}{\operatorname{bitlen}}
+\newcommand{\gapline}{\vfil{\color[gray]{.71}\hrule height .38pt}\vfil}
+\newcommand{\row}[1]{\setbox0=\hbox{$\displaystyle #1$}\ifdim\wd0>\linewidth\errmessage{Equation too wide}\fi\hbox to\linewidth{\hfil\box0\hfil}\vfil}
+\newcommand{\hero}[1]{{\fontsize{14.4}{17}\selectfont\row{#1}}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-2pt\relax{\offinterlineskip
+\fontsize{12}{14}\selectfont\vfil
+\hero{s_i=x^\top k_i-\xi\in[-1,1],\quad w_i=\frac{e^{s_i}}{\sum_j e^{s_j}},\quad y=\sum_i w_i v_i,\quad
+ z\in\mathcal F,\quad\varepsilon=\tfrac1{10},\quad\n\cdot=\n\cdot_2}
+\hero{p(s)=\frac{1024+1112s+469s^2}{1024},\qquad
+ \frac{14}{15}=L\le e^{-s}p(s)\le U=\frac{76}{75},\qquad
+ q_i=\frac{p(s_i)}{\sum_j p(s_j)}}
+\hero{\widehat y=\sum_i q_i v_i,\qquad
+ \beta=\frac{2LU}{L^2+U^2}=\frac{2660}{2669},\qquad
+ \eta=\frac{U^2-L^2}{U^2+L^2}=\frac{219}{2669},\qquad
+ |\beta q_i-w_i|\le\eta w_i}
+\hero{\left[\ \forall i,j:\ \langle v_i,v_j\rangle\ge0\quad\land\quad
+ \n{z-\beta\widehat y}\le\tfrac1{128}\n{\beta\widehat y}\ \right]
+ \quad\Longrightarrow\quad\n{z-y}\le\frac{3865}{42704}\n y\le\tfrac1{10}\n y}
+\gapline
+\row{\frac{\mathrm d}{\mathrm d s}\big(e^{-s}p(s)\big)=\frac{e^{-s}}{1024}(2-7s)(67s+44),\qquad
+ s\in\left\{-1,-\frac{44}{67},\frac27,1\right\}\ \Longrightarrow\ 1024p(s)\in\{381,496,1380,2605\}}
+\row{\n{\beta\widehat y-y}^2=\sum_{i,j}(\beta q_i-w_i)(\beta q_j-w_j)\langle v_i,v_j\rangle
+ \le \eta^2\n y^2\qquad(\langle v_i,v_j\rangle\ge0)}
+\row{k_i\in\RR^d,\quad v_i\in\RR^b,\quad
+ \mathcal S_m=\left(\sum_i k_i^\nu(1,v_i,|v_i|,\n{v_i}^2)\right)_{|\nu|\le m},\qquad
+ r_m=\binom{d+m}{m},\qquad M_m=(2b+2)r_m}
+\row{(\widehat D,\widehat N,M,C)=\sum_i p(s_i)(1,v_i,|v_i|,\n{v_i}^2),\quad
+ a=1/U,\quad c=1/L,\quad u=\tfrac12(a+c),\quad h=\tfrac12(c-a)}
+\row{D=\sum_i e^{s_i},\quad N=Dy,\quad
+ D\in[a\widehat D,c\widehat D],\qquad
+ |N-u\widehat N|\le h M,\qquad \sigma^2=C/\widehat D-\n{\widehat y}^2}
+\row{\bigwedge_{D'\in\{a\widehat D,c\widehat D\}}
+ \left[\sum_{j=1}^b\left(|99u\widehat N_j-100D'z_j|+99hM_j\right)^2\le 100(D')^2\n z^2\right]
+ \quad\Longrightarrow\quad \n{z-y}\le\varepsilon\n y}
+\row{R=\frac{c-a}{2\sqrt{ac}}\sigma=\frac{3\sigma}{2\sqrt{1330}},\quad
+ \n{y-\widehat y}\le R,\qquad
+ \n{99\widehat y-100z}+99R\le10\n z\quad\Longrightarrow\quad \n{z-y}\le\varepsilon\n y}
+\gapline
+\row{\mathcal F=\RR^b\ \lor\ (0\in\mathcal F\subset\RR^b,\ |\mathcal F|<\infty),\qquad
+ g(y)=\tfrac1{10}\n y-\operatorname{dist}(y,\mathcal F),\qquad z=\Pi_\mathcal F(w),\quad\n{w-y}\le E}
+\row{\n{z-w}+E\le\tfrac1{10}(\n w-E)\ \Longrightarrow\ \n{z-y}\le\tfrac1{10}\n y,\qquad
+ \n{z-w}+E>\tfrac1{10}(\n w-E)\ \Longrightarrow\ g(y)<\tfrac{11}5 E}
+\row{\sup_{i,n}\max\{\n{x_n},\n{k_i},\n{v_i}\}<\infty,\quad d,b=\Theta(1),\quad
+ \forall n:\ g(y_n)\ge0,\qquad
+ \Pr(g(y_n)\le t)\le A(t^\alpha+n^{-1}),\quad \forall t>0\ (A,\alpha>0)}
+\row{q=\lceil1/\alpha\rceil,\quad p_*=\lceil d(q+1)^2/\alpha\rceil,\quad
+ T\asymp n^{1/(q+1)},\quad C_j=2^{dj},\quad J=\max\{j\ge0:C_j^{q+1}\le T\},\quad E_j=O(2^{-p_*j}+T/n)}
+\row{\mathbb E T_{\rm read}^{\rm indexed}=O\left(1+\sum_{j=1}^J C_j(2^{-p_*\alpha(j-1)}+T^{-1})+T\cdot T^{-1}+n\cdot n^{-1}\right)=O(1),\qquad T_{\rm append}=O(1)}
+\gapline
+\row{k=(+1,-1)^{\times P},\quad v\in\{(0,1),(1,0)\}^{P},\quad t=\#(1,0),\quad x=1,\quad
+ y(t)=\frac{1+(e^2-1)t/P}{1+e^2},\quad
+ Q_{\rm pairs}^{\rm v2}(0)\ge P\left(1-\frac{2}{9(e^2-1)}\right)>0.965P}
+\row{u_0=2^{-133},\quad y/u_0=\tfrac14(18,17,13,3,3)+s e_1,\quad0<|s|\le\tfrac12,\quad z\in\FF_{\rm BF16}^5,\qquad
+ \n{z-y}\le\tfrac1{10}\n y\ \Longrightarrow\ z_1/u_0=\tfrac{9+\operatorname{sgn}s}{2}}
+\row{m=2^k,\quad M_*=16m^2,\quad
+ \sum_{i=0}^m c_i t^i=\prod_{\ell=1}^m\left(t-1-\frac{\ell}{M_*}\right),\quad
+ k_i^\pm=\frac14+\frac{i}{2m}\pm\frac{c_i}{(64M_*)^m},\quad x_j=\frac{m(2j+1)}{M_*}}
+\row{h_\pm=(9\pm1)/2,\qquad
+ (v_{i,r}^\pm/u_0)_{r=1}^4=\big((h_\pm,4,3,1,1)^{\times3},(h_\pm,5,4,0,0)\big),\qquad
+ s(x)=\frac{\sum_i(e^{xk_i^+}-e^{xk_i^-})}{2\sum_i(e^{xk_i^+}+e^{xk_i^-})}}
+\row{n=8(m+1),\qquad\operatorname{sgn}s(x_j)=(-1)^{m-j},\quad
+ j\sim\mathrm{Unif}\{0,\ldots,m\},\qquad K(T)\le2^{O((T+1)^2)}
+ \quad\Longrightarrow\quad \mathbb E T_{\rm read}^{\rm comparison}=\Omega(\sqrt{\log n})}
+\vfil}
+\end{document}

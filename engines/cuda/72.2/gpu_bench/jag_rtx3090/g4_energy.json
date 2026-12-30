@@ -1,0 +1,57 @@
+{
+  "gpu": "host-a RTX 3090",
+  "energy_scope": "GPU_BOARD_ONLY_NVIDIA_SMI",
+  "rows": [
+    {
+      "mode": "Dense_FP64_32K_B16",
+      "B": 16,
+      "P": 256,
+      "T": 32772,
+      "iters": 530,
+      "elapsed_s": 5.0446,
+      "heads_total": 8480,
+      "heads_per_s": 1681.01,
+      "pages_skipped_pct": 0.0,
+      "mean_board_power_W": 196.4,
+      "max_temp_C": 58.8,
+      "board_energy_J": 990.77,
+      "mJ_per_certified_head": 116.836,
+      "J_per_1000_heads": 116.836,
+      "power_samples": 53
+    },
+    {
+      "mode": "B5_Full_Certified_32K_B16",
+      "B": 16,
+      "P": 256,
+      "T": 32772,
+      "iters": 20,
+      "elapsed_s": 6.346,
+      "heads_total": 320,
+      "heads_per_s": 50.43,
+      "pages_skipped_pct": 0.0,
+      "mean_board_power_W": 168.44,
+      "max_temp_C": 58.2,
+      "board_energy_J": 1068.92,
+      "mJ_per_certified_head": 3340.378,
+      "J_per_1000_heads": 3340.378,
+      "power_samples": 77
+    },
+    {
+      "mode": "B5_C2Skip_Certified_32K_B16",
+      "B": 16,
+      "P": 256,
+      "T": 32772,
+      "iters": 30,
+      "elapsed_s": 5.591,
+      "heads_total": 480,
+      "heads_per_s": 85.85,
+      "pages_skipped_pct": 91.41,
+      "mean_board_power_W": 166.6,
+      "max_temp_C": 58.8,
+      "board_energy_J": 931.48,
+      "mJ_per_certified_head": 1940.577,
+      "J_per_1000_heads": 1940.577,
+      "power_samples": 65
+    }
+  ]
+}

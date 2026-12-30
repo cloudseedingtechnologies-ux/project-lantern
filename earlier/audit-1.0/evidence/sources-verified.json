@@ -1,0 +1,132 @@
+{
+  "V71_CODEX_HANDOFF_NOTE.md": {
+    "sha256": "360cd5eb4c9ad286ab05ede28d4986a4515b1b40b537cd86e6fa3df26eb2b1e9",
+    "bytes": 18389
+  },
+  "Lantern_V71_Frozen_2026-12-26.zip.sha256": {
+    "sha256": "6ee337361fc0adeec12874037cb9dc96cc08c4a9035e65defc4a8f04f1e4e8f2",
+    "bytes": 100,
+    "sidecar_matches": true
+  },
+  "Lantern_V71_Frozen_2026-12-26.zip": {
+    "sha256": "b39cd25df54d70cda138747613eca3f9f8c6d9aa2fd1204a28ef14dc4e460c1e",
+    "bytes": 84168,
+    "crc_ok": true,
+    "members": 11,
+    "manifest_entries": 10,
+    "coverage": "exact",
+    "files": {
+      "v71_suite/Lantern_V71_Pipeline_Report.md": "0a920acaef6f671c18ebe0250c196fdc1e5158eaa3323c86b27fffb0752f257d",
+      "v71_suite/PROOFS_V71.md": "fe869fff2d2e8a21c6eea29cfa9ef671d9dec88aa992dfd86dab243f1f4135b1",
+      "v71_suite/benchmark_v71.py": "b24af03c6f47357741ce89a0c2362ea3360139fdd656bee37748f885575a0bbb",
+      "v71_suite/lantern_v71.cpp": "1f1b1d93ddd0fdfe23227923c44c6f71fd7c4c5eb4c5b1733ac5b5b5c85d737e",
+      "v71_suite/lantern_v71_core.hpp": "88c8ba41b862c7c78f50feec895947f73809ec9c77577b6d842c3bf6e2de5fd0",
+      "v71_suite/lantern_v71_io.hpp": "53e61e144becbf8a0e4b8f5b198554611d17a842a95ebab524511ec0189333e4",
+      "v71_suite/replay_v71.sh": "6fb5bceb45646236aaced10b19c6cdfce999db842690b2ff2c2564fb76e10295",
+      "v71_suite/results/v71_benchmark_receipt.json": "d36457aba01cee27aa3dc9015d834fc6eae3e31fea9016ca67a9b757ac7d3cc4",
+      "v71_suite/results/v71_deterministic_receipt.json": "e5d27fa8c243e866e64280c9f2baca7f7ccca29d849666399fb89423aba97454",
+      "v71_suite/verify_v71.py": "cbce484c77b395f967f706964e959b55dccf74098654ac69fe63096fdb26dc3c"
+    }
+  },
+  "Lantern_Eight_Stars-20261227T064803Z-7e7b56f5aa278af1.zip.sha256": {
+    "sha256": "b2407c61dc3371c5e5f9bc9a87438fe85a46650da30a7045b801f1f40c57b62d",
+    "bytes": 124,
+    "sidecar_matches": true
+  },
+  "Lantern_Eight_Stars-20261227T064803Z-7e7b56f5aa278af1.zip": {
+    "sha256": "356136ca26355d05400f8e03ff74ee52732b0f7865350ad186800cb026feeb14",
+    "bytes": 2366353,
+    "crc_ok": true,
+    "members": 9,
+    "manifest_entries": 8,
+    "coverage": "exact",
+    "files": {
+      "HANDOFF.json": "c2ee1d7f74853b9512fb41992d9c84dae2cc0a73b14fc7bfbda3a39b2aefc224",
+      "HANDOFF.md": "9b2b16486675ae77e58175d1e2f71294b6200aa784af06e25d2f34bec25f3c3f",
+      "payload/README.md": "2354c700e0ee0bda87962f25cec0ef2182279fe4db85128c4254a00997ceb01a",
+      "payload/check.py": "5b1ece16e2ba040ec9907cb32df8357925f728c07695e1f04d1da31eb6ba0d6c",
+      "payload/ledger_inputs/399_w140_v68_cleanroom_causal_second_read_heldout_and_window_verifier.py": "325163b158856961d62cab0d0f1860569626ad348eda6899da43ee6c169bdd07",
+      "payload/ledger_inputs/inputs.npz": "d287b8319ebdb5e010f4c5ebdf930bf1cbc5d59314c544ad7958acd36b676647",
+      "payload/observed.json": "ab3e20b5abbd6619b5d36e63369006e97a577170a7feaa48512b13396f3fe47b",
+      "payload/reference.csv": "a37252e88ef2a7d77d080893559e150a0822e71698a0e2229a88572f03e62a0e"
+    }
+  },
+  "Lantern_W141_Clamp_Check.zip": {
+    "sha256": "52a573b013877d57da7ac2f3c593cf477e1d7bd93bc93ff2e35e4eade8baf9cb",
+    "bytes": 37134,
+    "crc_ok": true,
+    "members": 7,
+    "manifest_entries": 6,
+    "coverage": "exact",
+    "files": {
+      "Lantern_W141_Clamp_Check/README.md": "757a8e7bc73369c5f634cc2f685d3f6cad79e3beb73d6f6ed979616c2c96ab46",
+      "Lantern_W141_Clamp_Check/check.cpp": "965b8aced70b53fcc438da10345a98975f104600c192714cbd4c3b78cf091aa5",
+      "Lantern_W141_Clamp_Check/carbon397.hpp": "80be5ba20b96c94893e75bad2e6c359c9b72a6a3ec6dc970195ff2143eb60c3a",
+      "Lantern_W141_Clamp_Check/replay.py": "fe7c1973de19c3f313732f8d213b4674704fd11bd247ec3873aacd5445b1f15b",
+      "Lantern_W141_Clamp_Check/observed/stock.csv": "4ae073c79af8aa356d3216c369e4c5941563e4612672cdcee85c0e6a7b9de6bf",
+      "Lantern_W141_Clamp_Check/observed/reject_clipped.csv": "2fd481439914c5b4bca7e63b54ba6e3692cc0c88fc811f5629f4758db8d7d58f"
+    }
+  },
+  "Carbon_Next.txt": {
+    "sha256": "66947c35c05d7ad5822e609ce375fb7902bd52db474c14b5f1c5c32c1dfdb627",
+    "bytes": 3644
+  },
+  "Lantern_V71_Independent_Replay.zip": {
+    "sha256": "2769b22e13613b105b07c9de361e47f35fbceffc126128f0aaae3bfd50e433cc",
+    "bytes": 203023,
+    "crc_ok": true,
+    "members": 49,
+    "manifest_entries": 48,
+    "coverage": "exact",
+    "files": {
+      "Lantern_V71_Independent_Replay/README.md": "70aadaf90f2757f5ac889a4aa238159018e094128feb0214f5c7843061c28b10",
+      "Lantern_V71_Independent_Replay/Carbon_Next.txt": "66947c35c05d7ad5822e609ce375fb7902bd52db474c14b5f1c5c32c1dfdb627",
+      "Lantern_V71_Independent_Replay/replay.sh": "10fa4c633d8799da2741da64d88f7d386218973d544337945fd4e227dd3fcbad",
+      "Lantern_V71_Independent_Replay/check_carbon.py": "862d37cce209f470399a6977ac44503ee32770e65886adc53c23a59a7a6f0433",
+      "Lantern_V71_Independent_Replay/check_cobalt.py": "9c3a5d96ce950cb644198c50c944f2b2375f5e8762877dd3c78d20d708bb493d",
+      "Lantern_V71_Independent_Replay/ledger.py": "ca9eee45bda8137190f13354fd39fd5a02c15c8935792ea17ad1e8fa7a155c66",
+      "Lantern_V71_Independent_Replay/compare.py": "f20032b1acee967c5d1aa98def831b0f31dadafcbc1df97b5123d8182ef261a9",
+      "Lantern_V71_Independent_Replay/carbon/397_w140_v68_zero_libm_project_lantern_causal_second_read_exact_four_page_window_and_incremental_delta_engine.hpp": "80be5ba20b96c94893e75bad2e6c359c9b72a6a3ec6dc970195ff2143eb60c3a",
+      "Lantern_V71_Independent_Replay/carbon/402_w141_v71_zero_libm_scale_free_certification_spectral_split_padding_gram_and_matched_ledger_engine.hpp": "95aae1a02be5ff72c6d9e707bf22a3db2a7b8f2c926e4920376aa8db2f03f62b",
+      "Lantern_V71_Independent_Replay/carbon/403_w141_v71_lantern_scale_free_certification_four_layer_direct_io_and_ledger_cli_profiler.cpp": "cfffecf1022113fcb82d3df0a36664c42e623e888c841910822f23913478e712",
+      "Lantern_V71_Independent_Replay/carbon/404_w141_v71_cleanroom_scale_free_four_layer_and_matched_ledger_verifier.py": "a0ff69e13d6f0bd949c7c52c43b2bb39c36b4c7bb881780a9e9939f5e7993cf1",
+      "Lantern_V71_Independent_Replay/carbon/405_carbon_w141_v71_project_lantern_scale_free_certification_and_matched_ledger_receipt.json": "e76119737b71e816f4e39c6516fd4b8d3fe6f8f828139ca2cd1cc969e47d7d60",
+      "Lantern_V71_Independent_Replay/carbon/406_START_HERE_WAVE141_V71_PROJECT_LANTERN_SCALE_FREE_CERTIFICATION_ONE_SEVENTH_THRESHOLD_AND_MATCHED_LEDGER_REPORT.md": "be4c7bf778a78216d8b6198a8f0b8786ca47b2fa0d446ca7ed4c19ac8f3603f4",
+      "Lantern_V71_Independent_Replay/cobalt/lantern_v71.cpp": "1f1b1d93ddd0fdfe23227923c44c6f71fd7c4c5eb4c5b1733ac5b5b5c85d737e",
+      "Lantern_V71_Independent_Replay/cobalt/lantern_v71_core.hpp": "88c8ba41b862c7c78f50feec895947f73809ec9c77577b6d842c3bf6e2de5fd0",
+      "Lantern_V71_Independent_Replay/cobalt/lantern_v71_io.hpp": "53e61e144becbf8a0e4b8f5b198554611d17a842a95ebab524511ec0189333e4",
+      "Lantern_V71_Independent_Replay/notes/COBALT_README.md": "7fc18ba43ca8aa04e8383b702c103ba291f24be360271e9249b4e1401a3db269",
+      "Lantern_V71_Independent_Replay/observed/carbon.csv": "3c477961f28aa1204ed088e9f781db0d84c820887ab2e4ecf6758260df15e118",
+      "Lantern_V71_Independent_Replay/observed/cobalt.csv": "f4435d13d8296a1c64a2703e1f5eb685d1895080d92a80a9797c73e2f7d69855",
+      "Lantern_V71_Independent_Replay/observed/debug.json": "ff140c42fa562cec590bdcb69907f9aba2f37f888150c44cdfa5f719b12f278d",
+      "Lantern_V71_Independent_Replay/observed/fast.json": "ff140c42fa562cec590bdcb69907f9aba2f37f888150c44cdfa5f719b12f278d",
+      "Lantern_V71_Independent_Replay/observed/ledger_comparison.csv": "e44d1420676b1eba06430d1946a124583a613cf2a754f5d2aacdd42c2eaf6377",
+      "Lantern_V71_Independent_Replay/observed/opt.log": "0720d7441bd80bfd90aad60b329c020cdbd73bf513740d3c817d9cc664d0671a",
+      "Lantern_V71_Independent_Replay/observed/py.log": "0720d7441bd80bfd90aad60b329c020cdbd73bf513740d3c817d9cc664d0671a",
+      "Lantern_V71_Independent_Replay/observed/san_off.json": "ff140c42fa562cec590bdcb69907f9aba2f37f888150c44cdfa5f719b12f278d",
+      "Lantern_V71_Independent_Replay/ledger/archive0.json": "539d3a5ede52f55798caef00a08991eae3387718baa484fb0012e7363f7a6797",
+      "Lantern_V71_Independent_Replay/ledger/archive1.json": "8368a6951b23aa9f25fd3d553d843731fb6fa252a63094cb50de848c389bd8c5",
+      "Lantern_V71_Independent_Replay/ledger/archive2.json": "f41c32df2f2f7619a80909782a4fcc63487d94daea646d16cc6ebae794311dca",
+      "Lantern_V71_Independent_Replay/ledger/archive3.json": "db382f9140332a5a5c0e8a7789be573fc279fc67f76f4bd1b52f775ccebad274",
+      "Lantern_V71_Independent_Replay/ledger/archive4.json": "c5ad4ab26aad827a7f8f9f6a2aba6a127236d54964db6f730408128e5782581b",
+      "Lantern_V71_Independent_Replay/ledger/archive5.json": "7b6c2baad25c6a3df17a195bb90618c5b907ef853fb3bddb8fbe951aada99f3a",
+      "Lantern_V71_Independent_Replay/ledger/archive6.json": "8b105bc58ffca9229c4890c4f1ba77b17d717bb6aa14d72a0fcec893f1a234bd",
+      "Lantern_V71_Independent_Replay/ledger/archive7.json": "4df42b69cf076850236740f71754edf688f61efc9a937f50a574c7dd95c4685e",
+      "Lantern_V71_Independent_Replay/ledger/archive8.json": "ebc2b69df2462653ab3ad9d14ee2cab4f1c69aaa231a696aefcf082a624674e5",
+      "Lantern_V71_Independent_Replay/ledger/hint.json": "1ece6c1313f3a3d3975b91e33b272cf0d8f3e3b90e22cc21b089b40bda1f3949",
+      "Lantern_V71_Independent_Replay/ledger/next.json": "d5718ad3f09ed28822c6d49c6dd5bea3a5c973b23a9420fb1bd15e812cb752d0",
+      "Lantern_V71_Independent_Replay/ledger/prev.json": "4be6133fc84f9eaca2740803950d10230699e86429cc70bc1f9dbb38f1e7625a",
+      "Lantern_V71_Independent_Replay/ledger/sc-30.json": "4df42b69cf076850236740f71754edf688f61efc9a937f50a574c7dd95c4685e",
+      "Lantern_V71_Independent_Replay/ledger/sc12.json": "4df42b69cf076850236740f71754edf688f61efc9a937f50a574c7dd95c4685e",
+      "Lantern_V71_Independent_Replay/ledger/unseen0.json": "e7f9579a4341fed100449f3ddae25ad9de54ba74c1c764f74a5077885468f1c8",
+      "Lantern_V71_Independent_Replay/ledger/unseen1.json": "f9b8527b436555d12723b99d8ff6bb7a05bff8f32ce4570b5607a7d174684b28",
+      "Lantern_V71_Independent_Replay/ledger/unseen2.json": "9a982346c4475004fd79e9dd34b994eb5403578db235af3f1ed6304e247e0c8d",
+      "Lantern_V71_Independent_Replay/ledger/unseen3.json": "32d85b72db09cb1b3c34828532574d612cd1780d6abeec2134c3eb31c30c4932",
+      "Lantern_V71_Independent_Replay/ledger/unseen4.json": "42504d88022b3a3df2ec0eb50d2e357998e6867856aa0e31bde43f7a64a3e2ae",
+      "Lantern_V71_Independent_Replay/ledger/unseen5.json": "085f3b989aaedb374134ac68f9e39e36af7477bf7f9fca393b42e2b45a8887c9",
+      "Lantern_V71_Independent_Replay/ledger/unseen6.json": "f65118397c1b4f14b558e35226e5115d475722d2f4f1e4a5615756672c7e3341",
+      "Lantern_V71_Independent_Replay/ledger/unseen7.json": "83611ecbde23dbfb77f0d256e82ed0e062cd4f063d0d2ead1effec787700ded1",
+      "Lantern_V71_Independent_Replay/ledger/unseen8.json": "760584905183c2a48034411527bca4f2dbefcc70e2e36a8e5d91deb1d212cad9"
+    }
+  }
+}

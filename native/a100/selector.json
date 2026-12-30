@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "bitonic_comparators": 2872320,
+    "heads": 102,
+    "less_than_28": 13,
+    "picks": 32920,
+    "scan_slots_lower": 33677160
+  },
+  "mask_based_model": [
+    {
+      "bitonic_comparators": 732160,
+      "heads": 26,
+      "layer": 0,
+      "less_than_28": 3,
+      "picks": 5971,
+      "scan_slots_lower": 6108333
+    },
+    {
+      "bitonic_comparators": 140800,
+      "heads": 5,
+      "layer": 7,
+      "less_than_28": 1,
+      "picks": 785,
+      "scan_slots_lower": 803055
+    },
+    {
+      "bitonic_comparators": 732160,
+      "heads": 26,
+      "layer": 14,
+      "less_than_28": 3,
+      "picks": 10227,
+      "scan_slots_lower": 10462221
+    },
+    {
+      "bitonic_comparators": 647680,
+      "heads": 23,
+      "layer": 21,
+      "less_than_28": 5,
+      "picks": 4985,
+      "scan_slots_lower": 5099655
+    },
+    {
+      "bitonic_comparators": 619520,
+      "heads": 22,
+      "layer": 27,
+      "less_than_28": 1,
+      "picks": 10952,
+      "scan_slots_lower": 11203896
+    }
+  ],
+  "synthetic": {
+    "agreed": 3791,
+    "equal_max_picked": [
+      16
+    ],
+    "fp32_picks": 8,
+    "picks": 13813,
+    "reassociated_picks": 3,
+    "sha": "eb88203311381c40e2bd8a71bdd720bb1e4e63820ec37ef1ba7a9ccbda1e461a",
+    "tests": 3791
+  }
+}

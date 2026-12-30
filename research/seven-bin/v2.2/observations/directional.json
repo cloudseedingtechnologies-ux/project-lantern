@@ -1,0 +1,356 @@
+{
+  "containment_checks": 5184,
+  "counts": {
+    "initial": {
+      "calls": 864,
+      "d63": 659,
+      "d63_accurate": 849,
+      "d64": 725,
+      "d64_accurate": 849,
+      "d66": 732,
+      "d66_accurate": 849
+    },
+    "initial_coherent": {
+      "calls": 288,
+      "d63": 288,
+      "d63_accurate": 288,
+      "d64": 288,
+      "d64_accurate": 288,
+      "d66": 288,
+      "d66_accurate": 288
+    },
+    "initial_g0": {
+      "calls": 144,
+      "d63": 144,
+      "d63_accurate": 144,
+      "d64": 144,
+      "d64_accurate": 144,
+      "d66": 144,
+      "d66_accurate": 144
+    },
+    "initial_g1": {
+      "calls": 144,
+      "d63": 139,
+      "d63_accurate": 144,
+      "d64": 144,
+      "d64_accurate": 144,
+      "d66": 144,
+      "d66_accurate": 144
+    },
+    "initial_g16": {
+      "calls": 144,
+      "d63": 60,
+      "d63_accurate": 129,
+      "d64": 72,
+      "d64_accurate": 129,
+      "d66": 72,
+      "d66_accurate": 129
+    },
+    "initial_g2": {
+      "calls": 144,
+      "d63": 134,
+      "d63_accurate": 144,
+      "d64": 143,
+      "d64_accurate": 144,
+      "d66": 144,
+      "d66_accurate": 144
+    },
+    "initial_g4": {
+      "calls": 144,
+      "d63": 106,
+      "d63_accurate": 144,
+      "d64": 130,
+      "d64_accurate": 144,
+      "d66": 130,
+      "d66_accurate": 144
+    },
+    "initial_g8": {
+      "calls": 144,
+      "d63": 76,
+      "d63_accurate": 144,
+      "d64": 92,
+      "d64_accurate": 144,
+      "d66": 98,
+      "d66_accurate": 144
+    },
+    "initial_n128": {
+      "calls": 216,
+      "d63": 168,
+      "d63_accurate": 216,
+      "d64": 180,
+      "d64_accurate": 216,
+      "d66": 181,
+      "d66_accurate": 216
+    },
+    "initial_n256": {
+      "calls": 216,
+      "d63": 159,
+      "d63_accurate": 213,
+      "d64": 173,
+      "d64_accurate": 213,
+      "d66": 177,
+      "d66_accurate": 213
+    },
+    "initial_n512": {
+      "calls": 216,
+      "d63": 140,
+      "d63_accurate": 204,
+      "d64": 156,
+      "d64_accurate": 204,
+      "d66": 158,
+      "d66_accurate": 204
+    },
+    "initial_n64": {
+      "calls": 216,
+      "d63": 192,
+      "d63_accurate": 216,
+      "d64": 216,
+      "d64_accurate": 216,
+      "d66": 216,
+      "d66_accurate": 216
+    },
+    "initial_paired": {
+      "calls": 288,
+      "d63": 157,
+      "d63_accurate": 273,
+      "d64": 201,
+      "d64_accurate": 273,
+      "d66": 203,
+      "d66_accurate": 273
+    },
+    "initial_signed": {
+      "calls": 288,
+      "d63": 214,
+      "d63_accurate": 288,
+      "d64": 236,
+      "d64_accurate": 288,
+      "d66": 241,
+      "d66_accurate": 288
+    },
+    "plain": {
+      "calls": 432,
+      "d63": 270,
+      "d63_accurate": 399,
+      "d64": 298,
+      "d64_accurate": 402,
+      "d66": 307,
+      "d66_accurate": 401
+    },
+    "plain_coherent": {
+      "calls": 144,
+      "d63": 140,
+      "d63_accurate": 144,
+      "d64": 144,
+      "d64_accurate": 144,
+      "d66": 144,
+      "d66_accurate": 144
+    },
+    "plain_g0": {
+      "calls": 72,
+      "d63": 72,
+      "d63_accurate": 72,
+      "d64": 72,
+      "d64_accurate": 72,
+      "d66": 72,
+      "d66_accurate": 72
+    },
+    "plain_g1": {
+      "calls": 72,
+      "d63": 60,
+      "d63_accurate": 72,
+      "d64": 70,
+      "d64_accurate": 72,
+      "d66": 72,
+      "d66_accurate": 72
+    },
+    "plain_g16": {
+      "calls": 72,
+      "d63": 20,
+      "d63_accurate": 48,
+      "d64": 24,
+      "d64_accurate": 48,
+      "d66": 24,
+      "d66_accurate": 48
+    },
+    "plain_g2": {
+      "calls": 72,
+      "d63": 51,
+      "d63_accurate": 72,
+      "d64": 56,
+      "d64_accurate": 72,
+      "d66": 61,
+      "d66_accurate": 72
+    },
+    "plain_g4": {
+      "calls": 72,
+      "d63": 42,
+      "d63_accurate": 72,
+      "d64": 48,
+      "d64_accurate": 72,
+      "d66": 48,
+      "d66_accurate": 72
+    },
+    "plain_g8": {
+      "calls": 72,
+      "d63": 25,
+      "d63_accurate": 63,
+      "d64": 28,
+      "d64_accurate": 66,
+      "d66": 30,
+      "d66_accurate": 65
+    },
+    "plain_n128": {
+      "calls": 216,
+      "d63": 139,
+      "d63_accurate": 200,
+      "d64": 156,
+      "d64_accurate": 201,
+      "d66": 161,
+      "d66_accurate": 201
+    },
+    "plain_n512": {
+      "calls": 216,
+      "d63": 131,
+      "d63_accurate": 199,
+      "d64": 142,
+      "d64_accurate": 201,
+      "d66": 146,
+      "d66_accurate": 200
+    },
+    "plain_paired": {
+      "calls": 144,
+      "d63": 39,
+      "d63_accurate": 111,
+      "d64": 54,
+      "d64_accurate": 114,
+      "d66": 61,
+      "d66_accurate": 113
+    },
+    "plain_signed": {
+      "calls": 144,
+      "d63": 91,
+      "d63_accurate": 144,
+      "d64": 100,
+      "d64_accurate": 144,
+      "d66": 102,
+      "d66_accurate": 144
+    },
+    "two_cell": {
+      "calls": 432,
+      "d63": 299,
+      "d63_accurate": 427,
+      "d64": 320,
+      "d64_accurate": 427,
+      "d66": 331,
+      "d66_accurate": 428
+    },
+    "two_cell_coherent": {
+      "calls": 144,
+      "d63": 127,
+      "d63_accurate": 144,
+      "d64": 129,
+      "d64_accurate": 144,
+      "d66": 131,
+      "d66_accurate": 144
+    },
+    "two_cell_g0": {
+      "calls": 72,
+      "d63": 72,
+      "d63_accurate": 72,
+      "d64": 72,
+      "d64_accurate": 72,
+      "d66": 72,
+      "d66_accurate": 72
+    },
+    "two_cell_g1": {
+      "calls": 72,
+      "d63": 67,
+      "d63_accurate": 72,
+      "d64": 70,
+      "d64_accurate": 72,
+      "d66": 71,
+      "d66_accurate": 72
+    },
+    "two_cell_g16": {
+      "calls": 72,
+      "d63": 7,
+      "d63_accurate": 69,
+      "d64": 9,
+      "d64_accurate": 69,
+      "d66": 11,
+      "d66_accurate": 69
+    },
+    "two_cell_g2": {
+      "calls": 72,
+      "d63": 63,
+      "d63_accurate": 72,
+      "d64": 67,
+      "d64_accurate": 72,
+      "d66": 69,
+      "d66_accurate": 72
+    },
+    "two_cell_g4": {
+      "calls": 72,
+      "d63": 54,
+      "d63_accurate": 72,
+      "d64": 59,
+      "d64_accurate": 71,
+      "d66": 61,
+      "d66_accurate": 72
+    },
+    "two_cell_g8": {
+      "calls": 72,
+      "d63": 36,
+      "d63_accurate": 70,
+      "d64": 43,
+      "d64_accurate": 71,
+      "d66": 47,
+      "d66_accurate": 71
+    },
+    "two_cell_n128": {
+      "calls": 216,
+      "d63": 152,
+      "d63_accurate": 212,
+      "d64": 165,
+      "d64_accurate": 213,
+      "d66": 168,
+      "d66_accurate": 213
+    },
+    "two_cell_n512": {
+      "calls": 216,
+      "d63": 147,
+      "d63_accurate": 215,
+      "d64": 155,
+      "d64_accurate": 214,
+      "d66": 163,
+      "d66_accurate": 215
+    },
+    "two_cell_paired": {
+      "calls": 144,
+      "d63": 64,
+      "d63_accurate": 139,
+      "d64": 76,
+      "d64_accurate": 139,
+      "d66": 81,
+      "d66_accurate": 140
+    },
+    "two_cell_signed": {
+      "calls": 144,
+      "d63": 108,
+      "d63_accurate": 144,
+      "d64": 115,
+      "d64_accurate": 144,
+      "d66": 119,
+      "d66_accurate": 144
+    }
+  },
+  "neighbor_checks": 331776,
+  "observed_max_radical_input_bits": 1025,
+  "receipt_sha256": "0af44cfe60529377157339ea9b76b2a7d6b43681b63ea1d2f810027e4e7a89f3",
+  "slots": {
+    "d63": 302231,
+    "d64": 480656,
+    "d66": 1063511
+  },
+  "unexpected_false_certificates": 0
+}

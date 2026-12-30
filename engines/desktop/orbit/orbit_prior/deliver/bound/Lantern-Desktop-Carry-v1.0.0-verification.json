@@ -1,0 +1,109 @@
+{
+  "archive": {
+    "archive": "Lantern-Desktop-Carry-v1.0.0.zip",
+    "crc": "PASS",
+    "manifest_sha256": "ef926c1ed3a7d995ce5d5163737f02d8895862c7146f191e141fd86356c705bb",
+    "members": 1049,
+    "reopened_and_extracted": "PASS",
+    "sha256": "25315e749b21191d702c2909ff1ed3a3acd447b327073cb51abdea91a31b8b40",
+    "size": 82582010,
+    "verified_internal_hashes": 1048
+  },
+  "artifact": "Lantern-Desktop-Carry-v1.0.0",
+  "command": "python3 -IBS replay.py --full --jobs 1 --out ../new-check",
+  "environment": "Codex Cloud, synthetic CPU, Python standard library",
+  "limit": "Inclusive 10% relative L2 on actual BF16 vectors. No deployment result. V72 HOLD, 407 quarantined, #426 paused.",
+  "replays": [
+    {
+      "artifacts": 179,
+      "commands": 42,
+      "elapsed_s": 1832.032,
+      "jobs": 2,
+      "platform": "Linux",
+      "proof_sha256": "53dbccabe774b90ee272af84f49a8f41752505e1f820ba1567e5f0ab6605bcdb",
+      "python": "3.12.14",
+      "scope": [
+        "history",
+        "controls",
+        "first",
+        "second",
+        "witness",
+        "third"
+      ],
+      "status": "PASS",
+      "stored_decisions": 1124390,
+      "table_matches": 6
+    },
+    {
+      "artifacts": 24,
+      "commands": 20,
+      "elapsed_s": 326.93,
+      "jobs": 1,
+      "platform": "Linux",
+      "proof_sha256": "809bace44857699cbad20ef6fdcd5b874be0cf2f81265d1caf0f4c702f2cda43",
+      "python": "3.13.5",
+      "scope": [
+        "third"
+      ],
+      "status": "PASS",
+      "stored_decisions": 1124390,
+      "table_matches": 6
+    }
+  ],
+  "report_sha256": "e5c65c43a0f2e2d38aeb1c8c474d2781438de6a2c7b58857e3fd155ced1e8d8c",
+  "results": {
+    "Carry": {
+      "calls": 61499,
+      "credits": 11091341,
+      "deliver": 59379,
+      "excluded": 2116,
+      "held": 4,
+      "nonnearest": 1020,
+      "prep": 312403053,
+      "zero_sign_only": 99
+    },
+    "Prism": {
+      "calls": 61499,
+      "credits": 10924407,
+      "deliver": 59375,
+      "excluded": 2048,
+      "held": 76,
+      "nonnearest": 1020,
+      "prep": 300574789,
+      "zero_sign_only": 99
+    },
+    "Quartz": {
+      "calls": 61499,
+      "credits": 26574013,
+      "deliver": 58957,
+      "excluded": 1602,
+      "held": 940,
+      "nonnearest": 1020,
+      "prep": 270048408,
+      "zero_sign_only": 16
+    },
+    "Split": {
+      "calls": 61499,
+      "credits": 11225069,
+      "deliver": 59381,
+      "excluded": 2118,
+      "held": 0,
+      "nonnearest": 1020,
+      "prep": 312403053,
+      "zero_sign_only": 99
+    },
+    "Wedge": {
+      "calls": 61499,
+      "credits": 27422341,
+      "deliver": 59268,
+      "excluded": 1940,
+      "held": 291,
+      "nonnearest": 1020,
+      "prep": 324133899,
+      "zero_sign_only": 33
+    }
+  },
+  "scope": "Two key ticks, 544 query pairs, four BF16 outputs. Split is a retrospective change. Includes deliberately related test cases.",
+  "sidecar_sha256": "3f5d008858cc165fb32ac4fb0e42e6423537118fac4b373f5433cd9950413040",
+  "verification": "PASS"
+}

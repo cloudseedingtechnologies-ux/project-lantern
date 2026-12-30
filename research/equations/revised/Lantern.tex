@@ -1,0 +1,100 @@
+% Project Lantern | Constellation Crew | 2026-12-27
+% Standalone pdfLaTeX. One causal attention head on stored inputs.
+% Arithmetic operation counts use a unit-cost real RAM with exp and sqrt.
+% Vector minima, maxima and absolute values are componentwise.
+% All uncertainty radii are nonnegative. Finite representable vectors only.
+% n is context length. The append-only summary scheme is a proposed construction.
+% The bounded pass can abstain. Dense fallback has a separate linear cost.
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=23pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\PP}{\mathcal P_n}
+\newcommand{\B}{\mathcal B}
+\newcommand{\zret}{\operatorname{RN}_{\FF}}
+\newcommand{\DD}{\overline D}
+\newcommand{\NN}{\overline N}
+\newcommand{\VC}{\mathcal V_\iota}
+\newcommand{\gapline}{\vfil{\color[gray]{.71}\hrule height .38pt}\vfil}
+\newcommand{\row}[1]{\hbox to\linewidth{\hss$\displaystyle #1$\hss}\vfil}
+\newcommand{\hero}[1]{{\fontsize{15.3}{18}\selectfont\row{#1}}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-2pt\relax{\offinterlineskip
+\fontsize{12.2}{14.5}\selectfont
+\vfil
+\hero{w_i=e^{x^\top k_i-\xi},\qquad (D,N)=\sum_{i=1}^{n}w_i(1,v_i),\qquad
+y=\frac{N}{D},\qquad \varepsilon=\frac1{10},\qquad z\in\FF^d,\quad\norm{\cdot}=\norm{\cdot}_2}
+\hero{\norm{y-z}\le\varepsilon\norm{y}
+\quad\Longleftrightarrow\quad
+\norm{99N-100Dz}\le10D\norm{z}}
+\hero{\max_{(s,e)\in\VC}\Big\{\norm{99m_\iota(s)-100D_{s,e}z}
++99r_\iota(s)-10D_{s,e}\norm{z}\Big\}\le0
+\quad\Longrightarrow\quad \norm{y-z}\le\tfrac1{10}\norm{y}}
+\hero{B,d=\Theta(1),\quad\big(\forall n\ge1:\ \mathsf C_8(z_n)\big)\quad\Longrightarrow\quad\sup_{n\ge1}T_{\rm dec}(n)<\infty}
+\gapline
+\row{x,k_i,v_i\in\RR^d,\quad \xi\in\RR,\quad
+\iota\in\{0,8\},\quad
+ D=D_{s,e}=\DD+s+e,\qquad N=m_\iota(s)+f,\qquad \norm f\le r_\iota(s)}
+\row{(I_0,m_0(s),r_0(s))=([0,R^+],\NN,E+sv_*),\qquad
+ (I_8,m_8(s),r_8(s))=([-h_8,h_8],\NN+s c_v,E+V_8^+)}
+\row{\mathcal Q_\iota=I_\iota\times[-E_D,E_D],\quad
+(s,e)\in\mathcal Q_\iota,\quad
+\VC=\{\min I_\iota,\max I_\iota\}\times\{-E_D,E_D\},\quad
+\DD+\min I_\iota-E_D>0}
+\row{X_{s,e}=\norm{99m_\iota(s)-100D_{s,e}z}^{2},\quad
+Y_s=99^2r_\iota(s)^2,\qquad
+H_{s,e}=100D_{s,e}^2\norm z^2-X_{s,e}-Y_s}
+\row{\mathsf C_\iota(z):=\big[\DD+\min I_\iota>E_D\big]\land\bigwedge_{(s,e)\in\VC}
+ \big[H_{s,e}\ge0\ \land\ H_{s,e}^{2}\ge4X_{s,e}Y_s\big],\qquad
+\norm{z-y}\le E_{\rm out},\ \ 11E_{\rm out}\le\norm z\ \Longrightarrow\ \norm{z-y}\le\varepsilon\norm y}
+\gapline
+\row{B,n\in\mathbb N_{>0},\quad P_j(n)=\{1\le i\le n:i\equiv j\pmod B\},\quad
+ \PP=\{P_j(n):0\le j<B\}\setminus\{\varnothing\},\qquad [n]=\bigsqcup_{P\in\PP}P}
+\row{S_P=\bigg(n_P,\ \sum_{i\in P} k_i,\ \sum_{i\in P}v_i,\ \sum_{i\in P}\norm{v_i}^2,\ 
+ \min_{i\in P} k_i,\ \max_{i\in P} k_i\bigg),\qquad n_P=|P|,\quad S_{P\sqcup Q}=S_P\oplus S_Q}
+\row{\oplus=(+,+,+,+,\min,\max),\qquad
+(\bar k_P,\bar v_P)=\frac1{n_P}\sum_{i\in P}(k_i,v_i),\quad
+\sigma_P^2=\frac1{n_P}\sum_{i\in P}\norm{v_i}^2-\norm{\bar v_P}^2}
+\row{\rho_{P,j}=\max_{i\in P}|k_{ij}-\bar k_{P,j}|,\qquad
+b_P=|x|^\top\rho_P,\qquad
+t_i=x^\top(k_i-\bar k_P),\quad |t_i|\le b_P,\quad \sum_{i\in P}t_i=0}
+\row{a_P=n_P e^{x^\top\bar k_P-\xi},\quad
+(D_P,N_P)=\sum_{i\in P}w_i(1,v_i),\quad
+a_P\le D_P\le a_P\cosh b_P,\quad
+\norm{N_P-D_P\bar v_P}\le a_P\sigma_P\sinh b_P}
+\row{h_P=\tfrac12a_P(\cosh b_P-1),\quad
+h_8=\sum_P h_P,\qquad
+(D^\circ,N^\circ)=\sum_P(a_P+h_P)(1,\bar v_P),\qquad
+s=D-D^\circ\in[-h_8,h_8]}
+\row{|\DD-D^\circ|\le E_D,\quad \norm{\NN-N^\circ}\le E,\qquad
+V_8^+=\sum_P\big(a_P\sigma_P\sinh b_P+h_P\norm{\bar v_P-c_v}\big),\quad
+\norm{N-\NN-s c_v}\le E+V_8^+}
+\gapline
+\row{E=E_D=V_8^+=0,\quad
+y(s)=\frac{\NN+s c_v}{\DD+s},\qquad
+y_\pm=y(\pm h_8),\quad b_\pm=\norm{y_\pm}>0,\quad 0\le h_8<\DD}
+\row{z_*=\frac{b_-y_++b_+y_-}{b_-+b_+},\qquad
+ t_*=\frac{\norm{y_+-y_-}}{b_-+b_+}<1\quad\Longrightarrow\quad
+ t_*=\min_{u\in\RR^d}\max_{|s|\le h_8}\frac{\norm{u-y(s)}}{\norm{y(s)}},\qquad z=\zret(z_*)}
+\row{\NN=z_0=(\tfrac12,\tfrac12),\quad\DD=1,\quad c_v=(0,1),\quad h_8=\tfrac1{11},\qquad
+\B_8(z_0)=\frac{h_8\norm{c_v-z_0}}{\norm{\NN}-h_8\norm{c_v}}=\frac1{11-\sqrt2}>\frac1{10}>\max_{|s|\le1/11}\frac{\norm{z_0-y(s)}}{\norm{y(s)}}=\frac1{\sqrt{101}}}
+\row{z_{\rm BF16}=\operatorname{RN}_{\rm BF16}(z_*)=(\tfrac{129}{256},\tfrac{127}{256}),\qquad
+\min_{u\in\FF_{\rm BF16}^2}\max_{|s|\le1/11}\frac{\norm{u-y(s)}}{\norm{y(s)}}=\frac{59}{64\sqrt{101}}<\frac1{\sqrt{101}}}
+\gapline
+\row{\mathsf{RAM}_{\RR}^{+,\times,/,\sqrt{\cdot},\exp,\mathrm{RN}}:\quad
+ M_{\rm summary}=O(Bd),\quad T_{\rm append}=O(d),\quad
+ T_{\rm try}=O(Bd),\quad T_{\rm dense}=\Theta(nd),\quad M_{\rm KV}=\Theta(nd)}
+\row{z_n=\zret(\NN/\DD),\quad \Delta_n=\frac{\norm{\NN-\DD z_n}+E+V_8^++E_D\norm{z_n}+h_8\norm{c_v-z_n}}{\DD-h_8-E_D},\quad 11\Delta_n\le\norm{z_n}\ \Longrightarrow\ \mathsf C_8(z_n)}
+\row{F_n=\neg\mathsf C_8(z_n),\quad p_n=\Pr(F_n),\qquad
+ T_{\rm dec}=T_{\rm try}+\mathbf1_{F_n}\,T_{\rm dense}}
+\row{B,d=\Theta(1)\quad\Longrightarrow\quad
+ \mathbb E[T_{\rm dec}(n)]=\Theta(1+n p_n),\qquad
+ \mathbb E[T_{\rm dec}(n)]=O(1)\ \Longleftrightarrow\ p_n=O(n^{-1})}
+\vfil}
+\end{document}

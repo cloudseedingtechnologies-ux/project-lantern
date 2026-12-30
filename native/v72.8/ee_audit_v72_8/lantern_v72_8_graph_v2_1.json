@@ -1,0 +1,326 @@
+{
+  "nodes": [
+    {
+      "area": "Formal",
+      "bind": [
+        {
+          "file": "formal_checks_graph_51.json",
+          "path": [
+            "flagship_count"
+          ],
+          "sha256": "f55197da4e610a0156372a49ed45c29726431ad3756e28661d36497e4e1d1b6f",
+          "value": 51
+        },
+        {
+          "file": "formal_checks_graph_51.json",
+          "path": [
+            "gates"
+          ],
+          "sha256": "f55197da4e610a0156372a49ed45c29726431ad3756e28661d36497e4e1d1b6f",
+          "value": {
+            "axiom_scan_constructive_modules_clean": true,
+            "axiom_scan_standard_clean": true,
+            "core_path_guard_clean": true,
+            "no_project_axioms_clean": true,
+            "roots_guard_init_only_clean": true,
+            "trust_escape_scan_clean": true
+          }
+        }
+      ],
+      "built_from": [
+        "toolchain:lean_4_36_0"
+      ],
+      "detail": "Zero-Mathlib Init-only lake build with -DwarningAsError=true, 0 sorryAx, 0 trust escapes, 4/4 GateTests.",
+      "evidence_tier": "recheck",
+      "id": "lean.checks.51flagships",
+      "kind": "observed",
+      "title": "Hardened Lean v4.36.0 LanternChecks (51 public flagships, 45 constructive incl. 10/10 V72.8)"
+    },
+    {
+      "area": "Verification",
+      "bind": [
+        {
+          "file": "astra_ee_v2_1_replay_receipt.json",
+          "path": [
+            "zip_sha256"
+          ],
+          "sha256": "69df34a20d0255949dd531a6d380eee8f2c1b8131b079d32fd7ffc4799e81765",
+          "value": "c4c73f8057f72c9bd82e26777d407951aae2e83c66b3db8bd566604ceb57e5dd"
+        },
+        {
+          "file": "astra_ee_v2_1_replay_receipt.json",
+          "path": [
+            "internal_files_verified"
+          ],
+          "sha256": "69df34a20d0255949dd531a6d380eee8f2c1b8131b079d32fd7ffc4799e81765",
+          "value": 139
+        },
+        {
+          "file": "astra_ee_v2_1_replay_receipt.json",
+          "path": [
+            "replay_py_result"
+          ],
+          "sha256": "69df34a20d0255949dd531a6d380eee8f2c1b8131b079d32fd7ffc4799e81765",
+          "value": "PASS"
+        }
+      ],
+      "built_from": [
+        "astra:Evidence_Engine_v2_1"
+      ],
+      "detail": "Verified Astra tree obstruction (m=2,6,7), 14-bit lower bound, and 48,750 BF16 cells locally.",
+      "evidence_tier": "recheck",
+      "id": "astra.ee_v2_1.replay",
+      "kind": "observed",
+      "title": "Independent clean replay of Astra Evidence_Engine_v2_1.zip (139/139 SHA256SUMS, 8/8 MATCH)"
+    },
+    {
+      "area": "Synthetic",
+      "bind": [
+        {
+          "file": "v72_8_synthetic_1m_tree_benchmark.json",
+          "path": [
+            "total_sound_violations"
+          ],
+          "sha256": "4fbf6e34ef8b961d9c7ebe56ea77ee3007f6c5b47dbe2a62eb61acbe453fdf62",
+          "value": 0
+        },
+        {
+          "file": "v72_8_synthetic_1m_tree_benchmark.json",
+          "path": [
+            "total_regime_queries"
+          ],
+          "sha256": "4fbf6e34ef8b961d9c7ebe56ea77ee3007f6c5b47dbe2a62eb61acbe453fdf62",
+          "value": 49
+        },
+        {
+          "file": "v72_8_synthetic_1m_tree_benchmark.json",
+          "path": [
+            "stress_queries_checked"
+          ],
+          "sha256": "4fbf6e34ef8b961d9c7ebe56ea77ee3007f6c5b47dbe2a62eb61acbe453fdf62",
+          "value": 150
+        }
+      ],
+      "built_from": [
+        "cpp:bench_synthetic_1m_trees"
+      ],
+      "detail": "C2-Quotient gate beats naive num/den; Arch3-DirectHist B=8 (160B) beats Arch2-MixM7 (160B) across m=2,6,7 + irregular needles; B=16 achieves 0/8192 opens (+99.99% byte reduction, 0.9us) on 0/1/4 needles.",
+      "evidence_tier": "recheck",
+      "id": "v72_8.synth_1m.benchmark",
+      "kind": "observed",
+      "title": "V72.8 1,048,576-token (8,192-page) matched-budget adaptive tree benchmark (199/199 checks, 0 sv)"
+    },
+    {
+      "area": "RealLLM",
+      "bind": [
+        {
+          "file": "v72_8_real_llm_626heads_tree_benchmark.json",
+          "path": [
+            "files_loaded"
+          ],
+          "sha256": "4b05dba0b86fdadcb2f509401e809e268f1644936af37752d87fded4d0061ace",
+          "value": 44
+        },
+        {
+          "file": "v72_8_real_llm_626heads_tree_benchmark.json",
+          "path": [
+            "total_real_heads"
+          ],
+          "sha256": "4b05dba0b86fdadcb2f509401e809e268f1644936af37752d87fded4d0061ace",
+          "value": 626
+        },
+        {
+          "file": "v72_8_real_llm_626heads_tree_benchmark.json",
+          "path": [
+            "architectures",
+            0,
+            "sound_violations"
+          ],
+          "sha256": "4b05dba0b86fdadcb2f509401e809e268f1644936af37752d87fded4d0061ace",
+          "value": 0
+        }
+      ],
+      "built_from": [
+        "cpp:bench_real_llm_v72_8_trees",
+        "corpus:44_rkv_626heads"
+      ],
+      "detail": "Establishes high-D RoPE key overshoot obstruction: page AABB/Ball/Octant trees open 95.8%-96.1% of pages.",
+      "evidence_tier": "recheck",
+      "id": "v72_8.real_llm.tree_obstruction",
+      "kind": "observed",
+      "title": "Real-LLM 626-head (44 .rkv files, D=64) AABB/Ball/Octant tree benchmark (3,130/3,130 checks, 0 sv)"
+    },
+    {
+      "area": "RealLLM",
+      "bind": [
+        {
+          "file": "v72_8_real_llm_key_geometry_and_cascade.json",
+          "path": [
+            "head_page_pairs"
+          ],
+          "sha256": "a86ff4d89306e5c16cff46b3705bc2e2596d119eb186e5d3337d633132a85853",
+          "value": 64992
+        },
+        {
+          "file": "v72_8_real_llm_key_geometry_and_cascade.json",
+          "path": [
+            "modes",
+            4,
+            "heads_certified"
+          ],
+          "sha256": "a86ff4d89306e5c16cff46b3705bc2e2596d119eb186e5d3337d633132a85853",
+          "value": 626
+        },
+        {
+          "file": "v72_8_real_llm_key_geometry_and_cascade.json",
+          "path": [
+            "modes",
+            4,
+            "sound_violations"
+          ],
+          "sha256": "a86ff4d89306e5c16cff46b3705bc2e2596d119eb186e5d3337d633132a85853",
+          "value": 0
+        },
+        {
+          "file": "v72_8_real_llm_key_geometry_and_cascade.json",
+          "path": [
+            "modes",
+            4,
+            "total_byte_reduction_32k_pct"
+          ],
+          "sha256": "a86ff4d89306e5c16cff46b3705bc2e2596d119eb186e5d3337d633132a85853",
+          "value": 68.438463
+        }
+      ],
+      "built_from": [
+        "cpp:diag_real_llm_key_geometry",
+        "corpus:44_rkv_626heads"
+      ],
+      "detail": "Page AABB p50=+22.2 logits vs K4 p50=1.76 / K8 p50=0.110; Progressive_K4_K8_Vonly achieves +63.85% overall (+68.44% at 32K, 3.17x!) total byte reduction, max_rel=0.02922.",
+      "evidence_tier": "recheck",
+      "id": "v72_8.real_llm.progressive_k4k8v",
+      "kind": "observed",
+      "title": "Real-LLM 626-head key-overshoot & Progressive K4->K8->V-Only cascade (3,130/3,130 checks, 0 sv)"
+    },
+    {
+      "area": "Continuity",
+      "bind": [
+        {
+          "file": "astralis_000001_000018_chain_audit.json",
+          "path": [
+            "all_sha256sums_ok"
+          ],
+          "sha256": "f2010fc3e674cc9e90780ab900b0852152c6b7afc5211805689aaae3820c22c7",
+          "value": true
+        },
+        {
+          "file": "astralis_000001_000018_chain_audit.json",
+          "path": [
+            "checkpoint_count"
+          ],
+          "sha256": "f2010fc3e674cc9e90780ab900b0852152c6b7afc5211805689aaae3820c22c7",
+          "value": 18
+        }
+      ],
+      "built_from": [
+        "astralis:lantern-v72-closure"
+      ],
+      "detail": "18/18 checkpoints, 93/93 hashed files, 12/12 Base manifest SHA-256 links verified.",
+      "evidence_tier": "recheck",
+      "id": "astralis.chain.000001_000018",
+      "kind": "observed",
+      "title": "Astralis lantern-v72-closure 000001..000018 unbroken chain"
+    },
+    {
+      "area": "Governance",
+      "detail": "Unresolved external custody; Real V72 remains strictly HOLD.",
+      "id": "external.observer.custody",
+      "kind": "missing",
+      "title": "Independent external observer custody vouch for Real V72 production gate"
+    },
+    {
+      "area": "Formal",
+      "detail": "45/51 constructive (10/10 V72.8 zero Classical.choice), 0 sorryAx, 0 trust escapes.",
+      "falsifiers": [
+        "Checks.GateTests",
+        "live_5_compilation_traps"
+      ],
+      "id": "claim.v72_8_lean_51_flagships_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "lean.checks.51flagships"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "All 51 Lantern flagships (incl. 10/10 constructive V72.8 tree & Astra obstruction proofs) pass Lean 4.36 Checks"
+    },
+    {
+      "area": "Research",
+      "corroboration_arms": [
+        [
+          "astra.ee_v2_1.replay"
+        ],
+        [
+          "v72_8.synth_1m.benchmark"
+        ],
+        [
+          "v72_8.real_llm.progressive_k4k8v"
+        ]
+      ],
+      "detail": "1D direct B-bin histogram + C2-Quotient resolves Astra m=2,6,7 + irregular needles; high-D Progressive K4->K8->V-Only achieves +68.44% byte reduction at 32K on real LLMs.",
+      "falsifiers": [
+        "exact_f64_ground_truth_6459_checks",
+        "Regime4_50q_near_cancellation_stress"
+      ],
+      "id": "claim.v72_8_dual_obstruction_and_repairs",
+      "kind": "claim",
+      "routes": [
+        [
+          "astra.ee_v2_1.replay",
+          "v72_8.synth_1m.benchmark",
+          "v72_8.real_llm.tree_obstruction",
+          "v72_8.real_llm.progressive_k4k8v"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "Dual Obstruction & Repairs verified on 1M-token synthetic trees and 626 real D=64 LLM heads (6,459/6,459 checks, 0 violations)"
+    },
+    {
+      "area": "Continuity",
+      "detail": "All 93 files and 12 Base manifest SHA-256 links verified.",
+      "falsifiers": [
+        "NC_EE12_astralis_tamper_control"
+      ],
+      "id": "claim.astralis_chain_000018_intact",
+      "kind": "claim",
+      "routes": [
+        [
+          "astralis.chain.000001_000018"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "Astralis lantern-v72-closure chain 000001..000018 is intact"
+    },
+    {
+      "area": "Governance",
+      "detail": "Held strictly in HOLD_OPEN pending external observer custody vouch.",
+      "falsifiers": [
+        "external_observer_blinded_challenge"
+      ],
+      "id": "claim.real_v72_production_gate",
+      "kind": "claim",
+      "requires_vouch": true,
+      "routes": [
+        [
+          "claim.v72_8_lean_51_flagships_verified",
+          "claim.v72_8_dual_obstruction_and_repairs",
+          "external.observer.custody"
+        ]
+      ],
+      "scope": "stronger",
+      "title": "Real V72 external production qualification gate"
+    }
+  ],
+  "version": "2.1"
+}

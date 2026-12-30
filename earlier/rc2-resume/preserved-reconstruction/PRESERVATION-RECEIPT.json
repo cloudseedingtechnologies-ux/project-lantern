@@ -1,0 +1,39 @@
+{
+  "title": "Lantern rc2 preflight.1 — verified reconstruction",
+  "stage": "durable preservation before independent fresh-extraction replay",
+  "utc": "2026-12-28T01:14:04.126167+00:00",
+  "private_directory": "/workspace/project/preserved-reconstruction",
+  "provenance": "The original memory store was lost when the executor was replaced. Reassembled from transcribed same-thread source and verified original inputs. All user-supplied digests match. This is a reconstruction, not a claim of continuous custody.",
+  "name": "Lantern-Evidence-Auditor-v1.3.0-rc2-preflight.1.zip",
+  "bytes": 3209608,
+  "sha256": "d9c810b2a6c77dc72b07253abcdba6cbeb74d2b7903c4afda1e9787dacc65095",
+  "members": 39,
+  "readback": "PASS",
+  "zip_crc": "PASS",
+  "comparison_to_assembly": "all 39 files byte-equal",
+  "internal": {
+    "files": 38,
+    "sha256": "7633783fab4d26cb2f59cc51ec876121146c3a884921e3a7b8984bf4960a8ddf",
+    "status": "PASS"
+  },
+  "checkpoint": {
+    "files": 6,
+    "sha256": "b457a6c6bbfb5cf3971e62b5f779e6a04dd2f1185aa058a149b3c8e5b0e855ec",
+    "status": "PASS"
+  },
+  "receiver_sha256": "237425693992cf62c2f406dcdbd5ed9274adc679cab1b99ec31da0e85c2e1b47",
+  "historical_receipt_sha256": "87d233cfaabab7f31ad1d92b5f138a29bce9dfa01a6c93021973680e88423ee8",
+  "verified_by": [
+    "Python hashlib and zipfile",
+    "GNU sha256sum",
+    "OpenSSL dgst"
+  ],
+  "held": [
+    "real V72",
+    "archived 407 execution",
+    "candidate compilation",
+    "#426",
+    "external observer custody unresolved"
+  ],
+  "uploads": 0
+}

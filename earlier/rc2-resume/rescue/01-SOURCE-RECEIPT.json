@@ -1,0 +1,23 @@
+{
+  "stage": "01. Surviving text preserved on disk. No archive reconstruction or candidate comparison yet.",
+  "storage": "Codex Cloud, same thread, new private directory",
+  "path": "/workspace/project",
+  "source": "Earlier visible source text transcribed into exclusive files and read back from disk.",
+  "verified": {
+    "INTAKE.md": "db34818638932c5cd9595175263320e1fde3e8486f3b77c5a5ad0dbec0c0b763",
+    "sample28.cjs": "c7b5cfff9ef6fe1f5685aaabe4b1a68d74da5820c8be0a0708552ff6915f66df"
+  },
+  "earlier_pins": {
+    "archive": "d9c810b2a6c77dc72b07253abcdba6cbeb74d2b7903c4afda1e9787dacc65095",
+    "bytes": 3209608,
+    "members": 39,
+    "internal": 38,
+    "checkpoint": 6,
+    "receiver": "237425693992cf62c2f406dcdbd5ed9274adc679cab1b99ec31da0e85c2e1b47",
+    "receipt": "87d233cfaabab7f31ad1d92b5f138a29bce9dfa01a6c93021973680e88423ee8",
+    "expectedManifest": "7633783fab4d26cb2f59cc51ec876121146c3a884921e3a7b8984bf4960a8ddf",
+    "expectedCheckpoint": "b457a6c6bbfb5cf3971e62b5f779e6a04dd2f1185aa058a149b3c8e5b0e855ec",
+    "originalClosedInEarlierSession": false,
+    "sessionState": "The runtime reported replacement and loss of stored values before the first resume check. No surviving stored ZIP, kit or receipt was accessible. Only the visible source text, earlier pins and prior on-disk research were available. All new assemblies must be separately identified as reconstructions."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "format_checks": {
+    "invalid": 14,
+    "representable": 16
+  },
+  "intervals": {
+    "gaps": 44,
+    "linear_enclosures": 176,
+    "polynomial_enclosures": 220
+  },
+  "reordering": {
+    "exact_vs_serial": {
+      "FAIL / FAIL": 24,
+      "FAIL / PASS": 48,
+      "PASS / FAIL": 48,
+      "PASS / PASS": 24
+    },
+    "total": 144,
+    "verified": {
+      "FAIL": 72,
+      "PASS": 72
+    }
+  }
+}

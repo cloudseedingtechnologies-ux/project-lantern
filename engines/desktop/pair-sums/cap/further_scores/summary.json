@@ -1,0 +1,201 @@
+{
+  "all_orders": {
+    "actions": {
+      "HOLD": 4,
+      "kept": 3106,
+      "replaced": 346
+    },
+    "attempted": 42256,
+    "bad_claims": 0,
+    "budget_failures": 0,
+    "corrected": 346,
+    "loss": 0,
+    "max_attempted": 3328,
+    "max_replacement_ppq": 2618029521125,
+    "max_terms": 128,
+    "n": 3456,
+    "new_words": 0,
+    "old": {
+      "FAIL": 350,
+      "PASS": 3106
+    },
+    "proof_fits": 528,
+    "retries": {
+      "direction/1/1.0/1.0": 2,
+      "exchange/12": 4
+    },
+    "returned": {
+      "NONE": 4,
+      "PASS": 3452
+    },
+    "terms": 29200
+  },
+  "by_panel": {
+    "equal": {
+      "actions": {
+        "kept": 513,
+        "replaced": 63
+      },
+      "attempted": 5311,
+      "bad_claims": 0,
+      "budget_failures": 0,
+      "corrected": 63,
+      "loss": 0,
+      "max_attempted": 119,
+      "max_replacement_ppq": 2590565784773,
+      "max_terms": 119,
+      "n": 576,
+      "new_words": 0,
+      "old": {
+        "FAIL": 63,
+        "PASS": 513
+      },
+      "proof_fits": 74,
+      "retries": {},
+      "returned": {
+        "PASS": 576
+      },
+      "terms": 5311
+    },
+    "one": {
+      "actions": {
+        "HOLD": 1,
+        "kept": 511,
+        "replaced": 64
+      },
+      "attempted": 8756,
+      "bad_claims": 0,
+      "budget_failures": 0,
+      "corrected": 64,
+      "loss": 0,
+      "max_attempted": 3328,
+      "max_replacement_ppq": 2618029521125,
+      "max_terms": 128,
+      "n": 576,
+      "new_words": 0,
+      "old": {
+        "FAIL": 65,
+        "PASS": 511
+      },
+      "proof_fits": 105,
+      "retries": {
+        "direction/1/1.0/1.0": 1,
+        "exchange/12": 1
+      },
+      "returned": {
+        "NONE": 1,
+        "PASS": 575
+      },
+      "terms": 5428
+    },
+    "several": {
+      "actions": {
+        "HOLD": 1,
+        "kept": 529,
+        "replaced": 46
+      },
+      "attempted": 7061,
+      "bad_claims": 0,
+      "budget_failures": 0,
+      "corrected": 46,
+      "loss": 0,
+      "max_attempted": 3328,
+      "max_replacement_ppq": 2593051671183,
+      "max_terms": 128,
+      "n": 576,
+      "new_words": 0,
+      "old": {
+        "FAIL": 47,
+        "PASS": 529
+      },
+      "proof_fits": 85,
+      "retries": {
+        "exchange/12": 1
+      },
+      "returned": {
+        "NONE": 1,
+        "PASS": 575
+      },
+      "terms": 3861
+    }
+  },
+  "case_ids": {
+    "actions": {
+      "HOLD": 2,
+      "kept": 1553,
+      "replaced": 173
+    },
+    "attempted": 21128,
+    "bad_claims": 0,
+    "budget_failures": 0,
+    "corrected": 173,
+    "loss": 0,
+    "max_attempted": 3328,
+    "max_replacement_ppq": 2618029521125,
+    "max_terms": 128,
+    "n": 1728,
+    "new_words": 0,
+    "old": {
+      "FAIL": 175,
+      "PASS": 1553
+    },
+    "proof_fits": 264,
+    "retries": {
+      "direction/1/1.0/1.0": 1,
+      "exchange/12": 2
+    },
+    "returned": {
+      "NONE": 2,
+      "PASS": 1726
+    },
+    "terms": 14600
+  },
+  "effective": {
+    "actions": {
+      "HOLD": 2,
+      "kept": 1537,
+      "replaced": 173
+    },
+    "attempted": 21128,
+    "bad_claims": 0,
+    "budget_failures": 0,
+    "corrected": 173,
+    "loss": 0,
+    "max_attempted": 3328,
+    "max_replacement_ppq": 2618029521125,
+    "max_terms": 128,
+    "n": 1712,
+    "new_words": 0,
+    "old": {
+      "FAIL": 175,
+      "PASS": 1537
+    },
+    "proof_fits": 264,
+    "retries": {
+      "direction/1/1.0/1.0": 1,
+      "exchange/12": 2
+    },
+    "returned": {
+      "NONE": 2,
+      "PASS": 1710
+    },
+    "terms": 14600
+  },
+  "lock": {
+    "limit": 128,
+    "n": 3456,
+    "retries": 6,
+    "scope": "further",
+    "streams": 48,
+    "uncompressed": {
+      "decisions.jsonl.gz": "d7396aa140cec1cd73b44d3663c67958d1b69e09ea652c737e53e61137ae5f7e",
+      "proofs.jsonl.gz": "4f6d6f1a392ad9f33fae4e7c58073c1c69a63b56458da07f5a4dd219bc71c99d",
+      "selected.jsonl.gz": "258076a85e29d2e11447b38fad95a0534d3b7f027af83ad3d5ffcda15f776aba",
+      "states.jsonl": "8fdb50cc103e728425ba44d63f2e63fd6d26db0003ff5e5c7542cddf9789ddb4",
+      "usage.jsonl.gz": "afaef80a186e614952df01ff8c4253a73cc830bbe4cfd7b20a9fbe58ceb0c7b5"
+    }
+  },
+  "order_pairs": 1728,
+  "scope": "further",
+  "unit": "ppq, fraction times 10^15"
+}

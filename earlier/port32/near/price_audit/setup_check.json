@@ -1,0 +1,48 @@
+{
+  "Port32": {
+    "counted_variant": 7278540,
+    "difference": 28258,
+    "estimate_above_variant": 64,
+    "estimate_below_variant": 0,
+    "estimated": 7306798,
+    "mask_visits": 7452,
+    "max_difference": 1066,
+    "min_difference": 34,
+    "payload_reservation_used": 32768,
+    "rom_bytes": 8716100,
+    "sticky_skipped": 800,
+    "streams": 64,
+    "tiny_tests_skipped": 49,
+    "unvisited_mask_cells": 25104
+  },
+  "Shelf32": {
+    "counted_variant": 7212511,
+    "difference": 27558,
+    "estimate_above_variant": 64,
+    "estimate_below_variant": 0,
+    "estimated": 7240069,
+    "mask_visits": 7452,
+    "max_difference": 1059,
+    "min_difference": 35,
+    "narrow_high_divisions": 53,
+    "payload_reservation_used": 360448,
+    "rom_bytes": 8716100,
+    "streams": 64,
+    "tiny_tests_skipped": 49,
+    "unvisited_mask_cells": 25104
+  },
+  "Swift": {
+    "counted_variant": 662812,
+    "difference": 25104,
+    "estimate_above_variant": 60,
+    "estimate_below_variant": 0,
+    "estimated": 687916,
+    "mask_visits": 7452,
+    "max_difference": 1024,
+    "min_difference": 0,
+    "payload_reservation_used": 129024,
+    "rom_bytes": 0,
+    "streams": 64,
+    "unvisited_mask_cells": 25104
+  }
+}

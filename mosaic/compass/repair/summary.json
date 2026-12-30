@@ -1,0 +1,48 @@
+{
+  "repeat": {
+    "answers": {
+      "IMPOSSIBLE": 1,
+      "YES": 127
+    },
+    "cold": 2740733,
+    "init": 112336,
+    "peak": {
+      "mul": 424,
+      "v": 18508,
+      "visits": 10,
+      "width": 950
+    },
+    "query": 2295902,
+    "read": 4745444,
+    "setup": 332495,
+    "setup_read": 655360,
+    "signed": 127,
+    "truth": {
+      "IMPOSSIBLE": 1,
+      "POSSIBLE": 127
+    }
+  },
+  "seen": {
+    "answers": {
+      "IMPOSSIBLE": 3,
+      "YES": 125
+    },
+    "cold": 2738721,
+    "init": 112336,
+    "peak": {
+      "mul": 424,
+      "v": 18506,
+      "visits": 10,
+      "width": 949
+    },
+    "query": 2294757,
+    "read": 4746932,
+    "setup": 331628,
+    "setup_read": 655360,
+    "signed": 125,
+    "truth": {
+      "IMPOSSIBLE": 3,
+      "POSSIBLE": 125
+    }
+  }
+}

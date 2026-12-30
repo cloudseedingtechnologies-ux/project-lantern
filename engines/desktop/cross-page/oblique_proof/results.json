@@ -1,0 +1,2433 @@
+{
+  "all_degrees": {
+    "10": {
+      "bf16_floor": "1.7017000e-32",
+      "mass_fraction": "1.1034308e-2",
+      "mass_radius": "4.0639321e-1",
+      "multiplier": "1.5137068e1",
+      "rate": "2.2190371e-2",
+      "sufficient_M": "1.5748033e3",
+      "vector_radius": "1.0403622e2"
+    },
+    "14": {
+      "bf16_floor": "1.3779668e-32",
+      "mass_fraction": "4.5615710e-6",
+      "mass_radius": "1.6985555e-4",
+      "multiplier": "1.2447701e1",
+      "rate": "3.9108294e-3",
+      "sufficient_M": "5.3264991e-1",
+      "vector_radius": "4.2791030e-2"
+    },
+    "22": {
+      "bf16_floor": "1.3779026e-32",
+      "mass_fraction": "1.0418260e-7",
+      "mass_radius": "3.8793807e-6",
+      "multiplier": "1.2447167e1",
+      "rate": "3.9063546e-3",
+      "sufficient_M": "6.2858206e-9",
+      "vector_radius": "5.0500011e-10"
+    }
+  },
+  "analytical_magnitude_bits": {
+    "binomial": 20,
+    "clipped_n": 368,
+    "coefficient": 345,
+    "fac_endpoint": 356,
+    "fac_raw": 703,
+    "fac_step": 348,
+    "grouped_sieve": 79,
+    "grouped_value": 19,
+    "mom_acc_D": 361,
+    "mom_acc_N": 368,
+    "mom_box_D": 361,
+    "mom_box_N": 368,
+    "packed_count": 12,
+    "partial_binomial": 90,
+    "point_acc": 368,
+    "q_power": 89,
+    "quotient_before_clip": 380,
+    "quotient_raw": 724,
+    "radius_D": 343,
+    "radius_N": 350,
+    "rect_base": 498,
+    "rect_bound": 997,
+    "rect_g": 502,
+    "rect_gap": 1006,
+    "seal_moment": 173,
+    "seal_one_extra": 180,
+    "sieve_evaluation": 327,
+    "split_high": 350,
+    "split_low": 346,
+    "split_raw": 694,
+    "strict_diff": 500,
+    "strict_e": 1001,
+    "strict_loss_argument": 858,
+    "strict_loss_operand": 497,
+    "strict_p": 496,
+    "strict_size": 495,
+    "strict_u": 992
+  },
+  "bf16_controls": {
+    "boundary_boxes": 3,
+    "nonnegative_words": 16257,
+    "signed_ties": 32512
+  },
+  "denominator_cases": {
+    "core": 264,
+    "free": 1654,
+    "halo": 130,
+    "middle": -61,
+    "n": 534,
+    "pair": 475
+  },
+  "environment": {
+    "cpus": [
+      3
+    ],
+    "flags": "-IBS",
+    "platform": "linux",
+    "python": "3.12.14",
+    "requirements": "stdlib"
+  },
+  "max_field_bits": {
+    "16": 37,
+    "36": 63
+  },
+  "partial_magnitude_bits": {
+    "coefficient": 345,
+    "mom_acc_D": 361,
+    "mom_acc_N": 368,
+    "mom_box_D": 361,
+    "mom_box_N": 368,
+    "radius_D": 343,
+    "radius_N": 350
+  },
+  "product": {
+    "extra_including_split": "3.0121398e-90",
+    "factor_floor": "1.378e-32",
+    "factor_scale": "6.286e-9",
+    "max_endpoint_error": "8.9730510e-98",
+    "max_normalized_error_Q": "1.0620001e3",
+    "plain_threshold": "6.286e-9",
+    "radius_addition": "3.0108563e-90",
+    "split_eta_gap": "2.3e-7",
+    "split_negative_min_M": "2^-260"
+  },
+  "script_sha256": "c26df33967116e1c12b401ea0d6f1a9582fa8d6ca7379fa21dc2b88857130843",
+  "sources": {
+    "oblique/candidate.py": "a1fe2080bb44b4de3ecc85391f6f079981699a2653795489e041196b5853695d",
+    "oblique/factors.py": "41be1b3a2d642b977309f87cf2720d6b74efc5c74100cf4611e62f305f74c40d",
+    "oblique/kernel.py": "efcccda0e15f26444f77686bc19abce23b723c0a38d6b7ee9394c724ab338d35",
+    "oblique/seal.py": "b4107de66ff578350f00305a776fbcfa76c500e12c3efc436a98b7f03d48756a",
+    "oblique/weights.py": "e9c5c5f95410ad084de4bc732bcb4929c88eb6176ac48ca33a8bb052715c0d5f",
+    "plane/bank.py": "f35f80b4274f3c706d3485dfa920f74308de78d86dcf95fd5a1a1fa2b90c14bd",
+    "study/fast.py": "c3d5b98233fcf72d6ce73edfadbafe4b8fb36b36889ecd7d0d0c1ded58289083",
+    "study/rom.py": "f12af21f0cc515ddd27d2785ff3c0b672dbb9d17700539b55fe8117f6685d22a"
+  },
+  "split_loss": 50,
+  "summary": {
+    "cases": 17,
+    "grid_ticks": 4097,
+    "nonzero_rectangles": 69,
+    "primitive_rays": 160,
+    "routes": 68,
+    "signed_queries": 544
+  },
+  "synthetic_cases": [
+    {
+      "M": [
+        "1.80026126066e-25",
+        "1.80026126067e-25"
+      ],
+      "active": 1419,
+      "eta": [
+        "1.80915900399e-3",
+        "1.80915900400e-3"
+      ],
+      "feasible": true,
+      "keys": 1419,
+      "name": "dense-tenth",
+      "q": [
+        1,
+        15
+      ],
+      "routes": {
+        "Blend": {
+          "abs_F_upper": "8.1572212e-28",
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 10,
+          "factors": 10,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 129,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Factor": {
+          "abs_F_upper": "8.1572212e-28",
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 10,
+          "factors": 10,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 129,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Ladder": {
+          "abs_F_upper": "8.1572212e-28",
+          "attempts": [
+            [
+              10,
+              false,
+              true
+            ]
+          ],
+          "degree": 10,
+          "factors": 10,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 129,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": 10,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 1419,
+          "ray_zeros": 1,
+          "scans": 1
+        }
+      },
+      "words": [
+        3336,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "4.55516174012e9",
+        "4.55516174013e9"
+      ]
+    },
+    {
+      "M": [
+        "0",
+        "0"
+      ],
+      "active": 166,
+      "eta": [
+        "0",
+        "0"
+      ],
+      "feasible": true,
+      "keys": 167,
+      "name": "order23-0",
+      "q": [
+        0,
+        16
+      ],
+      "routes": {
+        "Blend": {
+          "attempts": [],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "ZERO",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Factor": {
+          "attempts": [],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "ZERO",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Ladder": {
+          "attempts": [],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "ZERO",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Moment": {
+          "attempts": [],
+          "degree": null,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "ZERO",
+          "quotient": 166,
+          "ray_zeros": 1,
+          "scans": 160
+        }
+      },
+      "unit_step_quotient_volumes": [
+        248,
+        628,
+        2790,
+        12900,
+        61090,
+        294588
+      ],
+      "words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": [
+        "5.46788689530e-42",
+        "5.46788689531e-42"
+      ],
+      "active": 166,
+      "eta": [
+        "9.99999999999e-1",
+        "1.00000000001e0"
+      ],
+      "feasible": false,
+      "keys": 167,
+      "name": "order23-1",
+      "q": [
+        1,
+        15
+      ],
+      "routes": {
+        "Blend": {
+          "abs_F_upper": "1.4608880e-11",
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Factor": {
+          "abs_F_upper": "1.4608880e-11",
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Ladder": {
+          "abs_F_upper": "1.4608880e-11",
+          "attempts": [
+            [
+              10,
+              true,
+              false
+            ],
+            [
+              14,
+              true,
+              false
+            ],
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": null,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 166,
+          "ray_zeros": 1,
+          "scans": 160
+        }
+      },
+      "unit_step_quotient_volumes": [
+        248,
+        628,
+        2790,
+        12900,
+        61090,
+        294588
+      ],
+      "words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "2.26958851931e-7",
+        "2.26958851932e-7"
+      ]
+    },
+    {
+      "M": [
+        "5.17254716246e-31",
+        "5.17254716247e-31"
+      ],
+      "active": 166,
+      "eta": [
+        "1.68720672227e-3",
+        "1.68720672228e-3"
+      ],
+      "feasible": true,
+      "keys": 167,
+      "name": "order23-3",
+      "q": [
+        3,
+        13
+      ],
+      "routes": {
+        "Blend": {
+          "abs_F_upper": "1.1926062e-9",
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Factor": {
+          "abs_F_upper": "1.1926062e-9",
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Ladder": {
+          "abs_F_upper": "1.1926062e-9",
+          "attempts": [
+            [
+              10,
+              true,
+              false
+            ],
+            [
+              14,
+              true,
+              false
+            ],
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": null,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 166,
+          "ray_zeros": 1,
+          "scans": 160
+        }
+      },
+      "unit_step_quotient_volumes": [
+        248,
+        628,
+        2790,
+        12900,
+        61090,
+        294588
+      ],
+      "words": [
+        33831,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "2.13399950169e4",
+        "2.13399950170e4"
+      ]
+    },
+    {
+      "M": [
+        "3.15670060708e-14",
+        "3.15670060709e-14"
+      ],
+      "active": 166,
+      "eta": [
+        "8.52671455818e-4",
+        "8.52671455819e-4"
+      ],
+      "feasible": true,
+      "keys": 167,
+      "name": "order23-16",
+      "q": [
+        16,
+        0
+      ],
+      "routes": {
+        "Blend": {
+          "abs_F_upper": "1.0153463e-6",
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Factor": {
+          "abs_F_upper": "1.0153463e-6",
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Ladder": {
+          "abs_F_upper": "1.0153463e-6",
+          "attempts": [
+            [
+              10,
+              true,
+              false
+            ],
+            [
+              14,
+              true,
+              false
+            ],
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": null,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 248,
+          "ray_zeros": 1,
+          "scans": 160
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": null,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 166,
+          "ray_zeros": 1,
+          "scans": 160
+        }
+      },
+      "unit_step_quotient_volumes": [
+        248,
+        628,
+        2790,
+        12900,
+        61090,
+        294588
+      ],
+      "words": [
+        40906,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "9.30766937322e20",
+        "9.30766937323e20"
+      ]
+    },
+    {
+      "M": [
+        "6.81372450237e-52",
+        "6.81372450238e-52"
+      ],
+      "active": 20,
+      "eta": [
+        "9.99999999999e-1",
+        "1.00000000001e0"
+      ],
+      "feasible": false,
+      "keys": 20,
+      "name": "extraction-cap",
+      "q": [
+        1,
+        15
+      ],
+      "routes": {
+        "Blend": {
+          "attempts": [
+            [
+              0,
+              false,
+              false
+            ]
+          ],
+          "degree": 19,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "IMPOSSIBLE",
+          "quotient": 20,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Factor": {
+          "abs_F_upper": "1.7409089e-49",
+          "attempts": [
+            [
+              22,
+              false,
+              false
+            ]
+          ],
+          "degree": 19,
+          "factors": 18,
+          "mode": 3,
+          "outcome": "IMPOSSIBLE",
+          "quotient": 2,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Ladder": {
+          "attempts": [
+            [
+              0,
+              false,
+              false
+            ]
+          ],
+          "degree": 19,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "IMPOSSIBLE",
+          "quotient": 20,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": 19,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 20,
+          "ray_zeros": 1,
+          "scans": 1
+        }
+      },
+      "words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "2.79113335364e-17",
+        "2.79113335365e-17"
+      ]
+    },
+    {
+      "M": [
+        "6.10378002867e1",
+        "6.10378002868e1"
+      ],
+      "active": 5,
+      "eta": [
+        "1.73247860326e-3",
+        "1.73247860327e-3"
+      ],
+      "feasible": true,
+      "keys": 5,
+      "name": "steep-product",
+      "q": [
+        16,
+        0
+      ],
+      "routes": {
+        "Blend": {
+          "attempts": [
+            [
+              0,
+              false,
+              true
+            ]
+          ],
+          "degree": 4,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "YES",
+          "quotient": 5,
+          "ray_zeros": 0,
+          "scans": 0
+        },
+        "Factor": {
+          "abs_F_upper": "1.6662755e3",
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 4,
+          "factors": 4,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 0,
+          "scans": 1
+        },
+        "Ladder": {
+          "attempts": [
+            [
+              0,
+              false,
+              true
+            ]
+          ],
+          "degree": 4,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "YES",
+          "quotient": 5,
+          "ray_zeros": 0,
+          "scans": 0
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 4,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 5,
+          "ray_zeros": 0,
+          "scans": 0
+        }
+      },
+      "words": [
+        14573,
+        47341,
+        14573,
+        47341
+      ],
+      "y_in_U": [
+        "2.46541999834e36",
+        "2.46541999835e36"
+      ]
+    },
+    {
+      "M": [
+        "7.14319022321e-3",
+        "7.14319022322e-3"
+      ],
+      "active": 81,
+      "eta": [
+        "1.94549056489e-3",
+        "1.94549056490e-3"
+      ],
+      "feasible": true,
+      "keys": 81,
+      "name": "two-axes-full-span",
+      "q": [
+        15,
+        1
+      ],
+      "routes": {
+        "Blend": {
+          "attempts": [
+            [
+              0,
+              false,
+              true
+            ]
+          ],
+          "degree": 8,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "YES",
+          "quotient": 81,
+          "ray_zeros": 0,
+          "scans": 0
+        },
+        "Factor": {
+          "abs_F_upper": "1.7536217e-1",
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 8,
+          "factors": 8,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 0,
+          "scans": 4
+        },
+        "Ladder": {
+          "attempts": [
+            [
+              0,
+              false,
+              true
+            ]
+          ],
+          "degree": 8,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "YES",
+          "quotient": 81,
+          "ray_zeros": 0,
+          "scans": 0
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 8,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 81,
+          "ray_zeros": 0,
+          "scans": 0
+        }
+      },
+      "words": [
+        12895,
+        0,
+        45663,
+        12895
+      ],
+      "y_in_U": [
+        "2.45290540343e32",
+        "2.45290540344e32"
+      ]
+    },
+    {
+      "M": [
+        "0",
+        "0"
+      ],
+      "active": 0,
+      "eta": [
+        "0",
+        "0"
+      ],
+      "feasible": true,
+      "keys": 1,
+      "name": "zero-packet",
+      "q": [
+        -1,
+        0
+      ],
+      "routes": {
+        "Blend": {
+          "attempts": [],
+          "degree": null,
+          "factors": 0,
+          "mode": 0,
+          "outcome": "ZERO",
+          "quotient": 0,
+          "ray_zeros": 160,
+          "scans": 0
+        },
+        "Factor": {
+          "attempts": [],
+          "degree": null,
+          "factors": 0,
+          "mode": 0,
+          "outcome": "ZERO",
+          "quotient": 0,
+          "ray_zeros": 160,
+          "scans": 0
+        },
+        "Ladder": {
+          "attempts": [],
+          "degree": null,
+          "factors": 0,
+          "mode": 0,
+          "outcome": "ZERO",
+          "quotient": 0,
+          "ray_zeros": 160,
+          "scans": 0
+        },
+        "Moment": {
+          "attempts": [],
+          "degree": null,
+          "factors": 0,
+          "mode": 0,
+          "outcome": "ZERO",
+          "quotient": 0,
+          "ray_zeros": 160,
+          "scans": 0
+        }
+      },
+      "words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": [
+        "0",
+        "0"
+      ],
+      "active": 2,
+      "eta": [
+        "0",
+        "0"
+      ],
+      "feasible": true,
+      "keys": 2,
+      "name": "projected-zero",
+      "q": [
+        8,
+        -6
+      ],
+      "routes": {
+        "Blend": {
+          "attempts": [],
+          "degree": 1,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "ZERO",
+          "quotient": 2,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Factor": {
+          "attempts": [],
+          "degree": 1,
+          "factors": 1,
+          "mode": 3,
+          "outcome": "ZERO",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Ladder": {
+          "attempts": [],
+          "degree": 1,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "ZERO",
+          "quotient": 2,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Moment": {
+          "attempts": [],
+          "degree": 1,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "ZERO",
+          "quotient": 2,
+          "ray_zeros": 1,
+          "scans": 1
+        }
+      },
+      "words": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "M": [
+        "1.95503359100e-3",
+        "1.95503359101e-3"
+      ],
+      "active": 3,
+      "eta": [
+        "9.75290934265e-4",
+        "9.75290934266e-4"
+      ],
+      "feasible": true,
+      "keys": 3,
+      "name": "misleading-first-column",
+      "q": [
+        0,
+        1
+      ],
+      "routes": {
+        "Blend": {
+          "attempts": [
+            [
+              0,
+              false,
+              true
+            ]
+          ],
+          "degree": 1,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "YES",
+          "quotient": 3,
+          "ray_zeros": 0,
+          "scans": 1
+        },
+        "Factor": {
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 1,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 3,
+          "ray_zeros": 0,
+          "scans": 1
+        },
+        "Ladder": {
+          "attempts": [
+            [
+              0,
+              false,
+              true
+            ]
+          ],
+          "degree": 1,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "YES",
+          "quotient": 3,
+          "ray_zeros": 0,
+          "scans": 1
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 1,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 3,
+          "ray_zeros": 0,
+          "scans": 1
+        }
+      },
+      "words": [
+        0,
+        45568,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "8.12088406606e31",
+        "8.12088406607e31"
+      ]
+    },
+    {
+      "M": [
+        "9.60266968169e3",
+        "9.60266968170e3"
+      ],
+      "active": 1,
+      "eta": [
+        "0",
+        "4.08638018659e-131"
+      ],
+      "feasible": true,
+      "keys": 1,
+      "name": "saturated--1",
+      "q": [
+        -8,
+        -8
+      ],
+      "routes": {
+        "Blend": {
+          "attempts": [
+            [
+              0,
+              false,
+              true
+            ]
+          ],
+          "degree": 0,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 0,
+          "scans": 0
+        },
+        "Factor": {
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 0,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 0,
+          "scans": 0
+        },
+        "Ladder": {
+          "attempts": [
+            [
+              0,
+              false,
+              true
+            ]
+          ],
+          "degree": 0,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 0,
+          "scans": 0
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 0,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 0,
+          "scans": 0
+        }
+      },
+      "words": [
+        16256,
+        49024,
+        16256,
+        49024
+      ],
+      "y_in_U": [
+        "2.17780714829e40",
+        "2.17780714830e40"
+      ]
+    },
+    {
+      "M": [
+        "2.86251548845e7",
+        "2.86251548846e7"
+      ],
+      "active": 1,
+      "eta": [
+        "0",
+        "3.48714410399e-132"
+      ],
+      "feasible": true,
+      "keys": 1,
+      "name": "saturated-1",
+      "q": [
+        8,
+        8
+      ],
+      "routes": {
+        "Blend": {
+          "attempts": [
+            [
+              0,
+              false,
+              true
+            ]
+          ],
+          "degree": 0,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 0,
+          "scans": 0
+        },
+        "Factor": {
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 0,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 0,
+          "scans": 0
+        },
+        "Ladder": {
+          "attempts": [
+            [
+              0,
+              false,
+              true
+            ]
+          ],
+          "degree": 0,
+          "factors": 0,
+          "mode": 1,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 0,
+          "scans": 0
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 0,
+          "factors": 0,
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 0,
+          "scans": 0
+        }
+      },
+      "words": [
+        16256,
+        49024,
+        16256,
+        49024
+      ],
+      "y_in_U": [
+        "2.17780714829e40",
+        "2.17780714830e40"
+      ]
+    },
+    {
+      "M": [
+        "2.43817514765e-35",
+        "2.43817514766e-35"
+      ],
+      "active": 14,
+      "eta": [
+        "1.00001612862e-1",
+        "1.00001612863e-1"
+      ],
+      "feasible": false,
+      "keys": 130,
+      "name": "boundary-low",
+      "q": [
+        1,
+        15
+      ],
+      "routes": {
+        "Blend": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              22,
+              false,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            false,
+            false
+          ],
+          "mode": 2,
+          "outcome": "IMPOSSIBLE",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Factor": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              22,
+              false,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            false,
+            false
+          ],
+          "mode": 3,
+          "outcome": "IMPOSSIBLE",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Ladder": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              10,
+              false,
+              false
+            ],
+            [
+              14,
+              false,
+              false
+            ],
+            [
+              22,
+              false,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            false,
+            false
+          ],
+          "mode": 2,
+          "outcome": "IMPOSSIBLE",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 0,
+          "fixed_N_endpoint_feasible": [
+            false,
+            false
+          ],
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 14,
+          "ray_zeros": 1,
+          "scans": 1
+        }
+      },
+      "words": [
+        32769,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "1.11111310230e0",
+        "1.11111310231e0"
+      ]
+    },
+    {
+      "M": [
+        "2.43817514765e-35",
+        "2.43817514766e-35"
+      ],
+      "active": 14,
+      "eta": [
+        "1.00000000691e-1",
+        "1.00000000692e-1"
+      ],
+      "feasible": false,
+      "keys": 130,
+      "name": "boundary-below",
+      "q": [
+        1,
+        15
+      ],
+      "routes": {
+        "Blend": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              22,
+              false,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            false,
+            true
+          ],
+          "mode": 2,
+          "outcome": "HOLD",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Factor": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              22,
+              false,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            false,
+            true
+          ],
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Ladder": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              10,
+              false,
+              false
+            ],
+            [
+              14,
+              false,
+              false
+            ],
+            [
+              22,
+              false,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            false,
+            true
+          ],
+          "mode": 2,
+          "outcome": "HOLD",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 0,
+          "fixed_N_endpoint_feasible": [
+            false,
+            true
+          ],
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 14,
+          "ray_zeros": 1,
+          "scans": 1
+        }
+      },
+      "words": [
+        32769,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "1.11111111196e0",
+        "1.11111111197e0"
+      ]
+    },
+    {
+      "M": [
+        "2.43817514765e-35",
+        "2.43817514766e-35"
+      ],
+      "active": 14,
+      "eta": [
+        "9.99999990592e-2",
+        "9.99999990593e-2"
+      ],
+      "feasible": true,
+      "keys": 130,
+      "name": "boundary-above",
+      "q": [
+        1,
+        15
+      ],
+      "routes": {
+        "Blend": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              22,
+              false,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            false,
+            true
+          ],
+          "mode": 2,
+          "outcome": "HOLD",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Factor": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              22,
+              false,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            false,
+            true
+          ],
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Ladder": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              10,
+              false,
+              false
+            ],
+            [
+              14,
+              false,
+              false
+            ],
+            [
+              22,
+              false,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            false,
+            true
+          ],
+          "mode": 2,
+          "outcome": "HOLD",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 0,
+          "fixed_N_endpoint_feasible": [
+            false,
+            true
+          ],
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 14,
+          "ray_zeros": 1,
+          "scans": 1
+        }
+      },
+      "words": [
+        32769,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "1.11111110994e0",
+        "1.11111110995e0"
+      ]
+    },
+    {
+      "M": [
+        "2.43817514765e-35",
+        "2.43817514766e-35"
+      ],
+      "active": 14,
+      "eta": [
+        "9.99991027737e-2",
+        "9.99991027738e-2"
+      ],
+      "feasible": true,
+      "keys": 130,
+      "name": "boundary-high",
+      "q": [
+        1,
+        15
+      ],
+      "routes": {
+        "Blend": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            true,
+            true
+          ],
+          "mode": 2,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Factor": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              22,
+              false,
+              true
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            true,
+            true
+          ],
+          "mode": 3,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Ladder": {
+          "abs_F_upper": "6.0954379e-36",
+          "attempts": [
+            [
+              10,
+              false,
+              false
+            ],
+            [
+              14,
+              false,
+              true
+            ]
+          ],
+          "degree": 13,
+          "factors": 13,
+          "fixed_N_endpoint_feasible": [
+            true,
+            true
+          ],
+          "mode": 2,
+          "outcome": "YES",
+          "quotient": 1,
+          "ray_zeros": 1,
+          "scans": 1
+        },
+        "Moment": {
+          "attempts": [
+            [
+              22,
+              true,
+              false
+            ]
+          ],
+          "degree": 13,
+          "factors": 0,
+          "fixed_N_endpoint_feasible": [
+            true,
+            true
+          ],
+          "mode": 3,
+          "outcome": "HOLD",
+          "quotient": 14,
+          "ray_zeros": 1,
+          "scans": 1
+        }
+      },
+      "words": [
+        32769,
+        0,
+        0,
+        0
+      ],
+      "y_in_U": [
+        "1.11111000342e0",
+        "1.11111000343e0"
+      ]
+    }
+  ],
+  "table": {
+    "1-10": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "1.3744642e-13",
+      "mass_radius": "5.1180047e-12",
+      "quant_D": "5.1040456e-12",
+      "quant_N": "7.3403855e-22",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062501e-3",
+      "site": "6.8159896e-18",
+      "sufficient_M": "4.4480424e-11",
+      "vector_radius": "3.5735416e-12"
+    },
+    "1-14": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "1.3707154e-13",
+      "mass_radius": "5.1040456e-12",
+      "quant_D": "5.1040456e-12",
+      "quant_N": "7.3404731e-22",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062501e-3",
+      "site": "6.0210955e-26",
+      "sufficient_M": "4.1120390e-19",
+      "vector_radius": "3.3035976e-20"
+    },
+    "1-22": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "1.3707154e-13",
+      "mass_radius": "5.1040456e-12",
+      "quant_D": "5.1040456e-12",
+      "quant_N": "7.3404731e-22",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062501e-3",
+      "site": "1.9077651e-43",
+      "sufficient_M": "1.8273601e-20",
+      "vector_radius": "1.4680947e-21"
+    },
+    "10-10": {
+      "bf16_floor": "1.3785459e-32",
+      "mass_fraction": "4.4768561e-5",
+      "mass_radius": "1.6669438e-3",
+      "quant_D": "1.0025082e-7",
+      "quant_N": "1.6553857e-14",
+      "radius_multiplier": "1.2452511e1",
+      "rate": "3.9511935e-3",
+      "site": "8.1388845e-7",
+      "sufficient_M": "5.3136352e0",
+      "vector_radius": "4.2671195e-1"
+    },
+    "10-14": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "5.8052853e-9",
+      "mass_radius": "2.1616772e-7",
+      "quant_D": "1.0278755e-7",
+      "quant_N": "1.8999537e-14",
+      "radius_multiplier": "1.2447156e1",
+      "rate": "3.9062559e-3",
+      "site": "5.5361413e-11",
+      "sufficient_M": "3.6128272e-4",
+      "vector_radius": "2.9025325e-5"
+    },
+    "10-22": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "2.7695399e-9",
+      "mass_radius": "1.0312760e-7",
+      "quant_D": "1.0312760e-7",
+      "quant_N": "1.9338659e-14",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062528e-3",
+      "site": "1.5748139e-20",
+      "sufficient_M": "5.8419324e-13",
+      "vector_radius": "4.6933877e-14"
+    },
+    "11-10": {
+      "bf16_floor": "1.3798229e-32",
+      "mass_fraction": "1.3330290e-4",
+      "mass_radius": "4.9630537e-3",
+      "quant_D": "1.6607630e-7",
+      "quant_N": "3.6252547e-14",
+      "radius_multiplier": "1.2463119e1",
+      "rate": "4.0400737e-3",
+      "site": "2.4232850e-6",
+      "sufficient_M": "1.5834383e1",
+      "vector_radius": "1.2704993e0"
+    },
+    "11-14": {
+      "bf16_floor": "1.3779014e-32",
+      "mass_fraction": "1.8468650e-8",
+      "mass_radius": "6.8770534e-7",
+      "quant_D": "1.7430284e-7",
+      "quant_N": "4.4176185e-14",
+      "radius_multiplier": "1.2447157e1",
+      "rate": "3.9062686e-3",
+      "site": "2.5068482e-10",
+      "sufficient_M": "1.6359428e-3",
+      "vector_radius": "1.3143104e-4"
+    },
+    "11-22": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "4.7262669e-9",
+      "mass_radius": "1.7598900e-7",
+      "quant_D": "1.7598900e-7",
+      "quant_N": "4.5901435e-14",
+      "radius_multiplier": "1.2447156e1",
+      "rate": "3.9062548e-3",
+      "site": "1.5077845e-19",
+      "sufficient_M": "2.1266487e-12",
+      "vector_radius": "1.7085420e-13"
+    },
+    "12-10": {
+      "bf16_floor": "1.3833366e-32",
+      "mass_fraction": "3.7608156e-4",
+      "mass_radius": "1.3998646e-2",
+      "quant_D": "2.7019891e-7",
+      "quant_N": "7.5216391e-14",
+      "radius_multiplier": "1.2492308e1",
+      "rate": "4.2838007e-3",
+      "site": "6.8351440e-6",
+      "sufficient_M": "4.4767233e1",
+      "vector_radius": "3.5835840e0"
+    },
+    "12-14": {
+      "bf16_floor": "1.3779020e-32",
+      "mass_fraction": "5.8948402e-8",
+      "mass_radius": "2.1950240e-6",
+      "quant_D": "2.9456424e-7",
+      "quant_N": "9.8663977e-14",
+      "radius_multiplier": "1.2447162e1",
+      "rate": "3.9063092e-3",
+      "site": "9.2795886e-10",
+      "sufficient_M": "6.0557644e-3",
+      "vector_radius": "4.8651770e-4"
+    },
+    "12-22": {
+      "bf16_floor": "1.3779013e-32",
+      "mass_fraction": "8.1101664e-9",
+      "mass_radius": "3.0199311e-7",
+      "quant_D": "3.0199310e-7",
+      "quant_N": "1.0652646e-13",
+      "radius_multiplier": "1.2447156e1",
+      "rate": "3.9062582e-3",
+      "site": "1.1889937e-18",
+      "sufficient_M": "1.0411150e-11",
+      "vector_radius": "8.3642804e-13"
+    },
+    "13-10": {
+      "bf16_floor": "1.3914782e-32",
+      "mass_fraction": "9.3390492e-4",
+      "mass_radius": "3.4742777e-2",
+      "quant_D": "4.3434735e-7",
+      "quant_N": "1.4917832e-13",
+      "radius_multiplier": "1.2559941e1",
+      "rate": "4.8438030e-3",
+      "site": "1.6964035e-5",
+      "sufficient_M": "1.1170862e2",
+      "vector_radius": "8.8940397e0"
+    },
+    "13-14": {
+      "bf16_floor": "1.3779039e-32",
+      "mass_fraction": "1.8774689e-7",
+      "mass_radius": "6.9910100e-6",
+      "quant_D": "5.0118463e-7",
+      "quant_N": "2.1344880e-13",
+      "radius_multiplier": "1.2447177e1",
+      "rate": "3.9064385e-3",
+      "site": "3.1688601e-9",
+      "sufficient_M": "2.0679681e-2",
+      "vector_radius": "1.6613953e-3"
+    },
+    "13-22": {
+      "bf16_floor": "1.3779014e-32",
+      "mass_fraction": "1.4255711e-8",
+      "mass_radius": "5.3083082e-7",
+      "quant_D": "5.3083080e-7",
+      "quant_N": "2.4617477e-13",
+      "radius_multiplier": "1.2447157e1",
+      "rate": "3.9062644e-3",
+      "site": "7.2615302e-18",
+      "sufficient_M": "5.3516333e-11",
+      "vector_radius": "4.2994827e-12"
+    },
+    "14-10": {
+      "bf16_floor": "1.4103579e-32",
+      "mass_fraction": "2.2026749e-3",
+      "mass_radius": "8.1839335e-2",
+      "quant_D": "6.9276504e-7",
+      "quant_N": "2.8475269e-13",
+      "radius_multiplier": "1.2716778e1",
+      "rate": "6.1175291e-3",
+      "site": "3.9960275e-5",
+      "sufficient_M": "2.6642529e2",
+      "vector_radius": "2.0950693e1"
+    },
+    "14-14": {
+      "bf16_floor": "1.3779096e-32",
+      "mass_fraction": "5.8618957e-7",
+      "mass_radius": "2.1827556e-5",
+      "quant_D": "8.6455140e-7",
+      "quant_N": "4.4982754e-13",
+      "radius_multiplier": "1.2447225e1",
+      "rate": "3.9068385e-3",
+      "site": "1.0235842e-8",
+      "sufficient_M": "6.6798392e-2",
+      "vector_radius": "5.3665290e-3"
+    },
+    "14-22": {
+      "bf16_floor": "1.3779015e-32",
+      "mass_fraction": "2.6134739e-8",
+      "mass_radius": "9.7316262e-7",
+      "quant_D": "9.7316253e-7",
+      "quant_N": "5.7590048e-13",
+      "radius_multiplier": "1.2447158e1",
+      "rate": "3.9062763e-3",
+      "site": "4.0735111e-17",
+      "sufficient_M": "2.8016972e-10",
+      "vector_radius": "2.2508731e-11"
+    },
+    "15-10": {
+      "bf16_floor": "1.4767284e-32",
+      "mass_fraction": "5.1551317e-3",
+      "mass_radius": "1.9097387e-1",
+      "quant_D": "1.0991575e-6",
+      "quant_N": "5.2585651e-13",
+      "radius_multiplier": "1.3268138e1",
+      "rate": "1.0336839e-2",
+      "site": "9.3248420e-5",
+      "sufficient_M": "6.4866634e2",
+      "vector_radius": "4.8889028e1"
+    },
+    "15-14": {
+      "bf16_floor": "1.3779256e-32",
+      "mass_fraction": "1.6960407e-6",
+      "mass_radius": "6.3154279e-5",
+      "quant_D": "1.5165798e-6",
+      "quant_N": "9.2671446e-13",
+      "radius_multiplier": "1.2447358e1",
+      "rate": "3.9079527e-3",
+      "site": "3.0096533e-8",
+      "sufficient_M": "1.9640998e-1",
+      "vector_radius": "1.5779251e-2"
+    },
+    "15-22": {
+      "bf16_floor": "1.3779019e-32",
+      "mass_fraction": "5.0648745e-8",
+      "mass_radius": "1.8859750e-6",
+      "quant_D": "1.8859746e-6",
+      "quant_N": "1.3809629e-12",
+      "radius_multiplier": "1.2447161e1",
+      "rate": "3.9063009e-3",
+      "site": "2.2255681e-16",
+      "sufficient_M": "1.4867609e-9",
+      "vector_radius": "1.1944579e-10"
+    },
+    "16-10": {
+      "bf16_floor": "1.7017000e-32",
+      "mass_fraction": "1.1034308e-2",
+      "mass_radius": "4.0639321e-1",
+      "quant_D": "1.7374773e-6",
+      "quant_N": "9.4369988e-13",
+      "radius_multiplier": "1.5137068e1",
+      "rate": "2.2190371e-2",
+      "site": "1.9843334e-4",
+      "sufficient_M": "1.5748033e3",
+      "vector_radius": "1.0403622e2"
+    },
+    "16-14": {
+      "bf16_floor": "1.3779668e-32",
+      "mass_fraction": "4.5615710e-6",
+      "mass_radius": "1.6985555e-4",
+      "quant_D": "2.7030807e-6",
+      "quant_N": "1.8704608e-12",
+      "radius_multiplier": "1.2447701e1",
+      "rate": "3.9108294e-3",
+      "site": "8.1617413e-8",
+      "sufficient_M": "5.3264991e-1",
+      "vector_radius": "4.2791030e-2"
+    },
+    "16-22": {
+      "bf16_floor": "1.3779026e-32",
+      "mass_fraction": "1.0418260e-7",
+      "mass_radius": "3.8793807e-6",
+      "quant_D": "3.8793788e-6",
+      "quant_N": "3.4130223e-12",
+      "radius_multiplier": "1.2447167e1",
+      "rate": "3.9063546e-3",
+      "site": "9.5019162e-16",
+      "sufficient_M": "6.2858206e-9",
+      "vector_radius": "5.0500011e-10"
+    },
+    "2-10": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "3.0953279e-12",
+      "mass_radius": "1.1525876e-10",
+      "quant_D": "8.6123478e-11",
+      "quant_N": "1.0060250e-19",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062501e-3",
+      "site": "1.4226209e-14",
+      "sufficient_M": "9.2838725e-8",
+      "vector_radius": "7.4586304e-9"
+    },
+    "2-14": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "2.3128870e-12",
+      "mass_radius": "8.6123502e-11",
+      "quant_D": "8.6123498e-11",
+      "quant_N": "1.0062218e-19",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062501e-3",
+      "site": "1.6187120e-21",
+      "sufficient_M": "1.0566047e-14",
+      "vector_radius": "8.4887249e-16"
+    },
+    "2-22": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "2.3128870e-12",
+      "mass_radius": "8.6123498e-11",
+      "quant_D": "8.6123498e-11",
+      "quant_N": "1.0062219e-19",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062501e-3",
+      "site": "1.8000015e-36",
+      "sufficient_M": "2.5049197e-18",
+      "vector_radius": "2.0124437e-19"
+    },
+    "3-10": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "7.5557836e-11",
+      "mass_radius": "2.8134991e-9",
+      "quant_D": "4.6114334e-10",
+      "quant_N": "1.8495767e-18",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062501e-3",
+      "site": "1.1486112e-12",
+      "sufficient_M": "7.4957145e-6",
+      "vector_radius": "6.0220306e-7"
+    },
+    "3-14": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "1.2384310e-11",
+      "mass_radius": "4.6114666e-10",
+      "quant_D": "4.6114528e-10",
+      "quant_N": "1.8514624e-18",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062501e-3",
+      "site": "6.7608853e-19",
+      "sufficient_M": "4.4121280e-12",
+      "vector_radius": "3.5446881e-13"
+    },
+    "3-22": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "1.2384273e-11",
+      "mass_radius": "4.6114528e-10",
+      "quant_D": "4.6114528e-10",
+      "quant_N": "1.8514643e-18",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062501e-3",
+      "site": "1.4001883e-32",
+      "sufficient_M": "4.6090923e-17",
+      "vector_radius": "3.7029285e-18"
+    },
+    "4-10": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "1.5320978e-9",
+      "mass_radius": "5.7049748e-8",
+      "quant_D": "1.5472293e-9",
+      "quant_N": "1.4991771e-17",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062516e-3",
+      "site": "2.7100840e-11",
+      "sufficient_M": "1.7685720e-4",
+      "vector_radius": "1.4208645e-5"
+    },
+    "4-14": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "4.1555857e-11",
+      "mass_radius": "1.5473890e-9",
+      "quant_D": "1.5472804e-9",
+      "quant_N": "1.5041471e-17",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062501e-3",
+      "site": "5.3034838e-17",
+      "sufficient_M": "3.4610010e-10",
+      "vector_radius": "2.7805560e-11"
+    },
+    "4-22": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "4.1552944e-11",
+      "mass_radius": "1.5472806e-9",
+      "quant_D": "1.5472806e-9",
+      "quant_N": "1.5041621e-17",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062501e-3",
+      "site": "1.0407569e-29",
+      "sufficient_M": "3.7445083e-16",
+      "vector_radius": "3.0083248e-17"
+    },
+    "5-10": {
+      "bf16_floor": "1.3779014e-32",
+      "mass_fraction": "1.9411119e-8",
+      "mass_radius": "7.2279947e-7",
+      "quant_D": "4.0290452e-9",
+      "quant_N": "7.7794954e-17",
+      "radius_multiplier": "1.2447157e1",
+      "rate": "3.9062695e-3",
+      "site": "3.5096212e-10",
+      "sufficient_M": "2.2903420e-3",
+      "vector_radius": "1.8400523e-4"
+    },
+    "5-14": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "1.0830306e-10",
+      "mass_radius": "4.0328118e-9",
+      "quant_D": "4.0297130e-9",
+      "quant_N": "7.8442912e-17",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062502e-3",
+      "site": "1.5130725e-15",
+      "sufficient_M": "9.8741522e-9",
+      "vector_radius": "7.9328591e-10"
+    },
+    "5-22": {
+      "bf16_floor": "1.3779011e-32",
+      "mass_fraction": "1.0821997e-10",
+      "mass_radius": "4.0297181e-9",
+      "quant_D": "4.0297181e-9",
+      "quant_N": "7.8447731e-17",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062502e-3",
+      "site": "2.1763000e-27",
+      "sufficient_M": "1.9529163e-15",
+      "vector_radius": "1.5689661e-16"
+    },
+    "6-10": {
+      "bf16_floor": "1.3779032e-32",
+      "mass_fraction": "1.4039292e-7",
+      "mass_radius": "5.2277208e-6",
+      "quant_D": "8.9639037e-9",
+      "quant_N": "3.0515391e-16",
+      "radius_multiplier": "1.2447172e1",
+      "rate": "3.9063910e-3",
+      "site": "2.5482212e-9",
+      "sufficient_M": "1.6629443e-2",
+      "vector_radius": "1.3360018e-3"
+    },
+    "6-14": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "2.4217575e-10",
+      "mass_radius": "9.0177443e-9",
+      "quant_D": "8.9694877e-9",
+      "quant_N": "3.1056407e-16",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062503e-3",
+      "site": "2.3562790e-14",
+      "sufficient_M": "1.5376827e-7",
+      "vector_radius": "1.2353689e-8"
+    },
+    "6-22": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "2.4088217e-10",
+      "mass_radius": "8.9695758e-9",
+      "quant_D": "8.9695758e-9",
+      "quant_N": "3.1064831e-16",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062503e-3",
+      "site": "1.2467585e-25",
+      "sufficient_M": "7.7341886e-15",
+      "vector_radius": "6.2136199e-16"
+    },
+    "7-10": {
+      "bf16_floor": "1.3779124e-32",
+      "mass_fraction": "7.8189368e-7",
+      "mass_radius": "2.9114855e-5",
+      "quant_D": "1.7948529e-8",
+      "quant_N": "9.8849543e-16",
+      "radius_multiplier": "1.2447248e1",
+      "rate": "3.9070350e-3",
+      "site": "1.4207474e-8",
+      "sufficient_M": "9.2717160e-2",
+      "vector_radius": "7.4488080e-3"
+    },
+    "7-14": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "4.9649311e-10",
+      "mass_radius": "1.8487598e-8",
+      "quant_D": "1.7982924e-8",
+      "quant_N": "1.0217718e-15",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062505e-3",
+      "site": "2.4642284e-13",
+      "sufficient_M": "1.6081293e-6",
+      "vector_radius": "1.2919654e-7"
+    },
+    "7-22": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "4.8296718e-10",
+      "mass_radius": "1.7983942e-8",
+      "quant_D": "1.7983942e-8",
+      "quant_N": "1.0227491e-15",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062505e-3",
+      "site": "4.1706666e-24",
+      "sufficient_M": "2.5487850e-14",
+      "vector_radius": "2.0476849e-15"
+    },
+    "8-10": {
+      "bf16_floor": "1.3779516e-32",
+      "mass_fraction": "3.5063438e-6",
+      "mass_radius": "1.3056304e-4",
+      "quant_D": "3.3389776e-8",
+      "quant_N": "2.7875328e-15",
+      "radius_multiplier": "1.2447574e1",
+      "rate": "3.9097701e-3",
+      "site": "6.3735177e-8",
+      "sufficient_M": "4.1594301e-1",
+      "vector_radius": "3.3415589e-2"
+    },
+    "8-14": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "1.0052852e-9",
+      "mass_radius": "3.7433163e-8",
+      "quant_D": "3.3558798e-8",
+      "quant_N": "2.9508599e-15",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062511e-3",
+      "site": "1.8917798e-12",
+      "sufficient_M": "1.2345554e-5",
+      "vector_radius": "9.9183741e-7"
+    },
+    "8-22": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "9.0147116e-10",
+      "mass_radius": "3.3567508e-8",
+      "quant_D": "3.3567508e-8",
+      "quant_N": "2.9592859e-15",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062510e-3",
+      "site": "9.6538771e-23",
+      "sufficient_M": "7.4299380e-14",
+      "vector_radius": "5.9691859e-15"
+    },
+    "9-10": {
+      "bf16_floor": "1.3780989e-32",
+      "mass_fraction": "1.3736186e-5",
+      "mass_radius": "5.1147856e-4",
+      "quant_D": "5.8946087e-8",
+      "quant_N": "7.0771024e-15",
+      "radius_multiplier": "1.2448798e1",
+      "rate": "3.9200399e-3",
+      "site": "2.4971661e-7",
+      "sufficient_M": "1.6298392e0",
+      "vector_radius": "1.3092342e-1"
+    },
+    "9-14": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "2.2134311e-9",
+      "mass_radius": "8.2420125e-8",
+      "quant_D": "5.9647110e-8",
+      "quant_N": "7.7536836e-15",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062523e-3",
+      "site": "1.1119637e-11",
+      "sufficient_M": "7.2565566e-5",
+      "vector_radius": "5.8298918e-6"
+    },
+    "9-22": {
+      "bf16_floor": "1.3779012e-32",
+      "mass_fraction": "1.6034484e-9",
+      "mass_radius": "5.9706584e-8",
+      "quant_D": "5.9706584e-8",
+      "quant_N": "7.8119184e-15",
+      "radius_multiplier": "1.2447155e1",
+      "rate": "3.9062517e-3",
+      "site": "1.4816005e-21",
+      "sufficient_M": "2.0414108e-13",
+      "vector_radius": "1.6400623e-14"
+    }
+  },
+  "table_sha256": "e9aa8f4e65f325d198cc52656af3d1f417b35b1e9d90ab9ab2e74eea34df0b30",
+  "table_used": 48425,
+  "tested_logits": 104496
+}

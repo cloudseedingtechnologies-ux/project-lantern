@@ -1,0 +1,29 @@
+{
+  "distinct_missed_indices": 144,
+  "exact_then_serial": {
+    "FAIL / FAIL": 252,
+    "FAIL / PASS": 864,
+    "PASS / PASS": 1584,
+    "REFUSAL / NO DELIVERY": 1008
+  },
+  "exponential_RN": {
+    "0x0.0p+0": "0x1.0000000000000p+0",
+    "0x1.0000000000000p+16": "0x0.0p+0",
+    "0x1.625f000000000p+9": "0x0.b52a408269779p-1022",
+    "0x1.625f800000000p+9": "0x0.b47570b8dd24cp-1022",
+    "0x1.6400000000000p+9": "0x0.06f84920bb2d4p-1022"
+  },
+  "missed_errors_by_reference": {
+    "reference_nonzero": 720,
+    "reference_zero": 144
+  },
+  "original_engine_runs": 0,
+  "reference_frames": {
+    "nonzero_ref": 564,
+    "nonzero_ref_zero_square": 180,
+    "zero_ref": 54
+  },
+  "rule": "lines 1802-1829 and 2088-2091, serial nearest-even and gradual underflow",
+  "sensitivity_to_removing_slack": 0,
+  "v73_native_runs": 0
+}

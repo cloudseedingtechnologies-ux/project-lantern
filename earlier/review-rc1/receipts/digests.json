@@ -1,0 +1,61 @@
+{
+  "carbon_files": {
+    "413_w142_1_v72_1_repaired_u192_q112_divider_kulisch2304_and_joint_centroid_engine.hpp": "7bef69b52f1c8a549dd02a56779729d3908d7a20c4d4b3813173f6173c83b8fa",
+    "414_w142_1_v72_1_q112_repair_joint_centroid_and_astra_checks_cli_driver.cpp": "f1cba5afe1109a5def376a7f73704c3196692fad8bd194bf6f861f62a40c5360",
+    "415_w142_1_v72_1_cleanroom_q112_u192_joint_centroid_and_532_verifier.py": "b126c878b5fff10fb485bfd01c5af212cec73364d7899d0b786b30473172ff63",
+    "416_carbon_w142_1_v72_1_q112_repair_joint_centroid_and_independent_checks_receipt.json": "a9a5dc3c31b69744b2dda9652e05e35587132d17e4822cbb6f6651d69971310a",
+    "417_START_HERE_WAVE142_1_V72_1_Q112_OVERFLOW_REPAIR_PATCH_CHALLENGE_AND_JOINT_CENTROID_REPORT.md": "a867782bd3acde6fb75b548f274277dfbf1e490aad28341d377f78299497fc77",
+    "418_Lantern_W142_1_Carbon_V72_1_Repair_And_JointCentroid_Package.zip": "cd449925d4bb3be646c48155cc1b705ad2bee3db1344d42a999b1d2784381ccc"
+  },
+  "desktop_files": {
+    "Lantern-Evidence-Auditor-v1.3.0-rc1-verification.json": "71390566f30a3c59eb597f4977f2e1c8de873d85be3deed9e55d11d689bb5dac",
+    "Lantern-Evidence-Auditor-v1.3.0-rc1.zip": "bbfe4b110d8dafa657c6ab46c45e5fc9b75b53693a0380f530ba796f8fbde279",
+    "Lantern-Evidence-Auditor-v1.3.0-rc1.zip.sha256": "bc8e55b3497b90605eb81e631993c8d3462b8af2a6387f20df6139478bede912"
+  },
+  "desktop_internal": {
+    ".astralis/lantern-v13/000001/SHA256SUMS": "84e63a721453b5d59d1352c6ac6dc6acc64a69d86c7cd6f86c1c3d6987222dfb",
+    ".astralis/lantern-v13/000002/SHA256SUMS": "844aab449f7320a143ea5ea6aca2f02aa71887ff86b17d039e87f23b67375d96",
+    ".astralis/lantern-v13/000003/SHA256SUMS": "92a5836707cf3daa22eef578167199b6a27f00ef30d8c8559ad96f2b9bfc70c2",
+    "Lantern-results.html": "60df767147a4393c9e8a5b7fe1469e246356aa7103e11b18f919dfdc8c53f5d4",
+    "SHA256SUMS": "068e2da0a859c6e757ead81353b30f03ac2262741dd28c82ae059dd4d8a3f56a",
+    "evidence/raw.txt": "8180489322b4b53bf5d5e9bf06b88b9e4fc9c371c9ab6d0bc4e6b3339cd72a66",
+    "frozen/CHECKER.sha256": "012f953b21bbdff9a6642113419febec5c4f97c44eede5672f53a739c1306005",
+    "frozen/reference.jsonl": "6cf8dd7c20de2cdd284c026786bad28fa4aeb5109e71368c1c89fb8405697976",
+    "results/accurate-false-bound.csv": "70397537d5cb957849e78404dc222ebf92ea39e217a85131438fe530ad88ddb8",
+    "results/controls.json": "625bfef0befe69f5af2123114ae9674c4898b404069e2cdf8c881638d0a1e609",
+    "results/duplicates.json": "2d95984fb3e8a808099e71b44f4ce13b43247f4d59c79792822b65d930c0d3d2",
+    "results/fallback-pairs.csv": "2f09a34213b09a1e63080375a802775f6631afd53b7987167fa480eed42aa95a",
+    "results/independent.txt": "a091b3055367ac3bcc52cf7e70f300bd6d89251146f50d76a2cc389b1780bd46",
+    "results/index.jsonl": "ac11ebb21823b4f4030b8fd528f4d9edc7f4b17d0c2606312b8f68170c8ae7ce",
+    "results/maxima.csv": "182665711e90a90af79eb340e807821eb338a07096a400b50d9f0a7e1825187c",
+    "results/modes.csv": "60e2efd78e2301a6959b38d8a0f9d3c906822b2b051ce700566b6a9f78d7f053",
+    "results/record-mutations.json": "22b8c7ae8cfc565c152b7ab0ff7a4e51200c093f4e4f331b2a5865d3d8cb4cd1",
+    "results/refusal-diagnostics.csv": "d7fbdbd5e6d64e5f63690f68413fc86d1548d778708e1ba9237a179b53386d50",
+    "results/refusal-summary.json": "3bd0f5833d79ffde2f2ebbe9862cdbbc1e38fa7da67c13311a69d4796ef9e743",
+    "results/rows.csv": "ba6317db41ec342248368bab658e6aa5cb6cd1e054fa41036996d5948771b34d",
+    "results/summary.json": "e20f488d27a57bc90ca555cd7728a26486a18c1e7c2fa1a4c5cc14e421937a45",
+    "results/tail-transition.json": "668e41ae4517e519a4619758814566f9b49ab1d64b6e278416df932666f14402",
+    "results/transform-pairs.csv": "3e0d9a3b4b57fcab73b3527d1c9d1030fa0bb243e4d4a23c241ae4eef612298b",
+    "results/v12-overlap.json": "0bcf35dcc381959befa3105328a415ef607cbdbc353f1ad433ccfdb9e52c75c8",
+    "results/weights.jsonl": "e1e4323a31d9179c19a72aacbb3369420ebf77cd89e3a9c948078ceb460c86c3"
+  },
+  "fresh_checks": {
+    "python3.13.stdout": "3d93b581fcb4f5e0e57663804d135cddf1804e84aa381be1311023f7129ac242",
+    "python3.stdout": "3d93b581fcb4f5e0e57663804d135cddf1804e84aa381be1311023f7129ac242",
+    "row-28.json": "5af45aacfb4f4235d1471ef6b213ee9a3a4757212ec077f3d01a94c1be34d1de",
+    "row-77.json": "3ace9c6732b5e83873830f6796df26e7f490542023688342bef23d9beae7e412",
+    "row-88.json": "ab3002df2fd595c57118f5ad917b70e34bd8f833562715f414986eb5d04ab855",
+    "row-89.json": "629e7ddc50534404cd5241f5a397af62605a94fa54862e6de4a07e5380ba8449",
+    "row-90.json": "12590e0778ec6457f27973a8b5f0591afe17d27a65f1358c1063c1c99767b4a2"
+  },
+  "input_packet": {
+    "LanternInputs-20261227T193738Z-21105ae574e3ef96.zip": "1d9129571c160baef30e689b7ea9944ced40ca363664f4cc1650e2de78fdea0a"
+  },
+  "previous_180": {
+    "Lantern45-20261227T184944Z-b1110bd7db404b17.zip": "799115f43d01e6288ac5fd783652150d9cfd91b829e1c7adaf9dffdf8b275968"
+  },
+  "source_reports": {
+    "Pasted text (2)(20261227-192933).txt": "2330bbaccbb1186cf2fb6305635921a88afc19ada20a5825a445f7466a4800ed",
+    "Pasted text(20261227-192606).txt": "5094801bbee85b5f62c4c00611a615bb02964a8e92e7781edf8341c6f461e04c"
+  }
+}

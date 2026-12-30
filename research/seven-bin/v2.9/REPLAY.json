@@ -1,0 +1,26 @@
+{
+  "byte_replay": {
+    "RAW": "a306f9678be875b5b409a12570edbc87385b131bef4858a739621ddd4da768ce",
+    "decisions.csv": "89e04121a891bb3d5113c093064b86e533cf9944f44750f423fb156a76b215e1",
+    "inputs.jsonl": "19a3624229ed5a881a009052dd2475db93dac7ce096fac3b602e6778793a75f5",
+    "prior.csv": "6edb2144034f6deb10ac0eed80ca8368e04451daf8a13693d246e56f872e7672",
+    "raw.jsonl": "4eb9dfdc54c41b182c531f67e03ca279fcd67bfe561f0c5d4d87d14c525d1764",
+    "results.csv": "1cc53681009a5185054c34a9a9c5d5a76ed411920cd474069b8034da6118b390",
+    "stats.json": "530177f08acad06089f738be6f8f3d8021c6558cc8d7242fa06077c09e981c27"
+  },
+  "fresh": 2400,
+  "native": false,
+  "post": 10,
+  "prior": 10034,
+  "python": "3.12.16",
+  "scope": "synthetic seven bins",
+  "status": "PASS",
+  "tests": [
+    "OK   lock, ROM, analytic integer bounds and counting inequalities",
+    "OK   224 signed split products against unrestricted integer floors",
+    "OK   97536 both signs and both sides of every BF16 midpoint, ties included",
+    "OK   81 fixture/query pairs, independent series, rounded words, expanded margins and translated enclosures",
+    "PASS second reference"
+  ],
+  "tolerance": "1/10"
+}

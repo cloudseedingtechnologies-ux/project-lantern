@@ -1,0 +1,95 @@
+{
+  "budget_controls": 216,
+  "codec": {
+    "archive_sha256": "2cd8cc8af7a4396c98cc76f1b87870e76de5cbf5bb0d2ea57c57a1e0f372fc0d",
+    "controls": [
+      "proof",
+      "policy",
+      "packet",
+      "wire",
+      "words",
+      "risk",
+      "a",
+      "visits",
+      "reads",
+      "v",
+      "order",
+      "decision",
+      "missing",
+      "truncated",
+      "append",
+      "missing pin",
+      "malformed v",
+      "malformed visits",
+      "malformed reads",
+      "malformed a",
+      "malformed words",
+      "malformed risk"
+    ],
+    "expected": "f42f94ac0cfa1694768b688771fbce15f215b87491851e158ab91c6a54045425",
+    "ledger": {
+      "compressed_meta": 10742,
+      "dictionary": 4612,
+      "expected": 32,
+      "frame": 41,
+      "policy": 12,
+      "proofs": 36864
+    },
+    "rows": 1152,
+    "sizes": {
+      "columns": 63153,
+      "fixed": 131413,
+      "fixed_deflate": 57934,
+      "jsonl": 397946,
+      "jsonl_deflate": 73961,
+      "mosaic": 52303
+    },
+    "streams": 72,
+    "uncompressed_meta": 21592,
+    "yes": 1115,
+    "zlib": "1.4"
+  },
+  "modes": {
+    "adaptive": {
+      "credits": 14565993,
+      "decisions": {
+        "IMPOSSIBLE": 37,
+        "YES": 1115
+      }
+    },
+    "direct": {
+      "credits": 15118929,
+      "decisions": {
+        "IMPOSSIBLE": 37,
+        "YES": 1115
+      }
+    },
+    "frozen": {
+      "credits": 14818653,
+      "decisions": {
+        "IMPOSSIBLE": 37,
+        "YES": 1115
+      }
+    },
+    "fused": {
+      "credits": 14803136,
+      "decisions": {
+        "IMPOSSIBLE": 37,
+        "YES": 1115
+      }
+    },
+    "split": {
+      "credits": 14805853,
+      "decisions": {
+        "IMPOSSIBLE": 37,
+        "YES": 1115
+      }
+    }
+  },
+  "queries": 1152,
+  "truth": {
+    "IMPOSSIBLE": 37,
+    "YES": 1115
+  },
+  "wires": 72
+}

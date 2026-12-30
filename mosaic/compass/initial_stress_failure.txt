@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "kit/study.py", line 129, in <module>
+    root,out,panel=sys.argv[1:4]; run(Path(root).resolve(),Path(out),panel,sys.argv[4:] or M)
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "kit/study.py", line 69, in run
+    for i,f,w,qs,move in challenge(root,panel):
+                         ^^^^^^^^^^^^^^^^^^^^^
+  File "kit/study.py", line 59, in challenge
+    w,change=shift(w,q)
+             ^^^^^^^^^^
+  File "kit/study.py", line 42, in shift
+    raise ValueError('no move')
+ValueError: no move

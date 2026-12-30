@@ -1,0 +1,79 @@
+{
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "correct_vectors_retained": 18,
+  "decision_pairs": {
+    "correct to correct": 18,
+    "refused to refused": 88,
+    "wrong to refused": 81
+  },
+  "driver_sha256": "ddccc9d276b26df5b4a3255bbe1c87b9066fdfa707d36f0b264cd003ea42b174",
+  "flags": [
+    "g++",
+    "-std=c++23",
+    "-O0",
+    "-ffp-contract=off",
+    "-fno-fast-math",
+    "tail.cpp",
+    "-o",
+    "probe"
+  ],
+  "grid_origin_ticks": 6234169287547929,
+  "original": {
+    "calls": 187,
+    "decisions": {
+      "correct": 18,
+      "refused": 88,
+      "wrong": 81
+    },
+    "header407_sha256": "46e64f001c346fd21c3086558ed32000e41ce9d6f6e0af7d582b55277dc1bb17",
+    "rows_sha256": "3f18d14d3748f6aa003ccd92d0a428153c05b000716ef280a451a3224109e4e5",
+    "series": {
+      "adjacent": {
+        "refused": 14,
+        "wrong": 7
+      },
+      "amplitude": {
+        "correct": 1,
+        "wrong": 5
+      },
+      "bf16": {
+        "refused": 63,
+        "wrong": 65
+      },
+      "coarse": {
+        "correct": 17,
+        "refused": 11,
+        "wrong": 4
+      }
+    },
+    "w0_misses": 82
+  },
+  "python": "3.12.16",
+  "tail_only": {
+    "calls": 187,
+    "decisions": {
+      "correct": 18,
+      "refused": 169
+    },
+    "header407_sha256": "3b1bdfc3cfcaa67633f605257d2bb34ce7edb265db888ceef91d067d2c8c2df8",
+    "rows_sha256": "52b6ef34e53def85171b97cdc32719525661e5832535375bd1e90802effa2e6d",
+    "series": {
+      "adjacent": {
+        "refused": 21
+      },
+      "amplitude": {
+        "correct": 1,
+        "refused": 5
+      },
+      "bf16": {
+        "refused": 128
+      },
+      "coarse": {
+        "correct": 17,
+        "refused": 15
+      }
+    },
+    "w0_misses": 0
+  },
+  "w142_sha256": "60be159d02dfb88452a66d75168122f9ac0f08f03270da12f44c38f38b47f5fd"
+}

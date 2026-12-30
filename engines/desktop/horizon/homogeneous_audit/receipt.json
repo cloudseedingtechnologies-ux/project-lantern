@@ -1,0 +1,398 @@
+{
+  "bounds": {
+    "d_err": 235537,
+    "e0": 5129357955469707727065808997837647613297426432,
+    "gate_exponent_with_beam_E": 181,
+    "gate_exponent_with_e0": 178,
+    "v_err": 30146577
+  },
+  "gate": {
+    "center_cases": 212,
+    "corners": 3392,
+    "first": {
+      "exclusion": {
+        "credits": 363,
+        "gate": 25108406941546726626946880895000778175989301381695285493760
+      },
+      "margin": {
+        "credits": 358,
+        "gate": -25108406941546726626946880895000778175989301381695285493760
+      },
+      "overlap": {
+        "credits": 351,
+        "gate": 0
+      }
+    },
+    "largest_debit": 516,
+    "outcomes": {
+      "exclusion": 71,
+      "margin": 134,
+      "overlap": 7
+    },
+    "uncertain_midpoint": 81
+  },
+  "grouped": {
+    "all-blocks": {
+      "bins": 257,
+      "blocks": 17,
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 277,
+      "grouped": 11274,
+      "nearest": [
+        16256,
+        49024,
+        15814,
+        14212
+      ],
+      "path": "large",
+      "returned": [
+        16256,
+        49024,
+        15814,
+        14212
+      ],
+      "sites": 257
+    },
+    "edge-128": {
+      "bins": 1,
+      "blocks": 1,
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 273,
+      "grouped": 192,
+      "nearest": [
+        16256,
+        49024,
+        15360,
+        48128
+      ],
+      "path": "large",
+      "returned": [
+        16256,
+        49024,
+        15360,
+        48128
+      ],
+      "sites": 1
+    },
+    "edge128": {
+      "bins": 1,
+      "blocks": 1,
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 273,
+      "grouped": 192,
+      "nearest": [
+        16256,
+        49024,
+        15360,
+        48128
+      ],
+      "path": "large",
+      "returned": [
+        16256,
+        49024,
+        15360,
+        48128
+      ],
+      "sites": 1
+    },
+    "exact-zero": {
+      "bins": 1,
+      "blocks": 1,
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 10,
+      "grouped": 104,
+      "nearest": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "path": "zero",
+      "returned": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "sites": 1
+    },
+    "late-axis": {
+      "bins": 256,
+      "blocks": 2,
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 84,
+      "grouped": 5839,
+      "nearest": [
+        0,
+        0,
+        0,
+        13986
+      ],
+      "path": "large",
+      "returned": [
+        0,
+        0,
+        0,
+        13986
+      ],
+      "sites": 256
+    },
+    "midpoint0": {
+      "bins": 512,
+      "blocks": 2,
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "flags": 15,
+      "gate": 283,
+      "grouped": 17994,
+      "nearest": [
+        16128,
+        16130,
+        48896,
+        48898
+      ],
+      "path": "large",
+      "returned": [
+        16129,
+        16130,
+        48897,
+        48898
+      ],
+      "sites": 1024
+    },
+    "midpoint15": {
+      "bins": 512,
+      "blocks": 2,
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 283,
+      "grouped": 17994,
+      "nearest": [
+        16128,
+        16130,
+        48896,
+        48898
+      ],
+      "path": "large",
+      "returned": [
+        16128,
+        16130,
+        48896,
+        48898
+      ],
+      "sites": 512
+    },
+    "poly1_-112": {
+      "bins": 14,
+      "blocks": 1,
+      "decision": "IMPOSSIBLE",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 155,
+      "grouped": 520,
+      "nearest": [
+        0,
+        32768,
+        0,
+        0
+      ],
+      "path": "tiny",
+      "returned": [],
+      "sites": 14
+    },
+    "poly1_0": {
+      "bins": 14,
+      "blocks": 1,
+      "decision": "IMPOSSIBLE",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 155,
+      "grouped": 502,
+      "nearest": [
+        0,
+        32768,
+        0,
+        0
+      ],
+      "path": "tiny",
+      "returned": [],
+      "sites": 14
+    },
+    "poly2_-112": {
+      "bins": 14,
+      "blocks": 1,
+      "decision": "IMPOSSIBLE",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 343,
+      "grouped": 520,
+      "nearest": [
+        1,
+        32769,
+        0,
+        0
+      ],
+      "path": "exclusion",
+      "returned": [],
+      "sites": 14
+    },
+    "poly2_0": {
+      "bins": 14,
+      "blocks": 1,
+      "decision": "IMPOSSIBLE",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 343,
+      "grouped": 502,
+      "nearest": [
+        1,
+        32769,
+        0,
+        0
+      ],
+      "path": "exclusion",
+      "returned": [],
+      "sites": 14
+    },
+    "poly4_-112": {
+      "bins": 14,
+      "blocks": 1,
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 346,
+      "grouped": 520,
+      "nearest": [
+        1,
+        32769,
+        0,
+        0
+      ],
+      "path": "margin",
+      "returned": [
+        1,
+        32769,
+        0,
+        0
+      ],
+      "sites": 14
+    },
+    "poly4_0": {
+      "bins": 14,
+      "blocks": 1,
+      "decision": "YES",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 346,
+      "grouped": 502,
+      "nearest": [
+        1,
+        32769,
+        0,
+        0
+      ],
+      "path": "margin",
+      "returned": [
+        1,
+        32769,
+        0,
+        0
+      ],
+      "sites": 14
+    },
+    "poly7_-112": {
+      "bins": 14,
+      "blocks": 1,
+      "decision": "IMPOSSIBLE",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 351,
+      "grouped": 520,
+      "nearest": [
+        2,
+        32770,
+        0,
+        0
+      ],
+      "path": "exclusion",
+      "returned": [],
+      "sites": 14
+    },
+    "poly7_0": {
+      "bins": 14,
+      "blocks": 1,
+      "decision": "IMPOSSIBLE",
+      "exact_and_cut_caps": true,
+      "flags": 0,
+      "gate": 351,
+      "grouped": 502,
+      "nearest": [
+        2,
+        32770,
+        0,
+        0
+      ],
+      "path": "exclusion",
+      "returned": [],
+      "sites": 14
+    }
+  },
+  "inputs": "1ce184badcb38c000c0940bced8f60b85b82ffb107bcc21f063f5954522c32b0",
+  "lanes": {
+    "carries": 508,
+    "distinct_midpoints": 16256,
+    "fixed_midpoint_tests": 1440,
+    "largest_single_debit": 68,
+    "multiplier": 420,
+    "unresolved_side_tests": 19304,
+    "width": 961,
+    "zero_contacts": 7
+  },
+  "refine": {
+    "opposite_direction": 80,
+    "peak_reference_debit": 212,
+    "signed_reference_calls": 120,
+    "sixteen_field_stress": 516
+  },
+  "routing": {
+    "boundary_inputs": 19965,
+    "peak": 25,
+    "plans": {
+      "(105, 816)": 5579,
+      "(105, 816)+": 8188,
+      "(105,)": 274,
+      "(348,)": 1843,
+      "(816,)": 4081
+    }
+  },
+  "split": {
+    "multiplier": 430,
+    "products": 1470,
+    "width": 856
+  },
+  "startup": {
+    "bytes": 28119,
+    "digest": "5cd1be3fcc19663e585ff6d7b4039433eb3d0be2345f3c0c7e106bbd27f300e2",
+    "exact_floors": 273,
+    "full_scores": 4097,
+    "incremental": 14042,
+    "max_error_ticks_upper": 34,
+    "multiplier": 486,
+    "public": 69322,
+    "rom_debits": 1368,
+    "startup": 39159,
+    "width": 966,
+    "worst_score": 1905
+  }
+}

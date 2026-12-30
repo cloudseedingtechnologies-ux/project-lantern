@@ -1,0 +1,109 @@
+{
+  "composition": {
+    "above_unscaled_distance": 686,
+    "algebraic_controls": {
+      "higher": 4892,
+      "lower_or_equal": 6264
+    },
+    "at_gate_equality": 48,
+    "example": {
+      "B": "3125003/50000000",
+      "alpha": "17/16",
+      "d_actual": "1/16777216",
+      "d_allowance": "3/50000000",
+      "distance_minus_B": "349169/104857600000000",
+      "h": "1",
+      "relative_error": "16777233/285212689",
+      "true_y": "285212689/268435456",
+      "z": "1"
+    }
+  },
+  "metadata": {
+    "key": [
+      {
+        "exact_error": "1/1152921504606846976",
+        "needed": "21800000",
+        "reported": "00000000",
+        "valid": false
+      },
+      {
+        "exact_error": "1/1152921504606846976",
+        "needed": "21800000",
+        "reported": "21800000",
+        "valid": true
+      }
+    ],
+    "norm": {
+      "minimum_upper": "54000001",
+      "reported": "54000000"
+    },
+    "page": {
+      "cancellation": {
+        "centroid_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+        "mean_bound_valid": false,
+        "mean_squared": "1/5316911983139663491615228241121378304",
+        "minimum_delta": "21000000",
+        "minimum_radius": "3f800000",
+        "minimum_value_norm": "3f800000",
+        "observed_delta": "03aa2425",
+        "sum_squares_units_2pow_minus298": "1569275433846670190958947355801916604025588861116008628224",
+        "v_sha256": "ec834163c7d29cf09deb9cd135b4062d7d378191708a627eadc953bc6a8d966c"
+      },
+      "centered": {
+        "centroid_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+        "mean_bound_valid": true,
+        "mean_squared": "0",
+        "minimum_delta": "00000000",
+        "minimum_radius": "3f800000",
+        "minimum_value_norm": "3f800000",
+        "observed_delta": "03aa2425",
+        "sum_squares_units_2pow_minus298": "0",
+        "v_sha256": "59b184264ae1b305046d6324e9119d0924584844df62e20067265e25362bb3fa"
+      },
+      "dense": {
+        "centroid_sha256": "e555e5926a1aa69546a47003ccc7f3fc4bcf15fce55a5b1986d7462ddfc5b20c",
+        "mean_bound_valid": true,
+        "mean_squared": "0",
+        "minimum_delta": "00000000",
+        "minimum_radius": "40800000",
+        "minimum_value_norm": "440100ff",
+        "observed_delta": "00000000",
+        "sum_squares_units_2pow_minus298": "0",
+        "v_sha256": "9e20820a1afc506c3c1e6bb84c769bd950be9e6ee357210a1e8b22095fed26a6"
+      },
+      "overflow": {
+        "centroid_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+        "mean_bound_valid": false,
+        "mean_squared": "7352910744781724225993850879091729695467656985237575856118876367299366459801600",
+        "minimum_delta": "NO_FINITE_UPPER",
+        "minimum_radius": "NO_FINITE_UPPER",
+        "minimum_value_norm": "NO_FINITE_UPPER",
+        "observed_delta": "7f7fffff",
+        "sum_squares_units_2pow_minus298": "61350476668505181607376771657190546157968200589394759713790703668367927789887369776725097576169315339845995271593854753651895566390214910233076815549852765059575482784153600",
+        "v_sha256": "727bc2ef92e6aad906112db84d107bf9ca834e93fe7ae0b2b6dbbb5afd73b57a"
+      },
+      "same-page-repaired": {
+        "centroid_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+        "mean_bound_valid": true,
+        "mean_squared": "1/5316911983139663491615228241121378304",
+        "minimum_delta": "21000000",
+        "minimum_radius": "3f800000",
+        "minimum_value_norm": "3f800000",
+        "observed_delta": "21000000",
+        "sum_squares_units_2pow_minus298": "1569275433846670190958947355801916604025588861116008628224",
+        "v_sha256": "ec834163c7d29cf09deb9cd135b4062d7d378191708a627eadc953bc6a8d966c"
+      },
+      "upward-required": {
+        "centroid_sha256": "5341e6b2646979a70e57653007a1f310169421ec9bdd9f1a5648f75ade005af1",
+        "mean_bound_valid": false,
+        "mean_squared": "118571099379011784113736688648896417641748464297615937576404566024103044751294465/1942668892225729070919461906823518906642406839052139521251812409738904285205208498176",
+        "minimum_delta": "3c000001",
+        "minimum_radius": "3f800001",
+        "minimum_value_norm": "3f800001",
+        "observed_delta": "3c000000",
+        "sum_squares_units_2pow_minus298": "509258994083621521567111422102344540262867098416484062659035112338595324940834180840816640",
+        "v_sha256": "8bba160effc0e0379b82e62b2f55497824fa92729f9cab1626555fe8dde56d7c"
+      }
+    }
+  }
+}

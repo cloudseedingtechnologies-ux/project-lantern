@@ -1,0 +1,56 @@
+NEON SOLO CONTINUATION INSTRUCTIONS — PROJECT LANTERN V68 & PRESERVED #426 CHECKPOINT
+Date: 2026-12-26 (PST) | Mode: SOLO (Zero Swarm, Zero Subagents, Zero External Upload)
+
+================================================================================
+PART A — STRICT LINEAGE SEPARATION (READ FIRST!)
+================================================================================
+Two completely separate research tracks exist on disk. Do NOT conflate them:
+
+1. PROJECT LANTERN (V66 / V67 / V68 — Certified Progressive KV Attention)
+   - Root: /opt/lantern/scratch/lantern_v67_solo/
+   - Upstream lineage: External Carbon V60 attention gate (`379_verify_w134_v60_...py` + `384.py`) -> Constellation V66 -> Constellation V67 -> Neon Solo V68.
+   - Preserved untouched originals:
+       Lantern_V67_Neon.zip : SHA-256 07339b13d017b9084e4257e21df91a29829947cbe04d812455a74a6ea32c5cf1
+       Lantern_V66.zip      : SHA-256 b9d43638666cd7d045ca54c787598764c4aea0e6424663d1a649f5d839c5f98f
+   - V68 solo suite: scratch/lantern_v67_solo/v68_suite/
+   - One-command local CPU replay & verification (zero GPU, zero network, zero sudo, zero GMP):
+       bash /opt/lantern/scratch/lantern_v67_solo/v68_suite/replay_v68.sh
+
+2. PAUSED WAVE 134 QEC CHECKPOINT (#426 — Completely Untouched & Still Paused)
+   - Root: /opt/lantern/scratch/w134_campaign/
+   - Policy: LAB_POLICY.json v1.2.0 (SHA-256 5797a9cdb99b74013e32f196ce630e2f46c6f9d0fd7a89cae996304da786ff0b)
+   - Project: QForge QEC (Firefly Track B, BB384/480/576 scaling, Carbon R4A core-tail, Quot512/K6, Lean 4.36 Landmark #157).
+   - Unfinished units preserved intact on disk:
+       - p0_quot_k6: wt24 & K6 cache-miss benchmark + final P0 receipt
+       - p1_carbon_r4a: step-2 C70 evaluation (step-1 small models 2^14..2^16 + 8/8 NC_R4A complete)
+       - p2_bb_scaling: BB384/480/576 geometry + Stim + M4RI OSD-0 scaling
+       - p4_lean157_dsl: Landmark #157 Lean proof + Firefly-DSL v0.2 verification
+       - p5_firefly: prospective B2 & selective escalation GPU runs (cubins & splits built)
+       - p7_redteam: Phase-B/C rolling audit (Phase-A prep complete)
+   - IMPORTANT: Never launch a saved swarm command automatically; only resume #426 when explicitly instructed by the owner (and strictly Gemini-only models if ever resumed, or SOLO step-by-step per owner choice).
+
+================================================================================
+PART B — RECOMMENDED SOLO NEXT STEPS FOR PROJECT LANTERN (V69)
+================================================================================
+Only proceed on owner go-ahead. Keep dense (RAM) and full23 (local NVMe) as defaults until progressive reader latency beats full23 end-to-end.
+
+Priority 1 — Close the Remaining CPU Reader Gap (106 us / 266 us -> target < 40 us / 70 us):
+  - Current V68 Palette warm reader spends ~75% of its time in:
+    (a) `init_heads_shared`: scalar `__int128` 576x64 dot product (`k_dec * q`) + 576 scalar `exp68` 13-table-lookup loops.
+    (b) `split_v68`: 12x sorting + `UInt256` KKT loops per head.
+  - Concrete solo attack plan:
+    1. Vectorize `k_dec * q` in AVX2 (`_mm256_mul_epi32` split-limb exact 96-bit dot product across 4 channels/cycle, serving all g=3 heads simultaneously).
+    2. Replace 13-stage 6-bit `exp68` table with 6-stage 12-bit (or 5-stage 13-bit L1-resident) exact directed Q48 table -> 2.5x fewer dependent multiplies per token!
+    3. Replace full `std::sort(128)` inside `split_v68` with fast radix/partial-top-k selection (since KKT clipping typically saturates k <= 16 top coordinates!) and reuse sorted `w` once across all 3 depths instead of sorting 3x per page!
+    4. Benchmark against `full23` on local `O_DIRECT` NVMe (`113.8 / 117.0 us`) — target beating `full23` on 1-head `O_DIRECT` directly!
+
+Priority 2 — Capture Fresh Real-Model Traces (Optional, Requires Owner Approval to Pull Small Models):
+  - No local GPT-2 / SmolLM2 weights exist on node-b today (offline constraint preserved).
+  - If owner approves capturing fresh traces from real GPT-2 / SmolLM2 / Qwen / Llama layers on genuinely new prompts (holding out >= 1 prompt family untouched), seal and replay under the frozen `policy_v68_frozen.json` contract.
+
+Priority 3 — Progressive Key Bit-Planes for Uncertain-Key QUBO:
+  - Our real-key INT8/INT6/INT4 audit proved uniform per-channel INT8 key quantization gives `5.57%` median mass width and negative `g_P` (only `9/36` pass, `0` QUBO16 rescues over anchor).
+  - Next experiment: implement 2-tier progressive key refinement (INT4 coarse + INT8/BF16 refine on top-K high-score tokens) to shrink `(U-L)/L` into the `0.5%–2%` band where QUBO16 rescues activate on real LLM heads!
+
+Priority 4 — Optional Upload to Google Drive (ONLY on Owner Approval):
+  - Once reviewed, optionally archive `v68_suite/` + `Lantern_V68_Neon_Report.md` into the Constellation Crew Handoffs folder (`[private reference]`) with byte-exact `cmp -s` readback verification.

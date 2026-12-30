@@ -1,0 +1,21 @@
+# Independent test of the cheaper decision and matching control
+
+We retain the exact synthetic four-coordinate Port32 contract, proper sealing, authenticated inputs and inclusive 10% criterion of the two earlier studies. These methods are not hardware tests. Preserve every prior decision and all evidence including HOLDs. Correctness and deliveries first, then total numerical credits including inconclusive proofs, and then raw openings. Retain the number of strict exclusions independently. Never score a HOLD as a strict exclusion.
+
+This stage follows the 80-stream and 48-stream draws. All prior panels are development for this stage. Freeze this document, both factorized gates, the portable receiver, setup constants, the original Duplex and Shelf algorithms through parent pins, the existing referee and the final generator before the new 32-byte OS draw. Open that generator only after draw and read before executing. Do not alter any algorithm or seed. This process and software references on the same host are internal checks with no independent time attestation. No claim of random representativeness.
+
+## Main test
+
+Take all 48 generated streams and all four selected signed queries per stream with no change of order. Record panel relay4 and m=7 for the legacy readers. Compare 32 methods on identical physical data and signed integer address, retaining every label and outcome. Hypothesis one is that Factor498, using no resident exponential entries, reconstructs every Duplex498 packet byte and preserves every delivery, word and exclusion. Hypothesis two is that total query credits fall against Duplex498. Hypothesis three is that there are no more unresolved addresses than the best complete alternatives on this draw. Retain the actual comparison even when a hypothesis fails.
+
+Factor330 is a matched lower-precision control. It reuses Shelf32's complete wire, labeled separately, and the same factor gate with F330 constants substituted for F498 and no other change. This is not an increase in Shelf32 accuracy. Compare to both Shelf32 and Factor498. Do not assume the 498-bit version is necessary on a new sample. Keep the cheaper Round32 and Beam32 comparators plus the other 28 earlier arms. List non-nearest deliveries separately. Reusing proofs or mask decisions that skip work requires measured charges at every actual operation. Verify original versus matched on every row. Score strict exclusion and absence of a result separately.
+
+The all-address stress sweep relay32 appends signed nonzero addresses not already present in ascending order, exactly like the prior two studies. Re-evaluate the new gates on every available earlier stream. Report unique physical bytes plus signed query across all three stages with named repeats, full row-level records and family counts. Do not count repeated calls as extra holdout evidence.
+
+## Evidence and timing
+
+For each new call independently validate the packet against raw data, the full mathematical decision and charge, the instrumented and uninstrumented implementation, and compare the reference nearest word and feasibility by two different integer enclosures. Execute at full and exact price and again at zero and one below price. Check paid fallback explicitly, by synthetic box tests even if no such actual call appears. Reject every wrong word for a claimed reader and all mismatched claims. Self-tests and adversarial controls belong outside the counts.
+
+Measure setup and query separately in five serialized rotating rounds after warmup, including the fixed table baseline for Factor498, its table-free version and Factor330, plus original Duplex498, Shelf32, Round32 and Guarded. Use the instrumented meter for all compared queries. Check all timed results outside the timer, table initialization separately. Report the four-call and 32-call panels separately and compare all new and earlier draws for robustness. A stand-alone untimed receiver is a portability cross-check. Keep the original logical resident allocation including public table space for every arm, regardless of unused bytes. Record regenerated constant work as setup. Added cost-accounting diagnostics, timing, controls and reports may follow the lock.
+
+Always distinguish a verified numerical statement for this model from any claim about general inference. No changes to V72, V72.1, archived 407 or #426.

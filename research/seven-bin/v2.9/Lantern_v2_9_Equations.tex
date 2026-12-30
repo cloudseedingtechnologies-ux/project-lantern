@@ -1,0 +1,97 @@
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\barline}{\par\vspace{5pt}\color{ink!18}\hrule\vspace{8pt}\color{ink}}
+\begin{document}
+\centering
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\fontsize{16}{19}\selectfont
+\[
+ Y=\frac{N(X)}{D(X)},\quad Z=2^{133}z,\quad \varepsilon=\frac1{10},\quad
+ P_Z(x)=\n{N(x)}_2^2-100\,\n{N(x)-D(x)Z}_2^2
+\]
+\[
+ \boxed{\;P_Z(X)\ge0\ \Longleftrightarrow\ 10\n{Z-Y}_2\le\n Y_2\;}\qquad
+ \boxed{\;L\le 2^{1920}P_Z(X)\le H\;}
+\]
+\[
+ L\ge0\Longrightarrow\mathsf{YES},\qquad
+ H<0\ \land\ \mathcal G\ \Longrightarrow\ \mathsf{NO},\qquad\mathcal G\Longrightarrow Z\in\underset{W\in2^{133}\mathbb F_{\mathrm{BF16}}^{64}}{\arg\min}\n{W-Y}_2
+\]
+\barline
+\fontsize{13.5}{16}\selectfont
+\[
+ |T|\le2^{149},\quad t=|T|2^{-149},\quad X=e^t,\quad b_i'= \begin{cases}b_i&T\ge0\\6-b_i&T<0,\end{cases}
+ \quad (a_i,b_i)\in\{-144,\ldots,0\}\times\{0,\ldots,6\}
+\]
+\[
+ 1\le\sum_i c_i\le2^{16},\quad v_i\in(\mathbb F_{\mathrm{BF16}}\cap[-1,1])^{64},\quad
+ (D_j,N_j)=\sum_{b_i'=j}c_i2^{144+a_i}(1,2^{133}v_i),\qquad (D,N)(x)=\sum_{j=0}^6(D_j,N_j)x^j
+\]
+\[
+ S=2^{1936},\quad C_i=\lfloor S/(2^{25i}i!)\rfloor,\quad h_{65}=C_{65},\quad h_i=C_i+\lfloor t h_{i+1}\rfloor,\qquad
+ \psi(w)=\lfloor w^2/S\rfloor
+\]
+\[
+ L_0=S,\quad L_1=\psi^{\circ25}(h_0),\quad L_j=\lfloor L_{j-1}L_1/S\rfloor\ (2\le j\le6),\qquad
+ 0\le SX-L_1<2^{34},\quad 0\le SX^j-L_j<2^{45}\ (0\le j\le6)
+\]
+\[
+ z=\operatorname{RN}_{\mathrm{BF16}}\Big(2^{-133}\frac{\sum_j L_j N_j}{\sum_j L_jD_j}\Big),
+ \quad u_i=100N_i^\top Z-50D_i\n Z_2^2,\quad
+ f_k=[x^k]P_Z=\sum_{i+j=k}\big(-99N_i^\top N_j+D_i u_j+D_j u_i\big)
+\]
+\barline
+\[
+ m_{r,\pm}=Z_r+Z_{r,\pm}^{\rm adj},\qquad
+ b_{r,\pm,j}=\pm(m_{r,\pm}D_j-2N_{j,r}),\qquad
+ \sigma_{r,\pm}=\sum_{j=0}^6 b_{r,\pm,j}L_j,\qquad
+ \tau_r\in\arg\min_{\tau\in\{-,+\}}\sigma_{r,\tau}
+\]
+\[
+ \mathcal G=\bigwedge_{r=1}^{64}\Big[(T=0)\vee(\sigma_{r,\tau_r}>2^{342})\vee
+  \big(\forall j\in\{0,\dots,6\},\ b_{r,\tau_r,j}=0\big)\Big],\qquad
+ \max_{\tau}\sigma_{r,\tau}\ge\sum_{j=0}^6D_jL_j\ge S
+\]
+\barline
+\[
+ B=2^{160},\quad a=\lfloor B L_1/S\rfloor,\quad Q=S/B,\quad
+ \ell=(L_1-aQ)/Q,\quad h=\ell+\mathbf1_{T\ne0}2^{34}/Q,\qquad 0\le\ell\le BX-a\le h<2
+\]
+\[
+ G(w)=B^{12}P_Z\left(\frac{a+w}{B}\right)=\sum_{j=0}^{12}g_jw^j,\qquad
+ g_j=\sum_{i=j}^{12}\binom ij a^{i-j}B^{12-i} f_i,\qquad \sum|f_i|<2^{601},\quad\sum|g_i|<2^{2541}
+\]
+\[
+ L^{(12)}=H^{(12)}=g_{12},\qquad
+ L^{(j)}=g_j+\lfloor\min(\ell L^{(j+1)},hL^{(j+1)})\rfloor,\quad
+ H^{(j)}=g_j+\lceil\max(\ell H^{(j+1)},hH^{(j+1)})\rceil
+\]
+\[
+ (L,H)=(L^{(0)},H^{(0)}),\quad m=2^k,\quad 0\le v,z'<m,\quad
+ \left\lfloor\frac{(um+v)(wm+z')}{m^2}\right\rfloor
+ =uw+\left\lfloor\frac{uz'+vw+\lfloor vz'/m\rfloor}{m}\right\rfloor
+\]
+\barline
+\[
+ c=a/B,\quad p_i=[s^i]P_Z(c+s),\quad
+ \frac{H-L}{B^{12}}\le 2^{-1902}\sum_{i=1}^{12}i|p_i|(2/B)^{i-1}+8190 B^{-12}
+\]
+\[
+ \boxed{Y\ne0\quad\land\quad\min_{W\in2^{133}\mathbb F_{\mathrm{BF16}}^{64}}
+ \frac{\n{Y-W}_2}{\n{Y}_2}\le\frac1{10}-2^{-1761}\quad\Longrightarrow\quad L>0}
+\]
+\[
+ (M_{\rm bank},M_{\rm ROM},M_{\rm scratch})=(16727,8066,16512)\ {\rm B},\quad
+ M_{\rm total}=41305\ {\rm B}<49495\ {\rm B},\quad
+ (n_\times,n_\pm,n_{\rm divmod})=(3799,3832,64)
+\]
+\end{document}

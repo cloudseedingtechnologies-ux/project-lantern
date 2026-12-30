@@ -1,0 +1,12 @@
+{
+  "mode": "g1_adversarial_v72_12_d128",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "fp64_total_calls": 0, "fp64_false_accepts": 0, "fp64_cpu_parity_matches": 0,
+  "bf16_attack_calls": 66, "bf16_false_accepts_v10": 0, "bf16_sound_pass_v10": 66,
+  "bf16_false_accepts_v11": 0, "bf16_sound_pass_v11": 66,
+  "bf16_false_accepts_v12": 0, "bf16_sound_pass_v12": 66,
+  "total_false_accepts": 0,
+  "cross_gpu_digest_v10_hex": "879d392fd0c98b6",
+  "cross_gpu_digest_v11_hex": "85fdeaf6e0c7f946",
+  "cross_gpu_digest_v12_hex": "1b86457e9e0192f7"
+}

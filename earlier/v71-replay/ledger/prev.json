@@ -1,0 +1,451 @@
+{
+  "summary": {
+    "wire": 1542204,
+    "paired": 119,
+    "full": 389,
+    "cold": 353,
+    "dense": 612,
+    "densecold": 576,
+    "denseV": 288,
+    "passes": 18,
+    "rescue": 0,
+    "calls": 99,
+    "n": 18,
+    "maxerr": 0.0790267287407831,
+    "violations": 0
+  },
+  "rows": [
+    {
+      "label": "379_smol0_0",
+      "tau": 0.05,
+      "levels": [
+        8,
+        8,
+        8,
+        16
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 9,
+      "full": 24,
+      "cold": 22,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 97966,
+      "calls": 6,
+      "errors": [
+        0.007274550602230207,
+        0.001611972763189112,
+        0.0015555107963849935
+      ]
+    },
+    {
+      "label": "379_smol0_0",
+      "tau": 0.1,
+      "levels": [
+        8,
+        6,
+        8,
+        8
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 8,
+      "full": 23,
+      "cold": 21,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 91822,
+      "calls": 5,
+      "errors": [
+        0.012214129594414001,
+        0.005240920616765502,
+        0.004142247923037098
+      ]
+    },
+    {
+      "label": "379_smol0_0",
+      "tau": 0.15,
+      "levels": [
+        8,
+        6,
+        8,
+        8
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 8,
+      "full": 23,
+      "cold": 21,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 91822,
+      "calls": 6,
+      "errors": [
+        0.020071145092721523,
+        0.005240920616765502,
+        0.004142247923037098
+      ]
+    },
+    {
+      "label": "379_smol14_0",
+      "tau": 0.05,
+      "levels": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 8,
+      "full": 23,
+      "cold": 21,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 93870,
+      "calls": 5,
+      "errors": [
+        0.0005312090602680752,
+        0.006925829044839355,
+        0.0012515714649279986
+      ]
+    },
+    {
+      "label": "379_smol14_0",
+      "tau": 0.1,
+      "levels": [
+        6,
+        8,
+        8,
+        6
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 8,
+      "full": 23,
+      "cold": 21,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 89774,
+      "calls": 6,
+      "errors": [
+        0.0028851803081980454,
+        0.018112774390896622,
+        0.004418666321370125
+      ]
+    },
+    {
+      "label": "379_smol14_0",
+      "tau": 0.15,
+      "levels": [
+        6,
+        6,
+        8,
+        6
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 8,
+      "full": 23,
+      "cold": 21,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 87726,
+      "calls": 7,
+      "errors": [
+        0.002880898605835608,
+        0.02303173824775669,
+        0.005488952760675208
+      ]
+    },
+    {
+      "label": "379_smol29_0",
+      "tau": 0.05,
+      "levels": [
+        8,
+        4,
+        6,
+        8
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 7,
+      "full": 22,
+      "cold": 20,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 87726,
+      "calls": 6,
+      "errors": [
+        0.00859571019095567,
+        0.0004617952234997211,
+        0.003194940285962107
+      ]
+    },
+    {
+      "label": "379_smol29_0",
+      "tau": 0.1,
+      "levels": [
+        6,
+        4,
+        4,
+        6
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 6,
+      "full": 21,
+      "cold": 19,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 81582,
+      "calls": 6,
+      "errors": [
+        0.018824995932518004,
+        0.000557114520965434,
+        0.006204573501371048
+      ]
+    },
+    {
+      "label": "379_smol29_0",
+      "tau": 0.15,
+      "levels": [
+        6,
+        4,
+        4,
+        4
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 5,
+      "full": 20,
+      "cold": 18,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 79534,
+      "calls": 5,
+      "errors": [
+        0.023533062007816706,
+        0.0006087549365196504,
+        0.011162145026997876
+      ]
+    },
+    {
+      "label": "379_gpt20_0",
+      "tau": 0.05,
+      "levels": [
+        0,
+        8,
+        6,
+        16
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 7,
+      "full": 22,
+      "cold": 20,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 87726,
+      "calls": 5,
+      "errors": [
+        0.016105782005957116
+      ]
+    },
+    {
+      "label": "379_gpt20_0",
+      "tau": 0.1,
+      "levels": [
+        0,
+        6,
+        6,
+        8
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 6,
+      "full": 21,
+      "cold": 19,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 81582,
+      "calls": 5,
+      "errors": [
+        0.01781939247416667
+      ]
+    },
+    {
+      "label": "379_gpt20_0",
+      "tau": 0.15,
+      "levels": [
+        0,
+        6,
+        4,
+        8
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 5,
+      "full": 20,
+      "cold": 18,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 79534,
+      "calls": 5,
+      "errors": [
+        0.028193017822398168
+      ]
+    },
+    {
+      "label": "379_gpt25_0",
+      "tau": 0.05,
+      "levels": [
+        8,
+        8,
+        4,
+        8
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 7,
+      "full": 22,
+      "cold": 20,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 89774,
+      "calls": 5,
+      "errors": [
+        0.007375463399030082
+      ]
+    },
+    {
+      "label": "379_gpt25_0",
+      "tau": 0.1,
+      "levels": [
+        6,
+        4,
+        4,
+        8
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 6,
+      "full": 21,
+      "cold": 19,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 83630,
+      "calls": 6,
+      "errors": [
+        0.022124943711741413
+      ]
+    },
+    {
+      "label": "379_gpt25_0",
+      "tau": 0.15,
+      "levels": [
+        4,
+        4,
+        4,
+        6
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 5,
+      "full": 20,
+      "cold": 18,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 79534,
+      "calls": 6,
+      "errors": [
+        0.03725667433303567
+      ]
+    },
+    {
+      "label": "379_gpt211_0",
+      "tau": 0.05,
+      "levels": [
+        8,
+        8,
+        6,
+        4
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 7,
+      "full": 22,
+      "cold": 20,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 87726,
+      "calls": 6,
+      "errors": [
+        0.011882244930079146
+      ]
+    },
+    {
+      "label": "379_gpt211_0",
+      "tau": 0.1,
+      "levels": [
+        6,
+        6,
+        0,
+        4
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 5,
+      "full": 20,
+      "cold": 18,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 77486,
+      "calls": 5,
+      "errors": [
+        0.041291429310665866
+      ]
+    },
+    {
+      "label": "379_gpt211_0",
+      "tau": 0.15,
+      "levels": [
+        0,
+        6,
+        0,
+        6
+      ],
+      "passes": 1,
+      "rescue": 0,
+      "paired": 4,
+      "full": 19,
+      "cold": 17,
+      "dense": 34,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 73390,
+      "calls": 4,
+      "errors": [
+        0.0790267287407831
+      ]
+    }
+  ]
+}

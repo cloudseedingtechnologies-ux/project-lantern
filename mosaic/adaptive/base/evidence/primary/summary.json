@@ -1,0 +1,154 @@
+{
+  "changed_words": 0,
+  "codec": {
+    "archive_sha256": "2cc27e3408d1597f483dc8c0ea1da0b9dd97d22a263b5810881ac1d17a156f50",
+    "controls": [
+      "proof",
+      "policy",
+      "packet",
+      "wire",
+      "words",
+      "risk",
+      "a",
+      "visits",
+      "reads",
+      "v",
+      "order",
+      "decision",
+      "missing",
+      "truncated",
+      "append",
+      "missing pin",
+      "malformed v",
+      "malformed visits",
+      "malformed reads",
+      "malformed a",
+      "malformed words",
+      "malformed risk"
+    ],
+    "expected": "3703328a31e295b4547c6bd688e0f87f976e779042a7d6e284c7ab6477177630",
+    "ledger": {
+      "compressed_meta": 7920,
+      "dictionary": 3076,
+      "expected": 32,
+      "frame": 41,
+      "policy": 10,
+      "proofs": 24576
+    },
+    "rows": 768,
+    "sizes": {
+      "columns": 42183,
+      "fixed": 87635,
+      "fixed_deflate": 39280,
+      "jsonl": 263896,
+      "jsonl_deflate": 50220,
+      "mosaic": 35655
+    },
+    "streams": 48,
+    "uncompressed_meta": 14448,
+    "yes": 750,
+    "zlib": "1.4"
+  },
+  "controls": 144,
+  "costs": {
+    "c": {
+      "bank": 1879632,
+      "cold": 17884342,
+      "cold_read": 21710136,
+      "packet_bytes": 761856,
+      "prep_reads": 1459200,
+      "setup": 4767425
+    },
+    "m": {
+      "bank": 674016,
+      "cold": 12665178,
+      "cold_read": 16850311,
+      "packet_bytes": 111264,
+      "prep_reads": 983040,
+      "setup": 1973943
+    }
+  },
+  "issues": [],
+  "lost_proofs": 0,
+  "n": 768,
+  "outcomes": {
+    "bare": {
+      "credits": 10032097,
+      "peaks": {
+        "mul": 426,
+        "v": 17331,
+        "visits": 5,
+        "width": 964
+      },
+      "read": 15867271,
+      "signed": 647,
+      "states": {
+        "IMPOSSIBLE": 18,
+        "YES": 750
+      }
+    },
+    "c": {
+      "credits": 11237285,
+      "peaks": {
+        "mul": 505,
+        "v": 21722,
+        "visits": 15,
+        "width": 995
+      },
+      "read": 20250936,
+      "signed": 750,
+      "states": {
+        "IMPOSSIBLE": 18,
+        "YES": 750
+      }
+    },
+    "direct": {
+      "credits": 10198574,
+      "peaks": {
+        "mul": 426,
+        "v": 17269,
+        "visits": 5,
+        "width": 962
+      },
+      "read": 15867271,
+      "signed": 750,
+      "states": {
+        "IMPOSSIBLE": 18,
+        "YES": 750
+      }
+    },
+    "m": {
+      "credits": 10017219,
+      "peaks": {
+        "mul": 426,
+        "v": 17333,
+        "visits": 5,
+        "width": 962
+      },
+      "read": 15867271,
+      "signed": 750,
+      "states": {
+        "IMPOSSIBLE": 18,
+        "YES": 750
+      }
+    }
+  },
+  "panel": "primary",
+  "proof_bytes": 801759,
+  "proof_gz_bytes": 110804,
+  "reference": {
+    "IMPOSSIBLE": 18,
+    "YES": 750
+  },
+  "routing": {
+    "MSC1": 48
+  },
+  "streams": 48,
+  "strict_zero_target": 0,
+  "ties": 412,
+  "tiny": 12,
+  "transitions": {
+    "IMPOSSIBLE>IMPOSSIBLE": 18,
+    "YES>YES": 750
+  }
+}

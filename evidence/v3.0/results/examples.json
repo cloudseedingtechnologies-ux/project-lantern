@@ -1,0 +1,53 @@
+[
+  {
+    "panel": "Four",
+    "name": "refill00",
+    "raw": "86c06b06d65eeb317c8620e537322dc782d61b4ffb73db36b77d9fe3327de96e",
+    "query": -1,
+    "decision": "YES",
+    "nearest_for_audit": "8001 0001 0001 8001",
+    "delivery": "8001 0001 0001 8001",
+    "margin_bounds": [
+      "65140648453p-239",
+      "65140648454p-239"
+    ],
+    "contract": "100 times squared error <= squared norm"
+  },
+  {
+    "panel": "Four",
+    "name": "refill01",
+    "raw": "8f6e637e3b3981c3b9e70faddc76b43d642525092071fc0c8a4c6a30f958a0d7",
+    "query": -1,
+    "decision": "IMPOSSIBLE",
+    "nearest_for_audit": "8001 0001 0001 8001",
+    "delivery": null,
+    "margin_bounds": [
+      "-66651928588p-239",
+      "-66651928587p-239"
+    ],
+    "contract": "100 times squared error <= squared norm"
+  },
+  {
+    "cohort": "fresh_w108_heldout_2560",
+    "source": "87287a940d53d02da33e985da144a33ea583a391736cd77e07ab19aae0dd0020",
+    "cell": "dualkonig_cat36_mirror292_X_seed208402",
+    "shot": 137,
+    "truth": 68,
+    "fired_flags": 10,
+    "recorded_cert_flag": true,
+    "predicted": {
+      "cs1": 105,
+      "cs2": 105,
+      "cs3": 105,
+      "bnb": 105,
+      "lml": 84
+    },
+    "mistakes": [
+      "cs1",
+      "cs2",
+      "cs3",
+      "bnb",
+      "lml"
+    ]
+  }
+]

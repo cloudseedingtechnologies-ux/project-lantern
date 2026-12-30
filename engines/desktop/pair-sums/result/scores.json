@@ -1,0 +1,4935 @@
+{
+  "keep": {
+    "by_extension_family": {
+      "coherent": {
+        "actions": {
+          "old": 288
+        },
+        "after_first": {
+          "PASS": 288
+        },
+        "changed_correct": 0,
+        "cost": {
+          "attempted": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_bytes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_passes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "gram_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rescue_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rungs": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "scratch_vector_bytes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "terms": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "128": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "16": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "160": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "192": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "32": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "64": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "96": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 3670116391491,
+          "finite_intervals": 288,
+          "max_upper_ppq": 4229428030483
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "PASS": 288
+        },
+        "old_error": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "old_errors": 0,
+        "old_proof": {
+          "PASS": 288
+        },
+        "queries": 288,
+        "recovered": 0,
+        "replaced": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "replaced_wrong": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "row_bound": {
+          "10": 288
+        },
+        "truth": {
+          "PASS": 288
+        },
+        "unchanged_correct": 288
+      },
+      "paired": {
+        "actions": {
+          "code_mean": 36,
+          "old": 252
+        },
+        "after_first": {
+          "HOLD": 22,
+          "MISS": 22,
+          "PASS": 244
+        },
+        "changed_correct": 0,
+        "cost": {
+          "attempted": {
+            "max": 496,
+            "nonzero": 22,
+            "sum": 2092
+          },
+          "code_bytes": {
+            "max": 8448,
+            "nonzero": 94,
+            "sum": 794112
+          },
+          "code_passes": {
+            "max": 8,
+            "nonzero": 94,
+            "sum": 158
+          },
+          "gram_tests": {
+            "max": 7,
+            "nonzero": 32,
+            "sum": 91
+          },
+          "rescue_tests": {
+            "max": 7,
+            "nonzero": 22,
+            "sum": 65
+          },
+          "rungs": {
+            "max": 7,
+            "nonzero": 22,
+            "sum": 64
+          },
+          "scratch_vector_bytes": {
+            "max": 262144,
+            "nonzero": 94,
+            "sum": 24641536
+          },
+          "terms": {
+            "max": 160,
+            "nonzero": 22,
+            "sum": 940
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 266,
+            "strict": 22,
+            "unchanged": 244
+          },
+          "128": {
+            "delivered": 287,
+            "strict": 36,
+            "unchanged": 251
+          },
+          "16": {
+            "delivered": 277,
+            "strict": 30,
+            "unchanged": 247
+          },
+          "160": {
+            "delivered": 288,
+            "strict": 36,
+            "unchanged": 252
+          },
+          "192": {
+            "delivered": 288,
+            "strict": 36,
+            "unchanged": 252
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 36,
+            "unchanged": 252
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 36,
+            "unchanged": 252
+          },
+          "32": {
+            "delivered": 281,
+            "strict": 33,
+            "unchanged": 248
+          },
+          "64": {
+            "delivered": 283,
+            "strict": 35,
+            "unchanged": 248
+          },
+          "96": {
+            "delivered": 285,
+            "strict": 35,
+            "unchanged": 250
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 12441617745401,
+          "finite_intervals": 288,
+          "max_upper_ppq": 99157992357862
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "HOLD": 94,
+          "PASS": 194
+        },
+        "old_error": {
+          "count": 36,
+          "double_median_upper_ppq": 233672242859458,
+          "finite_intervals": 36,
+          "max_upper_ppq": 147407805086696
+        },
+        "old_errors": 36,
+        "old_proof": {
+          "MISS": 36,
+          "PASS": 252
+        },
+        "queries": 288,
+        "recovered": 36,
+        "replaced": {
+          "count": 36,
+          "double_median_upper_ppq": 14104735959183,
+          "finite_intervals": 36,
+          "max_upper_ppq": 9381225240628
+        },
+        "replaced_wrong": {
+          "count": 36,
+          "double_median_upper_ppq": 14104735959183,
+          "finite_intervals": 36,
+          "max_upper_ppq": 9381225240628
+        },
+        "row_bound": {
+          "10": 288
+        },
+        "truth": {
+          "FAIL": 36,
+          "PASS": 252
+        },
+        "unchanged_correct": 252
+      },
+      "signed": {
+        "actions": {
+          "old": 288
+        },
+        "after_first": {
+          "PASS": 288
+        },
+        "changed_correct": 0,
+        "cost": {
+          "attempted": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_bytes": {
+            "max": 12288,
+            "nonzero": 48,
+            "sum": 589824
+          },
+          "code_passes": {
+            "max": 1,
+            "nonzero": 48,
+            "sum": 48
+          },
+          "gram_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rescue_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rungs": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "scratch_vector_bytes": {
+            "max": 524288,
+            "nonzero": 48,
+            "sum": 25165824
+          },
+          "terms": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "128": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "16": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "160": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "192": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "32": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "64": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "96": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 4702560905698,
+          "finite_intervals": 288,
+          "max_upper_ppq": 60765204483072
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "HOLD": 48,
+          "PASS": 240
+        },
+        "old_error": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "old_errors": 0,
+        "old_proof": {
+          "PASS": 288
+        },
+        "queries": 288,
+        "recovered": 0,
+        "replaced": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "replaced_wrong": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "row_bound": {
+          "10": 288
+        },
+        "truth": {
+          "PASS": 288
+        },
+        "unchanged_correct": 288
+      }
+    },
+    "extension": {
+      "actions": {
+        "code_mean": 36,
+        "old": 828
+      },
+      "after_first": {
+        "HOLD": 22,
+        "MISS": 22,
+        "PASS": 820
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 496,
+          "nonzero": 22,
+          "sum": 2092
+        },
+        "code_bytes": {
+          "max": 12288,
+          "nonzero": 142,
+          "sum": 1383936
+        },
+        "code_passes": {
+          "max": 8,
+          "nonzero": 142,
+          "sum": 206
+        },
+        "gram_tests": {
+          "max": 7,
+          "nonzero": 32,
+          "sum": 91
+        },
+        "rescue_tests": {
+          "max": 7,
+          "nonzero": 22,
+          "sum": 65
+        },
+        "rungs": {
+          "max": 7,
+          "nonzero": 22,
+          "sum": 64
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 142,
+          "sum": 49807360
+        },
+        "terms": {
+          "max": 160,
+          "nonzero": 22,
+          "sum": 940
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 842,
+          "strict": 22,
+          "unchanged": 820
+        },
+        "128": {
+          "delivered": 863,
+          "strict": 36,
+          "unchanged": 827
+        },
+        "16": {
+          "delivered": 853,
+          "strict": 30,
+          "unchanged": 823
+        },
+        "160": {
+          "delivered": 864,
+          "strict": 36,
+          "unchanged": 828
+        },
+        "192": {
+          "delivered": 864,
+          "strict": 36,
+          "unchanged": 828
+        },
+        "224": {
+          "delivered": 864,
+          "strict": 36,
+          "unchanged": 828
+        },
+        "256": {
+          "delivered": 864,
+          "strict": 36,
+          "unchanged": 828
+        },
+        "32": {
+          "delivered": 857,
+          "strict": 33,
+          "unchanged": 824
+        },
+        "64": {
+          "delivered": 859,
+          "strict": 35,
+          "unchanged": 824
+        },
+        "96": {
+          "delivered": 861,
+          "strict": 35,
+          "unchanged": 826
+        }
+      },
+      "delivered": {
+        "PASS": 864
+      },
+      "delivered_error": {
+        "count": 864,
+        "double_median_upper_ppq": 4083597083672,
+        "finite_intervals": 864,
+        "max_upper_ppq": 99157992357862
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 142,
+        "PASS": 722
+      },
+      "old_error": {
+        "count": 36,
+        "double_median_upper_ppq": 233672242859458,
+        "finite_intervals": 36,
+        "max_upper_ppq": 147407805086696
+      },
+      "old_errors": 36,
+      "old_proof": {
+        "MISS": 36,
+        "PASS": 828
+      },
+      "queries": 864,
+      "recovered": 36,
+      "replaced": {
+        "count": 36,
+        "double_median_upper_ppq": 14104735959183,
+        "finite_intervals": 36,
+        "max_upper_ppq": 9381225240628
+      },
+      "replaced_wrong": {
+        "count": 36,
+        "double_median_upper_ppq": 14104735959183,
+        "finite_intervals": 36,
+        "max_upper_ppq": 9381225240628
+      },
+      "row_bound": {
+        "10": 864
+      },
+      "truth": {
+        "FAIL": 36,
+        "PASS": 828
+      },
+      "unchanged_correct": 828
+    },
+    "known": {
+      "actions": {
+        "code_mean": 83,
+        "old": 1933
+      },
+      "after_first": {
+        "HOLD": 37,
+        "MISS": 65,
+        "PASS": 1914
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 688,
+          "nonzero": 37,
+          "sum": 4212
+        },
+        "code_bytes": {
+          "max": 12288,
+          "nonzero": 294,
+          "sum": 2122560
+        },
+        "code_passes": {
+          "max": 9,
+          "nonzero": 294,
+          "sum": 405
+        },
+        "gram_tests": {
+          "max": 8,
+          "nonzero": 53,
+          "sum": 160
+        },
+        "rescue_tests": {
+          "max": 8,
+          "nonzero": 38,
+          "sum": 115
+        },
+        "rungs": {
+          "max": 8,
+          "nonzero": 37,
+          "sum": 111
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 294,
+          "sum": 72548352
+        },
+        "terms": {
+          "max": 192,
+          "nonzero": 37,
+          "sum": 1736
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 1979,
+          "strict": 65,
+          "unchanged": 1914
+        },
+        "128": {
+          "delivered": 2013,
+          "strict": 82,
+          "unchanged": 1931
+        },
+        "16": {
+          "delivered": 1999,
+          "strict": 75,
+          "unchanged": 1924
+        },
+        "160": {
+          "delivered": 2015,
+          "strict": 83,
+          "unchanged": 1932
+        },
+        "192": {
+          "delivered": 2016,
+          "strict": 83,
+          "unchanged": 1933
+        },
+        "224": {
+          "delivered": 2016,
+          "strict": 83,
+          "unchanged": 1933
+        },
+        "256": {
+          "delivered": 2016,
+          "strict": 83,
+          "unchanged": 1933
+        },
+        "32": {
+          "delivered": 2002,
+          "strict": 76,
+          "unchanged": 1926
+        },
+        "64": {
+          "delivered": 2008,
+          "strict": 81,
+          "unchanged": 1927
+        },
+        "96": {
+          "delivered": 2009,
+          "strict": 81,
+          "unchanged": 1928
+        }
+      },
+      "delivered": {
+        "PASS": 2016
+      },
+      "delivered_error": {
+        "count": 2016,
+        "double_median_upper_ppq": 4136200668260,
+        "finite_intervals": 2016,
+        "max_upper_ppq": 99791686450344
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 294,
+        "PASS": 1722
+      },
+      "old_error": {
+        "count": 83,
+        "double_median_upper_ppq": 261364514487586,
+        "finite_intervals": 83,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 83,
+      "old_proof": {
+        "MISS": 83,
+        "PASS": 1933
+      },
+      "queries": 2016,
+      "recovered": 83,
+      "replaced": {
+        "count": 83,
+        "double_median_upper_ppq": 15293990514394,
+        "finite_intervals": 83,
+        "max_upper_ppq": 28943914164798
+      },
+      "replaced_wrong": {
+        "count": 83,
+        "double_median_upper_ppq": 15293990514394,
+        "finite_intervals": 83,
+        "max_upper_ppq": 28943914164798
+      },
+      "row_bound": {
+        "10": 2016
+      },
+      "truth": {
+        "FAIL": 83,
+        "PASS": 1933
+      },
+      "unchanged_correct": 1933
+    },
+    "main": {
+      "actions": {
+        "code_mean": 50,
+        "old": 1678
+      },
+      "after_first": {
+        "HOLD": 16,
+        "MISS": 45,
+        "PASS": 1667
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 336,
+          "nonzero": 16,
+          "sum": 992
+        },
+        "code_bytes": {
+          "max": 12288,
+          "nonzero": 204,
+          "sum": 1362240
+        },
+        "code_passes": {
+          "max": 7,
+          "nonzero": 204,
+          "sum": 240
+        },
+        "gram_tests": {
+          "max": 7,
+          "nonzero": 25,
+          "sum": 60
+        },
+        "rescue_tests": {
+          "max": 6,
+          "nonzero": 17,
+          "sum": 40
+        },
+        "rungs": {
+          "max": 6,
+          "nonzero": 16,
+          "sum": 36
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 204,
+          "sum": 48955392
+        },
+        "terms": {
+          "max": 128,
+          "nonzero": 16,
+          "sum": 464
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 1712,
+          "strict": 45,
+          "unchanged": 1667
+        },
+        "128": {
+          "delivered": 1728,
+          "strict": 50,
+          "unchanged": 1678
+        },
+        "16": {
+          "delivered": 1724,
+          "strict": 48,
+          "unchanged": 1676
+        },
+        "160": {
+          "delivered": 1728,
+          "strict": 50,
+          "unchanged": 1678
+        },
+        "192": {
+          "delivered": 1728,
+          "strict": 50,
+          "unchanged": 1678
+        },
+        "224": {
+          "delivered": 1728,
+          "strict": 50,
+          "unchanged": 1678
+        },
+        "256": {
+          "delivered": 1728,
+          "strict": 50,
+          "unchanged": 1678
+        },
+        "32": {
+          "delivered": 1724,
+          "strict": 48,
+          "unchanged": 1676
+        },
+        "64": {
+          "delivered": 1726,
+          "strict": 50,
+          "unchanged": 1676
+        },
+        "96": {
+          "delivered": 1726,
+          "strict": 50,
+          "unchanged": 1676
+        }
+      },
+      "delivered": {
+        "PASS": 1728
+      },
+      "delivered_error": {
+        "count": 1728,
+        "double_median_upper_ppq": 3904572328486,
+        "finite_intervals": 1728,
+        "max_upper_ppq": 99239988833359
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 204,
+        "PASS": 1524
+      },
+      "old_error": {
+        "count": 50,
+        "double_median_upper_ppq": 331601704869551,
+        "finite_intervals": 50,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 50,
+      "old_proof": {
+        "MISS": 50,
+        "PASS": 1678
+      },
+      "queries": 1728,
+      "recovered": 50,
+      "replaced": {
+        "count": 50,
+        "double_median_upper_ppq": 18494050388909,
+        "finite_intervals": 50,
+        "max_upper_ppq": 28943914164798
+      },
+      "replaced_wrong": {
+        "count": 50,
+        "double_median_upper_ppq": 18494050388909,
+        "finite_intervals": 50,
+        "max_upper_ppq": 28943914164798
+      },
+      "row_bound": {
+        "10": 1728
+      },
+      "truth": {
+        "FAIL": 50,
+        "PASS": 1678
+      },
+      "unchanged_correct": 1678
+    },
+    "sensitivity": {
+      "actions": {
+        "code_mean": 33,
+        "old": 255
+      },
+      "after_first": {
+        "HOLD": 21,
+        "MISS": 20,
+        "PASS": 247
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 688,
+          "nonzero": 21,
+          "sum": 3220
+        },
+        "code_bytes": {
+          "max": 8448,
+          "nonzero": 90,
+          "sum": 760320
+        },
+        "code_passes": {
+          "max": 9,
+          "nonzero": 90,
+          "sum": 165
+        },
+        "gram_tests": {
+          "max": 8,
+          "nonzero": 28,
+          "sum": 100
+        },
+        "rescue_tests": {
+          "max": 8,
+          "nonzero": 21,
+          "sum": 75
+        },
+        "rungs": {
+          "max": 8,
+          "nonzero": 21,
+          "sum": 75
+        },
+        "scratch_vector_bytes": {
+          "max": 262144,
+          "nonzero": 90,
+          "sum": 23592960
+        },
+        "terms": {
+          "max": 192,
+          "nonzero": 21,
+          "sum": 1272
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 267,
+          "strict": 20,
+          "unchanged": 247
+        },
+        "128": {
+          "delivered": 285,
+          "strict": 32,
+          "unchanged": 253
+        },
+        "16": {
+          "delivered": 275,
+          "strict": 27,
+          "unchanged": 248
+        },
+        "160": {
+          "delivered": 287,
+          "strict": 33,
+          "unchanged": 254
+        },
+        "192": {
+          "delivered": 288,
+          "strict": 33,
+          "unchanged": 255
+        },
+        "224": {
+          "delivered": 288,
+          "strict": 33,
+          "unchanged": 255
+        },
+        "256": {
+          "delivered": 288,
+          "strict": 33,
+          "unchanged": 255
+        },
+        "32": {
+          "delivered": 278,
+          "strict": 28,
+          "unchanged": 250
+        },
+        "64": {
+          "delivered": 282,
+          "strict": 31,
+          "unchanged": 251
+        },
+        "96": {
+          "delivered": 283,
+          "strict": 31,
+          "unchanged": 252
+        }
+      },
+      "delivered": {
+        "PASS": 288
+      },
+      "delivered_error": {
+        "count": 288,
+        "double_median_upper_ppq": 11744996783100,
+        "finite_intervals": 288,
+        "max_upper_ppq": 99791686450344
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 90,
+        "PASS": 198
+      },
+      "old_error": {
+        "count": 33,
+        "double_median_upper_ppq": 231864872693710,
+        "finite_intervals": 33,
+        "max_upper_ppq": 164418157229130
+      },
+      "old_errors": 33,
+      "old_proof": {
+        "MISS": 33,
+        "PASS": 255
+      },
+      "queries": 288,
+      "recovered": 33,
+      "replaced": {
+        "count": 33,
+        "double_median_upper_ppq": 13877681729828,
+        "finite_intervals": 33,
+        "max_upper_ppq": 9239781838432
+      },
+      "replaced_wrong": {
+        "count": 33,
+        "double_median_upper_ppq": 13877681729828,
+        "finite_intervals": 33,
+        "max_upper_ppq": 9239781838432
+      },
+      "row_bound": {
+        "10": 288
+      },
+      "truth": {
+        "FAIL": 33,
+        "PASS": 255
+      },
+      "unchanged_correct": 255
+    },
+    "shuffle_pairs_equal": {
+      "extension": 864,
+      "sensitivity": 288
+    },
+    "state_byte_maxima": {
+      "D64": 6748560,
+      "coded": 12288,
+      "control": 368,
+      "histogram": 7168,
+      "pairs": 1024,
+      "residual_matrix": 8320
+    },
+    "total": {
+      "actions": {
+        "code_mean": 119,
+        "old": 2761
+      },
+      "after_first": {
+        "HOLD": 59,
+        "MISS": 87,
+        "PASS": 2734
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 688,
+          "nonzero": 59,
+          "sum": 6304
+        },
+        "code_bytes": {
+          "max": 12288,
+          "nonzero": 436,
+          "sum": 3506496
+        },
+        "code_passes": {
+          "max": 9,
+          "nonzero": 436,
+          "sum": 611
+        },
+        "gram_tests": {
+          "max": 8,
+          "nonzero": 85,
+          "sum": 251
+        },
+        "rescue_tests": {
+          "max": 8,
+          "nonzero": 60,
+          "sum": 180
+        },
+        "rungs": {
+          "max": 8,
+          "nonzero": 59,
+          "sum": 175
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 436,
+          "sum": 122355712
+        },
+        "terms": {
+          "max": 192,
+          "nonzero": 59,
+          "sum": 2676
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 2821,
+          "strict": 87,
+          "unchanged": 2734
+        },
+        "128": {
+          "delivered": 2876,
+          "strict": 118,
+          "unchanged": 2758
+        },
+        "16": {
+          "delivered": 2852,
+          "strict": 105,
+          "unchanged": 2747
+        },
+        "160": {
+          "delivered": 2879,
+          "strict": 119,
+          "unchanged": 2760
+        },
+        "192": {
+          "delivered": 2880,
+          "strict": 119,
+          "unchanged": 2761
+        },
+        "224": {
+          "delivered": 2880,
+          "strict": 119,
+          "unchanged": 2761
+        },
+        "256": {
+          "delivered": 2880,
+          "strict": 119,
+          "unchanged": 2761
+        },
+        "32": {
+          "delivered": 2859,
+          "strict": 109,
+          "unchanged": 2750
+        },
+        "64": {
+          "delivered": 2867,
+          "strict": 116,
+          "unchanged": 2751
+        },
+        "96": {
+          "delivered": 2870,
+          "strict": 116,
+          "unchanged": 2754
+        }
+      },
+      "delivered": {
+        "PASS": 2880
+      },
+      "delivered_error": {
+        "count": 2880,
+        "double_median_upper_ppq": 4121879766941,
+        "finite_intervals": 2880,
+        "max_upper_ppq": 99791686450344
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 436,
+        "PASS": 2444
+      },
+      "old_error": {
+        "count": 119,
+        "double_median_upper_ppq": 254664364926944,
+        "finite_intervals": 119,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 119,
+      "old_proof": {
+        "MISS": 119,
+        "PASS": 2761
+      },
+      "queries": 2880,
+      "recovered": 119,
+      "replaced": {
+        "count": 119,
+        "double_median_upper_ppq": 14983582507294,
+        "finite_intervals": 119,
+        "max_upper_ppq": 28943914164798
+      },
+      "replaced_wrong": {
+        "count": 119,
+        "double_median_upper_ppq": 14983582507294,
+        "finite_intervals": 119,
+        "max_upper_ppq": 28943914164798
+      },
+      "row_bound": {
+        "10": 2880
+      },
+      "truth": {
+        "FAIL": 119,
+        "PASS": 2761
+      },
+      "unchanged_correct": 2761
+    }
+  },
+  "precision": {
+    "by_extension_family": {
+      "coherent": {
+        "actions": {
+          "old": 288
+        },
+        "after_first": {
+          "PASS": 288
+        },
+        "changed_correct": 0,
+        "cost": {
+          "attempted": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_bytes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_passes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "gram_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rescue_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rungs": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "scratch_vector_bytes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "terms": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "128": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "16": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "160": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "192": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "32": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "64": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "96": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 3670116391491,
+          "finite_intervals": 288,
+          "max_upper_ppq": 4229428030483
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "PASS": 288
+        },
+        "old_error": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "old_errors": 0,
+        "old_proof": {
+          "PASS": 288
+        },
+        "queries": 288,
+        "recovered": 0,
+        "replaced": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "replaced_wrong": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "row_bound": {
+          "10": 288
+        },
+        "truth": {
+          "PASS": 288
+        },
+        "unchanged_correct": 288
+      },
+      "paired": {
+        "actions": {
+          "code_mean": 36,
+          "old": 252
+        },
+        "after_first": {
+          "HOLD": 22,
+          "MISS": 22,
+          "PASS": 244
+        },
+        "changed_correct": 0,
+        "cost": {
+          "attempted": {
+            "max": 496,
+            "nonzero": 44,
+            "sum": 4616
+          },
+          "code_bytes": {
+            "max": 8448,
+            "nonzero": 94,
+            "sum": 794112
+          },
+          "code_passes": {
+            "max": 8,
+            "nonzero": 94,
+            "sum": 255
+          },
+          "gram_tests": {
+            "max": 7,
+            "nonzero": 32,
+            "sum": 91
+          },
+          "rescue_tests": {
+            "max": 7,
+            "nonzero": 22,
+            "sum": 65
+          },
+          "rungs": {
+            "max": 7,
+            "nonzero": 44,
+            "sum": 161
+          },
+          "scratch_vector_bytes": {
+            "max": 262144,
+            "nonzero": 94,
+            "sum": 24641536
+          },
+          "terms": {
+            "max": 160,
+            "nonzero": 44,
+            "sum": 2420
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 244,
+            "strict": 0,
+            "unchanged": 244
+          },
+          "128": {
+            "delivered": 287,
+            "strict": 36,
+            "unchanged": 251
+          },
+          "16": {
+            "delivered": 247,
+            "strict": 0,
+            "unchanged": 247
+          },
+          "160": {
+            "delivered": 288,
+            "strict": 36,
+            "unchanged": 252
+          },
+          "192": {
+            "delivered": 288,
+            "strict": 36,
+            "unchanged": 252
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 36,
+            "unchanged": 252
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 36,
+            "unchanged": 252
+          },
+          "32": {
+            "delivered": 263,
+            "strict": 15,
+            "unchanged": 248
+          },
+          "64": {
+            "delivered": 283,
+            "strict": 35,
+            "unchanged": 248
+          },
+          "96": {
+            "delivered": 285,
+            "strict": 35,
+            "unchanged": 250
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 7860372044148,
+          "finite_intervals": 288,
+          "max_upper_ppq": 99157992357862
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "HOLD": 94,
+          "PASS": 194
+        },
+        "old_error": {
+          "count": 36,
+          "double_median_upper_ppq": 233672242859458,
+          "finite_intervals": 36,
+          "max_upper_ppq": 147407805086696
+        },
+        "old_errors": 36,
+        "old_proof": {
+          "MISS": 36,
+          "PASS": 252
+        },
+        "queries": 288,
+        "recovered": 36,
+        "replaced": {
+          "count": 36,
+          "double_median_upper_ppq": 5128068974519,
+          "finite_intervals": 36,
+          "max_upper_ppq": 3361956812696
+        },
+        "replaced_wrong": {
+          "count": 36,
+          "double_median_upper_ppq": 5128068974519,
+          "finite_intervals": 36,
+          "max_upper_ppq": 3361956812696
+        },
+        "row_bound": {
+          "10": 252,
+          "100": 36
+        },
+        "truth": {
+          "FAIL": 36,
+          "PASS": 252
+        },
+        "unchanged_correct": 252
+      },
+      "signed": {
+        "actions": {
+          "old": 288
+        },
+        "after_first": {
+          "PASS": 288
+        },
+        "changed_correct": 0,
+        "cost": {
+          "attempted": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_bytes": {
+            "max": 12288,
+            "nonzero": 48,
+            "sum": 589824
+          },
+          "code_passes": {
+            "max": 1,
+            "nonzero": 48,
+            "sum": 48
+          },
+          "gram_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rescue_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rungs": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "scratch_vector_bytes": {
+            "max": 524288,
+            "nonzero": 48,
+            "sum": 25165824
+          },
+          "terms": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "128": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "16": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "160": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "192": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "32": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "64": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "96": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 4702560905698,
+          "finite_intervals": 288,
+          "max_upper_ppq": 60765204483072
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "HOLD": 48,
+          "PASS": 240
+        },
+        "old_error": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "old_errors": 0,
+        "old_proof": {
+          "PASS": 288
+        },
+        "queries": 288,
+        "recovered": 0,
+        "replaced": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "replaced_wrong": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "row_bound": {
+          "10": 288
+        },
+        "truth": {
+          "PASS": 288
+        },
+        "unchanged_correct": 288
+      }
+    },
+    "extension": {
+      "actions": {
+        "code_mean": 36,
+        "old": 828
+      },
+      "after_first": {
+        "HOLD": 22,
+        "MISS": 22,
+        "PASS": 820
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 496,
+          "nonzero": 44,
+          "sum": 4616
+        },
+        "code_bytes": {
+          "max": 12288,
+          "nonzero": 142,
+          "sum": 1383936
+        },
+        "code_passes": {
+          "max": 8,
+          "nonzero": 142,
+          "sum": 303
+        },
+        "gram_tests": {
+          "max": 7,
+          "nonzero": 32,
+          "sum": 91
+        },
+        "rescue_tests": {
+          "max": 7,
+          "nonzero": 22,
+          "sum": 65
+        },
+        "rungs": {
+          "max": 7,
+          "nonzero": 44,
+          "sum": 161
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 142,
+          "sum": 49807360
+        },
+        "terms": {
+          "max": 160,
+          "nonzero": 44,
+          "sum": 2420
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 820,
+          "strict": 0,
+          "unchanged": 820
+        },
+        "128": {
+          "delivered": 863,
+          "strict": 36,
+          "unchanged": 827
+        },
+        "16": {
+          "delivered": 823,
+          "strict": 0,
+          "unchanged": 823
+        },
+        "160": {
+          "delivered": 864,
+          "strict": 36,
+          "unchanged": 828
+        },
+        "192": {
+          "delivered": 864,
+          "strict": 36,
+          "unchanged": 828
+        },
+        "224": {
+          "delivered": 864,
+          "strict": 36,
+          "unchanged": 828
+        },
+        "256": {
+          "delivered": 864,
+          "strict": 36,
+          "unchanged": 828
+        },
+        "32": {
+          "delivered": 839,
+          "strict": 15,
+          "unchanged": 824
+        },
+        "64": {
+          "delivered": 859,
+          "strict": 35,
+          "unchanged": 824
+        },
+        "96": {
+          "delivered": 861,
+          "strict": 35,
+          "unchanged": 826
+        }
+      },
+      "delivered": {
+        "PASS": 864
+      },
+      "delivered_error": {
+        "count": 864,
+        "double_median_upper_ppq": 4072656350333,
+        "finite_intervals": 864,
+        "max_upper_ppq": 99157992357862
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 142,
+        "PASS": 722
+      },
+      "old_error": {
+        "count": 36,
+        "double_median_upper_ppq": 233672242859458,
+        "finite_intervals": 36,
+        "max_upper_ppq": 147407805086696
+      },
+      "old_errors": 36,
+      "old_proof": {
+        "MISS": 36,
+        "PASS": 828
+      },
+      "queries": 864,
+      "recovered": 36,
+      "replaced": {
+        "count": 36,
+        "double_median_upper_ppq": 5128068974519,
+        "finite_intervals": 36,
+        "max_upper_ppq": 3361956812696
+      },
+      "replaced_wrong": {
+        "count": 36,
+        "double_median_upper_ppq": 5128068974519,
+        "finite_intervals": 36,
+        "max_upper_ppq": 3361956812696
+      },
+      "row_bound": {
+        "10": 828,
+        "100": 36
+      },
+      "truth": {
+        "FAIL": 36,
+        "PASS": 828
+      },
+      "unchanged_correct": 828
+    },
+    "known": {
+      "actions": {
+        "code_mean": 83,
+        "old": 1933
+      },
+      "after_first": {
+        "HOLD": 37,
+        "MISS": 65,
+        "PASS": 1914
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 688,
+          "nonzero": 101,
+          "sum": 10444
+        },
+        "code_bytes": {
+          "max": 12288,
+          "nonzero": 294,
+          "sum": 2122560
+        },
+        "code_passes": {
+          "max": 9,
+          "nonzero": 294,
+          "sum": 640
+        },
+        "gram_tests": {
+          "max": 8,
+          "nonzero": 53,
+          "sum": 160
+        },
+        "rescue_tests": {
+          "max": 8,
+          "nonzero": 38,
+          "sum": 115
+        },
+        "rungs": {
+          "max": 8,
+          "nonzero": 101,
+          "sum": 346
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 294,
+          "sum": 72548352
+        },
+        "terms": {
+          "max": 192,
+          "nonzero": 101,
+          "sum": 5208
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 1915,
+          "strict": 1,
+          "unchanged": 1914
+        },
+        "128": {
+          "delivered": 2013,
+          "strict": 82,
+          "unchanged": 1931
+        },
+        "16": {
+          "delivered": 1943,
+          "strict": 19,
+          "unchanged": 1924
+        },
+        "160": {
+          "delivered": 2015,
+          "strict": 83,
+          "unchanged": 1932
+        },
+        "192": {
+          "delivered": 2016,
+          "strict": 83,
+          "unchanged": 1933
+        },
+        "224": {
+          "delivered": 2016,
+          "strict": 83,
+          "unchanged": 1933
+        },
+        "256": {
+          "delivered": 2016,
+          "strict": 83,
+          "unchanged": 1933
+        },
+        "32": {
+          "delivered": 1961,
+          "strict": 35,
+          "unchanged": 1926
+        },
+        "64": {
+          "delivered": 2000,
+          "strict": 73,
+          "unchanged": 1927
+        },
+        "96": {
+          "delivered": 2009,
+          "strict": 81,
+          "unchanged": 1928
+        }
+      },
+      "delivered": {
+        "PASS": 2016
+      },
+      "delivered_error": {
+        "count": 2016,
+        "double_median_upper_ppq": 4116583303681,
+        "finite_intervals": 2016,
+        "max_upper_ppq": 99791686450344
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 294,
+        "PASS": 1722
+      },
+      "old_error": {
+        "count": 83,
+        "double_median_upper_ppq": 261364514487586,
+        "finite_intervals": 83,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 83,
+      "old_proof": {
+        "MISS": 83,
+        "PASS": 1933
+      },
+      "queries": 2016,
+      "recovered": 83,
+      "replaced": {
+        "count": 83,
+        "double_median_upper_ppq": 5338230623292,
+        "finite_intervals": 83,
+        "max_upper_ppq": 4605324990953
+      },
+      "replaced_wrong": {
+        "count": 83,
+        "double_median_upper_ppq": 5338230623292,
+        "finite_intervals": 83,
+        "max_upper_ppq": 4605324990953
+      },
+      "row_bound": {
+        "10": 1933,
+        "100": 83
+      },
+      "truth": {
+        "FAIL": 83,
+        "PASS": 1933
+      },
+      "unchanged_correct": 1933
+    },
+    "main": {
+      "actions": {
+        "code_mean": 50,
+        "old": 1678
+      },
+      "after_first": {
+        "HOLD": 16,
+        "MISS": 45,
+        "PASS": 1667
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 336,
+          "nonzero": 60,
+          "sum": 4840
+        },
+        "code_bytes": {
+          "max": 12288,
+          "nonzero": 204,
+          "sum": 1362240
+        },
+        "code_passes": {
+          "max": 7,
+          "nonzero": 204,
+          "sum": 386
+        },
+        "gram_tests": {
+          "max": 7,
+          "nonzero": 25,
+          "sum": 60
+        },
+        "rescue_tests": {
+          "max": 6,
+          "nonzero": 17,
+          "sum": 40
+        },
+        "rungs": {
+          "max": 6,
+          "nonzero": 60,
+          "sum": 182
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 204,
+          "sum": 48955392
+        },
+        "terms": {
+          "max": 128,
+          "nonzero": 60,
+          "sum": 2548
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 1668,
+          "strict": 1,
+          "unchanged": 1667
+        },
+        "128": {
+          "delivered": 1728,
+          "strict": 50,
+          "unchanged": 1678
+        },
+        "16": {
+          "delivered": 1695,
+          "strict": 19,
+          "unchanged": 1676
+        },
+        "160": {
+          "delivered": 1728,
+          "strict": 50,
+          "unchanged": 1678
+        },
+        "192": {
+          "delivered": 1728,
+          "strict": 50,
+          "unchanged": 1678
+        },
+        "224": {
+          "delivered": 1728,
+          "strict": 50,
+          "unchanged": 1678
+        },
+        "256": {
+          "delivered": 1728,
+          "strict": 50,
+          "unchanged": 1678
+        },
+        "32": {
+          "delivered": 1701,
+          "strict": 25,
+          "unchanged": 1676
+        },
+        "64": {
+          "delivered": 1718,
+          "strict": 42,
+          "unchanged": 1676
+        },
+        "96": {
+          "delivered": 1726,
+          "strict": 50,
+          "unchanged": 1676
+        }
+      },
+      "delivered": {
+        "PASS": 1728
+      },
+      "delivered_error": {
+        "count": 1728,
+        "double_median_upper_ppq": 3895070635902,
+        "finite_intervals": 1728,
+        "max_upper_ppq": 99239988833359
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 204,
+        "PASS": 1524
+      },
+      "old_error": {
+        "count": 50,
+        "double_median_upper_ppq": 331601704869551,
+        "finite_intervals": 50,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 50,
+      "old_proof": {
+        "MISS": 50,
+        "PASS": 1678
+      },
+      "queries": 1728,
+      "recovered": 50,
+      "replaced": {
+        "count": 50,
+        "double_median_upper_ppq": 5514211749102,
+        "finite_intervals": 50,
+        "max_upper_ppq": 4605324990953
+      },
+      "replaced_wrong": {
+        "count": 50,
+        "double_median_upper_ppq": 5514211749102,
+        "finite_intervals": 50,
+        "max_upper_ppq": 4605324990953
+      },
+      "row_bound": {
+        "10": 1678,
+        "100": 50
+      },
+      "truth": {
+        "FAIL": 50,
+        "PASS": 1678
+      },
+      "unchanged_correct": 1678
+    },
+    "sensitivity": {
+      "actions": {
+        "code_mean": 33,
+        "old": 255
+      },
+      "after_first": {
+        "HOLD": 21,
+        "MISS": 20,
+        "PASS": 247
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 688,
+          "nonzero": 41,
+          "sum": 5604
+        },
+        "code_bytes": {
+          "max": 8448,
+          "nonzero": 90,
+          "sum": 760320
+        },
+        "code_passes": {
+          "max": 9,
+          "nonzero": 90,
+          "sum": 254
+        },
+        "gram_tests": {
+          "max": 8,
+          "nonzero": 28,
+          "sum": 100
+        },
+        "rescue_tests": {
+          "max": 8,
+          "nonzero": 21,
+          "sum": 75
+        },
+        "rungs": {
+          "max": 8,
+          "nonzero": 41,
+          "sum": 164
+        },
+        "scratch_vector_bytes": {
+          "max": 262144,
+          "nonzero": 90,
+          "sum": 23592960
+        },
+        "terms": {
+          "max": 192,
+          "nonzero": 41,
+          "sum": 2660
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 247,
+          "strict": 0,
+          "unchanged": 247
+        },
+        "128": {
+          "delivered": 285,
+          "strict": 32,
+          "unchanged": 253
+        },
+        "16": {
+          "delivered": 248,
+          "strict": 0,
+          "unchanged": 248
+        },
+        "160": {
+          "delivered": 287,
+          "strict": 33,
+          "unchanged": 254
+        },
+        "192": {
+          "delivered": 288,
+          "strict": 33,
+          "unchanged": 255
+        },
+        "224": {
+          "delivered": 288,
+          "strict": 33,
+          "unchanged": 255
+        },
+        "256": {
+          "delivered": 288,
+          "strict": 33,
+          "unchanged": 255
+        },
+        "32": {
+          "delivered": 260,
+          "strict": 10,
+          "unchanged": 250
+        },
+        "64": {
+          "delivered": 282,
+          "strict": 31,
+          "unchanged": 251
+        },
+        "96": {
+          "delivered": 283,
+          "strict": 31,
+          "unchanged": 252
+        }
+      },
+      "delivered": {
+        "PASS": 288
+      },
+      "delivered_error": {
+        "count": 288,
+        "double_median_upper_ppq": 7491028903000,
+        "finite_intervals": 288,
+        "max_upper_ppq": 99791686450344
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 90,
+        "PASS": 198
+      },
+      "old_error": {
+        "count": 33,
+        "double_median_upper_ppq": 231864872693710,
+        "finite_intervals": 33,
+        "max_upper_ppq": 164418157229130
+      },
+      "old_errors": 33,
+      "old_proof": {
+        "MISS": 33,
+        "PASS": 255
+      },
+      "queries": 288,
+      "recovered": 33,
+      "replaced": {
+        "count": 33,
+        "double_median_upper_ppq": 5062558006234,
+        "finite_intervals": 33,
+        "max_upper_ppq": 3485662072353
+      },
+      "replaced_wrong": {
+        "count": 33,
+        "double_median_upper_ppq": 5062558006234,
+        "finite_intervals": 33,
+        "max_upper_ppq": 3485662072353
+      },
+      "row_bound": {
+        "10": 255,
+        "100": 33
+      },
+      "truth": {
+        "FAIL": 33,
+        "PASS": 255
+      },
+      "unchanged_correct": 255
+    },
+    "shuffle_pairs_equal": {
+      "extension": 864,
+      "sensitivity": 288
+    },
+    "state_byte_maxima": {
+      "D64": 6748560,
+      "coded": 12288,
+      "control": 368,
+      "histogram": 7168,
+      "pairs": 1024,
+      "residual_matrix": 8320
+    },
+    "total": {
+      "actions": {
+        "code_mean": 119,
+        "old": 2761
+      },
+      "after_first": {
+        "HOLD": 59,
+        "MISS": 87,
+        "PASS": 2734
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 688,
+          "nonzero": 145,
+          "sum": 15060
+        },
+        "code_bytes": {
+          "max": 12288,
+          "nonzero": 436,
+          "sum": 3506496
+        },
+        "code_passes": {
+          "max": 9,
+          "nonzero": 436,
+          "sum": 943
+        },
+        "gram_tests": {
+          "max": 8,
+          "nonzero": 85,
+          "sum": 251
+        },
+        "rescue_tests": {
+          "max": 8,
+          "nonzero": 60,
+          "sum": 180
+        },
+        "rungs": {
+          "max": 8,
+          "nonzero": 145,
+          "sum": 507
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 436,
+          "sum": 122355712
+        },
+        "terms": {
+          "max": 192,
+          "nonzero": 145,
+          "sum": 7628
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 2735,
+          "strict": 1,
+          "unchanged": 2734
+        },
+        "128": {
+          "delivered": 2876,
+          "strict": 118,
+          "unchanged": 2758
+        },
+        "16": {
+          "delivered": 2766,
+          "strict": 19,
+          "unchanged": 2747
+        },
+        "160": {
+          "delivered": 2879,
+          "strict": 119,
+          "unchanged": 2760
+        },
+        "192": {
+          "delivered": 2880,
+          "strict": 119,
+          "unchanged": 2761
+        },
+        "224": {
+          "delivered": 2880,
+          "strict": 119,
+          "unchanged": 2761
+        },
+        "256": {
+          "delivered": 2880,
+          "strict": 119,
+          "unchanged": 2761
+        },
+        "32": {
+          "delivered": 2800,
+          "strict": 50,
+          "unchanged": 2750
+        },
+        "64": {
+          "delivered": 2859,
+          "strict": 108,
+          "unchanged": 2751
+        },
+        "96": {
+          "delivered": 2870,
+          "strict": 116,
+          "unchanged": 2754
+        }
+      },
+      "delivered": {
+        "PASS": 2880
+      },
+      "delivered_error": {
+        "count": 2880,
+        "double_median_upper_ppq": 4099270353247,
+        "finite_intervals": 2880,
+        "max_upper_ppq": 99791686450344
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 436,
+        "PASS": 2444
+      },
+      "old_error": {
+        "count": 119,
+        "double_median_upper_ppq": 254664364926944,
+        "finite_intervals": 119,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 119,
+      "old_proof": {
+        "MISS": 119,
+        "PASS": 2761
+      },
+      "queries": 2880,
+      "recovered": 119,
+      "replaced": {
+        "count": 119,
+        "double_median_upper_ppq": 5332683643254,
+        "finite_intervals": 119,
+        "max_upper_ppq": 4605324990953
+      },
+      "replaced_wrong": {
+        "count": 119,
+        "double_median_upper_ppq": 5332683643254,
+        "finite_intervals": 119,
+        "max_upper_ppq": 4605324990953
+      },
+      "row_bound": {
+        "10": 2761,
+        "100": 119
+      },
+      "truth": {
+        "FAIL": 119,
+        "PASS": 2761
+      },
+      "unchanged_correct": 2761
+    }
+  },
+  "primary": {
+    "by_extension_family": {
+      "coherent": {
+        "actions": {
+          "old": 288
+        },
+        "after_first": {
+          "PASS": 288
+        },
+        "changed_correct": 0,
+        "cost": {
+          "attempted": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_bytes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_passes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "gram_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rescue_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rungs": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "scratch_vector_bytes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "terms": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "128": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "16": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "160": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "192": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "32": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "64": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "96": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 3670116391491,
+          "finite_intervals": 288,
+          "max_upper_ppq": 4229428030483
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "PASS": 288
+        },
+        "old_error": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "old_errors": 0,
+        "old_proof": {
+          "PASS": 288
+        },
+        "queries": 288,
+        "recovered": 0,
+        "replaced": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "replaced_wrong": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "row_bound": {
+          "10": 288
+        },
+        "truth": {
+          "PASS": 288
+        },
+        "unchanged_correct": 288
+      },
+      "paired": {
+        "actions": {
+          "moment_mean": 36,
+          "old": 252
+        },
+        "after_first": {
+          "HOLD": 93,
+          "PASS": 195
+        },
+        "changed_correct": 0,
+        "cost": {
+          "attempted": {
+            "max": 204,
+            "nonzero": 93,
+            "sum": 9705
+          },
+          "code_bytes": {
+            "max": 256,
+            "nonzero": 288,
+            "sum": 73728
+          },
+          "code_passes": {
+            "max": 2,
+            "nonzero": 288,
+            "sum": 381
+          },
+          "gram_tests": {
+            "max": 2,
+            "nonzero": 93,
+            "sum": 151
+          },
+          "rescue_tests": {
+            "max": 2,
+            "nonzero": 93,
+            "sum": 146
+          },
+          "rungs": {
+            "max": 1,
+            "nonzero": 93,
+            "sum": 93
+          },
+          "scratch_vector_bytes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "terms": {
+            "max": 204,
+            "nonzero": 93,
+            "sum": 9705
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 195,
+            "strict": 0,
+            "unchanged": 195
+          },
+          "128": {
+            "delivered": 247,
+            "strict": 0,
+            "unchanged": 247
+          },
+          "16": {
+            "delivered": 209,
+            "strict": 0,
+            "unchanged": 209
+          },
+          "160": {
+            "delivered": 249,
+            "strict": 0,
+            "unchanged": 249
+          },
+          "192": {
+            "delivered": 260,
+            "strict": 8,
+            "unchanged": 252
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 36,
+            "unchanged": 252
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 36,
+            "unchanged": 252
+          },
+          "32": {
+            "delivered": 225,
+            "strict": 0,
+            "unchanged": 225
+          },
+          "64": {
+            "delivered": 240,
+            "strict": 0,
+            "unchanged": 240
+          },
+          "96": {
+            "delivered": 242,
+            "strict": 0,
+            "unchanged": 242
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 7860372044148,
+          "finite_intervals": 288,
+          "max_upper_ppq": 99157992357862
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "HOLD": 93,
+          "PASS": 195
+        },
+        "old_error": {
+          "count": 36,
+          "double_median_upper_ppq": 233672242859458,
+          "finite_intervals": 36,
+          "max_upper_ppq": 147407805086696
+        },
+        "old_errors": 36,
+        "old_proof": {
+          "MISS": 36,
+          "PASS": 252
+        },
+        "queries": 288,
+        "recovered": 36,
+        "replaced": {
+          "count": 36,
+          "double_median_upper_ppq": 3302337712476,
+          "finite_intervals": 36,
+          "max_upper_ppq": 1973853468903
+        },
+        "replaced_wrong": {
+          "count": 36,
+          "double_median_upper_ppq": 3302337712476,
+          "finite_intervals": 36,
+          "max_upper_ppq": 1973853468903
+        },
+        "row_bound": {
+          "10": 252,
+          "200": 36
+        },
+        "truth": {
+          "FAIL": 36,
+          "PASS": 252
+        },
+        "unchanged_correct": 252
+      },
+      "signed": {
+        "actions": {
+          "old": 288
+        },
+        "after_first": {
+          "HOLD": 48,
+          "PASS": 240
+        },
+        "changed_correct": 0,
+        "cost": {
+          "attempted": {
+            "max": 120,
+            "nonzero": 48,
+            "sum": 2626
+          },
+          "code_bytes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_passes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "gram_tests": {
+            "max": 2,
+            "nonzero": 48,
+            "sum": 96
+          },
+          "rescue_tests": {
+            "max": 2,
+            "nonzero": 48,
+            "sum": 96
+          },
+          "rungs": {
+            "max": 1,
+            "nonzero": 48,
+            "sum": 48
+          },
+          "scratch_vector_bytes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "terms": {
+            "max": 120,
+            "nonzero": 48,
+            "sum": 2626
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 240,
+            "strict": 0,
+            "unchanged": 240
+          },
+          "128": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "16": {
+            "delivered": 240,
+            "strict": 0,
+            "unchanged": 240
+          },
+          "160": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "192": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "32": {
+            "delivered": 250,
+            "strict": 0,
+            "unchanged": 250
+          },
+          "64": {
+            "delivered": 278,
+            "strict": 0,
+            "unchanged": 278
+          },
+          "96": {
+            "delivered": 284,
+            "strict": 0,
+            "unchanged": 284
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 4702560905698,
+          "finite_intervals": 288,
+          "max_upper_ppq": 60765204483072
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "HOLD": 48,
+          "PASS": 240
+        },
+        "old_error": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "old_errors": 0,
+        "old_proof": {
+          "PASS": 288
+        },
+        "queries": 288,
+        "recovered": 0,
+        "replaced": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "replaced_wrong": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "row_bound": {
+          "10": 288
+        },
+        "truth": {
+          "PASS": 288
+        },
+        "unchanged_correct": 288
+      }
+    },
+    "extension": {
+      "actions": {
+        "moment_mean": 36,
+        "old": 828
+      },
+      "after_first": {
+        "HOLD": 141,
+        "PASS": 723
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 204,
+          "nonzero": 141,
+          "sum": 12331
+        },
+        "code_bytes": {
+          "max": 256,
+          "nonzero": 288,
+          "sum": 73728
+        },
+        "code_passes": {
+          "max": 2,
+          "nonzero": 288,
+          "sum": 381
+        },
+        "gram_tests": {
+          "max": 2,
+          "nonzero": 141,
+          "sum": 247
+        },
+        "rescue_tests": {
+          "max": 2,
+          "nonzero": 141,
+          "sum": 242
+        },
+        "rungs": {
+          "max": 1,
+          "nonzero": 141,
+          "sum": 141
+        },
+        "scratch_vector_bytes": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "terms": {
+          "max": 204,
+          "nonzero": 141,
+          "sum": 12331
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 723,
+          "strict": 0,
+          "unchanged": 723
+        },
+        "128": {
+          "delivered": 823,
+          "strict": 0,
+          "unchanged": 823
+        },
+        "16": {
+          "delivered": 737,
+          "strict": 0,
+          "unchanged": 737
+        },
+        "160": {
+          "delivered": 825,
+          "strict": 0,
+          "unchanged": 825
+        },
+        "192": {
+          "delivered": 836,
+          "strict": 8,
+          "unchanged": 828
+        },
+        "224": {
+          "delivered": 864,
+          "strict": 36,
+          "unchanged": 828
+        },
+        "256": {
+          "delivered": 864,
+          "strict": 36,
+          "unchanged": 828
+        },
+        "32": {
+          "delivered": 763,
+          "strict": 0,
+          "unchanged": 763
+        },
+        "64": {
+          "delivered": 806,
+          "strict": 0,
+          "unchanged": 806
+        },
+        "96": {
+          "delivered": 814,
+          "strict": 0,
+          "unchanged": 814
+        }
+      },
+      "delivered": {
+        "PASS": 864
+      },
+      "delivered_error": {
+        "count": 864,
+        "double_median_upper_ppq": 3915794947653,
+        "finite_intervals": 864,
+        "max_upper_ppq": 99157992357862
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 141,
+        "PASS": 723
+      },
+      "old_error": {
+        "count": 36,
+        "double_median_upper_ppq": 233672242859458,
+        "finite_intervals": 36,
+        "max_upper_ppq": 147407805086696
+      },
+      "old_errors": 36,
+      "old_proof": {
+        "MISS": 36,
+        "PASS": 828
+      },
+      "queries": 864,
+      "recovered": 36,
+      "replaced": {
+        "count": 36,
+        "double_median_upper_ppq": 3302337712476,
+        "finite_intervals": 36,
+        "max_upper_ppq": 1973853468903
+      },
+      "replaced_wrong": {
+        "count": 36,
+        "double_median_upper_ppq": 3302337712476,
+        "finite_intervals": 36,
+        "max_upper_ppq": 1973853468903
+      },
+      "row_bound": {
+        "10": 828,
+        "200": 36
+      },
+      "truth": {
+        "FAIL": 36,
+        "PASS": 828
+      },
+      "unchanged_correct": 828
+    },
+    "known": {
+      "actions": {
+        "moment_mean": 83,
+        "old": 1933
+      },
+      "after_first": {
+        "HOLD": 294,
+        "PASS": 1722
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 241,
+          "nonzero": 294,
+          "sum": 22804
+        },
+        "code_bytes": {
+          "max": 256,
+          "nonzero": 864,
+          "sum": 154368
+        },
+        "code_passes": {
+          "max": 2,
+          "nonzero": 864,
+          "sum": 1091
+        },
+        "gram_tests": {
+          "max": 2,
+          "nonzero": 295,
+          "sum": 489
+        },
+        "rescue_tests": {
+          "max": 2,
+          "nonzero": 294,
+          "sum": 452
+        },
+        "rungs": {
+          "max": 1,
+          "nonzero": 294,
+          "sum": 294
+        },
+        "scratch_vector_bytes": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "terms": {
+          "max": 241,
+          "nonzero": 294,
+          "sum": 22804
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 1722,
+          "strict": 0,
+          "unchanged": 1722
+        },
+        "128": {
+          "delivered": 1932,
+          "strict": 21,
+          "unchanged": 1911
+        },
+        "16": {
+          "delivered": 1806,
+          "strict": 0,
+          "unchanged": 1806
+        },
+        "160": {
+          "delivered": 1936,
+          "strict": 21,
+          "unchanged": 1915
+        },
+        "192": {
+          "delivered": 1953,
+          "strict": 28,
+          "unchanged": 1925
+        },
+        "224": {
+          "delivered": 2013,
+          "strict": 83,
+          "unchanged": 1930
+        },
+        "256": {
+          "delivered": 2016,
+          "strict": 83,
+          "unchanged": 1933
+        },
+        "32": {
+          "delivered": 1851,
+          "strict": 0,
+          "unchanged": 1851
+        },
+        "64": {
+          "delivered": 1905,
+          "strict": 18,
+          "unchanged": 1887
+        },
+        "96": {
+          "delivered": 1921,
+          "strict": 21,
+          "unchanged": 1900
+        }
+      },
+      "delivered": {
+        "PASS": 2016
+      },
+      "delivered_error": {
+        "count": 2016,
+        "double_median_upper_ppq": 3922610779139,
+        "finite_intervals": 2016,
+        "max_upper_ppq": 99791686450344
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 294,
+        "PASS": 1722
+      },
+      "old_error": {
+        "count": 83,
+        "double_median_upper_ppq": 261364514487586,
+        "finite_intervals": 83,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 83,
+      "old_proof": {
+        "MISS": 83,
+        "PASS": 1933
+      },
+      "queries": 2016,
+      "recovered": 83,
+      "replaced": {
+        "count": 83,
+        "double_median_upper_ppq": 3301993221248,
+        "finite_intervals": 83,
+        "max_upper_ppq": 2028463630565
+      },
+      "replaced_wrong": {
+        "count": 83,
+        "double_median_upper_ppq": 3301993221248,
+        "finite_intervals": 83,
+        "max_upper_ppq": 2028463630565
+      },
+      "row_bound": {
+        "10": 1933,
+        "200": 83
+      },
+      "truth": {
+        "FAIL": 83,
+        "PASS": 1933
+      },
+      "unchanged_correct": 1933
+    },
+    "main": {
+      "actions": {
+        "moment_mean": 50,
+        "old": 1678
+      },
+      "after_first": {
+        "HOLD": 204,
+        "PASS": 1524
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 241,
+          "nonzero": 204,
+          "sum": 13462
+        },
+        "code_bytes": {
+          "max": 256,
+          "nonzero": 576,
+          "sum": 80640
+        },
+        "code_passes": {
+          "max": 2,
+          "nonzero": 576,
+          "sum": 713
+        },
+        "gram_tests": {
+          "max": 2,
+          "nonzero": 205,
+          "sum": 340
+        },
+        "rescue_tests": {
+          "max": 2,
+          "nonzero": 204,
+          "sum": 310
+        },
+        "rungs": {
+          "max": 1,
+          "nonzero": 204,
+          "sum": 204
+        },
+        "scratch_vector_bytes": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "terms": {
+          "max": 241,
+          "nonzero": 204,
+          "sum": 13462
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 1524,
+          "strict": 0,
+          "unchanged": 1524
+        },
+        "128": {
+          "delivered": 1684,
+          "strict": 21,
+          "unchanged": 1663
+        },
+        "16": {
+          "delivered": 1589,
+          "strict": 0,
+          "unchanged": 1589
+        },
+        "160": {
+          "delivered": 1685,
+          "strict": 21,
+          "unchanged": 1664
+        },
+        "192": {
+          "delivered": 1695,
+          "strict": 23,
+          "unchanged": 1672
+        },
+        "224": {
+          "delivered": 1725,
+          "strict": 50,
+          "unchanged": 1675
+        },
+        "256": {
+          "delivered": 1728,
+          "strict": 50,
+          "unchanged": 1678
+        },
+        "32": {
+          "delivered": 1623,
+          "strict": 0,
+          "unchanged": 1623
+        },
+        "64": {
+          "delivered": 1663,
+          "strict": 18,
+          "unchanged": 1645
+        },
+        "96": {
+          "delivered": 1679,
+          "strict": 21,
+          "unchanged": 1658
+        }
+      },
+      "delivered": {
+        "PASS": 1728
+      },
+      "delivered_error": {
+        "count": 1728,
+        "double_median_upper_ppq": 3822691386658,
+        "finite_intervals": 1728,
+        "max_upper_ppq": 99239988833359
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 204,
+        "PASS": 1524
+      },
+      "old_error": {
+        "count": 50,
+        "double_median_upper_ppq": 331601704869551,
+        "finite_intervals": 50,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 50,
+      "old_proof": {
+        "MISS": 50,
+        "PASS": 1678
+      },
+      "queries": 1728,
+      "recovered": 50,
+      "replaced": {
+        "count": 50,
+        "double_median_upper_ppq": 3273626386330,
+        "finite_intervals": 50,
+        "max_upper_ppq": 1979628780846
+      },
+      "replaced_wrong": {
+        "count": 50,
+        "double_median_upper_ppq": 3273626386330,
+        "finite_intervals": 50,
+        "max_upper_ppq": 1979628780846
+      },
+      "row_bound": {
+        "10": 1678,
+        "200": 50
+      },
+      "truth": {
+        "FAIL": 50,
+        "PASS": 1678
+      },
+      "unchanged_correct": 1678
+    },
+    "sensitivity": {
+      "actions": {
+        "moment_mean": 33,
+        "old": 255
+      },
+      "after_first": {
+        "HOLD": 90,
+        "PASS": 198
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 204,
+          "nonzero": 90,
+          "sum": 9342
+        },
+        "code_bytes": {
+          "max": 256,
+          "nonzero": 288,
+          "sum": 73728
+        },
+        "code_passes": {
+          "max": 2,
+          "nonzero": 288,
+          "sum": 378
+        },
+        "gram_tests": {
+          "max": 2,
+          "nonzero": 90,
+          "sum": 149
+        },
+        "rescue_tests": {
+          "max": 2,
+          "nonzero": 90,
+          "sum": 142
+        },
+        "rungs": {
+          "max": 1,
+          "nonzero": 90,
+          "sum": 90
+        },
+        "scratch_vector_bytes": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "terms": {
+          "max": 204,
+          "nonzero": 90,
+          "sum": 9342
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 198,
+          "strict": 0,
+          "unchanged": 198
+        },
+        "128": {
+          "delivered": 248,
+          "strict": 0,
+          "unchanged": 248
+        },
+        "16": {
+          "delivered": 217,
+          "strict": 0,
+          "unchanged": 217
+        },
+        "160": {
+          "delivered": 251,
+          "strict": 0,
+          "unchanged": 251
+        },
+        "192": {
+          "delivered": 258,
+          "strict": 5,
+          "unchanged": 253
+        },
+        "224": {
+          "delivered": 288,
+          "strict": 33,
+          "unchanged": 255
+        },
+        "256": {
+          "delivered": 288,
+          "strict": 33,
+          "unchanged": 255
+        },
+        "32": {
+          "delivered": 228,
+          "strict": 0,
+          "unchanged": 228
+        },
+        "64": {
+          "delivered": 242,
+          "strict": 0,
+          "unchanged": 242
+        },
+        "96": {
+          "delivered": 242,
+          "strict": 0,
+          "unchanged": 242
+        }
+      },
+      "delivered": {
+        "PASS": 288
+      },
+      "delivered_error": {
+        "count": 288,
+        "double_median_upper_ppq": 7491028903000,
+        "finite_intervals": 288,
+        "max_upper_ppq": 99791686450344
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 90,
+        "PASS": 198
+      },
+      "old_error": {
+        "count": 33,
+        "double_median_upper_ppq": 231864872693710,
+        "finite_intervals": 33,
+        "max_upper_ppq": 164418157229130
+      },
+      "old_errors": 33,
+      "old_proof": {
+        "MISS": 33,
+        "PASS": 255
+      },
+      "queries": 288,
+      "recovered": 33,
+      "replaced": {
+        "count": 33,
+        "double_median_upper_ppq": 3402122236510,
+        "finite_intervals": 33,
+        "max_upper_ppq": 2028463630565
+      },
+      "replaced_wrong": {
+        "count": 33,
+        "double_median_upper_ppq": 3402122236510,
+        "finite_intervals": 33,
+        "max_upper_ppq": 2028463630565
+      },
+      "row_bound": {
+        "10": 255,
+        "200": 33
+      },
+      "truth": {
+        "FAIL": 33,
+        "PASS": 255
+      },
+      "unchanged_correct": 255
+    },
+    "shuffle_pairs_equal": {
+      "extension": 864,
+      "sensitivity": 288
+    },
+    "state_byte_maxima": {
+      "D64": 6748560,
+      "Gram": 8320,
+      "coded": 256,
+      "control": 352,
+      "histogram": 7168,
+      "mixed_slot_ids": 0,
+      "pairs": 1024,
+      "residual_matrix": 0
+    },
+    "total": {
+      "actions": {
+        "moment_mean": 119,
+        "old": 2761
+      },
+      "after_first": {
+        "HOLD": 435,
+        "PASS": 2445
+      },
+      "changed_correct": 0,
+      "cost": {
+        "attempted": {
+          "max": 241,
+          "nonzero": 435,
+          "sum": 35135
+        },
+        "code_bytes": {
+          "max": 256,
+          "nonzero": 1152,
+          "sum": 228096
+        },
+        "code_passes": {
+          "max": 2,
+          "nonzero": 1152,
+          "sum": 1472
+        },
+        "gram_tests": {
+          "max": 2,
+          "nonzero": 436,
+          "sum": 736
+        },
+        "rescue_tests": {
+          "max": 2,
+          "nonzero": 435,
+          "sum": 694
+        },
+        "rungs": {
+          "max": 1,
+          "nonzero": 435,
+          "sum": 435
+        },
+        "scratch_vector_bytes": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "terms": {
+          "max": 241,
+          "nonzero": 435,
+          "sum": 35135
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 2445,
+          "strict": 0,
+          "unchanged": 2445
+        },
+        "128": {
+          "delivered": 2755,
+          "strict": 21,
+          "unchanged": 2734
+        },
+        "16": {
+          "delivered": 2543,
+          "strict": 0,
+          "unchanged": 2543
+        },
+        "160": {
+          "delivered": 2761,
+          "strict": 21,
+          "unchanged": 2740
+        },
+        "192": {
+          "delivered": 2789,
+          "strict": 36,
+          "unchanged": 2753
+        },
+        "224": {
+          "delivered": 2877,
+          "strict": 119,
+          "unchanged": 2758
+        },
+        "256": {
+          "delivered": 2880,
+          "strict": 119,
+          "unchanged": 2761
+        },
+        "32": {
+          "delivered": 2614,
+          "strict": 0,
+          "unchanged": 2614
+        },
+        "64": {
+          "delivered": 2711,
+          "strict": 18,
+          "unchanged": 2693
+        },
+        "96": {
+          "delivered": 2735,
+          "strict": 21,
+          "unchanged": 2714
+        }
+      },
+      "delivered": {
+        "PASS": 2880
+      },
+      "delivered_error": {
+        "count": 2880,
+        "double_median_upper_ppq": 3920272424479,
+        "finite_intervals": 2880,
+        "max_upper_ppq": 99791686450344
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 435,
+        "PASS": 2445
+      },
+      "old_error": {
+        "count": 119,
+        "double_median_upper_ppq": 254664364926944,
+        "finite_intervals": 119,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 119,
+      "old_proof": {
+        "MISS": 119,
+        "PASS": 2761
+      },
+      "queries": 2880,
+      "recovered": 119,
+      "replaced": {
+        "count": 119,
+        "double_median_upper_ppq": 3301993221248,
+        "finite_intervals": 119,
+        "max_upper_ppq": 2028463630565
+      },
+      "replaced_wrong": {
+        "count": 119,
+        "double_median_upper_ppq": 3301993221248,
+        "finite_intervals": 119,
+        "max_upper_ppq": 2028463630565
+      },
+      "row_bound": {
+        "10": 2761,
+        "200": 119
+      },
+      "truth": {
+        "FAIL": 119,
+        "PASS": 2761
+      },
+      "unchanged_correct": 2761
+    }
+  },
+  "quick": {
+    "by_extension_family": {
+      "coherent": {
+        "actions": {
+          "old": 288
+        },
+        "after_first": {
+          "PASS": 288
+        },
+        "changed_correct": 0,
+        "cost": {
+          "attempted": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_bytes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_passes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "gram_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rescue_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rungs": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "scratch_vector_bytes": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "terms": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "128": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "16": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "160": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "192": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "32": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "64": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          },
+          "96": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 288
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 3670116391491,
+          "finite_intervals": 288,
+          "max_upper_ppq": 4229428030483
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "PASS": 288
+        },
+        "old_error": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "old_errors": 0,
+        "old_proof": {
+          "PASS": 288
+        },
+        "queries": 288,
+        "recovered": 0,
+        "replaced": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "replaced_wrong": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "row_bound": {
+          "10": 288
+        },
+        "truth": {
+          "PASS": 288
+        },
+        "unchanged_correct": 288
+      },
+      "paired": {
+        "actions": {
+          "code_mean": 47,
+          "old": 241
+        },
+        "after_first": {
+          "HOLD": 47,
+          "PASS": 241
+        },
+        "changed_correct": 11,
+        "cost": {
+          "attempted": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_bytes": {
+            "max": 6400,
+            "nonzero": 94,
+            "sum": 601600
+          },
+          "code_passes": {
+            "max": 1,
+            "nonzero": 94,
+            "sum": 94
+          },
+          "gram_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rescue_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rungs": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "scratch_vector_bytes": {
+            "max": 262144,
+            "nonzero": 94,
+            "sum": 24641536
+          },
+          "terms": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 241
+          },
+          "128": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 241
+          },
+          "16": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 241
+          },
+          "160": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 241
+          },
+          "192": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 241
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 241
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 241
+          },
+          "32": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 241
+          },
+          "64": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 241
+          },
+          "96": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 241
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 14895247397512,
+          "finite_intervals": 288,
+          "max_upper_ppq": 68593469469175
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "HOLD": 94,
+          "PASS": 194
+        },
+        "old_error": {
+          "count": 36,
+          "double_median_upper_ppq": 233672242859458,
+          "finite_intervals": 36,
+          "max_upper_ppq": 147407805086696
+        },
+        "old_errors": 36,
+        "old_proof": {
+          "HOLD": 47,
+          "PASS": 241
+        },
+        "queries": 288,
+        "recovered": 36,
+        "replaced": {
+          "count": 47,
+          "double_median_upper_ppq": 29962007777110,
+          "finite_intervals": 47,
+          "max_upper_ppq": 22216141800148
+        },
+        "replaced_wrong": {
+          "count": 36,
+          "double_median_upper_ppq": 31343923613210,
+          "finite_intervals": 36,
+          "max_upper_ppq": 22216141800148
+        },
+        "row_bound": {
+          "10": 288
+        },
+        "truth": {
+          "FAIL": 36,
+          "PASS": 252
+        },
+        "unchanged_correct": 241
+      },
+      "signed": {
+        "actions": {
+          "code_mean": 5,
+          "old": 283
+        },
+        "after_first": {
+          "HOLD": 5,
+          "PASS": 283
+        },
+        "changed_correct": 5,
+        "cost": {
+          "attempted": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "code_bytes": {
+            "max": 8192,
+            "nonzero": 48,
+            "sum": 393216
+          },
+          "code_passes": {
+            "max": 1,
+            "nonzero": 48,
+            "sum": 48
+          },
+          "gram_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rescue_tests": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "rungs": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          },
+          "scratch_vector_bytes": {
+            "max": 524288,
+            "nonzero": 48,
+            "sum": 25165824
+          },
+          "terms": {
+            "max": 0,
+            "nonzero": 0,
+            "sum": 0
+          }
+        },
+        "coverage": {
+          "0": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 283
+          },
+          "128": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 283
+          },
+          "16": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 283
+          },
+          "160": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 283
+          },
+          "192": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 283
+          },
+          "224": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 283
+          },
+          "256": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 283
+          },
+          "32": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 283
+          },
+          "64": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 283
+          },
+          "96": {
+            "delivered": 288,
+            "strict": 0,
+            "unchanged": 283
+          }
+        },
+        "delivered": {
+          "PASS": 288
+        },
+        "delivered_error": {
+          "count": 288,
+          "double_median_upper_ppq": 4702560905698,
+          "finite_intervals": 288,
+          "max_upper_ppq": 50188168481880
+        },
+        "lost_correct": 0,
+        "old_at_zero": {
+          "HOLD": 48,
+          "PASS": 240
+        },
+        "old_error": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "old_errors": 0,
+        "old_proof": {
+          "HOLD": 5,
+          "PASS": 283
+        },
+        "queries": 288,
+        "recovered": 0,
+        "replaced": {
+          "count": 5,
+          "double_median_upper_ppq": 28373677037724,
+          "finite_intervals": 5,
+          "max_upper_ppq": 15683600770999
+        },
+        "replaced_wrong": {
+          "count": 0,
+          "double_median_upper_ppq": null,
+          "finite_intervals": 0,
+          "max_upper_ppq": null
+        },
+        "row_bound": {
+          "10": 288
+        },
+        "truth": {
+          "PASS": 288
+        },
+        "unchanged_correct": 283
+      }
+    },
+    "extension": {
+      "actions": {
+        "code_mean": 52,
+        "old": 812
+      },
+      "after_first": {
+        "HOLD": 52,
+        "PASS": 812
+      },
+      "changed_correct": 16,
+      "cost": {
+        "attempted": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "code_bytes": {
+          "max": 8192,
+          "nonzero": 142,
+          "sum": 994816
+        },
+        "code_passes": {
+          "max": 1,
+          "nonzero": 142,
+          "sum": 142
+        },
+        "gram_tests": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "rescue_tests": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "rungs": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 142,
+          "sum": 49807360
+        },
+        "terms": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 864,
+          "strict": 0,
+          "unchanged": 812
+        },
+        "128": {
+          "delivered": 864,
+          "strict": 0,
+          "unchanged": 812
+        },
+        "16": {
+          "delivered": 864,
+          "strict": 0,
+          "unchanged": 812
+        },
+        "160": {
+          "delivered": 864,
+          "strict": 0,
+          "unchanged": 812
+        },
+        "192": {
+          "delivered": 864,
+          "strict": 0,
+          "unchanged": 812
+        },
+        "224": {
+          "delivered": 864,
+          "strict": 0,
+          "unchanged": 812
+        },
+        "256": {
+          "delivered": 864,
+          "strict": 0,
+          "unchanged": 812
+        },
+        "32": {
+          "delivered": 864,
+          "strict": 0,
+          "unchanged": 812
+        },
+        "64": {
+          "delivered": 864,
+          "strict": 0,
+          "unchanged": 812
+        },
+        "96": {
+          "delivered": 864,
+          "strict": 0,
+          "unchanged": 812
+        }
+      },
+      "delivered": {
+        "PASS": 864
+      },
+      "delivered_error": {
+        "count": 864,
+        "double_median_upper_ppq": 4083597083672,
+        "finite_intervals": 864,
+        "max_upper_ppq": 68593469469175
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 142,
+        "PASS": 722
+      },
+      "old_error": {
+        "count": 36,
+        "double_median_upper_ppq": 233672242859458,
+        "finite_intervals": 36,
+        "max_upper_ppq": 147407805086696
+      },
+      "old_errors": 36,
+      "old_proof": {
+        "HOLD": 52,
+        "PASS": 812
+      },
+      "queries": 864,
+      "recovered": 36,
+      "replaced": {
+        "count": 52,
+        "double_median_upper_ppq": 29829453386428,
+        "finite_intervals": 52,
+        "max_upper_ppq": 22216141800148
+      },
+      "replaced_wrong": {
+        "count": 36,
+        "double_median_upper_ppq": 31343923613210,
+        "finite_intervals": 36,
+        "max_upper_ppq": 22216141800148
+      },
+      "row_bound": {
+        "10": 864
+      },
+      "truth": {
+        "FAIL": 36,
+        "PASS": 828
+      },
+      "unchanged_correct": 812
+    },
+    "known": {
+      "actions": {
+        "code_mean": 129,
+        "code_tilted": 4,
+        "old": 1883
+      },
+      "after_first": {
+        "HOLD": 101,
+        "MISS": 32,
+        "PASS": 1883
+      },
+      "changed_correct": 50,
+      "cost": {
+        "attempted": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "code_bytes": {
+          "max": 8192,
+          "nonzero": 294,
+          "sum": 1555776
+        },
+        "code_passes": {
+          "max": 1,
+          "nonzero": 294,
+          "sum": 294
+        },
+        "gram_tests": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "rescue_tests": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "rungs": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 294,
+          "sum": 72548352
+        },
+        "terms": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 2016,
+          "strict": 32,
+          "unchanged": 1883
+        },
+        "128": {
+          "delivered": 2016,
+          "strict": 32,
+          "unchanged": 1883
+        },
+        "16": {
+          "delivered": 2016,
+          "strict": 32,
+          "unchanged": 1883
+        },
+        "160": {
+          "delivered": 2016,
+          "strict": 32,
+          "unchanged": 1883
+        },
+        "192": {
+          "delivered": 2016,
+          "strict": 32,
+          "unchanged": 1883
+        },
+        "224": {
+          "delivered": 2016,
+          "strict": 32,
+          "unchanged": 1883
+        },
+        "256": {
+          "delivered": 2016,
+          "strict": 32,
+          "unchanged": 1883
+        },
+        "32": {
+          "delivered": 2016,
+          "strict": 32,
+          "unchanged": 1883
+        },
+        "64": {
+          "delivered": 2016,
+          "strict": 32,
+          "unchanged": 1883
+        },
+        "96": {
+          "delivered": 2016,
+          "strict": 32,
+          "unchanged": 1883
+        }
+      },
+      "delivered": {
+        "PASS": 2016
+      },
+      "delivered_error": {
+        "count": 2016,
+        "double_median_upper_ppq": 4136200668260,
+        "finite_intervals": 2016,
+        "max_upper_ppq": 75710477785605
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 294,
+        "PASS": 1722
+      },
+      "old_error": {
+        "count": 83,
+        "double_median_upper_ppq": 261364514487586,
+        "finite_intervals": 83,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 83,
+      "old_proof": {
+        "HOLD": 101,
+        "MISS": 32,
+        "PASS": 1883
+      },
+      "queries": 2016,
+      "recovered": 83,
+      "replaced": {
+        "count": 133,
+        "double_median_upper_ppq": 30892735870398,
+        "finite_intervals": 133,
+        "max_upper_ppq": 61991125200352
+      },
+      "replaced_wrong": {
+        "count": 83,
+        "double_median_upper_ppq": 33331245334278,
+        "finite_intervals": 83,
+        "max_upper_ppq": 61991125200352
+      },
+      "row_bound": {
+        "10": 2016
+      },
+      "truth": {
+        "FAIL": 83,
+        "PASS": 1933
+      },
+      "unchanged_correct": 1883
+    },
+    "main": {
+      "actions": {
+        "code_mean": 82,
+        "code_tilted": 4,
+        "old": 1642
+      },
+      "after_first": {
+        "HOLD": 55,
+        "MISS": 31,
+        "PASS": 1642
+      },
+      "changed_correct": 36,
+      "cost": {
+        "attempted": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "code_bytes": {
+          "max": 8192,
+          "nonzero": 204,
+          "sum": 979776
+        },
+        "code_passes": {
+          "max": 1,
+          "nonzero": 204,
+          "sum": 204
+        },
+        "gram_tests": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "rescue_tests": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "rungs": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 204,
+          "sum": 48955392
+        },
+        "terms": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 1728,
+          "strict": 31,
+          "unchanged": 1642
+        },
+        "128": {
+          "delivered": 1728,
+          "strict": 31,
+          "unchanged": 1642
+        },
+        "16": {
+          "delivered": 1728,
+          "strict": 31,
+          "unchanged": 1642
+        },
+        "160": {
+          "delivered": 1728,
+          "strict": 31,
+          "unchanged": 1642
+        },
+        "192": {
+          "delivered": 1728,
+          "strict": 31,
+          "unchanged": 1642
+        },
+        "224": {
+          "delivered": 1728,
+          "strict": 31,
+          "unchanged": 1642
+        },
+        "256": {
+          "delivered": 1728,
+          "strict": 31,
+          "unchanged": 1642
+        },
+        "32": {
+          "delivered": 1728,
+          "strict": 31,
+          "unchanged": 1642
+        },
+        "64": {
+          "delivered": 1728,
+          "strict": 31,
+          "unchanged": 1642
+        },
+        "96": {
+          "delivered": 1728,
+          "strict": 31,
+          "unchanged": 1642
+        }
+      },
+      "delivered": {
+        "PASS": 1728
+      },
+      "delivered_error": {
+        "count": 1728,
+        "double_median_upper_ppq": 3904572328486,
+        "finite_intervals": 1728,
+        "max_upper_ppq": 75710477785605
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 204,
+        "PASS": 1524
+      },
+      "old_error": {
+        "count": 50,
+        "double_median_upper_ppq": 331601704869551,
+        "finite_intervals": 50,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 50,
+      "old_proof": {
+        "HOLD": 55,
+        "MISS": 31,
+        "PASS": 1642
+      },
+      "queries": 1728,
+      "recovered": 50,
+      "replaced": {
+        "count": 86,
+        "double_median_upper_ppq": 35616829264113,
+        "finite_intervals": 86,
+        "max_upper_ppq": 61991125200352
+      },
+      "replaced_wrong": {
+        "count": 50,
+        "double_median_upper_ppq": 40194499718505,
+        "finite_intervals": 50,
+        "max_upper_ppq": 61991125200352
+      },
+      "row_bound": {
+        "10": 1728
+      },
+      "truth": {
+        "FAIL": 50,
+        "PASS": 1678
+      },
+      "unchanged_correct": 1642
+    },
+    "sensitivity": {
+      "actions": {
+        "code_mean": 47,
+        "old": 241
+      },
+      "after_first": {
+        "HOLD": 46,
+        "MISS": 1,
+        "PASS": 241
+      },
+      "changed_correct": 14,
+      "cost": {
+        "attempted": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "code_bytes": {
+          "max": 6400,
+          "nonzero": 90,
+          "sum": 576000
+        },
+        "code_passes": {
+          "max": 1,
+          "nonzero": 90,
+          "sum": 90
+        },
+        "gram_tests": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "rescue_tests": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "rungs": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "scratch_vector_bytes": {
+          "max": 262144,
+          "nonzero": 90,
+          "sum": 23592960
+        },
+        "terms": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 288,
+          "strict": 1,
+          "unchanged": 241
+        },
+        "128": {
+          "delivered": 288,
+          "strict": 1,
+          "unchanged": 241
+        },
+        "16": {
+          "delivered": 288,
+          "strict": 1,
+          "unchanged": 241
+        },
+        "160": {
+          "delivered": 288,
+          "strict": 1,
+          "unchanged": 241
+        },
+        "192": {
+          "delivered": 288,
+          "strict": 1,
+          "unchanged": 241
+        },
+        "224": {
+          "delivered": 288,
+          "strict": 1,
+          "unchanged": 241
+        },
+        "256": {
+          "delivered": 288,
+          "strict": 1,
+          "unchanged": 241
+        },
+        "32": {
+          "delivered": 288,
+          "strict": 1,
+          "unchanged": 241
+        },
+        "64": {
+          "delivered": 288,
+          "strict": 1,
+          "unchanged": 241
+        },
+        "96": {
+          "delivered": 288,
+          "strict": 1,
+          "unchanged": 241
+        }
+      },
+      "delivered": {
+        "PASS": 288
+      },
+      "delivered_error": {
+        "count": 288,
+        "double_median_upper_ppq": 14113257670979,
+        "finite_intervals": 288,
+        "max_upper_ppq": 65261672198322
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 90,
+        "PASS": 198
+      },
+      "old_error": {
+        "count": 33,
+        "double_median_upper_ppq": 231864872693710,
+        "finite_intervals": 33,
+        "max_upper_ppq": 164418157229130
+      },
+      "old_errors": 33,
+      "old_proof": {
+        "HOLD": 46,
+        "MISS": 1,
+        "PASS": 241
+      },
+      "queries": 288,
+      "recovered": 33,
+      "replaced": {
+        "count": 47,
+        "double_median_upper_ppq": 29110693284474,
+        "finite_intervals": 47,
+        "max_upper_ppq": 21356340250181
+      },
+      "replaced_wrong": {
+        "count": 33,
+        "double_median_upper_ppq": 30457764501784,
+        "finite_intervals": 33,
+        "max_upper_ppq": 21356340250181
+      },
+      "row_bound": {
+        "10": 288
+      },
+      "truth": {
+        "FAIL": 33,
+        "PASS": 255
+      },
+      "unchanged_correct": 241
+    },
+    "shuffle_pairs_equal": {
+      "extension": 864,
+      "sensitivity": 288
+    },
+    "state_byte_maxima": {
+      "D64": 6748560,
+      "coded": 8192,
+      "control": 368,
+      "histogram": 7168,
+      "pairs": 1024,
+      "residual_matrix": 0
+    },
+    "total": {
+      "actions": {
+        "code_mean": 181,
+        "code_tilted": 4,
+        "old": 2695
+      },
+      "after_first": {
+        "HOLD": 153,
+        "MISS": 32,
+        "PASS": 2695
+      },
+      "changed_correct": 66,
+      "cost": {
+        "attempted": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "code_bytes": {
+          "max": 8192,
+          "nonzero": 436,
+          "sum": 2550592
+        },
+        "code_passes": {
+          "max": 1,
+          "nonzero": 436,
+          "sum": 436
+        },
+        "gram_tests": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "rescue_tests": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "rungs": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        },
+        "scratch_vector_bytes": {
+          "max": 524288,
+          "nonzero": 436,
+          "sum": 122355712
+        },
+        "terms": {
+          "max": 0,
+          "nonzero": 0,
+          "sum": 0
+        }
+      },
+      "coverage": {
+        "0": {
+          "delivered": 2880,
+          "strict": 32,
+          "unchanged": 2695
+        },
+        "128": {
+          "delivered": 2880,
+          "strict": 32,
+          "unchanged": 2695
+        },
+        "16": {
+          "delivered": 2880,
+          "strict": 32,
+          "unchanged": 2695
+        },
+        "160": {
+          "delivered": 2880,
+          "strict": 32,
+          "unchanged": 2695
+        },
+        "192": {
+          "delivered": 2880,
+          "strict": 32,
+          "unchanged": 2695
+        },
+        "224": {
+          "delivered": 2880,
+          "strict": 32,
+          "unchanged": 2695
+        },
+        "256": {
+          "delivered": 2880,
+          "strict": 32,
+          "unchanged": 2695
+        },
+        "32": {
+          "delivered": 2880,
+          "strict": 32,
+          "unchanged": 2695
+        },
+        "64": {
+          "delivered": 2880,
+          "strict": 32,
+          "unchanged": 2695
+        },
+        "96": {
+          "delivered": 2880,
+          "strict": 32,
+          "unchanged": 2695
+        }
+      },
+      "delivered": {
+        "PASS": 2880
+      },
+      "delivered_error": {
+        "count": 2880,
+        "double_median_upper_ppq": 4121879766941,
+        "finite_intervals": 2880,
+        "max_upper_ppq": 75710477785605
+      },
+      "lost_correct": 0,
+      "old_at_zero": {
+        "HOLD": 436,
+        "PASS": 2444
+      },
+      "old_error": {
+        "count": 119,
+        "double_median_upper_ppq": 254664364926944,
+        "finite_intervals": 119,
+        "max_upper_ppq": 472364149083737
+      },
+      "old_errors": 119,
+      "old_proof": {
+        "HOLD": 153,
+        "MISS": 32,
+        "PASS": 2695
+      },
+      "queries": 2880,
+      "recovered": 119,
+      "replaced": {
+        "count": 185,
+        "double_median_upper_ppq": 30530600271548,
+        "finite_intervals": 185,
+        "max_upper_ppq": 61991125200352
+      },
+      "replaced_wrong": {
+        "count": 119,
+        "double_median_upper_ppq": 32725307858482,
+        "finite_intervals": 119,
+        "max_upper_ppq": 61991125200352
+      },
+      "row_bound": {
+        "10": 2880
+      },
+      "truth": {
+        "FAIL": 119,
+        "PASS": 2761
+      },
+      "unchanged_correct": 2695
+    }
+  }
+}

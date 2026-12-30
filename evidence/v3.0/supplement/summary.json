@@ -1,0 +1,97 @@
+{
+  "common_streams": 0,
+  "groups": {
+    "contrast": {
+      "IMPOSSIBLE": 20,
+      "YES": 364,
+      "adaptive": 2109,
+      "dense": 4032,
+      "dense_zlib9": 2959,
+      "fixed60": 3744,
+      "fixed60_zlib9": 3528,
+      "larger_than_dense_zlib9": 0,
+      "smaller_than_dense_zlib9": 12,
+      "streams": 12
+    },
+    "ladder": {
+      "YES": 512,
+      "adaptive": 2712,
+      "dense": 5376,
+      "dense_zlib9": 5127,
+      "fixed60": 4992,
+      "fixed60_zlib9": 4925,
+      "larger_than_dense_zlib9": 0,
+      "smaller_than_dense_zlib9": 16,
+      "streams": 16
+    },
+    "mass": {
+      "IMPOSSIBLE": 92,
+      "YES": 548,
+      "adaptive": 3248,
+      "dense": 6720,
+      "dense_zlib9": 4755,
+      "fixed60": 6240,
+      "fixed60_zlib9": 5222,
+      "larger_than_dense_zlib9": 0,
+      "smaller_than_dense_zlib9": 20,
+      "streams": 20
+    },
+    "midpoint": {
+      "YES": 256,
+      "adaptive": 794,
+      "dense": 2688,
+      "dense_zlib9": 870,
+      "fixed60": 2496,
+      "fixed60_zlib9": 938,
+      "larger_than_dense_zlib9": 0,
+      "smaller_than_dense_zlib9": 8,
+      "streams": 8
+    },
+    "ties": {
+      "YES": 128,
+      "adaptive": 575,
+      "dense": 1344,
+      "dense_zlib9": 633,
+      "fixed60": 1248,
+      "fixed60_zlib9": 677,
+      "larger_than_dense_zlib9": 0,
+      "smaller_than_dense_zlib9": 4,
+      "streams": 4
+    },
+    "vanishing": {
+      "IMPOSSIBLE": 47,
+      "YES": 81,
+      "adaptive": 472,
+      "dense": 1344,
+      "dense_zlib9": 479,
+      "fixed60": 1248,
+      "fixed60_zlib9": 494,
+      "larger_than_dense_zlib9": 0,
+      "smaller_than_dense_zlib9": 1,
+      "streams": 4
+    }
+  },
+  "methods": [
+    "EagerReuse",
+    "Line102",
+    "Branch102",
+    "Safe102",
+    "Swift"
+  ],
+  "sha256": "128f99f6de36180c78f9e677d365a399da1c66b36c86d3cc958ffd0074a42e61",
+  "stats": {
+    "IMPOSSIBLE": 159,
+    "YES": 1889,
+    "adaptive": 9910,
+    "archived_delivered_words": 37780,
+    "archived_statuses": 10240,
+    "dense": 21504,
+    "dense_zlib9": 14823,
+    "fixed60": 19968,
+    "fixed60_zlib9": 15784,
+    "larger_than_dense_zlib9": 0,
+    "smaller_than_dense_zlib9": 61,
+    "streams": 64,
+    "swift_signed_zero_differences": 172
+  }
+}

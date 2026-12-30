@@ -1,0 +1,484 @@
+{
+  "challenge": {
+    "arms": {
+      "test0": {
+        "by_kind": {
+          "dense": {
+            "old": 287,
+            "peak": 171,
+            "rational": 1,
+            "terms": 3586
+          },
+          "large-unequal": {
+            "old": 286,
+            "peak": 100,
+            "rational": 2,
+            "terms": 302
+          },
+          "near-equal-heavy": {
+            "direction": 2,
+            "old": 283,
+            "peak": 185,
+            "rational": 3,
+            "terms": 915
+          },
+          "one-plus": {
+            "direction": 9,
+            "old": 253,
+            "peak": 180,
+            "rational": 26,
+            "terms": 8678
+          },
+          "tiers-mixed": {
+            "direction": 1,
+            "old": 282,
+            "peak": 169,
+            "rational": 5,
+            "terms": 1069
+          },
+          "two-plus": {
+            "direction": 24,
+            "old": 241,
+            "peak": 197,
+            "radius": 4,
+            "rational": 19,
+            "terms": 8984
+          }
+        },
+        "counts": {
+          "accurate_old": 1632,
+          "changed": 96,
+          "cumulative_attempted": 23534,
+          "distinct": 1728,
+          "max_gram_width": 8,
+          "max_unit": 130050,
+          "peak_support": 197,
+          "physical_changed": 192,
+          "physical_records": 3456,
+          "physical_trials_excluding_base": 1512,
+          "refused": 0,
+          "refused_accurate": 0,
+          "retained": 1632,
+          "terms": 23534
+        },
+        "decision_lock_sha256": "42dbc00cf3705dd55ffc879fb11bd622ca367acc5138073211065e5afcf65c3d",
+        "methods": {
+          "mean": 95,
+          "old": 1632,
+          "tilt": 1
+        },
+        "peak_replacement_ppq_and_key": [
+          3063167035508,
+          [
+            876613,
+            128,
+            4,
+            2,
+            16
+          ]
+        ],
+        "record_digest": "cc976f4252e789852d565f0063f5916aa28fb727672196fe5bbf164633b37d8f",
+        "routes": {
+          "direction": 36,
+          "old": 1632,
+          "radius": 4,
+          "rational": 56
+        }
+      },
+      "test4": {
+        "by_kind": {
+          "dense": {
+            "old": 287,
+            "peak": 56,
+            "rational": 1,
+            "terms": 69
+          },
+          "large-unequal": {
+            "old": 286,
+            "peak": 0,
+            "radius": 2,
+            "terms": 0
+          },
+          "near-equal-heavy": {
+            "direction": 1,
+            "old": 283,
+            "peak": 126,
+            "radius": 2,
+            "rational": 2,
+            "terms": 154
+          },
+          "one-plus": {
+            "old": 253,
+            "peak": 101,
+            "rational": 35,
+            "terms": 2875
+          },
+          "tiers-mixed": {
+            "old": 282,
+            "peak": 54,
+            "radius": 1,
+            "rational": 5,
+            "terms": 182
+          },
+          "two-plus": {
+            "direction": 12,
+            "old": 241,
+            "peak": 143,
+            "radius": 3,
+            "rational": 32,
+            "terms": 3757
+          }
+        },
+        "counts": {
+          "accurate_old": 1632,
+          "changed": 96,
+          "cumulative_attempted": 7037,
+          "distinct": 1728,
+          "max_gram_width": 4,
+          "max_unit": 130050,
+          "peak_support": 143,
+          "physical_changed": 192,
+          "physical_records": 3456,
+          "physical_trials_excluding_base": 1138,
+          "refused": 0,
+          "refused_accurate": 0,
+          "retained": 1632,
+          "terms": 7037
+        },
+        "decision_lock_sha256": "ef5f5f8395e5536fb1a29f63689e0137663ecd0ca3df6310377b0e5da4f962f2",
+        "methods": {
+          "mean": 90,
+          "old": 1632,
+          "tilt": 6
+        },
+        "peak_replacement_ppq_and_key": [
+          3146546431564,
+          [
+            876605,
+            128,
+            2,
+            1,
+            16
+          ]
+        ],
+        "record_digest": "2c45bda131239957c34309cb948c3dfc96417c0e25a4f57fa5955eb8d3666803",
+        "routes": {
+          "direction": 13,
+          "old": 1632,
+          "radius": 8,
+          "rational": 75
+        }
+      },
+      "unc0": {
+        "by_kind": {
+          "dense": {
+            "old": 287,
+            "peak": 169,
+            "rational": 1,
+            "terms": 3655
+          },
+          "large-unequal": {
+            "old": 286,
+            "peak": 97,
+            "rational": 2,
+            "terms": 328
+          },
+          "near-equal-heavy": {
+            "direction": 2,
+            "old": 283,
+            "peak": 190,
+            "rational": 3,
+            "terms": 962
+          },
+          "one-plus": {
+            "direction": 10,
+            "old": 253,
+            "peak": 184,
+            "rational": 25,
+            "terms": 8704
+          },
+          "tiers-mixed": {
+            "direction": 1,
+            "old": 282,
+            "peak": 170,
+            "rational": 5,
+            "terms": 1081
+          },
+          "two-plus": {
+            "direction": 18,
+            "old": 241,
+            "peak": 196,
+            "radius": 4,
+            "rational": 25,
+            "terms": 9081
+          }
+        },
+        "counts": {
+          "accurate_old": 1632,
+          "changed": 96,
+          "cumulative_attempted": 23811,
+          "distinct": 1728,
+          "max_gram_width": 4,
+          "max_unit": 2,
+          "peak_support": 196,
+          "physical_changed": 192,
+          "physical_records": 3456,
+          "physical_trials_excluding_base": 1630,
+          "refused": 0,
+          "refused_accurate": 0,
+          "retained": 1632,
+          "terms": 23811
+        },
+        "decision_lock_sha256": "25a8b43919242872a49a06ce080d6808195185b6da89c72b85ea3472d417dc12",
+        "methods": {
+          "mean": 95,
+          "old": 1632,
+          "tilt": 1
+        },
+        "peak_replacement_ppq_and_key": [
+          2816052078545,
+          [
+            876605,
+            128,
+            1,
+            1,
+            16
+          ]
+        ],
+        "record_digest": "5cda88c64e3b28bc4de529060b04d27f06d6de898b58f215971212b73dca88ed",
+        "routes": {
+          "direction": 31,
+          "old": 1632,
+          "radius": 4,
+          "rational": 61
+        }
+      },
+      "unc4": {
+        "by_kind": {
+          "dense": {
+            "old": 287,
+            "peak": 55,
+            "rational": 1,
+            "terms": 69
+          },
+          "large-unequal": {
+            "old": 286,
+            "peak": 1,
+            "radius": 2,
+            "terms": 3
+          },
+          "near-equal-heavy": {
+            "direction": 1,
+            "old": 283,
+            "peak": 125,
+            "radius": 2,
+            "rational": 2,
+            "terms": 161
+          },
+          "one-plus": {
+            "old": 253,
+            "peak": 109,
+            "radius": 1,
+            "rational": 34,
+            "terms": 2922
+          },
+          "tiers-mixed": {
+            "old": 282,
+            "peak": 55,
+            "radius": 1,
+            "rational": 5,
+            "terms": 187
+          },
+          "two-plus": {
+            "direction": 7,
+            "old": 241,
+            "peak": 147,
+            "radius": 3,
+            "rational": 37,
+            "terms": 3764
+          }
+        },
+        "counts": {
+          "accurate_old": 1632,
+          "changed": 96,
+          "cumulative_attempted": 7106,
+          "distinct": 1728,
+          "max_gram_width": 2,
+          "max_unit": 2,
+          "peak_support": 147,
+          "physical_changed": 192,
+          "physical_records": 3456,
+          "physical_trials_excluding_base": 1152,
+          "refused": 0,
+          "refused_accurate": 0,
+          "retained": 1632,
+          "terms": 7106
+        },
+        "decision_lock_sha256": "5ceef1a34fbe674dbba5a0f700638fbed872a0dd928a97d1c3996337f6b9734a",
+        "methods": {
+          "mean": 95,
+          "old": 1632,
+          "tilt": 1
+        },
+        "peak_replacement_ppq_and_key": [
+          3129532802059,
+          [
+            876605,
+            128,
+            2,
+            1,
+            16
+          ]
+        ],
+        "record_digest": "e133b310c5994f221eadc7ae4c668b618d53e35abb918897cae2109e6d59d828",
+        "routes": {
+          "direction": 8,
+          "old": 1632,
+          "radius": 9,
+          "rational": 79
+        }
+      }
+    },
+    "projection_comparison": {
+      "half": {
+        "different_words": 88,
+        "projected_attempted_higher": 29,
+        "projected_attempted_lower": 54,
+        "projected_attempted_same": 1645,
+        "projected_error_higher": 37,
+        "projected_error_lower": 51,
+        "projected_error_same": 1640,
+        "projected_terms_higher": 29,
+        "projected_terms_lower": 54,
+        "projected_terms_same": 1645
+      },
+      "sum": {
+        "different_words": 95,
+        "projected_attempted_higher": 76,
+        "projected_attempted_lower": 178,
+        "projected_attempted_same": 1474,
+        "projected_error_higher": 52,
+        "projected_error_lower": 43,
+        "projected_error_same": 1633,
+        "projected_terms_higher": 76,
+        "projected_terms_lower": 178,
+        "projected_terms_same": 1474
+      }
+    },
+    "seed_sha256": "a8e4dd81a137f0824d1ab75e5e867a87f9200dc2bf030d693ea02a8c7c9dfad1"
+  },
+  "poly_sha256": "7c0d7ca025af113a381b60e1b8f2f6c72247cc8217d4b3cdf345e517c462f783",
+  "repair": {
+    "arms": {
+      "repair0": {
+        "by_kind": {
+          "imbalanced": {
+            "direction": 8,
+            "old": 258,
+            "peak": 197,
+            "rational": 22,
+            "terms": 8200
+          }
+        },
+        "counts": {
+          "accurate_old": 258,
+          "changed": 30,
+          "cumulative_attempted": 8200,
+          "distinct": 288,
+          "max_gram_width": 4,
+          "max_unit": 2,
+          "peak_support": 197,
+          "physical_changed": 60,
+          "physical_records": 576,
+          "physical_trials_excluding_base": 372,
+          "previously_answered_now_refused": 0,
+          "previously_refused": 23,
+          "prior_delivery_changed": 10,
+          "recovered_accurate": 3,
+          "recovered_miss": 20,
+          "refused": 0,
+          "refused_accurate": 0,
+          "retained": 258,
+          "terms": 8200
+        },
+        "decision_lock_sha256": "b4e99d65209d628b5c62bcb2d52ba5aa7eeba57ffe253c00b4005c1ab351c4b3",
+        "methods": {
+          "mean": 30,
+          "old": 258
+        },
+        "peak_replacement_ppq_and_key": [
+          2412380184038,
+          [
+            672226,
+            512,
+            0,
+            2,
+            16
+          ]
+        ],
+        "record_digest": "fbce5110efcdec486ed51b641208d90180bfb78dcb595d7921175c3b03287ae1",
+        "routes": {
+          "direction": 8,
+          "old": 258,
+          "rational": 22
+        }
+      },
+      "repair4": {
+        "by_kind": {
+          "imbalanced": {
+            "old": 258,
+            "peak": 145,
+            "radius": 1,
+            "rational": 29,
+            "terms": 2771
+          }
+        },
+        "counts": {
+          "accurate_old": 258,
+          "changed": 30,
+          "cumulative_attempted": 2771,
+          "distinct": 288,
+          "max_gram_width": 2,
+          "max_unit": 2,
+          "peak_support": 145,
+          "physical_changed": 60,
+          "physical_records": 576,
+          "physical_trials_excluding_base": 268,
+          "previously_answered_now_refused": 0,
+          "previously_refused": 23,
+          "prior_delivery_changed": 10,
+          "recovered_accurate": 3,
+          "recovered_miss": 20,
+          "refused": 0,
+          "refused_accurate": 0,
+          "retained": 258,
+          "terms": 2771
+        },
+        "decision_lock_sha256": "eca52f4da1b577530cdfa920c704ac882bf94af59572688106d9ffdb6ee38b21",
+        "methods": {
+          "mean": 29,
+          "old": 258,
+          "tilt": 1
+        },
+        "peak_replacement_ppq_and_key": [
+          2422942405705,
+          [
+            672225,
+            512,
+            0,
+            2,
+            16
+          ]
+        ],
+        "record_digest": "ad5f52a3d83d82eaf5295cb734b4469c48f62d7c8c29b793cd920ad933f9e571",
+        "routes": {
+          "old": 258,
+          "radius": 1,
+          "rational": 29
+        }
+      }
+    },
+    "prior_decisions_sha256": "a233edc3adfdb233a59ee6e3874928fb970ae79a390cb88ead81fa4c3cea3cc5",
+    "seed_sha256": "4001baae65b257b52271f6c889face1a328ef8fa2baeee9337dace7ba62f4a89"
+  }
+}

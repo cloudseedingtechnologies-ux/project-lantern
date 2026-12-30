@@ -1,0 +1,761 @@
+{
+  "breakwater": {
+    "Harbor": {
+      "cert": 224,
+      "cold": 10369137,
+      "delivered": 289,
+      "hold": 60,
+      "init": 939816,
+      "matches": 228,
+      "peak": 21507,
+      "query": 6983717,
+      "query_bytes": 12632238,
+      "setup": 2445604,
+      "setup_bytes": 1031566,
+      "strict": 35,
+      "total_reads": 13663804,
+      "withheld": {
+        "IMPOSSIBLE": 36,
+        "POSSIBLE": 24
+      }
+    },
+    "Harbor64": {
+      "cert": 229,
+      "cold": 10891996,
+      "delivered": 292,
+      "hold": 57,
+      "init": 798024,
+      "matches": 235,
+      "peak": 23417,
+      "query": 7147747,
+      "query_bytes": 5461302,
+      "setup": 2946225,
+      "setup_bytes": 1120371,
+      "strict": 35,
+      "total_reads": 6581673,
+      "withheld": {
+        "IMPOSSIBLE": 36,
+        "POSSIBLE": 21
+      }
+    },
+    "Horner": {
+      "cert": 224,
+      "cold": 94885184,
+      "delivered": 313,
+      "hold": 0,
+      "init": 2184792,
+      "matches": 235,
+      "peak": 850,
+      "query": 126429,
+      "query_bytes": 279296,
+      "setup": 92573963,
+      "setup_bytes": 31805834,
+      "strict": 71,
+      "total_reads": 32085130,
+      "withheld": {}
+    },
+    "Ripple": {
+      "cert": 229,
+      "cold": 9646651,
+      "delivered": 292,
+      "hold": 57,
+      "init": 798024,
+      "matches": 235,
+      "peak": 23417,
+      "query": 7146379,
+      "query_bytes": 5461302,
+      "setup": 1702248,
+      "setup_bytes": 642048,
+      "strict": 35,
+      "total_reads": 6103350,
+      "withheld": {
+        "IMPOSSIBLE": 36,
+        "POSSIBLE": 21
+      }
+    },
+    "Shore": {
+      "cert": 224,
+      "cold": 9624365,
+      "delivered": 289,
+      "hold": 60,
+      "init": 939816,
+      "matches": 228,
+      "peak": 21507,
+      "query": 6982301,
+      "query_bytes": 12632238,
+      "setup": 1702248,
+      "setup_bytes": 642048,
+      "strict": 35,
+      "total_reads": 13274286,
+      "withheld": {
+        "IMPOSSIBLE": 36,
+        "POSSIBLE": 24
+      }
+    },
+    "Tide": {
+      "cert": 224,
+      "cold": 10369137,
+      "delivered": 289,
+      "hold": 60,
+      "init": 939816,
+      "matches": 228,
+      "peak": 21507,
+      "query": 6983717,
+      "query_bytes": 12632238,
+      "setup": 2445604,
+      "setup_bytes": 1031566,
+      "strict": 35,
+      "total_reads": 13663804,
+      "withheld": {
+        "IMPOSSIBLE": 36,
+        "POSSIBLE": 24
+      }
+    },
+    "Tide64": {
+      "cert": 229,
+      "cold": 10891996,
+      "delivered": 292,
+      "hold": 57,
+      "init": 798024,
+      "matches": 235,
+      "peak": 23417,
+      "query": 7147747,
+      "query_bytes": 5461302,
+      "setup": 2946225,
+      "setup_bytes": 1120371,
+      "strict": 35,
+      "total_reads": 6581673,
+      "withheld": {
+        "IMPOSSIBLE": 36,
+        "POSSIBLE": 21
+      }
+    }
+  },
+  "census": {
+    "feasible": 64705,
+    "geometric_addresses": 544,
+    "impossible": 2476,
+    "physical_rows": 817152,
+    "shards": {
+      "angles": {
+        "IMPOSSIBLE": 4,
+        "POSSIBLE": 332,
+        "requests": 336,
+        "streams": 42
+      },
+      "arcs": {
+        "IMPOSSIBLE": 36,
+        "POSSIBLE": 204,
+        "requests": 240,
+        "streams": 20
+      },
+      "breakwater": {
+        "IMPOSSIBLE": 71,
+        "POSSIBLE": 313,
+        "requests": 384,
+        "streams": 24
+      },
+      "controls": {
+        "POSSIBLE": 48,
+        "requests": 48,
+        "streams": 12
+      },
+      "ext": {
+        "IMPOSSIBLE": 2,
+        "POSSIBLE": 126,
+        "requests": 128,
+        "streams": 4
+      },
+      "fog": {
+        "IMPOSSIBLE": 46,
+        "POSSIBLE": 722,
+        "requests": 768,
+        "streams": 16
+      },
+      "main": {
+        "IMPOSSIBLE": 17,
+        "POSSIBLE": 1519,
+        "requests": 1536,
+        "streams": 24
+      },
+      "orbit": {
+        "IMPOSSIBLE": 32,
+        "POSSIBLE": 992,
+        "requests": 1024,
+        "streams": 32
+      },
+      "pa0": {
+        "IMPOSSIBLE": 621,
+        "POSSIBLE": 20055,
+        "requests": 20676,
+        "streams": 42
+      },
+      "pa1": {
+        "IMPOSSIBLE": 642,
+        "POSSIBLE": 20034,
+        "requests": 20676,
+        "streams": 42
+      },
+      "pa2": {
+        "IMPOSSIBLE": 855,
+        "POSSIBLE": 19292,
+        "requests": 20147,
+        "streams": 41
+      },
+      "radial": {
+        "IMPOSSIBLE": 18,
+        "POSSIBLE": 242,
+        "requests": 260,
+        "streams": 24
+      },
+      "reserve": {
+        "IMPOSSIBLE": 12,
+        "POSSIBLE": 372,
+        "requests": 384,
+        "streams": 32
+      },
+      "sky": {
+        "IMPOSSIBLE": 80,
+        "POSSIBLE": 214,
+        "requests": 294,
+        "streams": 24
+      },
+      "valley": {
+        "IMPOSSIBLE": 40,
+        "POSSIBLE": 240,
+        "requests": 280,
+        "streams": 20
+      }
+    },
+    "unique_wire_address": 67181,
+    "wire_digests": 399
+  },
+  "cohort_holds": {
+    "Harbor": {
+      "shoal|IMPOSSIBLE|348": 36,
+      "shoal|POSSIBLE|348": 24
+    },
+    "Harbor64": {
+      "shoal|IMPOSSIBLE|348": 36,
+      "shoal|POSSIBLE|348": 21
+    },
+    "Horner": {}
+  },
+  "comparisons": {
+    "Harbor64_to_Harbor": {
+      "changed_words": 57,
+      "gained_proof": 0,
+      "gained_yes": 0,
+      "lost_exclusions": 0,
+      "lost_proof": 5,
+      "lost_yes": 3,
+      "shared_proof": 224,
+      "shared_yes": 289
+    },
+    "Harbor64_to_Horner": {
+      "changed_words": 83,
+      "gained_proof": 25,
+      "gained_yes": 21,
+      "lost_exclusions": 0,
+      "lost_proof": 30,
+      "lost_yes": 0,
+      "shared_proof": 199,
+      "shared_yes": 292
+    },
+    "Harbor64_to_Ripple": {
+      "changed_words": 0,
+      "gained_proof": 0,
+      "gained_yes": 0,
+      "lost_exclusions": 0,
+      "lost_proof": 0,
+      "lost_yes": 0,
+      "shared_proof": 229,
+      "shared_yes": 292
+    },
+    "Harbor64_to_Shore": {
+      "changed_words": 57,
+      "gained_proof": 0,
+      "gained_yes": 0,
+      "lost_exclusions": 0,
+      "lost_proof": 5,
+      "lost_yes": 3,
+      "shared_proof": 224,
+      "shared_yes": 289
+    },
+    "Harbor64_to_Tide": {
+      "changed_words": 57,
+      "gained_proof": 0,
+      "gained_yes": 0,
+      "lost_exclusions": 0,
+      "lost_proof": 5,
+      "lost_yes": 3,
+      "shared_proof": 224,
+      "shared_yes": 289
+    },
+    "Harbor64_to_Tide64": {
+      "changed_words": 0,
+      "gained_proof": 0,
+      "gained_yes": 0,
+      "lost_exclusions": 0,
+      "lost_proof": 0,
+      "lost_yes": 0,
+      "shared_proof": 229,
+      "shared_yes": 292
+    },
+    "Harbor_to_Harbor64": {
+      "changed_words": 57,
+      "gained_proof": 5,
+      "gained_yes": 3,
+      "lost_exclusions": 0,
+      "lost_proof": 0,
+      "lost_yes": 0,
+      "shared_proof": 224,
+      "shared_yes": 289
+    },
+    "Harbor_to_Horner": {
+      "changed_words": 84,
+      "gained_proof": 28,
+      "gained_yes": 24,
+      "lost_exclusions": 0,
+      "lost_proof": 28,
+      "lost_yes": 0,
+      "shared_proof": 196,
+      "shared_yes": 289
+    },
+    "Harbor_to_Ripple": {
+      "changed_words": 57,
+      "gained_proof": 5,
+      "gained_yes": 3,
+      "lost_exclusions": 0,
+      "lost_proof": 0,
+      "lost_yes": 0,
+      "shared_proof": 224,
+      "shared_yes": 289
+    },
+    "Harbor_to_Shore": {
+      "changed_words": 0,
+      "gained_proof": 0,
+      "gained_yes": 0,
+      "lost_exclusions": 0,
+      "lost_proof": 0,
+      "lost_yes": 0,
+      "shared_proof": 224,
+      "shared_yes": 289
+    },
+    "Harbor_to_Tide": {
+      "changed_words": 0,
+      "gained_proof": 0,
+      "gained_yes": 0,
+      "lost_exclusions": 0,
+      "lost_proof": 0,
+      "lost_yes": 0,
+      "shared_proof": 224,
+      "shared_yes": 289
+    },
+    "Harbor_to_Tide64": {
+      "changed_words": 57,
+      "gained_proof": 5,
+      "gained_yes": 3,
+      "lost_exclusions": 0,
+      "lost_proof": 0,
+      "lost_yes": 0,
+      "shared_proof": 224,
+      "shared_yes": 289
+    }
+  },
+  "paired_controls": [
+    {
+      "q": [
+        4,
+        -1
+      ],
+      "streams": [
+        "break16",
+        "break04"
+      ],
+      "verdicts": [
+        "POSSIBLE",
+        "IMPOSSIBLE"
+      ],
+      "words": "0004 0004 0001 8000"
+    },
+    {
+      "q": [
+        -4,
+        -1
+      ],
+      "streams": [
+        "break16",
+        "break04"
+      ],
+      "verdicts": [
+        "IMPOSSIBLE",
+        "POSSIBLE"
+      ],
+      "words": "0004 0004 0000 0000"
+    },
+    {
+      "q": [
+        2,
+        -1
+      ],
+      "streams": [
+        "break14",
+        "break00"
+      ],
+      "verdicts": [
+        "IMPOSSIBLE",
+        "POSSIBLE"
+      ],
+      "words": "8004 8004 0000 8000"
+    }
+  ],
+  "posthoc_projection": {
+    "scores": {
+      "geometry_Ripple": {
+        "horner_streams": [
+          "break01",
+          "break02",
+          "break03",
+          "break05",
+          "break07",
+          "break12",
+          "break15",
+          "break20"
+        ],
+        "relative_to": {
+          "Harbor": {
+            "changed_words": 66,
+            "gained_proof": 28,
+            "gained_yes": 24,
+            "lost_exclusions": 0,
+            "lost_proof": 5,
+            "lost_yes": 0,
+            "shared_proof": 219,
+            "shared_yes": 289
+          },
+          "Harbor64": {
+            "changed_words": 61,
+            "gained_proof": 25,
+            "gained_yes": 21,
+            "lost_exclusions": 0,
+            "lost_proof": 7,
+            "lost_yes": 0,
+            "shared_proof": 222,
+            "shared_yes": 292
+          }
+        },
+        "unpriced_selector_engine_only": {
+          "cert": 247,
+          "cold": 48751600,
+          "delivered": 313,
+          "hold": 0,
+          "init": 1260280,
+          "matches": 257,
+          "peak": 21973,
+          "query": 4560193,
+          "query_bytes": 3735059,
+          "setup": 42931127,
+          "setup_bytes": 10575806,
+          "strict": 71,
+          "total_reads": 14310865,
+          "withheld": {}
+        }
+      },
+      "geometry_Shore": {
+        "horner_streams": [
+          "break01",
+          "break02",
+          "break03",
+          "break05",
+          "break07",
+          "break12",
+          "break15",
+          "break20"
+        ],
+        "relative_to": {
+          "Harbor": {
+            "changed_words": 62,
+            "gained_proof": 28,
+            "gained_yes": 24,
+            "lost_exclusions": 0,
+            "lost_proof": 5,
+            "lost_yes": 0,
+            "shared_proof": 219,
+            "shared_yes": 289
+          },
+          "Harbor64": {
+            "changed_words": 65,
+            "gained_proof": 25,
+            "gained_yes": 21,
+            "lost_exclusions": 0,
+            "lost_proof": 7,
+            "lost_yes": 0,
+            "shared_proof": 222,
+            "shared_yes": 292
+          }
+        },
+        "unpriced_selector_engine_only": {
+          "cert": 247,
+          "cold": 48722575,
+          "delivered": 313,
+          "hold": 0,
+          "init": 1354808,
+          "matches": 253,
+          "peak": 20866,
+          "query": 4436640,
+          "query_bytes": 8149054,
+          "setup": 42931127,
+          "setup_bytes": 10575806,
+          "strict": 71,
+          "total_reads": 18724860,
+          "withheld": {}
+        }
+      },
+      "geometry_and_peak_Ripple": {
+        "horner_streams": [
+          "break02",
+          "break03",
+          "break05",
+          "break12"
+        ],
+        "relative_to": {
+          "Harbor": {
+            "changed_words": 57,
+            "gained_proof": 26,
+            "gained_yes": 24,
+            "lost_exclusions": 0,
+            "lost_proof": 0,
+            "lost_yes": 0,
+            "shared_proof": 224,
+            "shared_yes": 289
+          },
+          "Harbor64": {
+            "changed_words": 0,
+            "gained_proof": 21,
+            "gained_yes": 21,
+            "lost_exclusions": 0,
+            "lost_proof": 0,
+            "lost_yes": 0,
+            "shared_proof": 229,
+            "shared_yes": 292
+          }
+        },
+        "unpriced_selector_engine_only": {
+          "cert": 250,
+          "cold": 41051989,
+          "delivered": 313,
+          "hold": 0,
+          "init": 1029152,
+          "matches": 256,
+          "peak": 23205,
+          "query": 5866628,
+          "query_bytes": 4615758,
+          "setup": 34156209,
+          "setup_bytes": 7330010,
+          "strict": 71,
+          "total_reads": 11945768,
+          "withheld": {}
+        }
+      },
+      "geometry_and_peak_Shore": {
+        "horner_streams": [
+          "break02",
+          "break03",
+          "break05",
+          "break12"
+        ],
+        "relative_to": {
+          "Harbor": {
+            "changed_words": 0,
+            "gained_proof": 24,
+            "gained_yes": 24,
+            "lost_exclusions": 0,
+            "lost_proof": 0,
+            "lost_yes": 0,
+            "shared_proof": 224,
+            "shared_yes": 289
+          },
+          "Harbor64": {
+            "changed_words": 57,
+            "gained_proof": 21,
+            "gained_yes": 21,
+            "lost_exclusions": 0,
+            "lost_proof": 2,
+            "lost_yes": 0,
+            "shared_proof": 227,
+            "shared_yes": 292
+          }
+        },
+        "unpriced_selector_engine_only": {
+          "cert": 248,
+          "cold": 41030069,
+          "delivered": 313,
+          "hold": 0,
+          "init": 1147312,
+          "matches": 252,
+          "peak": 21373,
+          "query": 5726548,
+          "query_bytes": 10408040,
+          "setup": 34156209,
+          "setup_bytes": 7330010,
+          "strict": 71,
+          "total_reads": 17738050,
+          "withheld": {}
+        }
+      }
+    },
+    "strip_peaks": {
+      "break01": [
+        249,
+        256,
+        253,
+        236
+      ],
+      "break02": [
+        246,
+        247,
+        140,
+        247
+      ],
+      "break03": [
+        140,
+        247,
+        236,
+        247
+      ],
+      "break05": [
+        140,
+        246,
+        247,
+        247
+      ],
+      "break07": [
+        246,
+        256,
+        249,
+        253
+      ],
+      "break12": [
+        247,
+        140,
+        246,
+        247
+      ],
+      "break15": [
+        246,
+        256,
+        249,
+        253
+      ],
+      "break20": [
+        253,
+        256,
+        236,
+        249
+      ]
+    }
+  },
+  "profiles": {
+    "Harbor": {
+      "channel": {
+        "IMPOSSIBLE": 35,
+        "YES": 61,
+        "n": 96,
+        "proved": 61
+      },
+      "narrows": {
+        "YES": 64,
+        "n": 64,
+        "proved": 64
+      },
+      "shelf": {
+        "YES": 64,
+        "n": 64,
+        "proved": 5,
+        "unproved_different": 55,
+        "unproved_same": 4
+      },
+      "shoal": {
+        "HOLD": 60,
+        "YES": 4,
+        "n": 64,
+        "proved": 4
+      },
+      "soundings": {
+        "YES": 96,
+        "n": 96,
+        "proved": 90,
+        "unproved_different": 6
+      }
+    },
+    "Harbor64": {
+      "channel": {
+        "IMPOSSIBLE": 35,
+        "YES": 61,
+        "n": 96,
+        "proved": 61
+      },
+      "narrows": {
+        "YES": 64,
+        "n": 64,
+        "proved": 64
+      },
+      "shelf": {
+        "YES": 64,
+        "n": 64,
+        "proved": 7,
+        "unproved_different": 55,
+        "unproved_same": 2
+      },
+      "shoal": {
+        "HOLD": 57,
+        "YES": 7,
+        "n": 64,
+        "proved": 7
+      },
+      "soundings": {
+        "YES": 96,
+        "n": 96,
+        "proved": 90,
+        "unproved_different": 2,
+        "unproved_same": 4
+      }
+    },
+    "Horner": {
+      "channel": {
+        "IMPOSSIBLE": 35,
+        "YES": 61,
+        "n": 96,
+        "proved": 61
+      },
+      "narrows": {
+        "YES": 64,
+        "n": 64,
+        "proved": 41,
+        "unproved_different": 20,
+        "unproved_same": 3
+      },
+      "shelf": {
+        "YES": 64,
+        "n": 64,
+        "proved": 4,
+        "unproved_different": 54,
+        "unproved_same": 6
+      },
+      "shoal": {
+        "IMPOSSIBLE": 36,
+        "YES": 28,
+        "n": 64,
+        "proved": 28
+      },
+      "soundings": {
+        "YES": 96,
+        "n": 96,
+        "proved": 90,
+        "unproved_different": 4,
+        "unproved_same": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "answers_sha256": "6fed9ab8b4d8675869b745418d51654da6146daf6f4c27aa01402a1e79d03644",
+  "checked_rows": 2304,
+  "coeff_sha256": "76841a8bf522ae32d224eef0869ad43762df43e436f4dc59380bf152f1bd0135",
+  "cold_mesh_checks": 170280,
+  "counts": {
+    "all": {
+      "accurate": 2304,
+      "degree_1_pass": 1538,
+      "degree_2_pass": 462,
+      "degree_3_pass": 304,
+      "false_positive": 0,
+      "positive": 2304,
+      "rows": 2304
+    },
+    "fresh": {
+      "accurate": 576,
+      "degree_1_pass": 250,
+      "degree_2_pass": 184,
+      "degree_3_pass": 142,
+      "false_positive": 0,
+      "positive": 576,
+      "rows": 576
+    },
+    "historical": {
+      "accurate": 1728,
+      "degree_1_pass": 1288,
+      "degree_2_pass": 278,
+      "degree_3_pass": 162,
+      "false_positive": 0,
+      "positive": 1728,
+      "rows": 1728
+    },
+    "initial": {
+      "accurate": 864,
+      "degree_1_pass": 611,
+      "degree_2_pass": 156,
+      "degree_3_pass": 97,
+      "false_positive": 0,
+      "positive": 864,
+      "rows": 864
+    },
+    "original": {
+      "accurate": 288,
+      "degree_1_pass": 125,
+      "degree_2_pass": 92,
+      "degree_3_pass": 71,
+      "false_positive": 0,
+      "positive": 288,
+      "rows": 288
+    },
+    "permuted": {
+      "accurate": 288,
+      "degree_1_pass": 125,
+      "degree_2_pass": 92,
+      "degree_3_pass": 71,
+      "false_positive": 0,
+      "positive": 288,
+      "rows": 288
+    },
+    "plain": {
+      "accurate": 432,
+      "degree_1_pass": 288,
+      "degree_2_pass": 84,
+      "degree_3_pass": 60,
+      "false_positive": 0,
+      "positive": 432,
+      "rows": 432
+    },
+    "prior_miss": {
+      "accurate": 50,
+      "degree_2_pass": 4,
+      "degree_3_pass": 46,
+      "false_positive": 0,
+      "positive": 50,
+      "rows": 50
+    },
+    "two_cell": {
+      "accurate": 432,
+      "degree_1_pass": 389,
+      "degree_2_pass": 38,
+      "degree_3_pass": 5,
+      "false_positive": 0,
+      "positive": 432,
+      "rows": 432
+    }
+  },
+  "groups": 384,
+  "hot_error": 47,
+  "hot_mesh_checks": 25542,
+  "maximum_accepted": {
+    "all": {
+      "key": [
+        "two_cell",
+        "signed",
+        128,
+        4,
+        2,
+        16
+      ],
+      "lower_ppq": 50854531968662,
+      "upper_ppq": 50854531968663
+    },
+    "fresh": {
+      "key": [
+        "original",
+        23301,
+        512,
+        2,
+        2,
+        8
+      ],
+      "lower_ppq": 11451764130695,
+      "upper_ppq": 11451764130696
+    },
+    "historical": {
+      "key": [
+        "two_cell",
+        "signed",
+        128,
+        4,
+        2,
+        16
+      ],
+      "lower_ppq": 50854531968662,
+      "upper_ppq": 50854531968663
+    },
+    "initial": {
+      "key": [
+        "initial",
+        "signed",
+        64,
+        4,
+        2,
+        16
+      ],
+      "lower_ppq": 25645652531635,
+      "upper_ppq": 25645652531636
+    },
+    "original": {
+      "key": [
+        "original",
+        23301,
+        512,
+        2,
+        2,
+        8
+      ],
+      "lower_ppq": 11451764130695,
+      "upper_ppq": 11451764130696
+    },
+    "permuted": {
+      "key": [
+        "permuted",
+        23301,
+        512,
+        2,
+        2,
+        8
+      ],
+      "lower_ppq": 11451764130695,
+      "upper_ppq": 11451764130696
+    },
+    "plain": {
+      "key": [
+        "plain",
+        "signed",
+        128,
+        4,
+        2,
+        16
+      ],
+      "lower_ppq": 18201514313338,
+      "upper_ppq": 18201514313339
+    },
+    "prior_miss": {
+      "key": [
+        "plain",
+        "paired",
+        128,
+        5,
+        1,
+        8
+      ],
+      "lower_ppq": 15787080671834,
+      "upper_ppq": 15787080671835
+    },
+    "two_cell": {
+      "key": [
+        "two_cell",
+        "signed",
+        128,
+        4,
+        2,
+        16
+      ],
+      "lower_ppq": 50854531968662,
+      "upper_ppq": 50854531968663
+    }
+  },
+  "minimum_cold_margin": 32,
+  "minimum_hot_margin": 32,
+  "relative_error_units": "1e-15",
+  "selected_polynomials": 40,
+  "transfer_pairs": 288,
+  "transfer_word_status_slack_degree_k_disagreements": 0,
+  "verdicts_sha256": "7ad41feab4ee01fcfbaaa0223890308567eb7900918e97929279f91945ed56fe"
+}

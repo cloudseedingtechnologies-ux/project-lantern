@@ -1,0 +1,1005 @@
+{
+  "bounds": {
+    "absolute_error_below": 36028797018964097,
+    "edge": 4611686018427387904,
+    "incoming_queue_limit": 384,
+    "positive_mass_limit": 268435456,
+    "scratch_bytes": 56764,
+    "single_ray_including_queue": 606952,
+    "single_ray_max": 606568
+  },
+  "controls": {
+    "even": {
+      "base": [],
+      "crest": [],
+      "crest_add": 377007,
+      "prior_and_one_short_accepted_terms": [
+        0,
+        0
+      ],
+      "prior_fee": 32170,
+      "ray_price": 59999,
+      "side_comparisons": 32,
+      "sites": 16,
+      "synthetic_consumer_calls": 384,
+      "tide": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          41347
+        ]
+      ],
+      "tide_extra": {
+        "additional": 60032,
+        "denied": null,
+        "mult": 502,
+        "packet": "4d6f967d8e909ae881f9083f5626a6d4ec2c2326a38295df01cd7974dcb7d835",
+        "plus": 1,
+        "prior": 32170,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "complete",
+            1,
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 92202,
+        "used": 185,
+        "width": 987
+      },
+      "wire": "e108dd8f80e88208a0235da501a9e66ff6d868d2846a5f46ee1fce260d1dab00"
+    },
+    "four_changes": {
+      "base": [],
+      "crest": [],
+      "crest_add": 377007,
+      "prior_and_one_short_accepted_terms": [
+        0,
+        0
+      ],
+      "prior_fee": 32169,
+      "ray_price": 59996,
+      "side_comparisons": 32,
+      "sites": 16,
+      "synthetic_consumer_calls": 0,
+      "tide": [],
+      "tide_extra": {
+        "additional": 60006,
+        "denied": null,
+        "mult": 501,
+        "packet": "62a1b25fdb3c94cd3823a46581f2f7a3104517dac93aab12847a633862ef38a5",
+        "plus": 0,
+        "prior": 32169,
+        "radials": [],
+        "reads": 512,
+        "status": "complete",
+        "total": 92175,
+        "used": 170,
+        "width": 985
+      },
+      "wire": "47e307b97bcc78ca0bd7444b56b3063407059930e65e0498a7c63d1e37c896b1"
+    },
+    "ineligible_neighbor": {
+      "base": [],
+      "crest": [],
+      "crest_add": 377007,
+      "prior_and_one_short_accepted_terms": [
+        0,
+        0
+      ],
+      "prior_fee": 32191,
+      "ray_price": 60036,
+      "side_comparisons": 32,
+      "sites": 16,
+      "synthetic_consumer_calls": 384,
+      "tide": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          41347
+        ]
+      ],
+      "tide_extra": {
+        "additional": 60069,
+        "denied": null,
+        "mult": 502,
+        "packet": "3582c6bf5a49d3abdb9efaa85abc3321651cfdba9137bda36c12c745d239c57f",
+        "plus": 1,
+        "prior": 32191,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "complete",
+            1,
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 92260,
+        "used": 185,
+        "width": 987
+      },
+      "wire": "c35b821b57f89dc95c42428bb91c12679aa1cb1ecfd84ae0aff3ffbd284eb6ba"
+    },
+    "keep_identity": {
+      "base": [
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "crest": [
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          41347
+        ]
+      ],
+      "crest_add": 379414,
+      "prior_and_one_short_accepted_terms": [
+        1,
+        1
+      ],
+      "prior_fee": 33254,
+      "ray_price": 61351,
+      "side_comparisons": 32,
+      "sites": 22,
+      "synthetic_consumer_calls": 384,
+      "tide": [
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          41347
+        ]
+      ],
+      "tide_extra": {
+        "additional": 61237,
+        "denied": null,
+        "mult": 503,
+        "packet": "7af41039cb9b23c0dff18307be59d2c1cbae3f06a74f53fe2ee1dd505aee3c1b",
+        "plus": 1,
+        "prior": 33254,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "complete",
+            2,
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 94491,
+        "used": 245,
+        "width": 987
+      },
+      "wire": "d5f9420ff48ded5763f3bb5be7fe509617bb9cb34d2ef53230100777f47710ec"
+    },
+    "negative": {
+      "base": [],
+      "crest": [],
+      "crest_add": 379381,
+      "prior_and_one_short_accepted_terms": [
+        0,
+        0
+      ],
+      "prior_fee": 33034,
+      "ray_price": 61194,
+      "side_comparisons": 32,
+      "sites": 21,
+      "synthetic_consumer_calls": 384,
+      "tide": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -2,
+          41347
+        ]
+      ],
+      "tide_extra": {
+        "additional": 61227,
+        "denied": null,
+        "mult": 503,
+        "packet": "444d139b5a8f6cb656f587e52030444b626733f005e9dad874fe041279021d28",
+        "plus": 1,
+        "prior": 33034,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "complete",
+            -2,
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 94261,
+        "used": 231,
+        "width": 987
+      },
+      "wire": "eee4992b796f041fba083cfb206618f732c8f1771b6983755be629f83b864af6"
+    },
+    "negative_diagonal": {
+      "base": [
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          2,
+          37
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          -1,
+          -2,
+          37
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          -1,
+          2,
+          37
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          -1,
+          -2,
+          37
+        ]
+      ],
+      "crest": [
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          2,
+          37
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          -1,
+          -2,
+          37
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          -1,
+          2,
+          37
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          -1,
+          -2,
+          37
+        ]
+      ],
+      "crest_add": 0,
+      "prior_and_one_short_accepted_terms": [],
+      "prior_fee": 50643,
+      "ray_price": 47540,
+      "side_comparisons": 64,
+      "sites": 16,
+      "synthetic_consumer_calls": 768,
+      "tide": [
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          2,
+          37
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          -1,
+          -2,
+          37
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          -1,
+          2,
+          37
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          -1,
+          -2,
+          37
+        ]
+      ],
+      "tide_extra": {
+        "additional": 0,
+        "denied": null,
+        "mult": 244,
+        "packet": "2b7d9d5673c1c80831fe752116de83088457f88018156947a9b95ebcd3aea548",
+        "plus": 0,
+        "prior": 50643,
+        "radials": [],
+        "reads": 0,
+        "status": "unused",
+        "total": 50643,
+        "used": 203,
+        "width": 487
+      },
+      "wire": "6a17f05c7ea1a0f633d6a97a5d15f6296a3ec444c5c9d60b74890e0e0e8646fb"
+    },
+    "negative_mid": {
+      "base": [],
+      "crest": [],
+      "crest_add": 377019,
+      "prior_and_one_short_accepted_terms": [
+        0,
+        0
+      ],
+      "prior_fee": 32181,
+      "ray_price": 60011,
+      "side_comparisons": 32,
+      "sites": 16,
+      "synthetic_consumer_calls": 384,
+      "tide": [
+        [
+          0,
+          -257,
+          9,
+          1,
+          0,
+          -1,
+          41347
+        ]
+      ],
+      "tide_extra": {
+        "additional": 60044,
+        "denied": null,
+        "mult": 502,
+        "packet": "042bbfcb53ac96b8bc88409f13e03fadebd1d2fab7a90c4ab59f74987b40c91a",
+        "plus": 1,
+        "prior": 32181,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "complete",
+            -1,
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 92225,
+        "used": 185,
+        "width": 987
+      },
+      "wire": "d5ee9e5252cb09b9f800f42de14ead2efacacf1f9fe8d3821a2fb09683aed37c"
+    },
+    "positive_diagonal": {
+      "base": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          37
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          37
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          1,
+          1,
+          37
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          1,
+          -1,
+          37
+        ]
+      ],
+      "crest": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          37
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          37
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          1,
+          1,
+          37
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          1,
+          -1,
+          37
+        ]
+      ],
+      "crest_add": 0,
+      "prior_and_one_short_accepted_terms": [],
+      "prior_fee": 51793,
+      "ray_price": 49960,
+      "side_comparisons": 64,
+      "sites": 21,
+      "synthetic_consumer_calls": 768,
+      "tide": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          37
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          -1,
+          37
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          1,
+          1,
+          37
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          1,
+          -1,
+          37
+        ]
+      ],
+      "tide_extra": {
+        "additional": 0,
+        "denied": null,
+        "mult": 244,
+        "packet": "a7720c7553e1460bc57f48c3f605f249731a4cd67083c9e55110d7d7a56c16d7",
+        "plus": 0,
+        "prior": 51793,
+        "radials": [],
+        "reads": 0,
+        "status": "unused",
+        "total": 51793,
+        "used": 249,
+        "width": 487
+      },
+      "wire": "4fd6733201c7d86bd7187bad75d24d24b13ac95f99f246946bec875a031951ff"
+    },
+    "positive_mid": {
+      "base": [],
+      "crest": [
+        [
+          0,
+          257,
+          9,
+          0,
+          1,
+          2,
+          41347
+        ]
+      ],
+      "crest_add": 379416,
+      "prior_and_one_short_accepted_terms": [
+        0,
+        0
+      ],
+      "prior_fee": 33037,
+      "ray_price": 61206,
+      "side_comparisons": 32,
+      "sites": 21,
+      "synthetic_consumer_calls": 384,
+      "tide": [
+        [
+          0,
+          257,
+          9,
+          0,
+          1,
+          2,
+          41347
+        ]
+      ],
+      "tide_extra": {
+        "additional": 61239,
+        "denied": null,
+        "mult": 503,
+        "packet": "a3f03b861dfb432439b4536891602d9d4fbe12299edbded35ba49c5b09eff941",
+        "plus": 1,
+        "prior": 33037,
+        "radials": [
+          [
+            0,
+            1,
+            0,
+            "complete",
+            2,
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 94276,
+        "used": 231,
+        "width": 987
+      },
+      "wire": "79e147a670e1a1cbb7885b57e6966dd956f8b5849ad8544a9f73a104adeeaa1e"
+    },
+    "siblings": {
+      "base": [],
+      "crest": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          41347
+        ]
+      ],
+      "crest_add": 379404,
+      "prior_and_one_short_accepted_terms": [
+        0,
+        3
+      ],
+      "prior_fee": 34277,
+      "ray_price": 96504,
+      "side_comparisons": 128,
+      "sites": 21,
+      "synthetic_consumer_calls": 1536,
+      "tide": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          41347
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          -2,
+          41347
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          0,
+          2,
+          41347
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          0,
+          -2,
+          41347
+        ]
+      ],
+      "tide_extra": {
+        "additional": 96606,
+        "denied": null,
+        "mult": 503,
+        "packet": "7b3b2544149c02f271973cefc0330f84066c113f8cf8346a44372c68c0dff15d",
+        "plus": 4,
+        "prior": 34277,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "complete",
+            2,
+            [
+              3,
+              6,
+              10
+            ]
+          ],
+          [
+            1,
+            0,
+            1,
+            "complete",
+            -2,
+            [
+              3,
+              6,
+              10
+            ]
+          ],
+          [
+            1,
+            0,
+            2,
+            "complete",
+            2,
+            [
+              3,
+              6,
+              10
+            ]
+          ],
+          [
+            1,
+            0,
+            3,
+            "complete",
+            -2,
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 130883,
+        "used": 249,
+        "width": 987
+      },
+      "wire": "446b9817b9e3ad9a68779aa96bc68f7879e6c89321cabd15d84c096f6fc4c39d"
+    },
+    "siblings_even": {
+      "base": [],
+      "crest": [],
+      "crest_add": 377007,
+      "prior_and_one_short_accepted_terms": [
+        0,
+        3
+      ],
+      "prior_fee": 33127,
+      "ray_price": 91844,
+      "side_comparisons": 128,
+      "sites": 16,
+      "synthetic_consumer_calls": 1536,
+      "tide": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          41347
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          -1,
+          41347
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          0,
+          1,
+          41347
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          0,
+          -1,
+          41347
+        ]
+      ],
+      "tide_extra": {
+        "additional": 91946,
+        "denied": null,
+        "mult": 502,
+        "packet": "7c73bdeb8ace63fdc3f66d7641ce8c46cbda614eba898eb6cf437d8532aefa78",
+        "plus": 4,
+        "prior": 33127,
+        "radials": [
+          [
+            1,
+            0,
+            0,
+            "complete",
+            1,
+            [
+              3,
+              6,
+              10
+            ]
+          ],
+          [
+            1,
+            0,
+            1,
+            "complete",
+            -1,
+            [
+              3,
+              6,
+              10
+            ]
+          ],
+          [
+            1,
+            0,
+            2,
+            "complete",
+            1,
+            [
+              3,
+              6,
+              10
+            ]
+          ],
+          [
+            1,
+            0,
+            3,
+            "complete",
+            -1,
+            [
+              3,
+              6,
+              10
+            ]
+          ]
+        ],
+        "reads": 512,
+        "status": "complete",
+        "total": 125073,
+        "used": 203,
+        "width": 987
+      },
+      "wire": "ff64923120f23fa69ca9d9a6a092c4a77db58367350b0a5c68cf907c0f39bffe"
+    }
+  },
+  "numerical": {
+    "effective_exponents": 8193,
+    "macro_bits": 972,
+    "max_composed_ticks_upper": 7369241,
+    "max_operand": 510,
+    "max_result": 1000,
+    "power_checks": 131492,
+    "radials": 420,
+    "range": [
+      -4096,
+      4096
+    ],
+    "ray_spans": 26,
+    "seed_millionths_of_tick": 570556,
+    "unique_radius_offset": 25632,
+    "upper_location": [
+      1,
+      16,
+      256
+    ]
+  },
+  "pressure": {
+    "1": {
+      "bits": 998,
+      "blocks": 9,
+      "multiplier": 507,
+      "ray_only": 328096,
+      "sites": 256,
+      "span": 256,
+      "wire": "d3b50ca1e96882c53753be7e3d27e65ded71178dff128fd9503330018a7808f3"
+    },
+    "2": {
+      "bits": 998,
+      "blocks": 17,
+      "multiplier": 506,
+      "ray_only": 316032,
+      "sites": 512,
+      "span": 512,
+      "wire": "e2882b8ce1d01fbc34f72cb12a8378ab1a58f65c62da7700baf7cd3b821ae481"
+    },
+    "3": {
+      "bits": 997,
+      "blocks": 25,
+      "multiplier": 505,
+      "ray_only": 300164,
+      "sites": 768,
+      "span": 768,
+      "wire": "f8ba076745efb8f4f8070a957c342ac609bc18fa079b29b96bda3669b90cb4ba"
+    },
+    "4": {
+      "bits": 998,
+      "blocks": 33,
+      "multiplier": 505,
+      "ray_only": 323824,
+      "sites": 1024,
+      "span": 1024,
+      "wire": "48012f05de353d44355441360fabe1d3c4ad77562fb9149ee03bc9f9c7841c9f"
+    },
+    "8": {
+      "bits": 998,
+      "blocks": 65,
+      "multiplier": 504,
+      "ray_only": 203816,
+      "sites": 1024,
+      "span": 2048,
+      "wire": "18268de33446abd88e4417c2d7897377b59f247fc9b30512eed5ae87ef7d662a"
+    },
+    "16": {
+      "bits": 998,
+      "blocks": 129,
+      "multiplier": 503,
+      "ray_only": 143812,
+      "sites": 1024,
+      "span": 4096,
+      "wire": "ac7f7e85cbdc652fd395a4a6f9c28e0440c60859071772753334b3014855dbfa"
+    }
+  },
+  "source_inventory": "affdb32d68a8389618eb6ea2777215f1e1ca3521720334405ddd5cd49166aaea"
+}

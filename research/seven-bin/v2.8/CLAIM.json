@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v2.8-Symbolic-Cell-20261227",
+  "cutoffDate": "2026-12-27",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "For the two v2.7 seven-bin requests at query magnitude one, four integer constants derived by Pad\u00e9 inequalities are sufficient for the original projective verifier to certify the feasible BF16 answer under the matched logical ceilings. A separate nearest-word argument proves the other request infeasible. Exact relative tolerance is 1/10. The different wide polynomial experiment is exploratory.",
+  "statement": {
+    "informal": "Lantern_v2_8.tex pages 2 through 4 state and prove the primary result. Pages 5 through 9 give the exploratory alternative and empirical limits.",
+    "formalArtifact": null,
+    "statementHash": "5a7b9ca5627ee75ee827191e4b849dc5622e5e8b70cea438e59382440cdd51a2",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra with same-session independent endpoint derivation, packed arithmetic tests and probe construction. The polynomial verifier was tuned after inspecting synthetic misses. Source, earlier stages and stopped harness retained.",
+    "humanInputs": [
+      "project lead set the exact tolerance and experiment and supplied research handoffs."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": false
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Mathematical draft and synthetic regression evidence in the declared model, with separately developed checkers in the same session. No external custody, formal kernel, hardware performance or general inference claim.",
+  "unresolvedGates": [
+    "Independent proof and implementation review",
+    "Blind contact panel and physically matched arithmetic, traffic and memory measurements",
+    "Uniform completeness at a fixed budget",
+    "New real-model evidence and external custody"
+  ],
+  "decision": "HOLD"
+}

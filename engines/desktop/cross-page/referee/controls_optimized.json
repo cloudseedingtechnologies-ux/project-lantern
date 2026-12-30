@@ -1,0 +1,48 @@
+{
+  "checks": {
+    "cancelled": 9,
+    "constant_boundary": 14,
+    "decimal_exp_enclosure": 4122,
+    "decode_finite": 65280,
+    "delivery": 3,
+    "dense_closest": 32,
+    "dense_gate": 288,
+    "dense_possible": 32,
+    "dense_sums": 192,
+    "dense_upper": 288,
+    "dense_y": 288,
+    "error_bound": 7,
+    "exact_halfway": 2,
+    "exact_sums": 7,
+    "exact_y": 5,
+    "limited_precision": 2,
+    "moving_boundary": 68,
+    "permutation": 32,
+    "reciprocal_interval": 4122,
+    "refined_interval": 3,
+    "reject_ArithmeticError": 2,
+    "reject_ValueError": 349,
+    "round_below_at_above_midpoint": 97536,
+    "subnormal": 48
+  },
+  "result": "PASS",
+  "runtime": {
+    "cpu_affinity": [
+      1
+    ],
+    "cpu_seconds": 1.64413,
+    "dont_write_bytecode": 1,
+    "isolated": 1,
+    "linux": "6.18.64",
+    "machine": "x86_64",
+    "no_site": 1,
+    "optimize": 1,
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]"
+  },
+  "source_sha256": {
+    "controls.py": "924ba6379e026bb248c8d43b692947d635577c7203d280a1e2d258b00cba471d",
+    "truth.py": "f241e44e6ad646aa6822a0669454df0148212101ce11066a2261cedf6416b516"
+  },
+  "synthetic": true,
+  "total": 172731
+}

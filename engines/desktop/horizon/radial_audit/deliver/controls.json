@@ -1,0 +1,3855 @@
+{
+  "exact_cap_checks": 66,
+  "mathematical_rejections": 6,
+  "receiver_rejections": 8,
+  "records": [
+    {
+      "checks_sha256": "73cf2670c40e49b38c0e5d7456fe0ee9c3255781c3702c7a760133d4c41ce7c4",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          3,
+          6
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          -2,
+          3,
+          6
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          0,
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          0,
+          -2,
+          3,
+          6
+        ]
+      ],
+      "id": "positive",
+      "packet": "657f2fb622d96ebecd36e119e70ea09d53fa705cf574b839e24adaa8fbeea00e",
+      "peak_single_refine": 66,
+      "probes": [
+        {
+          "actual": [
+            43801,
+            11161,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            43801,
+            11161,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 566,
+          "q": [
+            3,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11370,
+            44266,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11370,
+            44266,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 570,
+          "q": [
+            6,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11743,
+            44639,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11743,
+            44639,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 542,
+          "q": [
+            -1,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11517,
+            44413,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11517,
+            44413,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 542,
+          "q": [
+            1,
+            0
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          1,
+          0,
+          "radial",
+          null
+        ],
+        [
+          1,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "f552bff5711f7158d983dddef71282c04a343131911eb1460772d0d5aa8e38b2",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "two": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "5ca4d70d4815b6315437296f28f1135f39d91aa688c147bfdccf9b6337973c65",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          -2,
+          3,
+          6
+        ],
+        [
+          2,
+          257,
+          9,
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          -257,
+          9,
+          0,
+          1,
+          -2,
+          3,
+          6
+        ]
+      ],
+      "id": "positive_t",
+      "packet": "930e10adcc8dbbdcf70b54482aaa488f5909666188c04f1daecec744c1596226",
+      "peak_single_refine": 66,
+      "probes": [
+        {
+          "actual": [
+            43801,
+            11161,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            43801,
+            11161,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 566,
+          "q": [
+            0,
+            3
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11370,
+            44266,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11370,
+            44266,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 570,
+          "q": [
+            0,
+            6
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11743,
+            44639,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11743,
+            44639,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 542,
+          "q": [
+            0,
+            -1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11517,
+            44413,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11517,
+            44413,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 542,
+          "q": [
+            0,
+            1
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          0,
+          1,
+          "radial",
+          null
+        ],
+        [
+          1,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "a397755027443b8600bfccb5948bd02d5cab36590967e9f9bee3041ad8ae9861",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "two": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "3fb11e7594107a0c22faa39c05cae4f4c192a70fd243f1898e7e28549c57c97d",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          -3,
+          -6
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          -2,
+          -3,
+          -6
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          0,
+          2,
+          -3,
+          -6
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          0,
+          -2,
+          -3,
+          -6
+        ]
+      ],
+      "id": "negative",
+      "packet": "9e9d0b980217f9558ab0b7df1a4c2c73a9c0e2e7ec255507428f2a384598cded",
+      "peak_single_refine": 65,
+      "probes": [
+        {
+          "actual": [
+            43917,
+            11277,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            43917,
+            11277,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 562,
+          "q": [
+            -3,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11590,
+            44486,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11590,
+            44486,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 570,
+          "q": [
+            -6,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11547,
+            44443,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11547,
+            44443,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 542,
+          "q": [
+            -1,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11702,
+            44598,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11702,
+            44598,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 541,
+          "q": [
+            1,
+            0
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          1,
+          0,
+          "radial",
+          null
+        ],
+        [
+          1,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "c1c7b5f716a192698b4c11ffca25906505354ec95702248c761fbb7310e25ed5",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "two": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "2b1b238ae03cfdbeef546762ed9463010d325bb79f464e25df59b3290f216097",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          -3,
+          -6
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          -2,
+          -3,
+          -6
+        ],
+        [
+          2,
+          257,
+          9,
+          0,
+          1,
+          2,
+          -3,
+          -6
+        ],
+        [
+          3,
+          -257,
+          9,
+          0,
+          1,
+          -2,
+          -3,
+          -6
+        ]
+      ],
+      "id": "negative_t",
+      "packet": "204302208834fb38b4958e7892666cfe47e17644b1137e6c233a8efb841b4be3",
+      "peak_single_refine": 65,
+      "probes": [
+        {
+          "actual": [
+            43917,
+            11277,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            43917,
+            11277,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 562,
+          "q": [
+            0,
+            -3
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11590,
+            44486,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11590,
+            44486,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 570,
+          "q": [
+            0,
+            -6
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11547,
+            44443,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11547,
+            44443,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 542,
+          "q": [
+            0,
+            -1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11702,
+            44598,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11702,
+            44598,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 541,
+          "q": [
+            0,
+            1
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          0,
+          1,
+          "radial",
+          null
+        ],
+        [
+          1,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "4afd733557d3172c579bdc864221978c848fce8e6d2c89ecf3e03f2312364293",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "two": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "c1b443faec6fd201abf9ec491379f73bcda00e467df962f00405765000488faf",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -2,
+          3,
+          -6
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          3,
+          -6
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          0,
+          -2,
+          3,
+          -6
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          0,
+          2,
+          3,
+          -6
+        ]
+      ],
+      "id": "mixed",
+      "packet": "01c93fd68e10fcb439719c25a348fe99a7adb696ff74b2f7ed55b1e80c96e977",
+      "peak_single_refine": 61,
+      "probes": [
+        {
+          "actual": [
+            11245,
+            44141,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11245,
+            44141,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 566,
+          "q": [
+            3,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11802,
+            44698,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11802,
+            44698,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 569,
+          "q": [
+            -6,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44446,
+            11806,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44446,
+            11806,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 542,
+          "q": [
+            -1,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44339,
+            11699,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44339,
+            11699,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 543,
+          "q": [
+            1,
+            0
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          1,
+          0,
+          "radial",
+          null
+        ],
+        [
+          1,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "37cf70567acb4db569584269ed05bfbc4d6ac3b1dcef6ff569417695c7cc6f05",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "two": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "eb30beee64bfe3f47bc9183351a706ae3f82bd78b0545a939f1a651f0360b28f",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          -2,
+          3,
+          -6
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          3,
+          -6
+        ],
+        [
+          2,
+          257,
+          9,
+          0,
+          1,
+          -2,
+          3,
+          -6
+        ],
+        [
+          3,
+          -257,
+          9,
+          0,
+          1,
+          2,
+          3,
+          -6
+        ]
+      ],
+      "id": "mixed_t",
+      "packet": "2a16e2472d6a93ff9039fb26f60e2ba5ab2fcefd54e50d8a0689920e817ab1f0",
+      "peak_single_refine": 61,
+      "probes": [
+        {
+          "actual": [
+            11245,
+            44141,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11245,
+            44141,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 566,
+          "q": [
+            0,
+            3
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11802,
+            44698,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11802,
+            44698,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 569,
+          "q": [
+            0,
+            -6
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44446,
+            11806,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44446,
+            11806,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 542,
+          "q": [
+            0,
+            -1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44339,
+            11699,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44339,
+            11699,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 543,
+          "q": [
+            0,
+            1
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          0,
+          1,
+          "radial",
+          null
+        ],
+        [
+          1,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "9f1611b97c7eced7fa5d302384030d589924a3a828a3c21ec680171ecb4ae468",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "two": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "65b0da49570350af2b91081acbf50be15d7c82bf0509c592f87b4601c14b3a4d",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -2,
+          16,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          16,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          0,
+          -2,
+          16,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          0,
+          2,
+          16,
+          0
+        ]
+      ],
+      "id": "edge",
+      "packet": "7e1efc4f0d03920feb9fceff3daea97896522db33f108f6b3579a22d08309b10",
+      "peak_single_refine": 60,
+      "probes": [
+        {
+          "actual": [
+            11464,
+            44360,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11464,
+            44360,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 384,
+          "q": [
+            16,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44426,
+            11786,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44426,
+            11786,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 375,
+          "q": [
+            -1,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44396,
+            11756,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44396,
+            11756,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 375,
+          "q": [
+            1,
+            0
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          1,
+          0,
+          "radial",
+          null
+        ],
+        [
+          1,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "9bda10a6b1f0115fb224a5b952dbe0dfa808b53917d8fefeb52463bf8e0f7dd4",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "one": 4,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "108425878060fa76e356414712fe045178f80cfce001f838c475f2c30fdee4be",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          -2,
+          16,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          16,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          0,
+          1,
+          -2,
+          16,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          0,
+          1,
+          2,
+          16,
+          0
+        ]
+      ],
+      "id": "edge_t",
+      "packet": "d27fbc335660676627be550d79644c979b7ba0ea63f2e4d2ae1ae26bd40e34e6",
+      "peak_single_refine": 60,
+      "probes": [
+        {
+          "actual": [
+            11464,
+            44360,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11464,
+            44360,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 384,
+          "q": [
+            0,
+            16
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44426,
+            11786,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44426,
+            11786,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 375,
+          "q": [
+            0,
+            -1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44396,
+            11756,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44396,
+            11756,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 375,
+          "q": [
+            0,
+            1
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          0,
+          1,
+          "radial",
+          null
+        ],
+        [
+          1,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "a6330dda6732b65bdc69ef930e3abd0fc6d963d2b25ac348ab90764c59754ec7",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "one": 4,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "d5295bdd584f2b61bdfbae2ddf4dbe9cbd58124591d6de3a0ebcc3c3c0d8836b",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          -2,
+          16,
+          -16
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          2,
+          16,
+          -16
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          0,
+          -2,
+          16,
+          -16
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          0,
+          2,
+          16,
+          -16
+        ]
+      ],
+      "id": "both_edges",
+      "packet": "b51465f2291922594bbd47d313fcda97119378ea0ac17d8e2d6658922099ccfe",
+      "peak_single_refine": 61,
+      "probes": [
+        {
+          "actual": [
+            11559,
+            44455,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11559,
+            44455,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 463,
+          "q": [
+            16,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11717,
+            44613,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11717,
+            44613,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 463,
+          "q": [
+            -16,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44419,
+            11779,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44419,
+            11779,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 458,
+          "q": [
+            -1,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44408,
+            11768,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44408,
+            11768,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 459,
+          "q": [
+            1,
+            0
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          1,
+          0,
+          "radial",
+          null
+        ],
+        [
+          1,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "9890ae9c6542b0da486a0f7aa5b8715b22bb2f5f9a9418b42541d7226673474e",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "two": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "c3e61ff9d7f3728a7107b9a11e10d2b920a3a906c990fad76396b6f9f7a4cad8",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          -2,
+          16,
+          -16
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          16,
+          -16
+        ],
+        [
+          2,
+          257,
+          9,
+          0,
+          1,
+          -2,
+          16,
+          -16
+        ],
+        [
+          3,
+          -257,
+          9,
+          0,
+          1,
+          2,
+          16,
+          -16
+        ]
+      ],
+      "id": "both_edges_t",
+      "packet": "be717dab9d3b89de1dfeeaeba184f567b1d3962c5a8044417bb0230e3ad36971",
+      "peak_single_refine": 61,
+      "probes": [
+        {
+          "actual": [
+            11559,
+            44455,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11559,
+            44455,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 463,
+          "q": [
+            0,
+            16
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11717,
+            44613,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11717,
+            44613,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 463,
+          "q": [
+            0,
+            -16
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44419,
+            11779,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44419,
+            11779,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 458,
+          "q": [
+            0,
+            -1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44408,
+            11768,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44408,
+            11768,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 459,
+          "q": [
+            0,
+            1
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          0,
+          1,
+          "radial",
+          null
+        ],
+        [
+          1,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "a47a6677bca1a4c5f2741c9fdaa7db8e513f1a9faa11a71ccbd77923a00633c3",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "two": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "1c43fc6fda8e79ab38a0e1d078fd1d010f540f96ebfd4de998b811fb8e48e68a",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          2,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          -2,
+          -1,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          0,
+          2,
+          -1,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          0,
+          -2,
+          -1,
+          0
+        ]
+      ],
+      "id": "first",
+      "packet": "6bd6452b4f4929b25c34a3ee2c9bf7dc33e5ea55cfd718c7fd37e8699f2ed60c",
+      "peak_single_refine": 59,
+      "probes": [
+        {
+          "actual": [
+            44404,
+            11764,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44404,
+            11764,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 319,
+          "q": [
+            -1,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44404,
+            11764,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44404,
+            11764,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 319,
+          "q": [
+            -1,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11836,
+            44732,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11836,
+            44732,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 323,
+          "q": [
+            1,
+            0
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          1,
+          0,
+          "radial",
+          null
+        ],
+        [
+          1,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "c0a0273263625479675491410a909e80ebb51e2cae12919b17338ab431fc117e",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "one": 4,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "f3cafb2cd1be6a4b355780a18ec827ed8c23bc5a75c58d4fa58fafc18ef92717",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          -2,
+          -1,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          0,
+          1,
+          2,
+          -1,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          0,
+          1,
+          -2,
+          -1,
+          0
+        ]
+      ],
+      "id": "first_t",
+      "packet": "f798931e48331b1070bec311427b7afbbee3b8007ff5aeb6d0e39aaed06a9c6d",
+      "peak_single_refine": 59,
+      "probes": [
+        {
+          "actual": [
+            44404,
+            11764,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44404,
+            11764,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 319,
+          "q": [
+            0,
+            -1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            44404,
+            11764,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            44404,
+            11764,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 319,
+          "q": [
+            0,
+            -1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11836,
+            44732,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11836,
+            44732,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 5,
+          "price": 323,
+          "q": [
+            0,
+            1
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          0,
+          1,
+          "radial",
+          null
+        ],
+        [
+          1,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "9db967cf7eaf9e189a196e3245d9fe32a31c62e2605e7489152a736b6523f4d0",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 3,
+        "different": 0,
+        "direct": 0,
+        "feasible": 32,
+        "lane_radii": 128,
+        "midpoint": 2,
+        "one": 4,
+        "opposite": 2,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 4,
+        "uncertain": 0,
+        "zero": 2
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "claims": [],
+      "extended_cuts": [
+        3,
+        6,
+        11
+      ],
+      "id": "three_cuts",
+      "packet": "0b7cf29866f618bccb57cc20e956c20f6127f5b803741158b7f79a99798f0cda",
+      "peak_single_refine": 0,
+      "probes": [
+        {
+          "actual": [
+            10958,
+            43854,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            10958,
+            43854,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 0,
+          "price": 848,
+          "q": [
+            3,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            43953,
+            11313,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            43953,
+            11313,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 0,
+          "price": 885,
+          "q": [
+            6,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            11922,
+            44818,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11922,
+            44818,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 0,
+          "price": 857,
+          "q": [
+            11,
+            0
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          1,
+          0,
+          "uncertain",
+          null
+        ]
+      ],
+      "raw": "fe429488c8b2a0dc48772a35ad4ffe099bff833537fbc817417d6ee26a341a26",
+      "statistics": {
+        "active": 1,
+        "terms": 0
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "claims": [],
+      "id": "guarded_width",
+      "packet": "3c295bad762fd422766d372949534e0736293da585944111086836a7d019a158",
+      "peak_single_refine": 0,
+      "probes": [
+        {
+          "actual": [
+            11298,
+            44194,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            11298,
+            44194,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 0,
+          "price": 692,
+          "q": [
+            15,
+            1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            12049,
+            44945,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            12049,
+            44945,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 0,
+          "price": 693,
+          "q": [
+            -15,
+            -1
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          15,
+          1,
+          "width",
+          null
+        ]
+      ],
+      "raw": "66ac94a0d2f9a80f0c041c652d06b5042b17b3bc00965b4980d3bbfce9db3a37",
+      "statistics": {
+        "active": 1,
+        "terms": 0
+      },
+      "status": "ready"
+    },
+    {
+      "bytes": 7680,
+      "checks_sha256": "47d0adf45a0d3d28e5a35a813b0a1751ff01930d292af9f4eb8f6413c1ac43b5",
+      "claims": [
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "id": "full_packet",
+      "packet": "f1fd83c26a0b01c16b8b84eab76f9df0fda6aaf7bc25be49d903bcd7a6442800",
+      "peak_single_refine": 31,
+      "probes": [
+        {
+          "actual": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "decision": "YES",
+          "direct": true,
+          "nearest": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "possible": true,
+          "prefix": 165,
+          "price": 165,
+          "q": [
+            1,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "decision": "YES",
+          "direct": true,
+          "nearest": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "possible": true,
+          "prefix": 165,
+          "price": 165,
+          "q": [
+            0,
+            1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "decision": "YES",
+          "direct": true,
+          "nearest": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "possible": true,
+          "prefix": 165,
+          "price": 165,
+          "q": [
+            1,
+            1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "decision": "YES",
+          "direct": true,
+          "nearest": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "possible": true,
+          "prefix": 165,
+          "price": 165,
+          "q": [
+            1,
+            -1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            42433,
+            9665,
+            42561,
+            9873
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            42433,
+            9665,
+            42561,
+            9873
+          ],
+          "possible": true,
+          "prefix": 97,
+          "price": 8293,
+          "q": [
+            1,
+            2
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          0,
+          1,
+          "identity",
+          null
+        ],
+        [
+          0,
+          1,
+          -1,
+          "identity",
+          null
+        ],
+        [
+          0,
+          1,
+          0,
+          "identity",
+          null
+        ],
+        [
+          0,
+          1,
+          1,
+          "identity",
+          null
+        ],
+        [
+          1,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          1,
+          1,
+          -1,
+          "copy",
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          -1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          -1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "09901f78e9a98dfb3a067cc84113c2264fc6a246216f21e39deb947e70caa587",
+      "statistics": {
+        "YES": 96,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 12,
+        "different": 0,
+        "direct": 96,
+        "feasible": 96,
+        "identity": 16,
+        "lane_radii": 384,
+        "opposite": 8,
+        "query_radii": 96,
+        "repaired_lanes": 0,
+        "terms": 16,
+        "uncertain": 0,
+        "zero": 16
+      },
+      "status": "ready"
+    },
+    {
+      "bytes": 4224,
+      "checks_sha256": "8690694da5c340c031b848b2a84bf0e0f704a844e1dbd3ac9b2563a828c3efef",
+      "claims": [
+        [
+          0,
+          511,
+          9,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          511,
+          9,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          511,
+          9,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          511,
+          9,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -511,
+          9,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -511,
+          9,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -511,
+          9,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -511,
+          9,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "id": "four_midpoints",
+      "packet": "dc4f544c125bbcf90bdcd267e99a41dff5585c0fddefb92398be97e4593a7f0e",
+      "peak_single_refine": 69,
+      "probes": [
+        {
+          "actual": [
+            16256,
+            49024,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": true,
+          "nearest": [
+            16256,
+            49024,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 177,
+          "price": 177,
+          "q": [
+            1,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            16256,
+            49024,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": true,
+          "nearest": [
+            16256,
+            49024,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 177,
+          "price": 177,
+          "q": [
+            0,
+            1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            16256,
+            49024,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": true,
+          "nearest": [
+            16256,
+            49024,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 177,
+          "price": 177,
+          "q": [
+            1,
+            1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            16256,
+            49024,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": true,
+          "nearest": [
+            16256,
+            49024,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 177,
+          "price": 177,
+          "q": [
+            1,
+            -1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            16255,
+            49023,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            16255,
+            49023,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 97,
+          "price": 4946,
+          "q": [
+            1,
+            2
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          0,
+          1,
+          "identity",
+          null
+        ],
+        [
+          0,
+          1,
+          -1,
+          "identity",
+          null
+        ],
+        [
+          0,
+          1,
+          0,
+          "identity",
+          null
+        ],
+        [
+          0,
+          1,
+          1,
+          "identity",
+          null
+        ],
+        [
+          1,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          1,
+          1,
+          -1,
+          "copy",
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          1,
+          1,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          -1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          -1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          1,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "8562a8504736ebbf5ae95eac76f669e9e45c4a6e26c787c3e18017369bc67ada",
+      "statistics": {
+        "YES": 96,
+        "active": 1,
+        "altered_lanes": 0,
+        "copied": 12,
+        "different": 0,
+        "direct": 96,
+        "feasible": 96,
+        "identity": 16,
+        "lane_radii": 384,
+        "midpoint": 16,
+        "opposite": 8,
+        "query_radii": 96,
+        "repaired_lanes": 0,
+        "terms": 16,
+        "uncertain": 0
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "9bd84f0c0d3c2a4b8a4283417c3476f8ec07b96f2a5010d0a678d25535c211c4",
+      "claims": [
+        [
+          3,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "id": "constant",
+      "packet": "c2ae82916935a40184496c7cb14a96aae5e1f87e2ef31d0e58d766a5cf9b0aec",
+      "peak_single_refine": 16,
+      "probes": [
+        {
+          "actual": [
+            15360,
+            49024,
+            15616,
+            0
+          ],
+          "decision": "YES",
+          "direct": true,
+          "nearest": [
+            15360,
+            49024,
+            15616,
+            0
+          ],
+          "possible": true,
+          "prefix": 103,
+          "price": 103,
+          "q": [
+            1,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            15360,
+            49024,
+            15616,
+            0
+          ],
+          "decision": "YES",
+          "direct": true,
+          "nearest": [
+            15360,
+            49024,
+            15616,
+            0
+          ],
+          "possible": true,
+          "prefix": 103,
+          "price": 103,
+          "q": [
+            -1,
+            0
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            15360,
+            49024,
+            15616,
+            45568
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            15360,
+            49024,
+            15616,
+            45568
+          ],
+          "possible": true,
+          "prefix": 7,
+          "price": 262,
+          "q": [
+            1,
+            1
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          3,
+          1,
+          0,
+          "identity",
+          null
+        ]
+      ],
+      "raw": "e19af2972d540aead6f4f1629497e43a0dee5caca1f1f0be0e5137ade7ff58aa",
+      "statistics": {
+        "YES": 32,
+        "active": 1,
+        "altered_lanes": 0,
+        "different": 0,
+        "direct": 32,
+        "feasible": 32,
+        "identity": 1,
+        "lane_radii": 32,
+        "query_radii": 32,
+        "repaired_lanes": 0,
+        "terms": 1,
+        "uncertain": 0,
+        "zero": 1
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "638dba35d3d1a76d392ab783a649d14a3dcdb4ea35f8d4dad8cebf4f19532f36",
+      "claims": [
+        [
+          0,
+          257,
+          9,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          257,
+          9,
+          3,
+          1,
+          77,
+          0,
+          0
+        ],
+        [
+          1,
+          -257,
+          9,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -257,
+          9,
+          3,
+          1,
+          -77,
+          0,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          3,
+          1,
+          77,
+          0,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          3,
+          1,
+          -77,
+          0,
+          0
+        ]
+      ],
+      "id": "narrow_y",
+      "packet": "1139708f19018ddbd31693126737ba47c6e345d2d8f50898aa3be54a16dadb17",
+      "peak_single_refine": 59,
+      "probes": [
+        {
+          "actual": [
+            16128,
+            48896,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            16128,
+            48896,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 29,
+          "price": 19785,
+          "q": [
+            3,
+            1
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            16129,
+            48897,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            16129,
+            48897,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 29,
+          "price": 19781,
+          "q": [
+            -3,
+            -1
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          0,
+          1,
+          "identity",
+          null
+        ],
+        [
+          0,
+          3,
+          1,
+          "abel",
+          null
+        ],
+        [
+          1,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          1,
+          3,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          2,
+          3,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          0,
+          1,
+          "copy",
+          0
+        ],
+        [
+          3,
+          3,
+          1,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "43dd7b0ea7089138758597c9896da171b09bf9489a1af97ce48ace5a14c4dbd5",
+      "statistics": {
+        "YES": 40,
+        "active": 1,
+        "altered_lanes": 4,
+        "copied": 6,
+        "different": 0,
+        "direct": 32,
+        "feasible": 40,
+        "identity": 4,
+        "lane_radii": 160,
+        "midpoint": 8,
+        "opposite": 4,
+        "query_radii": 40,
+        "repaired_lanes": 8,
+        "terms": 8,
+        "uncertain": 0,
+        "uniform": 4
+      },
+      "status": "ready"
+    },
+    {
+      "checks_sha256": "dbbb3a3daa12e58b91e354645d8b296db80e70bba484383525f223b78ef17454",
+      "claims": [
+        [
+          0,
+          257,
+          9,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          257,
+          9,
+          1,
+          3,
+          77,
+          0,
+          0
+        ],
+        [
+          1,
+          -257,
+          9,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -257,
+          9,
+          1,
+          3,
+          -77,
+          0,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          257,
+          9,
+          1,
+          3,
+          77,
+          0,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          -257,
+          9,
+          1,
+          3,
+          -77,
+          0,
+          0
+        ]
+      ],
+      "id": "wide_y",
+      "packet": "54047a4ea23232b9a33df1ca8ab352947e73c65b23b6ca3c197fa335b109a980",
+      "peak_single_refine": 59,
+      "probes": [
+        {
+          "actual": [
+            16128,
+            48896,
+            16128,
+            48896
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            16128,
+            48896,
+            16128,
+            48896
+          ],
+          "possible": true,
+          "prefix": 29,
+          "price": 19785,
+          "q": [
+            1,
+            3
+          ],
+          "uncertain": 0
+        },
+        {
+          "actual": [
+            16129,
+            48897,
+            16129,
+            48897
+          ],
+          "decision": "YES",
+          "direct": false,
+          "nearest": [
+            16129,
+            48897,
+            16129,
+            48897
+          ],
+          "possible": true,
+          "prefix": 29,
+          "price": 19781,
+          "q": [
+            -1,
+            -3
+          ],
+          "uncertain": 0
+        }
+      ],
+      "proofs": [
+        [
+          0,
+          1,
+          0,
+          "identity",
+          null
+        ],
+        [
+          0,
+          1,
+          3,
+          "abel",
+          null
+        ],
+        [
+          1,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          1,
+          1,
+          3,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          2,
+          1,
+          3,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          "copy",
+          0
+        ],
+        [
+          3,
+          1,
+          3,
+          "copy",
+          0
+        ]
+      ],
+      "raw": "9dd29a0c630ec0d3c1d079dc5eeaf1da990cb61db82592a781daa52928e2cf30",
+      "statistics": {
+        "YES": 40,
+        "active": 1,
+        "altered_lanes": 4,
+        "copied": 6,
+        "different": 0,
+        "direct": 32,
+        "feasible": 40,
+        "identity": 4,
+        "lane_radii": 160,
+        "midpoint": 8,
+        "opposite": 4,
+        "query_radii": 40,
+        "repaired_lanes": 8,
+        "terms": 8,
+        "uncertain": 0,
+        "uniform": 4
+      },
+      "status": "ready"
+    }
+  ],
+  "totals": {
+    "YES": 688,
+    "active": 19,
+    "altered_lanes": 8,
+    "copied": 72,
+    "different": 0,
+    "direct": 288,
+    "feasible": 688,
+    "identity": 41,
+    "lane_radii": 2656,
+    "midpoint": 56,
+    "one": 16,
+    "opposite": 48,
+    "query_radii": 688,
+    "repaired_lanes": 16,
+    "terms": 97,
+    "two": 32,
+    "uncertain": 0,
+    "uniform": 8,
+    "zero": 41
+  }
+}

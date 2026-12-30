@@ -1,0 +1,10 @@
+[
+  {
+    "observation": "Synthetic fixture 28 returned format PASS rather than FP64 through name collision during composition",
+    "disposition": "Separated format_ok from format before freezing. Check with independent key test in regression suite."
+  },
+  {
+    "initial": "Independent reader stopped on fixture 0. It required both bounds to move strictly, even at the shared open 0 and 1/m weight endpoints.",
+    "fix": "Exact point equality, otherwise nondegenerate nested open intervals with at least one strictly improved endpoint. Require tails strictly nested on both sides separately."
+  }
+]

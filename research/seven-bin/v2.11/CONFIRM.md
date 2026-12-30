@@ -1,0 +1,11 @@
+# Second independent input schedule
+
+Keep confirm.py next to the unmodified cases211.py, SHA-256 `55ff20861db58ec7121084ccfba1034efd5d5700b0a1d372155cdf61d00be2f1`. On Python 3.12 call `confirm.cases(seed)` with 32 bytes. This panel retains all ten families, all 1,432 serial positions, all packing rules and the family counts from PANEL211.md. It tests a related synthetic design on fresh parameters. No trial seed, decision algorithm, score, label or reference evaluation was used in the construction.
+
+A privately loaded copy of the original module keeps the earlier generator unchanged. The new input stream uses the SHA-256 digest of the ASCII string `Lantern 211 separate confirmation inputs v1`, one zero byte and the supplied seed in place of the earlier seed. Each returned serial starts with `confirm-`. The independent stream changes every randomized input, including those reusing a tick. Serial disjointness is guaranteed. Check actual requests and banks separately on trial data.
+
+The replacement DEEP, HIGH, LOW, SMALL and BROAD constants are in confirm.py. They vary odd numerators at fixed dyadic denominators, change denominator choices, and sample additional neighbors of small ticks and powers of two. The matched and sphere families use separate replacement tables there. For matched, the old auxiliary fields are discarded before packing and both homogeneous fields are reconstructed at the new tick. For sphere the integer rows are independent of the tick.
+
+In normal and codim the second direction is now (1,−1,−1,0,1) followed by zeros. Its squared norm is four. The first five components of the center's integer vector are one, so this direction is tangent. In matched the tangent stays e1−e2. For even h the new normal direction is e1−e2+e4. For odd h it is e2+e3−e5. Both have projection one against the integer vector and squared norm three. Their inner products with the tangent are two and negative one respectively. Thus the leading moment match is preserved while the mixed terms change. All coordinate definitions precede the randomized sign and lane permutation.
+
+For an isolated input-only check run `python3 -B -c 'import confirm; confirm.validate()'`. The check supplies one new dedicated development stream to the original structural audit and restores the generator on exit.

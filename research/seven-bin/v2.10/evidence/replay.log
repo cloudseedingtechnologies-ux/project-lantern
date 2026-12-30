@@ -1,0 +1,94 @@
+commitment and predecessor checks 222
+27 upper bounds in magnitude bits {'weight': 2460, 'product': 2522, 'numerator': 2529, 'slack': 2531, 'low_correction': 521}
+22 upper bounds in magnitude bits {'weight': 2518, 'product': 2555, 'numerator': 2531, 'slack': 2533, 'low_correction': 577}
+PASS
+PASS 1..32 | 32 unimodular bases | 224 projections | 242 nonzero combinations at 32
+All nonzero interior BF16 midpoint polynomials satisfy |p(X)| > 2^-1831.
+Tick 32 also has an unrestricted l1 < 2^295 witness with 0 < |p(X)| < 2^-1895.
+{
+  "analytic_controls": [
+    {
+      "first_rank": 0,
+      "first_slack_bits": 360,
+      "z": 96
+    },
+    {
+      "first_rank": 0,
+      "first_slack_bits": 360,
+      "z": 100
+    },
+    {
+      "first_rank": 0,
+      "first_slack_bits": 360,
+      "z": 104
+    },
+    {
+      "first_rank": 0,
+      "first_slack_bits": 360,
+      "z": 108
+    },
+    {
+      "first_rank": 0,
+      "first_slack_bits": 360,
+      "z": 112
+    }
+  ],
+  "grid": {
+    "adjacent_ties": 32512,
+    "canonical_zero": true,
+    "legal_values": 32513,
+    "near_midpoints": 65024
+  },
+  "series": {
+    "factor_two_bound": 306,
+    "magnitude_bits": {
+      "denominator": 2162,
+      "midpoint_product": 2296,
+      "numerator": 2295,
+      "raw": 1970,
+      "rounding_divisor": 2288,
+      "shifted": 2002,
+      "slack_triangle_bound": 2297
+    },
+    "max_observed_dividend_bits": 322,
+    "one_raw_tick": 321,
+    "original_cutoff": 16,
+    "original_shifted_error_budget": 612,
+    "short_divisions_per_tiny_request": 7,
+    "tested_magnitudes": 612
+  }
+}
+captured 1632 oriented 1632 past overlaps 0 historical IDs 12462
+oracle 0
+oracle 200
+oracle 400
+SEED2 1632 overlap 0
+oracle 0
+oracle 400
+historical 12462
+draw 3 count 1632 overlap 0
+oracle 0
+oracle 600
+SEED 1632 overlap 0
+oracle 400
+oracle 800
+draw 1 count 1632 overlap 0
+oracle 1000
+oracle 800
+draw 2 count 1632 overlap 0
+oracle 1200
+oracle 1400
+oracle 1600
+PASS 1632 independent nearest and feasibility
+oracle 800
+oracle 1200
+oracle 1600
+PASS 1632 independent nearest and feasibility
+inputs/oriented/banks 1632 1632 1632 arm rows 6528
+oracle 1200
+oracle 1600
+PASS 1632 independent nearest and feasibility
+checked 1 1632 1632 1632
+checked 2 3264 3264 3264
+checked 3 4896 4896 4896
+PASS full regeneration, 15 compressed ledgers and four tables

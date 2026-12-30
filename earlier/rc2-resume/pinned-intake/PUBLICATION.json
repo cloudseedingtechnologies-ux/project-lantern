@@ -1,0 +1,19 @@
+{
+  "published_utc": "2026-12-28T01:15:59.891413+00:00",
+  "scope": "local private branch only, no new candidate outcomes received or opened",
+  "protocol": "db34818638932c5cd9595175263320e1fde3e8486f3b77c5a5ad0dbec0c0b763",
+  "sample": "bc545687e28984f0b800bf7895bfe728f53cf9198aeeca6762e29e1d261ac89b",
+  "receiver": "237425693992cf62c2f406dcdbd5ed9274adc679cab1b99ec31da0e85c2e1b47",
+  "routes": "fb33d4af74594670e30aa7f20a78784a9b499eda4fe8666997146608cd952f98",
+  "wire": "68698f5f223a1edf8e3dd478d31456a55a338ed1c8b17fc1f55f23cac20cfbdd",
+  "stream": "28d5fe342103d3d2841617ff0396c8736a5c300c6229b290c7df155b71b51167",
+  "requests_per_route": 3708,
+  "distinct_tensors": 570,
+  "distinct_settings": 3420,
+  "frames": 618,
+  "packets": 4944,
+  "public_store_policy": "Verify stored bytes and observed framing independently. The reference wire hash identifies the common input, never an inferred capture.",
+  "carbon": "separate",
+  "build4_zip": "b4d5127277217261455bc5f92a36a2a7b117e5e44a23188e1c6644c8e4e61749",
+  "legacy_cobalt_jsonl": "925c0c6a08ce0a58955687a0d5917102bdd403eab20cbb3369b1548848f8c478"
+}

@@ -1,0 +1,96 @@
+\documentclass[12pt]{article}
+\usepackage[paperwidth=5.65in,paperheight=7.9in,margin=.42in,top=.44in,bottom=.60in,footskip=22pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,xcolor,amsmath,amssymb,fancyhdr}
+\definecolor{pine}{HTML}{00675F}
+\definecolor{ink}{HTML}{122D3E}
+\definecolor{fog}{HTML}{EAF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyfoot[L]{\color{pine}\sffamily\fontsize{10}{11}\selectfont PROJECT LANTERN\enspace / \enspace EQUATIONS}
+\fancyfoot[R]{\color{pine}\sffamily\bfseries\thepage\quad/ 6}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\topic}[2]{{\color{pine}\sffamily\fontsize{12}{14}\selectfont\bfseries #1\par}\vspace{6pt}{\color{ink}\sffamily\fontsize{22}{25}\selectfont\bfseries #2\par}\vspace{7pt}}
+\newcommand{\eq}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering$\displaystyle #1$}}\endgroup\par}
+\newcommand{\nn}[1]{\lVert#1\rVert_2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+\raggedbottom
+\begin{document}
+\color{ink}\sffamily\fontsize{16}{20}\selectfont\raggedright
+\topic{01 \quad LANTERN V2.10}{Which number wins?}
+Suppose a value falls halfway between two numbers that BF16 can store.
+
+A small rounding error in the calculation can change which number wins.
+
+\eq{Z=\operatorname{RN}_{\rm BF16,even}(Y)}
+
+Lantern must prove the nearest number for each of the 64 coordinates. At an exact tie it picks the one with an even last bit. Zero uses the positive encoding.
+
+\eq{10\,\nn{Z-Y}\le\nn Y}
+
+The second test checks the whole vector. An accurate vector can still contain a word that rounded the wrong way.
+
+\newpage
+\topic{02 \quad THE MIDPOINT}{Compare on one side}
+Think in steps of the smallest positive BF16 value. The first two numbers are 0 and 1. Their midpoint is one half.
+
+For a positive denominator $D$, the target is $N/D$. Check the sign of
+\eq{C=2N-D}
+
+\textbf{Negative} means the value lies below one half. \textbf{Positive} means it lies above.
+
+\textbf{Zero} means a tie. Here, zero wins.
+
+For any two adjacent numbers $a,b$, use the same test with their sum.
+\eq{C=2N-(a+b)D}
+\newpage
+\topic{03 \quad LOW BITS}{Keep the small part}
+Zoom represents each scaled weight with two integers. The high part is $H$. The low part is $L$. The factor $R$ is a power of two.
+\eq{W=RH+L}
+
+Use the high part to find the closest boundary. If the side is uncertain, include the low part in the comparison.
+\eq{u=R\,q+\sum_{j=0}^6 c_j L_j}
+
+Here $q$ is the high comparison and $c_j$ is the contribution from bin $j$.
+
+If a strict comparison changes sides, move by one word. If the proof still falls short, hold the answer.
+
+\newpage
+\topic{04 \quad THE ACCURACY TEST}{Keep the exact tenth}
+Once the words are fixed, form
+\eq{P=\nn N^2-100\nn{N-DZ}^2}
+
+\textbf{YES} requires a nearest proof and $P\ge0$. Equality passes.
+
+\textbf{NO} requires a nearest proof and $P<0$. No other BF16 vector can be closer.
+
+A useful extra check is
+\eq{P=-\lambda C^2,\quad\lambda>0}
+
+If this is an exact polynomial identity and $C$ is provably nonzero, then $P$ is negative.
+
+\textbf{HOLD} means the proof is incomplete. It gives no delivery credit.
+\newpage
+\topic{05 \quad FINAL FRESH DRAW}{Count every division}
+For each of 1,632 requests, Lantern used 64 divisions to choose the BF16 cells.
+\eq{1{,}632\times64=104{,}448}
+
+Zoom used one extra division on 1,062 requests.
+\eq{104{,}448+1{,}062=105{,}510}
+
+The extra division scales the input to the accuracy proof. Some dividends used 2,518 bits. Each division returns a quotient and a remainder.
+
+These are counts of arithmetic operations. Hardware time still needs measurement.
+\newpage
+\topic{06 \quad WHAT HELD UP}{All words checked}
+On the last fresh draw, both Split and Zoom got every nearest word right. The independent checks included 8,531 exact ties.
+\eq{1{,}032\ \mathrm{YES}+600\ \mathrm{NO}}
+
+There were no holds on that draw.
+
+The two earlier draws helped shape Zoom. It proved every nearest word on them too. Three accurate vectors still lacked a proof of the final error sign.
+
+This study covers a seven-bin model with synthetic inputs. General flat inference remains open.
+
+{\color{pine}\bfseries Real V72 remains on HOLD.}
+\end{document}

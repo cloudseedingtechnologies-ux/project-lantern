@@ -1,0 +1,369 @@
+{
+  "streams": [
+    {
+      "end": 65536,
+      "ledgers": [
+        {
+          "L": -2,
+          "blocks": 57,
+          "certified": 64513,
+          "held": 0,
+          "ledger_sha256": "8782feb1a1bf93c380fc9c2c983a0adcab841aa3d4bccbff6be29760b3f7ab4c",
+          "max_all_ppb": 97587008,
+          "max_certified_ppb": 97587008,
+          "max_omitted_to_retained_bound": "190181983/342904484659200",
+          "minimum_K_micro": 4072994,
+          "minimum_center_micro": 3932437,
+          "omitted": 54026,
+          "retained": 11510,
+          "trace_sha256": "15e46b57fb4203481eea1e814dd5846e2c58caca129d84f99f9d0c06a038db3c",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            57
+          ]
+        },
+        {
+          "L": -1,
+          "blocks": 57,
+          "certified": 64513,
+          "held": 0,
+          "ledger_sha256": "06ac5588f568cb8d7021fb8ff4a3cfe95bf7b7e5853dbef0484ad7c316cd492f",
+          "max_all_ppb": 95538393,
+          "max_certified_ppb": 95538393,
+          "max_omitted_to_retained_bound": "230739449/1655937190330368",
+          "minimum_K_micro": 4143965,
+          "minimum_center_micro": 3930369,
+          "omitted": 52925,
+          "retained": 12611,
+          "trace_sha256": "fd2834ab545bbe779119e835df2060477e2b492a9585a81798dbaad0395d998d",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            57
+          ]
+        },
+        {
+          "L": 0,
+          "blocks": 55,
+          "certified": 64513,
+          "held": 0,
+          "ledger_sha256": "ad67af1b0a5fbf7ba359f133c6e82ed0348b1895ee9773c10741445d539cb6be",
+          "max_all_ppb": 81625090,
+          "max_certified_ppb": 81625090,
+          "max_omitted_to_retained_bound": "11872499/324414365237248",
+          "minimum_K_micro": 4739210,
+          "minimum_center_micro": 3952302,
+          "omitted": 51871,
+          "retained": 13665,
+          "trace_sha256": "21a378df4a66570ad0a43bb2582d976ff6c372c266c8dc0620fffac9e908a684",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            55
+          ]
+        },
+        {
+          "L": 1,
+          "blocks": 52,
+          "certified": 64253,
+          "held": 260,
+          "ledger_sha256": "a33f79f569a89966e0e36f33e71dc8cee478d657554c5cccfb75a10d098e791f",
+          "max_all_ppb": 109010057,
+          "max_certified_ppb": 99559920,
+          "max_omitted_to_retained_bound": "97857649/799762353750016",
+          "minimum_K_micro": 3730868,
+          "minimum_center_micro": 3969635,
+          "omitted": 52982,
+          "retained": 12554,
+          "trace_sha256": "e26503bdcdb8fdeb0551c923818f1d9142878bcb96e11046c129f43a5be54e84",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            52
+          ]
+        },
+        {
+          "L": 2,
+          "blocks": 51,
+          "certified": 62266,
+          "held": 2247,
+          "ledger_sha256": "fa0335fe9aa158d798d2b4bec966ab2974538d76292911c8bf3a94585a9c88d6",
+          "max_all_ppb": 144308918,
+          "max_certified_ppb": 99608942,
+          "max_omitted_to_retained_bound": "127174239/515649109491712",
+          "minimum_K_micro": 3064199,
+          "minimum_center_micro": 3978090,
+          "omitted": 54035,
+          "retained": 11501,
+          "trace_sha256": "157a6bff1bd57fc0a25902188d2f90ffd8a25dfdbec0153431dd2526f25da534",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            51
+          ]
+        }
+      ],
+      "prefix_count_by_number_of_passing_anchors": [
+        0,
+        0,
+        0,
+        260,
+        1987,
+        62266
+      ],
+      "seed": 2412036,
+      "stream_sha256": "b2d7db4f8837698f5a35aed221cec5cbe03ef80d18ee296dd0654a77352f2e16"
+    },
+    {
+      "end": 16384,
+      "ledgers": [
+        {
+          "L": -2,
+          "blocks": 27,
+          "certified": 13150,
+          "held": 2211,
+          "ledger_sha256": "9d45efc2fb53ed15dee72f8a653f861a18d5f1304c3a81125d7c848e2d7c61dc",
+          "max_all_ppb": 172498130,
+          "max_certified_ppb": 99658012,
+          "max_omitted_to_retained_bound": "2134541573/9614392404475904",
+          "minimum_K_micro": 2760333,
+          "minimum_center_micro": 3974410,
+          "omitted": 13546,
+          "retained": 2838,
+          "trace_sha256": "65e76068e5750f0270fa0c23eb1c67a68c86d003c0cc3d16b6911bbce66fb554",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            27
+          ]
+        },
+        {
+          "L": -1,
+          "blocks": 30,
+          "certified": 14835,
+          "held": 526,
+          "ledger_sha256": "fc35a9f75e34a920dca648449b9495a01df34867e2850c285b88c24763a46f51",
+          "max_all_ppb": 123161492,
+          "max_certified_ppb": 97991138,
+          "max_omitted_to_retained_bound": "1109744171/10538274841952256",
+          "minimum_K_micro": 3408599,
+          "minimum_center_micro": 3989187,
+          "omitted": 13266,
+          "retained": 3118,
+          "trace_sha256": "8a3acb645849ccb1139fdda29bc8c35181b9f60ff9fefbc8d48d7e0c5ff18f23",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            30
+          ]
+        },
+        {
+          "L": 0,
+          "blocks": 34,
+          "certified": 15361,
+          "held": 0,
+          "ledger_sha256": "8a186bf9e4ca770a58d322cd509bb86d44f13bc940b4c177ab91ae33d70f2085",
+          "max_all_ppb": 81734981,
+          "max_certified_ppb": 81734981,
+          "max_omitted_to_retained_bound": "1431635561/40846644035452928",
+          "minimum_K_micro": 4733567,
+          "minimum_center_micro": 3971067,
+          "omitted": 13001,
+          "retained": 3383,
+          "trace_sha256": "3660545c4507cb2643c75ecded18e92bf909c1209731d9fbdb40735ec3b5847d",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            34
+          ]
+        },
+        {
+          "L": 1,
+          "blocks": 33,
+          "certified": 15361,
+          "held": 0,
+          "ledger_sha256": "84db1ab210bce987e907350c5f71036151e7daeec5e99e77a14d211e3f554efe",
+          "max_all_ppb": 83514622,
+          "max_certified_ppb": 83514622,
+          "max_omitted_to_retained_bound": "222235559/2242291452346368",
+          "minimum_K_micro": 4645083,
+          "minimum_center_micro": 3949868,
+          "omitted": 13273,
+          "retained": 3111,
+          "trace_sha256": "1f125e321f7a4d0d8321e1683f6c3979af3cdebd0f35ca4173ea248677b51db0",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            33
+          ]
+        },
+        {
+          "L": 2,
+          "blocks": 31,
+          "certified": 14603,
+          "held": 758,
+          "ledger_sha256": "c97415e5b9d15a12b8af246d4d918728a90d37861aa75097a4c71df70fe25acc",
+          "max_all_ppb": 112832933,
+          "max_certified_ppb": 97897824,
+          "max_omitted_to_retained_bound": "1296269023/6567009592541184",
+          "minimum_K_micro": 3634415,
+          "minimum_center_micro": 3925269,
+          "omitted": 13545,
+          "retained": 2839,
+          "trace_sha256": "b30a1362f31707fb28e6aa1bc6959a3916c3394ef9bca19cd0fa51e7a45ba9c1",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            31
+          ]
+        }
+      ],
+      "prefix_count_by_number_of_passing_anchors": [
+        0,
+        0,
+        136,
+        1012,
+        1063,
+        13150
+      ],
+      "seed": 2512211,
+      "stream_sha256": "5aa1a66ebe5af263c5c868724f6f6206cb02a58409be9ec0a61391e6a18b61e9"
+    },
+    {
+      "end": 16384,
+      "ledgers": [
+        {
+          "L": -2,
+          "blocks": 35,
+          "certified": 14127,
+          "held": 1234,
+          "ledger_sha256": "52a39c92d63b4046e2fa33baf4fbc6bc496e406475924fa4ecbacdc39598f334",
+          "max_all_ppb": 161881992,
+          "max_certified_ppb": 99824035,
+          "max_omitted_to_retained_bound": "52110981/107089724702720",
+          "minimum_K_micro": 2859460,
+          "minimum_center_micro": 3898306,
+          "omitted": 13563,
+          "retained": 2821,
+          "trace_sha256": "35d64d21545349c8ae106ad763d21a1f211d34aa4cd02ebf379c69186ca7a3b2",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            35
+          ]
+        },
+        {
+          "L": -1,
+          "blocks": 41,
+          "certified": 14951,
+          "held": 410,
+          "ledger_sha256": "66d2368b263dbff6c649e8babf6ad167a38752bf09d8bc838fa3a800feb260f2",
+          "max_all_ppb": 127490874,
+          "max_certified_ppb": 99524024,
+          "max_omitted_to_retained_bound": "9135689/20331662147584",
+          "minimum_K_micro": 3327048,
+          "minimum_center_micro": 3850336,
+          "omitted": 13327,
+          "retained": 3057,
+          "trace_sha256": "57a6ece11174a16730c2992dfa53ed97076bdc91a259f88dde952f5f5e7376f8",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            41
+          ]
+        },
+        {
+          "L": 0,
+          "blocks": 43,
+          "certified": 15267,
+          "held": 94,
+          "ledger_sha256": "f7391e51bb367dff1b21c5c84e4ad29197ae34143543232c3f198913ffa51a7e",
+          "max_all_ppb": 122254799,
+          "max_certified_ppb": 99429461,
+          "max_omitted_to_retained_bound": "12024837/139387966849024",
+          "minimum_K_micro": 3426633,
+          "minimum_center_micro": 3869782,
+          "omitted": 13006,
+          "retained": 3378,
+          "trace_sha256": "12b0848e31a4e9104e0121e8d321b9b9b80d458fbc2d83d3b1f9e6a2afa4ffb5",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            43
+          ]
+        },
+        {
+          "L": 1,
+          "blocks": 39,
+          "certified": 14298,
+          "held": 1063,
+          "ledger_sha256": "2dc90a388fd387b882fb41f3a1780ff911e81f7fda444475414ff5268c47c196",
+          "max_all_ppb": 170519688,
+          "max_certified_ppb": 98230443,
+          "max_omitted_to_retained_bound": "213640571/741011982647296",
+          "minimum_K_micro": 2777693,
+          "minimum_center_micro": 3939940,
+          "omitted": 13312,
+          "retained": 3072,
+          "trace_sha256": "52e228e9a934cd6cde188a893821ff3eadb474345b74b734059bbe3a87d07234",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            39
+          ]
+        },
+        {
+          "L": 2,
+          "blocks": 32,
+          "certified": 13209,
+          "held": 2152,
+          "ledger_sha256": "13148f01c58c9d4438faebdc9b193f95e1b9beead04471640a959aeafaf1cbcd",
+          "max_all_ppb": 172379147,
+          "max_certified_ppb": 98615066,
+          "max_omitted_to_retained_bound": "129557835/310499602333696",
+          "minimum_K_micro": 2761499,
+          "minimum_center_micro": 3978540,
+          "omitted": 13575,
+          "retained": 2809,
+          "trace_sha256": "3903056039744688004cba5e912a54e1e93d39fec7cbd37dc15519674bcedbde",
+          "winning_caps": [
+            0,
+            0,
+            0,
+            32
+          ]
+        }
+      ],
+      "prefix_count_by_number_of_passing_anchors": [
+        94,
+        316,
+        653,
+        171,
+        918,
+        13209
+      ],
+      "seed": 2512212,
+      "stream_sha256": "7d681c2a5ffd382b96a8b2461ff6ccb88b0573b03dbfe6c4262f8c0cf1fb1f9b"
+    }
+  ],
+  "totals": {
+    "blocks": 617,
+    "certified": 465220,
+    "held": 10955
+  }
+}

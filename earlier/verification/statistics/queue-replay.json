@@ -1,0 +1,490 @@
+[
+  {
+    "jobs": 1000,
+    "model": "serial 1.0008 ms",
+    "representative": {
+      "achieved_qps": 999.2006394884093,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "end": 1,
+        "growth_per_s": 1.0,
+        "late_minus_early": 0,
+        "mean_early": 1.1996,
+        "mean_late": 1.5996,
+        "peak": 2
+      },
+      "cache_mode": "resident",
+      "censored": false,
+      "certified_qps": 999.2006394884093,
+      "cluster_id": "session-00",
+      "correct_qps": 999.2006394884093,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 800000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 1776000,
+        "p50": 1365600,
+        "p95": 1776000,
+        "p99": 1776000
+      },
+      "fp_agreement_qps": 999.2006394884093,
+      "high_precision_qps": 999.2006394884093,
+      "holds": [],
+      "in_window_correct_qps": 999.0,
+      "last_terminal_tail_ns": 800000,
+      "method": "Dense",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-00",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.1996,
+        "mean_late": 0.5996,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 1800000,
+        "p50": 1400000,
+        "p95": 1760000,
+        "p99": 1792000
+      },
+      "queue_wait_ns": {
+        "max": 799200,
+        "p50": 399200,
+        "p95": 759200,
+        "p99": 791200
+      },
+      "run_id": "0-Dense",
+      "seed": 200,
+      "service_ns": {
+        "max": 1000800,
+        "p50": 1000800,
+        "p95": 1000800,
+        "p99": 1000800
+      },
+      "span_ns_by_name": {},
+      "traffic_and_time": {
+        "K_bytes": 0,
+        "V_bytes": 0,
+        "busy_union_ns": 0,
+        "cold_bytes": 0,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 0,
+        "metadata_bytes": 0,
+        "ordinary_operations": 0,
+        "other_bytes": 0,
+        "overlap_excess_ns": 0,
+        "physical_blocks": 0,
+        "rescues": 18,
+        "resident_bytes": 4096000,
+        "retries": 0,
+        "stage0_bytes": 0
+      },
+      "workload_id": "toy-32k"
+    },
+    "summary": [
+      {
+        "holds": [],
+        "method": "Dense",
+        "qualified_limits_ms": [
+          2,
+          5
+        ]
+      },
+      {
+        "holds": [],
+        "method": "V72",
+        "qualified_limits_ms": [
+          2,
+          5
+        ]
+      }
+    ],
+    "synthetic_pairs": 6
+  },
+  {
+    "jobs": 10000,
+    "model": "serial 1.0008 ms",
+    "representative": {
+      "achieved_qps": 999.2006394884093,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          5,
+          6,
+          7,
+          8,
+          9,
+          8
+        ],
+        "end": 8,
+        "growth_per_s": 0.8,
+        "late_minus_early": 5,
+        "mean_early": 2.9984016,
+        "mean_late": 6.9952048,
+        "peak": 9
+      },
+      "cache_mode": "resident",
+      "censored": false,
+      "certified_qps": 999.2006394884093,
+      "cluster_id": "session-00",
+      "correct_qps": 999.2006394884093,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 10000,
+        "correct": 10000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 176,
+        "fp_agree": 10000,
+        "high_precision_checked": 10000,
+        "high_precision_pass": 10000,
+        "ok": 10000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 10000,
+          "miss_or_noncompletion": 10000
+        },
+        "2": {
+          "late_completed": 8750,
+          "miss_or_noncompletion": 8750
+        },
+        "5": {
+          "late_completed": 5000,
+          "miss_or_noncompletion": 5000
+        }
+      },
+      "drain_ns": 8000000,
+      "duration_ns": 10000000000,
+      "fallback_fraction": 0.0176,
+      "fallback_latency_ns": {
+        "max": 8980800,
+        "p50": 4968000,
+        "p95": 8616000,
+        "p99": 8935200
+      },
+      "fp_agreement_qps": 999.2006394884093,
+      "high_precision_qps": 999.2006394884093,
+      "holds": [
+        "growing sampled backlog",
+        "sustained backlog growth"
+      ],
+      "in_window_correct_qps": 999.2,
+      "last_terminal_tail_ns": 8000000,
+      "method": "Dense",
+      "n": 10000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-00",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          4,
+          5,
+          6,
+          7,
+          8,
+          7
+        ],
+        "end": 7,
+        "growth_per_s": 0.7,
+        "late_minus_early": 5,
+        "mean_early": 1.9984016,
+        "mean_late": 5.9952048,
+        "peak": 8
+      },
+      "queue_inclusive_ns": {
+        "max": 9000000,
+        "p50": 5000000,
+        "p95": 8600000,
+        "p99": 8920000
+      },
+      "queue_wait_ns": {
+        "max": 7999200,
+        "p50": 3999200,
+        "p95": 7599200,
+        "p99": 7919200
+      },
+      "run_id": "0-Dense",
+      "seed": 200,
+      "service_ns": {
+        "max": 1000800,
+        "p50": 1000800,
+        "p95": 1000800,
+        "p99": 1000800
+      },
+      "span_ns_by_name": {},
+      "traffic_and_time": {
+        "K_bytes": 0,
+        "V_bytes": 0,
+        "busy_union_ns": 0,
+        "cold_bytes": 0,
+        "fallback_bytes": 0,
+        "fallback_ns": 8800000,
+        "fixed_operations": 0,
+        "metadata_bytes": 0,
+        "ordinary_operations": 0,
+        "other_bytes": 0,
+        "overlap_excess_ns": 0,
+        "physical_blocks": 0,
+        "rescues": 176,
+        "resident_bytes": 40960000,
+        "retries": 0,
+        "stage0_bytes": 0
+      },
+      "workload_id": "toy-32k"
+    },
+    "summary": [
+      {
+        "holds": [
+          "growing sampled backlog",
+          "sustained backlog growth",
+          "fewer than six independent run clusters"
+        ],
+        "method": "Dense",
+        "qualified_limits_ms": []
+      },
+      {
+        "holds": [
+          "growing sampled backlog",
+          "sustained backlog growth",
+          "fewer than six independent run clusters"
+        ],
+        "method": "V72",
+        "qualified_limits_ms": []
+      }
+    ],
+    "synthetic_pairs": 1
+  },
+  {
+    "jobs": 1000,
+    "model": "phase 0.1000 ms",
+    "representative": {
+      "achieved_qps": 999.950002499875,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "end": 1,
+        "growth_per_s": 1.0,
+        "late_minus_early": 1,
+        "mean_early": 0.1,
+        "mean_late": 0.1,
+        "peak": 1
+      },
+      "cache_mode": "resident",
+      "censored": false,
+      "certified_qps": 999.950002499875,
+      "cluster_id": "session-00",
+      "correct_qps": 999.950002499875,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 50000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 100000,
+        "p50": 100000,
+        "p95": 100000,
+        "p99": 100000
+      },
+      "fp_agreement_qps": 999.950002499875,
+      "high_precision_qps": 999.950002499875,
+      "holds": [
+        "growing sampled backlog"
+      ],
+      "in_window_correct_qps": 999.0,
+      "last_terminal_tail_ns": 50000,
+      "method": "Dense",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-00",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.0,
+        "mean_late": 0.0,
+        "peak": 0
+      },
+      "queue_inclusive_ns": {
+        "max": 100000,
+        "p50": 100000,
+        "p95": 100000,
+        "p99": 100000
+      },
+      "queue_wait_ns": {
+        "max": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0
+      },
+      "run_id": "0-Dense",
+      "seed": 200,
+      "service_ns": {
+        "max": 100000,
+        "p50": 100000,
+        "p95": 100000,
+        "p99": 100000
+      },
+      "span_ns_by_name": {},
+      "traffic_and_time": {
+        "K_bytes": 0,
+        "V_bytes": 0,
+        "busy_union_ns": 0,
+        "cold_bytes": 0,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 0,
+        "metadata_bytes": 0,
+        "ordinary_operations": 0,
+        "other_bytes": 0,
+        "overlap_excess_ns": 0,
+        "physical_blocks": 0,
+        "rescues": 18,
+        "resident_bytes": 4096000,
+        "retries": 0,
+        "stage0_bytes": 0
+      },
+      "workload_id": "toy-32k"
+    },
+    "summary": [
+      {
+        "holds": [
+          "growing sampled backlog"
+        ],
+        "method": "Dense",
+        "qualified_limits_ms": []
+      },
+      {
+        "holds": [
+          "growing sampled backlog"
+        ],
+        "method": "V72",
+        "qualified_limits_ms": []
+      }
+    ],
+    "synthetic_pairs": 6
+  }
+]

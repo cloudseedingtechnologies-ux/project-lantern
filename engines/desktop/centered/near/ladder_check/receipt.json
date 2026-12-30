@@ -1,0 +1,992 @@
+{
+  "contacts": {
+    "55": {
+      "cases": {
+        "negative": {
+          "Double": [
+            168,
+            1274,
+            27
+          ],
+          "Guard": [
+            56,
+            407,
+            0
+          ],
+          "Ladder": [
+            56,
+            406,
+            0
+          ],
+          "Shared": [
+            56,
+            173,
+            0
+          ],
+          "Sharp54": [
+            168,
+            1191,
+            0
+          ],
+          "Single": [
+            168,
+            1246,
+            54
+          ]
+        },
+        "positive": {
+          "Double": [
+            168,
+            1274,
+            27
+          ],
+          "Guard": [
+            56,
+            407,
+            0
+          ],
+          "Ladder": [
+            56,
+            406,
+            0
+          ],
+          "Shared": [
+            56,
+            173,
+            0
+          ],
+          "Sharp54": [
+            168,
+            1191,
+            0
+          ],
+          "Single": [
+            168,
+            1246,
+            54
+          ]
+        }
+      },
+      "coefficients": "4992b226c9d7366aee8145b915d06852983d10e9002e8cfddcee64445c3f7ae3",
+      "phi_bits": 443
+    },
+    "56": {
+      "cases": {
+        "negative": {
+          "Double": [
+            168,
+            1274,
+            27
+          ],
+          "Guard": [
+            56,
+            407,
+            0
+          ],
+          "Ladder": [
+            56,
+            406,
+            0
+          ],
+          "Shared": [
+            56,
+            173,
+            0
+          ],
+          "Sharp54": [
+            168,
+            1191,
+            0
+          ],
+          "Single": [
+            168,
+            1246,
+            54
+          ]
+        },
+        "positive": {
+          "Double": [
+            168,
+            1274,
+            27
+          ],
+          "Guard": [
+            56,
+            407,
+            0
+          ],
+          "Ladder": [
+            56,
+            406,
+            0
+          ],
+          "Shared": [
+            56,
+            173,
+            0
+          ],
+          "Sharp54": [
+            168,
+            1191,
+            0
+          ],
+          "Single": [
+            168,
+            1246,
+            54
+          ]
+        }
+      },
+      "coefficients": "159e2eb157a6d5797337d613a166b6ca3c49086f28b0f85c8dcc058bbc78462f",
+      "phi_bits": 447
+    },
+    "64": {
+      "cases": {
+        "negative": {
+          "Double": [
+            168,
+            1274,
+            27
+          ],
+          "Guard": [
+            168,
+            1192,
+            0
+          ],
+          "Ladder": [
+            168,
+            1191,
+            0
+          ],
+          "Shared": [
+            168,
+            510,
+            0
+          ],
+          "Sharp54": [
+            168,
+            1191,
+            0
+          ],
+          "Single": [
+            168,
+            1246,
+            54
+          ]
+        },
+        "positive": {
+          "Double": [
+            168,
+            1274,
+            27
+          ],
+          "Guard": [
+            168,
+            1192,
+            0
+          ],
+          "Ladder": [
+            168,
+            1191,
+            0
+          ],
+          "Shared": [
+            168,
+            510,
+            0
+          ],
+          "Sharp54": [
+            168,
+            1191,
+            0
+          ],
+          "Single": [
+            168,
+            1246,
+            54
+          ]
+        }
+      },
+      "coefficients": "7f62cbe800eef34c16f7d8a28e0b57511da4f367989e15f660479a2ad871f6ac",
+      "phi_bits": 461
+    }
+  },
+  "controls": {
+    "negative_proven": {
+      "Double": [
+        "fallback_state",
+        168,
+        1,
+        1200,
+        3
+      ],
+      "Guard": [
+        "early",
+        40,
+        1,
+        293,
+        0
+      ],
+      "Shared": [
+        "early",
+        40,
+        1,
+        122,
+        0
+      ],
+      "Sharp54": [
+        "early",
+        40,
+        1,
+        293,
+        0
+      ],
+      "Single": [
+        "fallback_state",
+        168,
+        1,
+        1196,
+        6
+      ]
+    },
+    "negative_unproven": {
+      "Double": [
+        "fallback_state",
+        168,
+        1,
+        1200,
+        3
+      ],
+      "Guard": [
+        "completed_after_retry",
+        168,
+        4,
+        1192,
+        0
+      ],
+      "Shared": [
+        "completed_after_retry",
+        168,
+        4,
+        510,
+        0
+      ],
+      "Sharp54": [
+        "completed_after_retry",
+        168,
+        3,
+        1191,
+        0
+      ],
+      "Single": [
+        "fallback_state",
+        168,
+        1,
+        1196,
+        6
+      ]
+    },
+    "odd_remainder": {
+      "Double": [
+        "fallback_inexact",
+        168,
+        1,
+        1194,
+        1
+      ],
+      "Guard": [
+        "early",
+        40,
+        1,
+        293,
+        0
+      ],
+      "Shared": [
+        "early",
+        40,
+        1,
+        122,
+        0
+      ],
+      "Sharp54": [
+        "early",
+        40,
+        1,
+        293,
+        0
+      ],
+      "Single": [
+        "fallback_inexact",
+        168,
+        1,
+        1191,
+        1
+      ]
+    },
+    "positive": {
+      "Double": [
+        "fallback_state",
+        168,
+        1,
+        1200,
+        3
+      ],
+      "Guard": [
+        "early",
+        40,
+        1,
+        293,
+        0
+      ],
+      "Shared": [
+        "early",
+        40,
+        1,
+        122,
+        0
+      ],
+      "Sharp54": [
+        "early",
+        40,
+        1,
+        293,
+        0
+      ],
+      "Single": [
+        "fallback_state",
+        168,
+        1,
+        1196,
+        6
+      ]
+    },
+    "short_schedule": {
+      "Double": [
+        "fallback_undecided",
+        40,
+        1,
+        295,
+        0
+      ],
+      "Guard": [
+        "completed",
+        40,
+        1,
+        293,
+        0
+      ],
+      "Shared": [
+        "completed",
+        40,
+        1,
+        122,
+        0
+      ],
+      "Sharp54": [
+        "completed",
+        40,
+        1,
+        293,
+        0
+      ],
+      "Single": [
+        "fallback_undecided",
+        40,
+        1,
+        294,
+        0
+      ]
+    },
+    "zero": {
+      "Double": [
+        "fallback_undecided",
+        168,
+        3,
+        1274,
+        27
+      ],
+      "Guard": [
+        "completed_after_retry",
+        168,
+        4,
+        1192,
+        0
+      ],
+      "Shared": [
+        "completed_after_retry",
+        168,
+        4,
+        510,
+        0
+      ],
+      "Sharp54": [
+        "completed_after_retry",
+        168,
+        3,
+        1191,
+        0
+      ],
+      "Single": [
+        "fallback_undecided",
+        168,
+        3,
+        1246,
+        54
+      ]
+    }
+  },
+  "matched": {
+    "counts": {
+      "Defer": {
+        "NO": 54,
+        "YES": 54,
+        "checks": 108,
+        "divmods": 0,
+        "exit_108": 28,
+        "exit_116": 8,
+        "exit_126": 4,
+        "exit_136": 4,
+        "exit_148": 8,
+        "exit_164": 8,
+        "exit_168": 40,
+        "exit_86": 8,
+        "losses": 0,
+        "path_completed": 108,
+        "products": 105732,
+        "terms": 14904
+      },
+      "Double": {
+        "NO": 54,
+        "YES": 54,
+        "checks": 108,
+        "divmods": 2158,
+        "exit_108": 18,
+        "exit_116": 4,
+        "exit_126": 2,
+        "exit_136": 2,
+        "exit_148": 6,
+        "exit_164": 4,
+        "exit_40": 66,
+        "exit_86": 6,
+        "losses": 0,
+        "path_exact": 66,
+        "path_fallback_inexact": 42,
+        "products": 42246,
+        "restarts": 42,
+        "terms": 9308
+      },
+      "Early40": {
+        "NO": 54,
+        "YES": 54,
+        "checks": 108,
+        "divmods": 0,
+        "exit_40": 108,
+        "losses": 0,
+        "path_early": 108,
+        "products": 31644,
+        "terms": 4320
+      },
+      "Early56": {
+        "NO": 54,
+        "YES": 54,
+        "checks": 108,
+        "divmods": 0,
+        "exit_56": 108,
+        "losses": 0,
+        "path_early": 108,
+        "products": 43740,
+        "terms": 6048
+      },
+      "Full": {
+        "NO": 54,
+        "YES": 54,
+        "checks": 108,
+        "divmods": 0,
+        "exit_108": 28,
+        "exit_116": 8,
+        "exit_126": 4,
+        "exit_136": 4,
+        "exit_148": 8,
+        "exit_164": 8,
+        "exit_168": 40,
+        "exit_86": 8,
+        "losses": 0,
+        "path_completed": 108,
+        "products": 105732,
+        "terms": 14904
+      },
+      "Guard": {
+        "NO": 54,
+        "YES": 54,
+        "checks": 108,
+        "divmods": 0,
+        "exit_40": 108,
+        "losses": 0,
+        "path_early": 108,
+        "products": 31644,
+        "terms": 4320
+      },
+      "Ladder": {
+        "NO": 54,
+        "YES": 54,
+        "checks": 108,
+        "divmods": 0,
+        "exit_40": 108,
+        "losses": 0,
+        "path_early": 108,
+        "products": 31644,
+        "terms": 4320
+      },
+      "Plain54": {
+        "NO": 54,
+        "YES": 54,
+        "checks": 108,
+        "divmods": 0,
+        "exit_40": 108,
+        "losses": 0,
+        "path_early": 108,
+        "products": 31644,
+        "terms": 4320
+      },
+      "Shared": {
+        "NO": 54,
+        "YES": 54,
+        "checks": 108,
+        "divmods": 0,
+        "exit_40": 108,
+        "losses": 0,
+        "path_early": 108,
+        "products": 13176,
+        "terms": 4320
+      },
+      "Sharp54": {
+        "NO": 54,
+        "YES": 54,
+        "checks": 108,
+        "divmods": 0,
+        "exit_40": 108,
+        "losses": 0,
+        "path_early": 108,
+        "products": 31644,
+        "terms": 4320
+      },
+      "Single": {
+        "NO": 54,
+        "YES": 54,
+        "checks": 108,
+        "divmods": 4284,
+        "exit_108": 18,
+        "exit_116": 4,
+        "exit_126": 2,
+        "exit_136": 2,
+        "exit_148": 6,
+        "exit_164": 4,
+        "exit_40": 66,
+        "exit_86": 6,
+        "losses": 0,
+        "path_exact": 66,
+        "path_fallback_inexact": 42,
+        "products": 39948,
+        "restarts": 42,
+        "terms": 9276
+      }
+    },
+    "decisions_sha256": "571c821267eb34a9abf20efc084eb921a81440ceefe2bb3a8be631debe6a9291",
+    "input_sha256": "b12fb9441d6f4295862b7196f2028027a247d7753ff22505de5ffae12c410f2f",
+    "profile": {
+      "Double": {
+        "add": 81854,
+        "divmod": 2158,
+        "guard_repeats": 42,
+        "mul": 42180,
+        "peak_dividend": 575,
+        "peak_divisor": 33,
+        "peak_longer": 2251,
+        "peak_product": 2258,
+        "peak_result": 2407,
+        "peak_shorter": 38,
+        "shift": 39586,
+        "sub": 900,
+        "threshold_slots": 108,
+        "word_products": 757460
+      },
+      "Guard": {
+        "add": 33048,
+        "guard_repeats": 108,
+        "mul": 31644,
+        "peak_longer": 1268,
+        "peak_product": 1306,
+        "peak_result": 1481,
+        "peak_shorter": 38,
+        "shift": 4536,
+        "sub": 648,
+        "threshold_slots": 108,
+        "word_products": 322404
+      },
+      "Ladder": {
+        "add": 33048,
+        "guard_repeats": 108,
+        "mul": 31644,
+        "peak_longer": 1268,
+        "peak_product": 1306,
+        "peak_result": 1481,
+        "peak_shorter": 38,
+        "shift": 4536,
+        "sub": 648,
+        "threshold_slots": 108,
+        "word_products": 322404
+      },
+      "Shared": {
+        "add": 45900,
+        "guard_repeats": 0,
+        "mul": 13068,
+        "peak_longer": 1178,
+        "peak_product": 1306,
+        "peak_result": 1481,
+        "peak_shorter": 641,
+        "shift": 34668,
+        "sub": 648,
+        "threshold_slots": 108,
+        "word_products": 174312
+      },
+      "Single": {
+        "add": 81822,
+        "divmod": 4284,
+        "guard_repeats": 42,
+        "mul": 39882,
+        "peak_dividend": 575,
+        "peak_divisor": 17,
+        "peak_longer": 2251,
+        "peak_product": 2258,
+        "peak_result": 2407,
+        "peak_shorter": 38,
+        "shift": 39554,
+        "sub": 900,
+        "threshold_slots": 108,
+        "word_products": 740052
+      }
+    },
+    "series": 108,
+    "total": 108
+  },
+  "rejected": [
+    "order",
+    "state",
+    "threshold",
+    "vote"
+  ],
+  "status": "PASS",
+  "table_sha256": "e917f6dfd0689b0e488f8b49c929304b1e936f289c0ec38d5dc95b07175be5d2",
+  "trial": {
+    "counts": {
+      "Defer": {
+        "NO": 168,
+        "YES": 600,
+        "checks": 270,
+        "divmods": 0,
+        "exit_102": 5,
+        "exit_108": 12,
+        "exit_116": 3,
+        "exit_126": 3,
+        "exit_136": 4,
+        "exit_148": 6,
+        "exit_164": 22,
+        "exit_168": 166,
+        "exit_46": 1,
+        "exit_48": 2,
+        "exit_50": 4,
+        "exit_52": 2,
+        "exit_54": 2,
+        "exit_56": 3,
+        "exit_58": 2,
+        "exit_60": 4,
+        "exit_62": 3,
+        "exit_64": 1,
+        "exit_68": 3,
+        "exit_70": 5,
+        "exit_74": 3,
+        "exit_78": 5,
+        "exit_82": 5,
+        "exit_86": 2,
+        "exit_90": 2,
+        "losses": 0,
+        "path_completed": 270,
+        "path_direct": 311,
+        "path_wide": 187,
+        "products": 274522,
+        "terms": 38716
+      },
+      "Double": {
+        "NO": 168,
+        "YES": 600,
+        "checks": 351,
+        "divmods": 5967,
+        "exit_40": 189,
+        "exit_54": 81,
+        "losses": 0,
+        "path_direct": 311,
+        "path_exact": 270,
+        "path_wide": 187,
+        "products": 18792,
+        "terms": 11934
+      },
+      "Early40": {
+        "NO": 168,
+        "YES": 600,
+        "checks": 351,
+        "divmods": 0,
+        "exit_102": 2,
+        "exit_108": 5,
+        "exit_116": 1,
+        "exit_126": 2,
+        "exit_136": 2,
+        "exit_148": 3,
+        "exit_164": 7,
+        "exit_168": 59,
+        "exit_40": 189,
+        "losses": 0,
+        "path_completed_after_retry": 81,
+        "path_direct": 311,
+        "path_early": 189,
+        "path_wide": 187,
+        "products": 146727,
+        "terms": 20448
+      },
+      "Early56": {
+        "NO": 168,
+        "YES": 600,
+        "checks": 270,
+        "divmods": 0,
+        "exit_46": 1,
+        "exit_48": 2,
+        "exit_50": 4,
+        "exit_52": 2,
+        "exit_54": 2,
+        "exit_56": 259,
+        "losses": 0,
+        "path_completed": 14,
+        "path_direct": 311,
+        "path_early": 256,
+        "path_wide": 187,
+        "products": 108916,
+        "terms": 15058
+      },
+      "Full": {
+        "NO": 168,
+        "YES": 600,
+        "checks": 581,
+        "divmods": 0,
+        "exit_102": 5,
+        "exit_108": 12,
+        "exit_116": 3,
+        "exit_126": 3,
+        "exit_136": 4,
+        "exit_148": 6,
+        "exit_164": 25,
+        "exit_168": 299,
+        "exit_40": 18,
+        "exit_42": 19,
+        "exit_44": 18,
+        "exit_46": 7,
+        "exit_48": 19,
+        "exit_50": 11,
+        "exit_52": 10,
+        "exit_54": 11,
+        "exit_56": 8,
+        "exit_58": 7,
+        "exit_60": 9,
+        "exit_62": 12,
+        "exit_64": 5,
+        "exit_68": 11,
+        "exit_70": 11,
+        "exit_74": 7,
+        "exit_78": 11,
+        "exit_82": 11,
+        "exit_86": 9,
+        "exit_90": 8,
+        "exit_96": 2,
+        "losses": 0,
+        "path_completed": 581,
+        "path_wide": 187,
+        "products": 507661,
+        "terms": 71444
+      },
+      "Guard": {
+        "NO": 168,
+        "YES": 600,
+        "checks": 351,
+        "divmods": 0,
+        "exit_40": 189,
+        "exit_54": 81,
+        "losses": 0,
+        "path_direct": 311,
+        "path_early": 189,
+        "path_early_after_retry": 81,
+        "path_wide": 187,
+        "products": 87129,
+        "terms": 11934,
+        "tighten": 81
+      },
+      "Ladder": {
+        "NO": 168,
+        "YES": 600,
+        "checks": 351,
+        "divmods": 0,
+        "exit_40": 189,
+        "exit_56": 81,
+        "losses": 0,
+        "path_direct": 311,
+        "path_early": 189,
+        "path_early_after_retry": 81,
+        "path_wide": 187,
+        "products": 88263,
+        "terms": 12096
+      },
+      "Plain54": {
+        "NO": 168,
+        "YES": 600,
+        "checks": 359,
+        "divmods": 0,
+        "exit_108": 3,
+        "exit_116": 1,
+        "exit_126": 1,
+        "exit_136": 1,
+        "exit_148": 1,
+        "exit_168": 1,
+        "exit_40": 189,
+        "exit_54": 73,
+        "losses": 0,
+        "path_completed_after_retry": 8,
+        "path_direct": 311,
+        "path_early": 189,
+        "path_early_after_retry": 73,
+        "path_wide": 187,
+        "products": 91239,
+        "terms": 12520
+      },
+      "Shared": {
+        "NO": 168,
+        "YES": 600,
+        "checks": 351,
+        "divmods": 0,
+        "exit_40": 189,
+        "exit_54": 81,
+        "losses": 0,
+        "path_direct": 311,
+        "path_early": 189,
+        "path_early_after_retry": 81,
+        "path_wide": 187,
+        "products": 36504,
+        "terms": 11934,
+        "tighten": 81
+      },
+      "Sharp54": {
+        "NO": 168,
+        "YES": 600,
+        "checks": 351,
+        "divmods": 0,
+        "exit_40": 189,
+        "exit_54": 81,
+        "losses": 0,
+        "path_direct": 311,
+        "path_early": 189,
+        "path_early_after_retry": 81,
+        "path_wide": 187,
+        "products": 87129,
+        "terms": 11934,
+        "tighten": 81
+      },
+      "Single": {
+        "NO": 168,
+        "YES": 600,
+        "checks": 351,
+        "divmods": 11934,
+        "exit_40": 189,
+        "exit_54": 81,
+        "losses": 0,
+        "path_direct": 311,
+        "path_exact": 270,
+        "path_wide": 187,
+        "products": 12555,
+        "terms": 11934
+      }
+    },
+    "decisions_sha256": "00a45d4421f4236b91fd3cc39de09ff5ab1bdf87a6a60b9a30ea7362705c1a8e",
+    "input_sha256": "63ddaaf72fa1bf7fbc31fd8ec49e5d3304fcd767da189e2db735f9c665222308",
+    "profile": {
+      "Double": {
+        "add": 126090,
+        "divmod": 5967,
+        "guard_repeats": 0,
+        "mul": 18441,
+        "peak_dividend": 541,
+        "peak_divisor": 64,
+        "peak_longer": 536,
+        "peak_product": 541,
+        "peak_result": 731,
+        "peak_shorter": 32,
+        "shift": 95904,
+        "sub": 1620,
+        "threshold_slots": 351,
+        "word_products": 116921
+      },
+      "Guard": {
+        "add": 90558,
+        "guard_repeats": 270,
+        "mul": 87048,
+        "peak_longer": 1799,
+        "peak_product": 1867,
+        "peak_result": 1992,
+        "peak_shorter": 69,
+        "shift": 12798,
+        "sub": 1782,
+        "threshold_slots": 351,
+        "word_products": 853097
+      },
+      "Ladder": {
+        "add": 91692,
+        "guard_repeats": 270,
+        "mul": 88182,
+        "peak_longer": 1799,
+        "peak_product": 1867,
+        "peak_result": 1992,
+        "peak_shorter": 69,
+        "shift": 12798,
+        "sub": 1620,
+        "threshold_slots": 351,
+        "word_products": 868024
+      },
+      "Shared": {
+        "add": 126090,
+        "guard_repeats": 0,
+        "mul": 36153,
+        "peak_longer": 1714,
+        "peak_product": 1867,
+        "peak_result": 1992,
+        "peak_shorter": 609,
+        "shift": 96066,
+        "sub": 1782,
+        "threshold_slots": 351,
+        "word_products": 466663
+      },
+      "Single": {
+        "add": 126090,
+        "divmod": 11934,
+        "guard_repeats": 0,
+        "mul": 12204,
+        "peak_dividend": 540,
+        "peak_divisor": 32,
+        "peak_longer": 534,
+        "peak_product": 540,
+        "peak_result": 731,
+        "peak_shorter": 6,
+        "shift": 95904,
+        "sub": 1620,
+        "threshold_slots": 351,
+        "word_products": 73402
+      }
+    },
+    "series": 270,
+    "total": 768
+  }
+}

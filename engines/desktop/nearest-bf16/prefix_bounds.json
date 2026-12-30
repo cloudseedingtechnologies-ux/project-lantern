@@ -1,0 +1,1870 @@
+{
+  "aggregates": {
+    "best_completion": {
+      "max_ppq": [
+        19268264155380,
+        19268264155381
+      ],
+      "twice_median_ppq": [
+        15282218173671,
+        15282218173673
+      ]
+    },
+    "bf16_floor": {
+      "max_ppq": [
+        1959652368442,
+        1959652368443
+      ],
+      "twice_median_ppq": [
+        3172141415191,
+        3172141415193
+      ]
+    },
+    "desktop": {
+      "max_ppq": [
+        2898863629556,
+        2898863629557
+      ],
+      "twice_median_ppq": [
+        4291933247693,
+        4291933247695
+      ]
+    },
+    "old": {
+      "max_ppq": [
+        472364149083736,
+        472364149083737
+      ],
+      "twice_median_ppq": [
+        331601704869549,
+        331601704869551
+      ]
+    },
+    "prefix_only": {
+      "max_ppq": [
+        19228296389787,
+        19228296389788
+      ],
+      "twice_median_ppq": [
+        15025263973839,
+        15025263973841
+      ]
+    }
+  },
+  "arbitrary_real_suffix": {
+    "better completion possible": 2,
+    "strict win": 48
+  },
+  "bf16_suffix": {
+    "better completion possible": 1,
+    "strict win": 49
+  },
+  "desktop_nearest_lanes": 2033,
+  "desktop_nearest_vectors": 0,
+  "exceptions": [
+    1644
+  ],
+  "n": 50,
+  "rows": [
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        5109595400968,
+        5109595400969
+      ],
+      "bf16_floor": [
+        1627650815110,
+        1627650815111
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2123062615926,
+        2123062615927
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 38,
+      "key": [
+        "initial",
+        "paired",
+        256,
+        2,
+        1,
+        16
+      ],
+      "line": 750,
+      "old": [
+        101524160574265,
+        101524160574266
+      ],
+      "prefix_only": [
+        4851231183640,
+        4851231183641
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        6564138032330,
+        6564138032331
+      ],
+      "bf16_floor": [
+        1620022047141,
+        1620022047142
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2502984168059,
+        2502984168060
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 36,
+      "key": [
+        "initial",
+        "paired",
+        256,
+        2,
+        2,
+        16
+      ],
+      "line": 756,
+      "old": [
+        106118802181031,
+        106118802181032
+      ],
+      "prefix_only": [
+        6373341299836,
+        6373341299837
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        5964599191258,
+        5964599191259
+      ],
+      "bf16_floor": [
+        1793273705325,
+        1793273705326
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2898863629556,
+        2898863629557
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 33,
+      "key": [
+        "initial",
+        "paired",
+        256,
+        5,
+        1,
+        16
+      ],
+      "line": 786,
+      "old": [
+        122579537133205,
+        122579537133206
+      ],
+      "prefix_only": [
+        5738968461541,
+        5738968461542
+      ],
+      "updated_prefix_words": 6
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        7542522280139,
+        7542522280140
+      ],
+      "bf16_floor": [
+        1538466114134,
+        1538466114135
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1964359613436,
+        1964359613437
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 38,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        0,
+        1,
+        16
+      ],
+      "line": 798,
+      "old": [
+        176473402344114,
+        176473402344115
+      ],
+      "prefix_only": [
+        7416584415514,
+        7416584415515
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        8217876491407,
+        8217876491408
+      ],
+      "bf16_floor": [
+        1739110479048,
+        1739110479049
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2075037027148,
+        2075037027149
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 40,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        0,
+        2,
+        16
+      ],
+      "line": 804,
+      "old": [
+        173544956725080,
+        173544956725081
+      ],
+      "prefix_only": [
+        8060891300321,
+        8060891300322
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        8540979760991,
+        8540979760992
+      ],
+      "bf16_floor": [
+        1559394114121,
+        1559394114122
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1893313130306,
+        1893313130307
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 42,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        1,
+        1,
+        16
+      ],
+      "line": 810,
+      "old": [
+        163395489430982,
+        163395489430983
+      ],
+      "prefix_only": [
+        8409505218046,
+        8409505218047
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        5739948124043,
+        5739948124044
+      ],
+      "bf16_floor": [
+        1644334457149,
+        1644334457150
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2158296895638,
+        2158296895639
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 45,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        1,
+        2,
+        16
+      ],
+      "line": 816,
+      "old": [
+        144968373158844,
+        144968373158845
+      ],
+      "prefix_only": [
+        5519498542607,
+        5519498542608
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        8227502340144,
+        8227502340145
+      ],
+      "bf16_floor": [
+        1672570425191,
+        1672570425192
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2353533944143,
+        2353533944144
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 44,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        2,
+        1,
+        16
+      ],
+      "line": 822,
+      "old": [
+        147805595123311,
+        147805595123312
+      ],
+      "prefix_only": [
+        8064437827670,
+        8064437827671
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        11223794101753,
+        11223794101754
+      ],
+      "bf16_floor": [
+        1756513657686,
+        1756513657687
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2113398794563,
+        2113398794564
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 43,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        2,
+        2,
+        16
+      ],
+      "line": 828,
+      "old": [
+        149413134358154,
+        149413134358155
+      ],
+      "prefix_only": [
+        11104912969865,
+        11104912969866
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        7894970245561,
+        7894970245562
+      ],
+      "bf16_floor": [
+        1834797992999,
+        1834797993000
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2222000656294,
+        2222000656295
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 44,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        3,
+        1,
+        16
+      ],
+      "line": 834,
+      "old": [
+        142836710912814,
+        142836710912815
+      ],
+      "prefix_only": [
+        7697598328106,
+        7697598328107
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        12529834628973,
+        12529834628974
+      ],
+      "bf16_floor": [
+        1718004769327,
+        1718004769328
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2191256734935,
+        2191256734936
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 37,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        3,
+        2,
+        16
+      ],
+      "line": 840,
+      "old": [
+        108305176562169,
+        108305176562170
+      ],
+      "prefix_only": [
+        12431297649981,
+        12431297649982
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        4609460484193,
+        4609460484194
+      ],
+      "bf16_floor": [
+        1578438397847,
+        1578438397848
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2021426154255,
+        2021426154256
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 44,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        4,
+        1,
+        16
+      ],
+      "line": 846,
+      "old": [
+        134335489145963,
+        134335489145964
+      ],
+      "prefix_only": [
+        4349431525252,
+        4349431525253
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        9190842811768,
+        9190842811769
+      ],
+      "bf16_floor": [
+        1492760491872,
+        1492760491873
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1718248350997,
+        1718248350998
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 51,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        4,
+        2,
+        16
+      ],
+      "line": 852,
+      "old": [
+        126001957190056,
+        126001957190057
+      ],
+      "prefix_only": [
+        9085189330259,
+        9085189330260
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        6837870026486,
+        6837870026487
+      ],
+      "bf16_floor": [
+        1398562058571,
+        1398562058572
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1773836169247,
+        1773836169248
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 48,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        5,
+        1,
+        16
+      ],
+      "line": 858,
+      "old": [
+        128638372785764,
+        128638372785765
+      ],
+      "prefix_only": [
+        6715739374100,
+        6715739374101
+      ],
+      "updated_prefix_words": 6
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        10850251559368,
+        10850251559369
+      ],
+      "bf16_floor": [
+        1546323305716,
+        1546323305717
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2321727944850,
+        2321727944851
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 43,
+      "key": [
+        "initial",
+        "paired",
+        512,
+        5,
+        2,
+        16
+      ],
+      "line": 864,
+      "old": [
+        119115686883186,
+        119115686883187
+      ],
+      "prefix_only": [
+        10744643444919,
+        10744643444920
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        9547334063230,
+        9547334063231
+      ],
+      "bf16_floor": [
+        1345322044019,
+        1345322044020
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2186587817708,
+        2186587817709
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 40,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        0,
+        1,
+        16
+      ],
+      "line": 1158,
+      "old": [
+        188681230676418,
+        188681230676419
+      ],
+      "prefix_only": [
+        9455693964175,
+        9455693964176
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        5320500462210,
+        5320500462211
+      ],
+      "bf16_floor": [
+        1947544517861,
+        1947544517862
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2745458714896,
+        2745458714897
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 36,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        0,
+        2,
+        16
+      ],
+      "line": 1164,
+      "old": [
+        167653667806348,
+        167653667806349
+      ],
+      "prefix_only": [
+        4959991503930,
+        4959991503931
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        3785740707299,
+        3785740707300
+      ],
+      "bf16_floor": [
+        1636166180220,
+        1636166180221
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2756344647097,
+        2756344647098
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 37,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        1,
+        1,
+        16
+      ],
+      "line": 1170,
+      "old": [
+        190968535553969,
+        190968535553970
+      ],
+      "prefix_only": [
+        3465289790780,
+        3465289790781
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        2655488927384,
+        2655488927385
+      ],
+      "bf16_floor": [
+        1548405337096,
+        1548405337097
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2196065780700,
+        2196065780701
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 35,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        1,
+        2,
+        16
+      ],
+      "line": 1176,
+      "old": [
+        184878355314703,
+        184878355314704
+      ],
+      "prefix_only": [
+        2289047597083,
+        2289047597084
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        10847110512617,
+        10847110512618
+      ],
+      "bf16_floor": [
+        1583365838823,
+        1583365838824
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2472005968006,
+        2472005968007
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 31,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        2,
+        1,
+        16
+      ],
+      "line": 1182,
+      "old": [
+        168045854727610,
+        168045854727611
+      ],
+      "prefix_only": [
+        10749053868390,
+        10749053868391
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        8334580913164,
+        8334580913165
+      ],
+      "bf16_floor": [
+        1545694030114,
+        1545694030115
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2140837290855,
+        2140837290856
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 38,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        2,
+        2,
+        16
+      ],
+      "line": 1188,
+      "old": [
+        149161411067636,
+        149161411067637
+      ],
+      "prefix_only": [
+        8203559107774,
+        8203559107775
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        3902597852551,
+        3902597852552
+      ],
+      "bf16_floor": [
+        1676022501917,
+        1676022501918
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2602461492799,
+        2602461492800
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 32,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        3,
+        1,
+        16
+      ],
+      "line": 1194,
+      "old": [
+        192060885146170,
+        192060885146171
+      ],
+      "prefix_only": [
+        3582637059273,
+        3582637059274
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        11371692465683,
+        11371692465684
+      ],
+      "bf16_floor": [
+        1710146580795,
+        1710146580796
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2725093047688,
+        2725093047689
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 39,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        3,
+        2,
+        16
+      ],
+      "line": 1200,
+      "old": [
+        179010482832867,
+        179010482832868
+      ],
+      "prefix_only": [
+        11270046361824,
+        11270046361825
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        5929403727209,
+        5929403727210
+      ],
+      "bf16_floor": [
+        1429428191671,
+        1429428191672
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2198121138875,
+        2198121138876
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 36,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        4,
+        1,
+        8
+      ],
+      "line": 1205,
+      "old": [
+        130682257243792,
+        130682257243793
+      ],
+      "prefix_only": [
+        5761001230648,
+        5761001230649
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        5167318500137,
+        5167318500138
+      ],
+      "bf16_floor": [
+        1885629281238,
+        1885629281239
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2893922241846,
+        2893922241847
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 29,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        4,
+        1,
+        16
+      ],
+      "line": 1206,
+      "old": [
+        283079234438201,
+        283079234438202
+      ],
+      "prefix_only": [
+        4825412911584,
+        4825412911585
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        9480017510328,
+        9480017510329
+      ],
+      "bf16_floor": [
+        1574795564359,
+        1574795564360
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2298299588407,
+        2298299588408
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 37,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        4,
+        2,
+        8
+      ],
+      "line": 1211,
+      "old": [
+        112437788321072,
+        112437788321073
+      ],
+      "prefix_only": [
+        9355928573653,
+        9355928573654
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        11966521123095,
+        11966521123096
+      ],
+      "bf16_floor": [
+        1490603700714,
+        1490603700715
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2519228497027,
+        2519228497028
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 35,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        4,
+        2,
+        16
+      ],
+      "line": 1212,
+      "old": [
+        259300800844949,
+        259300800844950
+      ],
+      "prefix_only": [
+        11879713854051,
+        11879713854052
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        13715769604575,
+        13715769604576
+      ],
+      "bf16_floor": [
+        1654183191446,
+        1654183191447
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2575648308240,
+        2575648308241
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 31,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        5,
+        1,
+        8
+      ],
+      "line": 1217,
+      "old": [
+        117080720532699,
+        117080720532700
+      ],
+      "prefix_only": [
+        13621449204151,
+        13621449204152
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        19268264155380,
+        19268264155381
+      ],
+      "bf16_floor": [
+        1379798146532,
+        1379798146533
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2127538132759,
+        2127538132760
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 37,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        5,
+        1,
+        16
+      ],
+      "line": 1218,
+      "old": [
+        242818596618093,
+        242818596618094
+      ],
+      "prefix_only": [
+        19228296389787,
+        19228296389788
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        6940570848783,
+        6940570848784
+      ],
+      "bf16_floor": [
+        1583085852177,
+        1583085852178
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2688542403729,
+        2688542403730
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 25,
+      "key": [
+        "plain",
+        "paired",
+        128,
+        5,
+        2,
+        16
+      ],
+      "line": 1224,
+      "old": [
+        221799061747426,
+        221799061747427
+      ],
+      "prefix_only": [
+        6788311999900,
+        6788311999901
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        8095404697422,
+        8095404697423
+      ],
+      "bf16_floor": [
+        1587515650570,
+        1587515650571
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1734918139543,
+        1734918139544
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 47,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        0,
+        1,
+        8
+      ],
+      "line": 1229,
+      "old": [
+        104777921857060,
+        104777921857061
+      ],
+      "prefix_only": [
+        7963520802785,
+        7963520802786
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        10190830285154,
+        10190830285155
+      ],
+      "bf16_floor": [
+        1842363723424,
+        1842363723425
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2163602960565,
+        2163602960566
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 45,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        0,
+        1,
+        16
+      ],
+      "line": 1230,
+      "old": [
+        227853740662555,
+        227853740662556
+      ],
+      "prefix_only": [
+        10052780892497,
+        10052780892498
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        5512255773294,
+        5512255773295
+      ],
+      "bf16_floor": [
+        1392313944153,
+        1392313944154
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2102229275614,
+        2102229275615
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 37,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        0,
+        2,
+        16
+      ],
+      "line": 1236,
+      "old": [
+        219723777889165,
+        219723777889166
+      ],
+      "prefix_only": [
+        5349337413449,
+        5349337413450
+      ],
+      "updated_prefix_words": 6
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        6820131433829,
+        6820131433830
+      ],
+      "bf16_floor": [
+        1612083309901,
+        1612083309902
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2155671160437,
+        2155671160438
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 40,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        1,
+        1,
+        8
+      ],
+      "line": 1241,
+      "old": [
+        129031879825299,
+        129031879825300
+      ],
+      "prefix_only": [
+        6646638039849,
+        6646638039850
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        8822261107644,
+        8822261107645
+      ],
+      "bf16_floor": [
+        1625769588806,
+        1625769588807
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1999307691389,
+        1999307691390
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 43,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        1,
+        1,
+        16
+      ],
+      "line": 1242,
+      "old": [
+        267680806032835,
+        267680806032836
+      ],
+      "prefix_only": [
+        8675656093472,
+        8675656093473
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        8475897391745,
+        8475897391746
+      ],
+      "bf16_floor": [
+        1619170514391,
+        1619170514392
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2383903004275,
+        2383903004276
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 35,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        1,
+        2,
+        8
+      ],
+      "line": 1247,
+      "old": [
+        111324795654451,
+        111324795654452
+      ],
+      "prefix_only": [
+        8328782610481,
+        8328782610482
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        13758205300993,
+        13758205300994
+      ],
+      "bf16_floor": [
+        1718689865786,
+        1718689865787
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2109397181813,
+        2109397181814
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 38,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        1,
+        2,
+        16
+      ],
+      "line": 1248,
+      "old": [
+        247126388392992,
+        247126388392993
+      ],
+      "prefix_only": [
+        13655945767377,
+        13655945767378
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        3124444098661,
+        3124444098662
+      ],
+      "bf16_floor": [
+        1498228570793,
+        1498228570794
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1787282021164,
+        1787282021165
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 42,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        2,
+        1,
+        16
+      ],
+      "line": 1254,
+      "old": [
+        183219011208390,
+        183219011208391
+      ],
+      "prefix_only": [
+        2791083244282,
+        2791083244283
+      ],
+      "updated_prefix_words": 6
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        8332950765954,
+        8332950765955
+      ],
+      "bf16_floor": [
+        1330850278855,
+        1330850278856
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1799453425759,
+        1799453425760
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 42,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        2,
+        2,
+        16
+      ],
+      "line": 1260,
+      "old": [
+        180741395385023,
+        180741395385024
+      ],
+      "prefix_only": [
+        8234290459811,
+        8234290459812
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        4996019673226,
+        4996019673227
+      ],
+      "bf16_floor": [
+        1959652368442,
+        1959652368443
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2342616880546,
+        2342616880547
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 38,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        3,
+        1,
+        16
+      ],
+      "line": 1266,
+      "old": [
+        197291355801490,
+        197291355801491
+      ],
+      "prefix_only": [
+        4709261620383,
+        4709261620384
+      ],
+      "updated_prefix_words": 6
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        6545103027000,
+        6545103027001
+      ],
+      "bf16_floor": [
+        1602006660793,
+        1602006660794
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2151095956838,
+        2151095956839
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 40,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        3,
+        2,
+        16
+      ],
+      "line": 1272,
+      "old": [
+        188047001327780,
+        188047001327781
+      ],
+      "prefix_only": [
+        6390661490136,
+        6390661490137
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        6778963166792,
+        6778963166793
+      ],
+      "bf16_floor": [
+        1708723275600,
+        1708723275601
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1953699419768,
+        1953699419769
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 43,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        4,
+        1,
+        16
+      ],
+      "line": 1278,
+      "old": [
+        195014607196617,
+        195014607196618
+      ],
+      "prefix_only": [
+        6575518526526,
+        6575518526527
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        13250859949636,
+        13250859949637
+      ],
+      "bf16_floor": [
+        1517013431311,
+        1517013431312
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1872174879174,
+        1872174879175
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 41,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        4,
+        2,
+        16
+      ],
+      "line": 1284,
+      "old": [
+        202215654721640,
+        202215654721641
+      ],
+      "prefix_only": [
+        13173190266861,
+        13173190266862
+      ],
+      "updated_prefix_words": 7
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        7739695893532,
+        7739695893533
+      ],
+      "bf16_floor": [
+        1560577245663,
+        1560577245664
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1804458615091,
+        1804458615092
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 43,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        5,
+        1,
+        16
+      ],
+      "line": 1290,
+      "old": [
+        158735694843913,
+        158735694843914
+      ],
+      "prefix_only": [
+        7608679558325,
+        7608679558326
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        8035416258044,
+        8035416258045
+      ],
+      "bf16_floor": [
+        1584625764621,
+        1584625764622
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1854091279293,
+        1854091279294
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 42,
+      "key": [
+        "plain",
+        "paired",
+        512,
+        5,
+        2,
+        16
+      ],
+      "line": 1296,
+      "old": [
+        162956995005115,
+        162956995005116
+      ],
+      "prefix_only": [
+        7907766650150,
+        7907766650151
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        4829169078737,
+        4829169078738
+      ],
+      "bf16_floor": [
+        1541258211897,
+        1541258211898
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1570258439775,
+        1570258439776
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 53,
+      "key": [
+        "two_cell",
+        "paired",
+        128,
+        3,
+        2,
+        16
+      ],
+      "line": 1632,
+      "old": [
+        116900644714839,
+        116900644714840
+      ],
+      "prefix_only": [
+        4614067449891,
+        4614067449892
+      ],
+      "updated_prefix_words": 8
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        2357683028116,
+        2357683028117
+      ],
+      "bf16_floor": [
+        1464882786915,
+        1464882786916
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1472020071288,
+        1472020071289
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 60,
+      "key": [
+        "two_cell",
+        "paired",
+        128,
+        4,
+        1,
+        8
+      ],
+      "line": 1637,
+      "old": [
+        144103128846103,
+        144103128846104
+      ],
+      "prefix_only": [
+        1878302131945,
+        1878302131946
+      ],
+      "updated_prefix_words": 6
+    },
+    {
+      "arbitrary_real_suffix": "better completion possible",
+      "best_completion": [
+        1212563110818,
+        1212563110819
+      ],
+      "bf16_floor": [
+        1208782197196,
+        1208782197197
+      ],
+      "bf16_suffix": "better completion possible",
+      "desktop": [
+        1239880509087,
+        1239880509088
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 56,
+      "key": [
+        "two_cell",
+        "paired",
+        128,
+        4,
+        2,
+        16
+      ],
+      "line": 1644,
+      "old": [
+        416922181509322,
+        416922181509323
+      ],
+      "prefix_only": [
+        398834066607,
+        398834066608
+      ],
+      "updated_prefix_words": 3
+    },
+    {
+      "arbitrary_real_suffix": "better completion possible",
+      "best_completion": [
+        2220002439342,
+        2220002439343
+      ],
+      "bf16_floor": [
+        1803429650262,
+        1803429650263
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        2003287082221,
+        2003287082222
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 50,
+      "key": [
+        "two_cell",
+        "paired",
+        512,
+        1,
+        1,
+        16
+      ],
+      "line": 1674,
+      "old": [
+        472364149083736,
+        472364149083737
+      ],
+      "prefix_only": [
+        1424697288070,
+        1424697288071
+      ],
+      "updated_prefix_words": 3
+    },
+    {
+      "arbitrary_real_suffix": "strict win",
+      "best_completion": [
+        2136026311759,
+        2136026311760
+      ],
+      "bf16_floor": [
+        1450696361137,
+        1450696361138
+      ],
+      "bf16_suffix": "strict win",
+      "desktop": [
+        1541889839028,
+        1541889839029
+      ],
+      "desktop_is_nearest": false,
+      "desktop_nearest_lanes": 54,
+      "key": [
+        "two_cell",
+        "paired",
+        512,
+        2,
+        2,
+        4
+      ],
+      "line": 1690,
+      "old": [
+        163948037063201,
+        163948037063202
+      ],
+      "prefix_only": [
+        1648537798884,
+        1648537798885
+      ],
+      "updated_prefix_words": 4
+    }
+  ]
+}

@@ -1,0 +1,1069 @@
+{
+  "controls": {
+    "budget_controls": 3456,
+    "mutations_rejected": 180,
+    "record": 1152
+  },
+  "count_proof": {
+    "factors": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      4,
+      11,
+      9,
+      13,
+      1,
+      8,
+      12,
+      10,
+      6,
+      2,
+      3,
+      5,
+      7,
+      1,
+      4,
+      3,
+      9,
+      6,
+      2,
+      8,
+      4,
+      5,
+      1,
+      11,
+      7,
+      3,
+      13
+    ],
+    "mass_identical": {
+      "Beam32": false,
+      "Deep32": false,
+      "Fold32": true,
+      "Lens32": true,
+      "Port32": true,
+      "Root32": true,
+      "Round32": false,
+      "Shelf32": false,
+      "Swift": false
+    },
+    "max_column": [
+      398,
+      477,
+      183,
+      183
+    ],
+    "max_count": 69,
+    "min_count": 3,
+    "moved": 1096,
+    "shift": 35,
+    "side_identical": {
+      "Beam32": false,
+      "Deep32": false,
+      "Fold32": true,
+      "Lens32": false,
+      "Port32": false,
+      "Root32": true,
+      "Round32": false,
+      "Shelf32": false,
+      "Swift": false
+    },
+    "total": 2048
+  },
+  "ledger_sha256": "6f32f738950b6f21d24bac51577f883e4eca448609d1d3b0fa91ca5479145336",
+  "records": {
+    "mass_no": {
+      "raw": "312241a415640af2287dfe3ce1b034de32554440292f1e5bdf554ef59698f762",
+      "raw_oracle": {
+        "coordinates_400": [
+          [
+            2347499889169916899687199247275465340299732538976454190025416776042381109899384523828961178478481067567409973612307070036,
+            2347499889169916899687199247275465340299732538976454190025416776042381109899384523828961178478481067567409973612307070037
+          ],
+          [
+            4613257812692820378606590780464319461566684701732969358241010131855227877004614267426057210872733,
+            4613257812692820378606590780464319461566684701732969358241010131855227877004614267426057210872734
+          ],
+          [
+            1467157756427688638851982532426152357046035206994648727503529091409582732168,
+            1467157756427688638851982532426152357046035206994648727503529091409582732169
+          ],
+          [
+            1470026099124805092019288862705268241085721966420734354245710566547807893151,
+            1470026099124805092019288862705268241085721966420734354245710566547807893152
+          ]
+        ],
+        "margin_256": [
+          -846445666,
+          -846445665
+        ],
+        "nearest": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "outcome": "IMPOSSIBLE",
+        "relative_margin_256": [
+          -1024199256,
+          -1024199255
+        ]
+      },
+      "readers": {
+        "Beam32": {
+          "changed": 30,
+          "credits": 5479,
+          "focus": [
+            "IMPOSSIBLE",
+            249,
+            330
+          ],
+          "packet": "042bc1fb2a5b7284d181cccdef26a9da29dc0ef76d803cc353b834f820d77ea0",
+          "pages": 32,
+          "peak": 253,
+          "votes": {
+            "IMPOSSIBLE": 2,
+            "YES": 30
+          }
+        },
+        "Deep32": {
+          "changed": 13,
+          "credits": 5423,
+          "focus": [
+            "HOLD",
+            221,
+            102
+          ],
+          "packet": "cf6fbc24d733f8fa75ce68c26e07d92971b6b4729a94b8cd4b629c0ea0360711",
+          "pages": 32,
+          "peak": 222,
+          "votes": {
+            "HOLD": 1,
+            "IMPOSSIBLE": 1,
+            "YES": 30
+          }
+        },
+        "Fold32": {
+          "changed": 13,
+          "credits": 5299,
+          "focus": [
+            "HOLD",
+            204,
+            102
+          ],
+          "packet": "f0b1435782f9db9af48b2282a394358c1d483a6dec2002d1f9a36187765068b8",
+          "pages": 32,
+          "peak": 205,
+          "votes": {
+            "HOLD": 1,
+            "IMPOSSIBLE": 1,
+            "YES": 30
+          }
+        },
+        "Lens32": {
+          "changed": 13,
+          "credits": 5302,
+          "focus": [
+            "HOLD",
+            204,
+            170
+          ],
+          "packet": "707a607ed786adccf1ee0514f8f98c19700dc3e374b6c90b3285bca59c3ca9d6",
+          "pages": 32,
+          "peak": 208,
+          "votes": {
+            "HOLD": 1,
+            "IMPOSSIBLE": 1,
+            "YES": 30
+          }
+        },
+        "Port32": {
+          "changed": 13,
+          "credits": 5270,
+          "focus": {
+            "attempts": 1,
+            "credits": 203,
+            "denied": null,
+            "negative": {
+              "cost": 203,
+              "impossible": false,
+              "rule": "least words or distance"
+            },
+            "opens": [],
+            "outcome": "HOLD",
+            "reason": "uncertain",
+            "status": "HOLD",
+            "table_bytes": 0,
+            "trace": [
+              {
+                "action": "refined",
+                "centers": [
+                  98036169698729599253334600316435020631407797901851275588144429382729,
+                  192658635630038791611916052200918927829761796,
+                  61271366804968240908366,
+                  61391154385238608462964
+                ],
+                "cost": 144,
+                "fraction": 226,
+                "mask": 0,
+                "negative": {
+                  "cost": 203,
+                  "impossible": false,
+                  "rule": "least words or distance"
+                },
+                "ok": false,
+                "radius": 2,
+                "words": [
+                  1,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "units": {
+              "Add": 33,
+              "BitAnd": 4,
+              "Compare": 18,
+              "FloorDiv": 0,
+              "LShift": 25,
+              "Mult": 34,
+              "RShift": 4,
+              "Sub": 26,
+              "USub": 0,
+              "abs": 12,
+              "bit_length": 4,
+              "isqrt": 0,
+              "max": 8,
+              "min": 1,
+              "rom": 0,
+              "wide": 0
+            },
+            "visits": [
+              1
+            ],
+            "words": []
+          },
+          "packet": "cb5c79d75ab058bbde0a89f29e708e364a4f77f7dc7c84b6d85df776d3a4d37b",
+          "pages": 32,
+          "peak": 207,
+          "votes": {
+            "HOLD": 1,
+            "IMPOSSIBLE": 1,
+            "YES": 30
+          }
+        },
+        "Root32": {
+          "changed": 13,
+          "credits": 5423,
+          "focus": [
+            "HOLD",
+            221,
+            19
+          ],
+          "packet": "6b59fa3d7ead033cf3a4bb83285d5158ca087e7583aef8a7b4bc7f3fd594aa36",
+          "pages": 32,
+          "peak": 222,
+          "votes": {
+            "HOLD": 1,
+            "IMPOSSIBLE": 1,
+            "YES": 30
+          }
+        },
+        "Round32": {
+          "changed": 28,
+          "credits": 5279,
+          "focus": [
+            "IMPOSSIBLE",
+            249,
+            330
+          ],
+          "packet": "45a91086791c0ee12438495b16892903b73496b834c590e0ae70c4fa01294aad",
+          "pages": 32,
+          "peak": 253,
+          "votes": {
+            "IMPOSSIBLE": 2,
+            "YES": 30
+          }
+        },
+        "Shelf32": {
+          "changed": 13,
+          "credits": 4773,
+          "focus": [
+            "IMPOSSIBLE",
+            244,
+            330
+          ],
+          "packet": "0d6a5f99fe9e356985b877750ce700612eb7dcdb0a772e6f0cc39451c11148de",
+          "pages": 32,
+          "peak": 248,
+          "votes": {
+            "IMPOSSIBLE": 2,
+            "YES": 30
+          }
+        },
+        "Swift": {
+          "changed": 13,
+          "credits": 236307,
+          "focus": [
+            "IMPOSSIBLE",
+            7452,
+            330
+          ],
+          "packet": "86d2d05ea5d3c537a4ba3eaae6a6392a1e6f435118cbf76155cc9d405d509c68",
+          "pages": 256,
+          "peak": 7456,
+          "votes": {
+            "IMPOSSIBLE": 2,
+            "YES": 30
+          }
+        }
+      }
+    },
+    "mass_yes": {
+      "raw": "773ee94659779ee3e2a4f4f58808b70eb597c5de46deb4075207410ce69566c8",
+      "raw_oracle": {
+        "coordinates_400": [
+          [
+            2347499889169916899687199247275465340299732538976454190025416776042382978948275057169802387165683642103910307365769149359,
+            2347499889169916899687199247275465340299732538976454190025416776042382978948275057169802387165683642103910307365769149360
+          ],
+          [
+            4613257812692820378606590780464319461566684701732969358241010131855231550020505061223308577927846,
+            4613257812692820378606590780464319461566684701732969358241010131855231550020505061223308577927847
+          ],
+          [
+            1467157756427688638851982532426152357046035206994648727503529091409583900300,
+            1467157756427688638851982532426152357046035206994648727503529091409583900301
+          ],
+          [
+            1470026099124805092019288862705268241085721966420734354245710566547809063567,
+            1470026099124805092019288862705268241085721966420734354245710566547809063568
+          ]
+        ],
+        "margin_256": [
+          829775351,
+          829775352
+        ],
+        "nearest": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "outcome": "YES",
+        "relative_margin_256": [
+          1004028175,
+          1004028176
+        ]
+      },
+      "readers": {
+        "Beam32": {
+          "changed": 30,
+          "credits": 5398,
+          "focus": [
+            "YES",
+            168,
+            330
+          ],
+          "packet": "7c9799edf31220ada697f6fced6109c97c26ca8a17ec615adf00832819fcb463",
+          "pages": 32,
+          "peak": 253,
+          "votes": {
+            "IMPOSSIBLE": 1,
+            "YES": 31
+          }
+        },
+        "Deep32": {
+          "changed": 13,
+          "credits": 5423,
+          "focus": [
+            "HOLD",
+            221,
+            102
+          ],
+          "packet": "143cfed4348498b7588700187f434c91eaa718dcde44d87050e6dee21666e992",
+          "pages": 32,
+          "peak": 222,
+          "votes": {
+            "HOLD": 1,
+            "IMPOSSIBLE": 1,
+            "YES": 30
+          }
+        },
+        "Fold32": {
+          "changed": 13,
+          "credits": 5299,
+          "focus": [
+            "HOLD",
+            204,
+            102
+          ],
+          "packet": "f0b1435782f9db9af48b2282a394358c1d483a6dec2002d1f9a36187765068b8",
+          "pages": 32,
+          "peak": 205,
+          "votes": {
+            "HOLD": 1,
+            "IMPOSSIBLE": 1,
+            "YES": 30
+          }
+        },
+        "Lens32": {
+          "changed": 13,
+          "credits": 5302,
+          "focus": [
+            "HOLD",
+            204,
+            170
+          ],
+          "packet": "707a607ed786adccf1ee0514f8f98c19700dc3e374b6c90b3285bca59c3ca9d6",
+          "pages": 32,
+          "peak": 208,
+          "votes": {
+            "HOLD": 1,
+            "IMPOSSIBLE": 1,
+            "YES": 30
+          }
+        },
+        "Port32": {
+          "changed": 13,
+          "credits": 5270,
+          "focus": {
+            "attempts": 1,
+            "credits": 203,
+            "denied": null,
+            "negative": {
+              "cost": 203,
+              "impossible": false,
+              "rule": "least words or distance"
+            },
+            "opens": [],
+            "outcome": "HOLD",
+            "reason": "uncertain",
+            "status": "HOLD",
+            "table_bytes": 0,
+            "trace": [
+              {
+                "action": "refined",
+                "centers": [
+                  98036169698729599253334600316435020631407797901851275588144429382729,
+                  192658635630038791611916052200918927829761796,
+                  61271366804968240908366,
+                  61391154385238608462964
+                ],
+                "cost": 144,
+                "fraction": 226,
+                "mask": 0,
+                "negative": {
+                  "cost": 203,
+                  "impossible": false,
+                  "rule": "least words or distance"
+                },
+                "ok": false,
+                "radius": 2,
+                "words": [
+                  1,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "units": {
+              "Add": 33,
+              "BitAnd": 4,
+              "Compare": 18,
+              "FloorDiv": 0,
+              "LShift": 25,
+              "Mult": 34,
+              "RShift": 4,
+              "Sub": 26,
+              "USub": 0,
+              "abs": 12,
+              "bit_length": 4,
+              "isqrt": 0,
+              "max": 8,
+              "min": 1,
+              "rom": 0,
+              "wide": 0
+            },
+            "visits": [
+              1
+            ],
+            "words": []
+          },
+          "packet": "cb5c79d75ab058bbde0a89f29e708e364a4f77f7dc7c84b6d85df776d3a4d37b",
+          "pages": 32,
+          "peak": 207,
+          "votes": {
+            "HOLD": 1,
+            "IMPOSSIBLE": 1,
+            "YES": 30
+          }
+        },
+        "Root32": {
+          "changed": 13,
+          "credits": 5423,
+          "focus": [
+            "HOLD",
+            221,
+            19
+          ],
+          "packet": "6b59fa3d7ead033cf3a4bb83285d5158ca087e7583aef8a7b4bc7f3fd594aa36",
+          "pages": 32,
+          "peak": 222,
+          "votes": {
+            "HOLD": 1,
+            "IMPOSSIBLE": 1,
+            "YES": 30
+          }
+        },
+        "Round32": {
+          "changed": 28,
+          "credits": 5198,
+          "focus": [
+            "YES",
+            168,
+            330
+          ],
+          "packet": "a3fbe25bb3421c984625ca886155fa92481c98aea2015f76d42df57c60d6e9d8",
+          "pages": 32,
+          "peak": 253,
+          "votes": {
+            "IMPOSSIBLE": 1,
+            "YES": 31
+          }
+        },
+        "Shelf32": {
+          "changed": 13,
+          "credits": 4692,
+          "focus": [
+            "YES",
+            163,
+            330
+          ],
+          "packet": "a75c07ed442d5a5849650f1c6655698baaf4bd3ddbed9e431a534974d48cc8c3",
+          "pages": 32,
+          "peak": 248,
+          "votes": {
+            "IMPOSSIBLE": 1,
+            "YES": 31
+          }
+        },
+        "Swift": {
+          "changed": 13,
+          "credits": 236226,
+          "focus": [
+            "YES",
+            7371,
+            330
+          ],
+          "packet": "a8991c6d5ec442c5bed07f07fe7cd45d148ef6b4da6472e85c72a0f27af885b9",
+          "pages": 256,
+          "peak": 7456,
+          "votes": {
+            "IMPOSSIBLE": 1,
+            "YES": 31
+          }
+        }
+      }
+    },
+    "side_no": {
+      "raw": "9f2af05d81810cfa73a39b41a4e28db9b16e657c9c5206c57e3d0b4ec8c4feec",
+      "raw_oracle": {
+        "coordinates_400": [
+          [
+            2347499889169916899687199247275465340299732538935657796672793725871926803952818712662812612489703870492627357807985629708,
+            2347499889169916899687199247275465340299732538935657796672793725871926803952818712662812612489703870492627357807985629709
+          ],
+          [
+            5488064951621119729728628175257381557068806364643778276730472822957318297229296828267670224332,
+            5488064951621119729728628175257381557068806364643778276730472822957318297229296828267670224333
+          ],
+          [
+            5713408361268032973047875733614487995404318904001821136954217840212817062,
+            5713408361268032973047875733614487995404318904001821136954217840212817063
+          ],
+          [
+            5713408361268032973047875733614487995404318904001821136954217840212817062,
+            5713408361268032973047875733614487995404318904001821136954217840212817063
+          ]
+        ],
+        "margin_256": [
+          -2806912,
+          -2806911
+        ],
+        "nearest": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "outcome": "IMPOSSIBLE",
+        "relative_margin_256": [
+          -3396363,
+          -3396362
+        ]
+      },
+      "readers": {
+        "Beam32": {
+          "changed": 30,
+          "credits": 5183,
+          "focus": [
+            "IMPOSSIBLE",
+            247,
+            330
+          ],
+          "packet": "a9c95a19bfba504d89ec37e20c1fed71379a9f766e6ef69f1ba333dff8a2e79a",
+          "pages": 32,
+          "peak": 247,
+          "votes": {
+            "IMPOSSIBLE": 1,
+            "YES": 31
+          }
+        },
+        "Deep32": {
+          "changed": 0,
+          "credits": 5187,
+          "focus": [
+            "HOLD",
+            223,
+            102
+          ],
+          "packet": "bb67902fb3c84ae20dfbdc0c8cd0a8f1caf9327d47ffcd7aa8cc4a4f6aefc0e9",
+          "pages": 32,
+          "peak": 223,
+          "votes": {
+            "HOLD": 1,
+            "YES": 31
+          }
+        },
+        "Fold32": {
+          "changed": 0,
+          "credits": 5061,
+          "focus": [
+            "HOLD",
+            205,
+            102
+          ],
+          "packet": "35504333ed9d34c58365418699891a9a65d8f135ece32c1e803fd955da872539",
+          "pages": 32,
+          "peak": 205,
+          "votes": {
+            "HOLD": 1,
+            "YES": 31
+          }
+        },
+        "Lens32": {
+          "changed": 0,
+          "credits": 5059,
+          "focus": [
+            "HOLD",
+            204,
+            170
+          ],
+          "packet": "8f6895898a29640e8455235b2eed942adb08bce857670340c84b0e7b16215bb7",
+          "pages": 32,
+          "peak": 204,
+          "votes": {
+            "HOLD": 1,
+            "YES": 31
+          }
+        },
+        "Port32": {
+          "changed": 0,
+          "credits": 5027,
+          "focus": {
+            "attempts": 1,
+            "credits": 203,
+            "denied": null,
+            "negative": {
+              "cost": 203,
+              "impossible": false,
+              "rule": "least words or distance"
+            },
+            "opens": [],
+            "outcome": "HOLD",
+            "reason": "uncertain",
+            "status": "HOLD",
+            "table_bytes": 0,
+            "trace": [
+              {
+                "action": "refined",
+                "centers": [
+                  98036169698729599253334600316435020631407797900147538706083011815956,
+                  229192286396668153102802443813500021115335,
+                  238603066286607511828,
+                  238603066286607511828
+                ],
+                "cost": 144,
+                "fraction": 226,
+                "mask": 0,
+                "negative": {
+                  "cost": 203,
+                  "impossible": false,
+                  "rule": "least words or distance"
+                },
+                "ok": false,
+                "radius": 2,
+                "words": [
+                  1,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "units": {
+              "Add": 33,
+              "BitAnd": 4,
+              "Compare": 18,
+              "FloorDiv": 0,
+              "LShift": 25,
+              "Mult": 34,
+              "RShift": 4,
+              "Sub": 26,
+              "USub": 0,
+              "abs": 12,
+              "bit_length": 4,
+              "isqrt": 0,
+              "max": 8,
+              "min": 1,
+              "rom": 0,
+              "wide": 0
+            },
+            "visits": [
+              1
+            ],
+            "words": []
+          },
+          "packet": "6783d2733d2b9141bd43e59cd5119fce9f84fa7778505ad0c8682ebccbf252c4",
+          "pages": 32,
+          "peak": 203,
+          "votes": {
+            "HOLD": 1,
+            "YES": 31
+          }
+        },
+        "Root32": {
+          "changed": 0,
+          "credits": 5187,
+          "focus": [
+            "HOLD",
+            223,
+            19
+          ],
+          "packet": "4ec0e68429311eee9db612dc88a7b2a17faf846630f04c7e0d72fec0d89895b7",
+          "pages": 32,
+          "peak": 223,
+          "votes": {
+            "HOLD": 1,
+            "YES": 31
+          }
+        },
+        "Round32": {
+          "changed": 24,
+          "credits": 5063,
+          "focus": [
+            "IMPOSSIBLE",
+            247,
+            330
+          ],
+          "packet": "4ca1666f246c16d83400d0624ba044164730f12e0de6d96b9b2431cdf6d2a052",
+          "pages": 32,
+          "peak": 247,
+          "votes": {
+            "IMPOSSIBLE": 1,
+            "YES": 31
+          }
+        },
+        "Shelf32": {
+          "changed": 0,
+          "credits": 4573,
+          "focus": [
+            "IMPOSSIBLE",
+            242,
+            330
+          ],
+          "packet": "ff1428a0ca904eb4d473ac7cf2f669c2e1a9b6902f7c09513fc051c113a3686c",
+          "pages": 32,
+          "peak": 242,
+          "votes": {
+            "IMPOSSIBLE": 1,
+            "YES": 31
+          }
+        },
+        "Swift": {
+          "changed": 0,
+          "credits": 236093,
+          "focus": [
+            "IMPOSSIBLE",
+            7450,
+            330
+          ],
+          "packet": "507c09b306b9679c81e9eae40719bfeac14d2e6aa018927ad181130f897e71af",
+          "pages": 256,
+          "peak": 7450,
+          "votes": {
+            "IMPOSSIBLE": 1,
+            "YES": 31
+          }
+        }
+      }
+    },
+    "side_yes": {
+      "raw": "c090d623e331ca445f82d86b873010f449e193acf0856186ce63d3ff8dd6c2fb",
+      "raw_oracle": {
+        "coordinates_400": [
+          [
+            2347499889169916899687199247275465340299732538935657796672793725871926803952818712662812612489703870492627357807985629708,
+            2347499889169916899687199247275465340299732538935657796672793725871926803952818712662812612489703870492627357807985629709
+          ],
+          [
+            5488064951621119729567694930972713817683381927194143575044970849428845437318748933061617644296,
+            5488064951621119729567694930972713817683381927194143575044970849428845437318748933061617644297
+          ],
+          [
+            5713408361268032973047875733614487995404318904001821136954217840212817062,
+            5713408361268032973047875733614487995404318904001821136954217840212817063
+          ],
+          [
+            5713408361268032973047875733614487995404318904001821136954217840212817062,
+            5713408361268032973047875733614487995404318904001821136954217840212817063
+          ]
+        ],
+        "margin_256": [
+          229863,
+          229864
+        ],
+        "nearest": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "outcome": "YES",
+        "relative_margin_256": [
+          278134,
+          278135
+        ]
+      },
+      "readers": {
+        "Beam32": {
+          "changed": 30,
+          "credits": 5102,
+          "focus": [
+            "YES",
+            166,
+            330
+          ],
+          "packet": "b5df4e9a10330e339ecb4a037357951b9cbc46756b6f8fb60657c8f8c3ccf1a7",
+          "pages": 32,
+          "peak": 166,
+          "votes": {
+            "YES": 32
+          }
+        },
+        "Deep32": {
+          "changed": 0,
+          "credits": 5187,
+          "focus": [
+            "HOLD",
+            223,
+            102
+          ],
+          "packet": "79e03fba97458ed79b24422685a9722ea9accef41b1baeb9c8254dfca6cf84bc",
+          "pages": 32,
+          "peak": 223,
+          "votes": {
+            "HOLD": 1,
+            "YES": 31
+          }
+        },
+        "Fold32": {
+          "changed": 0,
+          "credits": 5061,
+          "focus": [
+            "HOLD",
+            205,
+            102
+          ],
+          "packet": "35504333ed9d34c58365418699891a9a65d8f135ece32c1e803fd955da872539",
+          "pages": 32,
+          "peak": 205,
+          "votes": {
+            "HOLD": 1,
+            "YES": 31
+          }
+        },
+        "Lens32": {
+          "changed": 0,
+          "credits": 5059,
+          "focus": [
+            "HOLD",
+            204,
+            170
+          ],
+          "packet": "65c9e18f993b4759ff9c8deb898d0957a6029d10d76b07cf75049c50a3658470",
+          "pages": 32,
+          "peak": 204,
+          "votes": {
+            "HOLD": 1,
+            "YES": 31
+          }
+        },
+        "Port32": {
+          "changed": 0,
+          "credits": 5027,
+          "focus": {
+            "attempts": 1,
+            "credits": 203,
+            "denied": null,
+            "negative": {
+              "cost": 203,
+              "impossible": false,
+              "rule": "least words or distance"
+            },
+            "opens": [],
+            "outcome": "HOLD",
+            "reason": "uncertain",
+            "status": "HOLD",
+            "table_bytes": 0,
+            "trace": [
+              {
+                "action": "refined",
+                "centers": [
+                  98036169698729599253334600316435020631407797900147538706083011815956,
+                  229192286396668153096081557938426482484911,
+                  238603066286607511828,
+                  238603066286607511828
+                ],
+                "cost": 144,
+                "fraction": 226,
+                "mask": 0,
+                "negative": {
+                  "cost": 203,
+                  "impossible": false,
+                  "rule": "least words or distance"
+                },
+                "ok": false,
+                "radius": 2,
+                "words": [
+                  1,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "units": {
+              "Add": 33,
+              "BitAnd": 4,
+              "Compare": 18,
+              "FloorDiv": 0,
+              "LShift": 25,
+              "Mult": 34,
+              "RShift": 4,
+              "Sub": 26,
+              "USub": 0,
+              "abs": 12,
+              "bit_length": 4,
+              "isqrt": 0,
+              "max": 8,
+              "min": 1,
+              "rom": 0,
+              "wide": 0
+            },
+            "visits": [
+              1
+            ],
+            "words": []
+          },
+          "packet": "f8475d863103b299bd56ef28f8bf012993f523461d4aade07bac1ce0fcc70621",
+          "pages": 32,
+          "peak": 203,
+          "votes": {
+            "HOLD": 1,
+            "YES": 31
+          }
+        },
+        "Root32": {
+          "changed": 0,
+          "credits": 5187,
+          "focus": [
+            "HOLD",
+            223,
+            19
+          ],
+          "packet": "4ec0e68429311eee9db612dc88a7b2a17faf846630f04c7e0d72fec0d89895b7",
+          "pages": 32,
+          "peak": 223,
+          "votes": {
+            "HOLD": 1,
+            "YES": 31
+          }
+        },
+        "Round32": {
+          "changed": 24,
+          "credits": 4982,
+          "focus": [
+            "YES",
+            166,
+            330
+          ],
+          "packet": "1cd9c4cff4b22680509d2fda26430d852ef1100e46de681d3fb040b7d539b587",
+          "pages": 32,
+          "peak": 166,
+          "votes": {
+            "YES": 32
+          }
+        },
+        "Shelf32": {
+          "changed": 0,
+          "credits": 4492,
+          "focus": [
+            "YES",
+            161,
+            330
+          ],
+          "packet": "9e5ec8b5aea63ca3497bb9727377e4a4d31e33a4d60098cace639f97d808c258",
+          "pages": 32,
+          "peak": 161,
+          "votes": {
+            "YES": 32
+          }
+        },
+        "Swift": {
+          "changed": 0,
+          "credits": 236012,
+          "focus": [
+            "YES",
+            7369,
+            330
+          ],
+          "packet": "741b84d8b1fa091ad5b90827f13556aae376211897f957715b67e8c5fa147772",
+          "pages": 256,
+          "peak": 7381,
+          "votes": {
+            "YES": 32
+          }
+        }
+      }
+    }
+  },
+  "roms": {
+    "Beam32": "2f0935e103089d3eaf54a7c1a6303b0d0658f716ca7786799bcdfbd725f237a0",
+    "Deep32": "2e9e5b4c16f55e3ddcce863e36c3f04b51d2c5c4c88ff4417c87ff7e3afca97b",
+    "Fold32": "2e9e5b4c16f55e3ddcce863e36c3f04b51d2c5c4c88ff4417c87ff7e3afca97b",
+    "Lens32": "2f0935e103089d3eaf54a7c1a6303b0d0658f716ca7786799bcdfbd725f237a0",
+    "Port32": "2f0935e103089d3eaf54a7c1a6303b0d0658f716ca7786799bcdfbd725f237a0",
+    "Root32": "2e9e5b4c16f55e3ddcce863e36c3f04b51d2c5c4c88ff4417c87ff7e3afca97b",
+    "Round32": "2f0935e103089d3eaf54a7c1a6303b0d0658f716ca7786799bcdfbd725f237a0",
+    "Shelf32": "2f0935e103089d3eaf54a7c1a6303b0d0658f716ca7786799bcdfbd725f237a0",
+    "Swift": "1814aeb35b897f1d052e9d3be8ceaae8674d696b89c2759bc264c4b1da2855b1"
+  },
+  "status": "PASS"
+}

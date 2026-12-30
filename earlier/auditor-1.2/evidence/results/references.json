@@ -1,0 +1,981 @@
+{
+  "grid": {
+    "cases": 4896,
+    "counts": {
+      "certificate FAIL": 4356,
+      "certificate HOLD": 456,
+      "certificate PASS": 84,
+      "certified": 30,
+      "reference FAIL": 3456,
+      "reference HOLD": 768,
+      "reference NOT APPLICABLE": 384,
+      "reference PASS": 288,
+      "retained_extra_field_conflicts": 36,
+      "retained_known_conflicts": 36
+    },
+    "levels": {
+      "capture": [
+        "same",
+        "missing",
+        "wrong",
+        "extra"
+      ],
+      "heads": [
+        "q0",
+        "q1",
+        "q4"
+      ],
+      "proofs": [
+        "exact",
+        "omitted",
+        "null",
+        "string",
+        "empty",
+        "edited",
+        "wrong_head",
+        "resealed_bad_math"
+      ],
+      "references": [
+        "wide",
+        "above",
+        "below",
+        "wide_integer",
+        "inverted",
+        "negative",
+        "negative_zero",
+        "padded",
+        "reducible",
+        "denominator_zero",
+        "unicode",
+        "extra",
+        "boolean",
+        "too_long",
+        "object",
+        "null",
+        "omitted"
+      ],
+      "registrations": [
+        "legacy optional",
+        "native optional",
+        "native required"
+      ]
+    },
+    "matched": 4896,
+    "mismatches": [],
+    "probes_sha256": "fd9946f49dccc838df917751b40fd2dcf58894cef1c8663bb978c41bd868cd42"
+  },
+  "historical_and_native": [
+    {
+      "actual": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "fea11a2b2c6534b061a311e64e67589890908e7fa1aba33b500a293ef5449676",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "head": "q0",
+      "id": "lantern/1.1.q0.wide.proof",
+      "pass": true,
+      "proof_kind": "budget",
+      "proof_present": true,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "PASS"
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "fea11a2b2c6534b061a311e64e67589890908e7fa1aba33b500a293ef5449676",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "head": "q0",
+      "id": "lantern/1.1.q0.wide.none",
+      "pass": true,
+      "proof_kind": "budget",
+      "proof_present": false,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "HOLD"
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "49fb4decb8fc2fc120e56018a4800872e744868202f1617e97186efb2055ba83",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q0",
+      "id": "lantern/1.1.q0.conflict.proof",
+      "pass": true,
+      "proof_kind": "budget",
+      "proof_present": true,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "FAIL"
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "49fb4decb8fc2fc120e56018a4800872e744868202f1617e97186efb2055ba83",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q0",
+      "id": "lantern/1.1.q0.conflict.none",
+      "pass": true,
+      "proof_kind": "budget",
+      "proof_present": false,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "HOLD"
+    },
+    {
+      "actual": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "95b3b53d5b2df75b9c63e2e72ee5b393aa35fc39ee3b7975056868d8d7acbaed",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "head": "q1",
+      "id": "lantern/1.1.q1.wide.proof",
+      "pass": true,
+      "proof_kind": "direct",
+      "proof_present": true,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "PASS"
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "95b3b53d5b2df75b9c63e2e72ee5b393aa35fc39ee3b7975056868d8d7acbaed",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "head": "q1",
+      "id": "lantern/1.1.q1.wide.none",
+      "pass": true,
+      "proof_kind": "direct",
+      "proof_present": false,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "HOLD"
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "8abb70ee55552d131464e18f8a4d0e7b4d3df2158d576de29108f4ecf8fc6c46",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q1",
+      "id": "lantern/1.1.q1.conflict.proof",
+      "pass": true,
+      "proof_kind": "direct",
+      "proof_present": true,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "FAIL"
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "8abb70ee55552d131464e18f8a4d0e7b4d3df2158d576de29108f4ecf8fc6c46",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q1",
+      "id": "lantern/1.1.q1.conflict.none",
+      "pass": true,
+      "proof_kind": "direct",
+      "proof_present": false,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "HOLD"
+    },
+    {
+      "actual": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "5849ea164787e2b9da96da6253cba2892e087473235ee55d67e60898b8a3fa4e",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "head": "q4",
+      "id": "lantern/1.1.q4.wide.proof",
+      "pass": true,
+      "proof_kind": "finite",
+      "proof_present": true,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "PASS"
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "5849ea164787e2b9da96da6253cba2892e087473235ee55d67e60898b8a3fa4e",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "head": "q4",
+      "id": "lantern/1.1.q4.wide.none",
+      "pass": true,
+      "proof_kind": "finite",
+      "proof_present": false,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "HOLD"
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "16fc08cc73bee0b1878ff34706f2e3b4d9cb246513125dc9dadcc28a92a2ca5d",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q4",
+      "id": "lantern/1.1.q4.conflict.proof",
+      "pass": true,
+      "proof_kind": "finite",
+      "proof_present": true,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "FAIL"
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "16fc08cc73bee0b1878ff34706f2e3b4d9cb246513125dc9dadcc28a92a2ca5d",
+        "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q4",
+      "id": "lantern/1.1.q4.conflict.none",
+      "pass": true,
+      "proof_kind": "finite",
+      "proof_present": false,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.1",
+      "v11_recorded": "HOLD"
+    },
+    {
+      "actual": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "3f2ab8578adfa7965b50dfbec5cae47040f3e65a360d7264d5622a7b51f39b4a",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "head": "q0",
+      "id": "lantern/1.2.q0.wide.proof",
+      "pass": true,
+      "proof_kind": "budget",
+      "proof_present": true,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "3f2ab8578adfa7965b50dfbec5cae47040f3e65a360d7264d5622a7b51f39b4a",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "head": "q0",
+      "id": "lantern/1.2.q0.wide.none",
+      "pass": true,
+      "proof_kind": "budget",
+      "proof_present": false,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "efed0bc7a250bbf31c5c29fa384c7c361345677bac9920dc3d717bceb93e3eca",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q0",
+      "id": "lantern/1.2.q0.conflict.proof",
+      "pass": true,
+      "proof_kind": "budget",
+      "proof_present": true,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "efed0bc7a250bbf31c5c29fa384c7c361345677bac9920dc3d717bceb93e3eca",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q0",
+      "id": "lantern/1.2.q0.conflict.none",
+      "pass": true,
+      "proof_kind": "budget",
+      "proof_present": false,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    },
+    {
+      "actual": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "3f2ab8578adfa7965b50dfbec5cae47040f3e65a360d7264d5622a7b51f39b4a",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "head": "q1",
+      "id": "lantern/1.2.q1.wide.proof",
+      "pass": true,
+      "proof_kind": "direct",
+      "proof_present": true,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "3f2ab8578adfa7965b50dfbec5cae47040f3e65a360d7264d5622a7b51f39b4a",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "head": "q1",
+      "id": "lantern/1.2.q1.wide.none",
+      "pass": true,
+      "proof_kind": "direct",
+      "proof_present": false,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "5aa7ab7c04d608a6d97bdecc11af8b759203880719986838eb348c7980558efe",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q1",
+      "id": "lantern/1.2.q1.conflict.proof",
+      "pass": true,
+      "proof_kind": "direct",
+      "proof_present": true,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "5aa7ab7c04d608a6d97bdecc11af8b759203880719986838eb348c7980558efe",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "242587/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q1",
+      "id": "lantern/1.2.q1.conflict.none",
+      "pass": true,
+      "proof_kind": "direct",
+      "proof_present": false,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    },
+    {
+      "actual": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "3f2ab8578adfa7965b50dfbec5cae47040f3e65a360d7264d5622a7b51f39b4a",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS"
+      },
+      "head": "q4",
+      "id": "lantern/1.2.q4.wide.proof",
+      "pass": true,
+      "proof_kind": "finite",
+      "proof_present": true,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "anchors": {
+        "observer.json": "3f2ab8578adfa7965b50dfbec5cae47040f3e65a360d7264d5622a7b51f39b4a",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "HOLD",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "PASS"
+      },
+      "head": "q4",
+      "id": "lantern/1.2.q4.wide.none",
+      "pass": true,
+      "proof_kind": "finite",
+      "proof_present": false,
+      "reason": "contains actual error",
+      "reference": [
+        "0",
+        "10"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "85b4bc6ba65acca0e2ff9e1f585e5a556616ea0f42aeefc21ba849be2c4fca4e",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q4",
+      "id": "lantern/1.2.q4.conflict.proof",
+      "pass": true,
+      "proof_kind": "finite",
+      "proof_present": true,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    },
+    {
+      "actual": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "anchors": {
+        "observer.json": "85b4bc6ba65acca0e2ff9e1f585e5a556616ea0f42aeefc21ba849be2c4fca4e",
+        "plan.json": "76cbb28f005c8f393b459378290a71865957e80e39976f77bc82bb75dc212d87"
+      },
+      "expected": {
+        "accepted": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "error2": "249531/51380224",
+        "numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL"
+      },
+      "head": "q4",
+      "id": "lantern/1.2.q4.conflict.none",
+      "pass": true,
+      "proof_kind": "finite",
+      "proof_present": false,
+      "reason": "actual error below lower endpoint",
+      "reference": [
+        "1000",
+        "1000"
+      ],
+      "schema": "lantern/1.2",
+      "v11_recorded": null
+    }
+  ]
+}

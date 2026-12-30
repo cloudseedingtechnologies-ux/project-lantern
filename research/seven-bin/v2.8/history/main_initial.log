@@ -1,0 +1,15 @@
+main 0
+main 1000
+main 2000
+main 3000
+main 4000
+Traceback (most recent call last):
+  File "./replay.py", line 127, in <module>
+    if __name__=='__main__':run(sys.argv[1],sys.argv[2])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "./replay.py", line 96, in run
+    need(route.startswith('pin') or (w,p,its)==(w0,p0,it0),'common path')
+  File "./signed.py", line 13, in need
+    if not b:raise ArithmeticError(why)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+ArithmeticError: common path

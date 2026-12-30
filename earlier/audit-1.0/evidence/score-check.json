@@ -1,0 +1,78 @@
+{
+  "alternate_signed_profiles": {
+    "2": {
+      "actual": 614,
+      "gate": 142,
+      "robust": 268,
+      "rows": 4860,
+      "sharp": 268
+    },
+    "3": {
+      "actual": 412,
+      "gate": 74,
+      "robust": 86,
+      "rows": 4860,
+      "sharp": 86
+    },
+    "4": {
+      "actual": 94,
+      "gate": 30,
+      "robust": 30,
+      "rows": 2430,
+      "sharp": 30
+    }
+  },
+  "binary": {
+    "2": {
+      "actual": 685,
+      "classes": 1148,
+      "gate": 60,
+      "mass": 280,
+      "mass_nonrobust": 60,
+      "mass_unsafe": 55,
+      "mixed": 125,
+      "robust": 560,
+      "rows": 1568,
+      "sharp": 560
+    },
+    "3": {
+      "actual": 1170,
+      "gate": 10,
+      "robust": 380,
+      "rows": 3136,
+      "sharp": 380
+    },
+    "4": {
+      "actual": 970,
+      "gate": 0,
+      "robust": 120,
+      "rows": 3920,
+      "sharp": 120
+    }
+  },
+  "canonical_sha256": "a37252e88ef2a7d77d080893559e150a0822e71698a0e2229a88572f03e62a0e",
+  "rounded_centroid": {
+    "actual_relative_error": "57/569",
+    "actual_y": "569/512",
+    "guarded": "decline",
+    "mean": "313/256",
+    "nearest_even_bf16": "39/32",
+    "proxy_relative_error": "7/71",
+    "proxy_y": "71/64",
+    "unguarded": "false acceptance"
+  },
+  "square": {
+    "comparisons": 45600,
+    "limit": 32000000,
+    "ordered_page_pairs": 9025,
+    "pages": 95,
+    "witness_scores": [
+      4569872,
+      4569872,
+      27176720,
+      27176720,
+      30479360,
+      30479360
+    ]
+  }
+}

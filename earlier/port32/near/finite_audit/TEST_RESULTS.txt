@@ -1,0 +1,13 @@
+Python 3.12.14 platform linux affinity [2] nice 19
+test_all_bf16_midpoints (__main__.ScalarAudit.test_all_bf16_midpoints) ... ok
+test_margin_constants (__main__.ScalarAudit.test_margin_constants) ... ok
+test_raw_packet_and_mask_rejections (__main__.ScalarAudit.test_raw_packet_and_mask_rejections) ... ok
+test_rom_all_decimal_floors_and_corruptions (__main__.ScalarAudit.test_rom_all_decimal_floors_and_corruptions) ... ok
+test_true_boxes_decimal_and_boundary_cases (__main__.ScalarAudit.test_true_boxes_decimal_and_boundary_cases) ... ok
+test_votes_and_thresholds (__main__.ScalarAudit.test_votes_and_thresholds) ... ok
+test_zero_and_extremes (__main__.ScalarAudit.test_zero_and_extremes) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 4.908s
+
+OK

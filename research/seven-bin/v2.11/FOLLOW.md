@@ -1,0 +1,3 @@
+# Frozen follow-up
+
+The trial at DRAW is complete. Its 790 holds motivated an exploratory wide-weight method using three limbs. It cleared all 790 retrospectively in probe.py. Do not replace the first scores. Freeze limbs.py and the new capture before a second seed. Compare Zoom and the first v2.11 Tangent with the new three-limb method on every request, even if previously seen. Use a separate input author without scores. Record duplicate and overlap counts, no filtering. Inherited large-tick routes, exact same contract and budget. Compare all proposed words to a direct and a separate Euler reader. Verification and all offline reference divisions are outside the one-query online charges. Keep failed attempts and certify no unresolved proposals.

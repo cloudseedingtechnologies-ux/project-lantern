@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "lantern-six-stars-signed-box-v1",
+  "claimText": "All 2839 main decisions match the direct exact corner maxima with at most 15 live search prefixes. The six v1.2 profiles have not been replayed.",
+  "cutoffDate": "2026-12-27",
+  "resultKind": "BENCHMARK",
+  "scope": "FINITE_INSTANCE",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "[private source]"
+  ],
+  "statement": {
+    "informal": "Exact integer affine residual and scalar credit, independent signs, n=1..16 and d=1..64. Compare the Euclidean norm after checking minimum scalar credit.",
+    "formalArtifact": null,
+    "statementHash": null,
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "AI-generated reasoning, independent code paths, internal reviewers and CPU tests on one shared host. No external crew dispatch or training-overlap audit.",
+    "humanInputs": [
+      "Cloud Seeder requested independent investigation of six remaining safe cases under a 256-state budget."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Conditional signed-box derivations and finite exact tests. No historical six-row, V72 performance, or novelty claim.",
+  "unresolvedGates": [
+    "Original v1.2 input export and normalization",
+    "Original six-row comparison",
+    "Independent host verification",
+    "Production arithmetic and costs"
+  ],
+  "decision": "HOLD"
+}

@@ -1,0 +1,74 @@
+{
+  "Root32": {
+    "calls": 256,
+    "prep": 5548,
+    "gate": 31892,
+    "negative": 732,
+    "total": 38172,
+    "wide": 0
+  },
+  "Deep32": {
+    "calls": 256,
+    "prep": 5548,
+    "gate": 31892,
+    "negative": 713,
+    "total": 38153,
+    "wide": 0
+  },
+  "Fold32": {
+    "calls": 256,
+    "prep": 4546,
+    "gate": 31892,
+    "negative": 713,
+    "total": 37151,
+    "wide": 0
+  },
+  "Lens32": {
+    "calls": 256,
+    "prep": 4203,
+    "gate": 32154,
+    "negative": 891,
+    "total": 37248,
+    "wide": 220
+  },
+  "Beam32": {
+    "calls": 256,
+    "prep": 4505,
+    "gate": 32545,
+    "negative": 891,
+    "total": 37941,
+    "wide": 490
+  },
+  "Round32": {
+    "calls": 256,
+    "prep": 3751,
+    "gate": 32505,
+    "negative": 891,
+    "total": 37147,
+    "wide": 490
+  },
+  "Shelf32": {
+    "calls": 256,
+    "prep": 0,
+    "gate": 32694,
+    "negative": 891,
+    "total": 33585,
+    "wide": 490
+  },
+  "Swift": {
+    "calls": 256,
+    "prep": 885968,
+    "gate": 39260,
+    "negative": 1107,
+    "total": 926335,
+    "wide": 68413
+  },
+  "Port32": {
+    "calls": 256,
+    "prep": 3947,
+    "gate": 32154,
+    "negative": 891,
+    "total": 36992,
+    "wide": 220
+  }
+}

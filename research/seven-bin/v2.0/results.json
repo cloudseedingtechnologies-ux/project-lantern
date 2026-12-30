@@ -1,0 +1,34 @@
+{
+  "arithmetic": {
+    "binary64_naive": 0.0,
+    "division_operand_bits": 471,
+    "exact_variance": "2^-106",
+    "integer_checks": 105633,
+    "scatter_bits": 265,
+    "squared_terms_bits": 470,
+    "unsigned_product_bits": 940
+  },
+  "group_example": {
+    "added": 87,
+    "lost": 0,
+    "neither": 705,
+    "new_pass": 287,
+    "old_pass": 200,
+    "total": 992
+  },
+  "moment_grid": {
+    "added": 839,
+    "lost": 0,
+    "neither": 2745,
+    "new_pass": 1351,
+    "old_pass": 512,
+    "total": 4096
+  },
+  "singleton_refinement": {
+    "added": 124,
+    "lost": 0,
+    "new_pass": 430,
+    "old_pass": 306,
+    "total": 2250
+  }
+}

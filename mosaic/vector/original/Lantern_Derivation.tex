@@ -1,0 +1,115 @@
+% Companion to Lantern_Equation_Card.tex
+\documentclass[12pt]{article}
+\usepackage[a4paper,margin=19mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{teal}{HTML}{006A63}
+\definecolor{ink}{HTML}{12232A}
+\linespread{1.08}\color{ink}\pagestyle{empty}\raggedright
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\nn}[1]{\lVert#1\rVert}
+\newcommand{\K}{\mathcal K}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries PROJECT LANTERN\quad /\quad CONSTELLATION CREW\hfill #1 / 02}\par
+{\LARGE\bfseries #2}\par\smallskip{\color{teal}\hrule}\vspace{5pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\color{teal}\large\bfseries #1}\par\nopagebreak}
+\begin{document}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}
+\hd{01}{From retrieval to a dense reference}
+The retrieval policy can choose any nonempty set $A$. Deduplicate local and retrieved tokens, then
+partition every other eligible token into disjoint pages. Fix one query and one head. All norms are
+Euclidean. The target $y$ uses the original query, keys, positions and values. The candidate $z$ is the
+actual finite vector after conversion to the output format. Squaring and expanding gives
+\[
+\nn{99y-100z}^2-100\nn{z}^2=99\big(100\nn{y-z}^2-\nn y^2\big).
+\]
+Thus the card checks exactly one tenth, including $y=0$, where only $z=0$ can pass.
+This is a local head guarantee. End-to-end model behavior requires separate evidence.
+\sub{Why common score shifts are free}
+On $A$ write $p=\operatorname{softmax}(a)$ and $\tilde p=\operatorname{softmax}(\tilde a)$.
+Put $\delta=a-\tilde a$, $s=\max\delta-\min\delta$, $L=e^s$, $X_t=e^{\delta_t-\min\delta}$
+and $\mu=\mathbb E_{\tilde p}X$. Then $1\le X\le L$ and $p_t=\tilde p_t X_t/\mu$.
+For $L>1$ use the chord of the convex function $|X-\mu|$ on $[1,L]$ to get
+\[
+ \tfrac12\nn{p-\tilde p}_1
+ =\frac{\mathbb E_{\tilde p}|X-\mu|}{2\mu}
+ \le\frac{(L-\mu)(\mu-1)}{(L-1)\mu}
+ \le\frac{\sqrt L-1}{\sqrt L+1}=\tanh(s/4).
+\]
+The last maximum occurs at $\mu=\sqrt L$ and is attained by a suitable two-point distribution.
+If $s=0$ the probabilities agree. The positive and negative parts of $p-\tilde p$ have equal mass.
+Their normalized averages lie in the convex hull of the active values, so their distance is at most
+its diameter. Adding $\sum_t\tilde p_t\nn{v_t-\tilde v_t}$ gives the card's $E$.
+If the computed center differs from $m$, add a certified bound on this difference to $E$.
+\sub{How to use a low-frequency index safely}
+Rotate keys at their original positions, $K_t=\mathcal R(p_t)k_t$, and set
+$Q=\mathcal R(p_i)q_i/\sqrt d$. Suppose the indexed coordinates $J$ have
+$L_b\le K_{t,J}\le U_b$ componentwise, and the remaining coordinates have
+$\nn{K_{t,J^c}}\le M_b$. With $Q_+=\max(Q_J,0)$ and $Q_-=\min(Q_J,0)$, a valid pair is
+\[
+ a_b^+=Q_+^\top U_b+Q_-^\top L_b+\nn{Q_{J^c}}M_b,\qquad
+ a_b^-=Q_+^\top L_b+Q_-^\top U_b-\nn{Q_{J^c}}M_b .
+\]
+A retrieval score alone cannot bound the omitted coordinates. For active tokens, a phase change
+$\Delta\phi_{tj}$ in rotary plane $j$ changes its score contribution by at most
+$2\nn{q_{ij}}\nn{k_{tj}}|\sin(\Delta\phi_{tj}/2)|/\sqrt d$.
+This follows from the operator norm of the difference of the rotations. Sum these terms and
+include any query, key and arithmetic errors when bounding $\delta$.
+\sub{Use bounds on the original data}
+Since $Z_A/\widetilde Z_A=\mathbb E_{\tilde p}e^\delta$, the displayed mass bounds follow by
+monotonicity. Any valid wider intervals also work. An exact shared shift of all logits leaves the
+ratios unchanged. A page ball containing every $v_t$ also contains $y_b$ by convexity.
+Use conservative summaries made before discarding information. If a bound is unavailable,
+read or refine the corresponding data before claiming success.
+\newpage
+\hd{02}{Why the page shares work}
+For a pair $(g,t)$ let $\K=\{(g,t):\nn{g}\le t\}$. It is closed under addition and nonnegative
+scaling. Write $\kappa=10\nn z$, $W_b=(99c_b-100z,\kappa-99R_b)$,
+$C=(99m-100z,\kappa-99E)+\sum_b l_bW_b$ and $w_b=u_b-l_b$.
+Any admissible mass has $r_b=l_b+\theta_bw_b$ for some $0\le\theta_b\le1$.
+If the share test holds, the identity on the card writes $C+\sum_b\theta_bw_bW_b$ as a
+nonnegative combination of cone members. Calling this pair $(G,T)$ gives
+\[
+\begin{aligned}
+T &= (1+\textstyle\sum_b r_b)\kappa-99(E+\textstyle\sum_b r_bR_b),\\
+(1+\textstyle\sum_b r_b)\nn{99y-100z}
+&\le \nn G +99(E+\textstyle\sum_b r_bR_b)
+ \le (1+\textstyle\sum_b r_b)\kappa .
+\end{aligned}
+\]
+The first inequality uses the same masses in the numerator and denominator. Divide by
+the positive factor and apply the identity on page 1.
+\sub{The smallest share along the chosen direction}
+Let $C=(x,\tau)$ with $\tau>\nn x$ and write $(g,t)=W_b$, $w=w_b$.
+Membership of $\lambda C+wW_b$ requires $\lambda\tau+wt\ge0$ and
+\[
+ (\tau^2-\nn{x}^2)\lambda^2
+ -2w(\langle x,g\rangle-\tau t)\lambda+w^2(t^2-\nn g^2)\ge0.
+\]
+The quadratic is nonpositive at $\lambda=-wt/\tau$. Its larger root is where the increasing
+function $\lambda\tau+wt-\nn{\lambda x+wg}$ first reaches zero. Its increase per unit is at
+least $\tau-\nn x>0$. Clipping that root at zero yields the formula on the card.
+If $\tau=\nn x$, use direct membership checks instead. Even on this boundary one uncertain
+page is handled exactly by checking $C$ and $C+wW$ (take $\lambda=1$).
+\sub{Where several pages can cancel}
+For the full interval model, maximize the cone inequality in each unit direction $p$.
+The exact robust condition is
+\[
+ \forall\,\nn p=1:\qquad
+ \sum_b w_b[\langle p,g_b\rangle-t_b]_+\le\tau-\langle p,x\rangle .
+\]
+Each linear term in $\theta_b$ reaches its maximum at an endpoint. In one dimension only $p=\pm1$ are needed.
+For example let $m=z=1$, $E=R_1=R_2=0$, $c_1=2$, $c_2=0$, and both mass intervals $[0,1/10]$.
+The shares are $0.8$ and $1.0$, so the quick test declines. The two exact directional tests
+give $8.8\le11$ and $9\le9$. Opposite errors need not spend the same margin.
+\sub{Implementation and scope}
+For a rational checker, use $0\le\kappa$ with $\kappa^2\le100\nn z^2$.
+Verify nonnegative shares summing to at most one. Check each cone pair by testing its scalar
+sign before squaring with sufficient width. Use outward enclosures throughout. Any unresolved
+comparison requires refinement or abstention. For grouped queries skip a physical page only
+if every head sharing it can omit it within that head's own complete certificate.
+
+The linear cost counts arithmetic on available summaries. It excludes their construction,
+retrieval and fallback. The A100 footer reports existing engine timings. The proposed test has
+only mathematical and synthetic checks here.
+\end{document}

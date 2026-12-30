@@ -1,0 +1,62 @@
+[
+  {
+    "a": "-471/2",
+    "b": "-693/4",
+    "bounded_result": 1,
+    "coefficient_mutations_rejected": 13,
+    "conclusion": "positive",
+    "draw": 1,
+    "key": "8dfeb4913d6add7d62f419a2cff328a7e8c831f4381c077d7335590c2c93d375",
+    "label": "triple-0061",
+    "pivot": 7,
+    "proof_interval": [
+      -1,
+      1
+    ],
+    "s": -5,
+    "scale_den_lower_bits": 2675,
+    "sign": -1,
+    "status": "offline only",
+    "u_bits": 340
+  },
+  {
+    "a": "-319/2",
+    "b": "-495/4",
+    "bounded_result": 1,
+    "coefficient_mutations_rejected": 13,
+    "conclusion": "positive",
+    "draw": 2,
+    "key": "adbd53924791e2301b46e84ea770ca4e48b3511bd8bbe313010042c409d5e486",
+    "label": "triple-0125",
+    "pivot": 2,
+    "proof_interval": [
+      -1,
+      1
+    ],
+    "s": -5,
+    "scale_den_lower_bits": 2675,
+    "sign": -1,
+    "status": "offline only",
+    "u_bits": 341
+  },
+  {
+    "a": "-2893/2",
+    "b": "-8613/4",
+    "bounded_result": 1,
+    "coefficient_mutations_rejected": 13,
+    "conclusion": "positive",
+    "draw": 2,
+    "key": "8f97120761d0ef813169d0495428acb0ee5c38a87c5c04c8e6f2fe3d78a59dd6",
+    "label": "triple-0204",
+    "pivot": 28,
+    "proof_interval": [
+      -1,
+      1
+    ],
+    "s": -1,
+    "scale_den_lower_bits": 2675,
+    "sign": -1,
+    "status": "offline only",
+    "u_bits": 321
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "checked_bindings": 25,
+  "checked_values": 57,
+  "claims": 8,
+  "core": 7,
+  "matching_mission_files": 27,
+  "missing_in_sync": [
+    "perhead_Qwen2_5_7B_T131076.jsonl",
+    "perhead_Qwen2_5_7B_T16388.jsonl",
+    "perhead_Qwen2_5_7B_T32772.jsonl",
+    "perhead_Qwen2_5_7B_T4100.jsonl",
+    "perhead_Qwen2_5_7B_T65540.jsonl",
+    "perhead_Qwen2_5_7B_T8196.jsonl"
+  ],
+  "notebook_cells": [
+    "eaacca32860846f5ab126f107959c334cd9d58608a106ac463bbb2b67cb34ff8",
+    "3e16a25f012d8a5349dac4eb9fe9f26dc30bc7de75a6b6d5c1239268175e4051",
+    "064461d67a2a726f13bd0f71db8c2fc6df63b98f1b0fe47d4ac84baf67b0a2b4",
+    "f558cd87cb25568d7711d6921dad14d79ee763a826e0581da749435de81ace17",
+    "ab3282e18b50c7bb71aa358f10631a8ff576799da89e76de69f833f8b6d57831",
+    "1e7d959f0e14777d8599dd29a307023e05bd30bd3695d305a2f77d2f53b0ceed",
+    "8fdc18b64fa7c8cf7a3d4af87aca852f62a3bc8df3cb272dc821517d8e4b8864"
+  ],
+  "production": "HOLD_OPEN",
+  "scope": "Bound receipt checks, no external custody or full chain attestation",
+  "source": {
+    "base": "18db0a425d006fd9edb5305a7b14df4eeb9d53f34de2b12df4787ed05388ecf9",
+    "bytes": 390175,
+    "reconstructed_compile_input": "0f5382a5dbcb9dabae392f73cf9bc2f340ac815d12880dff500de1071d96e42c",
+    "status": "INFERRED, NO ARCHIVED FINAL SOURCE HASH OR BINARY CHECK"
+  },
+  "withdrawals": 15
+}

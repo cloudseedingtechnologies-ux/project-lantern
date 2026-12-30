@@ -1,0 +1,12 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3080 Ti", "cc": "8.6", "sms": 80,
+  "edge_14_cases_fails": 0,
+  "real_176_pages": {"violations_f64": 0, "violations_bf16": 0, "cpu_gpu_mismatch": 0,
+    "radius_debt_sum_f64": {"M0_Orig": 2432.39359046, "M1_UnwMed": 2067.87031292, "M2a_Bitonic": 2067.87031292, "M2b_Ballot32": 2067.87031292, "M3_AstraMean": 2118.35273843, "M4a_S8": 2109.08735618, "M4b_S16": 2078.0049877, "M4c_S32": 2073.34323776, "M4d_RegMed4": 2071.34254872},
+    "radius_debt_sum_bf16": {"M0_Orig": 2432.17028931, "M1_UnwMed": 2068.00724654, "M2a_Bitonic": 2068.00510166, "M2b_Ballot32": 2068.00510166, "M3_AstraMean": 2118.43354425, "M4a_S8": 2109.17449765, "M4b_S16": 2078.12324075, "M4c_S32": 2073.47570357, "M4d_RegMed4": 2071.51232236}
+  },
+  "random_10000_pages": {"violations": 0, "max_M3_over_M2a": 1.20206777, "max_M2b_over_M2a": 1.00000000, "max_RegMed4_over_M2a": 1.08174449,
+    "radius_debt_sum": {"M0_Orig": 273457.913429, "M1_UnwMed": 213387.384676, "M2a_Bitonic": 212726.801364, "M2b_Ballot32": 212726.801364, "M3_AstraMean": 221350.860989, "M4a_S8": 218016.044051, "M4b_S16": 215395.429333, "M4c_S32": 213912.632435, "M4d_RegMed4": 213280.062598}
+  },
+  "hybrid_certskip_44_real_heads": {"mismatches_vs_exact_M2": 0, "stages": {"M0_cert": 4, "M3_cert": 0, "CertSkip": 39, "M2_cert": 1, "M2_fail": 0, "invalid": 0}}
+}

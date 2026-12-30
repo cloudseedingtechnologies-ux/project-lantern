@@ -1,0 +1,14 @@
+cohort,requests,feasible,signed_first,radial_split,rational_split,projective,adaptive,infeasible
+development,4676,4106,4106,4106,4106,4106,4106,570
+legacy,603,343,343,343,343,343,343,260
+transfer,1200,908,908,908,908,908,908,292
+directed,6,4,4,4,4,4,4,2
+stress,1152,528,528,528,528,528,528,624
+offgrid,204,68,32,68,68,68,68,136
+grid,195,99,99,99,99,99,99,96
+main total,8036,6056,6020,6056,6056,6056,6056,1980
+rotated out,256,80,48,72,80,80,80,176
+rotated in,256,176,144,168,176,176,176,80
+rotated tan,256,0,0,0,0,0,0,256
+rotated total,768,256,192,240,256,256,256,512
+same-cell counterexamples,2,1,0,0,0,0,1,1

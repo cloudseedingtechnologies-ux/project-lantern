@@ -1,0 +1,13 @@
+# Beam32 and Shelf32
+
+Development evidence includes both pairs curated by the independent scalar reviewer. The remaining private trial will follow the freeze. Use the same ROM, global four-bit mask, Q250 sums, marks [1/4,16), Q480 recurrence for high precision and threshold gate as Lens32. Ascending q and original component order. All fields are unsigned unless explicitly signed. Integers are little endian.
+
+Beam32 has only one meaningful 512-byte record, zero padding to 15,872 B. First three bytes n (mark count), W (marked byte width), mask. Then a little-endian 32-bit flag word, bit i set for the i-th query in ascending order if marked. Ordinals by rank among ordinary or marked. Ordinary records precede marked. With a active lanes write J = 1+a, W=0 at n=0 and otherwise min(42, floor((505-(32-n)J)/(a n))). Marked fields, precision, sums and scheduling identical to Lens32 using the new W. Exact ascending active index. W>=14 uses Q480. One to two marks give F=330 even with four active lanes.
+
+For ordinary queries set B = 2^126 V/D from Q250. Let M_i=floor(16 |B_i|) and H=max(0, max_i bitlength(M_i) - 7). Write one H byte, then a one-byte field for each active lane, high bit sign of V_i (1 iff negative), low 7 bits m_i=M_i >> H. Masked lanes have no field and decode to exact zero. For H=0 (tiny ordinary or no active lanes), center magnitude m_i and radius 2. For H>0 (large ordinary), decode the midpoint (2m_i+1) << (H-1) and radius 1+2^(H-1). These centers and radii have F=4. Check sign, range and physical containment independently.
+
+Tiny case gives m_i<=3. Large gives s=2^H>=4 and center norm L>=64s. Every active center has error at most r=1+s/2. Center nearest rounding has Euclidean error <=16+L/256 in scaled units. Hence every corner passes from (16+L/256+2r)/(L-2r) <=23/250. Ordinary vectors can differ from nearest. Test it.
+
+Shelf32 is a separate space control. It uses eleven 512-byte pages. Write three 170-byte slots in each record, except two in the last. Zero pad each record and the packet to 15,872 bytes. At each address store mask and mark (byte 0/1) then all four signed 42-byte centers including zeros at masked lanes. For a mark take F=330 with the Q480 extra. Otherwise take F=102 and the Q250 sums. Use floor(V*2^(F+126)/D), with zero when masked. Radius 2 globally, except exact masked zeros. One visit. No offline gate, stored BF16 proposal or stored decision.
+
+The proposal, exclusion, exact tariff, signed zeros and checks are the same as Lens32. Correct ROM and packet and fully available budget are hypotheses. Review ordinary bounds and the high-branch enclosure independently. No completeness claim.

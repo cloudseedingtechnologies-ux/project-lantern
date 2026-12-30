@@ -1,0 +1,498 @@
+{
+  "astra_v2_3_reference_all_1152": {
+    "G": {
+      "credits": 3455009,
+      "yes": 997
+    },
+    "P": {
+      "credits": 1698434,
+      "detail": 53,
+      "root": 1099,
+      "yes": 1152
+    },
+    "S23_reported": {
+      "credits": 1475012,
+      "yes": 1152
+    },
+    "X": {
+      "credits": 7397569,
+      "yes": 1152
+    }
+  },
+  "benchmark": "Cobalt H-Tight & Fused P-Tight vs Astra v2.3 (G, P, S23, X) across ALL 1,152 Astra v2.3 Requests",
+  "cobalt_all_1152": {
+    "H-Tight": {
+      "credits": 2169573,
+      "detail": 4,
+      "max_credits": 16377,
+      "max_rel": 0.0725807055550127,
+      "opens": 0,
+      "root": 1116,
+      "total": 1152,
+      "yes": 1120
+    },
+    "P-Tight": {
+      "credits": 1702571,
+      "detail": 36,
+      "max_credits": 2645,
+      "max_rel": 0.043784182311804726,
+      "opens": 0,
+      "root": 1116,
+      "total": 1152,
+      "yes": 1152
+    }
+  },
+  "panels": {
+    "astra_fresh_256": {
+      "H-Tight": {
+        "by_family": {
+          "cold": {
+            "credits": 73995,
+            "root": 28,
+            "total": 32,
+            "yes": 32
+          },
+          "difference": {
+            "credits": 497577,
+            "root": 0,
+            "total": 32,
+            "yes": 0
+          },
+          "mass": {
+            "credits": 27184,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "neighbor": {
+            "credits": 57476,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "signal_same": {
+            "credits": 51020,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "signal_split": {
+            "credits": 51020,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "zero_same": {
+            "credits": 31536,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "zero_split": {
+            "credits": 31536,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          }
+        },
+        "credits": 821344,
+        "detail": 4,
+        "fails": {
+          "structural_cap": 32
+        },
+        "max_credits": 16377,
+        "max_rel": 0.0725807055550127,
+        "opens": 0,
+        "root": 220,
+        "total": 256,
+        "yes": 224
+      },
+      "P-Tight": {
+        "by_family": {
+          "cold": {
+            "credits": 51266,
+            "root": 28,
+            "total": 32,
+            "yes": 32
+          },
+          "difference": {
+            "credits": 80504,
+            "root": 0,
+            "total": 32,
+            "yes": 32
+          },
+          "mass": {
+            "credits": 26384,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "neighbor": {
+            "credits": 56676,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "signal_same": {
+            "credits": 50220,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "signal_split": {
+            "credits": 50220,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "zero_same": {
+            "credits": 30736,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "zero_split": {
+            "credits": 30736,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          }
+        },
+        "credits": 376742,
+        "detail": 36,
+        "fails": {},
+        "max_credits": 2645,
+        "max_rel": 0.043784182311804726,
+        "opens": 0,
+        "root": 220,
+        "total": 256,
+        "yes": 256
+      }
+    },
+    "confirm": {
+      "H-Tight": {
+        "by_family": {
+          "signal_same": {
+            "credits": 49692,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "signal_split": {
+            "credits": 49692,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "zero_same": {
+            "credits": 31536,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "zero_split": {
+            "credits": 31536,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          }
+        },
+        "credits": 162456,
+        "detail": 0,
+        "fails": {},
+        "max_credits": 1603,
+        "max_rel": 0.009160986371606363,
+        "opens": 0,
+        "root": 128,
+        "total": 128,
+        "yes": 128
+      },
+      "P-Tight": {
+        "by_family": {
+          "signal_same": {
+            "credits": 48892,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "signal_split": {
+            "credits": 48892,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "zero_same": {
+            "credits": 30736,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          },
+          "zero_split": {
+            "credits": 30736,
+            "root": 32,
+            "total": 32,
+            "yes": 32
+          }
+        },
+        "credits": 159256,
+        "detail": 0,
+        "fails": {},
+        "max_credits": 1578,
+        "max_rel": 0.009160986371606363,
+        "opens": 0,
+        "root": 128,
+        "total": 128,
+        "yes": 128
+      }
+    },
+    "primary": {
+      "H-Tight": {
+        "by_family": {
+          "broad": {
+            "credits": 74755,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "grid": {
+            "credits": 74867,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "jitter": {
+            "credits": 74775,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "local": {
+            "credits": 74791,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "parity": {
+            "credits": 73710,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "scatter": {
+            "credits": 74791,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "shuffle": {
+            "credits": 74719,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "smooth": {
+            "credits": 74719,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          }
+        },
+        "credits": 597127,
+        "detail": 0,
+        "fails": {},
+        "max_credits": 1617,
+        "max_rel": 0.016878156562571335,
+        "opens": 0,
+        "root": 384,
+        "total": 384,
+        "yes": 384
+      },
+      "P-Tight": {
+        "by_family": {
+          "broad": {
+            "credits": 73555,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "grid": {
+            "credits": 73667,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "jitter": {
+            "credits": 73575,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "local": {
+            "credits": 73591,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "parity": {
+            "credits": 72510,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "scatter": {
+            "credits": 73591,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "shuffle": {
+            "credits": 73519,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "smooth": {
+            "credits": 73519,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          }
+        },
+        "credits": 587527,
+        "detail": 0,
+        "fails": {},
+        "max_credits": 1592,
+        "max_rel": 0.016878156562571335,
+        "opens": 0,
+        "root": 384,
+        "total": 384,
+        "yes": 384
+      }
+    },
+    "stress": {
+      "H-Tight": {
+        "by_family": {
+          "all": {
+            "credits": 74412,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "edge": {
+            "credits": 68448,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "one": {
+            "credits": 79969,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "one_spread": {
+            "credits": 79969,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "three": {
+            "credits": 79518,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "two": {
+            "credits": 79513,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "two_spread": {
+            "credits": 79513,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "zero": {
+            "credits": 47304,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          }
+        },
+        "credits": 588646,
+        "detail": 0,
+        "fails": {},
+        "max_credits": 1730,
+        "max_rel": 0.003664391253455767,
+        "opens": 0,
+        "root": 384,
+        "total": 384,
+        "yes": 384
+      },
+      "P-Tight": {
+        "by_family": {
+          "all": {
+            "credits": 73212,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "edge": {
+            "credits": 67248,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "one": {
+            "credits": 78769,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "one_spread": {
+            "credits": 78769,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "three": {
+            "credits": 78318,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "two": {
+            "credits": 78313,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "two_spread": {
+            "credits": 78313,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          },
+          "zero": {
+            "credits": 46104,
+            "root": 48,
+            "total": 48,
+            "yes": 48
+          }
+        },
+        "credits": 579046,
+        "detail": 0,
+        "fails": {},
+        "max_credits": 1705,
+        "max_rel": 0.003664391253455767,
+        "opens": 0,
+        "root": 384,
+        "total": 384,
+        "yes": 384
+      }
+    }
+  },
+  "total_violations": 0
+}

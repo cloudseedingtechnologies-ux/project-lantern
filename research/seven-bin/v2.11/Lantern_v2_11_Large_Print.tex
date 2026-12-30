@@ -1,0 +1,99 @@
+\documentclass[12pt]{article}
+\usepackage[paperwidth=5.65in,paperheight=7.9in,margin=.42in,top=.44in,bottom=.60in,footskip=22pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,xcolor,amsmath,amssymb,fancyhdr}
+\definecolor{pine}{HTML}{00675F}
+\definecolor{ink}{HTML}{122D3E}
+\definecolor{fog}{HTML}{EAF5F1}
+\pagestyle{fancy}\fancyhf{}
+\fancyfoot[L]{\color{pine}\sffamily\fontsize{10}{11}\selectfont PROJECT LANTERN\enspace / \enspace EQUATIONS}
+\fancyfoot[R]{\color{pine}\sffamily\bfseries\thepage\quad/ 6}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\topic}[2]{{\color{pine}\sffamily\fontsize{12}{14}\selectfont\bfseries #1\par}\vspace{6pt}{\color{ink}\sffamily\fontsize{22}{25}\selectfont\bfseries #2\par}\vspace{7pt}}
+\newcommand{\eq}[1]{\par\begingroup\setlength{\fboxsep}{9pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\centering$\displaystyle #1$}}\endgroup\par}
+\newcommand{\nn}[1]{\lVert#1\rVert_2}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+\raggedbottom
+\begin{document}
+\color{ink}\sffamily\fontsize{16}{20}\selectfont\raggedright
+\topic{01 \quad LANTERN v2.11}{The extra division is gone}
+One attention request has 64 output coordinates. Our earlier method sometimes divided one more time to put an exponential on a convenient scale.
+
+\eq{64\times1{,}432=91{,}648}
+
+The new reader uses one division with remainder per coordinate. It saves 1,228 divisions on the confirmation set.
+
+\textbf{779} nearest vectors passed the exact limit.
+
+\textbf{653} had no possible BF16 answer inside it.
+
+\textbf{0} cases remained undecided.
+
+These are synthetic seven-bin requests. We measured arithmetic work. Device performance remains open.
+\newpage
+\topic{02 \quad ACCURACY}{Why a refusal can be proved}
+Let $D$ be the positive mass and $N$ the weighted sum of values. Let $Z$ be the closest BF16 vector to $Y=N/D$.
+
+\eq{10\nn{Y-Z}\le\nn Y}
+
+Multiply through by $D$ and square.
+
+\eq{P=\nn N^2-100\nn{N-DZ}^2}
+
+If $P\ge0$, return the vector. Equality counts.
+
+If $P<0$, even the closest possible vector misses. Every other BF16 vector must also miss.
+
+If the nearest proof or sign proof is missing, hold. At a zero target only exact zero passes.
+\newpage
+\topic{03 \quad WEIGHTS}{One scale does two jobs}
+Write $t=|T|/2^{149}$. The new branch applies for $1\le |T|\le 2^{38}$.
+
+\eq{J=52!\,2^{5616}}
+
+We bound thirteen exponential weights at this same scale. We store each as three blocks of 1,950 bits.
+
+\eq{0\le J e^{jt}-W_j<9/8}
+
+The rounding test uses upper bits. The accuracy test reuses all three blocks.
+
+Because $J$ is positive, the sign survives scaling. There is no need to divide it out.
+\newpage
+\topic{04 \quad ROUNDING}{Choose the side of the midpoint}
+Use $2^{-133}$ as the unit of the smallest BF16 step. Let $a$ and $b$ be adjacent values in these units.
+
+\eq{C=2N_i-(a+b)D}
+
+Here $N_i$ is also in those units. A positive sign favors $b$. A negative sign favors $a$. At a tie, choose the even last bit.
+
+First find a candidate from the upper bits. Check its closest boundary. If needed, use the next 1,260 bits to correct a one-word mistake.
+
+The confirmation set included \textbf{7,259 exact ties}. All final words agreed with both references.
+\newpage
+\topic{05 \quad CANCELLATION}{Keep the small difference}
+Work in smallest-step units. Let $f_j$ be the integer coefficients of the squared accuracy margin in $X=e^t$.
+
+\eq{S=\sum_{j=0}^{12} f_j W_j}
+
+The difference from the scaled true margin is strictly below $2^{602}$.
+
+\eq{S>2^{602}\quad\Longrightarrow\quad P>0}
+
+$S<-2^{602}$ proves failure. An identically zero polynomial proves equality.
+
+Small values inside the uncertainty band can still require a hold. The test is conservative.
+\newpage
+\topic{06 \quad WHAT WAS TESTED}{Two draws, two different claims}
+The first frozen design left 790 of 1,432 requests undecided. The wider method settled all 790 after we had seen that result.
+
+We then froze the wider method. A separate generator changed the inputs before we drew a new seed.
+
+\eq{779+653=1{,}432}
+
+The second panel included 80 exact accuracy boundaries. The threshold remained exactly one tenth.
+
+The experiment supports a fixed arithmetic budget on these inputs. General attention, device speed and external qualification remain open.
+
+\textbf{Real V72 remains HOLD.}
+\end{document}

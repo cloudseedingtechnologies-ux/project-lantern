@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-Scalar-EE26-20261228",
+  "cutoffDate": "2026-12-28",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "On two paired scalar cancellation draws adaptive selection reduced numerical credits by 3.79% and 4.35% vs optimized fixed 18. On a further targeted confirmation draw the new refinement order used 905907 credits vs 966981 with fixed reuse. All 1024 BF16 vectors matched with unchanged logical allocation and exact relative 1/10 gate.",
+  "statement": {
+    "informal": "Scope and limitations appear in README.md and PROOF.md. Digest binds README.md. Tables use fresh/results.json, balanced/results.json, ridge/results.json and order/order.json.",
+    "formalArtifact": null,
+    "statementHash": "33161b295df39a836084d9f16f5d301d3e6126df43e9a1e531adf43f6754fa97",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra and independent contributors developed the candidate, generator, envelope proof and physical-row reference. Prior scalar work supplies the base reader and tariff.",
+    "humanInputs": [
+      "project lead requested a fresh adaptive moment comparison with equal memory and an unchanged 10% tolerance."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Conditional numerical argument and finite synthetic CPU verification. No claim of generic speedup, nearest exact rounding or external custody.",
+  "unresolvedGates": [
+    "Independent review of proof and tariff",
+    "Cases where early full-degree retry wins",
+    "Host memory and end-to-end costs",
+    "Real validation and independent custody"
+  ],
+  "decision": "HOLD"
+}

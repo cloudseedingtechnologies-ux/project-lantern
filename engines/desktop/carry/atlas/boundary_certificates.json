@@ -1,0 +1,79 @@
+{
+  "cases": [
+    {
+      "feasibility": "POSSIBLE",
+      "lower_offset_units": -100100000382223,
+      "nearest_word": 1,
+      "outcome": "YES",
+      "record_digest": "99df69368770b52601478bb3eb1e775a52b6278e52a8812c4c749d81b768e906",
+      "requested_offset": "-1.001e-6",
+      "upper_offset_units": -100100000382222
+    },
+    {
+      "feasibility": "POSSIBLE",
+      "lower_offset_units": -10000741276,
+      "nearest_word": 1,
+      "outcome": "YES",
+      "record_digest": "f8b8d2f363392a54301f4c719f138cf7557a6d0584b745c644072386990e07a7",
+      "requested_offset": "-1e-10",
+      "upper_offset_units": -10000741275
+    },
+    {
+      "feasibility": "POSSIBLE",
+      "lower_offset_units": -10518236,
+      "nearest_word": 1,
+      "outcome": "HOLD",
+      "record_digest": "ae80533c2245aa1f398c42eec101ec1e8305b72432e11771128c5671a8c5b911",
+      "requested_offset": "-1e-13",
+      "upper_offset_units": -10518235
+    },
+    {
+      "feasibility": "POSSIBLE",
+      "lower_offset_units": -223629,
+      "nearest_word": 1,
+      "outcome": "HOLD",
+      "record_digest": "7ea2468b13b3eb0913693b0914758145a98b6e6b506e2f2f1f13410afe470143",
+      "requested_offset": "0",
+      "upper_offset_units": -223628
+    },
+    {
+      "feasibility": "IMPOSSIBLE",
+      "lower_offset_units": 9328699,
+      "nearest_word": 1,
+      "outcome": "HOLD",
+      "record_digest": "d8cf244f146c5c46ad30d2839f95c88ede3097038ac9e26289e1d6547c43aced",
+      "requested_offset": "1e-13",
+      "upper_offset_units": 9328700
+    },
+    {
+      "feasibility": "IMPOSSIBLE",
+      "lower_offset_units": 9999626345,
+      "nearest_word": 1,
+      "outcome": "IMPOSSIBLE",
+      "record_digest": "660d74fca5803cf6c04cc00239d280d6f1de5d4dc574dda32c8688becbaa2e3e",
+      "requested_offset": "1e-10",
+      "upper_offset_units": 9999626346
+    },
+    {
+      "feasibility": "IMPOSSIBLE",
+      "lower_offset_units": 100099999831239,
+      "nearest_word": 1,
+      "outcome": "IMPOSSIBLE",
+      "record_digest": "310d802c0dfdac13f4ace340a9cbbf256884cfb7fa01b48ae229ccc5c8d495b6",
+      "requested_offset": "1.001e-6",
+      "upper_offset_units": 100099999831240
+    }
+  ],
+  "cpu_affinity": [
+    1
+  ],
+  "offset_units_per_one": 100000000000000000000,
+  "source_sha256": {
+    "../plane_truth/oracle.py": "be3a21709711ca9f2ebd06ea9d5a4dce30d1f8817e2856906d8cd353a17200eb",
+    "../referee/truth.py": "f241e44e6ad646aa6822a0669454df0148212101ce11066a2261cedf6416b516",
+    "bench.py": "5f39fdbf8c76c09786b094876d085848c2be8e6ea1e01e91dbf57ea69f965353",
+    "boundary.py": "600bfa33dbfa157b912647eeeda2073fa7a705e191f91efe494b5c0245a071c7",
+    "certify_boundary.py": "1e5bbe190a04696980826458dd424f3ba674a863a1f8410d3a72ab60cd85cb93",
+    "kernel.py": "0dff9f821d5d3bd131659d34932e9d8e1a11a472fedd0d18439e555e7c242058"
+  }
+}

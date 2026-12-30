@@ -1,0 +1,14 @@
+{
+  "asan_fixture_sha256": "903cc751526eebc0f5546be7b0e510ac86c604e590efc3d17f9a7f6d951c99fa",
+  "compiler": "g++ 14.2.0 (-Wall -Wextra -Werror -std=c++17 -ffp-contract=off -march=haswell -lz; ZERO GMP)",
+  "host": "node-b (Intel Core i9-14900K, Linux 6.12.118+deb13-amd64)",
+  "numpy": "2.5.5",
+  "python": "3.12.16",
+  "schema": "lantern.v68.reproducible_deps.v1",
+  "upstream_untouched_archives": {
+    "Lantern_V66.zip": "b9d43638666cd7d045ca54c787598764c4aea0e6424663d1a649f5d839c5f98f",
+    "Lantern_V67_Neon.zip": "07339b13d017b9084e4257e21df91a29829947cbe04d812455a74a6ea32c5cf1",
+    "inputs.npz": "d287b8319ebdb5e010f4c5ebdf930bf1cbc5d59314c544ad7958acd36b676647"
+  },
+  "v68_zero_gmp_note": "lantern_v68.{hpp,cpp} requires only -lz (libz) plus unmodified V66 rans.cpp and palette3.cpp from Lantern_V66.zip."
+}

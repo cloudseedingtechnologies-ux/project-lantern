@@ -1,0 +1,63 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.71in]{geometry}
+\usepackage{amsmath,amssymb,xcolor}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\begin{document}
+{\Large\bfseries Lantern v2.2\quad Certified adaptive moment trees}
+\par\smallskip
+All stored keys and values below are integer ticks. The physical query is $q/4$.
+\[
+ k_i\in[-128,128]\cap\mathbb Z,\quad v_i\in\{-128,\ldots,128\}^4,\quad
+ f(k)=e^{qk/512},\quad (D,N)=\sum_i f(k_i)(1,v_i),\quad y={N\over128D}.
+\]
+\hrule\medskip
+\textbf{Mixed moments and endpoint remainder}\quad $m\in\{6,7\}$,\quad $g_j=16(2j-m)$
+\[
+ P_j(k)=\prod_{b<j}(k-g_b),\quad M_j=\sum_i P_j(k_i)(1,v_i),\quad
+ p(k)=\sum_{j=0}^m\frac{\Delta^j f(g_0)}{32^j j!}P_j(k).
+\]
+\[
+ F(k)=[g_0,\ldots,g_m,k]f=\frac{f(k)-p(k)}{P_{m+1}(k)}\quad(k\notin\{g_j\}).
+\]
+\[
+ F(b)-F(a)=(b-a)[g_0,\ldots,g_m,a,b]f,\qquad
+ \operatorname{sgn}(F(b)-F(a))=\operatorname{sgn}(q^{m+2})\quad (a<b).
+\]
+\[
+ [L,U]=\operatorname{hull}\{F(-128),F(128)\},\qquad
+ R^\pm=\sum_i[\pm P_{m+1}(k_i)(1,v_i)]_+ .
+\]
+\[
+ (D,N)\in\sum_{j=0}^m\frac{\Delta^j f(g_0)}{32^j j!}M_j
+ +[LR^+-UR^-,\,UR^+-LR^-] .
+\]
+Here $\Delta$ steps by 32. At a knot the interpolation error is zero. All products and interval endpoints involving vectors are coordinatewise.
+\par\medskip\hrule\medskip
+\textbf{Same-key repair}\quad $u_i=P_{m+1}(k_i)(1,v_i)$, \quad $J=(\text{page},k)$
+\[
+ \widetilde R^\pm=\sum_J\Big[\pm\sum_{i\in J}u_i\Big]_+,\quad
+ t=R^+-\widetilde R^+=R^--\widetilde R^-\ge0.
+\]
+\[
+ [\widetilde a,\widetilde b]=[a+t(U-L),b-t(U-L)]
+ \subseteq [a,b]=[LR^+-UR^-,UR^+-LR^-].
+\]
+\hrule\medskip
+\textbf{Adaptive refinement and the exact relative-error gate}
+\[
+ \mathcal B_j=\mathcal B_{j-1}\cap\sum_{A\in\Pi_j}\mathcal B(A),\qquad
+ \mathcal B_j=[D_-,D_+]\times\prod_{h=1}^4 [l_h,u_h],\quad D_->0.
+\]
+\[
+ z\in\mathrm{BF16}^4,\quad
+ \|y-z\|_2\le\tfrac1{10}\|y\|_2
+ \iff\|99N-100(128D)z\|_2^2\le100(128D)^2\|z\|_2^2.
+\]
+\[
+ \boxed{\ \bigwedge_{d\in\{D_-,D_+\}}
+ \sum_h\max_{a\in\{l_h,u_h\}} (99a-12800d z_h)^2
+ \le 100(128d)^2\sum_h z_h^2\ }
+\]
+Each $\Pi_j$ is a disjoint cover of the same root. Passing the box test suffices for the stream. Failure can lead to refinement or HOLD. All displayed identities precede outward rounding.
+\end{document}

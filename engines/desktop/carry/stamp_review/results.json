@@ -1,0 +1,284 @@
+{
+  "cases": {
+    "odd_overlap": {
+      "active": 401,
+      "base": 3,
+      "chosen": {},
+      "dilation_cap": 5,
+      "known_bytes": 4353,
+      "known_quote": 5911,
+      "repair_quote": null,
+      "roots": 7,
+      "search": [
+        {
+          "tested": 702
+        },
+        {
+          "tested": 1064
+        }
+      ],
+      "stencil": 68,
+      "steps": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          9,
+          -2
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          4
+        ]
+      ]
+    },
+    "overlap": {
+      "active": 408,
+      "base": 3,
+      "chosen": {},
+      "dilation_cap": 6,
+      "known_bytes": 5636,
+      "known_quote": 9236,
+      "repair_quote": null,
+      "roots": 6,
+      "search": [
+        {
+          "tested": 902
+        },
+        {
+          "tested": 1411
+        }
+      ],
+      "stencil": 40,
+      "steps": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          9,
+          -2
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ]
+      ]
+    },
+    "scaled": {
+      "active": 408,
+      "base": 3,
+      "chosen": {
+        "left": 8,
+        "peeled": 10,
+        "reverse": 0,
+        "tested": 35
+      },
+      "dilation_cap": 6,
+      "known_bytes": 2841,
+      "known_quote": 1711,
+      "repair_quote": 1466,
+      "roots": 6,
+      "search": [
+        {
+          "left": 8,
+          "peeled": 10,
+          "tested": 35
+        },
+        {
+          "left": 8,
+          "peeled": 10,
+          "tested": 89
+        }
+      ],
+      "stencil": 40,
+      "steps": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          9,
+          -2
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ]
+      ]
+    },
+    "seven": {
+      "active": 417,
+      "base": 3,
+      "chosen": {
+        "left": 9,
+        "peeled": 6,
+        "reverse": 0,
+        "tested": 16
+      },
+      "dilation_cap": 5,
+      "known_bytes": 2793,
+      "known_quote": 1711,
+      "repair_quote": 1431,
+      "roots": 7,
+      "search": [
+        {
+          "left": 9,
+          "peeled": 6,
+          "tested": 16
+        },
+        {
+          "left": 9,
+          "peeled": 6,
+          "tested": 54
+        }
+      ],
+      "stencil": 68,
+      "steps": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          9,
+          -2
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ],
+        [
+          9,
+          4
+        ]
+      ]
+    },
+    "six": {
+      "active": 408,
+      "base": 3,
+      "chosen": {
+        "left": 8,
+        "peeled": 10,
+        "reverse": 0,
+        "tested": 35
+      },
+      "dilation_cap": 6,
+      "known_bytes": 2841,
+      "known_quote": 1711,
+      "repair_quote": 1466,
+      "roots": 6,
+      "search": [
+        {
+          "left": 8,
+          "peeled": 10,
+          "tested": 35
+        },
+        {
+          "left": 8,
+          "peeled": 10,
+          "tested": 80
+        }
+      ],
+      "stencil": 40,
+      "steps": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          9,
+          -2
+        ],
+        [
+          9,
+          -1
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          2
+        ]
+      ]
+    }
+  },
+  "guards": {
+    "final_support": 2046,
+    "initial_support": 2048,
+    "rejected_volume": 269952,
+    "sequential_temporary": 2066,
+    "start": 255360
+  },
+  "inputs": {
+    "rays/extension.py": "69594fb7453f4f8fdc413aab0f6845dbb6fd7f76e2656e254c5649dd6be006c3",
+    "rays_review/public.py": "7ede45b4eb74e8c93d86a9f6386a885c89595e5a5aca7f546d410710d5a1aa92",
+    "stamps/motifs.py": "22b52d59268d5ec6b8ba9be173b36e1297453faf3f02e09446fd51c2b0cea771",
+    "stride/divide.py": "39136fb99e0c0ef7c041e2e00025ae7e51484a605826e71e39d621b30201e126",
+    "stride/receiver.py": "713cdb3be4e3807295257d2a8eb7930d930c3f6b27fc5e593324ed40e26dbe1e",
+    "stride_proof/inplace.py": "eaab35475a04dd6579a4574590004e591060a115cfe15247709f2fc060ed7f0e",
+    "stride_review/checks.py": "1ff34e810732d10277785e37d2a59e80aec086f5dc653c64f81efa132a488cf4",
+    "weave/basis.py": "265cec43d87faeeff6ee45ef291007e7aadb50f0aed3cd861b73a074890d7678",
+    "weave/sealer.py": "e36accb969cc5060ecd0d91812a44cb6b7289e207705f0118be2bb80379903d2",
+    "weave_review/arena.py": "4b401ed8d7b52a59b247016390f32546b34e369e245009f9942ce092ea7e62ac",
+    "weave_review/public.py": "fb7e869397b069d09bdf2b1ed2bb97034e5ea956dbb7d96b99b3c258c4072f5a"
+  }
+}

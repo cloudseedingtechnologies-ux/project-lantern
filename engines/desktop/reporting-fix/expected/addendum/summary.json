@@ -1,0 +1,105 @@
+{
+  "build1_accurate_to_refusal": [],
+  "build1_to_feature_e": {
+    "FAIL->PASS": 33,
+    "FAIL->REFUSAL": 36,
+    "PASS->PASS": 54,
+    "REFUSAL->PASS": 4,
+    "REFUSAL->REFUSAL": 53
+  },
+  "keys": 180,
+  "lantern45_accurate_to_refusal": [
+    [
+      "defaults",
+      "positive_tail",
+      "FP64",
+      0
+    ],
+    [
+      "defaults",
+      "tail_708",
+      "FP64",
+      0
+    ],
+    [
+      "defaults",
+      "tail_708_half",
+      "FP64",
+      0
+    ],
+    [
+      "defaults",
+      "tail_708_threequarters",
+      "FP64",
+      0
+    ],
+    [
+      "defaults",
+      "tail_709",
+      "FP64",
+      0
+    ],
+    [
+      "defaults",
+      "tail_720",
+      "FP64",
+      0
+    ],
+    [
+      "defaults",
+      "tail_744",
+      "FP64",
+      0
+    ],
+    [
+      "defaults",
+      "unit_tail",
+      "FP64",
+      0
+    ]
+  ],
+  "lantern45_to_feature_e": {
+    "PASS->PASS": 91,
+    "PASS->REFUSAL": 8,
+    "REFUSAL->REFUSAL": 81
+  },
+  "mismatches": 0,
+  "outer_sha256": "6b13df177aa3444c7db0b6f6aa674562982a08ae9f4fabb64dd581ee2edd5a34",
+  "physical_inputs": 30,
+  "prior_sha256": "768f74d7aa6057f2f32d0cc2722e607389a5a39c395020617083a19f27bb7dba",
+  "producer_executions": 0,
+  "repeated_page_inputs": 11,
+  "scope": "Separate 180 settings. Conditional on repeated pages and claimed Feature E input pairing.",
+  "source_results": {
+    "build1": {
+      "host_exit": 1,
+      "input_sha256": "b1df195d5f170645c574bb08869af4be3112c34c00f0f75609cfa83ccddcd33b",
+      "report_sha256": "cb5f0a3b62bf5b9a55ceafcfeefa84bc363e521ca09ee9e3f5c5980ec2033fe6",
+      "status": {
+        "FAIL": 69,
+        "PASS": 54,
+        "REFUSAL": 57
+      }
+    },
+    "feature_e": {
+      "host_exit": 3,
+      "input_sha256": "a0b8db9ee51de2520298d0bc1ac970bc8bc9e48ce596d96b3615fe12fe61d898",
+      "report_sha256": "28238dbb9888e0462166bc424516f539f5db225a361b9e66f107670309ddb5a3",
+      "status": {
+        "PASS": 91,
+        "REFUSAL": 89
+      }
+    },
+    "lantern45": {
+      "host_exit": 3,
+      "input_sha256": "cf33762e7dd1527babc3b234615085d42191c16ae839329c701bb65b3e1fb329",
+      "report_sha256": "f88f787bc681314dc78945cf166e9d0e262b606fc9d688d491a3b7681009abc0",
+      "status": {
+        "PASS": 99,
+        "REFUSAL": 81
+      }
+    }
+  },
+  "votes": 540,
+  "votes_sha256": "24ab30063179c4dd425b627002f5e4b1c41395d49c63967354d11b9051464325"
+}

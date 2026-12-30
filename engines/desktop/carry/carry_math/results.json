@@ -1,0 +1,200 @@
+{
+  "checks": {
+    "Euclidean remainder": 357,
+    "Q480 floor": 13,
+    "ROM allocation": 1,
+    "Taylor remainder": 1,
+    "branch": 545,
+    "center error": 17,
+    "center fractions": 1,
+    "endpoint exponential": 1,
+    "field bound": 17,
+    "first vote high": 1,
+    "first vote low": 1,
+    "four low parts": 714,
+    "nearest": 2856,
+    "new gap": 17,
+    "norm bounds": 1,
+    "normalized corners": 714,
+    "old verdict gap": 2,
+    "prefix loss": 4097,
+    "relative bin displacement": 1,
+    "rho floor": 1,
+    "schedule": 545,
+    "signed split division": 357,
+    "signed transport": 1428,
+    "split recurrence": 4096,
+    "split weighted sum": 12291,
+    "strict exclusion": 272,
+    "t=1 and t=2": 1,
+    "tight screen": 1,
+    "uniform gap": 1,
+    "universal gate bits": 1,
+    "universal preparation bits": 1
+  },
+  "count": 28352,
+  "gap_coefficient_in_trillionths_rounded_up": {
+    "44": 7260000000003,
+    "52": 7260000000001,
+    "60": 7260000000001,
+    "68": 7260000000001,
+    "76": 7260000000001,
+    "84": 7260000000001,
+    "92": 7260000000001,
+    "100": 7260000000001,
+    "108": 7260000000001,
+    "124": 7260000000001,
+    "140": 7260000000001,
+    "156": 7260000000001,
+    "180": 7260000000001,
+    "212": 7260000000001,
+    "268": 7260000000001,
+    "348": 7260000000001,
+    "496": 7260000004508
+  },
+  "host": [
+    "3.12.14",
+    "linux",
+    [
+      4
+    ],
+    19
+  ],
+  "peaks": {
+    "bound sum": 1011,
+    "cross sum": 684,
+    "exclusion sum": 999,
+    "final quotient": 630,
+    "first dividend": 1012,
+    "first quotient": 318,
+    "gate sum": 1007,
+    "operand": 505,
+    "product": 1009,
+    "second dividend": 1007,
+    "size sum": 1005,
+    "split sum": 1012,
+    "weight": 684
+  },
+  "relative_error_times_M_ceiling": 1024,
+  "rom": {
+    "after_rho": [
+      -2048,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "bytes": 756,
+    "sha256_payload": "0451dc2630584ac522bd23f18b97aced84ba3f0c0116fb511c7ca6baaa4b9b25"
+  },
+  "schedule": [
+    [
+      0,
+      38,
+      64,
+      496
+    ],
+    [
+      39,
+      57,
+      42,
+      348
+    ],
+    [
+      58,
+      76,
+      32,
+      268
+    ],
+    [
+      77,
+      95,
+      25,
+      212
+    ],
+    [
+      96,
+      114,
+      21,
+      180
+    ],
+    [
+      115,
+      133,
+      18,
+      156
+    ],
+    [
+      134,
+      152,
+      16,
+      140
+    ],
+    [
+      153,
+      171,
+      14,
+      124
+    ],
+    [
+      172,
+      190,
+      12,
+      108
+    ],
+    [
+      191,
+      209,
+      11,
+      100
+    ],
+    [
+      210,
+      228,
+      10,
+      92
+    ],
+    [
+      229,
+      266,
+      9,
+      84
+    ],
+    [
+      267,
+      304,
+      8,
+      76
+    ],
+    [
+      305,
+      342,
+      7,
+      68
+    ],
+    [
+      343,
+      399,
+      6,
+      60
+    ],
+    [
+      400,
+      475,
+      5,
+      52
+    ],
+    [
+      476,
+      544,
+      4,
+      44
+    ]
+  ]
+}

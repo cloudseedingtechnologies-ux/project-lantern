@@ -1,0 +1,132 @@
+{
+  "cases": [
+    {
+      "bits": 96,
+      "case": "order-lost-zero",
+      "expected": "FAIL",
+      "observed_initial": "FAIL"
+    },
+    {
+      "bits": 96,
+      "case": "order-lost-accurate",
+      "expected": "PASS",
+      "observed_initial": "PASS"
+    },
+    {
+      "bits": 96,
+      "case": "order-kept-zero",
+      "expected": "FAIL",
+      "observed_initial": "FAIL"
+    },
+    {
+      "bits": 96,
+      "case": "order-kept-accurate",
+      "expected": "PASS",
+      "observed_initial": "PASS"
+    },
+    {
+      "bits": 96,
+      "case": "zero-wrong",
+      "expected": "FAIL",
+      "observed_initial": "FAIL"
+    },
+    {
+      "bits": 96,
+      "case": "zero-correct",
+      "expected": "PASS",
+      "observed_initial": "PASS"
+    },
+    {
+      "bits": 96,
+      "case": "upper-exact",
+      "expected": "PASS",
+      "observed_initial": "PASS"
+    },
+    {
+      "bits": 96,
+      "case": "upper-inside",
+      "expected": "PASS",
+      "observed_initial": "PASS"
+    },
+    {
+      "bits": 96,
+      "case": "upper-outside",
+      "expected": "FAIL",
+      "observed_initial": "FAIL"
+    },
+    {
+      "bits": 96,
+      "case": "upper-invisible",
+      "expected": "FAIL",
+      "observed_initial": "FAIL"
+    },
+    {
+      "bits": 96,
+      "case": "upper-farther",
+      "expected": "FAIL",
+      "observed_initial": "FAIL"
+    },
+    {
+      "bits": 96,
+      "case": "lower-exact",
+      "expected": "PASS",
+      "observed_initial": "PASS"
+    },
+    {
+      "bits": 96,
+      "case": "lower-invisible",
+      "expected": "FAIL",
+      "observed_initial": "FAIL"
+    },
+    {
+      "bits": 96,
+      "case": "last-coordinate",
+      "expected": "FAIL",
+      "observed_initial": "FAIL"
+    },
+    {
+      "bits": 96,
+      "case": "axis-permuted",
+      "expected": "PASS",
+      "observed_initial": "PASS"
+    },
+    {
+      "bits": 96,
+      "case": "both-components",
+      "expected": "PASS",
+      "observed_initial": "PASS"
+    },
+    {
+      "bits": 384,
+      "case": "underflow-zero",
+      "expected": "FAIL",
+      "observed_initial": "HOLD"
+    },
+    {
+      "bits": 96,
+      "case": "underflow-zero-control",
+      "expected": "PASS",
+      "observed_initial": "PASS"
+    },
+    {
+      "bits": 384,
+      "case": "tilted-cancel",
+      "expected": "FAIL",
+      "observed_initial": "FAIL"
+    },
+    {
+      "bits": 96,
+      "case": "tie-cancel",
+      "expected": "PASS",
+      "observed_initial": "PASS"
+    },
+    {
+      "bits": 384,
+      "case": "many-scores-boundary",
+      "expected": "PASS",
+      "observed_initial": "HOLD"
+    }
+  ],
+  "method_sha256": "f5dd99369eb5c4802cec30877d4d0e840ab6bb416de319c2007ffe83ce8e97c8",
+  "parent_sha256": "6b13df177aa3444c7db0b6f6aa674562982a08ae9f4fabb64dd581ee2edd5a34"
+}

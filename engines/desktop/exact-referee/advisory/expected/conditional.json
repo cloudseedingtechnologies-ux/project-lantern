@@ -1,0 +1,23 @@
+{
+  "g1_bf16": {
+    "other_calls_unresolved_by_counters": 12,
+    "required_refusals": 6
+  },
+  "g1_fp64": {
+    "deliveries": 54,
+    "disabled_fallback_nonattempts": 9,
+    "enabled_fallback_attempts": 9,
+    "refusals": 18,
+    "successful_fallbacks": 0
+  },
+  "head_eval": {
+    "possible_delivery_counts_from_counters": [
+      611,
+      626
+    ],
+    "reported_s1": 611,
+    "unresolved_files": 5,
+    "unresolved_t2": 15
+  },
+  "scope": "Per receipt, conditional on cited source and counters describing the same run."
+}

@@ -1,0 +1,146 @@
+{
+  "schema": "qforge.wave142_1r4.lean444_collimator_palomar_and_rational_audit_receipt.v1",
+  "wave": "142.1r4",
+  "gate": "Gate V72.1r3 Companion Formalization (Real V72 = HOLD)",
+  "QPU": false,
+  "clay_proof": 0,
+  "real_V72_qualification": "HOLD",
+  "archived_407_quarantined": true,
+  "issue_426_paused_and_prefix_unused": true,
+  "slot_438_reserved_and_unused": true,
+  "external_observer_custody": "UNRESOLVED",
+  "untouched_prior_artifacts_verified": 36,
+  "nr09_epistemic_status": "SOURCE_STATIC_AUDIT_ONLY_AWAITING_COBALT_LEAN436_KERNEL",
+  "lean_kernel_executed_locally": false,
+  "lean_444": {
+    "file": "444_Wave142_1R4_PureInit_Lean436_CoupledTrapezoidInclusion_ConvexChordExactThetaDual_PairwiseGramRadius_And_IntegerApolloniusDiscriminant_DraftV72_1R3.lean",
+    "sha256": "3c1ba0adf1921b6706eefe0cc3e00e5bfb9cbd7112fdd5734a53b3903b6a7f4d",
+    "lines": 914,
+    "bytes": 91408,
+    "namespace": "QForgeW142_1R4",
+    "theorem_count": 36,
+    "print_axioms_1to1_count": 36,
+    "preserved_top_level_defs_inductives_ends": 57,
+    "zero_structure_declarations": true,
+    "max_numeric_literal": 160,
+    "palomar_ci_derived_digests": {
+      "solution_lean_bytes": 89084,
+      "solution_lean_sha256": "dc700e5c21906feffdf1a47b02f9bb299ee3b839deb4f79cf133c36c355fe4ff",
+      "challenge_lean_bytes": 17240,
+      "challenge_lean_sha256": "5b90681d599902d11e541b2b5acbe2b9df7111fe2033acdc72650527b5807271",
+      "neg_cheat_solution_sha256": "5dbf7a916d1b2b0f72e8fbc30d0f2afbd8eb088728ef6a45bffdd7dfaccce8db",
+      "comparator_default_sha256": "7c5a7139cb9fa413b367a91594b17b8d613b218ea002a0851d2dab668e6f90a0",
+      "comparator_strict_zero_choice_sha256": "dbba14a8342c7a3899a4a57fe96d5310315152cca6c15992d2e73d48d16f0e74"
+    }
+  },
+  "freeze_lock_445": {
+    "file": "445_Challenge_444_SourceAudit_Freeze.lock.json",
+    "sha256": "726f7151718e79ed1acca240c5e1167359365abe7e61d176f55c59730272da18",
+    "mode_octal": "0444"
+  },
+  "collimator_v44_and_mutant_audit": {
+    "forbidden_tokens_found": 0,
+    "with_position_semicolon_hazards": 0,
+    "tactic_let_semicolon_hazards": 0,
+    "live_mutants_tested": 15,
+    "live_mutants_killed": 15,
+    "mutant_results": [
+      {
+        "mutant": "inject_import_init",
+        "killed": true,
+        "rejection_reason": "forbidden_token_import"
+      },
+      {
+        "mutant": "inject_structure_decl",
+        "killed": true,
+        "rejection_reason": "forbidden_token_structure"
+      },
+      {
+        "mutant": "inject_sorry_tactic",
+        "killed": true,
+        "rejection_reason": "forbidden_token_sorry"
+      },
+      {
+        "mutant": "inject_axiom_decl",
+        "killed": true,
+        "rejection_reason": "forbidden_token_axiom"
+      },
+      {
+        "mutant": "inject_native_decide",
+        "killed": true,
+        "rejection_reason": "forbidden_token_native_decide"
+      },
+      {
+        "mutant": "inject_omega_tactic",
+        "killed": true,
+        "rejection_reason": "forbidden_token_omega"
+      },
+      {
+        "mutant": "inject_simp_tactic",
+        "killed": true,
+        "rejection_reason": "forbidden_token_simp"
+      },
+      {
+        "mutant": "inject_dot_min_classical_choice",
+        "killed": true,
+        "rejection_reason": "forbidden_token_dot_min"
+      },
+      {
+        "mutant": "inject_unary_rec_depth_401",
+        "killed": true,
+        "rejection_reason": "numeric_literal_exceeds_400_401"
+      },
+      {
+        "mutant": "inject_tactic_let_semicolon",
+        "killed": true,
+        "rejection_reason": "tactic_let_with_semicolon_L740"
+      },
+      {
+        "mutant": "drop_one_print_axioms",
+        "killed": true,
+        "rejection_reason": "theorem_vs_print_axioms_1to1_mismatch"
+      },
+      {
+        "mutant": "swap_print_axioms_order",
+        "killed": true,
+        "rejection_reason": "theorem_vs_print_axioms_1to1_mismatch"
+      },
+      {
+        "mutant": "mutate_pillar1_headline_signature",
+        "killed": true,
+        "rejection_reason": "headline_signature_mutated_coupled_trapezoid_tube_inclusion_theorem_cta"
+      },
+      {
+        "mutant": "mutate_pillar2_gram_signature",
+        "killed": true,
+        "rejection_reason": "headline_signature_mutated_pairwise_gram_orthogonal_radius_bound_cta"
+      },
+      {
+        "mutant": "mutate_pillar3_apollonius_signature",
+        "killed": true,
+        "rejection_reason": "headline_signature_mutated_apollonius_discriminant_general_ball_soundness_cta"
+      }
+    ]
+  },
+  "zero_tolerance_subtraction_rational_cross_oracle": {
+    "total_instances_verified": 4048,
+    "false_certificates": 0,
+    "pillar1_coupled_trapezoid": {
+      "instances_verified": 1024,
+      "strict_cartesian_corner_exclusions_verified": 1948,
+      "sheet2_block1_g1_true_coupled_ratio": "1/11",
+      "sheet2_block1_g1_cartesian_ratio": "1/7"
+    },
+    "pillar2_pairwise_gram_and_exact_theta": {
+      "instances_verified": 1024,
+      "strict_pairwise_gram_gains_over_triangle": 1023,
+      "pythagorean_interior_knot_witness": "max_{|theta|<=1} (12|theta| + 9*sqrt(1-theta^2)) = 15 <= 20 < 21 = K_secant"
+    },
+    "pillar3_integer_apollonius_discriminant": {
+      "instances_verified": 2000,
+      "certified_balls": 813,
+      "false_certificates": 0,
+      "zero_tolerance_subtraction": true
+    }
+  }
+}

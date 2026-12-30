@@ -1,0 +1,97 @@
+{
+  "b0": {
+    "body": 53793,
+    "encoded_chunks": 1208,
+    "hash_input": 171881,
+    "index": 19816,
+    "raw": 98304,
+    "sha_calls": 578,
+    "size": 73609,
+    "sizing_nodes": 32256,
+    "widths": {
+      "2": 17,
+      "4": 41,
+      "8": 45,
+      "16": 19,
+      "32": 390
+    }
+  },
+  "b1": {
+    "body": 70292,
+    "encoded_chunks": 16384,
+    "hash_input": 188380,
+    "index": 19816,
+    "raw": 98304,
+    "sha_calls": 578,
+    "size": 90108,
+    "sizing_nodes": 0,
+    "widths": {
+      "1": 512
+    }
+  },
+  "b16": {
+    "body": 55242,
+    "encoded_chunks": 1024,
+    "hash_input": 173330,
+    "index": 19816,
+    "raw": 98304,
+    "sha_calls": 578,
+    "size": 75058,
+    "sizing_nodes": 0,
+    "widths": {
+      "16": 512
+    }
+  },
+  "b2": {
+    "body": 63994,
+    "encoded_chunks": 8192,
+    "hash_input": 182082,
+    "index": 19816,
+    "raw": 98304,
+    "sha_calls": 578,
+    "size": 83810,
+    "sizing_nodes": 0,
+    "widths": {
+      "2": 512
+    }
+  },
+  "b32": {
+    "body": 55230,
+    "encoded_chunks": 512,
+    "hash_input": 173318,
+    "index": 19816,
+    "raw": 98304,
+    "sha_calls": 578,
+    "size": 75046,
+    "sizing_nodes": 0,
+    "widths": {
+      "32": 512
+    }
+  },
+  "b4": {
+    "body": 58068,
+    "encoded_chunks": 4096,
+    "hash_input": 176156,
+    "index": 19816,
+    "raw": 98304,
+    "sha_calls": 578,
+    "size": 77884,
+    "sizing_nodes": 0,
+    "widths": {
+      "4": 512
+    }
+  },
+  "b8": {
+    "body": 55445,
+    "encoded_chunks": 2048,
+    "hash_input": 173533,
+    "index": 19816,
+    "raw": 98304,
+    "sha_calls": 578,
+    "size": 75261,
+    "sizing_nodes": 0,
+    "widths": {
+      "8": 512
+    }
+  }
+}

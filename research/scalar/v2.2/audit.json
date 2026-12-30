@@ -1,0 +1,166 @@
+{
+  "confirm_extension": {
+    "groups": 40401,
+    "methods": {
+      "A": {
+        "boxes": 1024,
+        "credits": 2003290,
+        "div": 46797,
+        "groups": {
+          "signal_same": 0,
+          "signal_split": 0,
+          "zero_same": 0,
+          "zero_split": 0
+        },
+        "n": 128,
+        "nodes": 1920,
+        "pages": 0,
+        "peak": null,
+        "root": 0,
+        "yes": 0
+      },
+      "B": {
+        "boxes": 842,
+        "credits": 1162466,
+        "div": 16850,
+        "groups": {
+          "signal_same": 13,
+          "signal_split": 13,
+          "zero_same": 0,
+          "zero_split": 0
+        },
+        "n": 128,
+        "nodes": 1556,
+        "pages": 0,
+        "peak": 0.0022561425652869184,
+        "root": 26,
+        "yes": 26
+      },
+      "C": {
+        "boxes": 912,
+        "credits": 3140454,
+        "div": 19041,
+        "groups": {
+          "signal_same": 0,
+          "signal_split": 0,
+          "zero_same": 0,
+          "zero_split": 0
+        },
+        "n": 128,
+        "nodes": 1856,
+        "pages": 0,
+        "peak": null,
+        "root": 0,
+        "yes": 0
+      },
+      "G": {
+        "boxes": 478,
+        "credits": 659889,
+        "div": 9430,
+        "groups": {
+          "signal_same": 32,
+          "signal_split": 14,
+          "zero_same": 32,
+          "zero_split": 0
+        },
+        "n": 128,
+        "nodes": 828,
+        "pages": 0,
+        "peak": 0.06249661781571998,
+        "root": 78,
+        "yes": 78
+      }
+    },
+    "paired_B_G": {
+      "00": 50,
+      "01": 52,
+      "11": 26
+    }
+  },
+  "group_and_confirmation": {
+    "box_vertices": 130784,
+    "calls": 1280,
+    "certified": 863,
+    "diagnostic_extra": 0,
+    "recorded_intervals": 4087
+  },
+  "primary": {
+    "box_vertices": 255552,
+    "calls": 1920,
+    "certified": 1171,
+    "dense_intervals": 384,
+    "diagnostic_extra": 825,
+    "recorded_intervals": 6777
+  },
+  "primary_extension": {
+    "groups": 60712,
+    "methods": {
+      "G": {
+        "boxes": 384,
+        "credits": 596933,
+        "div": 8256,
+        "groups": {
+          "broad": 48,
+          "grid": 48,
+          "jitter": 48,
+          "local": 48,
+          "parity": 48,
+          "scatter": 48,
+          "shuffle": 48,
+          "smooth": 48
+        },
+        "n": 384,
+        "nodes": 384,
+        "pages": 0,
+        "peak": 0.016878156562571335,
+        "root": 384,
+        "yes": 384
+      }
+    },
+    "paired_B_G": {
+      "11": 384
+    }
+  },
+  "repair_trees": 224,
+  "stress": {
+    "box_vertices": 418752,
+    "calls": 1920,
+    "certified": 639,
+    "dense_holds_without_words": 48,
+    "dense_intervals": 384,
+    "diagnostic_extra": 1404,
+    "no_proposal": 64,
+    "recorded_intervals": 11410
+  },
+  "stress_extension": {
+    "groups": 25606,
+    "methods": {
+      "G": {
+        "boxes": 447,
+        "credits": 631652,
+        "div": 8379,
+        "groups": {
+          "all": 47,
+          "edge": 40,
+          "one": 48,
+          "one_spread": 48,
+          "three": 48,
+          "two": 48,
+          "two_spread": 48,
+          "zero": 48
+        },
+        "n": 384,
+        "nodes": 510,
+        "pages": 0,
+        "peak": 0.053730190569315994,
+        "root": 375,
+        "yes": 375
+      }
+    },
+    "paired_B_G": {
+      "00": 9,
+      "01": 138,
+      "11": 237
+    }
+  }
+}

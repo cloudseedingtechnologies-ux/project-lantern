@@ -1,0 +1,265 @@
+{
+  "examples": [
+    {
+      "binding": {
+        "format": "Orbit-Switch-1",
+        "packet": "196f901d1f040a401a56055b11fbf76a6417c3102560c847c169413afa4f7511",
+        "policy": "Frozen",
+        "raw": "0755d1a752a2138e46daf91a5090e1049e288ef7c7c38b06dc7e01590770f71a",
+        "route": "Split"
+      },
+      "cap": 24576,
+      "credits": 454,
+      "decision": "YES",
+      "delivered": "0000 0000 0000 8009",
+      "offline": {
+        "feasible": "POSSIBLE",
+        "nearest": "8000 0000 0000 8009",
+        "ties": 0,
+        "zeros": 0
+      },
+      "pages": 2,
+      "query": [
+        9,
+        -2
+      ],
+      "receiver_pin_checked": true,
+      "signed_exact": false
+    },
+    {
+      "binding": {
+        "format": "Orbit-Switch-1",
+        "packet": "196f901d1f040a401a56055b11fbf76a6417c3102560c847c169413afa4f7511",
+        "policy": "Sign",
+        "raw": "0755d1a752a2138e46daf91a5090e1049e288ef7c7c38b06dc7e01590770f71a",
+        "route": "Split"
+      },
+      "cap": 24576,
+      "credits": 477,
+      "decision": "YES",
+      "delivered": "8000 0000 0000 8009",
+      "offline": {
+        "feasible": "POSSIBLE",
+        "nearest": "8000 0000 0000 8009",
+        "ties": 0,
+        "zeros": 0
+      },
+      "pages": 2,
+      "query": [
+        9,
+        -2
+      ],
+      "receiver_pin_checked": true,
+      "signed_exact": true
+    },
+    {
+      "binding": {
+        "format": "Orbit-Switch-1",
+        "packet": "ee9551c5054667c57228be2b14150f1224159d0c151e550e31eb382cb7e539d8",
+        "policy": "Frozen",
+        "raw": "2feb0bc4dd3a2f32d840d77a9f0eef6c87fd87194e512799add9a8f0311ab229",
+        "route": "Split"
+      },
+      "cap": 24576,
+      "credits": 187,
+      "decision": "YES",
+      "delivered": "3d84 bd91 bc33 3d2d",
+      "offline": {
+        "feasible": "POSSIBLE",
+        "nearest": "3d84 bd91 bc33 3d2d",
+        "ties": 0,
+        "zeros": 0
+      },
+      "pages": 1,
+      "query": [
+        12,
+        2
+      ],
+      "receiver_pin_checked": true,
+      "signed_exact": true
+    },
+    {
+      "binding": {
+        "format": "Orbit-Switch-1",
+        "packet": "c91b283367e64db392b1b5f7c2e12de51725d39d01383a8640e26a5c4685e249",
+        "policy": "Frozen",
+        "raw": "02459af3dfd73bb425ce8b602e0b0a6c09eb6529c4b757f8f1c40a257d3b10d8",
+        "route": "Split"
+      },
+      "cap": 24576,
+      "credits": 190,
+      "decision": "YES",
+      "delivered": "bbef 3c43 bcc1 bc3c",
+      "offline": {
+        "feasible": "POSSIBLE",
+        "nearest": "bbef 3c43 bcc1 bc3c",
+        "ties": 0,
+        "zeros": 0
+      },
+      "pages": 1,
+      "query": [
+        -10,
+        -2
+      ],
+      "receiver_pin_checked": true,
+      "signed_exact": true
+    },
+    {
+      "binding": {
+        "format": "Orbit-Switch-1",
+        "packet": "2c3d749326e22b65e9224eb20f48fb60a46ae6e0e4ed73f945834bfa0756d179",
+        "policy": "Frozen",
+        "raw": "1888cef474f38d5d3cf52e694cff67aeda9fc41eea194a78e4df06fac95e5bce",
+        "route": "Orbit"
+      },
+      "cap": 24576,
+      "credits": 3884,
+      "decision": "YES",
+      "delivered": "0000 0000 0000 0000",
+      "offline": {
+        "feasible": "POSSIBLE",
+        "nearest": "0000 0000 0000 0000",
+        "ties": 0,
+        "zeros": 15
+      },
+      "pages": 7,
+      "query": [
+        -5,
+        7
+      ],
+      "receiver_pin_checked": true,
+      "signed_exact": true
+    },
+    {
+      "binding": {
+        "format": "Orbit-Switch-1",
+        "packet": "4b14a50107572aa36db85dd3464b42c6821996314b51aaa59d4fabce5ebdbd80",
+        "policy": "Frozen",
+        "raw": "a20b3a90fbb0277f3c9d881f1963cdec730a85adcd0389d3e6bba43e8ccc2577",
+        "route": "Orbit"
+      },
+      "cap": 24576,
+      "credits": 12379,
+      "decision": "YES",
+      "delivered": "3f00 bf02 3f80 bc67",
+      "offline": {
+        "feasible": "POSSIBLE",
+        "nearest": "3f00 bf02 3f80 bc67",
+        "ties": 7,
+        "zeros": 0
+      },
+      "pages": 7,
+      "query": [
+        7,
+        9
+      ],
+      "receiver_pin_checked": true,
+      "signed_exact": true
+    },
+    {
+      "binding": {
+        "format": "Orbit-Switch-1",
+        "packet": "2dcde75f52760e8a49628c623d65048995269340c38ac184e9c2b97375a786ad",
+        "policy": "Frozen",
+        "raw": "80b74b8672a60a7cd07a04bcdf2a29241a0a36d9b3c655bc931e2edb29d9e4d4",
+        "route": "Orbit"
+      },
+      "cap": 24576,
+      "credits": 20002,
+      "decision": "IMPOSSIBLE",
+      "delivered": "",
+      "offline": {
+        "feasible": "IMPOSSIBLE",
+        "nearest": "8000 0003 0000 0000",
+        "ties": 0,
+        "zeros": 8
+      },
+      "pages": 7,
+      "query": [
+        -11,
+        -5
+      ],
+      "receiver_pin_checked": true,
+      "signed_exact": null
+    },
+    {
+      "binding": {
+        "format": "Orbit-Switch-1",
+        "packet": "5e26af4984de8f75188e225db910de12b1fff8b45715616a91bde9aadea3cd71",
+        "policy": "Frozen",
+        "raw": "fff80decb3ea0fc0fb8e950a8cb26ef5e9f8f3125a383910c874974f8bb0de4a",
+        "route": "Orbit"
+      },
+      "cap": 24576,
+      "credits": 19709,
+      "decision": "YES",
+      "delivered": "8000 0003 0000 0000",
+      "offline": {
+        "feasible": "POSSIBLE",
+        "nearest": "8000 0003 0000 0000",
+        "ties": 0,
+        "zeros": 8
+      },
+      "pages": 7,
+      "query": [
+        -11,
+        -5
+      ],
+      "receiver_pin_checked": true,
+      "signed_exact": true
+    },
+    {
+      "binding": {
+        "format": "Orbit-Switch-1",
+        "packet": "7a2504e1b3656c7fd2a4fc5dda1a2b956e75d96f6461b6e2e3568372a99c5712",
+        "policy": "Frozen",
+        "raw": "998097762f8f395bee39077091667018de25db03aaf330eb06a7fd5c928dbaf3",
+        "route": "Orbit"
+      },
+      "cap": 24576,
+      "credits": 21266,
+      "decision": "YES",
+      "delivered": "bf02 3f00 8000 0000",
+      "offline": {
+        "feasible": "POSSIBLE",
+        "nearest": "bf02 3f00 8000 0000",
+        "ties": 1,
+        "zeros": 0
+      },
+      "pages": 7,
+      "query": [
+        -11,
+        4
+      ],
+      "receiver_pin_checked": true,
+      "signed_exact": true
+    },
+    {
+      "binding": {
+        "format": "Orbit-Switch-1",
+        "packet": "7b1450ecb1a06e31810dc9ad5d43b9d182b2c3fea2f7291ca9daee494f9b7c97",
+        "policy": "Frozen",
+        "raw": "00d022ceb694b979c9bf19c02d36913d7ca6017781f7c7d5e4de32ce9f503eb1",
+        "route": "Orbit"
+      },
+      "cap": 24576,
+      "credits": 21268,
+      "decision": "YES",
+      "delivered": "bf02 3f01 8000 0000",
+      "offline": {
+        "feasible": "POSSIBLE",
+        "nearest": "bf02 3f01 8000 0000",
+        "ties": 1,
+        "zeros": 0
+      },
+      "pages": 7,
+      "query": [
+        -11,
+        4
+      ],
+      "receiver_pin_checked": true,
+      "signed_exact": true
+    }
+  ],
+  "negative_controls": 29
+}

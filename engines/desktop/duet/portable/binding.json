@@ -1,0 +1,44 @@
+{
+  "alternate": {
+    "format": "scalar-5h-2048/duet-1",
+    "method": "Duet",
+    "packet": "9ab17edb4ca2b59a41a93086ea1bbef1eba9fcd99128ed358ea26fedfd52fd6f",
+    "raw": "214684e38c23cca10a2f84820cedf87be284fa4c870b38132401dbf53ad1ba95"
+  },
+  "original": {
+    "format": "scalar-5h-2048/duet-1",
+    "method": "Duet",
+    "packet": "9ab17edb4ca2b59a41a93086ea1bbef1eba9fcd99128ed358ea26fedfd52fd6f",
+    "raw": "ee182d55d84c29004f402dd7d46c6039d8bbfc35634af2b43c65aa2aec18fad4"
+  },
+  "packet_bytes": 15872,
+  "queries": 32,
+  "refusals": [
+    "swapped original",
+    "wrong receipt",
+    "no receipt",
+    "wrong method",
+    "missing method",
+    "changed packet 0",
+    "edited packet and matching claim 0",
+    "changed packet 1",
+    "edited packet and matching claim 1",
+    "changed packet 63",
+    "edited packet and matching claim 63",
+    "changed packet 509",
+    "edited packet and matching claim 509",
+    "changed packet 8191",
+    "edited packet and matching claim 8191",
+    "changed packet 15871",
+    "edited packet and matching claim 15871",
+    "short input",
+    "physical value overflow",
+    "altered public step",
+    "altered table entry",
+    "invalid address 0",
+    "invalid address -17",
+    "invalid address 17",
+    "invalid address True"
+  ],
+  "valid": 2
+}

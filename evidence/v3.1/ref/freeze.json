@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "inputs.py": "a7361f398b3430accbbd15edec517132d03aa5e58afebf1a95a47aff2f921c92",
+    "generate.py": "36350dfcd855748156a2bbe623d4f69c2ba07c2bdb0a9b2329475a31c93d896d",
+    "oracle.py": "41ff501aad680150dd0424213a3f44cc613ee00bf3266c017f80d5b0ae624c3d",
+    "second.py": "7e1e1aa955b55c65f41705cc1040b4c4e88cb089574d022100b3efead5ec405e",
+    "raw.xz": "a5167894b109421b58139e0b2bf2c7e1361398339598cf1c7921471ab98dfaa7",
+    "streams.json": "ec73f9b199c39eebf4b347159482098565d45be0eef1178df03ff7ed89705a7d",
+    "prior.txt": "6df6dbda04a07012971ff47da72ab124a5206ba6a7f3a22683845a5fd9bb1153"
+  },
+  "selection": "Use all 64 Demand, then first and only seed, fixed 32 indices in inputs. Evaluate every position in recorded order. No reseed or exclusions. Historical panel public to method design, fresh draw shares generator templates. Local ordering only.",
+  "criterion": "Both v3 readers must confirm nearest-even signed vector and exact inclusive squared 1/10 status at all 3072 requests. Preserve exceptions.",
+  "parent": "acb85f65af9cfdd947dfd82821833620b40f5219b6ba1809b16b17a1e2d3afc8"
+}

@@ -1,0 +1,54 @@
+{
+  "checks": {
+    "Taylor_Pade": 4097,
+    "Taylor_error_bound": 1659,
+    "Taylor_feasibility": 555,
+    "Taylor_gate": 1659,
+    "Taylor_physical": 553,
+    "Taylor_rounding": 553,
+    "Taylor_sums": 553,
+    "Taylor_sums_false": 553,
+    "axis_scalar": 2,
+    "axis_swap": 4,
+    "boundary_sign": 2,
+    "distinct_pair_zero": 6,
+    "exact_10_percent": 2,
+    "exact_halfway": 2,
+    "malformed_rejected": 54,
+    "order_invariance": 4,
+    "query_count": 1,
+    "rotated_nonzero": 1,
+    "simultaneous_negation": 4,
+    "subnormal": 32,
+    "tail": 1,
+    "zero_logits": 3
+  },
+  "result": "PASS",
+  "runtime": {
+    "affinity": [
+      1
+    ],
+    "cpu_seconds": 15.153261,
+    "isolated": 1,
+    "linux": "6.18.64",
+    "machine": "x86_64",
+    "no_site": 1,
+    "optimize": 0,
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "wall_seconds": 15.183802
+  },
+  "source_sha256": {
+    "../referee/truth.py": "f241e44e6ad646aa6822a0669454df0148212101ce11066a2261cedf6416b516",
+    "controls.py": "4c9016bbea4b7e2256433d6f00fe66ee445e4915262a897cdb54d2a6993492cf",
+    "oracle.py": "be3a21709711ca9f2ebd06ea9d5a4dce30d1f8817e2856906d8cd353a17200eb"
+  },
+  "synthetic_sweep": {
+    "closest_sha256": "ba3b06191aa386a2cf4db8d74674c8f22261e7efaa3162f1d95e0ba79d14ad9a",
+    "queries": 544,
+    "reference_median_cpu_ms": 11.15544,
+    "reference_total_cpu_seconds": 7.638584,
+    "rows": 2048,
+    "seed": 856221
+  },
+  "total": 10300
+}

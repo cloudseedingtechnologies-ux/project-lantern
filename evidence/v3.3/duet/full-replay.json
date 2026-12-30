@@ -1,0 +1,201 @@
+{
+  "artifacts": 30,
+  "elapsed_s": 280.053,
+  "jobs": 2,
+  "manifest": {
+    "checkpoints": {},
+    "digest": "3c5196ce537c2e79c545903a53d6f48c9910797372707a4518b63b0b4a55d3d0",
+    "files": 332
+  },
+  "path_normalization": "The private extraction directory has been abbreviated as UPSTREAM_ROOT.",
+  "platform": "Linux",
+  "prior_bound_files": 17,
+  "python": "3.12.16",
+  "scope": "full",
+  "scope_note": "Number of distinct stream-and-tick settings in the ledger. Full regenerates all. Targeted executes the fresh 1536 and checks all joins. Clocks remain historical.",
+  "status": "PASS",
+  "steps": {
+    "aliases": {
+      "args": [
+        "delivery8/binding.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.083,
+      "stdout_sha256": "db1aa7dfdc2540200aa2b3c6d0b7e57b638e8f9f40db48cf2fc66f2d2c4ef9dc"
+    },
+    "audit": {
+      "args": [
+        "duet_audit/check.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 4.157,
+      "stdout_sha256": "1870624760effa78c1e76219040f6db24bbe3089ca861a7096991958d6518602"
+    },
+    "dbasegrid": {
+      "args": [
+        "strand7/gridcontrol.py",
+        "work/dnew",
+        "work/dparent",
+        "work/dbasegrid"
+      ],
+      "cwd": ".",
+      "elapsed_s": 8.27,
+      "stdout_sha256": "70b3a76f19274610217848418acff99b28649d008cb82539f831476c84761c37"
+    },
+    "dbaselocal": {
+      "args": [
+        "strand7/grade.py",
+        "work/dnew",
+        "work/dparent",
+        "work/dbaselocal"
+      ],
+      "cwd": ".",
+      "elapsed_s": 8.593,
+      "stdout_sha256": "001036732ed8bd6101d048f25e296b4dfe553f1506d75e2c5ccdff9ebfc76a88"
+    },
+    "design": {
+      "args": [
+        "duet_panel/verify.py",
+        "--seed",
+        "ae42dd5857fa5ca97204f59772bb621ecad23aaaee6b11d9599508c52deb301a"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.959,
+      "stdout_sha256": "b19c06e3d896e0f234f84e2e97bef3e91e6ad1d0feda91ef294e88a6850dfec5"
+    },
+    "dnew": {
+      "args": [
+        "duet8/intake.py",
+        "work/dnew"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.623,
+      "stdout_sha256": "2f03ed4eebd4bb5d1f7d64734b712561548d19463310c054274a1608e00c520c"
+    },
+    "dold0": {
+      "args": [
+        "duet8/grade.py",
+        "UPSTREAM_ROOT/prior",
+        "work/dold0",
+        "0",
+        "2"
+      ],
+      "cwd": ".",
+      "elapsed_s": 213.636,
+      "stdout_sha256": "fcb20e076fa0572339e8968c5ffec97877cf3055184c5b00c75c3f0a18d34db3"
+    },
+    "dold1": {
+      "args": [
+        "duet8/grade.py",
+        "UPSTREAM_ROOT/prior",
+        "work/dold1",
+        "1",
+        "2"
+      ],
+      "cwd": ".",
+      "elapsed_s": 223.569,
+      "stdout_sha256": "f85ce40a7c52e169dc9f30c3a737d0afad3c99120b782c92ba8f27c7b5e810d8"
+    },
+    "dparent": {
+      "args": [
+        "demand6/run.py",
+        "work/dnew",
+        "work/dparent",
+        "0",
+        "1"
+      ],
+      "cwd": ".",
+      "elapsed_s": 36.507,
+      "stdout_sha256": "9d856e97873753eb0ae9d0e5852390c902c1505badead30a21b1b6f67695a063"
+    },
+    "dscore": {
+      "args": [
+        "duet8/grade.py",
+        "work/dnew",
+        "work/dscore",
+        "0",
+        "1",
+        "logs/outcomes.out"
+      ],
+      "cwd": ".",
+      "elapsed_s": 10.138,
+      "stdout_sha256": "514933d32fe1d002677e4c204a5c4ac666766ccd45c341e905e47e7e063eb108"
+    },
+    "early": {
+      "args": [
+        "delivery8/early.py",
+        "UPSTREAM_ROOT"
+      ],
+      "cwd": ".",
+      "elapsed_s": 12.075,
+      "stdout_sha256": "95a1f60c1bec9563de00dad4e5043a330508799f4633410c5b8c5101f9f6be87"
+    },
+    "freeze": {
+      "args": [
+        "duet8/pin8.py",
+        "check"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.061,
+      "stdout_sha256": "42327a3dfc4780905d584dbd2424b2eff4f18a6cb4dc017aa477763595860a45"
+    },
+    "fused": {
+      "args": [
+        "delivery8/fused.py",
+        "UPSTREAM_ROOT"
+      ],
+      "cwd": ".",
+      "elapsed_s": 11.89,
+      "stdout_sha256": "beb0c27a60eb9f8646f126e5383743f35ecc97902869ff2a2f2a129154c9269a"
+    },
+    "join": {
+      "args": [
+        "summary.py",
+        "UPSTREAM_ROOT",
+        "work/table"
+      ],
+      "cwd": ".",
+      "elapsed_s": 5.189,
+      "stdout_sha256": "ba6e582837921847e032f454def25812865752cc9b77c61558a723e176d96936"
+    },
+    "kit": {
+      "args": [
+        "portable/smoke.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.779,
+      "stdout_sha256": "58e404b93de7545c87cb16eb40ea8b6a6f9374d47b85c53c9a9cc8653903b3e6"
+    },
+    "outcomes": {
+      "args": [
+        "duet_panel/verify.py",
+        "--seed",
+        "ae42dd5857fa5ca97204f59772bb621ecad23aaaee6b11d9599508c52deb301a",
+        "--targets"
+      ],
+      "cwd": ".",
+      "elapsed_s": 0.937,
+      "stdout_sha256": "f79695193537a3414028922dc73aa9627ca6dd9baceae6c2c83bd2e7870cf24f"
+    },
+    "pairs": {
+      "args": [
+        "pair_audit/check.py"
+      ],
+      "cwd": ".",
+      "elapsed_s": 3.154,
+      "stdout_sha256": "57333769fcfc1015c25cb35e482692ec8768430ec3eddbe0ccf3f14d55fd4401"
+    }
+  },
+  "stored_decisions": 56800,
+  "table_matches": 8,
+  "unmodified_replay_receipt_sha256": "bf81c14a562a3079879718f80837bb2105ef2d4dd83913cda103ffae5d722d7c",
+  "verification_groups": {
+    "dbasegrid": 5,
+    "dbaselocal": 5,
+    "dnew": 3,
+    "dold0": 4,
+    "dold1": 4,
+    "dparent": 5,
+    "dscore": 4
+  }
+}

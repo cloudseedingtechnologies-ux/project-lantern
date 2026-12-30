@@ -1,0 +1,7 @@
+# Development record
+
+The implementation kept the inherited on-query packet decoder. A separate development trial changed the structural unpacking batch to two, four or eight records at a time. Query projections and counters agreed on the sample. The relative CPU ordering shifted between repetitions on the shared host, so the extra code was discarded. The trial and its raw diagnostic output remain in the private scratch directory as `probe_project.py`, `proj` and `check_project.log`. These observations are excluded from performance estimates.
+
+The first benchmark smoke stopped on the first charged result. Its verifier incorrectly compared the public byte field with total bytes. The preserved exception was `ValueError: ('call', 'far00', 'turbo.Shore', (-11, 1))`. The reader returned one packet visit and 512 public bytes. The ledger correctly recorded 1,024 total bytes. The benchmark check now uses `512 * visits + public_reads` per `horizon_fix/grade.py`. The reader hash did not change. The original smoke source and traceback are preserved as `../scratch/bench_smoke0.py` and `../scratch/bench_smoke0.log`. Validation on both supported Python versions then completed. No failing run entered a performance comparison.
+
+An earlier metadata inspection also stopped at a dense wire when it treated a null compact summary as a dictionary. The actual tests use the declared route and retain dense wires. No data or stored results were changed.

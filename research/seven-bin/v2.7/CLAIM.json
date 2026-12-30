@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v2.7-Signed-Correction-20261227",
+  "cutoffDate": "2026-12-27",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "For seven slope bins under page 2 input bounds, a fixed point guard guarantees certification if a nonzero target has a BF16 witness with relative error at most 1/10 minus 3 times 10^-13. The variable precision decision is complete at exactly 1/10. Signed correction alone gains seven grid cases compared with an equal resolution symmetric bound.",
+  "statement": {
+    "informal": "Lantern_v2_7.tex pages 2 through 8 state the model, fixed guard, signed proof, full decision and limiting examples. Pages 9 and 10 give resource accounting and evidence.",
+    "formalArtifact": null,
+    "statementHash": "d60ec97a6dff2a1e8dbf05cfaec1b2c46a91e3f8e2170ca3a84cc564f09c7575",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra with separate same-session numerical referee, stress design and projective-width checks. The fixed guard, splits and same-cell probes are exploratory. The rational split followed the rotated failures.",
+    "humanInputs": [
+      "project lead set the exact tolerance and experiment and supplied research handoffs."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": false
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Research proof draft and finite exact checks within the declared arithmetic model. No formal kernel, external review, independent custody, real-model or performance claim.",
+  "unresolvedGates": [
+    "Independent mathematical and implementation review",
+    "Uniform finite-budget verification beyond the interval-only obstruction",
+    "Equal-cost comparison and packed memory accounting",
+    "New real-model evidence, performance and external custody"
+  ],
+  "decision": "HOLD"
+}

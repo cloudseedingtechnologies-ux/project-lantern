@@ -1,0 +1,80 @@
+{
+  "accuracy_units": "1e-15",
+  "candidate_full_coverage_requested": false,
+  "candidate_input_sha256": null,
+  "candidate_order_pairs": {},
+  "candidate_totals": {},
+  "controls": [
+    "exact_90_percent",
+    "exact_110_percent",
+    "changed_last_word_ULP_low",
+    "changed_last_word_ULP_high",
+    "negative_exact",
+    "zero_control",
+    "zero_negative_zero",
+    "zero_smallest_subnormal",
+    "extreme_grid_nonzero",
+    "extreme_grid_accurate",
+    "inverse_gain",
+    "ties_even",
+    "nonfinite",
+    "missing_coordinate",
+    "distinct_variants",
+    "repeated_identity",
+    "unknown_identity",
+    "wrong_type",
+    "missing_full",
+    "bad_json_pair"
+  ],
+  "expected_identities": 2304,
+  "frozen_counts": {
+    "initial": {
+      "FAIL": 15,
+      "PASS": 849
+    },
+    "original": {
+      "FAIL": 33,
+      "PASS": 255
+    },
+    "permuted": {
+      "FAIL": 33,
+      "PASS": 255
+    },
+    "plain": {
+      "FAIL": 30,
+      "PASS": 402
+    },
+    "two_cell": {
+      "FAIL": 5,
+      "PASS": 427
+    }
+  },
+  "generated_latent_sha256": {
+    "initial": "e28a3f147e0f629e7a55d95b13816c4cd08d916bee3c5d1f0f48cadc3f02414e",
+    "transfer": "3618c35cabf8d13403528e9e86afb7b427adf654c06df760848d70763d16385c"
+  },
+  "input_digests": {
+    "v22/fixtures.json": "1a762470c76e55c4d3370037ae306a79eab0b886cd5fd365bad4daf721681637",
+    "v22/observations/directional.jsonl": "0af44cfe60529377157339ea9b76b2a7d6b43681b63ea1d2f810027e4e7a89f3",
+    "v22/observations/transfer.json": "fc26fc32be871797c768c3ecc9eae0ed3346abb6577ea972b57b4889abe1bdcb",
+    "v22/poly.json": "7c0d7ca025af113a381b60e1b8f2f6c72247cc8217d4b3cdf345e517c462f783",
+    "v23/Lantern_v2_3_TwoWay.csv": "7cde995e2044a14b9a72ab9cdfb04c87ffbee594ec9309539cc9f395c01ed446",
+    "v23/results/sensitivity/votes.jsonl": "6350519011555f15a704c75f5920e4c56c78f277be02c368772d06a668bbcc1b"
+  },
+  "main_split": {
+    "accepted": 1343,
+    "deferred_FAIL": 50,
+    "deferred_PASS": 335
+  },
+  "maximum_coordinate_weight_width": 1,
+  "oracle": "Dense Walsh dot products and 192-bit outward inverse-series weights",
+  "order_pairs_exact": 288,
+  "original_keys_checked": 2304,
+  "output_sha256": {
+    "original.jsonl": "7744b84c9af74e3733931083e44596824412d40897ee34fcf52d1f3fddc36992"
+  },
+  "published_main_decisions_and_ppb_verified": 1728,
+  "seed_extensions": [],
+  "source_sha256": "796d2410e095e45bfdf0bdc3fcd7963eb9145c43e9cc9ae48e85aa5c052a5b1d",
+  "synthetic_only": true
+}

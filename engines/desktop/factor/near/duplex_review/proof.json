@@ -1,0 +1,56 @@
+{
+  "caps": {
+    "max_duplex_credits": 282,
+    "max_record": 18,
+    "max_root": 391,
+    "max_sign_credits": 303,
+    "query_plan": 26624,
+    "seal_plan": 64238,
+    "states": 4336
+  },
+  "changed": [
+    {
+      "duplex": 16000,
+      "name": "mid_0",
+      "nearest": 16000,
+      "q": -1,
+      "sign": 16001
+    },
+    {
+      "duplex": 16000,
+      "name": "mid_0",
+      "nearest": 16001,
+      "q": 1,
+      "sign": 16001
+    },
+    {
+      "duplex": 16000,
+      "name": "mid_0",
+      "nearest": 16001,
+      "q": 2,
+      "sign": 16001
+    },
+    {
+      "duplex": 16000,
+      "name": "mid_1",
+      "nearest": 16000,
+      "q": -1,
+      "sign": 16001
+    },
+    {
+      "duplex": 16000,
+      "name": "mid_1",
+      "nearest": 16000,
+      "q": 1,
+      "sign": 16001
+    },
+    {
+      "duplex": 16000,
+      "name": "mid_1",
+      "nearest": 16001,
+      "q": 2,
+      "sign": 16001
+    }
+  ],
+  "status": "PASS"
+}

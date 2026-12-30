@@ -1,0 +1,213 @@
+{
+  "all_fallback_delivery_words_checked_per_device": 960,
+  "device_tables": {
+    "cth": {
+      "file_peak_errors_reported": {
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": 0.015847,
+        "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": 0.0159865,
+        "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": 0.0118765,
+        "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": 0.0161985,
+        "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": 0.0162985
+      },
+      "historical_status": "UNRESOLVED",
+      "original_T2_entries": 15,
+      "original_head_returns_observed": 0,
+      "replay_fast_CPU": 15,
+      "replay_gpu_accept": 611,
+      "replay_refinement_attempts": 0,
+      "replay_refusals": 0,
+      "supplemental_32k_count": 1,
+      "verified_gpu_thresholds": 626
+    },
+    "jag": {
+      "file_peak_errors_reported": {
+        "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": 0.015847,
+        "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": 0.0159865,
+        "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": 0.0118765,
+        "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": 0.0161985,
+        "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": 0.0162985
+      },
+      "historical_status": "UNRESOLVED",
+      "original_T2_entries": 15,
+      "original_head_returns_observed": 0,
+      "replay_fast_CPU": 15,
+      "replay_gpu_accept": 611,
+      "replay_refinement_attempts": 0,
+      "replay_refusals": 0,
+      "supplemental_32k_count": 1,
+      "verified_gpu_thresholds": 626
+    }
+  },
+  "distinct_replay_queries": 15,
+  "independent_target_verified": 0,
+  "issue_426": "PAUSED",
+  "maximum_movement_percent_display": 0.223853671,
+  "original_counter_model_per_device": {
+    "assignments": 32768,
+    "by_fast_returns": {
+      "0": 1,
+      "1": 15,
+      "10": 3003,
+      "11": 1365,
+      "12": 455,
+      "13": 105,
+      "14": 15,
+      "15": 1,
+      "2": 105,
+      "3": 455,
+      "4": 1365,
+      "5": 3003,
+      "6": 5005,
+      "7": 6435,
+      "8": 6435,
+      "9": 5005
+    },
+    "meaning": "Synthetic observation-map witness with replay identities held fixed. Counts, category tokens, maxima and violation totals agree. No inference about probabilities or feasibility on fixed inputs."
+  },
+  "original_input_payloads_within_four_releases": 0,
+  "qualification": "HOLD",
+  "recorded_referee_labels_jag": 626,
+  "required_input_bytes": 48266656,
+  "scope": "Per-device results, matching pairs counted once",
+  "separate_later_versions": {
+    "v72_4": {
+      "also_CPU": 13,
+      "former_fallbacks_now_GPU": [
+        [
+          "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+          0,
+          9
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv",
+          0,
+          3
+        ]
+      ],
+      "new_fallbacks": [
+        [
+          "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+          0,
+          12
+        ],
+        [
+          "qwen2_5-0_5b-instruct_prose_summary_T16388_L00.rkv",
+          0,
+          3
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          7,
+          1
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          7,
+          2
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          7,
+          4
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          7,
+          7
+        ]
+      ],
+      "other_CPU": 6,
+      "recorded_routes": {
+        "STAGE0_CERT": 136,
+        "STAGE1_CERT": 471,
+        "TIER2_CPU_B5_CERT": 19
+      },
+      "to_GPU": 2,
+      "unchanged_outputs_in_prior_15": 13
+    },
+    "v72_4_1": {
+      "also_CPU": 11,
+      "former_fallbacks_now_GPU": [
+        [
+          "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+          0,
+          9
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv",
+          0,
+          3
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv",
+          0,
+          4
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv",
+          0,
+          3
+        ]
+      ],
+      "new_fallbacks": [
+        [
+          "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv",
+          7,
+          4
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          7,
+          4
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          7,
+          7
+        ]
+      ],
+      "other_CPU": 3,
+      "recorded_routes": {
+        "STAGE0_CERT": 158,
+        "STAGE1_CERT": 454,
+        "TIER2_CPU_B5_CERT": 14
+      },
+      "to_GPU": 4,
+      "unchanged_outputs_in_prior_15": 11
+    }
+  },
+  "verified_sources": {
+    "argument_lists": {
+      "certify_delivered_vector_b5": "br,rh,rz,0.1,B5_ALL_FEATURES",
+      "run_fast_certified_head_b5": "pool.T,Qf.data(),Kf.data(),Vf.data(),1.0,0.0,0.0,0.0,0.0,dfmt,0.1,b5_h,b5_z,b5_bgt,B5_ALL_FEATURES",
+      "run_verified_refinement_head_b5": "pool.T,Qf.data(),Kf.data(),Vf.data(),1.0,dfmt,rh,rz,bw,ba,bo,avz,B5_ALL_FEATURES"
+    },
+    "header_sha256": "4af53063dd77244cbdbc53d13ae0e073a899ba51360d9556b26a496e90b3d997",
+    "manifest_sha256": "6cfaae288e28ebad82a66fb6be2230805578e09826f2f70bd922f813dce5b82b",
+    "pins": {
+      "0e266c6751a234682e734ee50e928bae0663646dc8ddac382bbac9ee70814f89": {
+        "RKV1_candidates": [],
+        "internal_sha256": 94,
+        "members": 95
+      },
+      "34ae9ea70d2afa93277e950738d7db57e5f9e8da1815cf52bd36857d3fc8573c": {
+        "RKV1_candidates": [],
+        "internal_sha256": 112,
+        "members": 113
+      },
+      "66f3a5f21b064d6cbe625d168780ca2d866acc7fc9ce5328732d0c122c235e90": {
+        "RKV1_candidates": [],
+        "internal_sha256": 96,
+        "members": 97
+      },
+      "8eea433ccb50058707c926f0caf407773152554623e68b6525f7800ee5391a3b": {
+        "RKV1_candidates": [],
+        "internal_sha256": 112,
+        "members": 113
+      }
+    },
+    "prior_csv_sha256": "86131b636d7152dd87945a6dd131590b68ddec5564269d8c094789c18c6fafb5",
+    "v723_audit_source": "b919a328e7b7af9ffd17d538a600c05b291f3abd60dc165fb8a639567db460b4",
+    "v723_source": "d88cb24daf2d13e2aa6cab8ef7607140c6e1ac888e408b53c4b60d680bd834f7"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "additional": {
+    "count": 31,
+    "sha256": {
+      "full": "21027e8e6a041635a9dc3e0d83dc9302ed808a931e8e18d499673c03ad5d3b6f",
+      "single": "3e637a150830352dd4b98fdca94218fb6a074eb03c22dfe245780ea7c5391217",
+      "split": "9eed61b5a90dbdb0b0a31d30b986e7e13bd4ba870f8fb81e251a02ba0e20854f"
+    }
+  },
+  "codec_sha256": "2818e607beec2d05564a12bb13bf97c16aef879f9a092c56d908b11e9c76ce9d",
+  "controls": {
+    "bounded_comb_peak": 2195,
+    "ordinary_digits": 3632,
+    "poor_hint_digits": 3632,
+    "small_ranks": 3424
+  },
+  "different_status_accepted": true,
+  "fixed_sources": {
+    "engineering/composition.py": "057d4d23eebe4d154562dc0ffefa470e0f5ed28b197e8a75ab0a74b0035ffafc",
+    "engineering/frame_test.py": "3cc889366037130da3e570138da5e1240ea8652b7dfb3dd305e33aae616c36d2",
+    "theory/packed_bank.py": "a8dca45948e7a02e1db1760d84826c118bc12c7dfc98e785f793f74f4e354a4b"
+  },
+  "oracle": "direct integer colex and permutation ranks, unbounded reference",
+  "original": {
+    "count": 19,
+    "sha256": {
+      "full": "8608616aeacd35c5a5740634a82460b3d0cfdfe280a8614d5bc7fa6d64548a84",
+      "single": "24e55436bdff514efa370f4428b1d6dcbbe65fb95b2542243e200dceb839331c",
+      "split": "b0e6aa75b2efeddbebca14ee1fe2334be0749e33ccf7658ae4f531eb6835fc60"
+    }
+  },
+  "rejected": {
+    "long": "frame",
+    "mass_floor": "total mass",
+    "mass_total": "total mass",
+    "numerator": "numerator",
+    "perms": "permutation rank",
+    "short": "frame",
+    "single_count": "count",
+    "single_rank": "rank range",
+    "split_count": "count",
+    "split_large_t": "t range",
+    "split_noncanonical_t": "t range",
+    "split_padding": "padding",
+    "split_rank1": "rank range",
+    "split_rank2": "rank range",
+    "split_short_t": "t exceeds count",
+    "tie": "order of ties",
+    "variant": "wrong frame variant"
+  },
+  "widths": {
+    "classes": {
+      "63488": {
+        "central": 3927,
+        "central_t": 30102,
+        "count_bits": 21,
+        "outer": 3928,
+        "outer_t": 28217
+      },
+      "64512": {
+        "central": 3932,
+        "central_t": 31234,
+        "count_bits": 15,
+        "outer": 3932,
+        "outer_t": 28479
+      },
+      "65024": {
+        "central": 3935,
+        "central_t": 31234,
+        "count_bits": 13,
+        "outer": 3935,
+        "outer_t": 28655
+      },
+      "65280": {
+        "central": 3935,
+        "central_t": 30757,
+        "count_bits": 11,
+        "outer": 3935,
+        "outer_t": 28567
+      },
+      "65408": {
+        "central": 3935,
+        "central_t": 31719,
+        "count_bits": 9,
+        "outer": 3934,
+        "outer_t": 28479
+      },
+      "65536": {
+        "central": 3935,
+        "central_t": 31331,
+        "count_bits": 8,
+        "outer": 3934,
+        "outer_t": 28391
+      }
+    },
+    "counts": 65537,
+    "mass_bits": 1008,
+    "max_rank_bits": [
+      2171,
+      2187
+    ],
+    "offset_bits": 124544,
+    "permutation_bits": 2072,
+    "single_rank_bits": [
+      3906,
+      3916
+    ],
+    "split_endpoints": 389254
+  }
+}

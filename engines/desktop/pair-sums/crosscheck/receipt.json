@@ -1,0 +1,127 @@
+{
+  "cohorts": {
+    "extension": {
+      "moment_mean": 36,
+      "old": 828,
+      "peak": 204,
+      "queries": 864,
+      "supports": 141,
+      "terms": 12331
+    },
+    "main": {
+      "moment_mean": 50,
+      "old": 1678,
+      "peak": 241,
+      "queries": 1728,
+      "supports": 204,
+      "terms": 13462
+    },
+    "sensitivity": {
+      "moment_mean": 33,
+      "old": 255,
+      "peak": 204,
+      "queries": 288,
+      "supports": 90,
+      "terms": 9342
+    }
+  },
+  "cross_order_pairs": 1152,
+  "dense_reference": {
+    "degree": 72,
+    "disagreements": 0,
+    "maximum_integer_weight_error": 2,
+    "shift": 168
+  },
+  "distinct_exact_psd_checks": 56,
+  "distinct_queries": 2880,
+  "highest_delivery_upper_ppq": {
+    "old": [
+      99791686450344,
+      [
+        "original",
+        23301,
+        512,
+        3,
+        2,
+        16
+      ]
+    ],
+    "replacement": [
+      2028463630565,
+      [
+        "original",
+        23303,
+        512,
+        2,
+        1,
+        16
+      ]
+    ]
+  },
+  "input_sha256": {
+    "decisions.jsonl": "c0b7dde41095ffe6aa2d14bb9d82bb8460f1bcfe53ed0af0731661c8c9ac9e0b",
+    "extension.json": "a013f5a1b2556210d117490a3a0bde39644c234ae994d9f62e9a7da0358f570c",
+    "poly.json": "7c0d7ca025af113a381b60e1b8f2f6c72247cc8217d4b3cdf345e517c462f783",
+    "states.jsonl": "6877ef773967447218c3307b5db978b945d973088057f14af4d08a207597bdb9",
+    "witness.jsonl": "be255ab7f42689c0021efee90bbb34b793536612b8f6d797f186528253d5158e"
+  },
+  "lowest_original_miss_lower_ppq": [
+    100383461776586,
+    [
+      "original",
+      23304,
+      512,
+      4,
+      1,
+      16
+    ]
+  ],
+  "minimum_replacement_radius_slack_ppq": [
+    398613914598867,
+    [
+      "plain",
+      "paired",
+      512,
+      3,
+      1,
+      16
+    ]
+  ],
+  "records": {
+    "nonempty_witnesses": 666,
+    "paired_records": 1728,
+    "paired_streams": 24,
+    "peak": 241,
+    "replacement_records": 188,
+    "route_records": 4032,
+    "streams": 56,
+    "support_sum": 56808,
+    "trials_including_zero": 4698
+  },
+  "rejections": [
+    "changed code_passes",
+    "changed hex",
+    "changed old_hex",
+    "changed original",
+    "changed seal",
+    "invalid width",
+    "missing support",
+    "repeated feature",
+    "would pass 10 percent only",
+    "wrong input binding",
+    "zeroed fitted correction"
+  ],
+  "row_report_sha256": "605b091ed08fc155fe5d5bb0fc0921ff662fe8c1ffc7f7480fbe31ce7d874d53",
+  "shared_code": [
+    "latent.blocks",
+    "spectral.spectral_cap"
+  ],
+  "status": "PASS",
+  "unique_proof_decisions": {
+    "MISS_direction": 3,
+    "MISS_radius": 116,
+    "PASS_direction": 39,
+    "PASS_radius": 2463,
+    "PASS_rational": 259
+  }
+}

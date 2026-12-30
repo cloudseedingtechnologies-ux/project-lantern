@@ -1,0 +1,84 @@
+{
+  "arch": "x86_64",
+  "archive": "60be159d02dfb88452a66d75168122f9ac0f08f03270da12f44c38f38b47f5fd",
+  "commands": [
+    [
+      "original",
+      [
+        "g++",
+        "-std=c++23",
+        "-O3",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "router.cpp",
+        "-o",
+        "router"
+      ]
+    ],
+    [
+      "original",
+      [
+        "g++",
+        "-std=c++23",
+        "-O0",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "router.cpp",
+        "-o",
+        "router"
+      ]
+    ],
+    [
+      "isolated_change",
+      [
+        "g++",
+        "-std=c++23",
+        "-O3",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "router.cpp",
+        "-o",
+        "router"
+      ]
+    ],
+    [
+      "isolated_change",
+      [
+        "g++",
+        "-std=c++23",
+        "-O0",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "router.cpp",
+        "-o",
+        "router"
+      ]
+    ]
+  ],
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "driver": "53308a283b193d151acb2e74bd043c42a1eb66a790a6545ce3e29c10630b3461",
+  "experimental_407": "df86b55d7cfa3b1d0fa15f6d94dd5ceadf3410e55cd5c4a85459be50c894264c",
+  "headers": {
+    "397_w140_v68_zero_libm_project_lantern_causal_second_read_exact_four_page_window_and_incremental_delta_engine.hpp": "80be5ba20b96c94893e75bad2e6c359c9b72a6a3ec6dc970195ff2143eb60c3a",
+    "402_w141_v71_zero_libm_scale_free_certification_spectral_split_padding_gram_and_matched_ledger_engine.hpp": "95aae1a02be5ff72c6d9e707bf22a3db2a7b8f2c926e4920376aa8db2f03f62b",
+    "407_w142_v72_zero_libm_certified_arithmetic_kulisch_rounded_centroid_and_hidden_geometry_engine.hpp": "46e64f001c346fd21c3086558ed32000e41ce9d6f6e0af7d582b55277dc1bb17"
+  },
+  "matches_capture": {
+    "isolated_change-O0.txt": true,
+    "isolated_change-O3.txt": true,
+    "original-O0.txt": true,
+    "original-O3.txt": true
+  },
+  "optimization_agrees": true,
+  "python": "3.12.14",
+  "run": [
+    "./router",
+    "grid"
+  ],
+  "transcripts": {
+    "isolated_change-O0.txt": "737c23edd603fad44db2ade3442f460360e5be19cd1afcd57807c8958e20ae00",
+    "isolated_change-O3.txt": "737c23edd603fad44db2ade3442f460360e5be19cd1afcd57807c8958e20ae00",
+    "original-O0.txt": "85e98a3520ac88ff29f911de2bccbb6238e41a12c43d12dcdf3431d9ebd11765",
+    "original-O3.txt": "85e98a3520ac88ff29f911de2bccbb6238e41a12c43d12dcdf3431d9ebd11765"
+  }
+}

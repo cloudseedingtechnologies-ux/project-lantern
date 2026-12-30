@@ -1,0 +1,286 @@
+{
+  "arms": {
+    "repair0": {
+      "all_orders": {
+        "above_half_percent": 0,
+        "action": {
+          "kept": 516,
+          "replaced": 60
+        },
+        "attempted": 16400,
+        "bad_claims": 0,
+        "classifications": {
+          "MISS": 60,
+          "PASS": 516
+        },
+        "delivered_status": {
+          "PASS": 576
+        },
+        "final": 16400,
+        "max_changed_upper_ppq": 2412380184038,
+        "median_changed_upper_half_ppq": 4047302872898,
+        "n": 576,
+        "no_terms": 400,
+        "original": {
+          "FAIL": 60,
+          "PASS": 516
+        },
+        "peak": 197,
+        "variants": {
+          "weighted0": 576
+        },
+        "wrong_changes": 0
+      },
+      "by_kind": {
+        "imbalanced": {
+          "above_half_percent": 0,
+          "action": {
+            "kept": 258,
+            "replaced": 30
+          },
+          "attempted": 8200,
+          "bad_claims": 0,
+          "classifications": {
+            "MISS": 30,
+            "PASS": 258
+          },
+          "delivered_status": {
+            "PASS": 288
+          },
+          "final": 8200,
+          "max_changed_upper_ppq": 2412380184038,
+          "median_changed_upper_half_ppq": 4047302872898,
+          "n": 288,
+          "no_terms": 200,
+          "original": {
+            "FAIL": 30,
+            "PASS": 258
+          },
+          "peak": 197,
+          "variants": {
+            "weighted0": 288
+          },
+          "wrong_changes": 0
+        }
+      },
+      "changed_other_deliveries": 10,
+      "decision_lock": {
+        "decisions": "847c5f649ff2db00f65f611a8ca5634283015bbc1cb39485dbbebe81a4664455",
+        "records": 576,
+        "states": "43f2b8d9cd262747ea76112e45734963fcf651872f6b43f1f11de9da8494c591",
+        "witness_uncompressed": "41056f687b2a6c71956e66312b08f1fa7fe63f21f9531048c3fcce658e63b775"
+      },
+      "distinct": {
+        "above_half_percent": 0,
+        "action": {
+          "kept": 258,
+          "replaced": 30
+        },
+        "attempted": 8200,
+        "bad_claims": 0,
+        "classifications": {
+          "MISS": 30,
+          "PASS": 258
+        },
+        "delivered_status": {
+          "PASS": 288
+        },
+        "final": 8200,
+        "max_changed_upper_ppq": 2412380184038,
+        "median_changed_upper_half_ppq": 4047302872898,
+        "n": 288,
+        "no_terms": 200,
+        "original": {
+          "FAIL": 30,
+          "PASS": 258
+        },
+        "peak": 197,
+        "variants": {
+          "weighted0": 288
+        },
+        "wrong_changes": 0
+      },
+      "inventory": {
+        "max_code_bytes": 256,
+        "max_matrix": 8320,
+        "max_serialized": 6763920
+      },
+      "losses": 0,
+      "matched": 288,
+      "outcome": "complete",
+      "previously_refused": {
+        "above_half_percent": 0,
+        "action": {
+          "kept": 3,
+          "replaced": 20
+        },
+        "attempted": 4091,
+        "bad_claims": 0,
+        "classifications": {
+          "MISS": 20,
+          "PASS": 3
+        },
+        "delivered_status": {
+          "PASS": 23
+        },
+        "final": 4091,
+        "max_changed_upper_ppq": 2383589864903,
+        "median_changed_upper_half_ppq": 4076113330436,
+        "n": 23,
+        "no_terms": 0,
+        "original": {
+          "FAIL": 20,
+          "PASS": 3
+        },
+        "peak": 197,
+        "variants": {
+          "weighted0": 23
+        },
+        "wrong_changes": 0
+      },
+      "prior_terms": 8777
+    },
+    "repair4": {
+      "all_orders": {
+        "above_half_percent": 0,
+        "action": {
+          "kept": 516,
+          "replaced": 60
+        },
+        "attempted": 5542,
+        "bad_claims": 0,
+        "classifications": {
+          "MISS": 60,
+          "PASS": 516
+        },
+        "delivered_status": {
+          "PASS": 576
+        },
+        "final": 5542,
+        "max_changed_upper_ppq": 2422942405705,
+        "median_changed_upper_half_ppq": 4200088584336,
+        "n": 576,
+        "no_terms": 504,
+        "original": {
+          "FAIL": 60,
+          "PASS": 516
+        },
+        "peak": 145,
+        "variants": {
+          "weighted4": 576
+        },
+        "wrong_changes": 0
+      },
+      "by_kind": {
+        "imbalanced": {
+          "above_half_percent": 0,
+          "action": {
+            "kept": 258,
+            "replaced": 30
+          },
+          "attempted": 2771,
+          "bad_claims": 0,
+          "classifications": {
+            "MISS": 30,
+            "PASS": 258
+          },
+          "delivered_status": {
+            "PASS": 288
+          },
+          "final": 2771,
+          "max_changed_upper_ppq": 2422942405705,
+          "median_changed_upper_half_ppq": 4200088584336,
+          "n": 288,
+          "no_terms": 252,
+          "original": {
+            "FAIL": 30,
+            "PASS": 258
+          },
+          "peak": 145,
+          "variants": {
+            "weighted4": 288
+          },
+          "wrong_changes": 0
+        }
+      },
+      "changed_other_deliveries": 10,
+      "decision_lock": {
+        "decisions": "180417158ff54315459c5bbafa0faa320d5518f9b1467c943042bb548e8ce35a",
+        "records": 576,
+        "states": "7d3199cf6160b104229d372ad3d3de4afbbc5c8499b2d3fc9dc5328ce2e27ace",
+        "witness_uncompressed": "c715c2a125d8caa957e8aac869a8f06c712b97b185c3e0e1b0d6276ce97fd03f"
+      },
+      "distinct": {
+        "above_half_percent": 0,
+        "action": {
+          "kept": 258,
+          "replaced": 30
+        },
+        "attempted": 2771,
+        "bad_claims": 0,
+        "classifications": {
+          "MISS": 30,
+          "PASS": 258
+        },
+        "delivered_status": {
+          "PASS": 288
+        },
+        "final": 2771,
+        "max_changed_upper_ppq": 2422942405705,
+        "median_changed_upper_half_ppq": 4200088584336,
+        "n": 288,
+        "no_terms": 252,
+        "original": {
+          "FAIL": 30,
+          "PASS": 258
+        },
+        "peak": 145,
+        "variants": {
+          "weighted4": 288
+        },
+        "wrong_changes": 0
+      },
+      "inventory": {
+        "max_code_bytes": 8448,
+        "max_matrix": 4160,
+        "max_serialized": 6767952
+      },
+      "losses": 0,
+      "matched": 288,
+      "outcome": "complete",
+      "previously_refused": {
+        "above_half_percent": 0,
+        "action": {
+          "kept": 3,
+          "replaced": 20
+        },
+        "attempted": 2013,
+        "bad_claims": 0,
+        "classifications": {
+          "MISS": 20,
+          "PASS": 3
+        },
+        "delivered_status": {
+          "PASS": 23
+        },
+        "final": 2013,
+        "max_changed_upper_ppq": 2422942405705,
+        "median_changed_upper_half_ppq": 4215048908147,
+        "n": 23,
+        "no_terms": 0,
+        "original": {
+          "FAIL": 20,
+          "PASS": 3
+        },
+        "peak": 145,
+        "variants": {
+          "weighted4": 23
+        },
+        "wrong_changes": 0
+      },
+      "prior_terms": 8777
+    }
+  },
+  "scope": "imbalance",
+  "unit": "ppq is relative error times 10^15. Divide median numerator by 2e15."
+}

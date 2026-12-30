@@ -1,0 +1,43 @@
+{
+  "date_local": "2026-12-27",
+  "python": "3.12.16",
+  "tolerance": "1/10",
+  "modes": {
+    "words": {
+      "result": "WORD PROOFS PASS",
+      "sha256": "ca5e415453bf57824f9f51e41ae7a6303f9069a30a16ee1fbb9bad79c63996cb"
+    },
+    "cells": {
+      "result": "CELL PROOFS PASS",
+      "sha256": "905e9e9ff4a62a0063f90cc37c62447111f35b8ad235cc0b1f229790c067b2f1"
+    },
+    "math": {
+      "result": "MATH PROOFS PASS",
+      "sha256": "8ecea4a2c0641b6e07f522735a52d3e9a26e9253c83bc9a49e8d4df02879c988"
+    },
+    "rebuild": {
+      "result": "BLOCK REBUILD PASS",
+      "sha256": "4279b56732f0ae1419001c38362e2ecd3f1ea9f6f39d39e62393246f879535df"
+    }
+  },
+  "scope": "Offline Python, individual modes in separate scratch directories. Bookkeeping hashes bound by SHA256SUMS.",
+  "refs": {
+    "PRECOMMIT": "bdecfa111f355091b23e29fa3e2fd18987182c7d1cca926d82b70a002832867e",
+    "verify.sh": "656271f1db8741e681ec4b4ea3641872ab6739634f4b3cb574af3fad2914b97f",
+    "frozen/requests.jsonl": "a45bae689ad88c79c1fd1cd04221f89ab7d7ddd1556058e835b2fbe2b2c66b5b",
+    "result/delivered.jsonl": "d3cd09c55e5c3c7fcb1f79fee2a85140a1d3bbb67454978e0b921d3f4159f2e1",
+    "dense/compressed_summary.json": "f798bfc2722504444f26120dd759b86ad07c75fafecd37b6eb6c7bde707fb588",
+    "early_checked.json": "ff99ef9fef7a92145c3e87a655cf5ffeaa55aeec9d0ea1bb72737f381c5fd86d",
+    "checks/common.json": "94414820bf4424cafa3fe285fff5950bce1465a51ddd81d678748d54a842f22c",
+    "sign.json": "bce4086a42ba05131a3c9892e41f70cea2222b6b06a70cc01cbcda6824da460c",
+    "cancellation/evidence/summary.json": "4f350d386aa693aa504f9a7facbf7b6c8bd39fbb13b05fa7ade17e7d9ae5d1d4",
+    "state/receipt.json": "c8d22acf5806c1a59753e6412b1bdc7c5c05e246e00d06695ff913b92721b8c1",
+    "CLAIM.json": "5603f197be3044c4b6fb889326581f32074e280367783c0571296fc1221c4800"
+  },
+  "exploratory": {
+    "j50_holds": 5490,
+    "replayed_files": 2,
+    "final_j48_holds": 0
+  },
+  "V72": "HOLD"
+}

@@ -1,0 +1,344 @@
+{
+  "Real_V72": "HOLD",
+  "SHA256_Carbon_Cobalt_Desktop": [
+    "a6b5cdd685002c3e2c7cfdaaaa30be522b6693207574ed26cbd80e40cded2591",
+    "0e266c6751a234682e734ee50e928bae0663646dc8ddac382bbac9ee70814f89",
+    "6b13df177aa3444c7db0b6f6aa674562982a08ae9f4fabb64dd581ee2edd5a34"
+  ],
+  "carbon": {
+    "centroid": {
+      "fixed_outward": 4410,
+      "interval_fallbacks": 5,
+      "interval_outward": 875,
+      "strict_fixed": 203
+    },
+    "distinct_input_hashes": 570,
+    "embedded_Drive_pins": 18,
+    "lean_theorem_print_pairs": {
+      "427": 40,
+      "431": 40
+    },
+    "physical_inputs": 618,
+    "records": {
+      "logs/corrected_v72_1r2_default_quarantine_false_3708.ndjson": {
+        "CertifiedFastPathV72_1R2": 2748,
+        "UncertifiedRefusedV72_1R2": 960,
+        "contained_weight_pairs": 362736,
+        "gap_after_0_units_BF16": 432,
+        "gap_after_0_units_FP32": 432,
+        "gap_after_0_units_FP64": 72,
+        "gap_after_3_units_FP64": 24,
+        "impossible_BF16": 432,
+        "impossible_FP32": 432,
+        "impossible_FP64": 96,
+        "nominal_output_and_exact_ball_pass": 2748,
+        "old_864_now_correct": 216,
+        "old_864_now_impossible": 648,
+        "outputs_checked": 2748,
+        "pass_BF16": 804,
+        "pass_FP32": 804,
+        "pass_FP64": 1140,
+        "proof_hash_matches": 2748,
+        "proof_ids_on_deliveries": 15
+      },
+      "logs/corrected_v72_1r2_extra_quarantine_true_3708.ndjson": {
+        "CertifiedFastPathV72_1R2": 2748,
+        "QuarantinedTier1BHoldV72_1R2": 480,
+        "UncertifiedRefusedV72_1R2": 480,
+        "contained_weight_pairs": 362736,
+        "gap_after_0_units_BF16": 432,
+        "gap_after_0_units_FP32": 432,
+        "gap_after_0_units_FP64": 72,
+        "gap_after_3_units_FP64": 24,
+        "impossible_BF16": 432,
+        "impossible_FP32": 432,
+        "impossible_FP64": 96,
+        "nominal_output_and_exact_ball_pass": 2748,
+        "old_864_now_correct": 216,
+        "old_864_now_impossible": 648,
+        "outputs_checked": 2748,
+        "pass_BF16": 804,
+        "pass_FP32": 804,
+        "pass_FP64": 1140,
+        "proof_hash_matches": 2748,
+        "proof_ids_on_deliveries": 15
+      },
+      "logs/frozen413_default_quarantine_false_3708.ndjson": {
+        "CertifiedFastPath": 2124,
+        "CertifiedRepairedKulischU192Q112": 288,
+        "UncertifiedRefused": 1296,
+        "false_zero": 864,
+        "legacy_fast_invalid_rows_accurate": 1224,
+        "legacy_fast_invalid_rows_wrong": 864,
+        "legacy_fast_invalid_weight_intervals": 151272,
+        "legacy_fast_matched_transcripts": 2124,
+        "legacy_fast_weights_contained": 36,
+        "matching_Desktop_rc1_keys": 864,
+        "nominal_bound_refuted": 864,
+        "ordered_Carbon_log_hashes_in_Desktop_order_including_line_feed": "462fafff8a0e7dd0e7a2d05731b61adc7c50b910e337fcebdf4f26d7e29e48c9",
+        "ordered_Desktop_raw_hashes": "4a98fcf5a0e414e2011b67faa83ce6aec541700e303ceb392915e5930c77e01b",
+        "outputs_checked": 2412,
+        "pass_BF16": 516,
+        "pass_FP32": 516,
+        "pass_FP64": 516,
+        "proof_ids_on_deliveries": 18
+      },
+      "logs/frozen413_extra_quarantine_true_3708.ndjson": {
+        "CertifiedFastPath": 2124,
+        "QuarantinedTier1BHold": 792,
+        "UncertifiedRefused": 792,
+        "false_zero": 864,
+        "legacy_fast_invalid_rows_accurate": 1224,
+        "legacy_fast_invalid_rows_wrong": 864,
+        "legacy_fast_invalid_weight_intervals": 151272,
+        "legacy_fast_matched_transcripts": 2124,
+        "legacy_fast_weights_contained": 36,
+        "matching_Desktop_rc1_keys": 864,
+        "nominal_bound_refuted": 864,
+        "ordered_Carbon_log_hashes_in_Desktop_order_including_line_feed": "d8e3fcdf772f7cc947fa3f000dcbff1f714536ad23699c950b34f9b12c628605",
+        "ordered_Desktop_raw_hashes": "4a98fcf5a0e414e2011b67faa83ce6aec541700e303ceb392915e5930c77e01b",
+        "outputs_checked": 2124,
+        "pass_BF16": 420,
+        "pass_FP32": 420,
+        "pass_FP64": 420,
+        "proof_ids_on_deliveries": 12
+      }
+    },
+    "transitions": {
+      "hold_False": {
+        "defer->defer": 312,
+        "defer->right": 984,
+        "right->right": 1548,
+        "wrong->defer": 648,
+        "wrong->right": 216
+      },
+      "hold_True": {
+        "defer->defer": 312,
+        "defer->right": 1272,
+        "right->right": 1260,
+        "wrong->defer": 648,
+        "wrong->right": 216
+      }
+    }
+  },
+  "cobalt": {
+    "V72.3": {
+      "cth": {
+        "all_44_hbm": {
+          "B_seq": [
+            8
+          ],
+          "file_count": 44,
+          "files_beating_FastDense": 6,
+          "ratio_dense_over_candidate": 0.778829,
+          "sum_of_file_medians_candidate_ms": 12.838432,
+          "sum_of_file_medians_dense_ms": 9.998944
+        },
+        "digest": "70d176984e8be4be",
+        "possible_deliveries": [
+          611,
+          626
+        ],
+        "seven_32K_hbm": {
+          "B_seq": [
+            8
+          ],
+          "file_count": 7,
+          "files_beating_FastDense": 6,
+          "ratio_dense_over_candidate": 1.331124,
+          "sum_of_file_medians_candidate_ms": 3.892096,
+          "sum_of_file_medians_dense_ms": 5.180864
+        },
+        "tier2_by_file": {
+          "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": 1,
+          "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": 3,
+          "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": 4,
+          "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": 2,
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": 5
+        },
+        "totals": {
+          "head_cold": 64992,
+          "head_hot_local_pages": 0,
+          "head_skip": 44535,
+          "head_skip_pct_including_local_tail": 68.523818,
+          "physical_cold": 10656,
+          "physical_hot_local_pages": 0,
+          "physical_skip": 4311,
+          "physical_skip_pct_including_local_tail": 40.456081,
+          "physical_untouched_after_fallback_hi": 4215,
+          "physical_untouched_after_fallback_lo": 3796,
+          "s0": 0,
+          "s1": 611,
+          "t2": 15,
+          "t3": 0
+        }
+      },
+      "jag": {
+        "all_44_hbm": {
+          "B_seq": [
+            16
+          ],
+          "file_count": 44,
+          "files_beating_FastDense": 7,
+          "ratio_dense_over_candidate": 1.005735,
+          "sum_of_file_medians_candidate_ms": 18.895672,
+          "sum_of_file_medians_dense_ms": 19.004048
+        },
+        "digest": "70d176984e8be4be",
+        "possible_deliveries": [
+          611,
+          626
+        ],
+        "seven_32K_hbm": {
+          "B_seq": [
+            16
+          ],
+          "file_count": 7,
+          "files_beating_FastDense": 7,
+          "ratio_dense_over_candidate": 1.656265,
+          "sum_of_file_medians_candidate_ms": 6.128632,
+          "sum_of_file_medians_dense_ms": 10.15064
+        },
+        "tier2_by_file": {
+          "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": 1,
+          "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": 3,
+          "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": 4,
+          "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": 2,
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": 5
+        },
+        "totals": {
+          "head_cold": 64992,
+          "head_hot_local_pages": 0,
+          "head_skip": 44535,
+          "head_skip_pct_including_local_tail": 68.523818,
+          "physical_cold": 10656,
+          "physical_hot_local_pages": 0,
+          "physical_skip": 4311,
+          "physical_skip_pct_including_local_tail": 40.456081,
+          "physical_untouched_after_fallback_hi": 4215,
+          "physical_untouched_after_fallback_lo": 3796,
+          "s0": 0,
+          "s1": 611,
+          "t2": 15,
+          "t3": 0
+        }
+      }
+    },
+    "V72.4": {
+      "cth": {
+        "all_44_hbm": {
+          "B_seq": [
+            8
+          ],
+          "file_count": 44,
+          "files_beating_FastDense": 6,
+          "ratio_dense_over_candidate": 0.738819,
+          "sum_of_file_medians_candidate_ms": 13.562656,
+          "sum_of_file_medians_dense_ms": 10.020352
+        },
+        "board_estimate_pct_from_shared_power": 18.569,
+        "digest": "a222487599711b20",
+        "possible_deliveries": [
+          607,
+          626
+        ],
+        "seven_32K_hbm": {
+          "B_seq": [
+            8
+          ],
+          "file_count": 7,
+          "files_beating_FastDense": 6,
+          "ratio_dense_over_candidate": 1.266674,
+          "sum_of_file_medians_candidate_ms": 4.105088,
+          "sum_of_file_medians_dense_ms": 5.199808
+        },
+        "smollm8k_L15_NVMe_staging_speedup": 0,
+        "tier2_by_file": {
+          "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": 1,
+          "qwen2_5-0_5b-instruct_prose_summary_T16388_L00.rkv": 1,
+          "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": 2,
+          "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": 4,
+          "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": 2,
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": 9
+        },
+        "totals": {
+          "head_cold": 64366,
+          "head_hot_local_pages": 626,
+          "head_skip": 47531,
+          "head_skip_pct_including_local_tail": 73.133616,
+          "physical_cold": 10538,
+          "physical_hot_local_pages": 118,
+          "physical_skip": 4940,
+          "physical_skip_pct_including_local_tail": 46.358859,
+          "physical_untouched_after_fallback_hi": 4761,
+          "physical_untouched_after_fallback_lo": 4266,
+          "s0": 136,
+          "s1": 471,
+          "t2": 19,
+          "t3": 0
+        }
+      },
+      "jag": {
+        "all_44_hbm": {
+          "B_seq": [
+            16
+          ],
+          "file_count": 44,
+          "files_beating_FastDense": 7,
+          "ratio_dense_over_candidate": 0.97746,
+          "sum_of_file_medians_candidate_ms": 19.49356,
+          "sum_of_file_medians_dense_ms": 19.054178
+        },
+        "board_estimate_pct_from_shared_power": 36.454,
+        "digest": "a222487599711b20",
+        "possible_deliveries": [
+          607,
+          626
+        ],
+        "seven_32K_hbm": {
+          "B_seq": [
+            16
+          ],
+          "file_count": 7,
+          "files_beating_FastDense": 7,
+          "ratio_dense_over_candidate": 1.605933,
+          "sum_of_file_medians_candidate_ms": 6.322936,
+          "sum_of_file_medians_dense_ms": 10.15421
+        },
+        "smollm8k_L15_NVMe_staging_speedup": 4.07727,
+        "tier2_by_file": {
+          "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": 1,
+          "qwen2_5-0_5b-instruct_prose_summary_T16388_L00.rkv": 1,
+          "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": 2,
+          "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": 4,
+          "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": 2,
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": 9
+        },
+        "totals": {
+          "head_cold": 64366,
+          "head_hot_local_pages": 626,
+          "head_skip": 47531,
+          "head_skip_pct_including_local_tail": 73.133616,
+          "physical_cold": 10538,
+          "physical_hot_local_pages": 118,
+          "physical_skip": 4940,
+          "physical_skip_pct_including_local_tail": 46.358859,
+          "physical_untouched_after_fallback_hi": 4761,
+          "physical_untouched_after_fallback_lo": 4266,
+          "s0": 136,
+          "s1": 471,
+          "t2": 19,
+          "t3": 0
+        }
+      }
+    }
+  },
+  "manifest_entries": {
+    "Carbon": 26,
+    "Cobalt": 94,
+    "Cobalt_000012": 3,
+    "Cobalt_previous_in_Desktop": 96,
+    "Desktop": 107
+  },
+  "tolerance": "1/10"
+}

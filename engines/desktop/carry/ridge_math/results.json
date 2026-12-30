@@ -1,0 +1,357 @@
+{
+  "controls": [
+    {
+      "delta": 0,
+      "exceptions": 4,
+      "inlier_N_bits": 359,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": false,
+      "q": [
+        1,
+        15
+      ],
+      "q0": [
+        1,
+        15
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    },
+    {
+      "delta": -127,
+      "exceptions": 4,
+      "inlier_N_bits": 359,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        14
+      ],
+      "q0": [
+        1,
+        15
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    },
+    {
+      "delta": -1905,
+      "exceptions": 4,
+      "inlier_N_bits": 359,
+      "naive_disjoint": true,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        0
+      ],
+      "q0": [
+        1,
+        15
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    },
+    {
+      "delta": -3810,
+      "exceptions": 4,
+      "inlier_N_bits": 359,
+      "naive_disjoint": true,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        -15
+      ],
+      "q0": [
+        1,
+        15
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    },
+    {
+      "delta": 127,
+      "exceptions": 4,
+      "inlier_N_bits": 359,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        15
+      ],
+      "q0": [
+        1,
+        14
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    },
+    {
+      "delta": 0,
+      "exceptions": 4,
+      "inlier_N_bits": 359,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": false,
+      "q": [
+        1,
+        14
+      ],
+      "q0": [
+        1,
+        14
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    },
+    {
+      "delta": -1778,
+      "exceptions": 4,
+      "inlier_N_bits": 359,
+      "naive_disjoint": true,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        0
+      ],
+      "q0": [
+        1,
+        14
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    },
+    {
+      "delta": -3683,
+      "exceptions": 4,
+      "inlier_N_bits": 359,
+      "naive_disjoint": true,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        -15
+      ],
+      "q0": [
+        1,
+        14
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    },
+    {
+      "delta": 0,
+      "exceptions": 4,
+      "inlier_N_bits": 348,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": false,
+      "q": [
+        1,
+        15
+      ],
+      "q0": [
+        1,
+        15
+      ],
+      "screen": 0,
+      "stored_N_bits": 224
+    },
+    {
+      "delta": 127,
+      "exceptions": 4,
+      "inlier_N_bits": 348,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        14
+      ],
+      "q0": [
+        1,
+        15
+      ],
+      "screen": 0,
+      "stored_N_bits": 224
+    },
+    {
+      "delta": 3810,
+      "exceptions": 4,
+      "inlier_N_bits": 348,
+      "naive_disjoint": true,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        -15
+      ],
+      "q0": [
+        1,
+        15
+      ],
+      "screen": 0,
+      "stored_N_bits": 224
+    },
+    {
+      "delta": -127,
+      "exceptions": 4,
+      "inlier_N_bits": 348,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        15
+      ],
+      "q0": [
+        1,
+        14
+      ],
+      "screen": 0,
+      "stored_N_bits": 225
+    },
+    {
+      "delta": 0,
+      "exceptions": 4,
+      "inlier_N_bits": 348,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": false,
+      "q": [
+        1,
+        14
+      ],
+      "q0": [
+        1,
+        14
+      ],
+      "screen": 0,
+      "stored_N_bits": 225
+    },
+    {
+      "delta": 3683,
+      "exceptions": 4,
+      "inlier_N_bits": 348,
+      "naive_disjoint": true,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        -15
+      ],
+      "q0": [
+        1,
+        14
+      ],
+      "screen": 0,
+      "stored_N_bits": 225
+    },
+    {
+      "delta": 0,
+      "exceptions": 0,
+      "inlier_N_bits": 235,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": false,
+      "q": [
+        1,
+        15
+      ],
+      "q0": [
+        1,
+        15
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    },
+    {
+      "delta": -1778,
+      "exceptions": 0,
+      "inlier_N_bits": 235,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        1
+      ],
+      "q0": [
+        1,
+        15
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    },
+    {
+      "delta": 127,
+      "exceptions": 0,
+      "inlier_N_bits": 235,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        15
+      ],
+      "q0": [
+        1,
+        14
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    },
+    {
+      "delta": -1651,
+      "exceptions": 0,
+      "inlier_N_bits": 235,
+      "naive_disjoint": false,
+      "negative_nonintegral_floor": true,
+      "q": [
+        1,
+        1
+      ],
+      "q0": [
+        1,
+        14
+      ],
+      "screen": 0,
+      "stored_N_bits": 235
+    }
+  ],
+  "factors": {
+    "ticks": 8193,
+    "upper_ceiling": 48491,
+    "worst_at": 4090
+  },
+  "geometry": {
+    "direction_checks": 400,
+    "first_four_off_line": 1,
+    "no_line": 0,
+    "single_point": 1,
+    "sparse_including_singleton": 5,
+    "two_line_families": 2
+  },
+  "limitations": {
+    "counts_checked": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "mass_intervals_disjoint": true,
+    "mass_only_delta_bits": 339,
+    "same_representative_bytes": 368,
+    "unscreened_neighbor_bits": 343
+  },
+  "margins": {
+    "178": {
+      "fraction_of_gap_ppm_rounded_up": 704851,
+      "mass_center_bound": 23510896641,
+      "mass_radius": 68719476736,
+      "value_center_bound": 3009394770048,
+      "value_radius": 8796093022208
+    },
+    "192": {
+      "fraction_of_gap_ppm_rounded_up": 849561,
+      "mass_center_bound": 2590720,
+      "mass_radius": 4194304,
+      "value_center_bound": 331612160,
+      "value_radius": 536870912
+    }
+  },
+  "weights": {
+    "ticks": 4097,
+    "upper_ceiling": 447,
+    "worst_at": 2045
+  }
+}

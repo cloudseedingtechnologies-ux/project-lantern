@@ -1,0 +1,26 @@
+{
+  "suite": "C2_CPU_20Case_Correctness_Campaign",
+  "cases": [
+    {"name": "01_exact_zero_width", "passed": true, "true_err": 0.768, "M0": 1.152, "M1": 0.768, "M2": 0.768, "M3": 0.768, "M4_S16": 0.768, "M4_RegMed4": 0.768, "skip_lb": 0.384, "note": ""},
+    {"name": "02_uniform_weights_zero_mean", "passed": true, "true_err": 0, "M0": 2, "M1": 0, "M2": 0, "M3": 0, "M4_S16": 0, "M4_RegMed4": 0, "skip_lb": 0, "note": ""},
+    {"name": "03_all_zero_weights", "passed": true, "true_err": 0, "M0": 0, "M1": 0, "M2": 0, "M3": 0, "M4_S16": 0, "M4_RegMed4": 0, "skip_lb": 0, "note": ""},
+    {"name": "04_equal_nonzero_V_zero_radius", "passed": true, "true_err": 0, "M0": 0, "M1": 0, "M2": 0, "M3": 0, "M4_S16": 0, "M4_RegMed4": 0, "skip_lb": 0, "note": ""},
+    {"name": "05_opposing_V_64high_64low_attainment", "passed": true, "true_err": 1.25, "M0": 2.5, "M1": 1.25, "M2": 1.25, "M3": 1.25, "M4_S16": 1.25, "M4_RegMed4": 1.25, "skip_lb": 0.624999999999, "note": "exact attainment: B_opt=1.25 == true_err vs B0=2.5"},
+    {"name": "06_arithmetic_cancellation_V", "passed": true, "true_err": 520159.748031, "M0": 1059061.76, "M1": 530645.508032, "M2": 530645.508032, "M3": 1042677.76, "M4_S16": 530645.508032, "M4_RegMed4": 530645.508032, "skip_lb": 526581.759999, "note": ""},
+    {"name": "07_one_dominant_token", "passed": true, "true_err": 1, "M0": 1, "M1": 1, "M2": 1, "M3": 1, "M4_S16": 1, "M4_RegMed4": 1, "skip_lb": 0.992187499999, "note": "tests min(M0, M3) rescue on 127/64 spike"},
+    {"name": "08_tied_maxima", "passed": true, "true_err": 0.784, "M0": 1.0944, "M1": 0.9664, "M2": 0.9664, "M3": 1.0944, "M4_S16": 0.9664, "M4_RegMed4": 0.9664, "skip_lb": 0.868399999999, "note": ""},
+    {"name": "09_nearly_equal_midpoints_1ulp", "passed": true, "true_err": 2.13162820728e-14, "M0": 3, "M1": 2.19798138024e-14, "M2": 2.19798138024e-14, "M3": 2.19798138024e-14, "M4_S16": 2.20422638475e-14, "M4_RegMed4": 2.19798138024e-14, "skip_lb": 1.13223232873e-14, "note": ""},
+    {"name": "10a_extreme_tiny_exp_2m200", "passed": true, "true_err": 1.99136488892e-61, "M0": 6.57150413342e-61, "M1": 2.58877435559e-61, "M2": 2.58877435559e-61, "M3": 2.58877435559e-61, "M4_S16": 2.58877435559e-61, "M4_RegMed4": 2.58877435559e-61, "skip_lb": 1.59309191113e-61, "note": ""},
+    {"name": "10b_extreme_huge_exp_2p200", "passed": true, "true_err": 5.14220174163e+59, "M0": 1.69692657474e+60, "M1": 6.68486226412e+59, "M2": 6.68486226412e+59, "M3": 6.68486226412e+59, "M4_S16": 6.68486226412e+59, "M4_RegMed4": 6.68486226412e+59, "skip_lb": 4.1137613933e+59, "note": ""},
+    {"name": "11a_centroid_rounding_bf16", "passed": true, "true_err": 0.191154403022, "M0": 12.4286376089, "M1": 4.34542272646, "M2": 4.34541822366, "M3": 4.34542260544, "M4_S16": 4.35336919227, "M4_RegMed4": 4.34541822366, "skip_lb": 2.98327462504, "note": ""},
+    {"name": "11b_centroid_rounding_fp32", "passed": true, "true_err": 0.261945039362, "M0": 12.3578393364, "M1": 4.31953235956, "M2": 4.31953235948, "M3": 4.31953235956, "M4_S16": 4.3274648988, "M4_RegMed4": 4.31953235948, "skip_lb": 2.96571222346, "note": ""},
+    {"name": "12_centroid_drift_witness_w1_128", "passed": true, "true_err": 0.75, "M0": 0.75, "M1": 0.75, "M2": 0.75, "M3": 0.75, "M4_S16": 0.75, "M4_RegMed4": 0.75, "skip_lb": 0.375, "note": "negative control: unpadded=0 < 0.75 (FAILS); padded=0.75 (EXACT)"},
+    {"name": "13_zero_radius_defensive", "passed": true, "true_err": 0, "M0": 0, "M1": 0, "M2": 0, "M3": 0, "M4_S16": 0, "M4_RegMed4": 0, "skip_lb": 0, "note": ""},
+    {"name": "14_nonuniform_asymmetric_intervals", "passed": true, "true_err": 1.35732401895, "M0": 10.2279500034, "M1": 9.89555322867, "M2": 9.89555322867, "M3": 10.2279500034, "M4_S16": 9.92741187233, "M4_RegMed4": 9.89588437751, "skip_lb": 9.03115678385, "note": ""},
+    {"name": "15_permutation_invariance", "passed": true, "true_err": 0, "M0": 0, "M1": 0, "M2": 2.22711495735, "M3": 2.22908085087, "M4_S16": 0, "M4_RegMed4": 0, "skip_lb": 0, "note": "M2 exact pivot bit-identical under random permutation; bounds agree <= 1e-13 rel"},
+    {"name": "16_nonfinite_and_invalid_fail_closed", "passed": true, "true_err": 0, "M0": 0, "M1": 0, "M2": 0, "M3": 0, "M4_S16": 0, "M4_RegMed4": 0, "skip_lb": 0, "note": "9 invalid/NaN/Inf/inverted-interval inputs rejected by all 6 variants"},
+    {"name": "17_high_centroid_drift_M2_beats_M1", "passed": true, "true_err": 0.52, "M0": 1.8, "M1": 1.8, "M2": 1.736, "M3": 1.8, "M4_S16": 1.736, "M4_RegMed4": 1.8, "skip_lb": 0.934999999999, "note": "delta=0.5*r shifts optimal k* from 64 to 32 (M2 strictly beats M1!)"},
+    {"name": "18_pos_bg_spike_RegMed4_beats_M3", "passed": true, "true_err": 128, "M0": 256, "M1": 128, "M2": 128, "M3": 254, "M4_S16": 128, "M4_RegMed4": 128, "skip_lb": 127, "note": "B_opt=128, M3=254 (1.98x), RegMed4=128 (1.00x!)"}
+  ],
+  "summary": {"total": 20, "passed": 20, "failed": 0}
+}

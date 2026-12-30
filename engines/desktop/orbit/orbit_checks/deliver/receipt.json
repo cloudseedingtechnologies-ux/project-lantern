@@ -1,0 +1,3934 @@
+{
+  "gates": {
+    "108": {
+      "count": 175,
+      "decisions": {
+        "HOLD": 16,
+        "IMPOSSIBLE": 58,
+        "YES": 101
+      },
+      "multiplier": 115,
+      "peak": 188,
+      "width": 242
+    },
+    "532": {
+      "count": 175,
+      "decisions": {
+        "HOLD": 18,
+        "IMPOSSIBLE": 56,
+        "YES": 101
+      },
+      "multiplier": 273,
+      "peak": 806,
+      "width": 805
+    }
+  },
+  "grid": {
+    "entries": 129,
+    "max_mixed_loads": 198,
+    "relative": {
+      "108": {
+        "Q": 248,
+        "example": -2024,
+        "scores": 4097,
+        "worst_upper": 91
+      },
+      "532": {
+        "Q": 672,
+        "example": -2026,
+        "scores": 4097,
+        "worst_upper": 162
+      }
+    },
+    "start": {
+      "mask_bytes": 386,
+      "mult": 358,
+      "power_sha": "21027b16d4d5d9cb78a295f65444f7a10501b2ca01b17f72508d1bbabc882dd6",
+      "start": 7122,
+      "units": {
+        "Add": 521,
+        "BitAnd": 134,
+        "Compare": 0,
+        "FloorDiv": 128,
+        "LShift": 139,
+        "Mult": 524,
+        "RShift": 524,
+        "Sub": 4,
+        "USub": 64,
+        "abs": 0,
+        "bit_length": 0,
+        "isqrt": 0,
+        "max": 0,
+        "min": 0,
+        "rom": 0,
+        "wide": 1832
+      },
+      "width": 710
+    }
+  },
+  "identity": {
+    "alternate": "5826e23a0ebaddf1dbd7ff3c96014928453445a571be3b64f6351f7844bf6d4f",
+    "raw": "af99970b9d76697cc536af9127d394886642c9226bd551b66ea03fdbb4e6878c",
+    "rejected": [
+      "missing format",
+      "changed format",
+      "missing method",
+      "changed method",
+      "missing raw",
+      "changed raw",
+      "missing packet",
+      "changed packet",
+      "stale route",
+      "injected method",
+      "reordered input",
+      "packet byte 0",
+      "packet byte 1",
+      "packet byte 2",
+      "packet byte 511",
+      "packet byte 512",
+      "packet byte 1816",
+      "packet byte 1817",
+      "packet byte 15871",
+      "capacity",
+      "raw length",
+      "raw code",
+      "raw spare",
+      "raw tail",
+      "row count",
+      "float tick",
+      "boolean tick",
+      "query 0",
+      "query 1",
+      "query 2",
+      "query 3",
+      "query 4",
+      "query 5",
+      "query 6"
+    ],
+    "same_packet": "5da2e7a69bf45b798fe59955024a49b76c6d6688f6cda3820f97b3f197dca6ef"
+  },
+  "off_nearest_deliveries": {
+    "Direct": 2,
+    "Near": 2,
+    "Relay": 2
+  },
+  "settings": [
+    {
+      "fixture": "peak",
+      "methods": {
+        "Direct": {
+          "billed": 152,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 64,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 152,
+          "upper": 936,
+          "words": "3f80 bf80 3f80 bf80"
+        },
+        "Far": {
+          "billed": 440,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 232,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 440,
+          "upper": 1766,
+          "words": "3f80 bf80 3f80 bf80"
+        },
+        "Near": {
+          "billed": 152,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 64,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 152,
+          "upper": 926,
+          "words": "3f80 bf80 3f80 bf80"
+        },
+        "Orbit": {
+          "billed": 174,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 64,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 174,
+          "upper": 926,
+          "words": "3f80 bf80 3f80 bf80"
+        },
+        "Relay": {
+          "billed": 158,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 64,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 158,
+          "upper": 926,
+          "words": "3f80 bf80 3f80 bf80"
+        }
+      },
+      "nearest": "3f80 bf80 3f80 bf80",
+      "packet": "df18ed04cca1518634ae4f488dfcd72fbdf0c214eab43f7eacb7c220541d9707",
+      "planned": true,
+      "query": [
+        16,
+        0
+      ],
+      "raw": "ac61e9afcbde377d26f81035d78559fa4a7e6e159c5d143eee9558de1c2b36cd",
+      "scores": 1,
+      "sites": 1,
+      "truth": "YES",
+      "used": 16
+    },
+    {
+      "fixture": "peak",
+      "methods": {
+        "Direct": {
+          "billed": 156,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 156,
+          "upper": 936,
+          "words": "3f80 bf80 3f80 bf80"
+        },
+        "Far": {
+          "billed": 444,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 298,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 444,
+          "upper": 1766,
+          "words": "3f80 bf80 3f80 bf80"
+        },
+        "Near": {
+          "billed": 156,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 156,
+          "upper": 926,
+          "words": "3f80 bf80 3f80 bf80"
+        },
+        "Orbit": {
+          "billed": 178,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 178,
+          "upper": 926,
+          "words": "3f80 bf80 3f80 bf80"
+        },
+        "Relay": {
+          "billed": 162,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 162,
+          "upper": 926,
+          "words": "3f80 bf80 3f80 bf80"
+        }
+      },
+      "nearest": "3f80 bf80 3f80 bf80",
+      "packet": "df18ed04cca1518634ae4f488dfcd72fbdf0c214eab43f7eacb7c220541d9707",
+      "planned": true,
+      "query": [
+        -16,
+        0
+      ],
+      "raw": "ac61e9afcbde377d26f81035d78559fa4a7e6e159c5d143eee9558de1c2b36cd",
+      "scores": 1,
+      "sites": 1,
+      "truth": "YES",
+      "used": 16
+    },
+    {
+      "fixture": "zero",
+      "methods": {
+        "Direct": {
+          "billed": 39,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 39,
+          "upper": 936,
+          "words": "0000 0000 0000 0000"
+        },
+        "Far": {
+          "billed": 68,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 298,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 68,
+          "upper": 1766,
+          "words": "0000 0000 0000 0000"
+        },
+        "Near": {
+          "billed": 26,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 26,
+          "upper": 926,
+          "words": "0000 0000 0000 0000"
+        },
+        "Orbit": {
+          "billed": 32,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 32,
+          "upper": 926,
+          "words": "0000 0000 0000 0000"
+        },
+        "Relay": {
+          "billed": 32,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 32,
+          "upper": 926,
+          "words": "0000 0000 0000 0000"
+        }
+      },
+      "nearest": "0000 0000 0000 0000",
+      "packet": "0f6bf91f324b9e6519d3c20f473f8e8c8836b2fdcdaafa842328a17040c864ec",
+      "planned": true,
+      "query": [
+        0,
+        16
+      ],
+      "raw": "70c71cfac956189a625823346cdce6553227b1961c4e0264371afc6719e4fe7f",
+      "scores": 1,
+      "sites": 1,
+      "truth": "YES",
+      "used": 16
+    },
+    {
+      "fixture": "tie",
+      "methods": {
+        "Direct": {
+          "billed": 241,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 241,
+          "upper": 1044,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Far": {
+          "billed": 483,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 298,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 483,
+          "upper": 1799,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Near": {
+          "billed": 199,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 199,
+          "upper": 959,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Orbit": {
+          "billed": 665,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 426,
+          "stages": [
+            "ordinary",
+            "ordinary"
+          ],
+          "unrestricted_cost": 665,
+          "upper": 2713,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Relay": {
+          "billed": 205,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 205,
+          "upper": 959,
+          "words": "3f00 bf00 3f02 bf02"
+        }
+      },
+      "nearest": "3f00 bf00 3f02 bf02",
+      "packet": "99fe3ed8075b77497b249c2885851e872dae7d48f90e23f457c4e9fe77bee6e1",
+      "planned": true,
+      "query": [
+        1,
+        1
+      ],
+      "raw": "4ed6a4e0cd4a5004178526d6b9cfb0b0ad4a30cd13de092d0effb142dabeb56f",
+      "scores": 1,
+      "sites": 4,
+      "truth": "YES",
+      "used": 57
+    },
+    {
+      "fixture": "tie",
+      "methods": {
+        "Direct": {
+          "billed": 253,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 320,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 253,
+          "upper": 1044,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Far": {
+          "billed": 698,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 613,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 698,
+          "upper": 1946,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Near": {
+          "billed": 256,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 320,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 256,
+          "upper": 1004,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Orbit": {
+          "billed": 278,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 320,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 278,
+          "upper": 1004,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Relay": {
+          "billed": 262,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 320,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 262,
+          "upper": 1004,
+          "words": "3f00 bf00 3f02 bf02"
+        }
+      },
+      "nearest": "3f00 bf00 3f02 bf02",
+      "packet": "99fe3ed8075b77497b249c2885851e872dae7d48f90e23f457c4e9fe77bee6e1",
+      "planned": true,
+      "query": [
+        1,
+        -1
+      ],
+      "raw": "4ed6a4e0cd4a5004178526d6b9cfb0b0ad4a30cd13de092d0effb142dabeb56f",
+      "scores": 4,
+      "sites": 4,
+      "truth": "YES",
+      "used": 57
+    },
+    {
+      "fixture": "exact",
+      "methods": {
+        "Direct": {
+          "billed": 145,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 145,
+          "upper": 936,
+          "words": "3d20 0000 0000 0000"
+        },
+        "Far": {
+          "billed": 340,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 298,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 340,
+          "upper": 1766,
+          "words": "3d20 0000 0000 0000"
+        },
+        "Near": {
+          "billed": 145,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 145,
+          "upper": 926,
+          "words": "3d20 0000 0000 0000"
+        },
+        "Orbit": {
+          "billed": 155,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 155,
+          "upper": 926,
+          "words": "3d20 0000 0000 0000"
+        },
+        "Relay": {
+          "billed": 151,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 128,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 151,
+          "upper": 926,
+          "words": "3d20 0000 0000 0000"
+        }
+      },
+      "nearest": "3d20 0000 0000 0000",
+      "packet": "3a6347b49e903c3d4d6560e8b0ad998f4a28e80021911b7014919bd65334f2d9",
+      "planned": true,
+      "query": [
+        1,
+        0
+      ],
+      "raw": "feeb97127be0d06bbc1dee30904e8db697ece7c3abeff0cd6a32c371dc94ee62",
+      "scores": 1,
+      "sites": 1,
+      "truth": "YES",
+      "used": 16
+    },
+    {
+      "fixture": "collision",
+      "methods": {
+        "Direct": {
+          "billed": 9232,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2176,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 9232,
+          "upper": 10116,
+          "words": "0000 0000 0000 0000"
+        },
+        "Far": {
+          "billed": 6572,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 3246,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 6572,
+          "upper": 10794,
+          "words": "0000 0000 0000 0000"
+        },
+        "Near": {
+          "billed": 3848,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2176,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 3848,
+          "upper": 5636,
+          "words": "0000 0000 0000 0000"
+        },
+        "Orbit": {
+          "billed": 3854,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2176,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 3854,
+          "upper": 5636,
+          "words": "0000 0000 0000 0000"
+        },
+        "Relay": {
+          "billed": 3854,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2176,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 3854,
+          "upper": 5636,
+          "words": "0000 0000 0000 0000"
+        }
+      },
+      "nearest": "0000 0000 0000 0000",
+      "packet": "ce19f1c53a64a8e54614794c1023384e19ab5f2e4f7acb834b955f00a57f017e",
+      "planned": true,
+      "query": [
+        1,
+        -1
+      ],
+      "raw": "655c14f81e513a9d110e8519f68e6ac15d6ace0fd452ca3eb5b5fd4046632eb2",
+      "scores": 128,
+      "sites": 256,
+      "truth": "YES",
+      "used": 3522
+    },
+    {
+      "fixture": "collision",
+      "methods": {
+        "Direct": {
+          "billed": 9236,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2240,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 9236,
+          "upper": 10116,
+          "words": "0000 0000 0000 0000"
+        },
+        "Far": {
+          "billed": 6576,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 3329,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 6576,
+          "upper": 10794,
+          "words": "0000 0000 0000 0000"
+        },
+        "Near": {
+          "billed": 3852,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2240,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 3852,
+          "upper": 5636,
+          "words": "0000 0000 0000 0000"
+        },
+        "Orbit": {
+          "billed": 3858,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2240,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 3858,
+          "upper": 5636,
+          "words": "0000 0000 0000 0000"
+        },
+        "Relay": {
+          "billed": 3858,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2240,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 3858,
+          "upper": 5636,
+          "words": "0000 0000 0000 0000"
+        }
+      },
+      "nearest": "0000 0000 0000 0000",
+      "packet": "ce19f1c53a64a8e54614794c1023384e19ab5f2e4f7acb834b955f00a57f017e",
+      "planned": true,
+      "query": [
+        -1,
+        1
+      ],
+      "raw": "655c14f81e513a9d110e8519f68e6ac15d6ace0fd452ca3eb5b5fd4046632eb2",
+      "scores": 128,
+      "sites": 256,
+      "truth": "YES",
+      "used": 3522
+    },
+    {
+      "fixture": "collision",
+      "methods": {
+        "Direct": {
+          "billed": 6673,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2208,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6673,
+          "upper": 10116,
+          "words": "b700 b700 b700 b700"
+        },
+        "Far": {
+          "billed": 9611,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5819,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 9611,
+          "upper": 10843,
+          "words": "b700 b700 b700 b700"
+        },
+        "Near": {
+          "billed": 5023,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2208,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 5023,
+          "upper": 5651,
+          "words": "b700 b700 b700 b700"
+        },
+        "Orbit": {
+          "billed": 5045,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2208,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 5045,
+          "upper": 5651,
+          "words": "b700 b700 b700 b700"
+        },
+        "Relay": {
+          "billed": 5029,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2208,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 5029,
+          "upper": 5651,
+          "words": "b700 b700 b700 b700"
+        }
+      },
+      "nearest": "b700 b700 b700 b700",
+      "packet": "ce19f1c53a64a8e54614794c1023384e19ab5f2e4f7acb834b955f00a57f017e",
+      "planned": true,
+      "query": [
+        1,
+        0
+      ],
+      "raw": "655c14f81e513a9d110e8519f68e6ac15d6ace0fd452ca3eb5b5fd4046632eb2",
+      "scores": 129,
+      "sites": 256,
+      "truth": "YES",
+      "used": 3522
+    },
+    {
+      "fixture": "poly15-0",
+      "methods": {
+        "Direct": {
+          "billed": 1244,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1728,
+          "stages": [
+            "small"
+          ],
+          "unrestricted_cost": 1244,
+          "upper": 2556,
+          "words": "0000 8002 0002 0000"
+        },
+        "Far": {
+          "billed": 3062,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 4159,
+          "stages": [
+            "small"
+          ],
+          "unrestricted_cost": 3062,
+          "upper": 4466,
+          "words": "0000 8002 0002 0000"
+        },
+        "Near": {
+          "billed": 1288,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1728,
+          "stages": [
+            "small"
+          ],
+          "unrestricted_cost": 1288,
+          "upper": 2096,
+          "words": "0000 8002 0002 0000"
+        },
+        "Orbit": {
+          "billed": 1302,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1728,
+          "stages": [
+            "small"
+          ],
+          "unrestricted_cost": 1302,
+          "upper": 2096,
+          "words": "0000 8002 0002 0000"
+        },
+        "Relay": {
+          "billed": 1294,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1728,
+          "stages": [
+            "small"
+          ],
+          "unrestricted_cost": 1294,
+          "upper": 2096,
+          "words": "0000 8002 0002 0000"
+        }
+      },
+      "nearest": "0000 8002 0002 0000",
+      "packet": "cf87181e16803815a63bdfd7fc051b3ecc424548609dc72478fdb6ad004216ba",
+      "planned": true,
+      "query": [
+        1,
+        0
+      ],
+      "raw": "f5c2f9f7b945cd24d12d17935ad5dedd257040b96bd47a2de45538050677c2d2",
+      "scores": 46,
+      "sites": 46,
+      "truth": "YES",
+      "used": 635
+    },
+    {
+      "fixture": "poly15-0",
+      "methods": {
+        "Direct": {
+          "billed": 1248,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1760,
+          "stages": [
+            "small"
+          ],
+          "unrestricted_cost": 1248,
+          "upper": 2556,
+          "words": "0000 0002 8002 0000"
+        },
+        "Far": {
+          "billed": 3058,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 4176,
+          "stages": [
+            "small"
+          ],
+          "unrestricted_cost": 3058,
+          "upper": 4466,
+          "words": "0000 0002 8002 0000"
+        },
+        "Near": {
+          "billed": 1292,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1760,
+          "stages": [
+            "small"
+          ],
+          "unrestricted_cost": 1292,
+          "upper": 2096,
+          "words": "0000 0002 8002 0000"
+        },
+        "Orbit": {
+          "billed": 1306,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1760,
+          "stages": [
+            "small"
+          ],
+          "unrestricted_cost": 1306,
+          "upper": 2096,
+          "words": "0000 0002 8002 0000"
+        },
+        "Relay": {
+          "billed": 1298,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1760,
+          "stages": [
+            "small"
+          ],
+          "unrestricted_cost": 1298,
+          "upper": 2096,
+          "words": "0000 0002 8002 0000"
+        }
+      },
+      "nearest": "0000 0002 8002 0000",
+      "packet": "cf87181e16803815a63bdfd7fc051b3ecc424548609dc72478fdb6ad004216ba",
+      "planned": true,
+      "query": [
+        -1,
+        0
+      ],
+      "raw": "f5c2f9f7b945cd24d12d17935ad5dedd257040b96bd47a2de45538050677c2d2",
+      "scores": 46,
+      "sites": 46,
+      "truth": "YES",
+      "used": 635
+    },
+    {
+      "fixture": "poly15-104",
+      "methods": {
+        "Direct": {
+          "billed": 1318,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 1728,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 1318,
+          "upper": 2592,
+          "words": ""
+        },
+        "Far": {
+          "billed": 3422,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "IMPOSSIBLE",
+          "public": 4242,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 3422,
+          "upper": 4526,
+          "words": ""
+        },
+        "Near": {
+          "billed": 1363,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 1728,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 1363,
+          "upper": 2122,
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 1377,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 1728,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 1377,
+          "upper": 2122,
+          "words": ""
+        },
+        "Relay": {
+          "billed": 1369,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 1728,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 1369,
+          "upper": 2122,
+          "words": ""
+        }
+      },
+      "nearest": "0000 8002 0002 0000",
+      "packet": "c03efdb01bdade9b19ac04fef88f82c723924bfafd17789718bda812ec759798",
+      "planned": true,
+      "query": [
+        1,
+        0
+      ],
+      "raw": "e1ea1a954d66dd4d18c836dc82898e00d1bd1132e12d5e11b35d5e94e6d385ea",
+      "scores": 47,
+      "sites": 47,
+      "truth": "IMPOSSIBLE",
+      "used": 649
+    },
+    {
+      "fixture": "poly15-104",
+      "methods": {
+        "Direct": {
+          "billed": 1322,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 1760,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 1322,
+          "upper": 2592,
+          "words": ""
+        },
+        "Far": {
+          "billed": 3426,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "IMPOSSIBLE",
+          "public": 4325,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 3426,
+          "upper": 4526,
+          "words": ""
+        },
+        "Near": {
+          "billed": 1367,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 1760,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 1367,
+          "upper": 2122,
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 1381,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 1760,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 1381,
+          "upper": 2122,
+          "words": ""
+        },
+        "Relay": {
+          "billed": 1373,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 1760,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 1373,
+          "upper": 2122,
+          "words": ""
+        }
+      },
+      "nearest": "0000 0002 8002 0000",
+      "packet": "c03efdb01bdade9b19ac04fef88f82c723924bfafd17789718bda812ec759798",
+      "planned": true,
+      "query": [
+        -1,
+        0
+      ],
+      "raw": "e1ea1a954d66dd4d18c836dc82898e00d1bd1132e12d5e11b35d5e94e6d385ea",
+      "scores": 47,
+      "sites": 47,
+      "truth": "IMPOSSIBLE",
+      "used": 649
+    },
+    {
+      "fixture": "poly16-0",
+      "methods": {
+        "Direct": {
+          "billed": 1396,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2048,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 1396,
+          "upper": 2952,
+          "words": ""
+        },
+        "Far": {
+          "billed": 3363,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "IMPOSSIBLE",
+          "public": 5072,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 3363,
+          "upper": 5126,
+          "words": ""
+        },
+        "Near": {
+          "billed": 1451,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2048,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 1451,
+          "upper": 2382,
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 1457,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2048,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 1457,
+          "upper": 2382,
+          "words": ""
+        },
+        "Relay": {
+          "billed": 1457,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2048,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 1457,
+          "upper": 2382,
+          "words": ""
+        }
+      },
+      "nearest": "0000 0000 8000 0000",
+      "packet": "6513621ecb9a7e9270f2e14ed973d2c77532a456f88c105894d3f105f69e9576",
+      "planned": true,
+      "query": [
+        1,
+        0
+      ],
+      "raw": "b54d3f5d150285bdc3ba737d63edae95f99288aedc88be52a5df532501c20783",
+      "scores": 57,
+      "sites": 57,
+      "truth": "IMPOSSIBLE",
+      "used": 786
+    },
+    {
+      "fixture": "poly16-0",
+      "methods": {
+        "Direct": {
+          "billed": 1404,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2144,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 1404,
+          "upper": 2952,
+          "words": ""
+        },
+        "Far": {
+          "billed": 3363,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "IMPOSSIBLE",
+          "public": 5089,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 3363,
+          "upper": 5126,
+          "words": ""
+        },
+        "Near": {
+          "billed": 1459,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2144,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 1459,
+          "upper": 2382,
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 1465,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2144,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 1465,
+          "upper": 2382,
+          "words": ""
+        },
+        "Relay": {
+          "billed": 1465,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2144,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 1465,
+          "upper": 2382,
+          "words": ""
+        }
+      },
+      "nearest": "0000 0000 8000 0000",
+      "packet": "6513621ecb9a7e9270f2e14ed973d2c77532a456f88c105894d3f105f69e9576",
+      "planned": true,
+      "query": [
+        -1,
+        0
+      ],
+      "raw": "b54d3f5d150285bdc3ba737d63edae95f99288aedc88be52a5df532501c20783",
+      "scores": 57,
+      "sites": 57,
+      "truth": "IMPOSSIBLE",
+      "used": 786
+    },
+    {
+      "fixture": "poly33-0",
+      "methods": {
+        "Direct": {
+          "billed": 2983,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2208,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 2983,
+          "upper": 5652,
+          "words": ""
+        },
+        "Far": {
+          "billed": 7091,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "IMPOSSIBLE",
+          "public": 5819,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 7091,
+          "upper": 9626,
+          "words": ""
+        },
+        "Near": {
+          "billed": 3113,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2208,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 3113,
+          "upper": 4332,
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 3119,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2208,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 3119,
+          "upper": 4332,
+          "words": ""
+        },
+        "Relay": {
+          "billed": 3119,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2208,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 3119,
+          "upper": 4332,
+          "words": ""
+        }
+      },
+      "nearest": "0000 8000 0000 0000",
+      "packet": "322bf913db3f54f183df72fe6fdef85e797260a3731aa23119f326cffc07f42b",
+      "planned": true,
+      "query": [
+        1,
+        0
+      ],
+      "raw": "b7adffd8018bfa6b7db1e52c770146b2935dda2173c488f48a358bc5aa8708f5",
+      "scores": 132,
+      "sites": 132,
+      "truth": "IMPOSSIBLE",
+      "used": 1817
+    },
+    {
+      "fixture": "poly33-0",
+      "methods": {
+        "Direct": {
+          "billed": 2987,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2272,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 2987,
+          "upper": 5652,
+          "words": ""
+        },
+        "Far": {
+          "billed": 6867,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "IMPOSSIBLE",
+          "public": 5902,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 6867,
+          "upper": 9626,
+          "words": ""
+        },
+        "Near": {
+          "billed": 3117,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2272,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 3117,
+          "upper": 4332,
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 3123,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2272,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 3123,
+          "upper": 4332,
+          "words": ""
+        },
+        "Relay": {
+          "billed": 3123,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2272,
+          "stages": [
+            "tiny"
+          ],
+          "unrestricted_cost": 3123,
+          "upper": 4332,
+          "words": ""
+        }
+      },
+      "nearest": "0000 0000 8000 0000",
+      "packet": "322bf913db3f54f183df72fe6fdef85e797260a3731aa23119f326cffc07f42b",
+      "planned": true,
+      "query": [
+        -1,
+        0
+      ],
+      "raw": "b7adffd8018bfa6b7db1e52c770146b2935dda2173c488f48a358bc5aa8708f5",
+      "scores": 132,
+      "sites": 132,
+      "truth": "IMPOSSIBLE",
+      "used": 1817
+    },
+    {
+      "fixture": "flip",
+      "methods": {
+        "Direct": {
+          "billed": 3305,
+          "denied": null,
+          "distinct_numeric": 1,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2208,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3305,
+          "upper": 5652,
+          "words": "3f01 0000 8000 0000",
+          "zero_sign": 2
+        },
+        "Far": {
+          "billed": 7870,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5819,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7870,
+          "upper": 9626,
+          "words": "3f00 8000 0000 0000"
+        },
+        "Near": {
+          "billed": 3436,
+          "denied": null,
+          "distinct_numeric": 1,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2208,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3436,
+          "upper": 4332,
+          "words": "3f01 0000 8000 0000",
+          "zero_sign": 2
+        },
+        "Orbit": {
+          "billed": 10526,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 8027,
+          "stages": [
+            "ordinary",
+            "ordinary"
+          ],
+          "unrestricted_cost": 10526,
+          "upper": 13160,
+          "words": "3f00 8000 0000 0000"
+        },
+        "Relay": {
+          "billed": 3442,
+          "denied": null,
+          "distinct_numeric": 1,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2208,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3442,
+          "upper": 4332,
+          "words": "3f01 0000 8000 0000",
+          "zero_sign": 2
+        }
+      },
+      "nearest": "3f00 8000 0000 0000",
+      "packet": "5da2e7a69bf45b798fe59955024a49b76c6d6688f6cda3820f97b3f197dca6ef",
+      "planned": true,
+      "query": [
+        1,
+        0
+      ],
+      "raw": "af99970b9d76697cc536af9127d394886642c9226bd551b66ea03fdbb4e6878c",
+      "scores": 132,
+      "sites": 132,
+      "truth": "YES",
+      "used": 1817
+    },
+    {
+      "fixture": "flip",
+      "methods": {
+        "Direct": {
+          "billed": 3308,
+          "denied": null,
+          "distinct_numeric": 1,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3308,
+          "upper": 5652,
+          "words": "3f00 8000 0000 0000",
+          "zero_sign": 2
+        },
+        "Far": {
+          "billed": 7641,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5902,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7641,
+          "upper": 9626,
+          "words": "3f01 0000 8000 0000"
+        },
+        "Near": {
+          "billed": 3439,
+          "denied": null,
+          "distinct_numeric": 1,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3439,
+          "upper": 4332,
+          "words": "3f00 8000 0000 0000",
+          "zero_sign": 2
+        },
+        "Orbit": {
+          "billed": 10300,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 8174,
+          "stages": [
+            "ordinary",
+            "ordinary"
+          ],
+          "unrestricted_cost": 10300,
+          "upper": 13160,
+          "words": "3f01 0000 8000 0000"
+        },
+        "Relay": {
+          "billed": 3445,
+          "denied": null,
+          "distinct_numeric": 1,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3445,
+          "upper": 4332,
+          "words": "3f00 8000 0000 0000",
+          "zero_sign": 2
+        }
+      },
+      "nearest": "3f01 0000 8000 0000",
+      "packet": "5da2e7a69bf45b798fe59955024a49b76c6d6688f6cda3820f97b3f197dca6ef",
+      "planned": true,
+      "query": [
+        -1,
+        0
+      ],
+      "raw": "af99970b9d76697cc536af9127d394886642c9226bd551b66ea03fdbb4e6878c",
+      "scores": 132,
+      "sites": 132,
+      "truth": "YES",
+      "used": 1817
+    },
+    {
+      "fixture": "spread257",
+      "methods": {
+        "Direct": {
+          "billed": 6699,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6699,
+          "upper": 10152,
+          "words": "bbdd 3f80 bcb5 bb13"
+        },
+        "Far": {
+          "billed": 16134,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5985,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 16134,
+          "upper": 17126,
+          "words": "bbdd 3f80 bcb5 bb13"
+        },
+        "Near": {
+          "billed": 6955,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6955,
+          "upper": 7582,
+          "words": "bbdd 3f80 bcb5 bb13"
+        },
+        "Orbit": {
+          "billed": 6977,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6977,
+          "upper": 7582,
+          "words": "bbdd 3f80 bcb5 bb13"
+        },
+        "Relay": {
+          "billed": 6961,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6961,
+          "upper": 7582,
+          "words": "bbdd 3f80 bcb5 bb13"
+        }
+      },
+      "nearest": "bbdd 3f80 bcb5 bb13",
+      "packet": "085eae780f73e816b6c82efd05a9202706a20da697aaf8dd53f5e9a6ee7bc001",
+      "planned": true,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "30f9603d06c4ee4b023b3f51c1c9c4a0edd5efe6ae460bad18c8b098a1866490",
+      "scores": 257,
+      "sites": 257,
+      "truth": "YES",
+      "used": 3536
+    },
+    {
+      "fixture": "spread257",
+      "methods": {
+        "Direct": {
+          "billed": 6590,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6590,
+          "upper": 10152,
+          "words": "3b49 3f80 3b6d 3b24"
+        },
+        "Far": {
+          "billed": 4062,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 1526,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 4062,
+          "upper": 5268,
+          "words": "3b49 3f80 3b6d 3b24"
+        },
+        "Near": {
+          "billed": 3216,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3216,
+          "upper": 3952,
+          "words": "3b49 3f80 3b6d 3b24"
+        },
+        "Orbit": {
+          "billed": 3238,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3238,
+          "upper": 3952,
+          "words": "3b49 3f80 3b6d 3b24"
+        },
+        "Relay": {
+          "billed": 3222,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3222,
+          "upper": 3952,
+          "words": "3b49 3f80 3b6d 3b24"
+        }
+      },
+      "nearest": "3b49 3f80 3b6d 3b24",
+      "packet": "085eae780f73e816b6c82efd05a9202706a20da697aaf8dd53f5e9a6ee7bc001",
+      "planned": true,
+      "query": [
+        0,
+        1
+      ],
+      "raw": "30f9603d06c4ee4b023b3f51c1c9c4a0edd5efe6ae460bad18c8b098a1866490",
+      "scores": 15,
+      "sites": 257,
+      "truth": "YES",
+      "used": 3536
+    },
+    {
+      "fixture": "spread257",
+      "methods": {
+        "Direct": {
+          "billed": 6694,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2208,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6694,
+          "upper": 10152,
+          "words": "3c4e 3f80 3ced 3be4"
+        },
+        "Far": {
+          "billed": 16125,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5919,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 16125,
+          "upper": 17126,
+          "words": "3c4e 3f80 3ced 3be4"
+        },
+        "Near": {
+          "billed": 6950,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2208,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6950,
+          "upper": 7582,
+          "words": "3c4e 3f80 3ced 3be4"
+        },
+        "Orbit": {
+          "billed": 6972,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2208,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6972,
+          "upper": 7582,
+          "words": "3c4e 3f80 3ced 3be4"
+        },
+        "Relay": {
+          "billed": 6956,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2208,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6956,
+          "upper": 7582,
+          "words": "3c4e 3f80 3ced 3be4"
+        }
+      },
+      "nearest": "3c4e 3f80 3ced 3be4",
+      "packet": "085eae780f73e816b6c82efd05a9202706a20da697aaf8dd53f5e9a6ee7bc001",
+      "planned": true,
+      "query": [
+        -15,
+        -1
+      ],
+      "raw": "30f9603d06c4ee4b023b3f51c1c9c4a0edd5efe6ae460bad18c8b098a1866490",
+      "scores": 257,
+      "sites": 257,
+      "truth": "YES",
+      "used": 3536
+    },
+    {
+      "fixture": "spread274",
+      "methods": {
+        "Direct": {
+          "billed": 7122,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7122,
+          "upper": 10764,
+          "words": "3b38 3f80 3b1c 3b08"
+        },
+        "Far": {
+          "billed": 17159,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5985,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 17159,
+          "upper": 18146,
+          "words": "3b38 3f80 3b1c 3b08"
+        },
+        "Near": {
+          "billed": 7395,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7395,
+          "upper": 8024,
+          "words": "3b38 3f80 3b1c 3b08"
+        },
+        "Orbit": {
+          "billed": 7417,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7417,
+          "upper": 8024,
+          "words": "3b38 3f80 3b1c 3b08"
+        },
+        "Relay": {
+          "billed": 7401,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7401,
+          "upper": 8024,
+          "words": "3b38 3f80 3b1c 3b08"
+        }
+      },
+      "nearest": "3b38 3f80 3b1c 3b08",
+      "packet": "f2342b9f07e1e560ce09d3165d9f8d49292d0ff2e8299d881db38cfb20364495",
+      "planned": true,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "e191c5ea4eb8db204ed90330e86734c57af3701e761a54f7efdd4a121b54e7fe",
+      "scores": 274,
+      "sites": 274,
+      "truth": "YES",
+      "used": 3770
+    },
+    {
+      "fixture": "spread274",
+      "methods": {
+        "Direct": {
+          "billed": 7014,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7014,
+          "upper": 10764,
+          "words": "3b46 3f80 3b66 3b1d"
+        },
+        "Far": {
+          "billed": 4247,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 1526,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 4247,
+          "upper": 5455,
+          "words": "3b46 3f80 3b66 3b1d"
+        },
+        "Near": {
+          "billed": 3402,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3402,
+          "upper": 4139,
+          "words": "3b46 3f80 3b66 3b1d"
+        },
+        "Orbit": {
+          "billed": 3424,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3424,
+          "upper": 4139,
+          "words": "3b46 3f80 3b66 3b1d"
+        },
+        "Relay": {
+          "billed": 3408,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3408,
+          "upper": 4139,
+          "words": "3b46 3f80 3b66 3b1d"
+        }
+      },
+      "nearest": "3b46 3f80 3b66 3b1d",
+      "packet": "f2342b9f07e1e560ce09d3165d9f8d49292d0ff2e8299d881db38cfb20364495",
+      "planned": true,
+      "query": [
+        0,
+        1
+      ],
+      "raw": "e191c5ea4eb8db204ed90330e86734c57af3701e761a54f7efdd4a121b54e7fe",
+      "scores": 15,
+      "sites": 274,
+      "truth": "YES",
+      "used": 3770
+    },
+    {
+      "fixture": "spread274",
+      "methods": {
+        "Direct": {
+          "billed": 7123,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7123,
+          "upper": 10764,
+          "words": "3b50 3f80 3baa 3b31"
+        },
+        "Far": {
+          "billed": 17154,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6002,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 17154,
+          "upper": 18146,
+          "words": "3b50 3f80 3baa 3b31"
+        },
+        "Near": {
+          "billed": 7396,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7396,
+          "upper": 8024,
+          "words": "3b50 3f80 3baa 3b31"
+        },
+        "Orbit": {
+          "billed": 7418,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7418,
+          "upper": 8024,
+          "words": "3b50 3f80 3baa 3b31"
+        },
+        "Relay": {
+          "billed": 7402,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7402,
+          "upper": 8024,
+          "words": "3b50 3f80 3baa 3b31"
+        }
+      },
+      "nearest": "3b50 3f80 3baa 3b31",
+      "packet": "f2342b9f07e1e560ce09d3165d9f8d49292d0ff2e8299d881db38cfb20364495",
+      "planned": true,
+      "query": [
+        -15,
+        -1
+      ],
+      "raw": "e191c5ea4eb8db204ed90330e86734c57af3701e761a54f7efdd4a121b54e7fe",
+      "scores": 274,
+      "sites": 274,
+      "truth": "YES",
+      "used": 3770
+    },
+    {
+      "fixture": "spread275",
+      "methods": {
+        "Direct": {
+          "billed": 7148,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7148,
+          "upper": 10800,
+          "words": "3ad0 3f80 3b7a 3b22"
+        },
+        "Far": {
+          "billed": 17209,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5985,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 17209,
+          "upper": 18206,
+          "words": "3ad0 3f80 3b7a 3b22"
+        },
+        "Near": {
+          "billed": 7422,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7422,
+          "upper": 8050,
+          "words": "3ad0 3f80 3b7a 3b22"
+        },
+        "Orbit": {
+          "billed": 17215,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5985,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 17215,
+          "upper": 18206,
+          "words": "3ad0 3f80 3b7a 3b22"
+        },
+        "Relay": {
+          "billed": 17215,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5985,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 17215,
+          "upper": 18206,
+          "words": "3ad0 3f80 3b7a 3b22"
+        }
+      },
+      "nearest": "3ad0 3f80 3b7a 3b22",
+      "packet": "85fc9a4b92beaec4cc6af1a8148f2ee0bc0a2ee4858933b884dac16a22c24cda",
+      "planned": true,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "c7273776bb60f67246a79a978f16c7a57102b1c3b331ca5a9b8187d63515bd9c",
+      "scores": 275,
+      "sites": 275,
+      "truth": "YES",
+      "used": 3784
+    },
+    {
+      "fixture": "spread275",
+      "methods": {
+        "Direct": {
+          "billed": 7040,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7040,
+          "upper": 10800,
+          "words": "3b44 3f80 3b5f 3b1f"
+        },
+        "Far": {
+          "billed": 4260,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 1526,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 4260,
+          "upper": 5466,
+          "words": "3b44 3f80 3b5f 3b1f"
+        },
+        "Near": {
+          "billed": 3414,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3414,
+          "upper": 4150,
+          "words": "3b44 3f80 3b5f 3b1f"
+        },
+        "Orbit": {
+          "billed": 3436,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3436,
+          "upper": 4150,
+          "words": "3b44 3f80 3b5f 3b1f"
+        },
+        "Relay": {
+          "billed": 3420,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 3420,
+          "upper": 4150,
+          "words": "3b44 3f80 3b5f 3b1f"
+        }
+      },
+      "nearest": "3b44 3f80 3b5f 3b1f",
+      "packet": "85fc9a4b92beaec4cc6af1a8148f2ee0bc0a2ee4858933b884dac16a22c24cda",
+      "planned": true,
+      "query": [
+        0,
+        1
+      ],
+      "raw": "c7273776bb60f67246a79a978f16c7a57102b1c3b331ca5a9b8187d63515bd9c",
+      "scores": 15,
+      "sites": 275,
+      "truth": "YES",
+      "used": 3784
+    },
+    {
+      "fixture": "spread275",
+      "methods": {
+        "Direct": {
+          "billed": 7148,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7148,
+          "upper": 10800,
+          "words": "3b8f 3f80 3b77 3b17"
+        },
+        "Far": {
+          "billed": 17216,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6002,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 17216,
+          "upper": 18206,
+          "words": "3b8f 3f80 3b77 3b17"
+        },
+        "Near": {
+          "billed": 7422,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7422,
+          "upper": 8050,
+          "words": "3b8f 3f80 3b77 3b17"
+        },
+        "Orbit": {
+          "billed": 17222,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6002,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 17222,
+          "upper": 18206,
+          "words": "3b8f 3f80 3b77 3b17"
+        },
+        "Relay": {
+          "billed": 17222,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6002,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 17222,
+          "upper": 18206,
+          "words": "3b8f 3f80 3b77 3b17"
+        }
+      },
+      "nearest": "3b8f 3f80 3b77 3b17",
+      "packet": "85fc9a4b92beaec4cc6af1a8148f2ee0bc0a2ee4858933b884dac16a22c24cda",
+      "planned": true,
+      "query": [
+        -15,
+        -1
+      ],
+      "raw": "c7273776bb60f67246a79a978f16c7a57102b1c3b331ca5a9b8187d63515bd9c",
+      "scores": 275,
+      "sites": 275,
+      "truth": "YES",
+      "used": 3784
+    },
+    {
+      "fixture": "spread381",
+      "methods": {
+        "Direct": {
+          "billed": 9799,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 9799,
+          "upper": 14616,
+          "words": "3b2a 3f80 3b9b 3b4b"
+        },
+        "Far": {
+          "billed": 23580,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23580,
+          "upper": 24566,
+          "words": "3b2a 3f80 3b9b 3b4b"
+        },
+        "Near": {
+          "billed": 10179,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 10179,
+          "upper": 10806,
+          "words": "3b2a 3f80 3b9b 3b4b"
+        },
+        "Orbit": {
+          "billed": 23586,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23586,
+          "upper": 24566,
+          "words": "3b2a 3f80 3b9b 3b4b"
+        },
+        "Relay": {
+          "billed": 23586,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23586,
+          "upper": 24566,
+          "words": "3b2a 3f80 3b9b 3b4b"
+        }
+      },
+      "nearest": "3b2a 3f80 3b9b 3b4b",
+      "packet": "47ba9d071dbb95766eeaeb87ebf4b3edba18dbf22b075f9d651854a99233e845",
+      "planned": true,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "83ef2536bd37838a6dd9dca5165b1c42a4ae7430211825d2b1163ff68906b621",
+      "scores": 381,
+      "sites": 381,
+      "truth": "YES",
+      "used": 5241
+    },
+    {
+      "fixture": "spread381",
+      "methods": {
+        "Direct": {
+          "billed": 9691,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 9691,
+          "upper": 14616,
+          "words": "3b46 3f80 3b68 3b1e"
+        },
+        "Far": {
+          "billed": 5424,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 1526,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 5424,
+          "upper": 6632,
+          "words": "3b46 3f80 3b68 3b1e"
+        },
+        "Near": {
+          "billed": 4581,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 4581,
+          "upper": 5316,
+          "words": "3b46 3f80 3b68 3b1e"
+        },
+        "Orbit": {
+          "billed": 4603,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 4603,
+          "upper": 5316,
+          "words": "3b46 3f80 3b68 3b1e"
+        },
+        "Relay": {
+          "billed": 4587,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 4587,
+          "upper": 5316,
+          "words": "3b46 3f80 3b68 3b1e"
+        }
+      },
+      "nearest": "3b46 3f80 3b68 3b1e",
+      "packet": "47ba9d071dbb95766eeaeb87ebf4b3edba18dbf22b075f9d651854a99233e845",
+      "planned": true,
+      "query": [
+        0,
+        1
+      ],
+      "raw": "83ef2536bd37838a6dd9dca5165b1c42a4ae7430211825d2b1163ff68906b621",
+      "scores": 15,
+      "sites": 381,
+      "truth": "YES",
+      "used": 5241
+    },
+    {
+      "fixture": "spread381",
+      "methods": {
+        "Direct": {
+          "billed": 9797,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 9797,
+          "upper": 14616,
+          "words": "3b62 3f80 3b48 3aea"
+        },
+        "Far": {
+          "billed": 23580,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6085,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23580,
+          "upper": 24566,
+          "words": "3b62 3f80 3b48 3aea"
+        },
+        "Near": {
+          "billed": 10177,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 10177,
+          "upper": 10806,
+          "words": "3b62 3f80 3b48 3aea"
+        },
+        "Orbit": {
+          "billed": 23586,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6085,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23586,
+          "upper": 24566,
+          "words": "3b62 3f80 3b48 3aea"
+        },
+        "Relay": {
+          "billed": 23586,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6085,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23586,
+          "upper": 24566,
+          "words": "3b62 3f80 3b48 3aea"
+        }
+      },
+      "nearest": "3b62 3f80 3b48 3aea",
+      "packet": "47ba9d071dbb95766eeaeb87ebf4b3edba18dbf22b075f9d651854a99233e845",
+      "planned": true,
+      "query": [
+        -15,
+        -1
+      ],
+      "raw": "83ef2536bd37838a6dd9dca5165b1c42a4ae7430211825d2b1163ff68906b621",
+      "scores": 381,
+      "sites": 381,
+      "truth": "YES",
+      "used": 5241
+    },
+    {
+      "fixture": "spread382",
+      "methods": {
+        "Direct": {
+          "billed": 9823,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 9823,
+          "upper": 14652,
+          "words": "3aa8 3f80 3b93 3b3f"
+        },
+        "Far": {
+          "billed": 23639,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23639,
+          "upper": 24626,
+          "words": "3aa8 3f80 3b93 3b3f"
+        },
+        "Near": {
+          "billed": 10204,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 10204,
+          "upper": 10832,
+          "words": "3aa8 3f80 3b93 3b3f"
+        },
+        "Orbit": {
+          "billed": 23645,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23645,
+          "upper": 24626,
+          "words": "3aa8 3f80 3b93 3b3f"
+        },
+        "Relay": {
+          "billed": 23645,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23645,
+          "upper": 24626,
+          "words": "3aa8 3f80 3b93 3b3f"
+        }
+      },
+      "nearest": "3aa8 3f80 3b93 3b3f",
+      "packet": "84fee7c1ae43acdadaf1f16b915a638bf514f0e011f345529c043ec4864dacaa",
+      "planned": false,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "7159d680fc9f967ba6f5a2fc9926ff16495381985c7d92e18568833f8dafa487",
+      "scores": 382,
+      "sites": 382,
+      "truth": "YES",
+      "used": 5255
+    },
+    {
+      "fixture": "spread382",
+      "methods": {
+        "Direct": {
+          "billed": 9714,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 9714,
+          "upper": 14652,
+          "words": "3b40 3f80 3b65 3b1f"
+        },
+        "Far": {
+          "billed": 5437,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 1526,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 5437,
+          "upper": 6643,
+          "words": "3b40 3f80 3b65 3b1f"
+        },
+        "Near": {
+          "billed": 4590,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 4590,
+          "upper": 5327,
+          "words": "3b40 3f80 3b65 3b1f"
+        },
+        "Orbit": {
+          "billed": 4612,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 4612,
+          "upper": 5327,
+          "words": "3b40 3f80 3b65 3b1f"
+        },
+        "Relay": {
+          "billed": 4596,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 4596,
+          "upper": 5327,
+          "words": "3b40 3f80 3b65 3b1f"
+        }
+      },
+      "nearest": "3b40 3f80 3b65 3b1f",
+      "packet": "84fee7c1ae43acdadaf1f16b915a638bf514f0e011f345529c043ec4864dacaa",
+      "planned": false,
+      "query": [
+        0,
+        1
+      ],
+      "raw": "7159d680fc9f967ba6f5a2fc9926ff16495381985c7d92e18568833f8dafa487",
+      "scores": 15,
+      "sites": 382,
+      "truth": "YES",
+      "used": 5255
+    },
+    {
+      "fixture": "spread382",
+      "methods": {
+        "Direct": {
+          "billed": 9821,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 9821,
+          "upper": 14652,
+          "words": "3b9b 3f80 3b54 3b01"
+        },
+        "Far": {
+          "billed": 23637,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6085,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23637,
+          "upper": 24626,
+          "words": "3b9b 3f80 3b54 3b01"
+        },
+        "Near": {
+          "billed": 10202,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 10202,
+          "upper": 10832,
+          "words": "3b9b 3f80 3b54 3b01"
+        },
+        "Orbit": {
+          "billed": 23643,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6085,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23643,
+          "upper": 24626,
+          "words": "3b9b 3f80 3b54 3b01"
+        },
+        "Relay": {
+          "billed": 23643,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6085,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 23643,
+          "upper": 24626,
+          "words": "3b9b 3f80 3b54 3b01"
+        }
+      },
+      "nearest": "3b9b 3f80 3b54 3b01",
+      "packet": "84fee7c1ae43acdadaf1f16b915a638bf514f0e011f345529c043ec4864dacaa",
+      "planned": false,
+      "query": [
+        -15,
+        -1
+      ],
+      "raw": "7159d680fc9f967ba6f5a2fc9926ff16495381985c7d92e18568833f8dafa487",
+      "scores": 382,
+      "sites": 382,
+      "truth": "YES",
+      "used": 5255
+    },
+    {
+      "fixture": "spread558",
+      "methods": {
+        "Direct": {
+          "billed": 14231,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2400,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 14231,
+          "upper": 20988,
+          "words": "3b8a 3f80 3a68 3b10"
+        },
+        "Far": {
+          "billed": 24576,
+          "denied": "Add",
+          "outcome": "HOLD",
+          "unrestricted_cost": 34212,
+          "upper": 35186,
+          "words": ""
+        },
+        "Near": {
+          "billed": 14788,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2400,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 14788,
+          "upper": 15408,
+          "words": "3b8a 3f80 3a68 3b10"
+        },
+        "Orbit": {
+          "billed": 24576,
+          "denied": "RShift",
+          "outcome": "HOLD",
+          "unrestricted_cost": 34218,
+          "upper": 35186,
+          "words": ""
+        },
+        "Relay": {
+          "billed": 24576,
+          "denied": "RShift",
+          "outcome": "HOLD",
+          "unrestricted_cost": 34218,
+          "upper": 35186,
+          "words": ""
+        }
+      },
+      "nearest": "3b8a 3f80 3a68 3b10",
+      "packet": "ba693f617cc99591b734a734295e0ed5f4aa0d305a4e5fcb93a4f526b9e6cf13",
+      "planned": false,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "341ebffae59f8648a675bc5399981d09e42b7e5129c5bd0b2e6c30979046f9e1",
+      "scores": 558,
+      "sites": 558,
+      "truth": "YES",
+      "used": 7675
+    },
+    {
+      "fixture": "spread558",
+      "methods": {
+        "Direct": {
+          "billed": 14115,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 14115,
+          "upper": 20988,
+          "words": "3b40 3f80 3b67 3b22"
+        },
+        "Far": {
+          "billed": 7366,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 1526,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7366,
+          "upper": 8579,
+          "words": "3b40 3f80 3b67 3b22"
+        },
+        "Near": {
+          "billed": 6527,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6527,
+          "upper": 7263,
+          "words": "3b40 3f80 3b67 3b22"
+        },
+        "Orbit": {
+          "billed": 6549,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6549,
+          "upper": 7263,
+          "words": "3b40 3f80 3b67 3b22"
+        },
+        "Relay": {
+          "billed": 6533,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 576,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6533,
+          "upper": 7263,
+          "words": "3b40 3f80 3b67 3b22"
+        }
+      },
+      "nearest": "3b40 3f80 3b67 3b22",
+      "packet": "ba693f617cc99591b734a734295e0ed5f4aa0d305a4e5fcb93a4f526b9e6cf13",
+      "planned": false,
+      "query": [
+        0,
+        1
+      ],
+      "raw": "341ebffae59f8648a675bc5399981d09e42b7e5129c5bd0b2e6c30979046f9e1",
+      "scores": 15,
+      "sites": 558,
+      "truth": "YES",
+      "used": 7675
+    },
+    {
+      "fixture": "spread558",
+      "methods": {
+        "Direct": {
+          "billed": 14230,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2400,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 14230,
+          "upper": 20988,
+          "words": "3b14 3f80 3bf1 3b30"
+        },
+        "Far": {
+          "billed": 24576,
+          "denied": "Add",
+          "outcome": "HOLD",
+          "unrestricted_cost": 34209,
+          "upper": 35186,
+          "words": ""
+        },
+        "Near": {
+          "billed": 14787,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2400,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 14787,
+          "upper": 15408,
+          "words": "3b14 3f80 3bf1 3b30"
+        },
+        "Orbit": {
+          "billed": 24576,
+          "denied": "RShift",
+          "outcome": "HOLD",
+          "unrestricted_cost": 34215,
+          "upper": 35186,
+          "words": ""
+        },
+        "Relay": {
+          "billed": 24576,
+          "denied": "RShift",
+          "outcome": "HOLD",
+          "unrestricted_cost": 34215,
+          "upper": 35186,
+          "words": ""
+        }
+      },
+      "nearest": "3b14 3f80 3bf1 3b30",
+      "packet": "ba693f617cc99591b734a734295e0ed5f4aa0d305a4e5fcb93a4f526b9e6cf13",
+      "planned": false,
+      "query": [
+        -15,
+        -1
+      ],
+      "raw": "341ebffae59f8648a675bc5399981d09e42b7e5129c5bd0b2e6c30979046f9e1",
+      "scores": 558,
+      "sites": 558,
+      "truth": "YES",
+      "used": 7675
+    },
+    {
+      "fixture": "spread559",
+      "methods": {
+        "Direct": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Far": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Near": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Relay": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        }
+      },
+      "nearest": "3b8f 3f80 3ae7 3a04",
+      "packet": null,
+      "planned": false,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "275c7a9b251fbf073396080c29de63265338d0c8d73159d592b155713a96dccb",
+      "scores": 559,
+      "sites": 559,
+      "truth": "YES",
+      "used": 0
+    },
+    {
+      "fixture": "spread559",
+      "methods": {
+        "Direct": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Far": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Near": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Relay": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        }
+      },
+      "nearest": "3b47 3f80 3b68 3b23",
+      "packet": null,
+      "planned": false,
+      "query": [
+        0,
+        1
+      ],
+      "raw": "275c7a9b251fbf073396080c29de63265338d0c8d73159d592b155713a96dccb",
+      "scores": 15,
+      "sites": 559,
+      "truth": "YES",
+      "used": 0
+    },
+    {
+      "fixture": "spread559",
+      "methods": {
+        "Direct": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Far": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Near": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Relay": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        }
+      },
+      "nearest": "3b0b 3f80 3bd6 3b8c",
+      "packet": null,
+      "planned": false,
+      "query": [
+        -15,
+        -1
+      ],
+      "raw": "275c7a9b251fbf073396080c29de63265338d0c8d73159d592b155713a96dccb",
+      "scores": 559,
+      "sites": 559,
+      "truth": "YES",
+      "used": 0
+    },
+    {
+      "fixture": "spread2048",
+      "methods": {
+        "Direct": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Far": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Near": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Relay": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        }
+      },
+      "nearest": "3ac7 3f80 bc4c 3b94",
+      "packet": null,
+      "planned": false,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "45289078522cfd06dc01037e07e244a8113e022aad0c0db4fb67996ba86b1af2",
+      "scores": 2048,
+      "sites": 2048,
+      "truth": "YES",
+      "used": 0
+    },
+    {
+      "fixture": "spread2048",
+      "methods": {
+        "Direct": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Far": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Near": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Relay": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        }
+      },
+      "nearest": "3b43 3f80 3b66 3b1e",
+      "packet": null,
+      "planned": false,
+      "query": [
+        0,
+        1
+      ],
+      "raw": "45289078522cfd06dc01037e07e244a8113e022aad0c0db4fb67996ba86b1af2",
+      "scores": 15,
+      "sites": 2048,
+      "truth": "YES",
+      "used": 0
+    },
+    {
+      "fixture": "spread2048",
+      "methods": {
+        "Direct": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Far": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Near": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        },
+        "Relay": {
+          "billed": 0,
+          "denied": "capacity",
+          "outcome": "HOLD",
+          "words": ""
+        }
+      },
+      "nearest": "3c2b 3f80 3cd8 3bac",
+      "packet": null,
+      "planned": false,
+      "query": [
+        -15,
+        -1
+      ],
+      "raw": "45289078522cfd06dc01037e07e244a8113e022aad0c0db4fb67996ba86b1af2",
+      "scores": 2048,
+      "sites": 2048,
+      "truth": "YES",
+      "used": 0
+    },
+    {
+      "fixture": "square",
+      "methods": {
+        "Direct": {
+          "billed": 12366,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 12366,
+          "upper": 18324,
+          "words": "3d60 bd90 3dc0 3ebc"
+        },
+        "Far": {
+          "billed": 22500,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 22500,
+          "upper": 23543,
+          "words": "3d60 bd90 3dc0 3ebc"
+        },
+        "Near": {
+          "billed": 10644,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 10644,
+          "upper": 11279,
+          "words": "3d60 bd90 3dc0 3ebc"
+        },
+        "Orbit": {
+          "billed": 22506,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 22506,
+          "upper": 23543,
+          "words": "3d60 bd90 3dc0 3ebc"
+        },
+        "Relay": {
+          "billed": 22506,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 22506,
+          "upper": 23543,
+          "words": "3d60 bd90 3dc0 3ebc"
+        }
+      },
+      "nearest": "3d60 bd90 3dc0 3ebc",
+      "packet": "f49d0acad8e39e515c8a43d59d011dbaade0836b0cc1dc59afd9c72a6824c304",
+      "planned": true,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "8023266c3bd8ccb3fba65b71b63b597ec2d0b38fa21102154c2b6f87cd56b945",
+      "scores": 337,
+      "sites": 484,
+      "truth": "YES",
+      "used": 6657
+    },
+    {
+      "fixture": "square",
+      "methods": {
+        "Direct": {
+          "billed": 12366,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 12366,
+          "upper": 18324,
+          "words": "3d60 bd90 3dc0 3ebc"
+        },
+        "Far": {
+          "billed": 20540,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 20540,
+          "upper": 21583,
+          "words": "3d60 bd90 3dc0 3ebc"
+        },
+        "Near": {
+          "billed": 10044,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 10044,
+          "upper": 10679,
+          "words": "3d60 bd90 3dc0 3ebc"
+        },
+        "Orbit": {
+          "billed": 20546,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 20546,
+          "upper": 21583,
+          "words": "3d60 bd90 3dc0 3ebc"
+        },
+        "Relay": {
+          "billed": 20546,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 6068,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 20546,
+          "upper": 21583,
+          "words": "3d60 bd90 3dc0 3ebc"
+        }
+      },
+      "nearest": "3d60 bd90 3dc0 3ebc",
+      "packet": "f49d0acad8e39e515c8a43d59d011dbaade0836b0cc1dc59afd9c72a6824c304",
+      "planned": true,
+      "query": [
+        11,
+        5
+      ],
+      "raw": "8023266c3bd8ccb3fba65b71b63b597ec2d0b38fa21102154c2b6f87cd56b945",
+      "scores": 297,
+      "sites": 484,
+      "truth": "YES",
+      "used": 6657
+    },
+    {
+      "fixture": "cancel558",
+      "methods": {
+        "Direct": {
+          "billed": 19961,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 19961,
+          "upper": 20988,
+          "words": "0000 0000 0000 0000"
+        },
+        "Far": {
+          "billed": 14533,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5985,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 14533,
+          "upper": 21515,
+          "words": "0000 0000 0000 0000"
+        },
+        "Near": {
+          "billed": 8235,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 8235,
+          "upper": 11223,
+          "words": "0000 0000 0000 0000"
+        },
+        "Orbit": {
+          "billed": 14539,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5985,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 14539,
+          "upper": 21515,
+          "words": "0000 0000 0000 0000"
+        },
+        "Relay": {
+          "billed": 14539,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5985,
+          "stages": [
+            "zero"
+          ],
+          "unrestricted_cost": 14539,
+          "upper": 21515,
+          "words": "0000 0000 0000 0000"
+        }
+      },
+      "nearest": "0000 0000 0000 0000",
+      "packet": "0edb25332eb3de4233c9ce8dc1205bd1b5a230174d5381ba21a33bb8dbda7fb4",
+      "planned": false,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "67ef7f1f46c96892be1079d529b040805cda3834cf2866613eae54b004fae1a2",
+      "scores": 279,
+      "sites": 558,
+      "truth": "YES",
+      "used": 7675
+    },
+    {
+      "fixture": "cancel558",
+      "methods": {
+        "Direct": {
+          "billed": 14147,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1088,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 14147,
+          "upper": 20988,
+          "words": "3c07 3c07 3c07 3c07"
+        },
+        "Far": {
+          "billed": 8186,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 2765,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 8186,
+          "upper": 9314,
+          "words": "3c07 3c07 3c07 3c07"
+        },
+        "Near": {
+          "billed": 6784,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1088,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6784,
+          "upper": 7488,
+          "words": "3c07 3c07 3c07 3c07"
+        },
+        "Orbit": {
+          "billed": 6806,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1088,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6806,
+          "upper": 7488,
+          "words": "3c07 3c07 3c07 3c07"
+        },
+        "Relay": {
+          "billed": 6790,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 1088,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 6790,
+          "upper": 7488,
+          "words": "3c07 3c07 3c07 3c07"
+        }
+      },
+      "nearest": "3c07 3c07 3c07 3c07",
+      "packet": "0edb25332eb3de4233c9ce8dc1205bd1b5a230174d5381ba21a33bb8dbda7fb4",
+      "planned": false,
+      "query": [
+        0,
+        1
+      ],
+      "raw": "67ef7f1f46c96892be1079d529b040805cda3834cf2866613eae54b004fae1a2",
+      "scores": 30,
+      "sites": 558,
+      "truth": "YES",
+      "used": 7675
+    },
+    {
+      "fixture": "tie274",
+      "methods": {
+        "Direct": {
+          "billed": 7127,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7127,
+          "upper": 10764,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Far": {
+          "billed": 17118,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 5985,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 17118,
+          "upper": 18146,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Near": {
+          "billed": 7400,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7400,
+          "upper": 8024,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Orbit": {
+          "billed": 22896,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "YES",
+          "public": 8257,
+          "stages": [
+            "ordinary",
+            "ordinary"
+          ],
+          "unrestricted_cost": 22896,
+          "upper": 24520,
+          "words": "3f00 bf00 3f02 bf02"
+        },
+        "Relay": {
+          "billed": 7406,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "YES",
+          "public": 2272,
+          "stages": [
+            "ordinary"
+          ],
+          "unrestricted_cost": 7406,
+          "upper": 8024,
+          "words": "3f00 bf00 3f02 bf02"
+        }
+      },
+      "nearest": "3f00 bf00 3f02 bf02",
+      "packet": "fdfe9ec72a3c4441b5594472861aaac67ac3fbbeb71f2cdc96699bf1c0e613bb",
+      "planned": true,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "40cc280a83d5b876787366a3ee332a86588ed538f5589ac80a8ce592b3743023",
+      "scores": 274,
+      "sites": 274,
+      "truth": "YES",
+      "used": 3770
+    },
+    {
+      "fixture": "strict381",
+      "methods": {
+        "Direct": {
+          "billed": 9899,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2272,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 9899,
+          "upper": 14616,
+          "words": ""
+        },
+        "Far": {
+          "billed": 24282,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "IMPOSSIBLE",
+          "public": 6068,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 24282,
+          "upper": 24566,
+          "words": ""
+        },
+        "Near": {
+          "billed": 10279,
+          "denied": null,
+          "fraction": 108,
+          "outcome": "IMPOSSIBLE",
+          "public": 2272,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 10279,
+          "upper": 10806,
+          "words": ""
+        },
+        "Orbit": {
+          "billed": 24288,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "IMPOSSIBLE",
+          "public": 6068,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 24288,
+          "upper": 24566,
+          "words": ""
+        },
+        "Relay": {
+          "billed": 24288,
+          "denied": null,
+          "fraction": 532,
+          "outcome": "IMPOSSIBLE",
+          "public": 6068,
+          "stages": [
+            "strict"
+          ],
+          "unrestricted_cost": 24288,
+          "upper": 24566,
+          "words": ""
+        }
+      },
+      "nearest": "8002 0002 0002 8002",
+      "packet": "f0951636411bbbee68eae5bab3c12eb713a4bc7ae9a998d8333d4b172f40bf9f",
+      "planned": true,
+      "query": [
+        15,
+        1
+      ],
+      "raw": "bca82a1043602b0ae9adc0183248867d35bf6b57bc6413fcba30afc003ec4f09",
+      "scores": 381,
+      "sites": 381,
+      "truth": "IMPOSSIBLE",
+      "used": 5241
+    }
+  ],
+  "source": {
+    "demand6/charge_gate.py": "adb77d169b8234faecee1ed91d7c33cdc39b6101ce92c46ae1cda0c985b40b66",
+    "orbit9/kernel.py": "a6cff9d578b3199633eaab100ff3277eb418cbc8ad8c87964b9ac7205f8a2f15",
+    "orbit9/powers.py": "583a538544a4c398390b1688d90f9a05a9b6db4e6bf8c061b7cc93b479fdc8f5",
+    "orbit9/reader.py": "d26b8558ce10ef06139096a0beaa7187fcea29dd87be033a73bcdad4980232ad"
+  },
+  "totals": {
+    "IMPOSSIBLE": 35,
+    "YES": 174,
+    "calls": 245,
+    "capacity": 30,
+    "double": 4,
+    "exact_cap": 209,
+    "mult_bits": 425,
+    "over_budget": 6,
+    "peak": 24576,
+    "physical_IMPOSSIBLE": 7,
+    "physical_YES": 42,
+    "result_bits": 1023,
+    "settings": 49,
+    "short": 418,
+    "wires": 22
+  }
+}

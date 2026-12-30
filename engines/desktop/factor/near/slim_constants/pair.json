@@ -1,0 +1,29 @@
+{
+  "Q656": {
+    "digest": "a7fae12406c4f841cc5b1993b84d878a703d7673cc3e29a7046ec0055559eaa1",
+    "maximum_bits": 668,
+    "values": 4112
+  },
+  "moments": 320,
+  "rejected": 1331,
+  "setup": {
+    "counts": {
+      "Add": 1067,
+      "BitAnd": 16,
+      "FloorDiv": 66,
+      "LShift": 50,
+      "Mult": 1970,
+      "RShift": 3900,
+      "Sub": 956,
+      "wide": 4135
+    },
+    "credits": 18727,
+    "max_operand_bits": [
+      335,
+      335
+    ],
+    "max_output_bits": 669
+  },
+  "sha256": "5f84139fd2eb06b678c2b52c5fda0b343f68d9b93b260a991bc1955a0b6779ef",
+  "status": "PASS"
+}

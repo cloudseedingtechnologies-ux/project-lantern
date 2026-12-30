@@ -1,0 +1,44 @@
+{
+  "decoded_frames": 576,
+  "exact_cold": 192,
+  "interface_equality_controls": 3,
+  "legacy_regression": {
+    "box": [
+      0,
+      -1,
+      -1,
+      0
+    ],
+    "corrected": [
+      "IMPOSSIBLE",
+      [
+        32768,
+        0,
+        0,
+        0
+      ]
+    ],
+    "first": [
+      0,
+      32768,
+      32768,
+      0
+    ],
+    "frac": 102,
+    "name": "demand34",
+    "q": -1,
+    "raw": "10d667cb02e09417c284302ec1168841a7f516d0cce8ba8369c69b9c1faf08cb"
+  },
+  "negative": {
+    "altered_sign_with_consistent_hash": 6,
+    "directory_with_new_digest": 6,
+    "extra": 6,
+    "lost_answer_with_consistent_hash": 6,
+    "short": 6,
+    "swapped_source": 6,
+    "wrong_digest": 6,
+    "zero_query": 6
+  },
+  "padding_calls": 2304,
+  "short_and_zero_cap_controls": 384
+}

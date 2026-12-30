@@ -1,0 +1,182 @@
+{
+  "builds": {
+    "O0": {
+      "exe": "c9526fbcae13f7e3a98cefbb9b85776b4e6a4a9c6a36e8df700f58eb77508a39",
+      "runs": {
+        "framed-0": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "framed-4": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "framed-5": {
+          "bytes": 1663442,
+          "sha256": "8c28e5c55822e2a1897c01c27708e038c8e1fc2948bf6294e9d17235b6ee0927"
+        },
+        "grid-0": {
+          "bytes": 50402980,
+          "sha256": "bdf1f809135509efdba78fa204d121864ceb9ff1d8e0a412b4fb96f3dcb30231"
+        },
+        "grid-5": {
+          "bytes": 50402980,
+          "sha256": "bdf1f809135509efdba78fa204d121864ceb9ff1d8e0a412b4fb96f3dcb30231"
+        },
+        "split-0": {
+          "bytes": 177500,
+          "sha256": "b237b52cd84125ca1d233ce706da9d7ebc808084bdf3a4e267b8f12272822665"
+        },
+        "split-5": {
+          "bytes": 177500,
+          "sha256": "b237b52cd84125ca1d233ce706da9d7ebc808084bdf3a4e267b8f12272822665"
+        },
+        "stored-0": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "stored-4": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "stored-5": {
+          "bytes": 1663442,
+          "sha256": "8c28e5c55822e2a1897c01c27708e038c8e1fc2948bf6294e9d17235b6ee0927"
+        }
+      }
+    },
+    "O3": {
+      "exe": "55f378861f32b4b7b8ef54487622511f06c1b42a7a2fd06eb8e2761c0b93e447",
+      "runs": {
+        "framed-0": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "framed-4": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "framed-5": {
+          "bytes": 1663442,
+          "sha256": "8c28e5c55822e2a1897c01c27708e038c8e1fc2948bf6294e9d17235b6ee0927"
+        },
+        "grid-0": {
+          "bytes": 50402980,
+          "sha256": "bdf1f809135509efdba78fa204d121864ceb9ff1d8e0a412b4fb96f3dcb30231"
+        },
+        "grid-5": {
+          "bytes": 50402980,
+          "sha256": "bdf1f809135509efdba78fa204d121864ceb9ff1d8e0a412b4fb96f3dcb30231"
+        },
+        "split-0": {
+          "bytes": 177500,
+          "sha256": "b237b52cd84125ca1d233ce706da9d7ebc808084bdf3a4e267b8f12272822665"
+        },
+        "split-5": {
+          "bytes": 177500,
+          "sha256": "b237b52cd84125ca1d233ce706da9d7ebc808084bdf3a4e267b8f12272822665"
+        },
+        "stored-0": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "stored-4": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "stored-5": {
+          "bytes": 1663442,
+          "sha256": "8c28e5c55822e2a1897c01c27708e038c8e1fc2948bf6294e9d17235b6ee0927"
+        }
+      }
+    },
+    "ubsan": {
+      "exe": "a2048d03f46537f3558b29bb5ad87ef98c66e96a88f97d4f882f20980566ba55",
+      "runs": {
+        "framed-0": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "framed-4": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "framed-5": {
+          "bytes": 1663442,
+          "sha256": "8c28e5c55822e2a1897c01c27708e038c8e1fc2948bf6294e9d17235b6ee0927"
+        },
+        "grid-0": {
+          "bytes": 50402980,
+          "sha256": "bdf1f809135509efdba78fa204d121864ceb9ff1d8e0a412b4fb96f3dcb30231"
+        },
+        "grid-5": {
+          "bytes": 50402980,
+          "sha256": "bdf1f809135509efdba78fa204d121864ceb9ff1d8e0a412b4fb96f3dcb30231"
+        },
+        "split-0": {
+          "bytes": 177500,
+          "sha256": "b237b52cd84125ca1d233ce706da9d7ebc808084bdf3a4e267b8f12272822665"
+        },
+        "split-5": {
+          "bytes": 177500,
+          "sha256": "b237b52cd84125ca1d233ce706da9d7ebc808084bdf3a4e267b8f12272822665"
+        },
+        "stored-0": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "stored-4": {
+          "bytes": 1657302,
+          "sha256": "578dd8dbe9fb9cf151f6a9f4896f4e0117854aec903dac3b9b23686ceb74fefb"
+        },
+        "stored-5": {
+          "bytes": 1663442,
+          "sha256": "8c28e5c55822e2a1897c01c27708e038c8e1fc2948bf6294e9d17235b6ee0927"
+        }
+      }
+    }
+  },
+  "flags": [
+    "-std=c++23",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fno-fast-math",
+    "-ffp-contract=off"
+  ],
+  "frame": "synthetic-dense-full-16-only",
+  "options": {
+    "O0": [
+      "-O0"
+    ],
+    "O3": [
+      "-O3"
+    ],
+    "ubsan": [
+      "-O1",
+      "-fsanitize=undefined",
+      "-fno-sanitize-recover=undefined"
+    ]
+  },
+  "parent_grid_sha256": "bdf1f809135509efdba78fa204d121864ceb9ff1d8e0a412b4fb96f3dcb30231",
+  "scales": [
+    0,
+    4,
+    5
+  ],
+  "source": {
+    "engine.cpp": "f8c0d548af0b0d656272be38c08b68c8018fce8b7e766940dc5168832c8ca2d0",
+    "native.py": "1704a30748416f87b1c5889928883bba66e5ce51e1e87257f44bf7b6c023f06f",
+    "packwire.py": "e257b8e43a90488d22e57f6d31c239e1127cb86096112cf84b6695b8c162afc8",
+    "stream.py": "3764429759c75eab84ee3207a119241afcce22251c0ea68fc6470f38f63e1bfe",
+    "stress.py": "0e4780419a1eaccba48e1ea22a23be4b5bb2321e0441b4b314779f8721411b16",
+    "wire.hpp": "82ca83f28eb1922f46e1cd7f75d6addb74015b2e820ef1035f0b6cf0383709a8"
+  },
+  "stdin": {
+    "framed": "14b70b6e387c8e269a9d3b564ca325872862ac6b579cd0486fbc59ef16847b4e",
+    "grid": "9e899bf5444b080b7cf86b366a2bb2884cc8004b786c3c3b00d8b5610403db9f",
+    "split": "351002b553dddf2150d1714d53db8a29f23943c441beea23e2c623329f0247d2",
+    "stored": "b3dcbc954d4535418ba2a826b568cd75db174e5e95e3f936dd3ab0741d5ff1df"
+  },
+  "toolchain": "g++ (Debian 14.2.0-19) 14.2.0"
+}

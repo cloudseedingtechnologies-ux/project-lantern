@@ -1,0 +1,198 @@
+{
+  "baseline": "3af56800ed51c87774bb9499bb9234d4678f60ea4bd0afdd8682272273f33ca6",
+  "fixtures": [
+    {
+      "bits": 0,
+      "calls": 544,
+      "logical_payload": 6032,
+      "name": "r02_nulls",
+      "packet": "aa998548401aaf6a8f8361232b3fa1c6940c751488a2e578458a69f086a7d367",
+      "pages_used": 12,
+      "payload": 15872,
+      "public_reads": 1943648,
+      "raw_reads": 802816,
+      "route": "Empty",
+      "setup": 3054546,
+      "tails": 0,
+      "votes": {
+        "YES": 544
+      },
+      "wire": "f1911ea551b50471e45b3b8a1c13ec2549baf063755c85a266020cfa3b63d511"
+    },
+    {
+      "bits": 268,
+      "calls": 544,
+      "logical_payload": 13968,
+      "name": "d00_arc",
+      "packet": "89872cc5b5039146c20893ede51a01c533495a90cf34d0c06de2a0be3dca4105",
+      "pages_used": 28,
+      "payload": 15872,
+      "public_reads": 360646,
+      "raw_reads": 602112,
+      "route": "X",
+      "setup": 1476978,
+      "tails": 62,
+      "votes": {
+        "YES": 544
+      },
+      "wire": "d2ef39504e178c34cd9ced1e8dbb353d8f58528eaf7aba4d17d88b7d92c6f8d8"
+    },
+    {
+      "bits": 268,
+      "calls": 544,
+      "logical_payload": 13968,
+      "name": "d02_echo",
+      "packet": "0a1d8a70ce247da338d3f7a8b2959c46ac5af9e8f7193fe2863f0c33b2bd822b",
+      "pages_used": 28,
+      "payload": 15872,
+      "public_reads": 413958,
+      "raw_reads": 602112,
+      "route": "Y",
+      "setup": 1536522,
+      "tails": 62,
+      "votes": {
+        "IMPOSSIBLE": 31,
+        "YES": 513
+      },
+      "wire": "2a2cebb530794b99220515e3647ae134ffa9964a88d773bb7b97bfa2d4f880ba"
+    },
+    {
+      "bits": 180,
+      "calls": 544,
+      "logical_payload": 14096,
+      "name": "tightA",
+      "packet": "2496946e2129c5d7b7668abdbd87af2811279da172157379b9007b86a71889f0",
+      "pages_used": 28,
+      "payload": 15872,
+      "public_reads": 291150,
+      "raw_reads": 630784,
+      "route": "X",
+      "setup": 1391967,
+      "tails": 96,
+      "votes": {
+        "IMPOSSIBLE": 174,
+        "YES": 370
+      },
+      "wire": "1bd61259b81f2098601491e73ebe6b75642aab4007dea38be17c9858f6f92196"
+    },
+    {
+      "bits": 522,
+      "calls": 544,
+      "logical_payload": 6544,
+      "name": "c02_pivot",
+      "packet": "bf93584cdc220c2d29e61ba39b6a6f4832839e07617ff61b85448313051fc7d1",
+      "pages_used": 13,
+      "payload": 15872,
+      "public_reads": 4746429,
+      "raw_reads": 559104,
+      "route": "Step",
+      "setup": 5353341,
+      "tails": 2,
+      "votes": {
+        "IMPOSSIBLE": 1,
+        "YES": 543
+      },
+      "wire": "d7b9c183a0ef396d4311de77211f713621c827bf8927e5682037e6f7bd62f259"
+    },
+    {
+      "bits": 522,
+      "calls": 544,
+      "logical_payload": 6544,
+      "name": "c03_pivot",
+      "packet": "a7776dae546e48ccd1ab81b5947e68c472e8d37e0ee6b97aec2937c401576ed3",
+      "pages_used": 13,
+      "payload": 15872,
+      "public_reads": 4746429,
+      "raw_reads": 559104,
+      "route": "Step",
+      "setup": 5353341,
+      "tails": 2,
+      "votes": {
+        "IMPOSSIBLE": 1,
+        "YES": 543
+      },
+      "wire": "b6e20d495bea0fa1aedaad98bf517b38e4873bd18533508219583f17b0997809"
+    }
+  ],
+  "original_archive": "25315e749b21191d702c2909ff1ed3a3acd447b327073cb51abdea91a31b8b40",
+  "pivots": [
+    {
+      "a": -7,
+      "attempts": 1,
+      "b": 9,
+      "bits": 522,
+      "credits": 905,
+      "decision": "IMPOSSIBLE",
+      "name": "c02_pivot",
+      "public_reads": 2,
+      "route": "split",
+      "visits": 2,
+      "words": []
+    },
+    {
+      "a": 7,
+      "attempts": 1,
+      "b": -9,
+      "bits": 522,
+      "credits": 427,
+      "decision": "YES",
+      "name": "c02_pivot",
+      "public_reads": 2,
+      "route": "split",
+      "visits": 2,
+      "words": [
+        32769,
+        32769,
+        32771,
+        3
+      ]
+    },
+    {
+      "a": -7,
+      "attempts": 1,
+      "b": 9,
+      "bits": 522,
+      "credits": 427,
+      "decision": "YES",
+      "name": "c03_pivot",
+      "public_reads": 2,
+      "route": "split",
+      "visits": 2,
+      "words": [
+        32769,
+        32769,
+        32771,
+        3
+      ]
+    },
+    {
+      "a": 7,
+      "attempts": 1,
+      "b": -9,
+      "bits": 522,
+      "credits": 905,
+      "decision": "IMPOSSIBLE",
+      "name": "c03_pivot",
+      "public_reads": 2,
+      "route": "split",
+      "visits": 2,
+      "words": []
+    }
+  ],
+  "rom": "d2b414ade74de30f2a099662fc0ae2fc1baad64b52cfaf2acb8e6ac37a34d8d6",
+  "source_list": "536b9e112f7358ace805081dcc3132c4442fab66eb3370d9de9f4f658894516a",
+  "status": "PASS",
+  "totals": {
+    "IMPOSSIBLE": 207,
+    "YES": 3057,
+    "calls": 3264,
+    "credits": 534078,
+    "denials": 14,
+    "exact_cap": 7,
+    "invalid": 26,
+    "public_reads": 6528,
+    "setup": 18166695,
+    "visits": 3488
+  },
+  "verifier": "829ae70dcb596aa1b6a5cb84b862f273e7af4514dbaa8469587752e19e57681d"
+}

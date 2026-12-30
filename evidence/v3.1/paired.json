@@ -1,0 +1,182 @@
+{
+  "Branch102_1": {
+    "export_ns": [
+      1261905145,
+      919242582,
+      898361622
+    ],
+    "frame_bytes": 41088,
+    "live_ns": [
+      1163139694,
+      921739236,
+      909135625
+    ],
+    "median_deferred_ns": 919242582,
+    "median_inline_ns": 921739236
+  },
+  "Branch102_16": {
+    "export_ns": [
+      1149152916,
+      894649098,
+      930418809
+    ],
+    "frame_bytes": 18225,
+    "live_ns": [
+      1518835178,
+      1281521568,
+      1215521152
+    ],
+    "median_deferred_ns": 930418809,
+    "median_inline_ns": 1281521568
+  },
+  "Branch102_2": {
+    "export_ns": [
+      1179311758,
+      887481389,
+      912916536
+    ],
+    "frame_bytes": 30343,
+    "live_ns": [
+      1283494638,
+      925430429,
+      963657338
+    ],
+    "median_deferred_ns": 912916536,
+    "median_inline_ns": 963657338
+  },
+  "Branch102_32": {
+    "export_ns": [
+      1110838063,
+      895727324,
+      925984539
+    ],
+    "frame_bytes": 18148,
+    "live_ns": [
+      1992789192,
+      1437736212,
+      1420918854
+    ],
+    "median_deferred_ns": 925984539,
+    "median_inline_ns": 1437736212
+  },
+  "Branch102_4": {
+    "export_ns": [
+      1142930781,
+      897687971,
+      940990064
+    ],
+    "frame_bytes": 22347,
+    "live_ns": [
+      1262302587,
+      992500065,
+      1047070307
+    ],
+    "median_deferred_ns": 940990064,
+    "median_inline_ns": 1047070307
+  },
+  "Branch102_8": {
+    "export_ns": [
+      1147515414,
+      928055704,
+      925888129
+    ],
+    "frame_bytes": 18891,
+    "live_ns": [
+      1395055407,
+      1088261452,
+      1079530991
+    ],
+    "median_deferred_ns": 928055704,
+    "median_inline_ns": 1088261452
+  },
+  "EagerReuse_1": {
+    "export_ns": [
+      495497129,
+      383525973,
+      386568202
+    ],
+    "frame_bytes": 41088,
+    "live_ns": [
+      570882701,
+      411294868,
+      414310429
+    ],
+    "median_deferred_ns": 386568202,
+    "median_inline_ns": 414310429
+  },
+  "EagerReuse_16": {
+    "export_ns": [
+      514597088,
+      427874351,
+      401342899
+    ],
+    "frame_bytes": 18225,
+    "live_ns": [
+      877113815,
+      714743620,
+      672225564
+    ],
+    "median_deferred_ns": 427874351,
+    "median_inline_ns": 714743620
+  },
+  "EagerReuse_2": {
+    "export_ns": [
+      520794634,
+      408959134,
+      403013112
+    ],
+    "frame_bytes": 30343,
+    "live_ns": [
+      553480319,
+      442007807,
+      440553028
+    ],
+    "median_deferred_ns": 408959134,
+    "median_inline_ns": 442007807
+  },
+  "EagerReuse_32": {
+    "export_ns": [
+      504228673,
+      397784373,
+      408599882
+    ],
+    "frame_bytes": 18148,
+    "live_ns": [
+      1186719834,
+      935853521,
+      938150210
+    ],
+    "median_deferred_ns": 408599882,
+    "median_inline_ns": 938150210
+  },
+  "EagerReuse_4": {
+    "export_ns": [
+      517628728,
+      450804316,
+      408144763
+    ],
+    "frame_bytes": 22347,
+    "live_ns": [
+      613315683,
+      524284595,
+      491747919
+    ],
+    "median_deferred_ns": 450804316,
+    "median_inline_ns": 524284595
+  },
+  "EagerReuse_8": {
+    "export_ns": [
+      513713169,
+      422061304,
+      394752436
+    ],
+    "frame_bytes": 18891,
+    "live_ns": [
+      697510208,
+      561916331,
+      552365030
+    ],
+    "median_deferred_ns": 422061304,
+    "median_inline_ns": 561916331
+  }
+}

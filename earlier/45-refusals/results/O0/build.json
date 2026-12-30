@@ -1,0 +1,38 @@
+{
+  "carbon": "60be159d02dfb88452a66d75168122f9ac0f08f03270da12f44c38f38b47f5fd",
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "desktop": "30b26171efbaba5ee11189a259ca93d7054eeda1334e9a051e037dbf83fda5d5",
+  "parent_407": "1e5def81de58f555297fe7d64d15d6096d88124a7f5806744d18886d1e9f2a6e",
+  "python": "3.12.16",
+  "runs": {
+    "defaults": {
+      "build": [
+        "g++",
+        "-std=c++23",
+        "-O0",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "defaults.cpp",
+        "-o",
+        "test"
+      ],
+      "driver": "6673e2a08d7977ee5b9f50859892a658ddc82c5c7700dd972a4f2a0731d2444b",
+      "transcript": "57a0a829ca2a507c8256ca362d3bde6e5cafa597b805d4b28e9acc053dfd7700"
+    },
+    "router": {
+      "build": [
+        "g++",
+        "-std=c++23",
+        "-O0",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "router.cpp",
+        "-o",
+        "test"
+      ],
+      "driver": "53308a283b193d151acb2e74bd043c42a1eb66a790a6545ce3e29c10630b3461",
+      "transcript": "28f85488220247e22f63e4581e1c01905df5dc73767f8fe8628c6bee68981d9b"
+    }
+  },
+  "variant_407": "4f6f663a9c2aab70dc3fdb02f3073317dce0f2a0c2f6a6d34b80f242a192b221"
+}

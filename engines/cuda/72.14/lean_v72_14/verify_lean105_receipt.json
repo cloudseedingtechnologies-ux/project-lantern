@@ -1,0 +1,352 @@
+{
+  "schema": "carbon.v72_13.lean105_verification_receipt.v1",
+  "status": "PASS",
+  "lean_version": "4.36.0",
+  "flagship_count": 105,
+  "zero_classical_choice_count": 99,
+  "historical_classical_choice_count": 6,
+  "sorryAx_count": 0,
+  "trust_gates_6_of_6_true": {
+    "trust_escape_scan_clean": true,
+    "roots_guard_init_only_clean": true,
+    "no_project_axioms_clean": true,
+    "core_path_guard_clean": true,
+    "axiom_scan_standard_clean": true,
+    "axiom_scan_constructive_modules_clean": true
+  },
+  "gate_tests_negative_self_tests": "4/4 PASS",
+  "prior_14_lanterncore_modules_byte_identical": true,
+  "prior_14_modules": [
+    {
+      "module": "LanternCore/AbelPrefix.lean",
+      "bytes": 30811,
+      "sha256": "7facef655b513dc7ef678a57bc1b4348769816ac7b7d03962daf77034f5b65dc",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/Build5Soundness.lean",
+      "bytes": 15296,
+      "sha256": "8ff86fe723412ca4aabb13d0163d2254a30d3027a1b1861aecc7784418d76bda",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/HistogramNesting.lean",
+      "bytes": 27087,
+      "sha256": "712c2862d0b2e651f6639bf428c26f31413e0ab4896632590f1f404b7061712c",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/OutwardInterval.lean",
+      "bytes": 83001,
+      "sha256": "ef94aa0e99286ded9acc99d688aa5047ddbb2942700e0412d17118aa5163440e",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/V26AdaptiveMoments.lean",
+      "bytes": 107214,
+      "sha256": "b928df02b51473eba346b5cb0f1c86091508b0d8815c2a3a9cfaa9a2d67eb2e3",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/V7212SuperPageAndTick127.lean",
+      "bytes": 125020,
+      "sha256": "7ae9567b51a084d41a4fc079f58dc7b49a588aa56aaf678da4a0c3d15642654e",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/V7241Spectral.lean",
+      "bytes": 2949,
+      "sha256": "d5812f98949593a14fb56f631a12bd4fb58edc569ded38feb1e2352df38f0114",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/V724Soundness.lean",
+      "bytes": 8007,
+      "sha256": "e4f5c903230678794e77f94fbfac5049c773a3bae49bcc87ce1a91f219bc3ad1",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/V725AffineMultiAnchor.lean",
+      "bytes": 6587,
+      "sha256": "29d52de810fc2b8aa213bd9dcc7cc630ce0e040fb79f189474bd73b63cb8be8c",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/V726V28Proofs.lean",
+      "bytes": 10221,
+      "sha256": "37a830e1bca7312888f0dd7ae07e8f7fc8304b04f5b926eef5fd88ae371af89d",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/V727V210V211Proofs.lean",
+      "bytes": 11414,
+      "sha256": "301e781dc2ea39b64248a1b2cbb6aabe9a353212df87fbf6145779485d5b25a8",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/V728AdaptiveMmrTree.lean",
+      "bytes": 20088,
+      "sha256": "2850824af52529d1fb4edabfede9afd83f8d45eae4fdb2118ed1aed07ba3b06c",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/V7291CrewSynergyProofs.lean",
+      "bytes": 13597,
+      "sha256": "9d51bfcde8640259da56befb83c7e6bdcfe83daea67ba00023c1f3da8f3b825a",
+      "matches_lean_v26_v27": true
+    },
+    {
+      "module": "LanternCore/V729CrossPageCancellation.lean",
+      "bytes": 17280,
+      "sha256": "83e8b8ef95f35639173cbe808c94ce185d6c2f81731892fd2576c4132a997e94",
+      "matches_lean_v26_v27": true
+    }
+  ],
+  "new_module": {
+    "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/lean_v72_13/LanternCore/V7213SlayerSoundness.lean",
+    "bytes": 87904,
+    "sha256": "4b2c2b6b2d9dee72d138c91da52fa9aa3e862ab95867aaf95d8a443b2f0eb297"
+  },
+  "new_6_flagships": [
+    {
+      "uses_sorryAx": false,
+      "uses_project_decls": [
+        "LanternV7213SlayerSoundness.absZ",
+        "LanternV7213SlayerSoundness.divCeil",
+        "LanternV7213SlayerSoundness.divFloor",
+        "LanternV7213SlayerSoundness.minZ"
+      ],
+      "uses_classical_choice": false,
+      "name": "LanternV7213SlayerSoundness.v7213_fp64_hot_shift_outward_narrowing_sound",
+      "module": "LanternCore.V7213SlayerSoundness",
+      "binder_heads_whnfR": [
+        "LE.le",
+        "LT.lt"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "uses_sorryAx": false,
+      "uses_project_decls": [
+        "LanternV7213SlayerSoundness.ChildPageCentroidData",
+        "LanternV7213SlayerSoundness.ChildPageCentroidData.cv",
+        "LanternV7213SlayerSoundness.ChildPageCentroidData.rv",
+        "LanternV7213SlayerSoundness.ChildPageCentroidData.shift",
+        "LanternV7213SlayerSoundness.ChildPageCentroidData.toks",
+        "LanternV7213SlayerSoundness.listMaxNE",
+        "LanternV7213SlayerSoundness.superGroupCenteredDevSum",
+        "LanternV7213SlayerSoundness.superGroupWeightSum",
+        "LanternV7213SlayerSoundness.vecNormSq",
+        "LanternV7213SlayerSoundness.vecSub"
+      ],
+      "uses_classical_choice": false,
+      "name": "LanternV7213SlayerSoundness.v7213_super4_centroid_triangle_radius_sound",
+      "module": "LanternCore.V7213SlayerSoundness",
+      "binder_heads_whnfR": [
+        "Eq",
+        "LE.le"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "uses_sorryAx": false,
+      "uses_project_decls": [
+        "LanternV7213SlayerSoundness.ChildPageCentroidData",
+        "LanternV7213SlayerSoundness.ChildPageCentroidData.cv",
+        "LanternV7213SlayerSoundness.ChildPageCentroidData.rv",
+        "LanternV7213SlayerSoundness.ChildPageCentroidData.shift",
+        "LanternV7213SlayerSoundness.ChildPageCentroidData.toks",
+        "LanternV7213SlayerSoundness.absZ",
+        "LanternV7213SlayerSoundness.listMaxNE",
+        "LanternV7213SlayerSoundness.superGroupTrueNumSum",
+        "LanternV7213SlayerSoundness.superGroupWeightSum",
+        "LanternV7213SlayerSoundness.vecAdd",
+        "LanternV7213SlayerSoundness.vecNormSq",
+        "LanternV7213SlayerSoundness.vecScale",
+        "LanternV7213SlayerSoundness.vecSub"
+      ],
+      "uses_classical_choice": false,
+      "name": "LanternV7213SlayerSoundness.v7213_super4_centroid_omission_rel10_sound",
+      "module": "LanternCore.V7213SlayerSoundness",
+      "binder_heads_whnfR": [
+        "Eq",
+        "LE.le",
+        "LT.lt"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "uses_sorryAx": false,
+      "uses_project_decls": [
+        "LanternV7213SlayerSoundness.SparseT15Page",
+        "LanternV7213SlayerSoundness.SparseT15Page.B",
+        "LanternV7213SlayerSoundness.SparseT15Page.D_dec",
+        "LanternV7213SlayerSoundness.SparseT15Page.ED_dec",
+        "LanternV7213SlayerSoundness.SparseT15Page.H",
+        "LanternV7213SlayerSoundness.SparseT15Page.N_dec",
+        "LanternV7213SlayerSoundness.SparseT15Page.N_true",
+        "LanternV7213SlayerSoundness.SparseT15Page.W_true",
+        "LanternV7213SlayerSoundness.SparseT15Page.cv",
+        "LanternV7213SlayerSoundness.SparseT15Page.deltav",
+        "LanternV7213SlayerSoundness.SparseT15Page.mu",
+        "LanternV7213SlayerSoundness.SparseT15Page.pid",
+        "LanternV7213SlayerSoundness.SparseT15Page.r_dec",
+        "LanternV7213SlayerSoundness.SparseT15Page.vmax",
+        "LanternV7213SlayerSoundness.absZ",
+        "LanternV7213SlayerSoundness.sumT15SparseDbar",
+        "LanternV7213SlayerSoundness.sumT15SparseED",
+        "LanternV7213SlayerSoundness.sumT15SparseNbar",
+        "LanternV7213SlayerSoundness.sumT15SparseRball",
+        "LanternV7213SlayerSoundness.sumT15TrueN",
+        "LanternV7213SlayerSoundness.sumT15TrueW",
+        "LanternV7213SlayerSoundness.vecAdd",
+        "LanternV7213SlayerSoundness.vecNormSq",
+        "LanternV7213SlayerSoundness.vecScale",
+        "LanternV7213SlayerSoundness.vecSub"
+      ],
+      "uses_classical_choice": false,
+      "name": "LanternV7213SlayerSoundness.v7213_sparse_t15_omitted_residual_sound",
+      "module": "LanternCore.V7213SlayerSoundness",
+      "binder_heads_whnfR": [
+        "Eq",
+        "LE.le",
+        "LT.lt"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "uses_sorryAx": false,
+      "uses_project_decls": [
+        "LanternV7213SlayerSoundness.coalescedTwoStripDekker",
+        "LanternV7213SlayerSoundness.coalescedWaveCol",
+        "LanternV7213SlayerSoundness.coalescedWaveRow",
+        "LanternV7213SlayerSoundness.invCoalescedSubCol",
+        "LanternV7213SlayerSoundness.invCoalescedTid",
+        "LanternV7213SlayerSoundness.invCoalescedWave",
+        "LanternV7213SlayerSoundness.scalarRow128"
+      ],
+      "uses_classical_choice": false,
+      "name": "LanternV7213SlayerSoundness.v7213_coalesced_dekker_order_invariant",
+      "module": "LanternCore.V7213SlayerSoundness",
+      "binder_heads_whnfR": [
+        "LT.lt"
+      ],
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "uses_sorryAx": false,
+      "uses_project_decls": [
+        "LanternV7213SlayerSoundness.Super4VsZeroWitness",
+        "LanternV7213SlayerSoundness.Super4VsZeroWitness.H_G",
+        "LanternV7213SlayerSoundness.Super4VsZeroWitness.U_G",
+        "LanternV7213SlayerSoundness.Super4VsZeroWitness.W_G",
+        "LanternV7213SlayerSoundness.Super4VsZeroWitness.mu_G",
+        "LanternV7213SlayerSoundness.Super4VsZeroWitness.zDeliv",
+        "LanternV7213SlayerSoundness.absDiffNat",
+        "LanternV7213SlayerSoundness.centroidGateLHS",
+        "LanternV7213SlayerSoundness.centroidGateRHS",
+        "LanternV7213SlayerSoundness.witnessDtrue",
+        "LanternV7213SlayerSoundness.witnessNtrue",
+        "LanternV7213SlayerSoundness.zeroCenterShiftedLHS",
+        "LanternV7213SlayerSoundness.zeroCenterUnshiftedLHS",
+        "LanternV7213SlayerSoundness.zeroCenterUnshiftedRHS"
+      ],
+      "uses_classical_choice": false,
+      "name": "LanternV7213SlayerSoundness.v7213_centroid_beats_zero_center_superpage_witness",
+      "module": "LanternCore.V7213SlayerSoundness",
+      "binder_heads_whnfR": [],
+      "axioms": []
+    }
+  ],
+  "zero_axiom_flagships_total": 6,
+  "zero_axiom_flagships": [
+    "LanternV26AdaptiveMoments.v26_nonpositive_denominator_breaks_gate_witness",
+    "LanternV7213SlayerSoundness.v7213_centroid_beats_zero_center_superpage_witness",
+    "LanternV725AffineMultiAnchor.astra_v24_affine_10pct_exact_fraction",
+    "LanternV726V28Proofs.v26_billion_anchor_2term_remainder_bound",
+    "LanternV727V210V211Proofs.v211_m70_slack_check",
+    "LanternV727V210V211Proofs.v211_m94_slack_check"
+  ],
+  "formal_checks_graph_v72_13": {
+    "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/lean_v72_13/formal_checks_graph_v72_13.json",
+    "bytes": 46460,
+    "sha256": "d6eeb1a9ef2afee8d8261047acbfb9fe33141131ec163af30938ac31422e97a3"
+  },
+  "lean_updated_files_manifest": [
+    {
+      "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/lean_v72_13/LanternCore/V7213SlayerSoundness.lean",
+      "bytes": 87904,
+      "sha256": "4b2c2b6b2d9dee72d138c91da52fa9aa3e862ab95867aaf95d8a443b2f0eb297"
+    },
+    {
+      "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/lean_v72_13/LanternCore.lean",
+      "bytes": 562,
+      "sha256": "96a4da1db7275e29b57fa9c7fcad80b50d3f6dbfe89580a0203bedf9d0adf1cd"
+    },
+    {
+      "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/lean_v72_13/Checks.lean",
+      "bytes": 14206,
+      "sha256": "56b64be6e3aef682872424fb0dd42b9f01c98bfed2e0692873c930323c5c5412"
+    },
+    {
+      "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/lean_v72_13/Checks/TrustAudit.lean",
+      "bytes": 7135,
+      "sha256": "2ee9e77d93bc27e8d9b70d20116dc8d42f3f9380762b3bd31d4c23e7e816c27c"
+    },
+    {
+      "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/lean_v72_13/Checks/CorePath.lean",
+      "bytes": 2920,
+      "sha256": "f1aa7e29e80b3f3bec3a257a586b51114e3497f9a8a5e530c814b4f8a8e1da12"
+    },
+    {
+      "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/lean_v72_13/formal_checks_graph_v72_13.json",
+      "bytes": 46460,
+      "sha256": "d6eeb1a9ef2afee8d8261047acbfb9fe33141131ec163af30938ac31422e97a3"
+    },
+    {
+      "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/lean_v72_13/lake_build_checks_stdout.txt",
+      "bytes": 110799,
+      "sha256": "2ab4706b73443d7a548d7c2e7efdf52c02e8db151962b1a7c4b58a6e36ea06ca"
+    }
+  ],
+  "authored_python_scripts_zero_assert_audit": [
+    {
+      "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/ee34_audit/run_ee34_receipt_and_check_probe.py",
+      "bytes": 19002,
+      "sha256": "87a88be51598d905c57449596eb3297efce15bd397e821ea1805c7e1931c4aab",
+      "ast_assert_count": 0
+    },
+    {
+      "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/math_v72_13/verify_v72_13_bounds_cpu.py",
+      "bytes": 74449,
+      "sha256": "b46e40401b950f20109838c8c87204df52124f7ab8c6e8c1a364c1d011911cd6",
+      "ast_assert_count": 0
+    },
+    {
+      "path": "./external/v72_13_slayer_and_qforge_m7_2026-12-28/lean_v72_13/verify_lean105_and_manifest.py",
+      "bytes": 10906,
+      "sha256": "cd7dec7817996d2bb42d7d67345f0da4fe99e6a9083deb6b752c605c43cd8e75",
+      "ast_assert_count": 0
+    }
+  ],
+  "frozen_intake_ee34_zip_untouched": {
+    "path": "./external/astra_a100_firefly_and_ee34_intake_2026-12-28/Evidence_Engine_v3_4.zip",
+    "bytes": 3490295,
+    "sha256": "70145ffe6387d4bd555465c21de3de6a296845425c2b10536f5a77965f2b1f32"
+  }
+}

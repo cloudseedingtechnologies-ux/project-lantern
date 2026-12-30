@@ -1,0 +1,38 @@
+"""This module is parsed and charged by old/meter.py. No calculations in decoding."""
+def delta_pair(v,dl,dh):
+    l,h=v
+    if dl>=0:
+        a=l*dl if l>=0 else l*dh
+        b=h*dh if h>=0 else h*dl
+    else:
+        a=h*dl if h>=0 else h*dh
+        b=l*dh if l>=0 else l*dl
+    return (a>>128,-((-b)>>128))
+def poly(rom,cols,q):
+    # Shared denominator W = 4^18 18!, and scaled Taylor tail
+    w=1
+    p=abs(q)
+    for j in range(1,19):
+        w=w*4*j
+        p=p*abs(q)
+    allowance=28+ceil((5*p)<<38,304*w)
+    err=allowance*w
+    lo,hi=wt(rom,q)
+    dl=Q-hi
+    dh=Q-lo
+    box=[]
+    for e,a,c in cols:
+        if e==255:
+            box.append((0,0))
+        else:
+            y=c[18]
+            d=1
+            for j in range(18,0,-1):
+                d=d*4*j
+                y=y*q+d*c[j-1]
+            s=154+a
+            v=rounded(((y-err)<<s,(y+err)<<s),w)
+            for _ in range(e):
+                v=delta_pair(v,dl,dh)
+            box.append(v)
+    return box

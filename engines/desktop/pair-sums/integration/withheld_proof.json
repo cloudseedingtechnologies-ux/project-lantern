@@ -1,0 +1,110 @@
+{
+  "contract": [
+    10,
+    200
+  ],
+  "evidence": [
+    [
+      "dd67ac2bd2664c10370842a72360db88bcc53b20b8cd32835496ec48f74f12d4",
+      [
+        [
+          4,
+          [
+            28,
+            64,
+            83
+          ],
+          [
+            -604546122,
+            5402791,
+            3713
+          ]
+        ]
+      ]
+    ]
+  ],
+  "extended_seal": "7bf41c6c1fc90dee099dec285a5e89344f5e6882d4846a9582c17dc21f59c1d6",
+  "final": [
+    {
+      "hex": null,
+      "key": [
+        "private",
+        "synthetic",
+        64,
+        0,
+        1,
+        0
+      ],
+      "method": "HOLD"
+    }
+  ],
+  "input_sha256": "51e3d8750a2a4b4ed6ebcedcc56bd3a8218b3ebdb7dcf13717056ab91e6e17c1",
+  "packet": "00",
+  "primary": [
+    {
+      "attempted": 3,
+      "code_bytes": 1056,
+      "code_passes": 2,
+      "gram_tests": 2,
+      "hex": null,
+      "id": "dd67ac2bd2664c10370842a72360db88bcc53b20b8cd32835496ec48f74f12d4",
+      "initial": "HOLD",
+      "key": [
+        "private",
+        "synthetic",
+        64,
+        0,
+        1,
+        0
+      ],
+      "kind": "bounded",
+      "method": "HOLD",
+      "old_hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "original": "MISS",
+      "pre": "HOLD",
+      "rescue_tests": 0,
+      "rungs": 1,
+      "scratch_vector_bytes": 32768,
+      "seal": "7b0651865ed2b84bba802a938bb2de3688e42c65ecbde72078a74e6821becb21",
+      "terms": 3
+    }
+  ],
+  "schema": "lantern-key-totals-1",
+  "state": {
+    "arm": "precision200",
+    "bits": 4,
+    "entries": 32,
+    "matrix_count": 4,
+    "multiplicity": 1024,
+    "ordered_components": {
+      "D64": [
+        6748560,
+        "e93352d125729d51b0fb2e012b72a3cea40932ccb5ee1f64081c48c29399c082"
+      ],
+      "coded": [
+        1056,
+        "a99c754d10a21c0877a6469154d109d826f89f9bce48a972922db2ed0af676db"
+      ],
+      "control": [
+        424,
+        "e7de0a14638c3644f1c3bed7e8f723c05df692f9b7b6fc6da32392e88193fc29"
+      ],
+      "histogram": [
+        384,
+        "fed480c547931a7ceba46a3024c360f9c17670227c18699ae65e11f85fad1fa5"
+      ],
+      "pairs": [
+        128,
+        "ffd1fecd99750132f937d1d9561a05b63e5fbeee0de8f26c707eedd3e6c7a2d3"
+      ],
+      "residual_matrix": [
+        16640,
+        "5bb401b596adaf6c479f689c49bfd67389f25efc1668433fa55e1a1e829f7f87"
+      ]
+    },
+    "paired": true,
+    "physical_rows": 64,
+    "seal": "7b0651865ed2b84bba802a938bb2de3688e42c65ecbde72078a74e6821becb21",
+    "units": 2
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "controls": {
+    "calls": 34,
+    "old": {
+      "prior": 6,
+      "replaced": 28
+    },
+    "original": {
+      "FAIL": 28,
+      "PASS": 6
+    },
+    "packet_range": [
+      3,
+      14
+    ],
+    "tags": {
+      "04": 4,
+      "05": 26,
+      "06": 4
+    },
+    "updated": {
+      "prior": 6,
+      "replaced": 28
+    },
+    "worst_changed_ppq": 1295068717896
+  },
+  "directions": {
+    "calls": 36,
+    "old": {
+      "replaced": 36
+    },
+    "original": {
+      "FAIL": 36
+    },
+    "packet_range": [
+      3,
+      6
+    ],
+    "tags": {
+      "05": 12
+    },
+    "updated": {
+      "replaced": 36
+    },
+    "worst_changed_ppq": 2455078207222
+  },
+  "final": {
+    "calls": 36,
+    "old": {
+      "HOLD": 12,
+      "replaced": 24
+    },
+    "original": {
+      "FAIL": 36
+    },
+    "packet_range": [
+      3,
+      19
+    ],
+    "tags": {
+      "05": 12
+    },
+    "updated": {
+      "replaced": 36
+    },
+    "worst_changed_ppq": 2249475292102
+  },
+  "negative_controls": {
+    "changed_but_parseable_with_valid_total": 33,
+    "changed_packet_rejected": 70,
+    "malformed_rejected": 330
+  },
+  "parseable_tamper": {
+    "changed": "050001",
+    "original": "050000",
+    "stream": 10
+  },
+  "width": {
+    "calls": 36,
+    "old": {
+      "replaced": 36
+    },
+    "original": {
+      "FAIL": 36
+    },
+    "packet_range": [
+      3,
+      9
+    ],
+    "tags": {
+      "05": 12
+    },
+    "updated": {
+      "replaced": 36
+    },
+    "worst_changed_ppq": 2385443366378
+  }
+}

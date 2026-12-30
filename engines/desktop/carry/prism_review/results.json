@@ -1,0 +1,43 @@
+{
+  "cases": [
+    {
+      "fractional_bits": 326,
+      "mode": 0,
+      "screened": 0,
+      "sha256": "da17e41b4d49274edf881149b5edc9424ce320d2af62393a2cb9a8e54d3fe564",
+      "width": 42
+    },
+    {
+      "fractional_bits": 326,
+      "mode": 0,
+      "screened": 43,
+      "sha256": "0fa3e0cb3da8056a0203a97dd6fa1830c676ac1414614689a6af830c0566603c",
+      "width": 42
+    },
+    {
+      "fractional_bits": 248,
+      "mode": 1,
+      "screened": 70,
+      "sha256": "13f73625f507f3b6bcb15dc6722c78bcea1baed7c4724db270f20e48c0b85030",
+      "width": 32
+    },
+    {
+      "fractional_bits": 192,
+      "mode": 2,
+      "screened": 87,
+      "sha256": "8a487d75f337bb8b2025ddb2b0e29b54fd4fceffd37bd634d4c6f9cf6ac1854d",
+      "width": 25
+    },
+    {
+      "fractional_bits": 160,
+      "mode": 1,
+      "screened": 105,
+      "sha256": "5b5e1072a0471287f260bb22222f3dfc3ada5113f5f62e8c18c1b99ff8b4f34d",
+      "width": 21
+    }
+  ],
+  "mutations_rejected": 14,
+  "physical_tails": 305,
+  "queries": 2720,
+  "widths_checked": 545
+}

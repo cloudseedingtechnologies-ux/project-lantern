@@ -1,0 +1,68 @@
+{
+  "checkpoint_files": 3,
+  "cobalt_files": 75,
+  "graph": {
+    "claims": 10,
+    "fields": 46,
+    "files": 22,
+    "hypothetical_add_live_only_open": [
+      "claim.real_v72_production_gate"
+    ],
+    "open": [
+      "claim.real_v72_production_gate",
+      "claim.v72_12_colab_mission6_live_gpu_verified"
+    ],
+    "reached": 8,
+    "withdrawals": 13
+  },
+  "lean_export_only": {
+    "exported": 89,
+    "gates": 6,
+    "sorryAx": 0,
+    "without_choice": 83
+  },
+  "notebook_parsed": 6,
+  "parent_manifest": "3c9443b4b2c5e8faec76327f7f12dca85f19e5b58f2cee11106ade0dd5c980d0",
+  "parent_manifest_entries": 81,
+  "reporting_model": {
+    "exact_controls": [
+      "0 to 0 PASS",
+      "0 to 1 FAIL",
+      "10 to 11 PASS",
+      "10 to 11.0625 FAIL"
+    ],
+    "tails": [
+      {
+        "exact_relative_error": 1,
+        "gap": 512,
+        "host_model_pass": true,
+        "norm2_hex": "0x0.0p+0",
+        "real_pass": false,
+        "ref_hex": "0x1.43d3e71fca9d1p-751"
+      },
+      {
+        "exact_relative_error": 1,
+        "gap": 800,
+        "host_model_pass": true,
+        "norm2_hex": "0x0.0p+0",
+        "real_pass": false,
+        "ref_hex": "0x0.0p+0"
+      }
+    ]
+  },
+  "ticks": {
+    "first_missing": 173,
+    "positive_sha256": "0e5929eaf2a9b92c94a936a406b6f0530b96a1128cdc1eaacf26da05c3cb7212",
+    "signed": 3949
+  },
+  "timing": {
+    "dense": "2.779954",
+    "mission": 5,
+    "replace_with_600us_illustrative": "7.470206",
+    "rkv_bytes_planned_m6_7b": 2642873280,
+    "stat": "mean of 5 layer medians, ms",
+    "subtract_frontend_illustrative": "6.870206",
+    "t15_t2_mean": "4.8893960",
+    "v11": "9.939338"
+  }
+}

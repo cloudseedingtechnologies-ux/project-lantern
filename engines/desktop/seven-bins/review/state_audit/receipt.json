@@ -1,0 +1,144 @@
+{
+  "BF16_digit_checks": 67392,
+  "common_suffixes": [
+    {
+      "alternate": "infeasible",
+      "case": "near",
+      "cut": 33003,
+      "delivery": "margin verified",
+      "tick": 7
+    },
+    {
+      "alternate": "infeasible",
+      "case": "cancellation",
+      "cut": 33003,
+      "delivery": "margin verified",
+      "tick": 7
+    },
+    {
+      "alternate": "infeasible",
+      "case": "forced",
+      "cut": 33003,
+      "delivery": "error below 1%",
+      "tick": 1
+    },
+    {
+      "alternate": "infeasible",
+      "case": "boundary",
+      "cut": 33003,
+      "delivery": "error below 1%",
+      "tick": 1
+    },
+    {
+      "alternate": "infeasible",
+      "case": "extreme",
+      "cut": 33003,
+      "delivery": "error below 1%",
+      "tick": 1
+    },
+    {
+      "alternate": "infeasible",
+      "case": "near",
+      "cut": 32922,
+      "delivery": "margin verified",
+      "tick": 7
+    },
+    {
+      "alternate": "infeasible",
+      "case": "cancellation",
+      "cut": 32922,
+      "delivery": "margin verified",
+      "tick": 7
+    },
+    {
+      "alternate": "infeasible",
+      "case": "forced",
+      "cut": 32922,
+      "delivery": "error below 1%",
+      "tick": 1
+    },
+    {
+      "alternate": "infeasible",
+      "case": "boundary",
+      "cut": 32922,
+      "delivery": "error below 1%",
+      "tick": 1
+    },
+    {
+      "alternate": "infeasible",
+      "case": "extreme",
+      "cut": 32922,
+      "delivery": "error below 1%",
+      "tick": 1
+    },
+    {
+      "alternate": "infeasible",
+      "case": "near",
+      "cut": 33372,
+      "delivery": "margin verified",
+      "tick": 7
+    },
+    {
+      "alternate": "infeasible",
+      "case": "cancellation",
+      "cut": 33372,
+      "delivery": "margin verified",
+      "tick": 7
+    },
+    {
+      "alternate": "infeasible",
+      "case": "forced",
+      "cut": 33372,
+      "delivery": "error below 1%",
+      "tick": 1
+    },
+    {
+      "alternate": "infeasible",
+      "case": "boundary",
+      "cut": 33372,
+      "delivery": "error below 1%",
+      "tick": 1
+    },
+    {
+      "alternate": "infeasible",
+      "case": "extreme",
+      "cut": 33372,
+      "delivery": "error below 1%",
+      "tick": 1
+    }
+  ],
+  "counts": {
+    "block_cut": {
+      "bits": 131075,
+      "cut": 32922,
+      "ratio_vs_16KiB_floor_in_millionths": 4047620,
+      "suffix": 32614,
+      "whole_bytes": 16385
+    },
+    "original_cut": {
+      "bits": 131073,
+      "cut": 33003,
+      "ratio_vs_16KiB_floor_in_millionths": 1334879,
+      "suffix": 32533,
+      "whole_bytes": 16385
+    },
+    "original_integral_floor_in_millionths": 1200993,
+    "separate_cut": {
+      "bits": 131080,
+      "cut": 33372,
+      "ratio_vs_16KiB_floor_in_millionths": 143432503,
+      "suffix": 32164,
+      "whole_bytes": 16385
+    }
+  },
+  "positive": {
+    "d64_n65536_bits": 475,
+    "exhaustive": 5320,
+    "large_dimension_probes": 48
+  },
+  "reviewed_sha256": {
+    "NONNEGATIVE.md": "394bdc554de24321ffafecd61544a33bdedbb54e3e7f8f202733fe347f919ae1",
+    "README.md": "1882204d811c1c540808d402d2297c0bb66fd3ec5b174d2d9d95a54009abaf76"
+  },
+  "scope": "Constructed streams only. No candidate queries."
+}

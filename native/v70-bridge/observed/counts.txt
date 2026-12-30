@@ -1,0 +1,23 @@
+Buffered replay only. Numbers are 4 KiB blocks / read calls.
+Archive at 10 percent, 1 head
+pf4  144  9
+pf5  153  9
+pf6  162  9
+pf7  171  9
+pf8  180  9
+Archive at 10 percent, 3 heads
+pf4  156  13
+pf5  161  13
+pf6  166  11
+pf7  173  11
+pf8  180  9
+Three heads. Nine sequences, including first visit.
+visits    pf4       recent    hint      pf8       header4   adaptive  tail4     header8  
+1         156/13    156/13    156/13    180/9     156/13    156/13    156/13    180/9    
+2         308/25    312/22    312/22    360/18    272/25    276/22    276/22    324/18   
+4         619/52    628/42    630/41    720/36    511/52    522/41    522/41    612/36   
+8         1240/104  1259/83   1274/78   1440/72   988/104   1022/78   1022/78   1188/72  
+16        2487/209  2524/162  2562/150  2880/144  1947/209  2022/150  2022/150  2340/144 
+spike     259/17    262/17    301/17    320/16    199/17    241/17    241/17    260/16   
+Spike is one constructed 16-visit sequence.
+PASS independent interval checks and replay

@@ -1,0 +1,65 @@
+{
+  "isolated": [
+    {
+      "delta_gate": -1,
+      "name": "isolated_-1",
+      "new_field": 1,
+      "new_gate": 53,
+      "old_field": -1,
+      "old_gate": 54,
+      "q": 1,
+      "raw": "1f932fb07c3fc20b795de9edeb39d223b45cae0212a55e6a532c78e4a6f0234e",
+      "signed_suffix": 7,
+      "total": 60,
+      "words": [
+        16000,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "delta_gate": 1,
+      "name": "isolated_1",
+      "new_field": -1,
+      "new_gate": 54,
+      "old_field": 0,
+      "old_gate": 53,
+      "q": 1,
+      "raw": "f2687e284622d25550290e852db9ba382700fd1b342471e84ef2c448ad3baaf2",
+      "signed_suffix": 8,
+      "total": 62,
+      "words": [
+        16000,
+        32768,
+        0,
+        0
+      ]
+    },
+    {
+      "delta_gate": 3,
+      "name": "zero_triple",
+      "new_field": -1,
+      "new_gate": 90,
+      "old_field": 0,
+      "old_gate": 87,
+      "q": 1,
+      "raw": "9ecce76b9758bf105e3c94d073559e736545dc3c971bb17131fe7a4676a437e9",
+      "signed_suffix": 10,
+      "total": 100,
+      "words": [
+        48768,
+        32768,
+        32768,
+        32768
+      ]
+    }
+  ],
+  "status": "PASS",
+  "thresholds": {
+    "110_resolved": 8,
+    "110_unknown": 10,
+    "513_resolved": 8,
+    "513_unknown": 10
+  }
+}

@@ -1,0 +1,555 @@
+{
+  "72.3": {
+    "CPU_charge_and_gate_checks": 15,
+    "GPU_nominal_copies_of_delivered": 611,
+    "HBM": {
+      "cth": {
+        "all_files": {
+          "batch": [
+            8
+          ],
+          "candidate_ms": 12.838432,
+          "dense_ms": 9.998944,
+          "dense_over_candidate": 0.7788291,
+          "files": 44,
+          "wins": 6
+        },
+        "files_with_T2": {
+          "batch": [
+            8
+          ],
+          "candidate_ms": 1.268704,
+          "dense_ms": 1.113088,
+          "dense_over_candidate": 0.8773425,
+          "files": 5,
+          "wins": 1
+        },
+        "projected_32K_only_switch_dense_over_mixed": 1.1479612,
+        "seven_32K": {
+          "batch": [
+            8
+          ],
+          "candidate_ms": 3.892096,
+          "dense_ms": 5.180864,
+          "dense_over_candidate": 1.3311244,
+          "files": 7,
+          "wins": 6
+        }
+      },
+      "jag": {
+        "all_files": {
+          "batch": [
+            16
+          ],
+          "candidate_ms": 18.895672,
+          "dense_ms": 19.004048,
+          "dense_over_candidate": 1.0057355,
+          "files": 44,
+          "wins": 7
+        },
+        "files_with_T2": {
+          "batch": [
+            16
+          ],
+          "candidate_ms": 1.908512,
+          "dense_ms": 2.124384,
+          "dense_over_candidate": 1.1131101,
+          "files": 5,
+          "wins": 1
+        },
+        "projected_32K_only_switch_dense_over_mixed": 1.2684553,
+        "seven_32K": {
+          "batch": [
+            16
+          ],
+          "candidate_ms": 6.128632,
+          "dense_ms": 10.15064,
+          "dense_over_candidate": 1.6562652,
+          "files": 7,
+          "wins": 7
+        }
+      }
+    },
+    "RKV_hash_labels": 44,
+    "bit_equal_delivered_words_between_devices": 40064,
+    "fallback_heads": {
+      "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": [
+        9
+      ],
+      "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": [
+        3,
+        4,
+        12
+      ],
+      "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": [
+        0,
+        6,
+        9,
+        14
+      ],
+      "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": [
+        3,
+        4
+      ],
+      "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": [
+        0,
+        6,
+        9,
+        12,
+        14
+      ]
+    },
+    "pages": {
+      "after_cpu_hi": 3892,
+      "after_cpu_lo": 3843,
+      "all_head": 64992,
+      "all_physical": 10656,
+      "groups_read_by_fallback": 12,
+      "head_cold": 64992,
+      "head_skipped": 44535,
+      "physical_cold": 10656,
+      "physical_mask_skipped": 4311
+    },
+    "per_head_GPU_budget_decision_checks": 626,
+    "recomputed_delivered_vector_hashes": 626,
+    "reconstructed_digest": "70d176984e8be4be",
+    "recorded_votes_PASS_64bits": 626,
+    "route_counts": {
+      "STAGE1_CERT": 611,
+      "TIER2_CPU_B5_CERT": 15
+    }
+  },
+  "72.4": {
+    "CPU_charge_and_gate_checks": 19,
+    "GPU_nominal_copies_of_delivered": 607,
+    "HBM": {
+      "cth": {
+        "all_files": {
+          "batch": [
+            8
+          ],
+          "candidate_ms": 13.562656,
+          "dense_ms": 10.020352,
+          "dense_over_candidate": 0.7388193,
+          "files": 44,
+          "wins": 6
+        },
+        "files_with_T2": {
+          "batch": [
+            8
+          ],
+          "candidate_ms": 1.853568,
+          "dense_ms": 1.329312,
+          "dense_over_candidate": 0.7171639,
+          "files": 6,
+          "wins": 1
+        },
+        "projected_32K_only_switch_dense_over_mixed": 1.122649,
+        "seven_32K": {
+          "batch": [
+            8
+          ],
+          "candidate_ms": 4.105088,
+          "dense_ms": 5.199808,
+          "dense_over_candidate": 1.2666739,
+          "files": 7,
+          "wins": 6
+        }
+      },
+      "jag": {
+        "all_files": {
+          "batch": [
+            16
+          ],
+          "candidate_ms": 19.49356,
+          "dense_ms": 19.054178,
+          "dense_over_candidate": 0.9774601,
+          "files": 44,
+          "wins": 7
+        },
+        "files_with_T2": {
+          "batch": [
+            16
+          ],
+          "candidate_ms": 2.636864,
+          "dense_ms": 2.52141,
+          "dense_over_candidate": 0.9562154,
+          "files": 6,
+          "wins": 1
+        },
+        "projected_32K_only_switch_dense_over_mixed": 1.2516783,
+        "seven_32K": {
+          "batch": [
+            16
+          ],
+          "candidate_ms": 6.322936,
+          "dense_ms": 10.15421,
+          "dense_over_candidate": 1.6059328,
+          "files": 7,
+          "wins": 7
+        }
+      }
+    },
+    "RKV_hash_labels": 44,
+    "bit_equal_delivered_words_between_devices": 40064,
+    "fallback_heads": {
+      "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv": [
+        12
+      ],
+      "qwen2_5-0_5b-instruct_prose_summary_T16388_L00.rkv": [
+        3
+      ],
+      "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": [
+        4,
+        12
+      ],
+      "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": [
+        0,
+        6,
+        9,
+        14
+      ],
+      "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": [
+        3,
+        4
+      ],
+      "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        7,
+        9,
+        12,
+        14
+      ]
+    },
+    "pages": {
+      "after_cpu_hi": 4390,
+      "after_cpu_lo": 4331,
+      "all_head": 64992,
+      "all_physical": 10656,
+      "groups_read_by_fallback": 14,
+      "head_cold": 64366,
+      "head_skipped": 47531,
+      "physical_cold": 10538,
+      "physical_mask_skipped": 4940
+    },
+    "per_head_GPU_budget_decision_checks": 626,
+    "recomputed_delivered_vector_hashes": 626,
+    "reconstructed_digest": "a222487599711b20",
+    "recorded_votes_PASS_64bits": 626,
+    "route_counts": {
+      "STAGE0_CERT": 136,
+      "STAGE1_CERT": 471,
+      "TIER2_CPU_B5_CERT": 19
+    }
+  },
+  "72.4.1": {
+    "CPU_charge_and_gate_checks": 0,
+    "GPU_nominal_copies_of_delivered": 612,
+    "HBM": {
+      "cth": {
+        "all_files": {
+          "batch": [
+            8
+          ],
+          "candidate_ms": 15.702624,
+          "dense_ms": 10.522944,
+          "dense_over_candidate": 0.6701392,
+          "files": 44,
+          "wins": 5
+        },
+        "files_with_T2": {
+          "batch": [
+            8
+          ],
+          "candidate_ms": 1.115104,
+          "dense_ms": 0.411488,
+          "dense_over_candidate": 0.3690131,
+          "files": 4,
+          "wins": 0
+        },
+        "projected_32K_only_switch_dense_over_mixed": 1.0470241,
+        "seven_32K": {
+          "batch": [
+            8
+          ],
+          "candidate_ms": 4.809728,
+          "dense_ms": 5.282336,
+          "dense_over_candidate": 1.0982609,
+          "files": 7,
+          "wins": 5
+        }
+      },
+      "jag": {
+        "all_files": {
+          "batch": [
+            16
+          ],
+          "candidate_ms": 19.786152,
+          "dense_ms": 18.959178,
+          "dense_over_candidate": 0.9582044,
+          "files": 44,
+          "wins": 7
+        },
+        "files_with_T2": {
+          "batch": [
+            16
+          ],
+          "candidate_ms": 1.367968,
+          "dense_ms": 0.67584,
+          "dense_over_candidate": 0.4940466,
+          "files": 4,
+          "wins": 0
+        },
+        "projected_32K_only_switch_dense_over_mixed": 1.2529215,
+        "seven_32K": {
+          "batch": [
+            16
+          ],
+          "candidate_ms": 6.307208,
+          "dense_ms": 10.13441,
+          "dense_over_candidate": 1.6067981,
+          "files": 7,
+          "wins": 7
+        }
+      }
+    },
+    "RKV_hash_labels": 44,
+    "bit_equal_delivered_words_between_devices": 40064,
+    "fallback_heads": {
+      "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv": [
+        12
+      ],
+      "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv": [
+        0,
+        4,
+        6,
+        9,
+        14
+      ],
+      "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv": [
+        4
+      ],
+      "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv": [
+        0,
+        4,
+        6,
+        7,
+        9,
+        12,
+        14
+      ]
+    },
+    "pages": {
+      "after_cpu_hi": 5028,
+      "after_cpu_lo": 5004,
+      "all_head": 64992,
+      "all_physical": 10656,
+      "groups_read_by_fallback": 12,
+      "head_cold": 64366,
+      "head_skipped": 49602,
+      "physical_cold": 10538,
+      "physical_mask_skipped": 5317
+    },
+    "per_head_GPU_budget_decision_checks": 0,
+    "recomputed_delivered_vector_hashes": 626,
+    "reconstructed_digest": "f650a1803e4b96c5",
+    "recorded_votes_PASS_64bits": 626,
+    "route_counts": {
+      "STAGE0_CERT": 158,
+      "STAGE1_CERT": 454,
+      "TIER2_CPU_B5_CERT": 14
+    }
+  },
+  "comparisons": {
+    "72.3 -> 72.4": {
+      "changed_CPU_routes": [
+        [
+          "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+          9,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ],
+        [
+          "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+          12,
+          "STAGE1_CERT",
+          "TIER2_CPU_B5_CERT"
+        ],
+        [
+          "qwen2_5-0_5b-instruct_prose_summary_T16388_L00.rkv",
+          3,
+          "STAGE1_CERT",
+          "TIER2_CPU_B5_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv",
+          3,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          1,
+          "STAGE1_CERT",
+          "TIER2_CPU_B5_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          2,
+          "STAGE1_CERT",
+          "TIER2_CPU_B5_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          4,
+          "STAGE1_CERT",
+          "TIER2_CPU_B5_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          7,
+          "STAGE1_CERT",
+          "TIER2_CPU_B5_CERT"
+        ]
+      ],
+      "transitions": {
+        "STAGE1_CERT -> STAGE0_CERT": 136,
+        "STAGE1_CERT -> STAGE1_CERT": 469,
+        "STAGE1_CERT -> TIER2_CPU_B5_CERT": 6,
+        "TIER2_CPU_B5_CERT -> STAGE1_CERT": 2,
+        "TIER2_CPU_B5_CERT -> TIER2_CPU_B5_CERT": 13
+      },
+      "unchanged_vectors": 13
+    },
+    "72.3 -> 72.4.1": {
+      "changed_CPU_routes": [
+        [
+          "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+          9,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv",
+          3,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv",
+          4,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv",
+          4,
+          "STAGE1_CERT",
+          "TIER2_CPU_B5_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv",
+          3,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          4,
+          "STAGE1_CERT",
+          "TIER2_CPU_B5_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          7,
+          "STAGE1_CERT",
+          "TIER2_CPU_B5_CERT"
+        ]
+      ],
+      "transitions": {
+        "STAGE1_CERT -> STAGE0_CERT": 158,
+        "STAGE1_CERT -> STAGE1_CERT": 450,
+        "STAGE1_CERT -> TIER2_CPU_B5_CERT": 3,
+        "TIER2_CPU_B5_CERT -> STAGE1_CERT": 4,
+        "TIER2_CPU_B5_CERT -> TIER2_CPU_B5_CERT": 11
+      },
+      "unchanged_vectors": 11
+    },
+    "72.4 -> 72.4.1": {
+      "changed_CPU_routes": [
+        [
+          "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+          12,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ],
+        [
+          "qwen2_5-0_5b-instruct_prose_summary_T16388_L00.rkv",
+          3,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv",
+          4,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv",
+          4,
+          "STAGE1_CERT",
+          "TIER2_CPU_B5_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv",
+          3,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          1,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ],
+        [
+          "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+          2,
+          "TIER2_CPU_B5_CERT",
+          "STAGE1_CERT"
+        ]
+      ],
+      "transitions": {
+        "STAGE0_CERT -> STAGE0_CERT": 136,
+        "STAGE1_CERT -> STAGE0_CERT": 22,
+        "STAGE1_CERT -> STAGE1_CERT": 448,
+        "STAGE1_CERT -> TIER2_CPU_B5_CERT": 1,
+        "TIER2_CPU_B5_CERT -> STAGE1_CERT": 6,
+        "TIER2_CPU_B5_CERT -> TIER2_CPU_B5_CERT": 13
+      },
+      "unchanged_vectors": 247
+    }
+  },
+  "distinct_input_output_pairs": 1618,
+  "independent_real_RKV_accuracy": "PENDING_RAW_BYTES",
+  "manifest_entries": {
+    "checkpoint_000013": 3,
+    "cobalt_723_nested": 96,
+    "cobalt_724": 94,
+    "cobalt_7241": 112,
+    "desktop": 107
+  },
+  "real_V72": "HOLD",
+  "sha256": [
+    "34ae9ea70d2afa93277e950738d7db57e5f9e8da1815cf52bd36857d3fc8573c",
+    "3672c0c343937c5724c1d5d887c979fa67325ed79759937c1afb68413fb7a33c",
+    "0e266c6751a234682e734ee50e928bae0663646dc8ddac382bbac9ee70814f89",
+    "6b13df177aa3444c7db0b6f6aa674562982a08ae9f4fabb64dd581ee2edd5a34"
+  ],
+  "tolerance": "1/10"
+}

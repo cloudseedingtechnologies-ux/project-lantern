@@ -1,0 +1,19 @@
+{
+  "gate": "Wave141_Gate_V71",
+  "all_passed": true,
+  "w140_controls_passed": 176,
+  "w141_controls_passed": 32,
+  "cumulative_controls_passed": 208,
+  "pass_bitmask_hex": "0xFFFFFFFF",
+  "stage0_0B_99B_174B_all_fit_1_4k_block": true,
+  "threshold_one_seventh_num": 1,
+  "threshold_one_seventh_den": 7,
+  "min_vulnerable_tau_q30": 153391690,
+  "tau_010_strictly_safe": true,
+  "tau_exact_1_over_7_strictly_safe": true,
+  "untouched_v68_scout_violations_at_015": 4,
+  "untouched_v68_analytical_violations_at_1_over_7": 0,
+  "untouched_v68_analytical_violations_at_015": 4,
+  "untouched_v68_normcollapse_violations_all12": 12,
+  "v71_violations_across_all_witnesses": 0
+}

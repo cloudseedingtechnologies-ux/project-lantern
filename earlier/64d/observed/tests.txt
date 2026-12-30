@@ -1,0 +1,20 @@
+64D box passes with (27,103/8) repeated 32 times, deficit -39/50
+64D ball gaps, nearest vs sweep: 11/400 -117/400
+BF16 sweep vs 1024 exhaustive 2D decisions: 501 feasible, 1 rounding rescue, 0 mismatches
+Pair, triple, 64-way optimal squared margins: -116/25 902/75 17519/400
+Retained, optimal real, chosen BF16 margins: 51/100 -421/400 -99/100
+Infeasibility witness for the wider box only: 3488661/2500
+PASS zero, mixed zero, and exact equality
+Distances in BF16 example, squared deficits per pair times 100
+mid [27.0, 13.0] 71.0
+global [26.75, 12.875] 3.8125
+adapt [27.0, 12.875] -2.4375
+{'mid': False, 'global': False, 'adapt': True, 'real': True}
+64D R = 3201/4000 quick = -3459783/12800000000 exact A, B = -69459783/12800000000 10156501946657/2684354560000000000
+64D R = 801/1000 quick = 11758497/12800000000 exact A, B = -54241503/12800000000 10175548469537/2684354560000000000
+Exact all-corner comparisons 2187
+Scalar intersection comparisons 576
+PASS
+640 grid comparisons, feasible, recovered vs rounded uniform, total candidates 483 0 2789
+64D intersection, first and last coordinates, candidates, margin A+2 sqrt(B) 1 253/256 4 (Fraction(-54241503, 12800000000), Fraction(10175548469537, 2684354560000000000))
+PASS

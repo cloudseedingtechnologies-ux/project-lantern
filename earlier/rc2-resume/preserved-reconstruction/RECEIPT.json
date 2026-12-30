@@ -1,0 +1,181 @@
+{
+  "stage": "voluntary in-memory preflight, local persistence blocked",
+  "version": "Lantern-Evidence-Auditor-v1.3.0-rc2-preflight.1",
+  "recorded": "2026-12-27 20:18:44 UTC",
+  "environment": "private CPU-only JavaScript V8 isolate. CLI file adapter simulated. No shell or native code.",
+  "authority": "Astra Desktop private handoff prompt matched prefix of unreadable paste",
+  "inputBrief": "118b00b38c47ae0e71fc663b10eec3223d9cddc4ae3a1c1fecacd715009ea4b1",
+  "receiver": "237425693992cf62c2f406dcdbd5ed9274adc679cab1b99ec31da0e85c2e1b47",
+  "sampleProgram": "c7b5cfff9ef6fe1f5685aaabe4b1a68d74da5820c8be0a0708552ff6915f66df",
+  "parent": {
+    "checkpoint": "lantern-v13/000003",
+    "earlier": "lantern-v12/000006",
+    "receipt": "71390566f30a3c59eb597f4977f2e1c8de873d85be3deed9e55d11d689bb5dac",
+    "zip": "bbfe4b110d8dafa657c6ab46c45e5fc9b75b53693a0380f530ba796f8fbde279",
+    "seal": "held receipt verified, private ZIP metadata match, no fresh extraction"
+  },
+  "freeze": {
+    "contract": "db34818638932c5cd9595175263320e1fde3e8486f3b77c5a5ad0dbec0c0b763",
+    "samples": "bc545687e28984f0b800bf7895bfe728f53cf9198aeeca6762e29e1d261ac89b",
+    "request": "49a0b268faca2f4c4b11a89c74a67ad64780bee8595b913d279abcf4b0426293",
+    "answer": "9dd2828a97e8ed57a91f9b64831c790fb22b15edab469ed2b17ef811d66c8e1b",
+    "manifest": "231018a718825e0372419c4985d8e66449ecb8fe658b015263533739a96ff162",
+    "utc": "2026-12-27 20:06:54 UTC",
+    "scope": "review and baseline only. No new candidate results opened. In-memory commitment."
+  },
+  "testsPassed": 192,
+  "testGroups": {
+    "receiver": 76,
+    "wireAndZip": 29,
+    "candidateIntake": 13,
+    "analytical": 51,
+    "paired": 4,
+    "legacy": 6,
+    "roundingAndBounds": 13
+  },
+  "reference": {
+    "fixtures": 618,
+    "settings": 3708,
+    "unique": 570,
+    "ref": "6cf8dd7c20de2cdd284c026786bad28fa4aeb5109e71368c1c89fb8405697976",
+    "stream": "28d5fe342103d3d2841617ff0396c8736a5c300c6229b290c7df155b71b51167",
+    "bytes": 20962564,
+    "referenceBytes": 3019545
+  },
+  "independent": {
+    "matched": 618,
+    "points": 210,
+    "strict": 408,
+    "weightsTested": 81576,
+    "distinctGaps": 3,
+    "possible": 2748,
+    "pairs": 3708,
+    "fit": {
+      "FP64 pass": 1140,
+      "FP32 pass": 804,
+      "BF16 pass": 804,
+      "FP32 excluded": 432,
+      "BF16 excluded": 432,
+      "FP64 excluded": 96
+    },
+    "disagreements": 0,
+    "method": "decode integer BF16 scores. For three tails enclose exp(-g) by 512 outward squarings on 2^-3072, starting at 1-x and 1/(1+x) for x=g/2^512. For maxima use the common-gap bound with H=2^4096. Test subnormal integer bands independently."
+  },
+  "forecast": {
+    "schedule": "683808399de934945d5d60a0241ce41db0455d09a2df4f206a14ffc82245a5cb",
+    "n": 3708,
+    "settings": 3420,
+    "byFormat": {
+      "FP64 PASS": 1140,
+      "FP32 PASS": 804,
+      "BF16 PASS": 804,
+      "FP32 FAIL": 432,
+      "BF16 FAIL": 432,
+      "FP64 FAIL": 96
+    },
+    "counts": {
+      "PASS": 2748,
+      "FAIL": 960
+    },
+    "unique": {
+      "PASS": 2460,
+      "FAIL": 960
+    },
+    "family": {
+      "max PASS": 2304,
+      "712/1 PASS": 132,
+      "712/1 FAIL": 336,
+      "90719/128 PASS": 156,
+      "90719/128 FAIL": 312,
+      "181439/256 PASS": 156,
+      "181439/256 FAIL": 312
+    },
+    "spotchecks": 252
+  },
+  "synthetic": {
+    "scope": "Synthetic transport stress only. 324 deliberately constructed positive controls, all other slots explicitly refused. No 407, Carbon or Cobalt measurements.",
+    "transport": "PASS",
+    "anchors": 3708,
+    "proofs": 324,
+    "order": "reverse",
+    "codecs": [
+      "kv8",
+      "row8"
+    ],
+    "positive_keys": "af0e4a88eb9f2193c2eaf581860f7472f8516b1b721ae054bb80f96e3059411a",
+    "report": {
+      "n": 3708,
+      "stored": 570,
+      "uniqueSettings": 3420,
+      "outcomes": {
+        "R": 3384,
+        "A": 324
+      },
+      "evidence": {
+        "NO_DELIVERY": 3384,
+        "PASS": 324
+      },
+      "uniqueOutcomes": {
+        "R": 3168,
+        "A": 252
+      },
+      "repeatDisagreements": []
+    }
+  },
+  "aggregateCrosscheck": {
+    "matchedAggregateFields": 15,
+    "matchedModeFields": 90,
+    "scope": "retained aggregate agreement. Per-row capture remains required."
+  },
+  "projection": {
+    "guard": "af0e4a88eb9f2193c2eaf581860f7472f8516b1b721ae054bb80f96e3059411a",
+    "guardRows": 324,
+    "guardDistinct": 252,
+    "status": "UNCONFIRMED_BY_RAW_ROWS"
+  },
+  "archivedFactsFromReceipt": {
+    "accurate": 1584,
+    "accurate_false_proxy": 36,
+    "accurate_proxy_bad_weights": 1224,
+    "calls": 3708,
+    "center_nonunit": 1404,
+    "center_sum_one": 1152,
+    "center_uncertain": 144,
+    "delivered": 2700,
+    "false_proxy": 1152,
+    "no_legal_output": 960,
+    "refused": 1008,
+    "refused_despite_feasible": 696,
+    "refused_unattainable": 312,
+    "reversed": 288,
+    "weight_contained": 324,
+    "witness_pass": 324,
+    "wrong": 1116,
+    "wrong_despite_feasible": 468
+  },
+  "originalZipFilesRead": 0,
+  "originalPackageReplays": 0,
+  "transferCount": 0,
+  "nativeInvocations": 0,
+  "realV72": "HOLD",
+  "archived407": "QUARANTINE",
+  "task426": "PAUSED",
+  "observerCustody": "UNRESOLVED",
+  "candidates": {
+    "cobaltBuild4": {
+      "status": "PENDING",
+      "paired": null
+    },
+    "carbon413": {
+      "status": "PENDING",
+      "paired": null
+    },
+    "later": []
+  },
+  "legacy": {
+    "status": "PENDING",
+    "jsonl": "925c0c6a08ce0a58955687a0d5917102bdd403eab20cbb3369b1548848f8c478",
+    "paired": null
+  },
+  "noCandidateOutputsRead": true
+}

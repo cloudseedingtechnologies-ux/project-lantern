@@ -1,0 +1,11 @@
+# Lantern • reporting follow-up on original 15 outcomes
+
+Cloud Seeder requested an owner-only researcher Drive search for original per-head evidence and an independent determination of the 15 ambiguous V72.3 outcomes. This Cloud workspace is private and CPU only. Preserve all earlier versions. Never execute an archived program, re-create a production run, launch a GPU, change permissions or contact anyone. Parent report SHA-256 c7027726dbd69f3bf19bb1d8a6bebfb79e01d045c81929f310c56d67bb8a69a1, checkpoint 000004 digest ae98759a6291c4fa6333abb95b2a59c666117079815bd00aba96d209016c182b. The reported total is 15 per device table, across five files (1,3,4,2,5), excluding other suites. A new V72.4.1 audit ZIP has just been discovered by name. Its conclusions have not yet been read.
+
+## Criteria fixed before reading the new package
+
+- Verify metadata and bytes against checksums. Inspect inventories as data. Search for original RKV1 identities, keyed events, per-head observer data and logs. Assess both device reports independently.
+- Match by original run/build evidence, device, exact input file SHA-256, layer, query head and grouped KV head. Verify format, coverage and uniqueness before calling something original. Distinguish direct recorded outcomes from claims or reruns even if the counts match. Recompute counts per file and per device.
+- A fast fallback success needs an unambiguous returned status after initial decline. A refusal needs evidence of no accepted final vector. Check any present output bytes and their binding. Numerical accuracy requires actual stored words and final words plus independent math. A flag alone does not prove numerical correctness.
+- Preserve both agreements and contradictions. If a later replay exists, state separately exactly what it can establish. No inversion of historical digests. No inference from missing words alone, aggregate parity or a synthetic result. Keep contradicted and unobserved calls open.
+- Reconcile with a second method, and challenge linkage with synthetic substitutions or missing records. Deliver a concise report and reproducible verified pass receipt. Real V72 remains HOLD. No source archive edits or activation of other research.

@@ -1,0 +1,74 @@
+{
+  "arch": "x86_64",
+  "archive": "60be159d02dfb88452a66d75168122f9ac0f08f03270da12f44c38f38b47f5fd",
+  "commands": [
+    [
+      "original",
+      [
+        "g++",
+        "-std=c++23",
+        "-O0",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "capture.cpp",
+        "-o",
+        "capture"
+      ]
+    ],
+    [
+      "original",
+      [
+        "g++",
+        "-std=c++23",
+        "-O3",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "capture.cpp",
+        "-o",
+        "capture"
+      ]
+    ],
+    [
+      "isolated_change",
+      [
+        "g++",
+        "-std=c++23",
+        "-O0",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "capture.cpp",
+        "-o",
+        "capture"
+      ]
+    ],
+    [
+      "isolated_change",
+      [
+        "g++",
+        "-std=c++23",
+        "-O3",
+        "-ffp-contract=off",
+        "-fno-fast-math",
+        "capture.cpp",
+        "-o",
+        "capture"
+      ]
+    ]
+  ],
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+  "driver": "3b68b059091fc09f7fc72422a76357a2e42d63c171c9485810650517eccab1b2",
+  "experimental_407": "df86b55d7cfa3b1d0fa15f6d94dd5ceadf3410e55cd5c4a85459be50c894264c",
+  "headers": {
+    "397_w140_v68_zero_libm_project_lantern_causal_second_read_exact_four_page_window_and_incremental_delta_engine.hpp": "80be5ba20b96c94893e75bad2e6c359c9b72a6a3ec6dc970195ff2143eb60c3a",
+    "402_w141_v71_zero_libm_scale_free_certification_spectral_split_padding_gram_and_matched_ledger_engine.hpp": "95aae1a02be5ff72c6d9e707bf22a3db2a7b8f2c926e4920376aa8db2f03f62b",
+    "407_w142_v72_zero_libm_certified_arithmetic_kulisch_rounded_centroid_and_hidden_geometry_engine.hpp": "46e64f001c346fd21c3086558ed32000e41ce9d6f6e0af7d582b55277dc1bb17"
+  },
+  "optimization_agrees": true,
+  "python": "3.12.14",
+  "transcripts": {
+    "isolated_change-O0.txt": "f1c1dca14045eacdcbcaf9bf044d92975d2a8fcfd9d5cc38d2f91460490506df",
+    "isolated_change-O3.txt": "f1c1dca14045eacdcbcaf9bf044d92975d2a8fcfd9d5cc38d2f91460490506df",
+    "original-O0.txt": "96bf20228cce02a0f65cbc531b5942477984b5cf0ccb3a4197436ff2d2d1a14e",
+    "original-O3.txt": "96bf20228cce02a0f65cbc531b5942477984b5cf0ccb3a4197436ff2d2d1a14e"
+  }
+}

@@ -1,0 +1,57 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=17mm]{geometry}
+\usepackage{amsmath,amssymb,xcolor}
+\definecolor{sea}{HTML}{01695C}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\linehead}[1]{\par\bigskip{\color{sea}\bfseries #1}\par}
+\begin{document}
+{\Large\textbf{Lantern 2.4}\quad Exact differences on neighboring keys}\hfill{\color{sea}28 DEC 2026}
+\linehead{01 \quad Signed ticks and exact aggregation}
+\[
+ (k_i,v_i)\in\{-128,\ldots,128\}^5,\quad n=2048,\quad q\in\mathbb Z,\quad 1\le|q|\le16,\quad X=e^{q/512}
+\]
+\[
+ (n_k,S_k)=\sum_{i:k_i=k}(1,v_i),\quad(D,N)=\sum_{k=-128}^{128}X^k(n_k,S_k),\quad y=\frac{N}{128D},\quad z\in\mathrm{BF16}^4
+\]
+\linehead{02 \quad Columnwise factorization after merging}
+\[
+ P(u)=\sum_{j=0}^{256}c_j u^j,\quad P(1)=0\ \Longrightarrow\
+ P(u)=(1-u)\sum_{j=0}^{255}u^j\sum_{i=0}^j c_i
+\]
+\[
+ P(u)=(1-u)^p\sum_j b_j u^j,\qquad X^{-128}P(X)=(1-X)^p\sum_j b_j X^{j-128},\quad |1-X|\le \tfrac1{31}
+\]
+\[
+ 0\le p\le13,\quad \|b\|_1\le2^{30},\quad
+ p_*=\arg\min_{p\ {\rm visited}}\left(\frac{\|b\|_1}{31^p},p\right)_{\rm lex},\qquad P=0\ \Longrightarrow\ [0,0]
+\]
+\linehead{03 \quad Fixed moments and outward enclosure for nonzero columns}
+\[
+ a=\lceil\log_2\|b\|_1\rceil,\quad C_\ell=\left\lfloor 2^{38-a}\sum_j b_j
+ \left(\frac{j-128-h}{128}\right)^\ell+\frac12\right\rfloor,\qquad 0\le \ell\le18
+\]
+\[
+ r=\max_{b_j\ne0}|j-128-h|\le R\le128,\quad V=2^{a-38}\sum_{\ell=0}^{18}\frac{C_\ell(q/4)^\ell}{\ell!}
+\]
+\[
+ E=2^{a-38}\left(28+\left\lceil\frac{5\cdot 2^{38}}{4\cdot19!}
+ \left(\frac{|q|R}{512}\right)^{19}\right\rceil\right),\quad
+ X^{-128}P(X)\in (1-X)^p X^h [V-E,V+E]
+\]
+\[
+ (h,R)_{\rm frozen}=(0,128),\quad h_{\rm local}=\left\lfloor\frac{k_{\min}+k_{\max}}2\right\rfloor,
+ \qquad R_{\rm local}=2^{\lceil\log_2\max(1,r)\rceil}
+\]
+\linehead{04 \quad Exact gate at the delivered BF16 vector}
+\[
+ 100\|y-z\|_2^2\le\|y\|_2^2
+ \quad\Longleftrightarrow\quad \|99N-12800Dz\|_2\le1280D\|z\|_2
+\]
+\[
+ D_->0,\qquad\max_{d\in\{D_-,D_+\}}\Bigg[
+ \sum_{i=1}^{4}\max_{u\in\{N_{i,-},N_{i,+}\}}(99u-12800dz_i)^2-(1280d)^2\|z\|_2^2\Bigg]\le0
+\]
+{\small Convexity of the unsquared norm minus its affine bound certifies the whole box. For $y=0$ only $z=0$ qualifies.
+Use signed outward interval products, correct seals and the limits in PROOF.md. The local reader is exploratory.}
+\end{document}

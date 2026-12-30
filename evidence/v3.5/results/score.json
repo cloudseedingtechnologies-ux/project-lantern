@@ -1,0 +1,47 @@
+{
+  "medians": {
+    "compact": {
+      "all_probes_ns": 84256259.5,
+      "encode_ns": 229707716.5,
+      "open_ns": 12759.0
+    },
+    "flat": {
+      "all_probes_ns": 5290728.5,
+      "encode_ns": 4081025.0,
+      "open_ns": 16654.5
+    }
+  },
+  "scheduled": {
+    "dev": {
+      "answers": 12170,
+      "beyond_pair": 1922,
+      "either": 10248,
+      "flat": 8087,
+      "flat_only": 1037,
+      "mixed": 9211,
+      "new_answers": 436,
+      "new_exclusions": 6,
+      "new_first_class": 366,
+      "over_mixed": 2959,
+      "protected_answers": 11734,
+      "protected_exclusions": 112,
+      "strict_exclusions": 118
+    },
+    "fresh": {
+      "answers": 36520,
+      "beyond_pair": 5950,
+      "either": 30570,
+      "flat": 24224,
+      "flat_only": 3101,
+      "mixed": 27469,
+      "new_answers": 1389,
+      "new_exclusions": 11,
+      "new_first_class": 1173,
+      "over_mixed": 9051,
+      "protected_answers": 35131,
+      "protected_exclusions": 333,
+      "strict_exclusions": 344
+    }
+  },
+  "unchanged_parent_files": 97
+}

@@ -1,0 +1,8 @@
+# Additional CPU-only normalization questions
+
+The earlier sequential and grouped models found 618/618 real boxes admitting unit mass and zero exactly unit center sums. Preserve the original diagnostic and every old file. Use only the synthetic packet grid, the two model results and untouched receiver arithmetic for control comparisons. No 407 or producer execution. No native votes.
+
+1. Check whether requiring one stored value per center in the same format permits an exact mass-one solution even in principle. Use the spacing near the winners and the scale separation of positive tails. Inspect direct and radius-only intervals. Seek positive controls.
+2. Test the cost of substituting the public binary64 projection for the scaled centers in weight and arithmetic claims. A public weight projection, a PUBLIC_STORE acquisition and a fast engine route are three different concepts. Test immutable receiver arithmetic independently. Avoid retroactively reassigning charges.
+3. On this grid every co-maximum has one common V. Can a mathematical certificate use the complement of the total nonwinning mass, preserve all tiny positive tail centers, stay in the simultaneous weight boxes and give a correctly charged, permutation-independent rounded answer? Test exact mass, interval validity, rounding, full-vector error and both switch settings. Flag conditions that fail on other data. Treat every new certificate as a mathematical proposal for review.
+4. Save small ordinary passes with source and results and then replay the integrated handoff in fresh storage. Keep 407 inert data separate. No changes to the frozen receiver or to any existing votes.

@@ -1,0 +1,13 @@
+# Seven-bin evidence reconciliation
+
+Use the extracted Astra v2.5 ticks directory and Cobalt V72.12 tick131_attack directory. The checker needs prior.json, panel.json and tick131_receipt.json. It imports no project code.
+
+    python3 -IBS compare_fast.py /path/to/ticks /path/to/tick131_attack | cmp - check2.json
+
+We recover Astra’s 1,969 and Cobalt’s 1,661 positive positions from the pinned lists. Their intersection has 1,656 positives. Adding reflection and counting zero once gives 3,939 and 3,323, intersection 3,313 and union **3,949**. The union extends through ±172 with first omission ±173. The five Cobalt-only positives are listed in check2.json. Two have reduced exponents k=84 and 77 below Astra’s search floor of 86, inside the reader contract k≥64.
+
+The independent Python arithmetic applies the same discrete-node anchor theorem in Astra v2.5 ticks/TICKS.md to both archives. At each integer node multiply by one linear factor at a time, updating actual derivatives by Leibniz’s product rule. Integrate each cell’s Taylor expansion exactly. Check divisibility and full rank modulo 65,537, with a singular control. Charge the absolute cell areas for the change of weight within each cell. For each transformed row require anchor cost plus half the span at the integer nodes plus the change-of-weight allowance strictly below one. check2.json reports ceilings multiplied by 10^35. All 449 Astra and 140 Cobalt positive additions over their respective baselines passed the common test for the seven midpoint rows and thirteen margin rows. This includes duplicated positions checked with separate witnesses. The 1,520 earlier positives, discrete-anchor transfer and underlying centered reader hypotheses remain inherited. No physical or Lean replay here.
+
+At ±151, the discrete margin upper bound is below 2.425 × 10⁻¹². Carbon's separate obstruction uses a continuous primitive range. A large interior excursion can evade the discrete test’s node range while contributing to the continuous range. There is no contradiction. The broad obstruction claim deserves separate mathematical review. In particular, the two-row volume calculation in attack_tick131_and_frontier.py lines 1494–1506 needs a proof that it covers general thirteen-row mixtures, higher-degree cancellations and arbitrary root multiplicities in §4. The supplied Lean module ends with the earlier ±130 result and a prior 131 comparison.
+
+Next, verify the common transfer assumptions, then test ±173 with both polynomial families under the node rule. Keep a failed sufficient test separate from reader failure. This branch has no implication for A100 throughput.

@@ -1,0 +1,42 @@
+{
+  "deterministic_sha256": {
+    "blind": "98a0cddd48ad3af08f625d62e48dc737537d709f44e4a3d94158ecfeee977646",
+    "original": "68cb56b3c83e0805234a3298eef72453188a9fdb298d49ea0ec2f57a76ed9a9d"
+  },
+  "incumbent_regressions": 55,
+  "lost_acceptances": 0,
+  "total": [
+    {
+      "cpu_s": 184.432797447,
+      "dataset": "original",
+      "evaluations": 43680,
+      "max_cpu_ns": 405941850,
+      "process_peak_rss_kib": 25636,
+      "worst": [
+        [
+          "exact",
+          1024
+        ],
+        232,
+        "dense",
+        "16"
+      ]
+    },
+    {
+      "cpu_s": 179.729264029,
+      "dataset": "blind",
+      "evaluations": 43680,
+      "max_cpu_ns": 369490127,
+      "process_peak_rss_kib": 25636,
+      "worst": [
+        [
+          "exact",
+          1024
+        ],
+        235,
+        "dense",
+        "16"
+      ]
+    }
+  ]
+}

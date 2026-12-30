@@ -1,0 +1,18 @@
+{
+  "mode": "gpu_seal_bench_v72_7_D64",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "file": "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+  "T": 8196, "H_q": 15, "H_kv": 5, "D": 64, "total_cold_pages": 315,
+  "cpu_omp_seal_ms": 238.577,
+  "gpu_full_seal_p50_ms": 2.62451, "gpu_full_seal_p95_ms": 3.23165, "gpu_full_seal_p99_ms": 3.2512,
+  "gpu_h2d_plus_seal_p50_ms": 4.38521,
+  "gpu_inc1_page_seal_p50_ms": 0.429056, "gpu_inc1_page_seal_p99_ms": 0.43008,
+  "speedup_gpu_vs_cpu_omp": 90.9033,
+  "centroid_c_v_bitexact_pages": "315/315",
+  "k8_packed_bitexact_words": "644057/645120",
+  "sigma_v_gpu_over_cpu_mean_ratio": 0.954389,
+  "sigma_v_gpu_over_cpu_max_ratio": 1.01168,
+  "sigma_v_gpu_tighter_or_equal_pages": "314/315",
+  "k8_digest_hex": "05c56ac571c683bd",
+  "meta_digest_hex": "1ba60ef88de238de"
+}

@@ -1,0 +1,88 @@
+{
+  "cpu_affinity": [
+    1
+  ],
+  "source_sha256": "23be341c4e232662e4297448ea85bf8e7f51be02cc9ab14d5d2d060ba7fcb9b2",
+  "cases": {
+    "9": {
+      "keys": [
+        126,
+        127,
+        128
+      ],
+      "tick_sums": [
+        1,
+        -1,
+        1
+      ],
+      "occupied": 14,
+      "active": 5,
+      "prices": [
+        1,
+        7049,
+        16383
+      ],
+      "edges": [
+        7049,
+        9360
+      ],
+      "costs": {
+        "U": 23433,
+        "A": 9361,
+        "G": 23432,
+        "L": 23433
+      },
+      "checked_tags": [
+        "U9",
+        "G9",
+        "A9",
+        "L9"
+      ],
+      "greedy_gap": 14071,
+      "min_lipschitz_slack": 0,
+      "min_pair_gain": 1,
+      "raw_sha256": "d0337d9fe6a1f2884373e45471bc72b3f11c4dafc917598567fa884cb5a36a65"
+    },
+    "13": {
+      "keys": [
+        -127,
+        -126,
+        -125
+      ],
+      "tick_sums": [
+        1,
+        -1,
+        1
+      ],
+      "occupied": 14,
+      "active": 5,
+      "prices": [
+        1,
+        8616,
+        11749
+      ],
+      "edges": [
+        8616,
+        3133
+      ],
+      "costs": {
+        "U": 20366,
+        "A": 3134,
+        "G": 20365,
+        "L": 20366
+      },
+      "checked_tags": [
+        "U13",
+        "A13",
+        "Mix",
+        "MixG",
+        "MixU",
+        "MixL"
+      ],
+      "greedy_gap": 17231,
+      "min_lipschitz_slack": 0,
+      "min_pair_gain": 0,
+      "raw_sha256": "25b6e23517e69fe8bd6984e660fb6a451a1804c432ad692e42755b18aea962b4"
+    }
+  }
+}

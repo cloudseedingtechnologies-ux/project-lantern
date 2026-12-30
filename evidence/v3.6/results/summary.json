@@ -1,0 +1,178 @@
+{
+  "firefly_cold": {
+    "added": 5384,
+    "issued": 34928,
+    "kept": 29544,
+    "lost": 8443,
+    "offered": 49152,
+    "protected": 37987,
+    "total_input": 2059302
+  },
+  "firefly_tagged": {
+    "added": 11165,
+    "issued": 49152,
+    "kept": 37987,
+    "lost": 0,
+    "offered": 49152,
+    "protected": 37987,
+    "total_input": 1744562
+  },
+  "firefly_warm": {
+    "added": 11165,
+    "issued": 49152,
+    "kept": 37987,
+    "lost": 0,
+    "offered": 49152,
+    "protected": 37987,
+    "total_input": 2074332
+  },
+  "fresh80": {
+    "lost": 0,
+    "new_no": 73,
+    "new_yes": 7296,
+    "offered": 491520,
+    "v35_no": 5527,
+    "v35_overflow": 7369,
+    "v35_yes": 478624,
+    "v36_no": 5600,
+    "v36_yes": 485920
+  },
+  "million_each": {
+    "added_answers": 28741,
+    "added_exclusions": 310,
+    "issued": 1998474,
+    "lost_yes": 1502,
+    "offers": 2000000,
+    "old_lost": 0,
+    "ordinary_losses_of_old": 1503,
+    "preserved_answers": 1946969,
+    "preserved_exclusions": 22454,
+    "refused": 1526
+  },
+  "old_per_reader": {
+    "YES": 48690,
+    "excluded": 462,
+    "late": 0,
+    "offered": 49152,
+    "rejected": 0
+  },
+  "projected_gap_12": {
+    "direct": 51662,
+    "direct_lost": 5660,
+    "eligible": 72888,
+    "gained": 29271,
+    "lost": 0,
+    "old": 19513,
+    "protected": 48784
+  },
+  "projected_gap_16": {
+    "direct": 68824,
+    "direct_lost": 1444,
+    "eligible": 72888,
+    "gained": 38985,
+    "lost": 0,
+    "old": 26009,
+    "protected": 64994
+  },
+  "projected_gap_2": {
+    "direct": 8793,
+    "direct_lost": 2844,
+    "eligible": 72888,
+    "gained": 4979,
+    "lost": 0,
+    "old": 3319,
+    "protected": 8298
+  },
+  "projected_gap_20": {
+    "direct": 72888,
+    "direct_lost": 0,
+    "eligible": 72888,
+    "gained": 40411,
+    "lost": 0,
+    "old": 32477,
+    "protected": 72888
+  },
+  "projected_gap_24": {
+    "direct": 72888,
+    "direct_lost": 0,
+    "eligible": 72888,
+    "gained": 33931,
+    "lost": 0,
+    "old": 38957,
+    "protected": 72888
+  },
+  "projected_gap_32": {
+    "direct": 72888,
+    "direct_lost": 0,
+    "eligible": 72888,
+    "gained": 20982,
+    "lost": 0,
+    "old": 51906,
+    "protected": 72888
+  },
+  "projected_gap_4": {
+    "direct": 17374,
+    "direct_lost": 4945,
+    "eligible": 72888,
+    "gained": 9834,
+    "lost": 0,
+    "old": 6577,
+    "protected": 16411
+  },
+  "projected_gap_48": {
+    "direct": 72888,
+    "direct_lost": 0,
+    "eligible": 72888,
+    "gained": 0,
+    "lost": 0,
+    "old": 72888,
+    "protected": 72888
+  },
+  "projected_gap_64": {
+    "direct": 72888,
+    "direct_lost": 0,
+    "eligible": 72888,
+    "gained": 0,
+    "lost": 0,
+    "old": 72888,
+    "protected": 72888
+  },
+  "projected_gap_8": {
+    "direct": 34505,
+    "direct_lost": 6830,
+    "eligible": 72888,
+    "gained": 19568,
+    "lost": 0,
+    "old": 13042,
+    "protected": 32610
+  },
+  "repeat_tagged": {
+    "blocked": 3736,
+    "first": 16384,
+    "issued": 61800,
+    "offered": 65536
+  },
+  "repeat_warm": {
+    "blocked": 3727,
+    "first": 16384,
+    "issued": 61809,
+    "offered": 65536
+  },
+  "timing": {
+    "fast": 17,
+    "guard": 18,
+    "lookup_flat_cpu_ns": 2054.5628255208335,
+    "lookup_flat_wall_ns": 2052.4025065104165,
+    "lookup_rapid_cpu_ns": 9889.412434895834,
+    "lookup_rapid_wall_ns": 9916.293131510416,
+    "lookup_v35_cpu_ns": 32479.024739583332,
+    "lookup_v35_wall_ns": 32479.870442708332,
+    "lookup_v35clean_cpu_ns": 30259.221028645832,
+    "lookup_v35clean_wall_ns": 30261.249837239582,
+    "loop_rapid_cpu_ns": 15327.316908094617,
+    "loop_rapid_wall_ns": 15328.449313693576,
+    "loop_v35clean_cpu_ns": 43289.61941189236,
+    "loop_v35clean_wall_ns": 43400.75398763021,
+    "slow": 45
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "all_misses_all_target_words_below_2neg540": true,
+  "all_misses_zero_delivery_nonzero_target": true,
+  "all_ordered_raw_pin_digest": "5c67b58ee8401884e383d6dd6ced615c19c07bf2e2db22b6b91641a28fc74565",
+  "comparison_votes_verified": 3708,
+  "exact_vs_exact_reduction_of_rounded_reference": {
+    "FAIL / FAIL": 972,
+    "FAIL / PASS": 144,
+    "PASS / PASS": 1584,
+    "REFUSAL / NO DELIVERY": 1008
+  },
+  "exact_vs_serial": {
+    "FAIL / FAIL": 252,
+    "FAIL / PASS": 864,
+    "PASS / PASS": 1584,
+    "REFUSAL / NO DELIVERY": 1008
+  },
+  "full_serial_records_verified": 3708,
+  "history_identity_verdict_verified": 3708,
+  "identities": 3708,
+  "inputs": 618,
+  "missed_classification": {
+    "nonzero_reference_zero_square": 720,
+    "zero_reference": 144
+  },
+  "missed_distinct_stored_settings": 864,
+  "missed_indices": 144,
+  "missed_mode_counts": {
+    "BF16-0": 144,
+    "BF16-1": 144,
+    "FP32-0": 144,
+    "FP32-1": 144,
+    "FP64-0": 144,
+    "FP64-1": 144
+  },
+  "missed_ordered_pin_digest": "4a98fcf5a0e414e2011b67faa83ce6aec541700e303ceb392915e5930c77e01b",
+  "native_observations": 0,
+  "python_required": "CPython 3.12 or later",
+  "removing_slack_changed": 0,
+  "source": "6b13df177aa3444c7db0b6f6aa674562982a08ae9f4fabb64dd581ee2edd5a34",
+  "synthetic_controls": {
+    "axis-permuted": {
+      "exact": "PASS",
+      "modeled": "PASS"
+    },
+    "both-components": {
+      "exact": "PASS",
+      "modeled": "PASS"
+    },
+    "last-coordinate": {
+      "exact": "FAIL",
+      "modeled": "PASS"
+    },
+    "lower-exact": {
+      "exact": "PASS",
+      "modeled": "PASS"
+    },
+    "lower-invisible": {
+      "exact": "FAIL",
+      "modeled": "PASS"
+    },
+    "many-scores-boundary": {
+      "exact": "PASS",
+      "modeled": "PASS"
+    },
+    "order-kept-accurate": {
+      "exact": "PASS",
+      "modeled": "PASS"
+    },
+    "order-kept-zero": {
+      "exact": "FAIL",
+      "modeled": "FAIL"
+    },
+    "order-lost-accurate": {
+      "exact": "PASS",
+      "modeled": "FAIL"
+    },
+    "order-lost-zero": {
+      "exact": "FAIL",
+      "modeled": "PASS"
+    },
+    "tie-cancel": {
+      "exact": "PASS",
+      "modeled": "PASS"
+    },
+    "tilted-cancel": {
+      "exact": "FAIL",
+      "modeled": "PASS"
+    },
+    "underflow-zero": {
+      "exact": "FAIL",
+      "modeled": "PASS"
+    },
+    "underflow-zero-control": {
+      "exact": "PASS",
+      "modeled": "PASS"
+    },
+    "upper-exact": {
+      "exact": "PASS",
+      "modeled": "PASS"
+    },
+    "upper-farther": {
+      "exact": "FAIL",
+      "modeled": "FAIL"
+    },
+    "upper-inside": {
+      "exact": "PASS",
+      "modeled": "PASS"
+    },
+    "upper-invisible": {
+      "exact": "FAIL",
+      "modeled": "PASS"
+    },
+    "upper-outside": {
+      "exact": "FAIL",
+      "modeled": "PASS"
+    },
+    "zero-correct": {
+      "exact": "PASS",
+      "modeled": "PASS"
+    },
+    "zero-wrong": {
+      "exact": "FAIL",
+      "modeled": "PASS"
+    }
+  },
+  "synthetic_votes": {
+    "FAIL": 30,
+    "PASS": 33
+  }
+}

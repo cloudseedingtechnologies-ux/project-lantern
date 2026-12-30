@@ -1,0 +1,46 @@
+{
+  "aggregate_sha256": "c8216230a44db76ad63f015e4bff6df13ef3acc21edf5ae16962fc633d53f3e5",
+  "below_one_deficit_unit": "2^-53",
+  "build5_zip_sha256": "8eea433ccb50058707c926f0caf407773152554623e68b6525f7800ee5391a3b",
+  "comparison": {
+    "focus_28_FP64_on_and_off_digest": "106bf3a4618d21a05dc2f1ac64858a45cb8eec11aeac485bebfb5a6ff79ff0ad",
+    "focus_28_predicted_deficit": 128,
+    "model_disagreements": 0,
+    "modeled_families": 112,
+    "modeled_fixtures": 384,
+    "native_calls_observed": 0,
+    "tail_reported_identical_unmodeled": 78,
+    "total_families": 190,
+    "unequal_predicted_and_producer_reported": 112
+  },
+  "control_ordinary_addends_order_sensitive": true,
+  "denominator_excess_unit": "m*2^-52",
+  "enumeration": {
+    "1": {
+      "current_deficit_max": 132,
+      "current_deficit_min": 2,
+      "degradations": 0,
+      "distinct_outputs": 66,
+      "grouped_deficit": 2,
+      "grouped_distinct_outputs": 1,
+      "placements": 132,
+      "strict_improvements": 130,
+      "tied": 2
+    },
+    "2": {
+      "current_deficit_max": 128,
+      "current_deficit_min": 0,
+      "degradations": 0,
+      "distinct_outputs": 65,
+      "grouped_deficit": 0,
+      "grouped_distinct_outputs": 1,
+      "placements": 8646,
+      "strict_improvements": 8640,
+      "tied": 6
+    }
+  },
+  "grid_sha256": "1d9129571c160baef30e689b7ea9944ced40ca363664f4cc1650e2de78fdea0a",
+  "scope": "independent integer model, no engine run",
+  "source_header_sha256": "4af53063dd77244cbdbc53d13ae0e073a899ba51360d9556b26a496e90b3d997",
+  "stored_input_sha256": "28d5fe342103d3d2841617ff0396c8736a5c300c6229b290c7df155b71b51167"
+}

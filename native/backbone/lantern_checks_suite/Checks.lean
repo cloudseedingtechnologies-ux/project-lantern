@@ -1,0 +1,138 @@
+import LanternCore
+import Checks.Roots
+import Checks.TrustAudit
+import Checks.Hypotheses
+import Checks.CorePath
+import Checks.ExportGraph
+
+/-!
+# Checks — Master Compile-Time Audit Driver for Project Lantern (`41` Public Flagships + `3` Private Helpers)
+
+Running `lake build` executes:
+  1. `#flagship` pinning on all 41 public standalone theorems across all 6 LanternCore modules
+     (plus 3 private helper theorems scanned module-wide by gates 3–5).
+  2. `#roots_guard` (Init-only zero-Mathlib isolation + lakefile.toml parity).
+  3. `#no_project_axioms` (zero custom `axiom` declarations).
+  4. `#axiom_scan` (ceiling `[propext, Classical.choice, Quot.sound]`, zero `sorryAx`/`native_decide`)
+     + `#axiom_scan_constructive_modules` (4/6 modules strictly ZERO `Classical.choice`!).
+  5. `#trust_escape_scan` (module-root filtered, catches `unsafe`, `opaque`/`partial`, `@[implemented_by]`,
+     `@[extern]`, `@[csimp]`).
+  6. `#hypothesis_scan` (`whnfR`-normalized + bundled-struct unpacking).
+  7. `#core_path_guard` (strict `LanternCore.*` closure).
+  8. `#export_formal_graph "formal_checks_graph.json"` (direct compiler export for Evidence Engine v2.1).
+  9. `Checks.GateTests` (negative self-tests proving our gates actively refuse violations!).
+-/
+
+-- ============================================================================
+-- 1. Register ALL 41 Public LanternCore Flagship Theorems
+--    (3 private helper theorems — `sq_kink_id`, `mul_lt_mul_nonneg`, `sq_lt_sq_nonneg` —
+--     are scanned module-wide by `#no_project_axioms`, `#axiom_scan`, and `#trust_escape_scan`.)
+-- ============================================================================
+
+-- Module 1: LanternCore.Build5Soundness (16 theorems)
+#flagship LanternBuild5Soundness.exact_11E_gate_sufficiency
+#flagship LanternBuild5Soundness.exact_general_tau_gate_sufficiency
+#flagship LanternBuild5Soundness.naive_10E_gate_unsound
+#flagship LanternBuild5Soundness.absInt_nonneg
+#flagship LanternBuild5Soundness.absInt_triangle
+#flagship LanternBuild5Soundness.absInt_mul
+#flagship LanternBuild5Soundness.c2_interval_pivot_distance_bound
+#flagship LanternBuild5Soundness.c2_pivot_shift_identity
+#flagship LanternBuild5Soundness.page_pivot_identity
+#flagship LanternBuild5Soundness.page_dev_bound
+#flagship LanternBuild5Soundness.c2_zero_mean_omission_bound
+#flagship LanternBuild5Soundness.common_shift_dd_enclosure
+#flagship LanternBuild5Soundness.exact_zero_nonzero_target_impossible
+#flagship LanternBuild5Soundness.outward_ratio_enclosure
+#flagship LanternBuild5Soundness.two_stage_c2_budget_composition
+#flagship LanternBuild5Soundness.c2_scale_homogeneity
+
+-- Module 2: LanternCore.V724Soundness (4 public flagships + 1 private helper)
+#flagship LanternV724Soundness.exact_99_100_10_equivalence
+#flagship LanternV724Soundness.dual_c2_cauchy_schwarz_min_bound
+#flagship LanternV724Soundness.moment_l2_ball_clamp_soundness
+#flagship LanternV724Soundness.o_gd_projection_kink_bound
+
+-- Module 3: LanternCore.V7241Spectral (2 public flagships + 2 private helpers)
+#flagship LanternV7241Spectral.pow8_spectral_upper_bound
+#flagship LanternV7241Spectral.dual_c2_spectral_min_soundness
+
+-- Module 4: LanternCore.V725AffineMultiAnchor (4 theorems)
+#flagship LanternV725AffineMultiAnchor.astra_v24_joint_ellipse_cs
+#flagship LanternV725AffineMultiAnchor.astra_v24_affine_10pct_exact_fraction
+#flagship LanternV725AffineMultiAnchor.astra_v25_multi_anchor_selection_soundness
+#flagship LanternV725AffineMultiAnchor.exact_centroid_2m149_grid_monotonicity
+
+-- Module 5: LanternCore.V726V28Proofs (7 theorems)
+#flagship LanternV726V28Proofs.v27_boundary_identity_11
+#flagship LanternV726V28Proofs.v27_boundary_identity_9
+#flagship LanternV726V28Proofs.v28_unimodular_farey_min_denom
+#flagship LanternV726V28Proofs.v28_abel_prefix_nonneg
+#flagship LanternV726V28Proofs.v28_abel_prefix_ge_zero
+#flagship LanternV726V28Proofs.v28_simplex_convex_cone_soundness
+#flagship LanternV726V28Proofs.v26_billion_anchor_2term_remainder_bound
+
+-- Module 6: LanternCore.V727V210V211Proofs (8 theorems)
+#flagship LanternV727V210V211Proofs.v210_split_weight_high_sign_sound
+#flagship LanternV727V210V211Proofs.v210_split_weight_full_sign_sound
+#flagship LanternV727V210V211Proofs.v210_exact_square_impossibility
+#flagship LanternV727V210V211Proofs.v210_cofactor_positivity
+#flagship LanternV727V210V211Proofs.v211_pow2_horner_eliminates_65th_division
+#flagship LanternV727V210V211Proofs.v211_m70_slack_check
+#flagship LanternV727V210V211Proofs.v211_m94_slack_check
+#flagship LanternV727V210V211Proofs.v211_barrett_const_div_exact
+
+-- ============================================================================
+-- 2. Execute All 7 Compile-Time Meta-Audit Gates & Export JSON for EE v2.1
+-- ============================================================================
+
+#roots_guard
+#no_project_axioms
+#axiom_scan
+#axiom_scan_constructive_modules
+#trust_escape_scan
+#hypothesis_scan
+#core_path_guard
+#export_formal_graph "formal_checks_graph.json"
+
+-- ============================================================================
+-- 3. Negative Self-Tests (`Checks.GateTests` — "The Gates Actively Refuse!")
+-- ============================================================================
+namespace Checks.GateTests
+
+open Lean Elab Command
+
+-- Synthetic secret predicate + transparent `abbrev` alias to test Hardening #4 (`whnfR`)!
+def SecretOraclePremise (n : Nat) : Prop := n = n
+abbrev InnocentAlias (n : Nat) : Prop := SecretOraclePremise n
+theorem aliased_sneak (n : Nat) (_h : InnocentAlias n) : n = n := rfl
+
+-- Verify pure gate functions catch synthetic violations right inside `lake build`!
+run_cmd do
+  let env ← getEnv
+  -- Test 1: Hardening #4 (`whnfR`) MUST peel `InnocentAlias` and expose unregistered `SecretOraclePremise`!
+  let heads ← liftTermElabM <| Checks.Hypotheses.collectFlagshipHeads ``aliased_sneak
+  let unreg := Checks.Hypotheses.unregisteredIn #[] heads
+  if !unreg.contains ``SecretOraclePremise then
+    throwError "GateTest 1 FAILED: whnfR did not expose SecretOraclePremise behind InnocentAlias! got={heads.toList}"
+
+  -- Test 2: Constructive axiom ceiling MUST actively catch the 3 historical `Classical.choice` theorems!
+  let choiceBad ← Checks.TrustAudit.mathAxiomViolationsM Checks.TrustAudit.constructiveAllowedAxioms none
+  if !choiceBad.any (fun p => p.1 == ``LanternBuild5Soundness.c2_zero_mean_omission_bound && p.2 == ``Classical.choice) then
+    throwError "GateTest 2 FAILED: constructive axiom scanner did not flag Classical.choice on c2_zero_mean_omission_bound!"
+
+  -- Test 3: `corePathViolations` MUST catch `Checks.Roots` if passed as a headline module!
+  let badCore := Checks.CorePath.corePathViolations env #[`Checks.Roots]
+  if !badCore.contains `Checks.Roots then
+    throwError "GateTest 3 FAILED: corePathViolations failed to flag Checks.Roots outside LanternCore!"
+
+  -- Test 4: Hardening #1 — verify `ownedByMathModule` rejects `Checks.Roots` by MODULE root,
+  --         while accepting `LanternCore` theorems strictly by MODULE root!
+  if Checks.TrustAudit.ownedByMathModule env ``Checks.Roots.projectRoots then
+    throwError "GateTest 4a FAILED: ownedByMathModule misclassified Checks.Roots!"
+  if !Checks.TrustAudit.ownedByMathModule env ``LanternV727V210V211Proofs.v211_barrett_const_div_exact then
+    throwError "GateTest 4b FAILED: ownedByMathModule missed LanternCore theorem!"
+
+  logInfo "GateTests OK: 4/4 negative self-tests actively refused synthetic violations (whnfR alias, Classical.choice detector, core-path escape, module-root ownership)"
+
+end Checks.GateTests

@@ -1,0 +1,46 @@
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\DD}{\overline D}
+\newcommand{\NN}{\overline N}
+\newcommand{\cp}{\mathcal C}
+\newcommand{\RN}{\operatorname{RN}}
+\newcommand{\V}{\mathcal V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\bit}{\operatorname{bitlen}}
+\newcommand{\gapline}{\vfil{\color[gray]{.71}\hrule height .38pt}\vfil}
+\newcommand{\row}[1]{\setbox0=\hbox{$\displaystyle #1$}\ifdim\wd0>\linewidth\errmessage{Equation too wide}\fi\hbox to\linewidth{\hfil\box0\hfil}\vfil}
+\newcommand{\hero}[1]{{\fontsize{14.4}{17}\selectfont\row{#1}}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-2pt\relax{\offinterlineskip
+\fontsize{11.8}{14}\selectfont\vfil
+\newcommand{\bfq}{\mathrm{BF16}}
+\hero{t=\frac{|T|}{2^{149}}\in[0,1],\quad X=e^t,\quad Y=\frac{N(X)}{D(X)},\quad Z=2^{133}z,\quad z\in(\FF_{\bfq}\cap[-1,1])^{64},\quad\varepsilon=\frac1{10}}
+\hero{P_Z(X)=\n{N(X)}_2^2-100\n{N(X)-D(X)Z}_2^2\ge0\quad\iff\quad10\n{Y-Z}_2\le\n Y_2}
+\hero{t=1,\quad K=\lfloor2^{200}e\rfloor,\qquad K<2^{200}\frac pq<2^{200}e<2^{200}\frac rs<K+1,\qquad \frac rs-\frac pq=\frac1{qs}<2^{-316}}
+\gapline
+\row{(D_j,N_j)=\sum_{\tilde b_i=j}c_i2^{144+a_i}(1,2^{133}v_i),\quad\tilde b_i=b_i{\bf1}_{T\ge0}+(6-b_i){\bf1}_{T<0},\quad(D,N)(x)=\sum_{j=0}^6(D_j,N_j)x^j,\quad y=2^{-133}Y}
+\row{A_n(x)=\sum_{j=0}^n\frac{(2n-j)!}{j!(n-j)!}x^j,\quad B_n(x)=A_n(-x),\quad (-1)^n\big(e^x B_n(x)-A_n(x)\big)=\frac1{n!}\int_0^x e^u u^n(x-u)^n\,du>0\quad(0<x\le1)}
+\row{(A_{29}(1),B_{29}(1))=(r,s),\quad (A_{30}(1),B_{30}(1))=2(p,q)+101(r,s),\quad rq-ps=1,\quad 0<q,s\le2^{160}<q+s}
+\row{\forall j\in\{0,\ldots,314\},\qquad \left\lfloor2^j\frac pq\right\rfloor=\lfloor2^je\rfloor=\left\lceil2^j\frac rs\right\rceil-1,\qquad \left\lfloor2^{315}\frac pq\right\rfloor=\left\lceil2^{315}\frac rs\right\rceil-2}
+\row{x(w)=\frac{p+rw}{q+sw},\quad C_{kj}=[w^k](p+rw)^j(q+sw)^{6-j},\quad(D'_k,N'_k)=\sum_{j=0}^6 C_{kj}(D_j,N_j),\quad w\ge0}
+\row{\min_{0\le k\le6}\left(\n{N'_k}_2^2-100\n{N'_k-D'_kZ}_2^2\right)\ge0\ \Longrightarrow\ \forall x\in[p/q,r/s],\quad \n{99N(x)-100D(x)Z}_2\le10D(x)\n Z_2}
+\gapline
+\row{S=2^{963},\quad c_k=\left\lfloor\frac{S}{4096^k k!}\right\rfloor,\quad h_{58}=c_{58},\quad h_k=c_k+\lfloor t h_{k+1}\rfloor\ (k=57,\ldots,0),\qquad F(h)=\lfloor h^2/S\rfloor}
+\row{L_0=S,\quad L_1=F^{\circ12}(h_0),\quad L_j=\lfloor L_1 L_{j-1}/S\rfloor\ (2\le j\le6),\quad d=2^{25}{\bf1}_{0<t\le5/8}+2^{32}{\bf1}_{5/8<t\le1}}
+\hero{0\le SX^j-L_j,\quad \sum_{j=1}^6(SX^j-L_j)\le d\quad\Longrightarrow\quad S(1,X,\ldots,X^6)\in\operatorname{conv}\big(\{L\}\cup\{L+d e_i\}_{i=1}^6\big)}
+\row{z=\RN_{\bfq}\!\left(2^{-133}\frac{\sum_jL_jN_j}{\sum_jL_jD_j}\right),\quad u_i=100\langle N_i,Z\rangle-50D_i\n Z_2^2,\quad G_{ij}=-99\langle N_i,N_j\rangle+D_i u_j+D_j u_i}
+\row{v=GL,\quad m=L^\top v,\quad C_\triangle=\min\big(\{m\}\cup\{m+2dv_i+d^2G_{ii}\}_{i=1}^6\big)}
+\gapline
+\row{f_k=\sum_{i+j=k}G_{ij},\qquad P_Z(x)=\sum_{k=0}^{12} f_k x^k,\qquad b_j=\sum_{k=j}^{12}\binom kj f_k,\qquad s_j=\sum_{i=0}^j2^i b_i,\quad \rho=\frac{X-1}2\in[0,1)}
+\hero{P_Z(X)=(1-\rho)\sum_{j=0}^{11}s_j\rho^j+s_{12}\rho^{12},\qquad \left(\min_j s_j\ge0\ \lor\ C_\triangle\ge0\right)\Longrightarrow P_Z(X)\ge0}
+\row{y\ne0,\quad\min_{z'\in\FF_{\bfq}^{64}}\n{z'-y}_2\le(10^{-1}-2^{-792})\n y_2\quad\Longrightarrow\quad C_\triangle\ge0\quad\Longrightarrow\quad 10\n{z-y}_2\le\n y_2}
+\vfil}
+\end{document}

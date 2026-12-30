@@ -1,0 +1,224 @@
+{
+  "mission": "Project Lantern V72.7 \u2014 Colab Ultra Mission (3): GPU Exact Sealer + Real Qwen/Qwen2.5-3B-Instruct (D=128)",
+  "run_utc": "20261228T100830Z",
+  "model_id": "Qwen/Qwen2.5-3B-Instruct",
+  "model_label": "Qwen2_5_3B",
+  "gpu": "Tesla T4",
+  "sm_arch": "sm_75",
+  "vram_mib": 15360,
+  "cpu_count": 8,
+  "nvcc": "Build cuda_13.0.r13.0/compiler.36424714_0",
+  "pinned_v72_7_zip": "Lantern_V72_7_GpuExactSealer_V211Audit_2026-12-28.zip",
+  "pinned_v72_7_sha256": "3cb9f5505069ffdf3f2e4164c8ce21da73efcaa27cbfe111e94a13bf25cb1802",
+  "real_v72_gate": "HOLD (external_observer_custody = MISSING_PENDING_EXTERNAL_CUSTODY)",
+  "zero_407_verified": true,
+  "d128_zero_spill_kernels": "14/14",
+  "d128_gpu_centroid_audit_all_pass": true,
+  "d128_g1_multi_arch_parity_digest": "c098c9718d26638f",
+  "d128_sanitizer": {
+    "available": true,
+    "tools": {
+      "memcheck": {
+        "returncode": 0,
+        "clean": true
+      },
+      "initcheck": {
+        "returncode": 0,
+        "clean": true
+      },
+      "racecheck": {
+        "returncode": 0,
+        "clean": true
+      }
+    }
+  },
+  "live_colab_gpu_seal_bench": {
+    "mode": "gpu_seal_bench_v72_7_D128",
+    "gpu": "Tesla T4",
+    "file": "/content/work_v72_7_m3/rkv/qwen2_5-3b-instruct_needle_haystack_T32772_L17.rkv",
+    "T": 32772,
+    "H_q": 16,
+    "H_kv": 2,
+    "D": 128,
+    "total_cold_pages": 510,
+    "cpu_omp_seal_ms": 15069.4,
+    "gpu_full_seal_p50_ms": 37.7066,
+    "gpu_full_seal_p95_ms": 41.2624,
+    "gpu_full_seal_p99_ms": 41.2624,
+    "gpu_h2d_plus_seal_p50_ms": 44.7751,
+    "gpu_inc1_page_seal_p50_ms": 1.20371,
+    "gpu_inc1_page_seal_p99_ms": 1.26557,
+    "speedup_gpu_vs_cpu_omp": 399.65,
+    "centroid_c_v_bitexact_pages": "510/510",
+    "k8_packed_bitexact_words": "2085447/2088960",
+    "sigma_v_gpu_over_cpu_mean_ratio": 0.929153,
+    "sigma_v_gpu_over_cpu_max_ratio": 0.956007,
+    "sigma_v_gpu_tighter_or_equal_pages": "510/510",
+    "k8_digest_hex": "9bc4f9eaa261d2b9",
+    "meta_digest_hex": "c5a7784409a6872d"
+  },
+  "real_d128_L_n_scaling": {
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "model_label": "Qwen2_5_3B",
+    "gpu": "Tesla T4",
+    "sm_arch": "sm_75",
+    "seal_mode": "gpu",
+    "total_heads": 320,
+    "total_sound_violations": 0,
+    "total_refused": 0,
+    "max_true_rel_err": 0.057987,
+    "rollup_digests": {
+      "le32k_cross_gpu_digest_hex": "e28df48b7c14f0c6"
+    },
+    "L_n_table": [
+      {
+        "T": 4100,
+        "layers": 5,
+        "heads": 80,
+        "B_seq": 16,
+        "tiers": {
+          "S0": 17,
+          "S1": 62,
+          "T15_GPU": 1,
+          "T2_GPU": 0,
+          "REF": 0
+        },
+        "fallback_rate_pct": 1.25,
+        "C_update_gpu_seal_ms_mean": 5.231,
+        "C_arith_dense_p50_ms": 1.115,
+        "C_arith_lantern_p50_ms": 1.614,
+        "speedup_vs_dense": 0.691,
+        "amortization_batched_calls": null,
+        "cold_head_skip_pct": 69.96,
+        "cold_kv_skip_pct": 17.1,
+        "exact_untouched_pages": "52/320",
+        "exact_untouched_pct": 16.25,
+        "max_true_rel_err": 0.0487,
+        "sound_violations": 0
+      },
+      {
+        "T": 8196,
+        "layers": 5,
+        "heads": 80,
+        "B_seq": 16,
+        "tiers": {
+          "S0": 16,
+          "S1": 63,
+          "T15_GPU": 1,
+          "T2_GPU": 0,
+          "REF": 0
+        },
+        "fallback_rate_pct": 1.25,
+        "C_update_gpu_seal_ms_mean": 13.04,
+        "C_arith_dense_p50_ms": 3.178,
+        "C_arith_lantern_p50_ms": 3.287,
+        "speedup_vs_dense": 0.967,
+        "amortization_batched_calls": null,
+        "cold_head_skip_pct": 70.89,
+        "cold_kv_skip_pct": 15.87,
+        "exact_untouched_pages": "96/640",
+        "exact_untouched_pct": 15.0,
+        "max_true_rel_err": 0.05298,
+        "sound_violations": 0
+      },
+      {
+        "T": 16388,
+        "layers": 5,
+        "heads": 80,
+        "B_seq": 16,
+        "tiers": {
+          "S0": 12,
+          "S1": 65,
+          "T15_GPU": 3,
+          "T2_GPU": 0,
+          "REF": 0
+        },
+        "fallback_rate_pct": 3.75,
+        "C_update_gpu_seal_ms_mean": 17.114,
+        "C_arith_dense_p50_ms": 9.128,
+        "C_arith_lantern_p50_ms": 6.38,
+        "speedup_vs_dense": 1.431,
+        "amortization_batched_calls": 6.23,
+        "cold_head_skip_pct": 70.98,
+        "cold_kv_skip_pct": 21.18,
+        "exact_untouched_pages": "223/1280",
+        "exact_untouched_pct": 17.42,
+        "max_true_rel_err": 0.05799,
+        "sound_violations": 0
+      },
+      {
+        "T": 32772,
+        "layers": 5,
+        "heads": 80,
+        "B_seq": 16,
+        "tiers": {
+          "S0": 11,
+          "S1": 64,
+          "T15_GPU": 5,
+          "T2_GPU": 0,
+          "REF": 0
+        },
+        "fallback_rate_pct": 6.25,
+        "C_update_gpu_seal_ms_mean": 29.828,
+        "C_arith_dense_p50_ms": 18.332,
+        "C_arith_lantern_p50_ms": 12.373,
+        "speedup_vs_dense": 1.482,
+        "amortization_batched_calls": 5.01,
+        "cold_head_skip_pct": 71.84,
+        "cold_kv_skip_pct": 28.47,
+        "exact_untouched_pages": "584/2560",
+        "exact_untouched_pct": 22.81,
+        "max_true_rel_err": 0.05193,
+        "sound_violations": 0
+      }
+    ]
+  },
+  "fp64_v26exp_vs_taylor_ab": {
+    "real_escalated_layer": {
+      "file": "qwen2_5-3b-instruct_needle_haystack_T32772_L17.rkv",
+      "T": 32772,
+      "t2_gpu_heads": 3,
+      "taylor_17term_p50_ms": 452.135,
+      "v26_5table_p50_ms": 447.208,
+      "speedup_v26_vs_taylor": 1.011,
+      "taylor_digest": "3b112ac7367c42df",
+      "v26_digest": "3b112ac7367c42df",
+      "bit_exact_between_exp_modes": true,
+      "sound_violations": 0
+    },
+    "real_32772_L00_q3p5x_fp64_stress": {
+      "file": "stress_q3p5x_qwen2_5-3b-instruct_T32772_L00.rkv",
+      "T": 32772,
+      "t2_gpu_heads": 1,
+      "taylor_17term_p50_ms": 227.356,
+      "v26_5table_p50_ms": 225.638,
+      "speedup_v26_vs_taylor": 1.0076,
+      "taylor_digest": "a9e3c5fb770a05df",
+      "v26_digest": "a9e3c5fb770a05df",
+      "bit_exact_between_exp_modes": true,
+      "sound_violations": 0
+    }
+  },
+  "real_d128_v26_affine_rope_study": {
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "model_label": "Qwen2_5_3B",
+    "s_star": 0.76618,
+    "regimes": {
+      "next_step_plus1_rope": {
+        "evaluated_heads": 30,
+        "pct_within_10pct_rel_err": 10.0,
+        "pct_in_astra_max_abs_t_le_1": 0.0,
+        "pct_passing_astra_K4_cert": 0.0,
+        "median_rel_err": 0.45487,
+        "median_max_abs_t": 5.2332,
+        "median_c_over_sigma": 0.951
+      },
+      "per_page_local_kcenter": {
+        "sampled_cold_pages": 710,
+        "pct_pages_with_max_abs_t_le_1": 0.0,
+        "median_page_max_abs_t": 5.205,
+        "p90_page_max_abs_t": 7.995
+      }
+    }
+  }
+}

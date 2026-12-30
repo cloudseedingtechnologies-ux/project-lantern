@@ -1,0 +1,40 @@
+{
+  "addendum": {
+    "count": 132,
+    "manifest_sha256": "3829ec28acc19c28e743ebd9f72a0bc881e5c3ac0e969777b3eeffbf7a58b771"
+  },
+  "history": false,
+  "parent": {
+    "count": 422,
+    "manifest_sha256": "31835e96eb9ed44f665c82953f0bfaf1b3e7837d137623029978fdcd5166ed8d"
+  },
+  "performance": "record identity only, measured times vary",
+  "python": "3.12.16",
+  "scope": "full",
+  "stages": {
+    "check": "d2ceeb08288c7d588c2705a3d2bda5cb39232e3c46c5d27982aa7c4be91bf3a2",
+    "contact/audit": "01a6d22b9ce664ea502317fc495fa4ba4844aab368fd0589f8f6432ec898c832",
+    "contact/check_shapes": "4fad677c1786c6658e9a7a4b80259adf882537024ccac5d73acbf0ccc4137639",
+    "contact/compare": "cdd8217317582810deb9b4a40b5a329b8da257a87928980d01f51b8490dd53dc",
+    "contact/controls": "34171809a6a1fb2ff2236bbc15750b379aab90b4f5f13e000aa30924684ca01b",
+    "contact/f_check": "fc08b8b4504fd9aebdd71c1a88497caad4449105267959aaaba76bdfc862cd62",
+    "contact/kernel_check": "61d3750cbde89b835af8a03350c599d16d5dd660ecd4ed0585df604092172c77",
+    "contact/pairs": "a77719bda55bf1d3e6274ce11de6ba57345b41c6f5e37ea300647e905f1375f0",
+    "contact/pressure": "21008bebebf2173f1d96236be57898f8c4d31ff3af8aad8d7482660b56dd133d",
+    "contact/square_check": "a600729f257b8da21ed8b64c9fe8ae882b22b830c44cb909d5aa79c61894747e",
+    "inspect_edges": "9047ef69cae9286f5668a4eba003a835a01cace404ed776845928983dbd3220c",
+    "kernel-review/verify": "98218d11a09c29d9ffd01161433f555c65ecb088e5affa8feaba643d750fc938",
+    "matched": "7cc438af10b650e4defcec5b456a3b491fdc7df5c5d2910b4ebfccfb3d9a88c8",
+    "panel/run": "d202827cc5d0bedcb3fc77e05871f356b58d1853a2f1b8e8bf91f4003677ccc6",
+    "rank-audit/determinants": "058d0f4767df9da75d015963b908ce30cd2250184377c8ee83cc71fd2cefd771",
+    "rank-audit/verify": "66688f3f592a18e1472dbd245e3d16c9d0567cc16d3c7a95f2bf964ad146e73f",
+    "rank/exercise": "0df49673d3f20b446a2ae10de715c1b0d46f9683769388cb0e0106c1568fc904",
+    "rank/range": "9a6caadc622b61c879d8bfe94988dc345ca07a5539a2a92ba7796da184ee503f",
+    "rank/swap": "480375d618dcf06922e67dd2e2b880ca0d4bdc16fe7376ba8db88f6fc91f4f1d",
+    "refine": "1b03a226a6095793b417c6942198d0f480f2adcd37ba29524e2d875111399bb5",
+    "regions": "3a55ce9a137312b162186cc3135318259feb685bea3d26e0587d0d5adc4cf9b1",
+    "step": "207f50517962db857a8db08011456face6e2dd79e0634d00449500edaec9e10b",
+    "verify_math": "41bf1b1c0867985459280cb2326caac6afbc0b15c22afb72dbba735b3eaab822"
+  },
+  "status": "PASS"
+}

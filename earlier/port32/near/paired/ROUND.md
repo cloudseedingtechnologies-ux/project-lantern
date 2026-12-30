@@ -1,0 +1,3 @@
+# Round32
+
+One variant of BEAM.md. For a high ordinary address keep the same fields, sign and midpoint error radius. Use initial H from Beam32. Set m_i = floor((M_i + 2^(H-1))/2^H). If any m_i equals 128, increase H by one and recompute all magnitudes. The largest new magnitude is then 64. Store signed magnitude, representing any zero field with the original sign bit. Decode the center magnitude m_i * 2^H. Everything else including H=0, proofs and cost policy stays the same. This avoids a systematic half-cell offset on exact high grid points. No claim of always matching the true nearest words.

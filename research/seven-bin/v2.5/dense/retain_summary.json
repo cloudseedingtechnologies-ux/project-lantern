@@ -1,0 +1,23 @@
+{
+ "additional_row_bytes": 3312,
+ "attempts": 140,
+ "cold_radius": 293835,
+ "counts": {
+  "0": 0,
+  "8": 2,
+  "16": 14,
+  "24": 41,
+  "32": 92,
+  "40": 132,
+  "48": 140
+ },
+ "fraction_bits": 20,
+ "grade": "post_hoc_original_proposal",
+ "minimum_slack": 6185726062485645756,
+ "passed": 140,
+ "records_sha256": "9604373a753ff66040290069898c4588d4228011f81bfa8eec8f7fb36e4b668f",
+ "source_sha256": "a45bae689ad88c79c1fd1cd04221f89ab7d7ddd1556058e835b2fbe2b2c66b5b",
+ "table_bytes_at_u32": 516,
+ "threshold": "1/10",
+ "worst_certificate_load_ppm": 774300
+}

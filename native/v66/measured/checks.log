@@ -1,0 +1,132 @@
+Clean replay in new work directory. Terminal timings vary.
+pages 72 correction range 2413 3183
+Q48 gap tests 3010 max width in units 29
+carry tests 89
+zero signs and constant rows exact, invalid numbers rejected
+consumed corruption rejects 60 unused ignored 84
+exact grid 58653 feasible 15771 rescued vs M/L 13590 Q3 needs recheck 1026
+heads checked 216 changed group levels 0
+prefix layout trials 1404
+checked shifted heads 180
+exact cancellation abstains
+runs 108 negative controls 558
+0b8f813154ac72c4314518e972ec84e529d405ef5813e4b23dac90cdc38e7847  debug.txt
+witness bracket 8679/65536 10849/81920 0.1324310302734375 0.13243408203125
+synthetic grid {'YES': 296, 'midpoint': 283, 'NO': 82, 'angular wins': 4}
+rounded archive stress 432 {'YES': 403, 'midpoint': 403, 'nominal_or_midpoint': 403, 'nominal': 395, 'NO': 29, 'rescued_nominal': 8, 'no_scalar': 1}
+angular examples [(0, 1, 2, '3/4', 'YES', 0, 1)]
+inputs.npz: OK
+Designs by budget {16: 1, 19: 8, 20: 6, 21: 13, 22: 13, 23: 13, 24: 6, 25: 1}
+Groups 18 nonzero outcomes 868 FP64 max mean error below 1e-10 True
+blocks mode, rel_RMSE_pct, MSE, MSE_cap, center_eligibility_10pct, worst_case_seen_relative_pct
+16 fixed 19.231 0.18343248 1.0671366 5.56 84.141
+16 uniform 39.321 2.3994746 13.979674 5.56 147.199
+16 caps 22.288 0.441308 9.4227968 5.56 275.231
+19 fixed 3.137 0.0058261997 0.078334648 61.11 11.128
+19 uniform 12.568 0.29578681 1.5560893 10.19 53.954
+19 caps 8.223 0.065058508 1.0621904 12.41 59.315
+20 fixed 1.866 0.0014280752 0.026003401 72.22 6.541
+20 uniform 15.586 0.741491 2.2143686 12.50 47.062
+20 caps 7.720 0.046231115 0.79426559 20.92 145.695
+21 fixed 0.454 0.00011283532 0.0038957708 100.00 1.069
+21 uniform 4.714 0.054072736 0.28439264 53.70 13.086
+21 caps 3.785 0.012366451 0.17216902 59.68 53.218
+22 fixed 0.367 3.7413072e-05 0.0013983636 100.00 1.259
+22 uniform 3.271 0.04425541 0.081267665 94.44 13.168
+22 caps 0.774 0.00052121182 0.0063015003 99.92 15.403
+23 fixed 0.206 1.6692434e-05 0.00049734055 100.00 0.715
+23 uniform 0.748 0.0020506538 0.0053914864 100.00 2.890
+23 caps 0.308 0.0001012821 0.0018488955 100.00 3.179
+24 fixed 0.102 6.3212029e-06 0.00010915195 100.00 0.257
+24 uniform 0.188 3.4500428e-05 0.0005726324 100.00 0.483
+24 caps 0.176 1.6734415e-05 0.00049374878 100.00 0.652
+25 fixed 0.000 0 0 100.00 0.000
+Blocks, mode, relative RMS percent, stacked MSE, worst observed relative percent, outcomes
+19 prefix 3.7248 0.0092363786 14.0516 18
+19 uniform 14.9159 0.35834088 78.3994 126
+19 geometric 7.9623 0.083946541 46.1570 126
+19 minimax_peak 8.9719 0.1239505 32.1717 126
+20 prefix 1.1925 0.0017299821 3.0471 18
+20 uniform 7.7950 0.046479153 59.4175 108
+20 geometric 3.9198 0.014616766 27.6193 108
+20 minimax_peak 4.9073 0.020003708 21.4734 108
+21 prefix 0.5105 0.0003225738 1.0693 18
+21 uniform 2.4012 0.0065490616 11.7038 90
+21 geometric 1.5189 0.0026156071 8.9542 90
+21 minimax_peak 1.7426 0.0034271343 5.9979 90
+22 prefix 0.2209 7.2625378e-05 0.5566 18
+22 uniform 0.9035 0.0010376163 3.1683 72
+22 geometric 0.6698 0.0005466045 3.7083 72
+22 minimax_peak 0.7385 0.0006853089 2.5546 72
+23 prefix 0.1422 2.0480562e-05 0.4953 18
+23 uniform 0.3540 0.00013986863 1.3382 54
+23 geometric 0.3120 9.7427005e-05 1.4529 54
+23 minimax_peak 0.3269 0.00011511055 1.2153 54
+24 prefix 0.0520 3.3070733e-06 0.1232 18
+24 uniform 0.1412 1.8974052e-05 0.4564 36
+24 geometric 0.1181 1.4071009e-05 0.4850 36
+24 minimax_peak 0.1412 1.8974052e-05 0.4564 36
+0.05 370 380 370
+0.1 352 366 352
+0.15 343 355 343
+Exact signed corners 756
+sampling.csv stacked MSE better than uniform 109 of 126
+planes.csv stacked MSE better than uniform 108 of 108
+Sampling replay passed
+64 codec round trips, 64 truncated frames, 64 small destinations, 256 non-finite words checked
+96 palette round trips, 96 truncated and 96 overlong frames checked
+groups, exact-V bypasses, corruptions caught 54 9 245
+baseline model / packed pread / duplicate-aware pread 1055 947 911
+groups, exact-V bypasses, corruptions caught 54 9 266
+baseline model / packed pread / duplicate-aware pread 1055 1001 965
+raw 108 [1.17329688 2.38018672]
+palette 108 [2.93771875 6.98764531]
+arithmetic 108 [1266.246   3444.81695]
+heads tier mode n median_us p95_us blocks_per_nine
+1 warm dense 108 14.09 40.87 288
+1 warm full23 108 42.95 177.86 207
+1 warm rans 108 480.1 1735.81 131
+1 warm palette 108 346.07 1325.68 140
+1 warm taylor 108 598.92 1674.3 131
+1 cached dense 108 25.99 105.12 288
+1 cached full23 108 53.24 153.14 207
+1 cached rans 108 420.3 1194.22 131
+1 cached palette 108 334.1 991.71 140
+1 cached r0 108 430.52 1707.74 136
+1 cached r5 108 412.54 1001.52 144
+1 cached r8 108 412.7 1642.66 171
+1 cached p5 108 320.75 1122.99 153
+1 cached p8 108 327.74 873.02 180
+1 direct dense 108 407.8 1719.03 288
+1 direct full23 108 432.13 2093.27 207
+1 direct rans 108 1946.65 5139.63 131
+1 direct palette 108 2387.98 5694.18 140
+1 direct r0 108 1345.11 3755.53 136
+1 direct r5 108 1089.4 2842.61 144
+1 direct r8 108 1205.17 2875.32 171
+1 direct p5 108 910.5 3258.63 153
+1 direct p8 108 852.53 2293.06 180
+3 warm dense 108 22.18 50.93 288
+3 warm full23 108 51.8 265.28 207
+3 warm rans 108 1257.87 2736.51 142
+3 warm palette 108 1080.06 2025.66 151
+3 warm taylor 108 1467.85 3099.28 142
+3 cached dense 108 34.94 79.67 288
+3 cached full23 108 62.48 215.09 207
+3 cached rans 108 948.89 2400.15 142
+3 cached palette 108 878.01 2325.96 151
+3 cached r0 108 941.09 2180.41 146
+3 cached r5 108 944.5 2355.09 153
+3 cached r8 108 935.76 2045.73 171
+3 cached p5 108 859.21 1989.89 162
+3 cached p8 108 890.09 2570.74 180
+3 direct dense 108 388.72 1686.54 288
+3 direct full23 108 459.29 2001.61 207
+3 direct rans 108 2938.24 6257.18 142
+3 direct palette 108 2870.36 6877.47 151
+3 direct r0 108 2235.58 4967.2 146
+3 direct r5 108 2094.06 5347.64 153
+3 direct r8 108 1712.83 4654.69 171
+3 direct p5 108 1919.95 5010.8 162
+3 direct p8 108 1560.0 3253.4 180
+Lantern V66 replay passed

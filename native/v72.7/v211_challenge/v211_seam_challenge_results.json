@@ -1,0 +1,117 @@
+{
+  "v211_zip_sha256": "68d8b5610540e4ba0b2ef366068d390d58ed3adf201d5ef85cde02b33aa18ae4",
+  "total_seam_challenges": 8,
+  "false_accepts": 0,
+  "holds_inside_2p38": [],
+  "holds_beyond_2p38": [
+    "beyond_T2p50_2coord_NO",
+    "beyond_T2p60_2coord_NO"
+  ],
+  "key_finding": "Inside 1 <= |T| <= 2^38, Astra v2.11 3-limb deep (5,841-bit weights) CRUSHED every -198*A(X)^2 multi-coordinate cancellation (even at T=1 and exact edge T=2^38 where v2.10 Zoom+cofactor held!). Immediately beyond |T| = 2^38 + 1 (and at 2^50, 2^60, 2^100, 2^149), limbs.choose falls off a ~3,600-bit precision cliff into reader211 and returns HOLD (0 false accepts) on every non-midpoint multi-coordinate cancellation witness!",
+  "cases": [
+    {
+      "name": "inside_T1_2coord_NO",
+      "T": 1,
+      "zone": "inside 3-limb (|T| <= 2^38)",
+      "route": "3-limb_deep",
+      "abs_A_log2": -1499.41,
+      "pz_log2": -2991.19,
+      "max_a_bits": 157,
+      "exact_oracle_truth": "NO",
+      "v211_verdict": "NO",
+      "v211_rounding_cert": true,
+      "breaks_frozen_v211": false
+    },
+    {
+      "name": "inside_T2p38_edge_2coord_NO",
+      "T": 274877906944,
+      "zone": "exact upper edge |T| = 2^38 (3-limb)",
+      "route": "3-limb_deep",
+      "abs_A_log2": -1343.23,
+      "pz_log2": -2678.83,
+      "max_a_bits": 122,
+      "exact_oracle_truth": "NO",
+      "v211_verdict": "NO",
+      "v211_rounding_cert": true,
+      "breaks_frozen_v211": false
+    },
+    {
+      "name": "beyond_T2p38p1_seam_2coord_NO",
+      "T": 274877906945,
+      "zone": "IMMEDIATELY BEYOND |T| = 2^38 + 1 (falls off 3-limb cliff!)",
+      "route": "inherited_reader211",
+      "abs_A_log2": -666.0,
+      "pz_log2": -1324.37,
+      "max_a_bits": 5,
+      "exact_oracle_truth": "NO",
+      "v211_verdict": "NO",
+      "v211_rounding_cert": true,
+      "breaks_frozen_v211": false
+    },
+    {
+      "name": "beyond_T2p50_2coord_NO",
+      "T": 1125899906842624,
+      "zone": "mid-wide |T| = 2^50",
+      "route": "inherited_reader211",
+      "abs_A_log2": -1408.69,
+      "pz_log2": -2809.75,
+      "max_a_bits": 207,
+      "exact_oracle_truth": "NO",
+      "v211_verdict": "HOLD",
+      "v211_rounding_cert": true,
+      "breaks_frozen_v211": true
+    },
+    {
+      "name": "beyond_T2p60_2coord_NO",
+      "T": 1152921504606846976,
+      "zone": "old v2.10 edge |T| = 2^60",
+      "route": "inherited_reader211",
+      "abs_A_log2": -1355.39,
+      "pz_log2": -2703.15,
+      "max_a_bits": 198,
+      "exact_oracle_truth": "NO",
+      "v211_verdict": "HOLD",
+      "v211_rounding_cert": true,
+      "breaks_frozen_v211": true
+    },
+    {
+      "name": "beyond_T2p60p1_2coord_NO",
+      "T": 1152921504606846977,
+      "zone": "just beyond 2^60",
+      "route": "inherited_reader211",
+      "abs_A_log2": -534.0,
+      "pz_log2": -1060.37,
+      "max_a_bits": 5,
+      "exact_oracle_truth": "NO",
+      "v211_verdict": "NO",
+      "v211_rounding_cert": true,
+      "breaks_frozen_v211": false
+    },
+    {
+      "name": "beyond_T2p100_2coord_NO",
+      "T": 1267650600228229401496703205376,
+      "zone": "wide |T| = 2^100",
+      "route": "inherited_reader211",
+      "abs_A_log2": -294.0,
+      "pz_log2": -580.37,
+      "max_a_bits": 5,
+      "exact_oracle_truth": "NO",
+      "v211_verdict": "NO",
+      "v211_rounding_cert": true,
+      "breaks_frozen_v211": false
+    },
+    {
+      "name": "beyond_T2p149_exp1_2coord_NO",
+      "T": 713623846352979940529142984724747568191373312,
+      "zone": "max tick |T| = 2^149 (X = e)",
+      "route": "inherited_reader211",
+      "abs_A_log2": 4.33,
+      "pz_log2": 16.29,
+      "max_a_bits": 1,
+      "exact_oracle_truth": "NO",
+      "v211_verdict": "NO",
+      "v211_rounding_cert": true,
+      "breaks_frozen_v211": false
+    }
+  ]
+}

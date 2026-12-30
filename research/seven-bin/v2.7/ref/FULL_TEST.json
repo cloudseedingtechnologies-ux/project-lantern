@@ -1,0 +1,25 @@
+{
+  "classes": {
+    "levels": 32513,
+    "midpoints": 32512,
+    "raw_ties": 100
+  },
+  "composite_congruence": 230,
+  "invalid": 17,
+  "margins": {
+    "edge_cases": 6,
+    "raw_boundaries": 72
+  },
+  "polynomial": {
+    "exponential_enclosures": 117,
+    "extreme_cancellation_max_grid_exponents": {
+      "1": 384,
+      "2": 768,
+      "3": 1536,
+      "4": 1536,
+      "5": 1536,
+      "6": 3072
+    },
+    "packed_coefficients": 500
+  }
+}

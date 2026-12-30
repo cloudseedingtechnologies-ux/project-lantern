@@ -1,0 +1,48 @@
+{
+  "csv_sha256": "2c8202d1cb3efd2856934c003f24311f73048e50beefe35205669d18a55c0c0a",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "single_run": true,
+  "stages": {
+    "all/setup": {
+      "cpu_ns": 16174316,
+      "wall_ns": 16178117
+    },
+    "all/source_and_generation": {
+      "cpu_ns": 129669088,
+      "wall_ns": 129708737
+    },
+    "demand/oracle_numeric": {
+      "cpu_ns": 341202690,
+      "wall_ns": 341259352
+    },
+    "demand/oracle_raw": {
+      "cpu_ns": 128056040,
+      "wall_ns": 128022709
+    },
+    "demand/verifier_numeric": {
+      "cpu_ns": 781715192,
+      "wall_ns": 781538691
+    },
+    "demand/verifier_raw": {
+      "cpu_ns": 72385892,
+      "wall_ns": 72343422
+    },
+    "fresh/oracle_numeric": {
+      "cpu_ns": 202359148,
+      "wall_ns": 202442782
+    },
+    "fresh/oracle_raw": {
+      "cpu_ns": 67335701,
+      "wall_ns": 67312792
+    },
+    "fresh/verifier_numeric": {
+      "cpu_ns": 296552125,
+      "wall_ns": 297058508
+    },
+    "fresh/verifier_raw": {
+      "cpu_ns": 37458001,
+      "wall_ns": 37437363
+    }
+  }
+}

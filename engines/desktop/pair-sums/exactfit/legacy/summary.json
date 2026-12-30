@@ -1,0 +1,30 @@
+{
+  "counts": {
+    "MISS": 50,
+    "PASS": 1678
+  },
+  "d64_sha256": "b90edc8de2ba3c9cacaa061be420a6dfc11a826a8b875518b83101c56eaae074",
+  "decisions_sha256": "b2b0b7d9ac25614a9caef1a564dca7f5effcc843b926cb7ed699e39110854259",
+  "histogram": {
+    "0": 1520,
+    "1": 8,
+    "128": 20,
+    "16": 24,
+    "160": 5,
+    "192": 3,
+    "2": 7,
+    "256": 9,
+    "32": 44,
+    "320": 5,
+    "4": 10,
+    "48": 12,
+    "64": 10,
+    "8": 19,
+    "96": 32
+  },
+  "max_final": 320,
+  "proof_calls": 3170,
+  "records": 1728,
+  "sum_attempted": 44380,
+  "sum_final": 14134
+}

@@ -1,0 +1,193 @@
+{
+  "all_executions": {
+    "decisions": {
+      "IMPOSSIBLE": 219,
+      "YES": 5157
+    },
+    "distinct_wires": 64,
+    "peak": {
+      "attempts": 2,
+      "mul": 504,
+      "v": 22562,
+      "visits": 15,
+      "width": 994
+    },
+    "query_bytes": 140009808,
+    "query_credits": 99434795,
+    "rows": 5376,
+    "signed_deliveries": 5157
+  },
+  "changed_decisions": 0,
+  "changed_risk": 0,
+  "changed_words": 0,
+  "distinct": {
+    "decisions": {
+      "IMPOSSIBLE": 183,
+      "YES": 5065
+    },
+    "distinct_wires": 64,
+    "peak": {
+      "attempts": 2,
+      "mul": 504,
+      "v": 22562,
+      "visits": 15,
+      "width": 994
+    },
+    "query_bytes": 135921784,
+    "query_credits": 97148111,
+    "rows": 5248,
+    "signed_deliveries": 5065
+  },
+  "graded_against": "prior signed-word, risk, decision and query credits. No fresh oracle.",
+  "overlaps": 128,
+  "panels": {
+    "original": {
+      "decisions": {
+        "IMPOSSIBLE": 71,
+        "YES": 313
+      },
+      "distinct_wires": 24,
+      "peak": {
+        "attempts": 2,
+        "mul": 504,
+        "v": 20871,
+        "visits": 15,
+        "width": 994
+      },
+      "query_bytes": 12138518,
+      "query_credits": 6672189,
+      "rows": 384,
+      "signed_deliveries": 313
+    },
+    "repeat": {
+      "decisions": {
+        "IMPOSSIBLE": 1,
+        "YES": 127
+      },
+      "distinct_wires": 8,
+      "peak": {
+        "attempts": 1,
+        "mul": 424,
+        "v": 18508,
+        "visits": 10,
+        "width": 950
+      },
+      "query_bytes": 4090084,
+      "query_credits": 2295902,
+      "rows": 128,
+      "signed_deliveries": 127
+    },
+    "seeded": {
+      "decisions": {
+        "IMPOSSIBLE": 72,
+        "YES": 312
+      },
+      "distinct_wires": 24,
+      "peak": {
+        "attempts": 2,
+        "mul": 504,
+        "v": 20903,
+        "visits": 15,
+        "width": 994
+      },
+      "query_bytes": 12243289,
+      "query_credits": 6718938,
+      "rows": 384,
+      "signed_deliveries": 312
+    },
+    "seen": {
+      "decisions": {
+        "IMPOSSIBLE": 3,
+        "YES": 125
+      },
+      "distinct_wires": 8,
+      "peak": {
+        "attempts": 1,
+        "mul": 424,
+        "v": 18506,
+        "visits": 10,
+        "width": 949
+      },
+      "query_bytes": 4091572,
+      "query_credits": 2294757,
+      "rows": 128,
+      "signed_deliveries": 125
+    },
+    "sweep": {
+      "decisions": {
+        "IMPOSSIBLE": 72,
+        "YES": 4280
+      },
+      "distinct_wires": 8,
+      "peak": {
+        "attempts": 1,
+        "mul": 426,
+        "v": 22562,
+        "visits": 10,
+        "width": 958
+      },
+      "query_bytes": 107446345,
+      "query_credits": 81453009,
+      "rows": 4352,
+      "signed_deliveries": 4280
+    }
+  },
+  "prep_per_panel": {
+    "original": {
+      "bank": 939816,
+      "prep_reads": 1420288,
+      "setup": 3029570
+    },
+    "repeat": {
+      "bank": 112336,
+      "prep_reads": 819200,
+      "setup": 447353
+    },
+    "seeded": {
+      "bank": 939816,
+      "prep_reads": 1420288,
+      "setup": 3028018
+    },
+    "seen": {
+      "bank": 112336,
+      "prep_reads": 819200,
+      "setup": 446486
+    },
+    "sweep": {
+      "bank": 313272,
+      "prep_reads": 552960,
+      "setup": 940784
+    }
+  },
+  "raw_ledger_sha256": "14854dc533a17893be468d2d29382140f20ed465f963e71a4dda070a794c95e2",
+  "reader_sha256": "9421e2c28a58c3fd12ae72ca661104b4081738a5c35093e64bf7c93af0893178",
+  "reference_sha256": {
+    "original.csv": "cea99fc92defc84e9cab69c0f073201d4b6f6e7654d37d2395ed8a238754177c",
+    "repeat.csv": "3867ba35a99530a5b6ddfa2e5fcae3ae9bac4085b88e23d602d99e710b583816",
+    "seed.txt": "f9cc949fa81163a920bfea5fcc19a795ae65707eb942d9de742747d8edebc193",
+    "seed2.txt": "03293ca79483e07bbfa0b5ac277150e06610d98ef1793825267e528b620aa5c0",
+    "seeded.csv": "3c924f396558a1efb8452c7c6811f7cc76c135644c8057072762601b7153c37a",
+    "seen.csv": "40227ede953a1a3a8f1cd42d07e92041db4672aa58eadf58d3ade0757ec39ff9",
+    "sweep.csv.gz": "42b66d20232a88abe211064416495c28a7439ed738ecf1a51345a194f9df4d61",
+    "wires.xz": "f424d138090331a25d9cefe4764018daaaf3a6141dfd13d7a9ed514b1ee30266"
+  },
+  "status": "PASS",
+  "sweep_additional": {
+    "decisions": {
+      "IMPOSSIBLE": 36,
+      "YES": 4188
+    },
+    "distinct_wires": 8,
+    "peak": {
+      "attempts": 1,
+      "mul": 425,
+      "v": 22562,
+      "visits": 10,
+      "width": 958
+    },
+    "query_bytes": 103358321,
+    "query_credits": 79166325,
+    "rows": 4224,
+    "signed_deliveries": 4188
+  }
+}

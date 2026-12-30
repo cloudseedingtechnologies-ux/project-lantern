@@ -1,0 +1,92 @@
+{
+  "all_pass": true,
+  "controls": [
+    {
+      "detail": "circular=['c_cyc_a', 'c_cyc_b', 'c_self'], core=['c_good']",
+      "id": "NC_EE01",
+      "name": "circularPart_and_core_salvage",
+      "pass": true
+    },
+    {
+      "detail": "shadowed_targets=['T1']",
+      "id": "NC_EE02",
+      "name": "global_shadowed_join",
+      "pass": true
+    },
+    {
+      "detail": "Clean individually; union triggers global equivocal collision.",
+      "id": "NC_EE03",
+      "name": "global_equivocal_collision_not_union_closed",
+      "pass": true
+    },
+    {
+      "detail": "Two distinct valid derivation routes stay 100% fault-free in Evidence.core.",
+      "id": "NC_EE04",
+      "name": "alternative_not_fault_positive_control",
+      "pass": true
+    },
+    {
+      "detail": "reasons={'c_lean': ['lean_sorryAx_in_every_route'], 'c_scope': ['scope_not_entailed_for_stronger']}",
+      "id": "NC_EE05",
+      "name": "unentailedPart_scope_and_sorryAx",
+      "pass": true
+    },
+    {
+      "detail": "ratio_429_109=0.745921 > ratio_529_209=0.604915 > 0 (clean 109/109 passes)",
+      "id": "NC_EE06",
+      "name": "inflatedPart_and_snapshot_anti_monotonicity",
+      "pass": true
+    },
+    {
+      "detail": "Shared lineage blocks; adding transitive child stays blocked (mono); genuinely disjoint arm clears.",
+      "id": "NC_EE07",
+      "name": "accommodatedPart_and_monotonicity",
+      "pass": true
+    },
+    {
+      "detail": "Empty falsifiers quarantined; non-empty falsifiers certified.",
+      "id": "NC_EE08",
+      "name": "sealedB_unfalsifiability_gate",
+      "pass": true
+    },
+    {
+      "detail": "core_roots=['clean_r'], salvaged=['c_salvaged']",
+      "id": "NC_EE09",
+      "name": "evidence_core_unique_greatest_fault_free_subset",
+      "pass": true
+    },
+    {
+      "detail": "alpha_matches=[{'eval_b_renamed.py', 'eval_a.py'}]",
+      "id": "NC_EE10",
+      "name": "alpha_renamed_ast_catches_renamed_evaluator",
+      "pass": true
+    },
+    {
+      "detail": "Changing + to - breaks AST hash match cleanly (zero false positive).",
+      "id": "NC_EE11",
+      "name": "alpha_renamed_ast_rejects_different_semantics",
+      "pass": true
+    },
+    {
+      "detail": "Clean chain passes; both Base-SHA mismatch and file tamper are refused.",
+      "id": "NC_EE12",
+      "name": "astralis_content_addressed_chain_tamper_detection",
+      "pass": true
+    },
+    {
+      "detail": "28/28 Astra v2.0 claims match baseline.json byte-for-byte.",
+      "id": "NC_EE13",
+      "name": "astra_v2_0_byte_exact_baseline_parity",
+      "pass": true
+    },
+    {
+      "detail": "faults=['unentailedPart', 'accommodatedPart'], status=QUARANTINED_ACCOMMODATED",
+      "id": "NC_EE14",
+      "name": "real_v72_hold_immune_to_internal_self_corroboration",
+      "pass": true
+    }
+  ],
+  "passed": 14,
+  "suite": "Evidence Engine v2.1 Positive & Negative Controls",
+  "total_controls": 14
+}

@@ -1,0 +1,20 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "energy_label": "GPU_BOARD_ONLY_NVIDIA_SMI_EXCLUDING_HOST_CPU",
+  "workload": "Qwen2.5-0.5B 32K 7-layer mean (B_seq=16, 224 heads/call)",
+  "sustained_run_telemetry": {
+    "duration_s": 3.6731,
+    "avg_board_watts": 255.24,
+    "total_board_joules": 937.51,
+    "max_temp_c": 59.84,
+    "n_samples": 50
+  },
+  "dense_fast_p50_ms_mean": 1.4581,
+  "v72_3_p50_ms_mean": 0.8989,
+  "hbm_speedup_mean_7layers": 1.622,
+  "heads_per_call": 224,
+  "dense_throughput_heads_per_s": 153626.2,
+  "v72_3_throughput_heads_per_s": 249202.6,
+  "est_dense_mj_per_head_at_avg_w": 1.6614,
+  "est_v72_3_mj_per_head_at_avg_w": 1.0242
+}

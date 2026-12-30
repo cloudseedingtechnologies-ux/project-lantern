@@ -1,0 +1,285 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.7in,paperheight=10.45in,top=.87in,bottom=.86in,left=.72in,right=.72in,headheight=16pt,headsep=15pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{navy}{HTML}{162B3A}
+\definecolor{dim}{HTML}{496271}
+\definecolor{light}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Fixed-cost polynomial signs},pdfauthor={Constellation Crew}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{teal}PROJECT LANTERN\enspace / \enspace V2.9}
+\fancyhead[R]{\sffamily\footnotesize\color{dim}THEORY NOTE\enspace / \enspace 27 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{dim}CONSTELLATION CREW\enspace / \enspace Research draft\enspace / \enspace Real V72 HOLD}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.38pt}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries #1}\par\vspace{1pt}{\color{navy}\sffamily\fontsize{22}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sshead}[1]{\par\vspace{5pt}{\color{teal}\sffamily\large\bfseries #1}\par\nobreak}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\R}{\mathbb R}\newcommand{\F}{\mathcal F}
+\newcommand{\haty}{\widehat y}\newcommand{\hatN}{\widehat N}\newcommand{\hatD}{\widehat D}
+\newcommand{\Prob}{\mathbb P}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\smin}{\operatorname{dist}}
+\newcommand{\bfmt}{\mathrm{BF16}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{navy}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\bs}{\bar\sigma}
+\newcommand{\bb}{\mathbb B}
+\newcommand{\nn}[1]{\lVert#1\rVert_2}
+\newcommand{\rn}{\operatorname{RN}}
+\hd{01 \quad MATCHED INPUTS}{Fixed-cost polynomial signs}
+\highlight{\textbf{Lantern v2.9 settled all 2,400 fresh requests.} It certified 1,524 BF16 vectors, including 480 at exact equality. It proved that no BF16 vector could pass for the other 876. Two reference programs agreed on every request.}
+
+\sshead{What changed}
+The two frozen v2.8 readers already proposed nearest words on these inputs. The difficulty was proving their accuracy. The new reader combines the signed errors into one integer polynomial, moves its origin close to the query and encloses its value in a fixed number of steps. It also checks when the closest BF16 vector itself fails.
+
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Method & Certified & Proven impossible & Held & Wrong\\\midrule
+v2.8 Atlas &299 &0 &2,101 &0\\
+v2.8 polynomial &817 &0 &1,583 &0\\
+v2.9 shifted &1,524 &876 &0 &0\\\bottomrule
+\end{tabular}
+\end{center}
+The 817 include all 299 earlier certifications. All 817 survive in v2.9, with 707 additional accurate deliveries. Unsuccessful v2.8 certificates abstain. They do not attempt to prove infeasibility.
+
+\sshead{What the perfect score misses}
+A later, deliberately difficult set of ten near-midpoint requests forced eight holds, three of them feasible. A separate small-query calculation resolved all ten after the fact. The locked result remains unchanged.
+
+\sshead{What the result covers}
+Every test uses synthetic seven-bin inputs, exact target-relative tolerance $1/10$ and an abstract integer machine. The schedule has bounded work for a query after the bank is built. No timing on hardware, general flat-inference theorem or real-model qualification follows. The numerical experiments and proof draft were developed and reviewed within one research session.
+\newpage
+\hd{02 \quad MODEL}{The answer is a vector of words}
+A request has an integer tick $|T|\le A=2^{149}$. Each compressed row stores a positive count $c_i$, exponent $a_i\in\{-144,\ldots,0\}$, slope $b_i\in\{0,\ldots,6\}$ and 64 BF16 values $v_i$ in $[-1,1]$. Counts sum to between 1 and 65,536. The weight is $c_i2^{a_i}\exp(b_i T/A)$. Reverse slopes for $T<0$. A common factor cancels.
+
+\[
+ t=|T|/A,\quad X=e^t,\quad
+ (D_j,N_j)=\sum_{i:b_i=j} c_i2^{144+a_i}(1,2^{133}v_i).
+\]
+\[
+ (D,N)(x)=\sum_{j=0}^6(D_j,N_j)x^j,\qquad Y=N(X)/D(X).
+\]
+We measure coordinates in minimum BF16 units. The actual output $z$ is encoded by the integer vector $Z=2^{133}z$. Write $D=D(X)>0$, $y=\nn Y$, $V=2^{136}$. Every scaled input vector has norm at most $V$. All norms below are Euclidean.
+\[
+ P_Z(x)=\nn{N(x)}^2-100\nn{N(x)-D(x)Z}^2.
+\]
+\highlight{\centering$\displaystyle
+   P_Z(X)\ge0\quad\Longleftrightarrow\quad 10\nn{Y-Z}\le y .
+$}
+At zero only the zero vector passes. Nearest-even rounding coordinate by coordinate minimizes the sum of squared distances. Ties preserve this minimum. Therefore a negative sign proves impossibility only when the proposed vector is known to be nearest, or some other proof excludes every candidate.
+
+\sshead{Construct all 13 coefficients while streaming}
+For $u_i=100\langle N_i,Z\rangle-50D_i\nn{Z}^2$, form the triangular part of
+\[
+ G_{ij}=-99\langle N_i,N_j\rangle+D_i u_j+D_j u_i,\qquad
+ f_k=\sum_{i+j=k}G_{ij}.
+\]
+Then $P_Z(x)=\sum_{k=0}^{12}f_k x^k$ by expansion. Count each off-diagonal term twice. Since $\sum D_j\le2^{160}$, the coefficient mass is at most $401V^2\,2^{320}=401\cdot2^{592}<2^{601}$ for every in-range proposal.
+\newpage
+\hd{03 \quad SINGLE PROPOSAL}{One fixed exponential calculation}
+Let $S=2^{1936}$. The read-only image contains the 65 positive integers
+\[
+ C_i=\left\lfloor\frac{S}{2^{25i}i!}\right\rfloor,\quad 1\le i\le65,\qquad C_0=S .
+\]
+Start with $C_{65}$ and update $h\gets C_i+\lfloor th\rfloor$ in descending order $64,\ldots,0$. Square 25 times with $h\gets\lfloor h^2/S\rfloor$. Let $L_0=S$, $L_1=h$, $L_j=\lfloor L_{j-1}h/S\rfloor$ for $2\le j\le6$.
+
+\sshead{The direction of error is known}
+Before the squares, the tail is below one tick because $2S<66!\,2^{25\cdot66}$. Coefficient and multiply floors lose at most 130 more ticks. An error introduced with $k$ squares left is amplified by at most $2^k X$, by factoring the difference of two powers. Including all square floors yields
+\[
+ 0\le SX-L_1 <3\cdot132\cdot 2^{25}<2^{34}.
+\]
+The same telescoping argument gives $0\le SX^j-L_j<6\cdot3^5\,2^{34}+5\cdot3^4<2^{45}$ for $j\le6$. At zero the powers are exact.
+
+\sshead{Guard the nearest-word claim}
+Form $B_0=\sum_j D_j L_j$ and coordinate $A_r=\sum_j N_{j,r}L_j$. The proposal index minimizes distance to $A_r/B_0$ on the BF16 grid. For its two neighbors form the respective sums of adjacent scaled words $m_-,m_+$. Both slacks are nonnegative,
+\[
+ 2A_r-m_-B_0,\qquad m_+B_0-2A_r .
+\]
+Their maximum is at least $B_0\ge S$. The true scaled slack differs by less than $2^{342}$ since $|m_\pm|<3\cdot2^{133}$ and $5\cdot2^{133+160+45}<2^{342}$. An outer neighbor beyond one cannot defeat the in-range proposal. The smaller slack is safe above $2^{342}$, at $T=0$, or if every $2N_{j,r}-mD_j$ for that boundary is zero. The last case is an exact tie. A failed nearest check blocks a NO decision. An accurate output can still pass on its own margin.
+\newpage
+\hd{04 \quad SYMBOLIC SIGN}{Translate before enclosing}
+Set $B=2^{160}$, $a=\lfloor BL_1/S\rfloor$, $c=a/B$, $u=BX-a$ and $Q=S/B$. The uncertainty in $u$ is small. With $r=L_1-aQ$ and $e=2^{34}\mathbf1_{T\ne0}$,
+\[
+ 0\le \ell=r/Q\le u\le h=(r+e)/Q<2 .
+\]
+Translate the entire polynomial in integer arithmetic,
+\[
+ G(w)=B^{12}P_Z\big((a+w)/B\big)=\sum_{j=0}^{12}g_j w^j,\qquad
+ g_j=\sum_{i=j}^{12}\binom ij a^{i-j}B^{12-i}f_i.
+\]
+The circuit starts from $f_iB^{12-i}$ and does 78 in-place multiply-adds. On pass $i=11,\ldots,0$, update indices $j=i,\ldots,11$ in ascending order by $g_j\gets g_j+a g_{j+1}$. Pascal's identity gives the displayed coefficients. The independent checker computes the binomial expression directly.
+
+\sshead{Directed Horner recurrence}
+Initialize $L=H=g_{12}$. For $j=11,\ldots,0$, using the old endpoints,
+\[
+ \begin{aligned}
+ L&\gets g_j+\lfloor L(\ell\ \text{if }L\ge0\text{ else }h)\rfloor,\\
+ H&\gets g_j+\lceil H(h\ \text{if }H\ge0\text{ else }\ell)\rceil.
+ \end{aligned}
+\]
+Both argument endpoints are nonnegative, so the two products are extremal over the interval. Induction proves $L\le B^{12}P_Z(X)\le H$.
+
+\highlight{\textbf{YES} when $L\ge0$. \quad\textbf{NO} when $H<0$ and every nearest-word check succeeds. \quad\textbf{HOLD} otherwise.}
+Exact zero is diagnosed when both endpoints are zero. A one-sided lower bound of zero suffices for delivery even if the strict sign is unknown. No iterative refinement, tolerance increment or second candidate enters the decision.
+\newpage
+\hd{05 \quad COST}{Count the work behind a sign}
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Fixed logical allocation & Limit & v2.9\\\midrule
+Validated seven-bin state &16,727 B&16,727 B\\
+Read-only image &8,192 B&8,066 B\\
+Scratch reservation &24,576 B&16,512 B\\
+Total &49,495 B&41,305 B\\\midrule
+Products including weight arithmetic &5,158&3,799\\
+Additions and subtractions &4,522&3,832\\
+BF16 rounding divmods &64&64\\
+Output proposals &1&1\\
+Signed lane &2,560 bits&2,560 bits\\\bottomrule
+\end{tabular}
+\end{center}
+The image stores 7,993 coefficient bytes, 65 length bytes and an eight-byte header. The proposed scratch schedule is in the implementation review. Actual Python memory is larger. The triangular dot products, scale checks, two endpoint signs and 128 midpoint slacks have been counted separately. Additional work includes 448 bitwise OR updates, decoding, comparisons, shifts, address calculation and rounding logic.
+
+\sshead{A product need not materialize both full operands' bit lengths}
+For $m=2^k$ and $x=um+v$, $y=wm+z$, with $0\le v,z<m$, use
+\[
+ \left\lfloor\frac{xy}{m^2}\right\rfloor
+ =uw+\left\lfloor\frac{uz+vw+\lfloor vz/m\rfloor}{m}\right\rfloor .
+\]
+The discarded fraction cannot change the outer floor. Use $k=968$ for powers and $888$ for the final interval. Upper rounding negates a lower product on a negated operand. The translated coefficient mass is below $2^{601}(3B)^{12}<2^{2541}$, since $a+1<3B$. With $h<1+2^{-1742}$, Horner states fit below $2^{2542}$ in magnitude. Each split partial and cross sum is below $2^{2545}$.
+
+\highlight{These are bounded integer operations. They do not imply constant wall time. The wide front end has different table traffic and division widths from Atlas. No matching of its 12 narrow slots is claimed.}
+\newpage
+\hd{06 \quad GUARANTEED COVERAGE}{A sufficient margin for every bank}
+\highlight{\textbf{Proposition.} If $Y\ne0$ and some in-range BF16 answer has relative error $\eta\le1/10-2^{-1761}$, the locked reader returns YES. This statement concerns the seven-bin model only.}
+
+\sshead{1 \quad Bound the loss in choosing the words}
+Put $\delta=2^{-1902}$ and $\epsilon=2^{-1762}$. Divide each power deficit by $SX^j$. Because the first relative deficit is below $\delta$ and $X\ge1$, the $j$th relative deficit is at most $j\delta+(j-1)/S<7\delta$. Let $\widetilde Y$ be the vector before word rounding using the lower weights. The normalized-weight perturbation satisfies
+\[
+ \nn{\widetilde Y-Y}\le\frac{7\delta(V+y)}{1-7\delta}.
+\]
+Indeed, if the original normalized row masses are $\pi_i$ and their multiplicative changes before normalization are $1+\theta_i$, the change is the sum of $\pi_i\theta_i(2^{133}v_i-Y)$ divided by $1+\sum_i\pi_i\theta_i$.
+
+The successful witness is nonzero, so its norm in these units is at least one. Hence $y\ge10/11$. The nearest proposal at $\widetilde Y$ loses at most twice the perturbation against that witness, by two triangle inequalities. Consequently
+\[
+ \frac{\nn{Z-Y}}y\le\eta+\frac{14\delta(V/y+1)}{1-7\delta}
+ <\eta+16V\delta=\eta+\epsilon\le\tfrac1{10}-\epsilon.
+\]
+The true margin satisfies
+\[
+ P_Z(X)\ge(20-100\epsilon)\epsilon\,y^2D^2>19\epsilon\, y^2D^2.
+\]
+\sshead{2 \quad Keep the derivative tied to the true output}
+We will bound the interval width by $2^{-1758} yD^2$. This is enough because $19y\ge190/11>16$. A bound that discards the size of the true output wastes many bits for small vectors.
+\newpage
+\hd{07 \quad GUARANTEED COVERAGE}{Bounding interval width}
+Write $P_Z(c+s)=\sum p_i s^i$ and $R=N-DZ$ as polynomial functions. Take $q=2/B$. We have $0\le X-c<q$ and $c\le X$. Since $X\ge1$, $\nn{N'(c)}\le 6VD$ and $\nn{R'(c)}\le12VD$ throughout $[c,X]$. These follow term by term using $\nn Z\le V$. In particular
+\[
+ \nn{N(c)}\le(y+6Vq)D<1.001yD,\qquad
+ \nn{R(c)}\le(0.1y+12Vq)D<0.101yD .
+\]
+The first translated coefficient is the derivative. Thus
+\[
+ |p_1|\le(12\cdot1.001+2400\cdot0.101)VyD^2
+ =254.412VyD^2 .
+\]
+For $i\ge2$, majorize the coefficient convolution by $401V^2 D(x)^2$ with nonnegative coefficients. Since $\binom ji c^{j-i}\le\binom{12}i X^j$ for $i\le j\le12$, we have $|p_i|\le401V^2D^2\binom{12}i$. Therefore
+\[
+ \sum_{i=2}^{12}i|p_i|q^{i-1}
+ \le401V^2D^2\cdot12((1+q)^{11}-1)
+ \le401V^2D^2\cdot264q<0.014VyD^2.
+\]
+Here $(1+q)^{10}<2$ and $401\cdot264qV/y<0.014$.
+
+\sshead{3 \quad Account for dependency and rounding}
+Unrounded interval Horner allows a different argument in $[\ell,h]$ at each multiplication. Two products of $i$ such arguments differ by at most $i\,2^{i-1}(h-\ell)$ by telescoping. Each outward floor or ceiling adds at most one integer tick at its step and each subsequent factor is below two. Undoing the $B^{12}$ scale gives
+\[
+ \frac{H-L}{B^{12}}
+ \le\delta\sum_{i=1}^{12}i|p_i|q^{i-1}+\frac{8190}{B^{12}}
+ <2^{-1758}yD^2 .
+\]
+As $D\ge1$ and $y\ge10/11$, the rounding term fits the unused constant. The lower bound is strictly positive, proving the proposition. This improves the earlier sufficient gap $2^{-792}$ by a factor $2^{969}$. It does not exclude closer holds.
+\newpage
+\hd{08 \quad FRESH CHALLENGE}{What drove the gains?}
+A separate generator author designed the stress cases without seeing the candidate. We pinned the parent, both policy images, the new algorithm, and the generator before drawing one fresh seed. The runner recorded all outputs before scoring. All 2,400 canonical inputs and oriented banks were distinct. No input digest occurred in the previous 10,034.
+
+\begin{center}\small
+\begin{tabular}{lrrrrr}
+\toprule
+Family & Requests & Feasible & Atlas & v2.8 poly. & v2.9 YES\\\midrule
+Cubic contacts &1,200&745&0&278&745\\
+Matrix pencils &720&480&0&240&480\\
+Cancellation &240&60&60&60&60\\
+Controls &240&239&239&239&239\\\midrule
+Total &2,400&1,524&299&817&1,524\\\bottomrule
+\end{tabular}
+\end{center}
+The main families engineer moving vectors near the tolerance surface using orthogonal columns or a cubed matrix with a nearly vanishing determinant. This panel deliberately concentrates hard cases. Its frequencies have no population interpretation.
+
+\sshead{The initial comparison bundled two changes}
+Plain Horner on integer coefficients loses fractional bits at each step. Translation also gives the margin $B^{12}=2^{1920}$ extra scale. A follow-up control kept that scale and removed only the change of origin.
+
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Arithmetic & Bits & YES & NO & HOLD\\\midrule
+Plain &963&779&101&1,520\\
+Scaled only$^\ast$ &963&1,018&418&964\\
+Shifted &963&1,524&836&40\\
+Plain &1,936&779&141&1,480\\
+Scaled only$^\ast$ &1,936&1,524&876&0\\
+Shifted &1,936&1,524&876&0\\\bottomrule
+\end{tabular}
+\end{center}
+{\small $^\ast$Post-study calculation. At 963 bits it left 964 signs open. The shift settled all of them. Forty negative signs still needed nearest-word proofs. At full width, scaling alone tied the shifted result on this panel.}
+\newpage
+\hd{09 \quad SEPARATE STRESS TESTS}{Where the shift earns its cost}
+\sshead{A full-width separation}
+The following construction came after scoring. Set $k=134,\ldots,142$, $t=2^{-k}$, $s\in\{-1,1\}$ and
+\[
+ U=x-1,\quad g=2^{72}(1+x)^3,\quad
+ W=s U^5[2^{k+1}U-(1+x)] .
+\]
+Define $H=g^2+U^6+W$, $F=H-2U^6$, $J=2gU^3$, $D=99H$ and $N=(100H+10F,10J)$. The program realizes these exact coefficients with legal BF16 rows. For the nearest answer $(1,0)$ in scaled units,
+\[
+ P_Z(x)=39600\,s U^{11}[2^{k+1}U-(1+x)] .
+\]
+At $x=e^t$ the bracket is strictly negative, since $2\tanh(t/2)<t$ by differentiating. Thus $s=-1$ passes and $s=1$ fails. The scaled unshifted test resolved only the two $k=134$ cases. The same-width shifted test resolved all 18. Both readers verified the signs and nearest words.
+
+\sshead{A failure of completeness}
+For a different construction take $T=1$. Let $C=(294,5544,15750,0,-15750,-5544,-294)$ and $B'=(60,2160,13500,24000,13500,2160,60)$. For $z=96,100,104,108,112$ put
+\[
+ r_j=(2^z-j)(2^{149}C_j+B'_j)-2^{149}B'_j,\qquad
+ d=\frac{\sum_j r_j X^j}{D(X)} .
+\]
+The script realizes $Y_1=1/2+d$ using 3,892 legal tokens. A direct 2,048-bit exponential enclosure proves $-0.01<d<0$ in all five cases. With all other coordinates zero, no BF16 vector can pass. With three further halves and $(9,3,3)$ the nearest choice passes. The two choices for the first coordinate, 0 and 1, have normalized margins $-99d-99d^2$ and $101d-99d^2$ respectively. For the final three exponents the locked proposal chose 1. It correctly withheld those vectors.
+\newpage
+\hd{10 \quad LIMITS AND REPLAY}{A repair to test next}
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Ten midpoint controls & YES & NO & HOLD & Wrong\\\midrule
+Locked v2.9 &2&0&8&0\\
+Small-query experiment &5&5&0&0\\\bottomrule
+\end{tabular}
+\end{center}
+The follow-up uses only $0<|T|\le16$ for selection. It does not retry an observed failure. Put $J=13!\,2^{13\cdot149}$ and
+\[
+ W_j=J\sum_{i=0}^{13}\frac{(j|T|/2^{149})^i}{i!},\qquad 0\le j\le6 .
+\]
+These are integers. In $J$ units the tail is below $2\cdot96^{14}/(14\cdot2^{149})<1$. Shifting the $W_j$ left by 32 preserves the proposal ratio and keeps the midpoint error below $2^{342}$. For the polynomial argument use $\lfloor W_1/(2\cdot13!)\rfloor$ on the original $2^{1936}$ grid, with a two-tick upper allowance. This route spends seven extra short division steps. It also matched all 344 applicable earlier and fresh cases checked afterward. It has no untouched test score yet.
+
+\sshead{Reproducibility and limits}
+The unbounded reference checks use different exponential bounds and coefficient expansions. They agree on the entire fresh panel, including 480 exact polynomial identities. Their maximum observed reference precision was 3,072 fractional bits. The locked policy never borrows that precision. The prior replay recovered all 6,940 feasible cases and proved the other 3,094 infeasible against the saved labels.
+
+The package contains the exact replay, the unmodified predecessor, the separate scale comparison, counterexamples and the small-query experiment. A further analytic construction in the theory note gives an extremely large sufficient precision for complete decisions on the finite model. Its bound is neither a necessary cost nor a practical implementation.
+
+\highlight{\textbf{Real V72 stays HOLD.} The verified scope is a finite synthetic panel and a mathematical draft. No GPU, native candidate run, external custody, formal kernel or general flat-inference result is claimed.}
+\end{document}

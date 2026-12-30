@@ -1,0 +1,363 @@
+{
+  "all_expected": true,
+  "archived_heads": {
+    "already_failed": [
+      28,
+      42
+    ],
+    "base_ok": 45,
+    "baseline_balanced_changed_words": 2030,
+    "baseline_reverse_changed_words": 2509,
+    "binary32_words": 3840,
+    "changed": [
+      0,
+      7,
+      14,
+      21,
+      35,
+      49,
+      56
+    ],
+    "forced_shift_ok": 0,
+    "label_changed_despite_correct": [
+      39,
+      55,
+      59
+    ],
+    "label_match": 48,
+    "offset_failed": [
+      0,
+      7,
+      14,
+      21,
+      28,
+      35,
+      42,
+      49,
+      56
+    ],
+    "returned_ok": 38,
+    "scheduled_bytes_equal": true,
+    "trials": 60,
+    "wrong_vector_preserved_label": [
+      0,
+      7,
+      14,
+      18,
+      21,
+      23,
+      27,
+      35,
+      43,
+      48,
+      49,
+      56,
+      57
+    ]
+  },
+  "chronology_grid": {
+    "cases": 880,
+    "matched": 880,
+    "probes_sha256": "c8d9a54805ed599d3814cc8f13a32f5b725adbc290fcf87c19040e549ac3ae47",
+    "seed": 72519
+  },
+  "clean_example": {
+    "certified": true,
+    "evidence": {
+      "claim": "PASS",
+      "delivered_downstream": "PASS",
+      "delivered_numerical": "PASS",
+      "proof_presence": "PASS",
+      "proof_verification": "PASS",
+      "reference_consistency": "PASS",
+      "specified_fp": "PASS"
+    },
+    "verdicts": {
+      "agreement": "PASS",
+      "certificate": "PASS",
+      "deadline": "PASS",
+      "downstream": "PASS",
+      "lineage": "PASS",
+      "numerical": "PASS",
+      "registration": "PASS",
+      "resources": "PASS",
+      "sustainable": "HOLD",
+      "transfer": "PASS"
+    }
+  },
+  "compatibility": {
+    "acceptance_changes": 0,
+    "changed_scope": 1,
+    "identical_expected": 81,
+    "v11_controls_rerun_with_new_receiver": 82,
+    "v11_original": 248
+  },
+  "counts": {
+    "anchors": {
+      "matched": 24,
+      "total": 24
+    },
+    "archived_fp32": {
+      "matched": 27,
+      "total": 27
+    },
+    "bad_captures": {
+      "matched": 14,
+      "total": 14
+    },
+    "file_recovery": {
+      "matched": 18,
+      "total": 18
+    },
+    "finite": {
+      "matched": 51,
+      "total": 51
+    },
+    "head_and_time": {
+      "matched": 55,
+      "total": 55
+    },
+    "independent_integer": {
+      "matched": 56,
+      "total": 56
+    },
+    "linkage": {
+      "matched": 50,
+      "total": 50
+    },
+    "original_controls_new_receiver": {
+      "matched": 82,
+      "total": 82
+    },
+    "time": {
+      "matched": 52,
+      "total": 52
+    },
+    "work_graph": {
+      "matched": 43,
+      "total": 43
+    }
+  },
+  "direct_helpers": {
+    "isolated_change": {
+      "astra_tier_cases_matched": 5,
+      "contract_conditional_wrong": 6,
+      "counts": {
+        "CORRECT ACCEPT": 29,
+        "DECLINE": 2,
+        "FALSE ACCEPT": 11
+      },
+      "unit_scale_wrong": 5,
+      "unsupported_ceilings": 12
+    },
+    "original": {
+      "astra_tier_cases_matched": 5,
+      "contract_conditional_wrong": 6,
+      "counts": {
+        "CORRECT ACCEPT": 17,
+        "DECLINE": 4,
+        "FALSE ACCEPT": 21
+      },
+      "unit_scale_wrong": 15,
+      "unsupported_ceilings": 24
+    }
+  },
+  "gap": {
+    "isolated_change": {
+      "cases": 1860,
+      "correct_acceptances": 1020,
+      "false_acceptances": 840
+    },
+    "original": {
+      "cases": 1860,
+      "correct_acceptances": 1020,
+      "false_acceptances": 840
+    }
+  },
+  "long_study": "Separate report, excluded from the short replay.",
+  "matched": 472,
+  "named_controls": 472,
+  "order_study": {
+    "cheap": {
+      "all_schedules": {
+        "cases": 120,
+        "concrete_flips": [],
+        "failed": 75,
+        "fixed_words": 0,
+        "held": [],
+        "label_unresolved": [],
+        "passed": 45
+      },
+      "reported": {
+        "cases": 60,
+        "concrete_flips": [],
+        "failed": 22,
+        "fixed_words": 0,
+        "held": [],
+        "label_unresolved": [],
+        "passed": 38
+      }
+    },
+    "sharp": {
+      "all_schedules": {
+        "cases": 120,
+        "concrete_flips": [],
+        "failed": 75,
+        "fixed_words": 9,
+        "held": [],
+        "label_unresolved": [],
+        "passed": 45
+      },
+      "reported": {
+        "cases": 60,
+        "concrete_flips": [],
+        "failed": 22,
+        "fixed_words": 5,
+        "held": [],
+        "label_unresolved": [],
+        "passed": 38
+      }
+    }
+  },
+  "other_examples": {
+    "equality": {
+      "certified": true,
+      "evidence": {
+        "claim": "PASS",
+        "delivered_downstream": "PASS",
+        "delivered_numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS",
+        "specified_fp": "PASS"
+      },
+      "verdicts": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    "known-wrong": {
+      "certified": false,
+      "evidence": {
+        "claim": "FAIL",
+        "delivered_downstream": "PASS",
+        "delivered_numerical": "FAIL",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS",
+        "specified_fp": "FAIL"
+      },
+      "verdicts": {
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "FAIL",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    "missing-conflict": {
+      "certified": false,
+      "evidence": {
+        "claim": "HOLD",
+        "delivered_downstream": "PASS",
+        "delivered_numerical": "PASS",
+        "proof_presence": "HOLD",
+        "proof_verification": "HOLD",
+        "reference_consistency": "FAIL",
+        "specified_fp": "PASS"
+      },
+      "verdicts": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    "proved-conflict": {
+      "certified": false,
+      "evidence": {
+        "claim": "PASS",
+        "delivered_downstream": "PASS",
+        "delivered_numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "FAIL",
+        "specified_fp": "PASS"
+      },
+      "verdicts": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    "timing-conflict": {
+      "certified": false,
+      "evidence": {
+        "claim": "PASS",
+        "delivered_downstream": "PASS",
+        "delivered_numerical": "PASS",
+        "proof_presence": "PASS",
+        "proof_verification": "PASS",
+        "reference_consistency": "PASS",
+        "specified_fp": "PASS"
+      },
+      "verdicts": {
+        "agreement": "FAIL",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "FAIL",
+        "transfer": "PASS"
+      }
+    }
+  },
+  "real_V72": "HOLD",
+  "reference_grid": {
+    "cases": 4896,
+    "counts": {
+      "certificate FAIL": 4356,
+      "certificate HOLD": 456,
+      "certificate PASS": 84,
+      "certified": 30,
+      "reference FAIL": 3456,
+      "reference HOLD": 768,
+      "reference NOT APPLICABLE": 384,
+      "reference PASS": 288,
+      "retained_known_conflicts": 36
+    },
+    "matched": 4896,
+    "probes_sha256": "fd9946f49dccc838df917751b40fd2dcf58894cef1c8663bb978c41bd868cd42"
+  },
+  "release": "1.2.0",
+  "scope": "offline synthetic receiver verification"
+}

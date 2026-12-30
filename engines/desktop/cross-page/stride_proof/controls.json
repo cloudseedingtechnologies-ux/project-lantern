@@ -1,0 +1,702 @@
+{
+  "checks": {
+    "corner_gate": 714,
+    "delivered_truth": 624,
+    "expansion_cost": 1,
+    "factor_range": 50,
+    "fallback": 15,
+    "full_numerator_reconstruction": 45,
+    "full_zero_mask": 60,
+    "header": 45,
+    "independent_box": 412,
+    "lattice_residue": 1,
+    "negative_logic": 36,
+    "negative_truth": 36,
+    "no_admissible_factor_missed": 102,
+    "nonprimitive": 4,
+    "oracle_containment": 714,
+    "packed_equivalence": 8736,
+    "packed_extremes": 1,
+    "packed_overflow_rejection": 1,
+    "packet_end": 45,
+    "packet_policy": 45,
+    "packing": 60,
+    "prime_factor": 4,
+    "quantized_mass_field": 12420,
+    "rectangle_division": 8736,
+    "small_reconstruction": 728,
+    "source_stable": 24,
+    "structural_limit": 2,
+    "support": 60,
+    "term_l1": 50,
+    "term_range": 396,
+    "zero_box": 92,
+    "zero_delivery": 148,
+    "zero_mask_small": 729
+  },
+  "limits": [
+    {
+      "amplitude": 1,
+      "failures": 1,
+      "lines": 1,
+      "original_packet": 2683,
+      "original_terms": 2,
+      "quotient_terms": 131,
+      "recovered": [
+        [
+          1,
+          0
+        ]
+      ],
+      "reduced_packet": 4362
+    },
+    {
+      "amplitude": 2002,
+      "failures": 1,
+      "lines": 1,
+      "original_packet": 2683,
+      "original_terms": 2,
+      "quotient_terms": 2,
+      "recovered": [],
+      "reduced_packet": 2683
+    },
+    {
+      "amplitude": 1,
+      "failures": 1,
+      "lines": 3,
+      "original_packet": 2735,
+      "original_terms": 6,
+      "quotient_terms": 393,
+      "recovered": [
+        [
+          1,
+          0
+        ]
+      ],
+      "reduced_packet": 7768
+    },
+    {
+      "amplitude": 1,
+      "failures": 1,
+      "lines": 16,
+      "original_packet": 3073,
+      "original_terms": 32,
+      "quotient_terms": 32,
+      "recovered": [],
+      "reduced_packet": 3073
+    }
+  ],
+  "negative_reasons": {
+    "strict": 12,
+    "tiny": 24
+  },
+  "observed": {
+    "attempts": 3,
+    "multiplicand_bits": 488,
+    "output_bits": 975
+  },
+  "outcomes": {
+    "dense10": 41,
+    "dense14": 3,
+    "dense22": 21,
+    "direct": 44,
+    "factor10": 100,
+    "factor22": 267,
+    "strict": 12,
+    "tiny": 24,
+    "zero": 148
+  },
+  "proof": {
+    "precision": {
+      "max_mass_endpoint": 4007065009274899114240945815568084572673119505681591151989997023110361362325573882301956797420782439523901440,
+      "maximum_absolute_coefficient_weight": 1956574711509915424626267554878030156351201861710737567643811235393440470639256232969710800297415784570880,
+      "maximum_rounding": 431277748676315927231351774909339645560583372647679468225601124024525985156731764736,
+      "maximum_site_error": 7111040323506871197971194503640574031509907384402981536636617527516020367724206770072730983724305679,
+      "min_mass_endpoint": 1337220366062683233817181683585594335998861961665565110883475399624717634331423301350776131361928960772096,
+      "panels": 48,
+      "partial_mass_bits": 361,
+      "rounding_allowance": 124330809102446660538845562036705210025114037699336929360115994223289874253133343883264,
+      "scale": 35835915874844867368919076489095108449946327955754392558399825615420669938882575126094039892345713852416,
+      "site_checks": 104496,
+      "split_checks": 4097
+    },
+    "rom_sha256": "e9aa8f4e65f325d198cc52656af3d1f417b35b1e9d90ab9ab2e74eea34df0b30",
+    "widths": {
+      "all_groups_before_clamp_bits": 386,
+      "factor_bits": 356,
+      "gate_accumulator_bits": 1005,
+      "max_gap_bits": 502,
+      "product_before_shift_bits": 724,
+      "quotient_bits": 368,
+      "strict_penalty_bits": 840
+    },
+    "workspace": {
+      "max_groups_before_merging": 563,
+      "max_hull": 257,
+      "peak_bytes": 64827,
+      "stages_bytes": {
+        "candidates": 512,
+        "factor_and_count_headers": 4659,
+        "hull_stacks": 1032,
+        "parked": 26624,
+        "remaining_rows": 256,
+        "run_work": 28672,
+        "scalar_workspace": 3072
+      },
+      "unused_bytes": 709
+    }
+  },
+  "runtime": {
+    "cpu_affinity": [
+      0
+    ],
+    "cpu_seconds": 7.333617,
+    "isolated": 1,
+    "linux": "6.18.64",
+    "machine": "x86_64",
+    "no_site": 1,
+    "optimize": 0,
+    "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+    "wall_seconds": 14.668225
+  },
+  "sources": {
+    "input/old/meter.py": "4551aaff3d4667e1cd2ee20c8a8ff7d193887dca8c29e80fce2e0ab286a54c8a",
+    "input/old/numeric.py": "5d5cd5fa8597b8fc3f1cd49deca266f45fd78f445eef6be33dd7522fa8c464e4",
+    "oblique/candidate.py": "a1fe2080bb44b4de3ecc85391f6f079981699a2653795489e041196b5853695d",
+    "oblique/factors.py": "41be1b3a2d642b977309f87cf2720d6b74efc5c74100cf4611e62f305f74c40d",
+    "oblique/kernel.py": "efcccda0e15f26444f77686bc19abce23b723c0a38d6b7ee9394c724ab338d35",
+    "oblique/seal.py": "b4107de66ff578350f00305a776fbcfa76c500e12c3efc436a98b7f03d48756a",
+    "oblique/weights.py": "e9c5c5f95410ad084de4bc732bcb4929c88eb6176ac48ca33a8bb052715c0d5f",
+    "plane/bank.py": "f35f80b4274f3c706d3485dfa920f74308de78d86dcf95fd5a1a1fa2b90c14bd",
+    "plane/project.py": "2ccdff5373225e0799b6bced80244265226baf289384e346d77b56f39925a0c6",
+    "plane/reader.py": "34494bcf498ee57b2f0ce0240d4f1e6943e7d60436fd37ae9110237169d1efd6",
+    "plane_math/audit.py": "7c333015033b24240d83f52d1837fa66c78d2192737f1b1f5cf08683369a1b37",
+    "plane_truth/oracle.py": "be3a21709711ca9f2ebd06ea9d5a4dce30d1f8817e2856906d8cd353a17200eb",
+    "referee/truth.py": "f241e44e6ad646aa6822a0669454df0148212101ce11066a2261cedf6416b516",
+    "stride/divide.py": "39136fb99e0c0ef7c041e2e00025ae7e51484a605826e71e39d621b30201e126",
+    "stride/numeric.py": "cc962cf4c07abee951a2d85c4f0017607de131028b7b8fde3d238cad8756884f",
+    "stride/receiver.py": "713cdb3be4e3807295257d2a8eb7930d930c3f6b27fc5e593324ed40e26dbe1e",
+    "stride_proof/controls.py": "7699da89988928438ea4bb1bc42fa31a0879e3ff61d5b64a73a257efbd27070e",
+    "stride_proof/harness.py": "c92bf98813ec468be0c14e8d45ff699e393f366a86dd031d132076c7721365a6",
+    "stride_proof/inplace.py": "eaab35475a04dd6579a4574590004e591060a115cfe15247709f2fc060ed7f0e",
+    "stride_proof/proof.py": "79d5527b486f4a72ece9590f29c794b8e1a7bfcb55199dfdc29aa048ae626eeb",
+    "study/arc_math.py": "fc37e31a4a2fd6ce2ebb742dba10ebbb148e5b2b238ff37db2e483c1146c10a7",
+    "study/device.py": "337ec99322c0f21e11083630c4d6043234a10f5b9c0f65e871fba72f52dee689",
+    "study/fast.py": "c3d5b98233fcf72d6ce73edfadbafe4b8fb36b36889ecd7d0d0c1ded58289083",
+    "study/rom.py": "f12af21f0cc515ddd27d2785ff3c0b672dbb9d17700539b55fe8117f6685d22a"
+  },
+  "status": "PASS",
+  "summaries": {
+    "colors": {
+      "Early": {
+        "bytes": 3576,
+        "depth": 10,
+        "failed_divisions": 10,
+        "groups": 2,
+        "route": "binomial",
+        "terms": 68
+      },
+      "Lines": {
+        "bytes": 3576,
+        "depth": 10,
+        "failed_divisions": 10,
+        "groups": 2,
+        "route": "binomial",
+        "terms": 68
+      },
+      "Multi": {
+        "bytes": 3576,
+        "depth": 10,
+        "failed_divisions": 10,
+        "groups": 2,
+        "route": "binomial",
+        "terms": 68
+      },
+      "Wide": {
+        "bytes": 7532,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      }
+    },
+    "crossed": {
+      "Early": {
+        "bytes": 2674,
+        "depth": 2,
+        "failed_divisions": 4,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Lines": {
+        "bytes": 2674,
+        "depth": 2,
+        "failed_divisions": 4,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Multi": {
+        "bytes": 2674,
+        "depth": 2,
+        "failed_divisions": 4,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Wide": {
+        "bytes": 2674,
+        "depth": 2,
+        "failed_divisions": 4,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      }
+    },
+    "diff_13_1_1": {
+      "Early": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Lines": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Multi": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Wide": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      }
+    },
+    "diff_13_2_1": {
+      "Early": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Lines": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Multi": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Wide": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      }
+    },
+    "diff_13_4_1": {
+      "Early": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Lines": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Multi": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Wide": {
+        "bytes": 2696,
+        "depth": 13,
+        "failed_divisions": 13,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      }
+    },
+    "diff_17_1_1": {
+      "Early": {
+        "bytes": 2704,
+        "depth": 17,
+        "failed_divisions": 17,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Lines": {
+        "bytes": 2704,
+        "depth": 17,
+        "failed_divisions": 17,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Multi": {
+        "bytes": 2704,
+        "depth": 17,
+        "failed_divisions": 17,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Wide": {
+        "bytes": 2704,
+        "depth": 17,
+        "failed_divisions": 17,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      }
+    },
+    "diff_17_1_15": {
+      "Early": {
+        "bytes": 2704,
+        "depth": 17,
+        "failed_divisions": 44,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Lines": {
+        "bytes": 2704,
+        "depth": 17,
+        "failed_divisions": 44,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Multi": {
+        "bytes": 2704,
+        "depth": 17,
+        "failed_divisions": 44,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Wide": {
+        "bytes": 2704,
+        "depth": 17,
+        "failed_divisions": 44,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      }
+    },
+    "direct": {
+      "Early": {
+        "bytes": 94,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      },
+      "Lines": {
+        "bytes": 94,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      },
+      "Multi": {
+        "bytes": 94,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      },
+      "Wide": {
+        "bytes": 94,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      }
+    },
+    "extreme": {
+      "Early": {
+        "bytes": 2711,
+        "depth": 1,
+        "failed_divisions": 7,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 4
+      },
+      "Lines": {
+        "bytes": 2711,
+        "depth": 1,
+        "failed_divisions": 7,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 4
+      },
+      "Multi": {
+        "bytes": 2711,
+        "depth": 1,
+        "failed_divisions": 7,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 4
+      },
+      "Wide": {
+        "bytes": 2711,
+        "depth": 1,
+        "failed_divisions": 7,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 4
+      }
+    },
+    "lines": {
+      "Early": {
+        "bytes": 3576,
+        "depth": 10,
+        "failed_divisions": 10,
+        "groups": 2,
+        "route": "binomial",
+        "terms": 68
+      },
+      "Lines": {
+        "bytes": 3576,
+        "depth": 10,
+        "failed_divisions": 10,
+        "groups": 2,
+        "route": "binomial",
+        "terms": 68
+      },
+      "Multi": {
+        "bytes": 7532,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      },
+      "Wide": {
+        "bytes": 7532,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      }
+    },
+    "monomial": {
+      "Early": {
+        "bytes": 2670,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Lines": {
+        "bytes": 2670,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Multi": {
+        "bytes": 2670,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Wide": {
+        "bytes": 2670,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      }
+    },
+    "nonprimitive": {
+      "Early": {
+        "bytes": 2672,
+        "depth": 1,
+        "failed_divisions": 2,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Lines": {
+        "bytes": 2672,
+        "depth": 1,
+        "failed_divisions": 2,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Multi": {
+        "bytes": 2672,
+        "depth": 1,
+        "failed_divisions": 2,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      },
+      "Wide": {
+        "bytes": 2672,
+        "depth": 1,
+        "failed_divisions": 2,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 1
+      }
+    },
+    "prime_growth": {
+      "Early": {
+        "bytes": 7532,
+        "depth": 0,
+        "failed_divisions": 2,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      },
+      "Lines": {
+        "bytes": 7532,
+        "depth": 0,
+        "failed_divisions": 2,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      },
+      "Multi": {
+        "bytes": 7532,
+        "depth": 0,
+        "failed_divisions": 2,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      },
+      "Wide": {
+        "bytes": 7532,
+        "depth": 0,
+        "failed_divisions": 1,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      }
+    },
+    "prime_volume": {
+      "Early": {
+        "bytes": 2683,
+        "depth": 0,
+        "failed_divisions": 1,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 2
+      },
+      "Lines": {
+        "bytes": 2683,
+        "depth": 0,
+        "failed_divisions": 1,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 2
+      },
+      "Multi": {
+        "bytes": 2683,
+        "depth": 0,
+        "failed_divisions": 1,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 2
+      },
+      "Wide": {
+        "bytes": 2683,
+        "depth": 0,
+        "failed_divisions": 1,
+        "groups": 1,
+        "route": "binomial",
+        "terms": 2
+      }
+    },
+    "zero": {
+      "Early": {
+        "bytes": 80,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      },
+      "Lines": {
+        "bytes": 80,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      },
+      "Multi": {
+        "bytes": 80,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      },
+      "Wide": {
+        "bytes": 80,
+        "depth": 0,
+        "failed_divisions": 0,
+        "groups": 0,
+        "route": "Ladder",
+        "terms": 0
+      }
+    }
+  },
+  "total": 35136
+}

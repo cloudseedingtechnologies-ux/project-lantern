@@ -1,0 +1,255 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.7in,paperheight=10.45in,top=.87in,bottom=.86in,left=.72in,right=.72in,headheight=16pt,headsep=15pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{navy}{HTML}{162B3A}
+\definecolor{dim}{HTML}{496271}
+\definecolor{light}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Affine attention with an exact certificate},pdfauthor={Constellation Crew}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{teal}PROJECT LANTERN\enspace / \enspace V2.4}
+\fancyhead[R]{\sffamily\footnotesize\color{dim}THEORY NOTE\enspace / \enspace 27 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{dim}CONSTELLATION CREW\enspace / \enspace Research draft\enspace / \enspace Real V72 HOLD}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.38pt}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries #1}\par\vspace{1pt}{\color{navy}\sffamily\fontsize{22}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sshead}[1]{\par\vspace{5pt}{\color{teal}\sffamily\large\bfseries #1}\par\nobreak}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\R}{\mathbb R}\newcommand{\F}{\mathcal F}
+\newcommand{\haty}{\widehat y}\newcommand{\hatN}{\widehat N}\newcommand{\hatD}{\widehat D}
+\newcommand{\Prob}{\mathbb P}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\smin}{\operatorname{dist}}
+\newcommand{\bfmt}{\mathrm{BF16}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{navy}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\bs}{\bar\sigma}
+\newcommand{\slope}{\frac{38309}{50000}}
+\newcommand{\EE}{\mathbb E_P}
+\newcommand{\mb}[1]{\mathbf{#1}}
+\hd{01 \quad ATTENTION AT FIXED DIMENSION}{One matrix for a region of queries}
+A single matrix with $65\times65$ entries can serve a whole neighborhood of queries on a 64-dimensional attention head. We give a sufficient test on the stored values, then prove a bound for every query in that region, including BF16 output rounding. The proof allows full-rank keys, mixed signs and a wide spread of scores at the center.
+\highlight{\textbf{Exact contract.} For the actual vector $z$ delivered to the caller and the true softmax output $y$, require $100\norm{z-y}^2\le\norm y^2$. This includes equality. A zero target requires a zero vector. No additive allowance appears in this note.}
+\sshead{Three different questions}
+\begin{center}\small
+\begin{tabular}{@{}p{.24\linewidth}p{.67\linewidth}@{}}
+\toprule
+\textbf{Question} & \textbf{Finding and scope}\\\midrule
+All nearby queries & All 64,513 prefixes from 1,024 to 65,536 on one synthetic stream pass. The proved error cap is $7.966\%$ over their entire common query region.\\[4pt]
+Previous D64 answers & Keep 1,678 outputs unchanged. Replace exactly 50 with independently checked vectors. All 1,728 then pass. The old 50 remain incorrect.\\[4pt]
+Carbon's bucket model & A signed quadratic bound certifies 2,000 of 2,000 nominal proposals on the published trial set, covering 392 prior abstentions.\\\bottomrule
+\end{tabular}
+\end{center}
+\sshead{What is flat here?}
+With a maintained, certified summary, a query takes a fixed number of arithmetic operations for fixed dimension. A stream update adds one outer product. A failed screen requires another certificate, a qualified fallback or abstention. Rebuilding the summary by reading a prefix costs time proportional to its length.
+ 
+The proof concerns a single attention head. Query coverage on real models, increasing integer widths, anchor selection, memory traffic and total token latency remain open. The 65,536-row experiment uses exact power-of-two anchor weights and a known bound on stream length.
+\sshead{How to read the evidence}
+Pages 2--6 give the uniform result. Page 7 treats the different D64 data. Pages 8--9 cover Carbon, Desktop and Cobalt. The companion archive contains the integer proofs, independent Python readers, original packages and per-request receipts. All experiments here are offline. This is a research draft.
+\newpage
+\hd{02 \quad A NORMALIZED APPROXIMATION}{How good can one affine weight be?}
+Let $P$ be any finite probability law on $[-1,1]$. Write $f(t)=e^t$, $g_s(t)=1+st$, $|s|<1$. We approximate the \emph{normalized} weights directly. Define
+\[
+ C(s)=\sup_P\left[\EE\left(\frac{f}{\EE f}-\frac{g_s}{\EE g_s}\right)^2\right]^{1/2}.
+\]
+\highlight{\centering$\displaystyle
+ 0.30443<\inf_{|s|<1} C(s)\ \le\ C\left(\slope\right)
+ \le\ \frac{609}{2000}=0.30450.$}
+This bracket has width $0.00007$. Its units multiply a directional standard deviation of the values. The contract on the answer remains $1/10$.
+\sshead{Upper certificate for all probability laws}
+Set $g=g_{38309/50000}$, $r=\EE f/\EE g$ and $w=f-rg$. Then $\EE w=0$. It suffices to find, for each $r$, a pair $a>0,b\in\R$ satisfying
+\[
+ a\,w^2+\frac{1}{4a}\le \frac{609}{2000}\,r g+bw
+ \qquad(-1\le t\le1).
+\]
+Taking expectations bounds $\sqrt{\EE w^2}$ by $(609/2000)\EE f$ using the arithmetic--geometric mean inequality. Divide by $\EE f>0$.
+
+The file \texttt{slabs3.json} covers $7/8\le r\le13/8$ without gaps. Each record $[L,R,A,B]$ represents $[L,R]/2^{15}$ and $(a,b)=(A,B)/2^{26}$. To certify it, bracket the exponential on a mesh of step $h=1/512$. Use $H=50000\cdot512\cdot2^{15}\cdot2^{48}$ and $u=\lfloor H\sum_{j=0}^{30}t^j/j!\rfloor$ at each endpoint. Use ordinates
+\[
+ \left(u-1-\lceil3Hh^2/8\rceil\right)/H,\qquad (u+2)/H .
+\]
+The Taylor tail is at most $32/(31\cdot31!)<1/H$. Chord interpolation overestimates $f$ by at most $3h^2/8$ since $0<f''<3$. The two interpolants therefore enclose $f$ throughout each interval.
+
+The same endpoints verify $7g/8\le f\le13g/8$, which bounds $r$. For fixed $r$ the left side minus the right is convex in $(f,g)$. Test the four endpoint pairs of each strip. At each pair the expression is convex in $r$, so test both slab ends. Shared points leave 1,799,900 integer comparisons. A second reader used 2,048 intervals and 3,598,044 checks.
+\newpage
+\hd{03 \quad FROM WEIGHTS TO DELIVERED WORDS}{A lower bound and a sufficient test}
+For mass $p$ at $x$ and $1-p$ at $y$, the normalized discrepancy is exactly
+\[
+ \frac{\sqrt{p(1-p)}\,|f(x)g_s(y)-f(y)g_s(x)|}
+ {[pf(x)+(1-p)f(y)][pg_s(x)+(1-p)g_s(y)]}.
+\]
+At $s_0=95773/125000$, the signed determinants are positive. The following lower bounds use rational Taylor enclosures.
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}\toprule
+$x$ & $y$ & $p$ & At $s_0$, at least & Valid for\\\midrule
+$-1$ & $-7/64$ & $109/125$ & $0.304435071$ & $s\ge s_0$\\
+$1$ & $-15/32$ & $14/125$ & $0.304432578$ & $s\le s_0$\\\bottomrule
+\end{tabular}
+\end{center}
+The normalized affine mass at $x$ has derivative of sign $x-y$. In the indicated half-interval it can only move farther below the true mass. This proves the uniform lower bound within the positive affine family.
+\sshead{A screen for signed values}
+Use $P_i\propto\exp(q_*^\top k_i)$, $t_i=(q-q_*)^\top k_i$ and $\max_i|t_i|\le1$. Put $c=\EE v$ and take nonnegative $\bs$ with $\bs^2\ge\lambda_{\max}(\operatorname{Cov}_P(v))$. The exact vector is $y=\EE(fv)/\EE f$ and $\haty=\EE(gv)/\EE g$. Subtract $c$ inside their difference and apply Cauchy--Schwarz in every unit direction. Then
+\[
+ \norm{y-\haty}\le0.3045\,\bs,\qquad
+ \norm{y-c}\le\bs\,\frac{\sqrt{\operatorname{Var}_P f}}{\EE f}
+ \le\bs\sinh(1)<\tfrac65\bs .
+\]
+Indeed $L\le f\le U$ gives $\operatorname{Var} f\le(U-\EE f)(\EE f-L)$. Maximizing after division by $(\EE f)^2$ gives $(U-L)^2/(4UL)$.
+\highlight{\textbf{Sufficient screen.} Require $\norm c\ge\max\{(22/5)\bs,2^{-100}\}$ and $v\in[-1,1]^{64}$. Then $\norm y\ge(16/5)\bs$ and $\norm y\ge\norm c/2$.}
+Both averages are convex combinations. Direct nearest-even BF16 rounding costs at most $\norm{\haty}/256+8\cdot2^{-134}$, including subnormals. Set $u=(609/2000)/(16/5)$. With $z=\operatorname{RN}_{\bfmt}(\haty)$,
+\[
+ \frac{\norm{z-y}}{\norm y}\le u+(1+u)/256+2^{-30}
+ =\frac{2669166617}{26843545600}<\frac1{10}.
+\]
+\newpage
+\hd{04 \quad STRONGER SUFFICIENT CONDITION}{One law controls both errors}
+The approximation can err and the true vector can move toward zero. Both depend on the same distribution of scores. Budgeting their separate worst cases throws information away. Set
+\[
+ d_f^2=\EE\left(\frac{f}{\EE f}-\frac{g}{\EE g}\right)^2,\qquad
+ b_f^2=\EE\left(\frac{f}{\EE f}-1\right)^2,\qquad
+ J=\left(\frac{37973}{100000}\right)^2-\frac1{32}.
+\]
+A second set of 401 slabs in \texttt{broad/joint55\_slabs.json} certifies the following variant of the inequality on page 2, with the same slope and $w=f-rg$.
+\[
+ a\left(w^2+f^2/32\right)+1/(4a)
+ \le (37973/100000)\,rg+bw .
+\]
+Convexity in each block still applies. Expectations and the same arithmetic--geometric mean step give $d_f^2+b_f^2/32\le J$. The proof is checked once by outward repeated squaring and once by independent rational Taylor evaluation on a finer mesh.
+\sshead{Use the joint ellipse}
+Assume $\norm c\ge K\bs$, $K\ge4$, with the same dimension, value and nonzero-center guards as on page 3. For $\eta=\sqrt{J/(K^2-32J)}$,
+\[
+ (d_f/\eta+b_f)^2\le (1/\eta^2+32)J=K^2.
+\]
+Thus $\norm{\haty-y}\le d_f\bs\le\eta(K-b_f)\bs\le\eta\norm y$.
+The case $\bs=0$ gives zero approximation error directly. Since $b_f<6/5$, the previous subnormal allowance still holds.
+\highlight{\textbf{Improved screen.} At $K=4$ one has $\eta<191/2000$. Including the full BF16 rounding charge gives an error fraction below $13392150653/134217728000<1/10$. Larger $K$ gives a smaller bound.}
+\sshead{An alternative when the center is smaller}
+The v2.2 quadratic $p(t)=(4411046283+4784073805t+2015848280t^2)/2^{32}$ satisfies $|p/f-1|\le0.03974013<1/25$. Under true weights, $p/f$ has coefficient of variation at most $1/\sqrt{624}$ by the range argument on page 3. Directional standard deviations grow by at most $e$ under the true law since its density relative to $P$ is at most $e^2$ and centering at $c$ is feasible. The approximation therefore costs at most $e\bs/\sqrt{624}<\bs/9$. At $K=12/5$ the pre-rounding fraction is at most $5/54$. With rounding it still passes. This route needs second moments in the keys.
+\newpage
+\hd{05 \quad A STREAM WITH FULL-RANK KEYS}{One seal covers infinitely many queries}
+Use a synthetic stream $k_i=(j_i,b_i)$, $|j_i|\le60$, $\norm{b_i}_1\le4$, $v_i=V_i/16$. There are four nonzero signs in each $b_i$. At $q_*=(\log 2,0,\ldots,0)$, the shifted weights are the integers $a_i=2^{j_i+60}$. The observed anchor score width is $120\log 2$. For $\delta=q-q_*$, the sufficient region is
+\[
+ 60|\delta_1|+4\norm{\delta_{2:64}}_\infty\le1.
+\]
+The keys have rank 64 by independent elimination modulo 65537 and 257. The first two values have inner product $-6580/256$. Values share a strong mean by construction, with periodically reversed pairs.
+\sshead{What a query reads}
+\[
+ M=\sum_i a_i\binom{1}{k_i}\binom{1}{v_i}^{\!\top},\qquad
+ (D,N^\top)=(1,\tfrac{38309}{50000}\delta^\top)M,\qquad
+ z=\operatorname{RN}_{\bfmt}(N/D).
+\]
+Store $V_i$ in integer lanes and restore the factor $1/16$ at division. For sealing, form $m=\sum a_i$, $U=\sum a_iV_i$ and $G=m\sum a_iV_iV_i^\top-UU^\top$. Upper-bound $\lambda_{\max}(G)$ by the minimum of the trace and the maximum absolute row sums of $G,G^2,G^4$ with the respective first, second and fourth roots rounded up. Call this $L$. Test $\norm U^2\ge K^2L$ and $\norm U\ge16m\,2^{-100}$.
+\begin{center}\small
+\begin{tabular}{@{}rrrrr@{}}\toprule
+Rows & $K$ floor & Affine, all queries & Affine, 12 & Quadratic, 12\\\midrule
+1,024 & 4.903200 & 7.856\% & 2.415\% & 0.544\%\\
+4,096 & 6.731733 & 5.616\% & 1.134\% & 0.256\%\\
+16,384 & 8.182234 & 4.631\% & 0.649\% & 0.225\%\\
+32,768 & 5.880435 & 6.454\% & 0.459\% & 0.186\%\\
+65,536 & 6.066259 & 6.248\% & 0.355\% & 0.195\%\\\bottomrule
+\end{tabular}
+\end{center}
+Percentages round upward. The last two columns bound observed maxima for the same 12 grid queries at each prefix. A dense interval reader checked all 7,680 delivered BF16 words. The next page covers every intervening prefix.
+\sshead{State and precision}
+Affine query state is 101,400 logical bytes, quadratic 3,346,200. Both use 98,304 extra bytes for scatter while updating. Dense BF16 keys and values take 16,777,216 bytes at the last prefix. These figures omit runtime overhead, metadata and scratch. Here $m\le2^{136}$, stored lane magnitudes are below $2^{152}$, and direct query sums at grid step $1/64$ stay below $2^{187}$, inside signed 192 bits. Other calculations use arbitrary precision. Continuous queries assume exact contraction or separately enclosed arithmetic.
+\newpage
+\hd{06 \quad FROM FIVE CHECKPOINTS TO EVERY PREFIX}{Eighty blocks cover 64,513 prefixes}
+A checkpoint only seals one set of keys and values. To extend the guarantee across appends, let $m_n=\sum_{i\le n}a_i$, $U_n=\sum_{i\le n}a_i v_i$, $c_n=U_n/m_n$. Use real values $v_i$ here. The code uses $16v_i$ throughout, so both sides of the variance comparison gain the same factor of 256.
+\sshead{Unnormalized scatter can only increase}
+\[
+ S_n=\sum_{i\le n}a_iv_iv_i^\top-\frac{U_nU_n^\top}{m_n}
+ =m_n\operatorname{Cov}_{P_n}(v).
+\]
+Expanding after one append gives
+\[
+ S_{n+1}-S_n=\frac{m_n a_{n+1}}{m_n+a_{n+1}}
+ (v_{n+1}-c_n)(v_{n+1}-c_n)^\top\succeq0.
+\]
+For any interval $[\ell,R]$ and each $n$ in it, $S_n\preceq S_R$. Let $B_R$ bound $\lambda_{\max}(m_R S_R)$ by the same integer power calculation as on page 5. Then
+\[
+ \min_{\ell\le n\le R}\frac{\norm{U_n}^2}{m_n}\ \ge\
+ K^2\frac{B_R}{m_R}
+ \quad\Longrightarrow\quad
+ \norm{c_n}^2\ge K^2\lambda_{\max}(\operatorname{Cov}_{P_n}(v))\quad(\ell\le n\le R).
+\]
+This uses the actual projected center at every prefix. Normalized covariance itself need not be monotone.
+\sshead{An exhaustive time axis and a continuous query axis}
+Start at 1,024. End a block before the next addition would increase its mass beyond $1.05$ times its opening mass. Begin the next block with that addition. Compare center ratios by integer cross products and check the absolute center floor at each step. The smallest downward-rounded block ratio is 4.842772.
+\highlight{\centering For stream seed 2412036, every $1024\le n\le65536$ and every\\[2pt]
+$60|\delta_1|+4\norm{\delta_{2:64}}_\infty\le1$ satisfy\\[5pt]
+$\displaystyle\norm{z_n-y_n}\le\frac{7965496}{10^8}\,\norm{y_n}<\frac1{10}\norm{y_n}.$}
+The 80-block proof is retrospective. A live system can check the current summary at each step with the same fixed-dimensional operations. Future block endpoints cannot be assumed known. This result covers one deterministic synthetic stream with the stated seeds, input order and region. A different stream must earn its own certificate.
+\newpage
+
+\hd{07 \quad THE PREVIOUS D64 EXPERIMENT}{Fifty replacements, no relaxed votes}
+The original 1,728 requests use a different score model. The score is $s_i=u^\top A_i/32+g x_i/256$ in real units, with $x_i=b_i^\top r\in[-16,16]\cap\mathbb Z$. The 48 possible $u$ are signed permutations of $(1,1,2)$ or $(2,2,4)$. Each has its own summary. Here $g$ denotes gain.
+\sshead{Charge the normalization error together with the numerator}
+Use positive integer weights $a_i$ for the first exponential factor and a polynomial $p(x_i)$ for the second. With $H=2^{40}$, write $H^2 e^{s_i}=a_i(p(x_i)+\epsilon_i)$. The verifier bounds $|\epsilon_i|\le c_0+c_2 x_i^2$ on every allowed tick by outward arithmetic. For the cold rows set
+\[
+ \rho=c_0^2m+(2c_0c_2+256c_2^2)\sum_i a_i x_i^2\ge\sum_i a_i\epsilon_i^2 .
+\]
+Use $m,U,G,L$ as on page 5, here with just trace and row sum. For $\tau=\sum_i a_i\epsilon_i$ and $J_v=\sum_i a_i\epsilon_i(mV_i-U)$,
+\[
+ \tau^2\le m\rho,\qquad \norm{J_v}^2\le L(m\rho-\tau^2).
+\]
+Subtract $\tau/m$ from each $\epsilon_i$ and apply directional Cauchy--Schwarz to obtain this joint limit. It prevents charging both worst cases at once.
+
+Let $(D,N)=\sum a_ip(x_i)(1,V_i)$ including any separately approximated heavy rows. Take $S=2^{133}$, $Z=S\operatorname{RN}_{\bfmt}(N/(16D))$, $k=99S$. Let $e_h$ bound the sum of absolute heavy weight errors. Require $D>e_h+\sqrt{m\rho}$. Define $B=\norm{kU-1600mZ}+160m\norm Z$. A sufficient test is
+\[
+\begin{aligned}
+ m\norm{kN-1600DZ}+\sqrt{m\rho(B^2+k^2L)}
+  \quad&\\[-2pt]
+ {}+m e_h(128k+1760\norm Z)&\le160mD\norm Z .
+\end{aligned}
+\]
+This follows from $\norm{99y-100z}\le10\norm z$ after clearing the denominator and maximizing $B|\tau|+k\sqrt{L(m\rho-\tau^2)}$. Use $\norm{V_i}\le128$ for heavy rows. The compact version separates the two multiplicity-256 rows only where they exist.
+
+\textbf{Costs.} This route contracts stored moments through degree three. A dense bank has $\binom{64}{3}=41{,}664$ feature slots, each with 65 lanes. Here banks were built on demand for the experiment. Serving without rescanning needs previously maintained banks, the scatter and any heavy rows. A sparse layout alone gives no speed guarantee.
+\newpage
+\hd{08 \quad EVIDENCE AND COVERAGE}{Which answers did we change?}
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}\toprule
+D64 policy, original 1,728 & Certified & Error upper bound\\\midrule
+Frozen v2.3 bytes, including misses & 1,678 & 47.237\%\\
+Replace 50, keep 1,678 & 1,728 & 9.924\%\\
+Entirely new ladder, degrees 1--3 & 1,728 & 5.086\%\\
+Entirely new ladder, degrees 1--4 & 1,728 & 2.650\%\\\bottomrule
+\end{tabular}
+\end{center}
+Selective replacement uses only the prior pass decision to choose a branch. Four replacements needed degree two, 46 used degree three. Their largest error was at most $1.579\%$. The new cubic ladder used degrees one, two and three on 1,288, 278 and 162 calls. All 288 additional requests passed in both row orders with identical answers and certificate decisions. This includes 33 additional repaired pairs. These development sets were known in advance.
+
+A separate reader computed dense softmax enclosures using 512 fractional bits, with signs and the final 64 words. A second check reconstructed the selected polynomial proofs from rows without using the packed summaries. No old failures were reclassified as correct.
+\sshead{Carbon's eight-bucket model}
+For affine mass $D$, affine numerator center $m$ and additive numerator radius $r$, check $D_{\min}>0$ and $10D_{\min}\norm z\ge99r$. At sign corners the remaining requirement is
+\[
+ \norm{99m-100Dz}^2-(10D\norm z-99r)^2\le0.
+\]
+Convexity of the original unsquared norm-minus-affine inequality extends corner success to the box. Expand the square at corners, keep the denominator products and round the positive cross term outward. The resulting upper polynomial is $C+\sum_{i<j}J_{ij}s_is_j$, with one sign fixed for linear terms.
+
+On a triangle whose edge signs multiply to $-1$, at least one preference fails. Peel the smallest remaining magnitude $w$ from all three edges and subtract $2w$ from the absolute bound. Never reuse capacity. If necessary fix up to two signs, covering every branch.
+\highlight{The absolute bound certifies 856. Triangle corrections reach 1,998. Conditioning closes the last two. This confirms 2,000 nominal answers already known to be feasible, including all 392 prior M5 abstentions.}
+On a separate boundary batch, 95 passes become 129, with 27 unchanged proposals and seven replacements. For 382 cases a common answer is impossible under the stated uncertainty set. One more permits nonpositive mass.
+\newpage
+\hd{09 \quad ENGINEERING REVIEW}{Two arithmetic fixes before release}
+\sshead{Carbon 439 \quad A carry can reverse an interval}
+Take $a=2^{-27}$, masses $(1-a,a)$ and values $((1+a)2^{-1021},0)$, with no uncertainty. At the smallest exponent, a carry must still normalize. The modeled upper product becomes \texttt{0010000000000000} instead of \texttt{0020000000000000}. It falls below the lower endpoint. A later radius becomes zero. The modeled acceptance has exact relative error
+\[
+ (2^{52}-1)/(2^{54}-1)\approx25\%.
+\]
+This prediction comes from an independent model of the source, outside Carbon's logged trials. Replay the supplied two-bucket input on an isolated future version. Normalize at equality, reject reversed endpoints and check enclosure before deriving any radius. The local corrected rounding model passed 198 checks.
+\sshead{Cobalt V72.4.1 \quad Subtract exactly before summing}
+Use one coordinate of a 128-token page with $(2^{56},-2,-2^{56},128)$ and 124 zeros. Sequential binary64 produces center 1. Even an exact sum of the rounded residuals gives zero. The true mean differs by $1/64$. Scaling by $2^{-56}$ keeps entries in $[-1,1]$ and leaves a missing $2^{-62}$ charge.
+
+Sum raw BF16 integers and subtract 128 times the stored FP32 center on one $2^{-149}$ grid. The supplied reference uses signed 286-bit residuals and 576 bits for the sum of 64 squares. This is a metadata counterexample under the specified arithmetic, with no demonstrated wrong native output.
+\sshead{Desktop and the two GPU logs}
+The repeated Fix.1 message is one source. We verified its archive, patch, 104 internal hashes and 237 archived controls. Independent offline checks reproduced the 864 missed identities, 252 prior detections, 1,584 preserved correct deliveries and 1,008 refusals. This review did not build the C++ reporter.
+
+The three instrumented captures record 15, 19 and 14 successful CPU fallbacks. Both devices agree on 120,192 delivered words. The 44 raw input files are absent, so exact target regrading remains open. The reruns cannot establish the earlier unrecorded outcomes.
+\highlight{\textbf{Decision \quad HOLD.} On seven long Qwen captures the recorded HBM ratios favored V72.4.1. Across all 44 files the ratios were $0.958\times$ and $0.670\times$, before CPU and sealing costs. Verify the arithmetic and entire delivery path before using a speed claim.}
+\end{document}

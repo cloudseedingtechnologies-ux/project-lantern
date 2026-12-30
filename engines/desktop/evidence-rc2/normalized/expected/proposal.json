@@ -1,0 +1,283 @@
+{
+  "minima": {
+    "181439/256": {
+      "also_scaled_131": {
+        "attained": {
+          "available": true,
+          "first": "48468151532641",
+          "k": 1075,
+          "left": "48468151532634",
+          "right": "48468151532645",
+          "step": 131
+        },
+        "minimum": 1075,
+        "preceding": {
+          "available": false,
+          "first": "24234075766386",
+          "k": 1074,
+          "left": "24234075766317",
+          "right": "24234075766322",
+          "step": 131
+        }
+      },
+      "public": {
+        "attained": {
+          "available": true,
+          "first": "48468151532641",
+          "k": 1075,
+          "left": "48468151532632",
+          "right": "48468151532648",
+          "step": 131
+        },
+        "minimum": 1075,
+        "preceding": {
+          "available": false,
+          "first": "24234075766386",
+          "k": 1074,
+          "left": "24234075766316",
+          "right": "24234075766324",
+          "step": 131
+        }
+      }
+    },
+    "712/1": {
+      "also_scaled_131": {
+        "attained": {
+          "available": true,
+          "first": "479228781851039",
+          "k": 1083,
+          "left": "479228781850989",
+          "right": "479228781851103",
+          "step": 131
+        },
+        "minimum": 1083,
+        "preceding": {
+          "available": false,
+          "first": "239614390925585",
+          "k": 1082,
+          "left": "239614390925495",
+          "right": "239614390925551",
+          "step": 131
+        }
+      },
+      "public": {
+        "attained": {
+          "available": true,
+          "first": "59903597731429",
+          "k": 1080,
+          "left": "59903597731328",
+          "right": "59903597731456",
+          "step": 131
+        },
+        "minimum": 1080,
+        "preceding": {
+          "available": false,
+          "first": "29951798865780",
+          "k": 1079,
+          "left": "29951798865664",
+          "right": "29951798865728",
+          "step": 131
+        }
+      }
+    },
+    "90719/128": {
+      "also_scaled_131": {
+        "attained": {
+          "available": true,
+          "first": "97315701028349",
+          "k": 1076,
+          "left": "97315701028333",
+          "right": "97315701028356",
+          "step": 131
+        },
+        "minimum": 1076,
+        "preceding": {
+          "available": false,
+          "first": "48657850514240",
+          "k": 1075,
+          "left": "48657850514167",
+          "right": "48657850514178",
+          "step": 131
+        }
+      },
+      "public": {
+        "attained": {
+          "available": true,
+          "first": "97315701028349",
+          "k": 1076,
+          "left": "97315701028328",
+          "right": "97315701028360",
+          "step": 131
+        },
+        "minimum": 1076,
+        "preceding": {
+          "available": false,
+          "first": "48657850514240",
+          "k": 1075,
+          "left": "48657850514164",
+          "right": "48657850514180",
+          "step": 131
+        }
+      }
+    },
+    "max1": {
+      "also_scaled_131": {
+        "attained": {
+          "available": true,
+          "first": "1",
+          "k": 1074,
+          "left": "1",
+          "right": "1",
+          "step": 1
+        },
+        "minimum": 1074,
+        "preceding": {
+          "available": false,
+          "first": "1",
+          "k": 1073,
+          "left": "1",
+          "right": "0",
+          "step": 1
+        }
+      },
+      "public": {
+        "attained": {
+          "available": true,
+          "first": "1",
+          "k": 1074,
+          "left": "1",
+          "right": "1",
+          "step": 1
+        },
+        "minimum": 1074,
+        "preceding": {
+          "available": false,
+          "first": "1",
+          "k": 1073,
+          "left": "1",
+          "right": "0",
+          "step": 1
+        }
+      }
+    },
+    "max2": {
+      "also_scaled_131": {
+        "attained": {
+          "available": true,
+          "first": "1",
+          "k": 1074,
+          "left": "1",
+          "right": "1",
+          "step": 1
+        },
+        "minimum": 1074,
+        "preceding": {
+          "available": false,
+          "first": "1",
+          "k": 1073,
+          "left": "1",
+          "right": "0",
+          "step": 1
+        }
+      },
+      "public": {
+        "attained": {
+          "available": true,
+          "first": "1",
+          "k": 1074,
+          "left": "1",
+          "right": "1",
+          "step": 1
+        },
+        "minimum": 1074,
+        "preceding": {
+          "available": false,
+          "first": "1",
+          "k": 1073,
+          "left": "1",
+          "right": "0",
+          "step": 1
+        }
+      }
+    }
+  },
+  "scope": "Synthetic normalized witness. Two settings per format. No native or candidate credit.",
+  "trials": {
+    "also_scaled_131": {
+      "comparisons": {
+        "grouped": {
+          "BF16_same": 804,
+          "FP32_same": 804,
+          "FP64_closer": 504,
+          "FP64_farther": 48,
+          "FP64_same": 588,
+          "closer": 504,
+          "farther": 48,
+          "same": 2196
+        },
+        "sequential": {
+          "BF16_same": 804,
+          "FP32_same": 804,
+          "FP64_closer": 888,
+          "FP64_farther": 48,
+          "FP64_same": 204,
+          "closer": 888,
+          "farther": 48,
+          "same": 1812
+        }
+      },
+      "counts": {
+        "BF16_returned": 804,
+        "BF16_withheld": 432,
+        "FP32_returned": 804,
+        "FP32_withheld": 432,
+        "FP64_returned": 1140,
+        "FP64_withheld": 96,
+        "positive_pre": 408,
+        "same_scaled_boxes": 234,
+        "unit_and_positive": 618,
+        "zero_pre": 210
+      },
+      "families_with_identical_plans": 190,
+      "k": 1083
+    },
+    "public": {
+      "comparisons": {
+        "grouped": {
+          "BF16_same": 804,
+          "FP32_same": 804,
+          "FP64_closer": 384,
+          "FP64_farther": 264,
+          "FP64_same": 492,
+          "closer": 384,
+          "farther": 264,
+          "same": 2100
+        },
+        "sequential": {
+          "BF16_same": 804,
+          "FP32_same": 804,
+          "FP64_closer": 768,
+          "FP64_farther": 264,
+          "FP64_same": 108,
+          "closer": 768,
+          "farther": 264,
+          "same": 1716
+        }
+      },
+      "counts": {
+        "BF16_returned": 804,
+        "BF16_withheld": 432,
+        "FP32_returned": 804,
+        "FP32_withheld": 432,
+        "FP64_returned": 1140,
+        "FP64_withheld": 96,
+        "positive_pre": 408,
+        "same_scaled_boxes": 156,
+        "unit_and_positive": 618,
+        "zero_pre": 210
+      },
+      "families_with_identical_plans": 190,
+      "k": 1080
+    }
+  }
+}

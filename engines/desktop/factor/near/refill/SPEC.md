@@ -1,0 +1,23 @@
+# Refill498 transfer. Draft before the new panel
+
+Private scalar attention study at exact inclusive 10%. Retain the Port32 1.0.0 contract, raw stream length, public 32-query alphabet, four BF16 outputs, corrected v2.2 tariff, correct sealing assumption and all caps. Source reference materials are in near/paired, near/trim_s, near/reserve and their separate reviews. No new software or native execution.
+
+## Wire
+
+The paired byte ROM of Trim32S is retained. Beginning at byte offset 65,280 of its old padding put the sixteen integer floors of 2^656 exp(j/512), j=1,...,16, consecutively as little-endian 83-byte words. Leave all other bytes alone, including the Q480 increment at offset 69,410. ROM still 69,649 bytes. No stored labels, subsequent query choices, completed votes or proposal words.
+
+Construct the Guarded Trim32S root from all raw keys. Retain its first 512 bytes exactly. The first byte of this record determines whether any query is marked by n = header[0] & 63. Only if n > 0, append at offset 512 an exact list of counts and per-lane signed value sums for each of the 257 keys in ascending order. Do not remove zero counts. Pad the entire 15,872 bytes with zero. The first 512 bytes may be read independently. Limit secondary data to four additional 512-byte records.
+
+For each key, byte 0..254 means its count. An escape 255 means a following unsigned 16-bit little-endian count in 255..2048. Count zero has no payload. Otherwise use b=8+bit_length(count). Store the four signed sums back-to-back as little-endian b-bit two's complement fields, lane zero least significant. Use ceil(4b/8) bytes with unused high bits zero. The width depends on exposed count. For a positive n, b<=11+n/8. Thus the sum of b over positive keys is ≤3083. Each payload has at most half a byte of padding. At most 8 counts require escapes. Total bytes ≤257+16+3083/2+257/2=1943. All sums including the positive 128n endpoint fit.
+
+## Query
+
+Call Guarded exactly as before ignoring bytes outside the first record. A delivery, strict negative or budget denial stops. A complete inconclusive marked query, and only such a query, permits one additional attempt. Read the grouped data in the four additional records (charge all four visits) and one constant at |q|. No raw opening. Keep the complete vote trace, prior attempts, charges, denied operations, prior judgments and all output words. The full fallback uses signed integer operations and one fresh box. Output identical prior words when Guarded is conclusive. A budget denial always returns HOLD with no delivered words. Meter all numerical operations under the v2.2 corrected model, including paid wide branches. Traversal, packing and structural decoding follow the parent. Additionally charge the tests for escapes and occupancy and bit_length and Add for b. Structural addresses and branch bookkeeping have no numerical charge. No precomputed decision.
+
+Let B=2^328, Q=B². Traverse all keys in increasing order for positive q and reverse order for negative. Use Q at the first address (including an empty one), then a step of floor(w*step/Q) across EACH of the remaining 256 positions. If w=aB+b and step=cB+d, this equals ac + floor((ad+bc+floor(bd/B))/B). Do not materialize a product of two full weights. Accumulate count and each active lane separately in high and low sums times a and b, then recompose at the end as hi*B+lo. Empty rows require no sum update.
+
+Let D be this weighted count and N a signed weighted value sum. Compute floor(N*2^624/D) by shifting 312 bits at a time, using a split D to obtain the exact signed remainder of the first division. Use mathematical floor, including negative values. For honest marked records the true |Y| per coordinate is below 17 in least BF16 units, by construction. Prove all widths. The resulting active center is at fraction 498, radius 2, masks exact zero. Use the original positive corner and negative distance tests and count all prior failures. If still inconclusive return HOLD. Every arithmetic result must have magnitude length ≤1023 and every multiplier input ≤511. Include sealed memory, visits, working storage, charged arithmetic and setup separately.
+
+## Focus
+
+Independently check containment, geometry, setup and correctness of this fallback on synthetic legal physical rows. Challenge preservation of all prior feasible answers at full arithmetic budget, especially an older Reserve PASS on a slightly different center. Prove or refute an all-input claim. A denial or unresolved result is no delivery. Keep the unconstrained or out-of-domain cases out of the main claims. No V72, 407 or #426 work.

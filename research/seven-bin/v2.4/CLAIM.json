@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v2.4-Affine-20261227",
+  "cutoffDate": "2026-12-27",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted",
+    "private-source-omitted",
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "For the D64 stream pinned in prefix.json from n=1024 through 65536, the nearest-even BF16 affine answer under exact contraction has relative 2-norm error at most 7965496/100000000 throughout the specified residual-score region. Separately, 1678 preserved historical answers plus 50 new proposals meet the existing limit of 1/10.",
+  "statement": {
+    "informal": "The hash pins Lantern_v2_4.tex. The synthetic range theorem is on pp. 2\u20136, and the separate D64 repair experiment is on pp. 7\u20138.",
+    "formalArtifact": null,
+    "statementHash": "e95167514f294994e44a93217d38cb53fa56d8c38080b1359e73b2d2051e830d",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra with separate same-session numerical, engineering and certificate reviews. Methods selected on development evidence. No external referee.",
+    "humanInputs": [
+      "project lead set the exact tolerance and experiment and supplied research handoffs."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": false
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Proof draft and finite synthetic verification only. No model throughput, external custody or unconditional flat inference claim.",
+  "unresolvedGates": [
+    "Independent review beyond this session and formal verification of the analytical bridge",
+    "Held-out anchor coverage and fully charged end-to-end measurement",
+    "Original RKV data, interval receipts and observer custody",
+    "Native regression of the two source-model findings, verified sealing and reporting"
+  ],
+  "decision": "HOLD"
+}

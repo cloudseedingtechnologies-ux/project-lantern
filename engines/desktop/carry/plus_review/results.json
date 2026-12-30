@@ -1,0 +1,78 @@
+{
+  "cases": {
+    "negative_odd": [
+      1,
+      -1905,
+      "YES",
+      [
+        17,
+        31
+      ]
+    ],
+    "positive_odd": [
+      2,
+      3683,
+      "YES",
+      [
+        15,
+        31
+      ]
+    ],
+    "same_dot": [
+      1,
+      0,
+      "YES",
+      [
+        17,
+        31
+      ]
+    ],
+    "slot1": [
+      1,
+      -4096,
+      "YES",
+      [
+        1,
+        31
+      ]
+    ],
+    "slot31": [
+      2,
+      4096,
+      "YES",
+      [
+        31
+      ]
+    ],
+    "small": [
+      1,
+      0,
+      "IMPOSSIBLE",
+      [
+        17,
+        31
+      ]
+    ],
+    "strict": [
+      2,
+      1905,
+      "IMPOSSIBLE",
+      [
+        18,
+        31
+      ]
+    ]
+  },
+  "inputs": {
+    "atlas/bench.py": "5f39fdbf8c76c09786b094876d085848c2be8e6ea1e01e91dbf57ea69f965353",
+    "atlas/kernel.py": "0dff9f821d5d3bd131659d34932e9d8e1a11a472fedd0d18439e555e7c242058",
+    "plane_math/audit.py": "7c333015033b24240d83f52d1837fa66c78d2192737f1b1f5cf08683369a1b37",
+    "plane_truth/oracle.py": "be3a21709711ca9f2ebd06ea9d5a4dce30d1f8817e2856906d8cd353a17200eb",
+    "quartz_review/audit.py": "6f0a57483500a1c8953240444c7060d2633a66769f50faa6cd50001651d200ee",
+    "quartz_review/checks.py": "b687769aee243dab34beda2e35e76eb283e279b4c56069db906c1eecace3fe2c",
+    "referee/truth.py": "f241e44e6ad646aa6822a0669454df0148212101ce11066a2261cedf6416b516"
+  },
+  "rejected": 57,
+  "rom_sha256": "c5d51c67f4ea97ad5cabc6d521e076b4b01289a50c24d47005e831493b771b67",
+  "signed_ticks": 4097
+}

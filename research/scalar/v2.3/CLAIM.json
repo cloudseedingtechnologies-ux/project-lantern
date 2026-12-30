@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v23-Cross-Page-Cancellation-20261228",
+  "cutoffDate": "2026-12-28",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "With the scalar contract and logical resource caps in RULES.md, P recovered all 50 original G refusals including 32 exact zeros. It preserved all 78 prior deliveries and certified the 256 fresh requests. The proof applies to correctly sealed bounded-key inputs. No production or general performance conclusion.",
+  "statement": {
+    "informal": "PROOF.md defines the sealed contract, conditional proof and limitations. ADDENDUM.md records follow-up work. The hash binds PROOF.md.",
+    "formalArtifact": null,
+    "statementHash": "75de38e0df38d8e5c49893f1be8c65bce55642860848619bd4b85069c1429f56",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra developed the readers, proof, driver and brief. Separate contributors supplied additional summary and rounding checks, a fresh generator, the Cobalt receipt analysis and the target audit. The earlier referee is reused.",
+    "humanInputs": [
+      "project lead supplied a Cobalt handoff and requested recovery of the 50 previous refusals through mergeable cross-page cancellation at the same budget and exact 1/10."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Proof draft and reproducible synthetic benchmark with logical resource limits.",
+  "unresolvedGates": [
+    "External observation",
+    "Independent proof and budget review",
+    "Multidimensional realistic keys, update costs, physical measurements and production validation"
+  ],
+  "decision": "HOLD"
+}

@@ -1,0 +1,29 @@
+{
+  "baseline": {
+    "n": 3708,
+    "stored": 570,
+    "uniqueSettings": 3420,
+    "outcomes": {
+      "A": 1584,
+      "R": 1008,
+      "W": 1116
+    },
+    "evidence": {
+      "FAIL": 2376,
+      "PASS": 324,
+      "NO_DELIVERY": 1008
+    },
+    "uniqueOutcomes": {
+      "A": 1368,
+      "R": 936,
+      "W": 1116
+    },
+    "repeatDisagreements": []
+  },
+  "columns": [
+    "cobalt-build4",
+    "carbon413"
+  ],
+  "comparison_sha256": "2e3abaa57c1d10babf49ea5921560ebb4fb6109642480949f13ad0c091859621",
+  "realV72": "HOLD"
+}

@@ -1,0 +1,37 @@
+{
+  "hold_layout": "PASS",
+  "non_delivery": "PASS",
+  "opposite": {
+    "inputs": [
+      "86c06b06d65eeb317c8620e537322dc782d61b4ffb73db36b77d9fe3327de96e",
+      "8f6e637e3b3981c3b9e70faddc76b43d642525092071fc0c8a4c6a30f958a0d7"
+    ],
+    "query": -1,
+    "words": [
+      "8001",
+      "0001",
+      "0001",
+      "8001"
+    ]
+  },
+  "oracle_controls": 74,
+  "rejection_checks": 16,
+  "rejections": {
+    "bad_mode": "mode",
+    "bad_padding": "padding",
+    "bad_query": "unknown query",
+    "bad_size": "expected 240 bytes",
+    "changed": "integrity",
+    "false_IMPOSSIBLE_admission": "wrong decision or word",
+    "false_IMPOSSIBLE_arithmetic": "decision unresolved or wrong",
+    "false_YES_admission": "wrong decision or word",
+    "false_YES_arithmetic": "decision unresolved or wrong",
+    "lost_YES": "wrong decision or word",
+    "negative_exact_zero_admission": "wrong decision or word",
+    "negative_exact_zero_arithmetic": "signed zero",
+    "omitted": "integrity",
+    "swap": "wrong decision or word",
+    "swap_arithmetic": "upper face",
+    "wrong_source": "context"
+  }
+}

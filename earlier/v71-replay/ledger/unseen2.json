@@ -1,0 +1,307 @@
+{
+  "summary": {
+    "wire": 1067008,
+    "paired": 84,
+    "full": 276,
+    "cold": 240,
+    "dense": 420,
+    "densecold": 384,
+    "denseV": 192,
+    "passes": 0,
+    "rescue": 0,
+    "calls": 58,
+    "n": 12,
+    "maxerr": 0.03513173241628008,
+    "violations": 0
+  },
+  "rows": [
+    {
+      "label": "w140_u1_music_lilypond_counterpoint_smol_L14_kv2",
+      "tau": 0.05,
+      "levels": [
+        8,
+        6,
+        6,
+        8
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 8,
+      "full": 24,
+      "cold": 21,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 90624,
+      "calls": 5,
+      "errors": [
+        0.0031220885520423774,
+        0.00902634783406169,
+        0.008280034664608586
+      ]
+    },
+    {
+      "label": "w140_u1_music_lilypond_counterpoint_smol_L14_kv2",
+      "tau": 0.1,
+      "levels": [
+        8,
+        4,
+        4,
+        8
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 6,
+      "full": 22,
+      "cold": 19,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 86528,
+      "calls": 5,
+      "errors": [
+        0.0063527064593032955,
+        0.013581195028255789,
+        0.020036975575034578
+      ]
+    },
+    {
+      "label": "w140_u1_music_lilypond_counterpoint_smol_L14_kv2",
+      "tau": 0.15,
+      "levels": [
+        8,
+        4,
+        4,
+        6
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 6,
+      "full": 22,
+      "cold": 19,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 84480,
+      "calls": 5,
+      "errors": [
+        0.0106565418542327,
+        0.015053628760312758,
+        0.022841966255841808
+      ]
+    },
+    {
+      "label": "w140_u1_music_lilypond_counterpoint_gpt2_L5_h5",
+      "tau": 0.05,
+      "levels": [
+        8,
+        8,
+        16,
+        16
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 10,
+      "full": 26,
+      "cold": 23,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 102912,
+      "calls": 5,
+      "errors": [
+        0.006083886846478298
+      ]
+    },
+    {
+      "label": "w140_u1_music_lilypond_counterpoint_gpt2_L5_h5",
+      "tau": 0.1,
+      "levels": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 8,
+      "full": 24,
+      "cold": 21,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 94720,
+      "calls": 5,
+      "errors": [
+        0.014045348389647267
+      ]
+    },
+    {
+      "label": "w140_u1_music_lilypond_counterpoint_gpt2_L5_h5",
+      "tau": 0.15,
+      "levels": [
+        6,
+        8,
+        8,
+        8
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 8,
+      "full": 24,
+      "cold": 21,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 92672,
+      "calls": 5,
+      "errors": [
+        0.019212831585547385
+      ]
+    },
+    {
+      "label": "w140_u2_verilog_riscv_pipeline_rtl_smol_L14_kv0",
+      "tau": 0.05,
+      "levels": [
+        8,
+        8,
+        16,
+        6
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 9,
+      "full": 25,
+      "cold": 22,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 96768,
+      "calls": 5,
+      "errors": [
+        8.82364497349389e-05,
+        0.004113114407249863,
+        0.0018594132998472639
+      ]
+    },
+    {
+      "label": "w140_u2_verilog_riscv_pipeline_rtl_smol_L14_kv0",
+      "tau": 0.1,
+      "levels": [
+        8,
+        6,
+        16,
+        4
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 8,
+      "full": 24,
+      "cold": 21,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 92672,
+      "calls": 5,
+      "errors": [
+        0.0002677399472302667,
+        0.0077204950928315705,
+        0.005112084413765938
+      ]
+    },
+    {
+      "label": "w140_u2_verilog_riscv_pipeline_rtl_smol_L14_kv0",
+      "tau": 0.15,
+      "levels": [
+        8,
+        6,
+        8,
+        4
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 7,
+      "full": 23,
+      "cold": 20,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 88576,
+      "calls": 5,
+      "errors": [
+        0.000267688921638175,
+        0.015056696197113407,
+        0.005115356906636632
+      ]
+    },
+    {
+      "label": "w140_u3_seismic_crustal_tomography_gpt2_L5_h11",
+      "tau": 0.05,
+      "levels": [
+        4,
+        6,
+        4,
+        8
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 6,
+      "full": 22,
+      "cold": 19,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 84480,
+      "calls": 5,
+      "errors": [
+        0.0074069941691264005
+      ]
+    },
+    {
+      "label": "w140_u3_seismic_crustal_tomography_gpt2_L5_h11",
+      "tau": 0.1,
+      "levels": [
+        0,
+        6,
+        4,
+        6
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 5,
+      "full": 21,
+      "cold": 18,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 78336,
+      "calls": 4,
+      "errors": [
+        0.020912814296188048
+      ]
+    },
+    {
+      "label": "w140_u3_seismic_crustal_tomography_gpt2_L5_h11",
+      "tau": 0.15,
+      "levels": [
+        0,
+        4,
+        4,
+        4
+      ],
+      "passes": 0,
+      "rescue": 0,
+      "paired": 3,
+      "full": 19,
+      "cold": 16,
+      "dense": 35,
+      "densecold": 32,
+      "denseV": 16,
+      "wire": 74240,
+      "calls": 4,
+      "errors": [
+        0.03513173241628008
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "algebra": {
+    "extremes": 48,
+    "full_exp": 129,
+    "packings": 2048,
+    "products": 2048
+  },
+  "bad_inputs": [
+    "empty stream",
+    "record",
+    "record",
+    "record",
+    "record",
+    "record",
+    "BF16 value",
+    "BF16 value",
+    "record",
+    "illegal tick",
+    "illegal tick",
+    "illegal tick",
+    "illegal tick",
+    "intake ROM pin",
+    "intake ROM pin",
+    "intake ROM pin"
+  ],
+  "midpoints": 357632,
+  "relations": {
+    "alterations": {
+      "absent method": "coverage",
+      "empty proof": "polynomial digest",
+      "lower bound": "4800-bit interval and guard",
+      "missing proof tag": "not enough values to unpack (expected 10, got 9)",
+      "nearest": "4800-bit interval and guard",
+      "pairing": "pairing",
+      "penalty": "4800-bit interval and guard",
+      "polynomial": "polynomial digest",
+      "reversed": "numeric fields",
+      "route": "4800-bit decision",
+      "shift exponent": "4800-bit interval and guard",
+      "upper bound": "4800-bit interval and guard",
+      "vote": "4800-bit decision",
+      "word 64": "polynomial digest",
+      "wrong sign": "sign tag"
+    },
+    "keys_sha256": "5965d85dcb8887307b39d0fd9a8b88ff86059dc0c86ca655193630f568b82429",
+    "permutation_tests": 132,
+    "selected_families": {
+      "archive": 4,
+      "fresh": 19,
+      "post": 2,
+      "second": 10,
+      "third": 9
+    }
+  },
+  "state_contacts": [
+    [
+      "denominator",
+      true,
+      true,
+      "YES",
+      1024,
+      "4b2bb9b1a6bafba5f07b58914c01a2640cce5c8d6a4135debc8d7c321aaf26db"
+    ],
+    [
+      "denominator",
+      false,
+      false,
+      "NO",
+      1024,
+      "c2ae68b115156600b5015d2fcc851f766899f44b0b1d42e72b352bffc0175267"
+    ],
+    [
+      "numerator",
+      true,
+      true,
+      "YES",
+      1024,
+      "54c2e3e8dd0369d247e3260d4839f2803cc00eb315d1059069180843de068b0e"
+    ],
+    [
+      "numerator",
+      false,
+      false,
+      "NO",
+      1024,
+      "6458eb21c2e165d8771a81e60ddf3562f2c195ed5c778dbf6c16144c847a4d70"
+    ],
+    [
+      "full_signed",
+      true,
+      true,
+      "YES",
+      1024,
+      "a9e913fc7c77f0b33da40215744af33b5e8b43829c32ed298b6e6507d3c2f20b"
+    ],
+    [
+      "full_signed",
+      false,
+      true,
+      "YES",
+      256,
+      "6a033ff0255127e4b75b5e7b856ccfeb73092a8b54c6fe865c0eabc637340244"
+    ],
+    [
+      "full_reflected",
+      true,
+      true,
+      "YES",
+      1024,
+      "3dc69861125ba46634a1092e723a5fa51d60017e92233b6683089814dc9fc7f9"
+    ],
+    [
+      "full_reflected",
+      false,
+      true,
+      "YES",
+      256,
+      "a429818366e1633e1f6a565120a4187219f532c71ea31fa67b9331e0f7c8b63e"
+    ]
+  ]
+}

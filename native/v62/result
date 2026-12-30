@@ -1,0 +1,9 @@
+overwrite 100 80
+fresh 1 2
+evict 100 80
+inconsistent radius accepted 1
+after rejected rollback length 64 previous 65
+64 verify_us 24.5726 nonseal_append_us 70.8409
+256 verify_us 103.22 nonseal_append_us 223.449
+1024 verify_us 1014.24 nonseal_append_us 1392.75
+2048 verify_us 1228.23 nonseal_append_us 1863.57

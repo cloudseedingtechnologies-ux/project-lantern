@@ -1,0 +1,894 @@
+[
+  {
+    "answer": 1783550653,
+    "key": [
+      "original",
+      876601,
+      512
+    ],
+    "prep": 283351588,
+    "work": {
+      "cached_features": 679,
+      "dictionary_visits": 1688,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 844,
+      "hints": 1663,
+      "moment_projection_products": 1940608,
+      "pair_products": 173824,
+      "peak_search_bytes": 1104920,
+      "pivots": 844,
+      "scalar_product_terms": 8600,
+      "sparse_bytes": 1252348,
+      "sparse_products": 149168560,
+      "tilt_projection_products": 1319680
+    }
+  },
+  {
+    "answer": 1186901474,
+    "key": [
+      "permuted",
+      876601,
+      512
+    ],
+    "prep": 286101141,
+    "work": {
+      "cached_features": 679,
+      "dictionary_visits": 1688,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 844,
+      "hints": 1663,
+      "moment_projection_products": 1940608,
+      "pair_products": 173824,
+      "peak_search_bytes": 1104920,
+      "pivots": 844,
+      "scalar_product_terms": 8600,
+      "sparse_bytes": 1252348,
+      "sparse_products": 149168560,
+      "tilt_projection_products": 1319680
+    }
+  },
+  {
+    "answer": 983383391,
+    "key": [
+      "original",
+      876602,
+      512
+    ],
+    "prep": 258725226,
+    "work": {
+      "cached_features": 633,
+      "dictionary_visits": 1532,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 766,
+      "hints": 779,
+      "moment_projection_products": 1878080,
+      "pair_products": 162048,
+      "peak_search_bytes": 1104920,
+      "pivots": 766,
+      "scalar_product_terms": 7514,
+      "sparse_bytes": 1262188,
+      "sparse_products": 136639080,
+      "tilt_projection_products": 512896
+    }
+  },
+  {
+    "answer": 1151661402,
+    "key": [
+      "permuted",
+      876602,
+      512
+    ],
+    "prep": 260099503,
+    "work": {
+      "cached_features": 633,
+      "dictionary_visits": 1532,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 766,
+      "hints": 779,
+      "moment_projection_products": 1878080,
+      "pair_products": 162048,
+      "peak_search_bytes": 1104920,
+      "pivots": 766,
+      "scalar_product_terms": 7514,
+      "sparse_bytes": 1262188,
+      "sparse_products": 136639080,
+      "tilt_projection_products": 512896
+    }
+  },
+  {
+    "answer": 925052465,
+    "key": [
+      "original",
+      876603,
+      512
+    ],
+    "prep": 254535971,
+    "work": {
+      "cached_features": 565,
+      "dictionary_visits": 1370,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 685,
+      "hints": 881,
+      "moment_projection_products": 1786304,
+      "pair_products": 144640,
+      "peak_search_bytes": 1104920,
+      "pivots": 685,
+      "scalar_product_terms": 6220,
+      "sparse_bytes": 1234264,
+      "sparse_products": 119002310,
+      "tilt_projection_products": 663680
+    }
+  },
+  {
+    "answer": 903711374,
+    "key": [
+      "permuted",
+      876603,
+      512
+    ],
+    "prep": 253790741,
+    "work": {
+      "cached_features": 565,
+      "dictionary_visits": 1370,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 685,
+      "hints": 881,
+      "moment_projection_products": 1786304,
+      "pair_products": 144640,
+      "peak_search_bytes": 1104920,
+      "pivots": 685,
+      "scalar_product_terms": 6220,
+      "sparse_bytes": 1234264,
+      "sparse_products": 119002310,
+      "tilt_projection_products": 663680
+    }
+  },
+  {
+    "answer": 1077697302,
+    "key": [
+      "original",
+      876604,
+      512
+    ],
+    "prep": 251300309,
+    "work": {
+      "cached_features": 501,
+      "dictionary_visits": 1160,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 580,
+      "hints": 1273,
+      "moment_projection_products": 1327808,
+      "pair_products": 128256,
+      "peak_search_bytes": 1104920,
+      "pivots": 580,
+      "scalar_product_terms": 5643,
+      "sparse_bytes": 1220884,
+      "sparse_products": 99467680,
+      "tilt_projection_products": 1094400
+    }
+  },
+  {
+    "answer": 1027864041,
+    "key": [
+      "permuted",
+      876604,
+      512
+    ],
+    "prep": 359671674,
+    "work": {
+      "cached_features": 501,
+      "dictionary_visits": 1160,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 580,
+      "hints": 1273,
+      "moment_projection_products": 1327808,
+      "pair_products": 128256,
+      "peak_search_bytes": 1104920,
+      "pivots": 580,
+      "scalar_product_terms": 5643,
+      "sparse_bytes": 1220884,
+      "sparse_products": 99467680,
+      "tilt_projection_products": 1094400
+    }
+  },
+  {
+    "answer": 466313117,
+    "key": [
+      "original",
+      876605,
+      128
+    ],
+    "prep": 193605250,
+    "work": {
+      "cached_features": 229,
+      "dictionary_visits": 564,
+      "expanded_feature_cache_bytes": 65536,
+      "feature_visits": 282,
+      "hints": 382,
+      "moment_projection_products": 163584,
+      "pair_products": 14656,
+      "peak_search_bytes": 122831,
+      "pivots": 282,
+      "scalar_product_terms": 2029,
+      "sparse_bytes": 596060,
+      "sparse_products": 19441644,
+      "tilt_projection_products": 131968
+    }
+  },
+  {
+    "answer": 467811765,
+    "key": [
+      "permuted",
+      876605,
+      128
+    ],
+    "prep": 204592341,
+    "work": {
+      "cached_features": 229,
+      "dictionary_visits": 564,
+      "expanded_feature_cache_bytes": 65536,
+      "feature_visits": 282,
+      "hints": 382,
+      "moment_projection_products": 163584,
+      "pair_products": 14656,
+      "peak_search_bytes": 122831,
+      "pivots": 282,
+      "scalar_product_terms": 2029,
+      "sparse_bytes": 596060,
+      "sparse_products": 19441644,
+      "tilt_projection_products": 131968
+    }
+  },
+  {
+    "answer": 971564138,
+    "key": [
+      "original",
+      876606,
+      512
+    ],
+    "prep": 360817450,
+    "work": {
+      "cached_features": 553,
+      "dictionary_visits": 1298,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 649,
+      "hints": 2100,
+      "moment_projection_products": 1736256,
+      "pair_products": 141568,
+      "peak_search_bytes": 1104920,
+      "pivots": 649,
+      "scalar_product_terms": 6022,
+      "sparse_bytes": 1228684,
+      "sparse_products": 112144604,
+      "tilt_projection_products": 2692864
+    }
+  },
+  {
+    "answer": 1068080530,
+    "key": [
+      "permuted",
+      876606,
+      512
+    ],
+    "prep": 332922267,
+    "work": {
+      "cached_features": 553,
+      "dictionary_visits": 1298,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 649,
+      "hints": 2100,
+      "moment_projection_products": 1736256,
+      "pair_products": 141568,
+      "peak_search_bytes": 1104920,
+      "pivots": 649,
+      "scalar_product_terms": 6022,
+      "sparse_bytes": 1228684,
+      "sparse_products": 112144604,
+      "tilt_projection_products": 2692864
+    }
+  },
+  {
+    "answer": 2800981242,
+    "key": [
+      "original",
+      876607,
+      512
+    ],
+    "prep": 474461440,
+    "work": {
+      "cached_features": 1674,
+      "dictionary_visits": 4808,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 2404,
+      "hints": 3638,
+      "moment_projection_products": 8234752,
+      "pair_products": 428544,
+      "peak_search_bytes": 1104920,
+      "pivots": 2404,
+      "scalar_product_terms": 46331,
+      "sparse_bytes": 1827916,
+      "sparse_products": 655493872,
+      "tilt_projection_products": 4606592
+    }
+  },
+  {
+    "answer": 2781495805,
+    "key": [
+      "permuted",
+      876607,
+      512
+    ],
+    "prep": 428227058,
+    "work": {
+      "cached_features": 1674,
+      "dictionary_visits": 4808,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 2404,
+      "hints": 3638,
+      "moment_projection_products": 8234752,
+      "pair_products": 428544,
+      "peak_search_bytes": 1104920,
+      "pivots": 2404,
+      "scalar_product_terms": 46331,
+      "sparse_bytes": 1827916,
+      "sparse_products": 655493872,
+      "tilt_projection_products": 4606592
+    }
+  },
+  {
+    "answer": 972852452,
+    "key": [
+      "original",
+      876608,
+      512
+    ],
+    "prep": 365523228,
+    "work": {
+      "cached_features": 369,
+      "dictionary_visits": 844,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 422,
+      "hints": 264,
+      "moment_projection_products": 996352,
+      "pair_products": 94464,
+      "peak_search_bytes": 1104920,
+      "pivots": 422,
+      "scalar_product_terms": 4039,
+      "sparse_bytes": 1232800,
+      "sparse_products": 73209404,
+      "tilt_projection_products": 49536
+    }
+  },
+  {
+    "answer": 962075891,
+    "key": [
+      "permuted",
+      876608,
+      512
+    ],
+    "prep": 400146042,
+    "work": {
+      "cached_features": 369,
+      "dictionary_visits": 844,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 422,
+      "hints": 264,
+      "moment_projection_products": 996352,
+      "pair_products": 94464,
+      "peak_search_bytes": 1104920,
+      "pivots": 422,
+      "scalar_product_terms": 4039,
+      "sparse_bytes": 1232800,
+      "sparse_products": 73209404,
+      "tilt_projection_products": 49536
+    }
+  },
+  {
+    "answer": 470764200,
+    "key": [
+      "original",
+      876609,
+      512
+    ],
+    "prep": 447780399,
+    "work": {}
+  },
+  {
+    "answer": 344660500,
+    "key": [
+      "permuted",
+      876609,
+      512
+    ],
+    "prep": 384121365,
+    "work": {}
+  },
+  {
+    "answer": 328022407,
+    "key": [
+      "original",
+      876610,
+      512
+    ],
+    "prep": 364925629,
+    "work": {}
+  },
+  {
+    "answer": 315154347,
+    "key": [
+      "permuted",
+      876610,
+      512
+    ],
+    "prep": 407856774,
+    "work": {}
+  },
+  {
+    "answer": 575181578,
+    "key": [
+      "original",
+      876611,
+      512
+    ],
+    "prep": 383879174,
+    "work": {
+      "cached_features": 62,
+      "dictionary_visits": 138,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 69,
+      "hints": 314,
+      "moment_projection_products": 103552,
+      "pair_products": 15872,
+      "peak_search_bytes": 1104920,
+      "pivots": 69,
+      "scalar_product_terms": 650,
+      "sparse_bytes": 1279480,
+      "sparse_products": 12507078,
+      "tilt_projection_products": 208768
+    }
+  },
+  {
+    "answer": 556213760,
+    "key": [
+      "permuted",
+      876611,
+      512
+    ],
+    "prep": 359956369,
+    "work": {
+      "cached_features": 62,
+      "dictionary_visits": 138,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 69,
+      "hints": 314,
+      "moment_projection_products": 103552,
+      "pair_products": 15872,
+      "peak_search_bytes": 1104920,
+      "pivots": 69,
+      "scalar_product_terms": 650,
+      "sparse_bytes": 1279480,
+      "sparse_products": 12507078,
+      "tilt_projection_products": 208768
+    }
+  },
+  {
+    "answer": 300286304,
+    "key": [
+      "original",
+      876612,
+      512
+    ],
+    "prep": 380871190,
+    "work": {}
+  },
+  {
+    "answer": 317944226,
+    "key": [
+      "permuted",
+      876612,
+      512
+    ],
+    "prep": 364747688,
+    "work": {}
+  },
+  {
+    "answer": 329841823,
+    "key": [
+      "original",
+      876613,
+      128
+    ],
+    "prep": 131867908,
+    "work": {
+      "cached_features": 18,
+      "dictionary_visits": 40,
+      "expanded_feature_cache_bytes": 65536,
+      "feature_visits": 20,
+      "hints": 8,
+      "moment_projection_products": 6336,
+      "pair_products": 1152,
+      "peak_search_bytes": 121526,
+      "pivots": 20,
+      "scalar_product_terms": 142,
+      "sparse_bytes": 601972,
+      "sparse_products": 1412080
+    }
+  },
+  {
+    "answer": 266481488,
+    "key": [
+      "permuted",
+      876613,
+      128
+    ],
+    "prep": 130549668,
+    "work": {
+      "cached_features": 18,
+      "dictionary_visits": 40,
+      "expanded_feature_cache_bytes": 65536,
+      "feature_visits": 20,
+      "hints": 8,
+      "moment_projection_products": 6336,
+      "pair_products": 1152,
+      "peak_search_bytes": 121526,
+      "pivots": 20,
+      "scalar_product_terms": 142,
+      "sparse_bytes": 601972,
+      "sparse_products": 1412080
+    }
+  },
+  {
+    "answer": 327816296,
+    "key": [
+      "original",
+      876614,
+      512
+    ],
+    "prep": 364373446,
+    "work": {}
+  },
+  {
+    "answer": 338192918,
+    "key": [
+      "permuted",
+      876614,
+      512
+    ],
+    "prep": 354867952,
+    "work": {}
+  },
+  {
+    "answer": 656652739,
+    "key": [
+      "original",
+      876615,
+      512
+    ],
+    "prep": 349265008,
+    "work": {
+      "cached_features": 126,
+      "dictionary_visits": 252,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 126,
+      "hints": 503,
+      "moment_projection_products": 504000,
+      "pair_products": 32256,
+      "peak_search_bytes": 1104920,
+      "pivots": 126,
+      "scalar_product_terms": 2982,
+      "sparse_bytes": 1860712,
+      "sparse_products": 35044884,
+      "tilt_projection_products": 1024128
+    }
+  },
+  {
+    "answer": 655740232,
+    "key": [
+      "permuted",
+      876615,
+      512
+    ],
+    "prep": 350039257,
+    "work": {
+      "cached_features": 126,
+      "dictionary_visits": 252,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 126,
+      "hints": 503,
+      "moment_projection_products": 504000,
+      "pair_products": 32256,
+      "peak_search_bytes": 1104920,
+      "pivots": 126,
+      "scalar_product_terms": 2982,
+      "sparse_bytes": 1860712,
+      "sparse_products": 35044884,
+      "tilt_projection_products": 1024128
+    }
+  },
+  {
+    "answer": 536172020,
+    "key": [
+      "original",
+      876616,
+      512
+    ],
+    "prep": 373286255,
+    "work": {
+      "cached_features": 8,
+      "dictionary_visits": 16,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 8,
+      "hints": 13,
+      "moment_projection_products": 1792,
+      "pair_products": 2048,
+      "peak_search_bytes": 1104920,
+      "pivots": 8,
+      "scalar_product_terms": 139,
+      "sparse_bytes": 1877356,
+      "sparse_products": 2247264
+    }
+  },
+  {
+    "answer": 530818794,
+    "key": [
+      "permuted",
+      876616,
+      512
+    ],
+    "prep": 351548712,
+    "work": {
+      "cached_features": 8,
+      "dictionary_visits": 16,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 8,
+      "hints": 13,
+      "moment_projection_products": 1792,
+      "pair_products": 2048,
+      "peak_search_bytes": 1104920,
+      "pivots": 8,
+      "scalar_product_terms": 139,
+      "sparse_bytes": 1877356,
+      "sparse_products": 2247264
+    }
+  },
+  {
+    "answer": 220593722,
+    "key": [
+      "original",
+      876617,
+      128
+    ],
+    "prep": 167453384,
+    "work": {}
+  },
+  {
+    "answer": 192081559,
+    "key": [
+      "permuted",
+      876617,
+      128
+    ],
+    "prep": 134255801,
+    "work": {}
+  },
+  {
+    "answer": 290268049,
+    "key": [
+      "original",
+      876618,
+      512
+    ],
+    "prep": 315639351,
+    "work": {}
+  },
+  {
+    "answer": 273825884,
+    "key": [
+      "permuted",
+      876618,
+      512
+    ],
+    "prep": 321965293,
+    "work": {}
+  },
+  {
+    "answer": 285967664,
+    "key": [
+      "original",
+      876619,
+      512
+    ],
+    "prep": 373680665,
+    "work": {}
+  },
+  {
+    "answer": 299736287,
+    "key": [
+      "permuted",
+      876619,
+      512
+    ],
+    "prep": 354508543,
+    "work": {}
+  },
+  {
+    "answer": 267717142,
+    "key": [
+      "original",
+      876620,
+      512
+    ],
+    "prep": 290108260,
+    "work": {}
+  },
+  {
+    "answer": 262280235,
+    "key": [
+      "permuted",
+      876620,
+      512
+    ],
+    "prep": 295830684,
+    "work": {}
+  },
+  {
+    "answer": 185369383,
+    "key": [
+      "original",
+      876621,
+      128
+    ],
+    "prep": 137855773,
+    "work": {}
+  },
+  {
+    "answer": 193810664,
+    "key": [
+      "permuted",
+      876621,
+      128
+    ],
+    "prep": 141165515,
+    "work": {}
+  },
+  {
+    "answer": 708871675,
+    "key": [
+      "original",
+      876622,
+      512
+    ],
+    "prep": 356006645,
+    "work": {
+      "cached_features": 76,
+      "dictionary_visits": 176,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 88,
+      "hints": 117,
+      "moment_projection_products": 113728,
+      "pair_products": 19456,
+      "peak_search_bytes": 1104920,
+      "pivots": 88,
+      "scalar_product_terms": 1535,
+      "sparse_bytes": 1819576,
+      "sparse_products": 23872464,
+      "tilt_projection_products": 2688
+    }
+  },
+  {
+    "answer": 611308225,
+    "key": [
+      "permuted",
+      876622,
+      512
+    ],
+    "prep": 391961063,
+    "work": {
+      "cached_features": 76,
+      "dictionary_visits": 176,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 88,
+      "hints": 117,
+      "moment_projection_products": 113728,
+      "pair_products": 19456,
+      "peak_search_bytes": 1104920,
+      "pivots": 88,
+      "scalar_product_terms": 1535,
+      "sparse_bytes": 1819576,
+      "sparse_products": 23872464,
+      "tilt_projection_products": 2688
+    }
+  },
+  {
+    "answer": 554342594,
+    "key": [
+      "original",
+      876623,
+      512
+    ],
+    "prep": 359259263,
+    "work": {
+      "cached_features": 40,
+      "dictionary_visits": 80,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 40,
+      "hints": 26,
+      "moment_projection_products": 45056,
+      "pair_products": 10240,
+      "peak_search_bytes": 1104920,
+      "pivots": 40,
+      "scalar_product_terms": 2003,
+      "sparse_bytes": 1833772,
+      "sparse_products": 10945760
+    }
+  },
+  {
+    "answer": 591413367,
+    "key": [
+      "permuted",
+      876623,
+      512
+    ],
+    "prep": 377516014,
+    "work": {
+      "cached_features": 40,
+      "dictionary_visits": 80,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 40,
+      "hints": 26,
+      "moment_projection_products": 45056,
+      "pair_products": 10240,
+      "peak_search_bytes": 1104920,
+      "pivots": 40,
+      "scalar_product_terms": 2003,
+      "sparse_bytes": 1833772,
+      "sparse_products": 10945760
+    }
+  },
+  {
+    "answer": 535065405,
+    "key": [
+      "original",
+      876624,
+      512
+    ],
+    "prep": 372067844,
+    "work": {
+      "cached_features": 54,
+      "dictionary_visits": 108,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 54,
+      "hints": 33,
+      "moment_projection_products": 91584,
+      "pair_products": 13824,
+      "peak_search_bytes": 1104920,
+      "pivots": 54,
+      "scalar_product_terms": 1523,
+      "sparse_bytes": 1867276,
+      "sparse_products": 15078312
+    }
+  },
+  {
+    "answer": 580932565,
+    "key": [
+      "permuted",
+      876624,
+      512
+    ],
+    "prep": 379886886,
+    "work": {
+      "cached_features": 54,
+      "dictionary_visits": 108,
+      "expanded_feature_cache_bytes": 262144,
+      "feature_visits": 54,
+      "hints": 33,
+      "moment_projection_products": 91584,
+      "pair_products": 13824,
+      "peak_search_bytes": 1104920,
+      "pivots": 54,
+      "scalar_product_terms": 1523,
+      "sparse_bytes": 1867276,
+      "sparse_products": 15078312
+    }
+  }
+]

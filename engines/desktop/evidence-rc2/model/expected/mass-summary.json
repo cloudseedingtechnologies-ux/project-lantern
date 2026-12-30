@@ -1,0 +1,305 @@
+{
+  "counts": {
+    "grouped": {
+      "frame_count": 618,
+      "positions": 81576,
+      "public_above": 426,
+      "public_below": 192,
+      "public_zero_centers_positive_radius": 50112,
+      "scaled_above": 426,
+      "scaled_below": 192,
+      "winners_131_public_above": 234,
+      "winners_131_scaled_above": 234,
+      "winners_1_public_below": 192,
+      "winners_1_scaled_below": 192,
+      "winners_2_public_above": 192,
+      "winners_2_scaled_above": 192
+    },
+    "sequential": {
+      "frame_count": 618,
+      "positions": 81576,
+      "public_above": 234,
+      "public_below": 384,
+      "public_zero_centers_positive_radius": 50112,
+      "scaled_above": 234,
+      "scaled_below": 384,
+      "winners_131_public_above": 234,
+      "winners_131_scaled_above": 234,
+      "winners_1_public_below": 192,
+      "winners_1_scaled_below": 192,
+      "winners_2_public_below": 192,
+      "winners_2_scaled_below": 192
+    }
+  },
+  "gap_input_hex": {
+    "0": [
+      "0",
+      "0"
+    ],
+    "181439/256": [
+      "408625f7ffffffff",
+      "408625f800000001"
+    ],
+    "340282366920938463463374607431768211455/5192296858534827628530496329220096": [
+      "40effffffffffffe",
+      "40f0000000000002"
+    ],
+    "65536": [
+      "40efffffffffffff",
+      "40f0000000000001"
+    ],
+    "680564733841876926926749214863536422911/10384593717069655257060992658440192": [
+      "40effffffffffffe",
+      "40f0000000000002"
+    ],
+    "712": [
+      "40863fffffffffff",
+      "4086400000000001"
+    ],
+    "87112285931760246646623899502532662132735/1329227995784915872903807060280344576": [
+      "40effffffffffffe",
+      "40f0000000000002"
+    ],
+    "90719/128": [
+      "408625efffffffff",
+      "408625f000000001"
+    ]
+  },
+  "projection_hex": {
+    "02ef277c42363dc0e989d4533b3a3a9b35a14dac0e57ddf3e6f42652c9d1a4e4": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "03da2ffe7b7ee6aa7179d44f1a530f7511dd63bd49b791b15e0466f2ae4262bc": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "08add7c059c16db44cdda98b81050671c51ce108ebad46d9bc54fa20f902c099": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "0a125ab4804285e5940e9d92b88e84694330869c61d58815f989ffdbd5137f0f": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "15a1d82ecee14be34081d39523fcf00ad8a03d9cb5982d43f8f43296130fa24a": {
+      "lower": "3fdfffffffffff7b",
+      "mid": "3fdfffffffffffc2",
+      "radius": "3cf1c00000000000",
+      "upper": "3fe0000000000004"
+    },
+    "16e89a852ba99a7ffd33be1865b0052cdb9b291d9f4d822d6d06fbf8cf4d5310": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "1ca91dbf836c0886399b2dfae09ed12d65bd445bf97baafc7d2f2fab5f1b0cbb": {
+      "lower": "0000162084f29d7a",
+      "mid": "0000162084f29d7e",
+      "radius": "0000000000000004",
+      "upper": "0000162084f29d82"
+    },
+    "21899328cf058d4c4a077437b49e62629d8abae9841dad308edc325cc610828f": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "2a9a93cb27981c1713b1aa3eef743cf02e3d426107bedbdfe4f78cdb30b843e5": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "3bd02409f37030bdc4e0397ecaf01e5945919c34a0770e61a58ba2ea7addbe68": {
+      "lower": "3fdffffffffffffb",
+      "mid": "3fe0000000000001",
+      "radius": "3cbc000000000000",
+      "upper": "3fe0000000000004"
+    },
+    "47f83708895fc2ee1184bd1bf05d97367294d33db818c91b421f277c4a4ffd18": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "552033bcd52d8185f92e60f85b24de11722334a0ed1c72a106e027128b83b58e": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "55bb8029a4b689ccc16c8c702bb2bff40874e1a68d197ba797dfaeb30503ac2f": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "565c6d1ce180722e07307396932327c036ec1927318a4e5cad03a8fe62332155": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "5dfdafdb347bfd37b3daf3ee200ee9e1664638cbd7bf779664732987453819fd": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "749175ba5c16e2af328400d63217f1ee6b35e31da1904437fb6887d18f7a9d75": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "778a1b84daba8e366a44fa5b18ae74111cb427a5c3b1487a5f5b8d3fa58b0a36": {
+      "lower": "3fdffffffffffef9",
+      "mid": "3fdfffffffffff80",
+      "radius": "3d01000000000000",
+      "upper": "3fe0000000000004"
+    },
+    "7ed579a2bbe339f5f0b85c9c4d22c020635a279c8463f22e76f99daacb6a8068": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "809c0e9d12b739aed489062e70c183433530b47840c49068c6c7a7cc2e7c0e3b": {
+      "lower": "0000160a6f7a3e2c",
+      "mid": "0000160a6f7a3e30",
+      "radius": "0000000000000004",
+      "upper": "0000160a6f7a3e34"
+    },
+    "814bfcec8f45d6ae2423238f1f9ba37cbee480d4edc15af27c06257148f4fe59": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "8280dac9625f6e5ae8b79e743107ee4b16f1b20fe7267812c65f34ae8eedbab0": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "83cba21ebe9885eb2b7fb59fc5235c42c63ab0cf2af9aa2cf7118ee1d887a20a": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "9a0a82f071de535eaf8d9715b34a131b4358174b97ebd6c904e83ad3a34313a8": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "a2ecbce6e0dff1956dc7d5f8d53fb78e8befab1709873d5019d41ab0e64fd0b7": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "aec90e52bb97e60111044a318143216307c074cb63bd11eae2679a28eb195882": {
+      "lower": "000000d9ed92a778",
+      "mid": "000000d9ed92a779",
+      "radius": "0000000000000001",
+      "upper": "000000d9ed92a77a"
+    },
+    "aef9d771ff127ba7f4e1ec8321ad2f30b0b1395cf7d63041ead6efb1abd94b6b": {
+      "lower": "3feffffffffffef7",
+      "mid": "3fefffffffffff7c",
+      "radius": "3d10a00000000000",
+      "upper": "3ff0000000000000"
+    },
+    "b2e30affed63dacd014e550072119a455f9dd4582d335b972f9a4aeeb974be9b": {
+      "lower": "3feffffffffffefd",
+      "mid": "3fefffffffffff7e",
+      "radius": "3d10400000000000",
+      "upper": "3ff0000000000000"
+    },
+    "b3cfe36759d8e4f4a0caa41e25c2a954e9c5b9bc868d69d4794133f565b2e7ff": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "bf0987ae4ab33d4f5c404cd463a5ccf3709deff88e168042f9d41f2311887323": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "bf6ee72929efcc0630777ae052295ceb3ec43b3ec1a8dd56d7c4587863b76a0c": {
+      "lower": "3f7f44659e4a426c",
+      "mid": "3f7f44659e4a429b",
+      "radius": "3c87800000000000",
+      "upper": "3f7f44659e4a42ca"
+    },
+    "c3c02ab7711d81aee4dfbea251302c777831604c8029b7906476a933a77c78d3": {
+      "lower": "3feffffffffffffb",
+      "mid": "3feffffffffffffe",
+      "radius": "3cb8000000000000",
+      "upper": "3ff0000000000000"
+    },
+    "c63e62e6cb7d313154e63a1c113ce27451bd264d78cde3b44e67c32e272ef404": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "d0fd810ea1ac3cfc53ca784ee85fa680b70f17364432dba26976b524b120224a": {
+      "lower": "3fdffffffffffeff",
+      "mid": "3fdfffffffffff84",
+      "radius": "3d00a00000000000",
+      "upper": "3fe0000000000004"
+    },
+    "dc516dd930e55fc472b6e71dc5a98b112af23d67b0dd94275cee45ba8e8bff7a": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "e0be1ef3b5b7a1283ef5831f8834efd221679355336fe22c33ca8be5263099e7": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "e49e581c12bc95af1da6d3530709a61eee6d08950f5c9eb4275016bc58fbd7d1": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "eb2335fd3765245b7637c991371c50aa3a0eef8dd0f489026c2815b73df67c9b": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "eefed0ada1b69c0e64a343d3b312f9b8675c0468d85a2aff9dc692cd4f0a19fd": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    },
+    "f2cc9299e19f1b149d23dbcf9888701cd9dfa48850b5d027b6c4be6ce750f7b1": {
+      "lower": "0000000000000000",
+      "mid": "0000000000000000",
+      "radius": "0000000000000001",
+      "upper": "0000000000000001"
+    }
+  },
+  "scope": "Model predictions. Public means the binary64 weight API, not PUBLIC_STORE acquisition. No candidate measurements."
+}

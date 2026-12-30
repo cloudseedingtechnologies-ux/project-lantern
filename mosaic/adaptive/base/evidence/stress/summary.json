@@ -1,0 +1,148 @@
+{
+  "changed_words": 0,
+  "codec": {
+    "archive_sha256": "51c27126b1a14ff9a8c0a6bfee213b88dcd28a9943e5e60151800e44a8d6cd05",
+    "controls": [
+      "proof",
+      "policy",
+      "packet",
+      "wire",
+      "words",
+      "risk",
+      "a",
+      "visits",
+      "reads",
+      "v",
+      "order",
+      "decision",
+      "missing",
+      "truncated",
+      "append",
+      "missing pin",
+      "malformed v",
+      "malformed visits",
+      "malformed reads",
+      "malformed a",
+      "malformed words",
+      "malformed risk"
+    ],
+    "expected": "0924443e15a3412458fe594a39b78258f5a573eea9a8acc9595e48cf03c4e390",
+    "ledger": {
+      "compressed_meta": 1671,
+      "dictionary": 516,
+      "expected": 32,
+      "frame": 41,
+      "policy": 10,
+      "proofs": 4096
+    },
+    "rows": 128,
+    "sizes": {
+      "columns": 7127,
+      "fixed": 14675,
+      "fixed_deflate": 6967,
+      "jsonl": 44194,
+      "jsonl_deflate": 9059,
+      "mosaic": 6366
+    },
+    "streams": 8,
+    "uncompressed_meta": 2432,
+    "yes": 128,
+    "zlib": "1.4"
+  },
+  "controls": 0,
+  "costs": {
+    "c": {
+      "bank": 313272,
+      "cold": 3162956,
+      "cold_read": 4072196,
+      "packet_bytes": 126976,
+      "prep_reads": 302080,
+      "setup": 742995
+    },
+    "m": {
+      "bank": 313272,
+      "cold": 3346472,
+      "cold_read": 4236036,
+      "packet_bytes": 126976,
+      "prep_reads": 465920,
+      "setup": 926511
+    }
+  },
+  "issues": [],
+  "lost_proofs": 0,
+  "n": 128,
+  "outcomes": {
+    "bare": {
+      "credits": 2106689,
+      "peaks": {
+        "mul": 503,
+        "v": 21870,
+        "visits": 15,
+        "width": 993
+      },
+      "read": 3770116,
+      "signed": 128,
+      "states": {
+        "YES": 128
+      }
+    },
+    "c": {
+      "credits": 2106689,
+      "peaks": {
+        "mul": 503,
+        "v": 21870,
+        "visits": 15,
+        "width": 993
+      },
+      "read": 3770116,
+      "signed": 128,
+      "states": {
+        "YES": 128
+      }
+    },
+    "direct": {
+      "credits": 2106689,
+      "peaks": {
+        "mul": 503,
+        "v": 21870,
+        "visits": 15,
+        "width": 993
+      },
+      "read": 3770116,
+      "signed": 128,
+      "states": {
+        "YES": 128
+      }
+    },
+    "m": {
+      "credits": 2106689,
+      "peaks": {
+        "mul": 503,
+        "v": 21870,
+        "visits": 15,
+        "width": 993
+      },
+      "read": 3770116,
+      "signed": 128,
+      "states": {
+        "YES": 128
+      }
+    }
+  },
+  "panel": "stress",
+  "proof_bytes": 131209,
+  "proof_gz_bytes": 21763,
+  "reference": {
+    "YES": 128
+  },
+  "routing": {
+    "Compass": 8
+  },
+  "streams": 8,
+  "strict_zero_target": 0,
+  "ties": 0,
+  "tiny": 0,
+  "transitions": {
+    "YES>YES": 128
+  }
+}

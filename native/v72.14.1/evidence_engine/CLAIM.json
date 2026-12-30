@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "constellation-v72-14-1-gln-gems-lanterncore-ee-2026-12-29",
+  "claimText": "Extracted Apache-2.0 formal-verification and constructive mathematics gems from constantterm/gln into pure Init-only Lean 4.36 LanternCore (111 -> 119 public flagships, 113/119 zero-Classical.choice, 16/16 prior modules byte-identical) and Constellation Evidence Engine (8/8 compiler trust gates, 119/119 #p2m_type_eq frozen-spec verification with zero universe specialization, 7/7 negative GateTests, and automated dependency-withdrawal analysis).",
+  "cutoffDate": "2026-12-29",
+  "resultKind": "WORKFLOW",
+  "scope": "WORKFLOW_ONLY",
+  "novelty": "WORKFLOW_ONLY",
+  "primarySources": [
+    "https://github.com/constantterm/gln/commit/9924a353b78b2920c20fdf585ae0e302d6206451"
+  ],
+  "statement": {
+    "informal": "Pure Init-only Lean 4.36 constructive formalization of 8 finite combinatorial/algebraic theorems (Method of Types permutation invariance & multinomial bound, additive/multiplicative Nat tensor-power elimination, 4-party planar crossing tensor & ac=bd=1 decoupling, monotone complexity block subadditivity, small-carry homomorphism/product subadditivity, injective witness-counting conservation, and executable witness) paired with #p2m_type_eq universe-generality checking, new_file challenge amalgamation, comparator.json export, and Evidence Engine static-trust + dependency-withdrawal verification.",
+    "formalArtifact": "/opt/lantern/scratch/v72_14_1_gln_gems_lanterncore_ee_2026-12-29/lean_v72_14_1/Checks/ChallengeSpecs.lean",
+    "statementHash": "ea1c03ce8f313870bd2041ea9689e9581b327d00b2aafa8fffaf555ffd016603",
+    "fidelityReviewed": true
+  },
+  "agency": {
+    "aiRole": "AI-extracted and ported from Apache-2.0 upstream constantterm/gln under user direction, Lean 4.36 kernel-verified and Python-audited",
+    "humanInputs": [
+      "User requested extraction of constantterm/gln Lean 4 / ForMathlib / #p2m_type_eq / comparator gems into LanternCore and Evidence Engine"
+    ],
+    "humanRepairs": [
+      "None (user review pending)"
+    ],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": true,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": true
+  },
+  "claimCeiling": "LEAN4_KERNEL_VERIFIED_WORKFLOW_AND_CONSTRUCTIVE_LIBRARY",
+  "unresolvedGates": [
+    "External independent second kernel (nanoda CLI) has not yet been executed against LanternChallenge.lean + lantern_comparator.json (enable_nanoda=true ready)",
+    "Independent crew review by Astra and Codex Desktop pending"
+  ],
+  "decision": "HOLD"
+}

@@ -1,0 +1,49 @@
+{
+  "scope": "Synthetic PSD spectra",
+  "status": "PASS",
+  "sweep": {
+    "equals_true_ceiling": 341,
+    "random_psd_matrices": 360,
+    "seed": 285899,
+    "strictly_smaller_after_iterations": 129,
+    "strictly_smaller_than_old": 274
+  },
+  "translation": {
+    "anti": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "centered_anti": [
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "raw": [
+      7,
+      9,
+      11,
+      13
+    ],
+    "similar": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  }
+}

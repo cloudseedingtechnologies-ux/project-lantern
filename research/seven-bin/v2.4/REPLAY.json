@@ -1,0 +1,24 @@
+{
+  "status": "HOLD",
+  "python": "3.12.16",
+  "tolerance": "1/10",
+  "native": false,
+  "outputs": {
+    "prefix": {
+      "last": "Every prefix pass",
+      "replay_stdout_after_private_path_sha256": "7a4f64b7dd79dafd368ac28cb76eab9c32f160a780707f16b107c87a2bdded7d"
+    },
+    "wide": {
+      "last": "Continuum and stream pass",
+      "replay_stdout_after_private_path_sha256": "ae2698843c4c30227e211043c311d7e09408dc7e56c7b7db2eef827914a3693d"
+    },
+    "d64": {
+      "last": "D64 pass",
+      "replay_stdout_after_private_path_sha256": "0130df96795dd4f49423d0133828acbe397be1542bf9fc219be9d1e975347614"
+    },
+    "crew": {
+      "last": "Offline crew checks pass",
+      "replay_stdout_after_private_path_sha256": "2858b46098c9a8c4b6e2b85a5cd33293aab30f9a9b3ebbb32568bb5f47422b0a"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "#426": "PAUSED",
+  "addendum": {
+    "gains": null,
+    "historical_calls": 180,
+    "losses": null,
+    "paired": null,
+    "pin": "925c0c6a08ce0a58955687a0d5917102bdd403eab20cbb3369b1548848f8c478",
+    "status": "HOLD"
+  },
+  "archived_407": "QUARANTINE",
+  "build4": {
+    "PUBLIC_STORE": {
+      "explicit_route_binding": "required",
+      "full_pass_keys_unpaired": 324,
+      "full_pass_settings_unpaired": 252,
+      "gains": null,
+      "indexed_identities_required": 3708,
+      "losses": null,
+      "native_proof_coverage_required": 618,
+      "native_proofs_checked": 0,
+      "paired": null,
+      "received_for_scoring": 0,
+      "refusals": null,
+      "status": "HOLD",
+      "unique_settings": 3420,
+      "unpaired": 3708
+    },
+    "WIRE": {
+      "explicit_route_binding": "required",
+      "full_pass_keys_unpaired": 324,
+      "full_pass_settings_unpaired": 252,
+      "gains": null,
+      "indexed_identities_required": 3708,
+      "losses": null,
+      "native_proof_coverage_required": 618,
+      "native_proofs_checked": 0,
+      "paired": null,
+      "received_for_scoring": 0,
+      "refusals": null,
+      "status": "HOLD",
+      "unique_settings": 3420,
+      "unpaired": 3708
+    }
+  },
+  "build4_pin_verified": false,
+  "build4_zip_pin": "b4d5127277217261455bc5f92a36a2a7b117e5e44a23188e1c6644c8e4e61749",
+  "carbon413": {
+    "full_pass_keys_unpaired": 324,
+    "full_pass_settings_unpaired": 252,
+    "gains": null,
+    "indexed_identities_required": 3708,
+    "losses": null,
+    "paired": null,
+    "received_for_scoring": 0,
+    "refusals": null,
+    "source_header_verified": true,
+    "source_pin": "7bef69b52f1c8a549dd02a56779729d3908d7a20c4d4b3813173f6173c83b8fa",
+    "status": "HOLD",
+    "unique_settings": 3420,
+    "unpaired": 3708
+  },
+  "observational_custody": "UNRESOLVED",
+  "real_V72": "HOLD",
+  "scope": "No candidate output supplied in this run. Null means unmeasured, not zero. The reference wire hash alone cannot bind a PUBLIC_STORE run."
+}

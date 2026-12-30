@@ -1,0 +1,45 @@
+{
+  "certified_set": {
+    "first_missing": 4397,
+    "positive": 29886,
+    "positive_sha256": "7828f964a01ca7f72ed1b0256ec5592a06a3b10ea595059ea39910f68b584af6",
+    "signed": 59773
+  },
+  "decisions_per_policy": {
+    "HOLD": 0,
+    "NO": 168,
+    "YES": 600
+  },
+  "matched_pairs": {
+    "NO": 54,
+    "YES": 54,
+    "checks": 108,
+    "divmods": 0,
+    "exit_40": 108,
+    "losses": 0,
+    "path_early": 108,
+    "products": 31644,
+    "terms": 4320
+  },
+  "note": "One bank per signed tick in the sweep. The separate coverage theorem is conditional. Series-product counts exclude common work.",
+  "product_slots": {
+    "Defer": 274522,
+    "Double": 18792,
+    "Early40": 146727,
+    "Early56": 108916,
+    "Full": 507661,
+    "Guard": 87129,
+    "Ladder": 88263,
+    "Plain54": 91239,
+    "Shared": 36504,
+    "Sharp54": 87129,
+    "Single": 12555
+  },
+  "signed_examples": {
+    "NO": 19925,
+    "YES": 39848,
+    "equalities": 19925,
+    "hold": 0,
+    "words": 3825472
+  }
+}

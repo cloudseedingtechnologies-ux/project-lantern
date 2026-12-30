@@ -1,0 +1,756 @@
+{
+  "ablation": {
+    "0": {
+      "baseSign": 323897753,
+      "calls": 61499,
+      "cheaperThanSigned": 15,
+      "forecast": 311777493,
+      "forecastEarly": 306924573,
+      "hypothetical": 298149305,
+      "missedProjected": 12,
+      "numeric": 1020,
+      "orbit": 15,
+      "regretExcludingScreen": 7121268,
+      "unprofitable": 0
+    },
+    "32768": {
+      "baseSign": 323897753,
+      "calls": 61499,
+      "cheaperThanSigned": 19,
+      "forecast": 306286448,
+      "forecastEarly": 303498948,
+      "hypothetical": 298149305,
+      "missedProjected": 8,
+      "numeric": 1020,
+      "orbit": 19,
+      "regretExcludingScreen": 1862111,
+      "unprofitable": 0
+    },
+    "49152": {
+      "baseSign": 323897753,
+      "calls": 61499,
+      "cheaperThanSigned": 23,
+      "forecast": 304562776,
+      "forecastEarly": 302247372,
+      "hypothetical": 298149305,
+      "missedProjected": 4,
+      "numeric": 0,
+      "orbit": 23,
+      "regretExcludingScreen": 370327,
+      "unprofitable": 0
+    },
+    "57344": {
+      "baseSign": 323897753,
+      "calls": 61499,
+      "cheaperThanSigned": 27,
+      "forecast": 303960561,
+      "forecastEarly": 301822193,
+      "hypothetical": 298149305,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 27,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    },
+    "65536": {
+      "baseSign": 323897753,
+      "calls": 61499,
+      "cheaperThanSigned": 27,
+      "forecast": 303960561,
+      "forecastEarly": 301940217,
+      "hypothetical": 298149305,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 27,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    },
+    "73728": {
+      "baseSign": 323897753,
+      "calls": 61499,
+      "cheaperThanSigned": 27,
+      "forecast": 303960561,
+      "forecastEarly": 302294289,
+      "hypothetical": 298149305,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 27,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    },
+    "81920": {
+      "baseSign": 323897753,
+      "calls": 61499,
+      "cheaperThanSigned": 27,
+      "forecast": 305420507,
+      "forecastEarly": 303931271,
+      "hypothetical": 298149305,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 29,
+      "regretExcludingScreen": 1575890,
+      "unprofitable": 2
+    },
+    "98304": {
+      "baseSign": 323897753,
+      "calls": 61499,
+      "cheaperThanSigned": 27,
+      "forecast": 308250631,
+      "forecastEarly": 306938431,
+      "hypothetical": 298149305,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 33,
+      "regretExcludingScreen": 4637902,
+      "unprofitable": 6
+    },
+    "131072": {
+      "baseSign": 323897753,
+      "calls": 61499,
+      "cheaperThanSigned": 27,
+      "forecast": 345836078,
+      "forecastEarly": 345527082,
+      "hypothetical": 298149305,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 60,
+      "regretExcludingScreen": 43788593,
+      "unprofitable": 33
+    },
+    "262144": {
+      "baseSign": 323897753,
+      "calls": 61499,
+      "cheaperThanSigned": 27,
+      "forecast": 362989573,
+      "forecastEarly": 364450937,
+      "hypothetical": 298149305,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 67,
+      "regretExcludingScreen": 61347892,
+      "unprofitable": 40
+    }
+  },
+  "forecastError": {
+    "1/544": {
+      "baseSign": 307021181,
+      "calls": 61472,
+      "cheaperThanSigned": 17,
+      "forecast": 358443090,
+      "forecastEarly": 358443542,
+      "hypothetical": 293731246,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 57,
+      "regretExcludingScreen": 61347892,
+      "unprofitable": 40
+    },
+    "256/544": {
+      "baseSign": 307021181,
+      "calls": 61472,
+      "cheaperThanSigned": 17,
+      "forecast": 352408830,
+      "forecastEarly": 352409282,
+      "hypothetical": 293731246,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 55,
+      "regretExcludingScreen": 55197688,
+      "unprofitable": 38
+    },
+    "384/544": {
+      "baseSign": 307021181,
+      "calls": 61472,
+      "cheaperThanSigned": 17,
+      "forecast": 300874024,
+      "forecastEarly": 300874476,
+      "hypothetical": 293731246,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 19,
+      "regretExcludingScreen": 1575890,
+      "unprofitable": 2
+    },
+    "544/1": {
+      "baseSign": 295550750,
+      "calls": 113,
+      "cheaperThanSigned": 17,
+      "forecast": 267142148,
+      "forecastEarly": 265121756,
+      "hypothetical": 204609990,
+      "missedProjected": 40,
+      "numeric": 0,
+      "orbit": 17,
+      "regretExcludingScreen": 56849326,
+      "unprofitable": 0
+    },
+    "544/256": {
+      "baseSign": 301040190,
+      "calls": 28928,
+      "cheaperThanSigned": 17,
+      "forecast": 282516533,
+      "forecastEarly": 280496141,
+      "hypothetical": 273750783,
+      "missedProjected": 23,
+      "numeric": 0,
+      "orbit": 17,
+      "regretExcludingScreen": 3082918,
+      "unprofitable": 0
+    },
+    "544/384": {
+      "baseSign": 303666134,
+      "calls": 43392,
+      "cheaperThanSigned": 17,
+      "forecast": 289851387,
+      "forecastEarly": 287830995,
+      "hypothetical": 284168555,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 17,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    },
+    "544/64": {
+      "baseSign": 296885972,
+      "calls": 7232,
+      "cheaperThanSigned": 17,
+      "forecast": 270938505,
+      "forecastEarly": 268918113,
+      "hypothetical": 222935462,
+      "missedProjected": 40,
+      "numeric": 0,
+      "orbit": 17,
+      "regretExcludingScreen": 42320211,
+      "unprofitable": 0
+    },
+    "64/544": {
+      "baseSign": 307021181,
+      "calls": 61472,
+      "cheaperThanSigned": 17,
+      "forecast": 358443090,
+      "forecastEarly": 358443542,
+      "hypothetical": 293731246,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 57,
+      "regretExcludingScreen": 61347892,
+      "unprofitable": 40
+    }
+  },
+  "fullLength": {
+    "assignedAddendum": 221357,
+    "base": 306751796,
+    "baseReads": 288330470,
+    "baseSign": 307021181,
+    "calls": 61472,
+    "cheaperThanRaw": 17,
+    "cheaperThanSigned": 17,
+    "earlierCheaperThanSigned": 17,
+    "earliestMeasuredSetup": 265067841,
+    "eligible": 57,
+    "forecast": 299414078,
+    "forecastCalls": 9248,
+    "forecastEarly": 297393686,
+    "forecastEarlyReads": 289259720,
+    "forecastPrep": 267088233,
+    "forecastQuery": 32325845,
+    "forecastRaw": 299192721,
+    "forecastReads": 290120904,
+    "hypothetical": 293731246,
+    "impossible": 2113,
+    "missedProjected": 0,
+    "numeric": 0,
+    "orbit": 17,
+    "rawNumericDifferences": 1020,
+    "rawSignDifferences": 99,
+    "regretExcludingScreen": 0,
+    "rejectAliasSign": 67,
+    "routeSigns": 32,
+    "sign": 0,
+    "splitCheaper": 96,
+    "stops": 59,
+    "streams": 113,
+    "switchSign": 358325570,
+    "switchStream": 358196676,
+    "unprofitable": 0,
+    "yes": 59359
+  },
+  "observed": {
+    "assignedAddendum": 221361,
+    "base": 323628122,
+    "baseReads": 300212204,
+    "baseSign": 323897753,
+    "calls": 61499,
+    "cheaperThanRaw": 27,
+    "cheaperThanSigned": 27,
+    "earlierCheaperThanSigned": 27,
+    "earliestMeasuredSetup": 269605747,
+    "eligible": 67,
+    "forecast": 303960561,
+    "forecastCalls": 9273,
+    "forecastEarly": 301940217,
+    "forecastEarlyReads": 292515430,
+    "forecastPrep": 271626091,
+    "forecastQuery": 32334470,
+    "forecastRaw": 303739200,
+    "forecastReads": 293376614,
+    "hypothetical": 298149305,
+    "impossible": 2118,
+    "missedProjected": 0,
+    "numeric": 0,
+    "orbit": 27,
+    "rawNumericDifferences": 1020,
+    "rawSignDifferences": 99,
+    "regretExcludingScreen": 0,
+    "rejectAliasSign": 67,
+    "routeSigns": 32,
+    "sign": 0,
+    "splitCheaper": 98,
+    "stops": 59,
+    "streams": 125,
+    "switchSign": 362859573,
+    "switchStream": 362730675,
+    "unprofitable": 0,
+    "yes": 59381
+  },
+  "prefixes": {
+    "1": {
+      "baseSign": 295550750,
+      "calls": 113,
+      "cheaperThanSigned": 57,
+      "forecast": 207973942,
+      "forecastEarly": 207974394,
+      "hypothetical": 204609990,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 57,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    },
+    "32": {
+      "baseSign": 296205757,
+      "calls": 3616,
+      "cheaperThanSigned": 57,
+      "forecast": 216983690,
+      "forecastEarly": 216984142,
+      "hypothetical": 213619738,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 57,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    },
+    "64": {
+      "baseSign": 296885972,
+      "calls": 7232,
+      "cheaperThanSigned": 57,
+      "forecast": 226299414,
+      "forecastEarly": 226299866,
+      "hypothetical": 222935462,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 57,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    },
+    "128": {
+      "baseSign": 298248193,
+      "calls": 14464,
+      "cheaperThanSigned": 57,
+      "forecast": 244599998,
+      "forecastEarly": 244600450,
+      "hypothetical": 241236046,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 57,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    },
+    "192": {
+      "baseSign": 299630004,
+      "calls": 21696,
+      "cheaperThanSigned": 53,
+      "forecast": 262324027,
+      "forecastEarly": 262324479,
+      "hypothetical": 258509565,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 57,
+      "regretExcludingScreen": 450510,
+      "unprofitable": 4
+    },
+    "256": {
+      "baseSign": 301040190,
+      "calls": 28928,
+      "cheaperThanSigned": 40,
+      "forecast": 279612878,
+      "forecastEarly": 279613330,
+      "hypothetical": 273750783,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 55,
+      "regretExcludingScreen": 2382199,
+      "unprofitable": 15
+    },
+    "320": {
+      "baseSign": 302319733,
+      "calls": 36160,
+      "cheaperThanSigned": 23,
+      "forecast": 284908399,
+      "forecastEarly": 284908851,
+      "hypothetical": 279573399,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 23,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    },
+    "384": {
+      "baseSign": 303666134,
+      "calls": 43392,
+      "cheaperThanSigned": 17,
+      "forecast": 290097857,
+      "forecastEarly": 290098309,
+      "hypothetical": 284168555,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 19,
+      "regretExcludingScreen": 362414,
+      "unprofitable": 2
+    },
+    "448": {
+      "baseSign": 305020546,
+      "calls": 50624,
+      "cheaperThanSigned": 17,
+      "forecast": 294427608,
+      "forecastEarly": 294428060,
+      "hypothetical": 288002245,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 19,
+      "regretExcludingScreen": 858475,
+      "unprofitable": 2
+    },
+    "480": {
+      "baseSign": 305688722,
+      "calls": 54240,
+      "cheaperThanSigned": 17,
+      "forecast": 295585805,
+      "forecastEarly": 295586257,
+      "hypothetical": 289902973,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 17,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    },
+    "512": {
+      "baseSign": 306357638,
+      "calls": 57856,
+      "cheaperThanSigned": 17,
+      "forecast": 297512316,
+      "forecastEarly": 295845996,
+      "hypothetical": 291829484,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 17,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    },
+    "544": {
+      "baseSign": 307021181,
+      "calls": 61472,
+      "cheaperThanSigned": 17,
+      "forecast": 299414078,
+      "forecastEarly": 297393686,
+      "hypothetical": 293731246,
+      "missedProjected": 0,
+      "numeric": 0,
+      "orbit": 17,
+      "regretExcludingScreen": 0,
+      "unprofitable": 0
+    }
+  },
+  "sameWireReversals": [
+    {
+      "H": 256,
+      "J": 312,
+      "M": 8,
+      "inner": {
+        "gain": 152658,
+        "orbital": 1944973,
+        "possible": 249,
+        "signed": 2097631
+      },
+      "name": "past044",
+      "orbit": false,
+      "outer": {
+        "gain": -914218,
+        "orbital": 3004835,
+        "possible": 256,
+        "signed": 2090617
+      },
+      "raw": "16a0b92d218019cbb432c2d5254060d30a160ecc7c30b89c9e3c6664b16c13a4"
+    },
+    {
+      "H": 256,
+      "J": 312,
+      "M": 8,
+      "inner": {
+        "gain": 150126,
+        "orbital": 1944184,
+        "possible": 256,
+        "signed": 2094310
+      },
+      "name": "past045",
+      "orbit": false,
+      "outer": {
+        "gain": -912219,
+        "orbital": 3002881,
+        "possible": 256,
+        "signed": 2090662
+      },
+      "raw": "647799933f3be2cc8cf60f5b375fee4b4a54ac815eb2a0ac338e6d19c1b7fe56"
+    },
+    {
+      "H": 256,
+      "J": 218,
+      "M": 2,
+      "inner": {
+        "gain": 29244,
+        "orbital": 1436277,
+        "possible": 246,
+        "signed": 1465521
+      },
+      "name": "past052",
+      "orbit": true,
+      "outer": {
+        "gain": -3812,
+        "orbital": 1469960,
+        "possible": 251,
+        "signed": 1466148
+      },
+      "raw": "5f59b3861de79953ec3ea123fcb932003414fbd56e2331b667bb7b2b27b6b0fc"
+    },
+    {
+      "H": 256,
+      "J": 218,
+      "M": 2,
+      "inner": {
+        "gain": 29280,
+        "orbital": 1436241,
+        "possible": 246,
+        "signed": 1465521
+      },
+      "name": "past053",
+      "orbit": true,
+      "outer": {
+        "gain": -3794,
+        "orbital": 1469942,
+        "possible": 251,
+        "signed": 1466148
+      },
+      "raw": "3c6d63e038610eed15efe3a478cc28ae9227fe3774aa112bcc6d08e5cb09fd30"
+    },
+    {
+      "H": 256,
+      "J": 218,
+      "M": 2,
+      "inner": {
+        "gain": 29216,
+        "orbital": 1436305,
+        "possible": 246,
+        "signed": 1465521
+      },
+      "name": "past054",
+      "orbit": true,
+      "outer": {
+        "gain": -3804,
+        "orbital": 1469952,
+        "possible": 251,
+        "signed": 1466148
+      },
+      "raw": "87a88b77dcb3019d33ea3c25f400c962c3d67d992372790cab4243e8a9b53aa0"
+    },
+    {
+      "H": 256,
+      "J": 218,
+      "M": 2,
+      "inner": {
+        "gain": 29082,
+        "orbital": 1436439,
+        "possible": 246,
+        "signed": 1465521
+      },
+      "name": "past055",
+      "orbit": true,
+      "outer": {
+        "gain": -3847,
+        "orbital": 1469995,
+        "possible": 251,
+        "signed": 1466148
+      },
+      "raw": "2cdf3813d36d258b5e9d7fbed4ef3de4402ef81df1991768ae550208290ad6b5"
+    },
+    {
+      "H": 256,
+      "J": 218,
+      "M": 2,
+      "inner": {
+        "gain": 29276,
+        "orbital": 1436245,
+        "possible": 246,
+        "signed": 1465521
+      },
+      "name": "past056",
+      "orbit": true,
+      "outer": {
+        "gain": -3808,
+        "orbital": 1469956,
+        "possible": 251,
+        "signed": 1466148
+      },
+      "raw": "e34e6a6cc78da932df4c266b78fc07b94cefa4d2311657825b24bd92b6b7e5fe"
+    },
+    {
+      "H": 256,
+      "J": 218,
+      "M": 2,
+      "inner": {
+        "gain": 28907,
+        "orbital": 1436703,
+        "possible": 245,
+        "signed": 1465610
+      },
+      "name": "past057",
+      "orbit": true,
+      "outer": {
+        "gain": -3796,
+        "orbital": 1469944,
+        "possible": 251,
+        "signed": 1466148
+      },
+      "raw": "173e6047184346225f98e0ec91cf540d710cc535f10f94c01e881e4da37557b8"
+    },
+    {
+      "H": 256,
+      "J": 218,
+      "M": 2,
+      "inner": {
+        "gain": 28903,
+        "orbital": 1436707,
+        "possible": 245,
+        "signed": 1465610
+      },
+      "name": "past058",
+      "orbit": true,
+      "outer": {
+        "gain": -3774,
+        "orbital": 1469922,
+        "possible": 251,
+        "signed": 1466148
+      },
+      "raw": "f01507eb4ad5eb18c0608d0dc5907e3c34cf7b068e6ef30ba2ba0d7a16bd0eeb"
+    },
+    {
+      "H": 256,
+      "J": 218,
+      "M": 2,
+      "inner": {
+        "gain": 28855,
+        "orbital": 1436755,
+        "possible": 245,
+        "signed": 1465610
+      },
+      "name": "past059",
+      "orbit": true,
+      "outer": {
+        "gain": -3804,
+        "orbital": 1469952,
+        "possible": 251,
+        "signed": 1466148
+      },
+      "raw": "9150bf99fce1e82ebe637f320d31a272d59ba11923ff24c097f3b125293b47aa"
+    },
+    {
+      "H": 256,
+      "J": 218,
+      "M": 2,
+      "inner": {
+        "gain": 28821,
+        "orbital": 1436789,
+        "possible": 245,
+        "signed": 1465610
+      },
+      "name": "past060",
+      "orbit": true,
+      "outer": {
+        "gain": -3791,
+        "orbital": 1469939,
+        "possible": 251,
+        "signed": 1466148
+      },
+      "raw": "c50a17aeeb6c78f97d0c9e72890ff197dd17874cb7d93cbd0f8cabac5cb2c096"
+    },
+    {
+      "H": 256,
+      "J": 218,
+      "M": 2,
+      "inner": {
+        "gain": 28963,
+        "orbital": 1436647,
+        "possible": 245,
+        "signed": 1465610
+      },
+      "name": "past061",
+      "orbit": true,
+      "outer": {
+        "gain": -3784,
+        "orbital": 1469932,
+        "possible": 251,
+        "signed": 1466148
+      },
+      "raw": "eb9cad1a19edd5ec9c06ba67157bc7909499f0b7043009d8555c0a64e1ea55fc"
+    },
+    {
+      "H": 256,
+      "J": 254,
+      "M": 9,
+      "inner": {
+        "gain": 15475,
+        "orbital": 1579129,
+        "possible": 239,
+        "signed": 1594604
+      },
+      "name": "past069",
+      "orbit": true,
+      "outer": {
+        "gain": -45410,
+        "orbital": 1640018,
+        "possible": 251,
+        "signed": 1594608
+      },
+      "raw": "dc4bc9f25720e07db35d0616b76e3dce1b3a5b488e6126e8b549e54cf0a91203"
+    },
+    {
+      "H": 256,
+      "J": 254,
+      "M": 9,
+      "inner": {
+        "gain": 15146,
+        "orbital": 1579547,
+        "possible": 238,
+        "signed": 1594693
+      },
+      "name": "past073",
+      "orbit": true,
+      "outer": {
+        "gain": -45382,
+        "orbital": 1639990,
+        "possible": 251,
+        "signed": 1594608
+      },
+      "raw": "e9de47618bd179238e4fa5c75198d22ef839321a16c4ead457c6aa24567009a0"
+    }
+  ]
+}

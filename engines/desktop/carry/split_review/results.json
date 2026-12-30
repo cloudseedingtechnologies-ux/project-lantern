@@ -1,0 +1,77 @@
+{
+  "cases": [
+    {
+      "marker": 64,
+      "n": 0,
+      "sha256": "0d8493341b8fb28556112459dad2083e640f8002e6f9466dd53bb57153be2c16"
+    },
+    {
+      "marker": 65,
+      "n": 38,
+      "sha256": "bc8582f91446cd3225ed5e4eb11837111d7d94dc963a4aadbc5e06528c025fd9"
+    },
+    {
+      "marker": 42,
+      "n": 39,
+      "sha256": "564a27ded1a48e19ff9443d8c0d4d3c9638791ec2c403c21edfcbf962c1b5922"
+    },
+    {
+      "marker": 42,
+      "n": 57,
+      "sha256": "c205ca55683e689c75668c6ea73eabcb182b1467008ebba3297692e1c0bd23cf"
+    },
+    {
+      "marker": 32,
+      "n": 58,
+      "sha256": "b88168dcb4770459900855d19534e69ed9bda52a70788f27bdf16de6df4104ae"
+    },
+    {
+      "marker": 25,
+      "n": 87,
+      "sha256": "0a42f27b93b3a5cca6788dc8d09fe921b1ae4383013c83abda7f72d3f682973a"
+    },
+    {
+      "marker": 21,
+      "n": 105,
+      "sha256": "1429485bfbc1c2f811ace0bf8d456c659c4728601b6a86023f709854d74452f2"
+    }
+  ],
+  "peaks": {
+    "factor": 359,
+    "first dividend": 1022,
+    "first quotient": 328,
+    "high sum": 541,
+    "linear form": 529,
+    "low sum": 523,
+    "middle": 530,
+    "product": 686,
+    "reconstructed product": 1022,
+    "second dividend": 1023
+  },
+  "rom_sha256": "d2b414ade74de30f2a099662fc0ae2fc1baad64b52cfaf2acb8e6ac37a34d8d6",
+  "tests": {
+    "HOLD": 16,
+    "IMPOSSIBLE": 69,
+    "YES": 636,
+    "changed words on old IMPOSSIBLE": 8,
+    "changed words on old YES": 88,
+    "coverage": 7,
+    "cross-version rejection": 2,
+    "direct vote": 721,
+    "literal planar gate": 721,
+    "low carries": 171,
+    "near unit norm": 1,
+    "packet mutations rejected": 31,
+    "preservation": 721,
+    "real delivery": 275,
+    "real exclusion": 109,
+    "refined gap": 1,
+    "refined grid error": 1,
+    "schedule": 545,
+    "signed floor": 212,
+    "square decomposition": 2876,
+    "sufficient gap": 1,
+    "word change margin": 1,
+    "worst widths": 1
+  }
+}

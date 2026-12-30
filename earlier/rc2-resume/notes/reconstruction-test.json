@@ -1,0 +1,36 @@
+{
+  "tests": 192,
+  "reference": {
+    "fixtures": 618,
+    "settings": 3708,
+    "unique": 570,
+    "ref": "6cf8dd7c20de2cdd284c026786bad28fa4aeb5109e71368c1c89fb8405697976",
+    "stream": "28d5fe342103d3d2841617ff0396c8736a5c300c6229b290c7df155b71b51167",
+    "bytes": 20962564,
+    "referenceBytes": 3019545
+  },
+  "alternate": {
+    "matched": 618,
+    "points": 210,
+    "strict": 408,
+    "weightsTested": 81576,
+    "distinctGaps": 3,
+    "possible": 2748,
+    "pairs": 3708,
+    "fit": {
+      "FP64 pass": 1140,
+      "FP32 pass": 804,
+      "BF16 pass": 804,
+      "FP32 excluded": 432,
+      "BF16 excluded": 432,
+      "FP64 excluded": 96
+    },
+    "disagreements": 0,
+    "method": "decode integer BF16 scores. For three tails enclose exp(-g) by 512 outward squarings on 2^-3072, starting at 1-x and 1/(1+x) for x=g/2^512. For maxima use the common-gap bound with H=2^4096. Test subnormal integer bands independently."
+  },
+  "attainable": {
+    "PASS": 2748,
+    "FAIL": 960
+  },
+  "sample_manifest": "f3f6b4ecc39c9ea7d6d41e7ccc9a857d93405ef860109a39d88e929e6b113c24"
+}

@@ -1,0 +1,55 @@
+{
+  "feasible": 6940,
+  "first_simplex_lost": [
+    "0eb788e53474ad0899ea6d7f6af3ef3d01651c0290197e6418cbce539446ada4",
+    "b8d7719a4bdc5dc45d03b7caf6bd9d7d4863109781a3a0381726fbd59bcb429e"
+  ],
+  "matched_words": 637312,
+  "ordered_input_hash": "c74a12c9c48a7d8bb5a639befedc17b355303f91d6db7c9fa94f8c23e1fae543",
+  "primary_peaks": {
+    "atlas_coeffbits": 973,
+    "atlas_sidebits": 2512,
+    "iterations": 482,
+    "old_iterations": 482,
+    "poly_coeffbits": 972,
+    "poly_sidebits": 2512,
+    "slots": 12
+  },
+  "repeated_zero_divmods_saved": 378,
+  "route_counts": {
+    "identity": 136,
+    "prefix": 370,
+    "simplex": 9528
+  },
+  "sizes": {
+    "final": {
+      "bytes": 2277331,
+      "sha256": "fe04c4a4b616753cf99ffbde79b9dceb18036b40feb423c13f0584f4a7b1c21b"
+    },
+    "gram": {
+      "bytes": 4636095,
+      "sha256": "14012f0f00b551aec92d2c1f4db25ce1bb2e58d08c268b70572b509fa17c72cc"
+    },
+    "main": {
+      "bytes": 11092930,
+      "sha256": "43947e52b731037b27a960a8b34ebc1d275877baa94aaf4ae267fcb43552713a"
+    },
+    "pair": {
+      "bytes": 3067,
+      "sha256": "6b140092c12811a1fdf808000f2aec33fca7cfb26d1a324eb8ed3508b3c5d8a6"
+    },
+    "prefix": {
+      "bytes": 2245869,
+      "sha256": "728413494ab3a8706a2fc1e3bca60aed5728a8cb88db2726b33418d4cd65090f"
+    },
+    "probe": {
+      "bytes": 1609171,
+      "sha256": "e71ad7ea6bdc7e1eb66648859bf02d304901b5598d7069b1f3e862e05261d51b"
+    },
+    "rotated": {
+      "bytes": 1060391,
+      "sha256": "ed728806af84d747d325a55eb9f30e2988f20e9a13bbf843e2ac48130d2945af"
+    }
+  },
+  "total": 10034
+}

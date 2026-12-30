@@ -1,0 +1,66 @@
+{
+  "cpu_affinity": [
+    0
+  ],
+  "normalized": {
+    "cutoff_approx": 4.884981310625436e-16,
+    "cutoff_exact": "15760802485896987256079844877212072386998573918735186632517816957658572994637037448048857887778025586967491636461763/32263792804314934756821265215734100718213081416027056280170422329709571614633333917637950521704868667118578960787954089269584199680",
+    "guard_in_quantum_units": "652818679326177185288753464126980558469587309632932970183524352/667199597378929894286784260451516200959000724121681781450934935094377563953013762347641760904763834424617",
+    "mass_error": 3328001,
+    "max_exponent": 187,
+    "max_nearest_clip_bits": 353,
+    "min_exponent": 52,
+    "normalization_max_bits": 416,
+    "numerator_error": 425984001,
+    "online_max_gap_bits": 448,
+    "online_max_square_operand_bits": 223,
+    "physical_center_error": "851968129/170803096929006052937416770675588147445504185375150536051439343384160656371971523160996290791619541612701952",
+    "relative_radius": "1432800225990635205098167716110188398818052174430471512047074268878052090421548858913532535252547780633408330587433/6452758560862986951364253043146820143642616283205411256034084465941914322926666783527590104340973733423715792157590817853916839936",
+    "seal_accumulation_bits": 718,
+    "seal_input_bits": 368,
+    "sufficient_separation": "1/2000000000000000"
+  },
+  "result": "PASS",
+  "rom_sha256": "07d034a8b7a6b1b7bbb782fef56a82261b2417b18b0eb8eeac3b219cb771aebc",
+  "source_sha256": {
+    "atlas/bench.py": "5f39fdbf8c76c09786b094876d085848c2be8e6ea1e01e91dbf57ea69f965353",
+    "atlas/kernel.py": "0dff9f821d5d3bd131659d34932e9d8e1a11a472fedd0d18439e555e7c242058",
+    "atlas_refine/bench.py": "fe9f1cdd3e8c32cfcf6a1248696496fdf44018c9de5caf0835d597d1e918e900",
+    "atlas_refine/bounds.py": "fcd03f61f230a5b64bc4c1057f61c2e2ac01e570f033f950366bb12c3b48d9e1",
+    "atlas_refine/kernel.py": "efe8be643d7d427ed4a31f65fe3e0d1b6e4339c028f6a0a8cee09c915995cb67",
+    "input/old/meter.py": "4551aaff3d4667e1cd2ee20c8a8ff7d193887dca8c29e80fce2e0ab286a54c8a",
+    "input/old/numeric.py": "5d5cd5fa8597b8fc3f1cd49deca266f45fd78f445eef6be33dd7522fa8c464e4",
+    "plane_truth/oracle.py": "be3a21709711ca9f2ebd06ea9d5a4dce30d1f8817e2856906d8cd353a17200eb",
+    "referee/truth.py": "f241e44e6ad646aa6822a0669454df0148212101ce11066a2261cedf6416b516",
+    "study/fast.py": "c3d5b98233fcf72d6ce73edfadbafe4b8fb36b36889ecd7d0d0c1ded58289083"
+  },
+  "split_centers": 4097,
+  "tariff": {
+    "gate_including_unpack": 323,
+    "normalization_high": 44064,
+    "normalization_low": 43520,
+    "original_base": 9010910,
+    "query_including_exclusion": 461,
+    "retired_fields": 10880,
+    "setup_lower": 9043550,
+    "setup_upper": 13305758,
+    "upper_units": {
+      "Add": 41,
+      "BitAnd": 24,
+      "Compare": 59,
+      "FloorDiv": 4,
+      "LShift": 49,
+      "Mult": 60,
+      "RShift": 12,
+      "Sub": 64,
+      "USub": 8,
+      "abs": 16,
+      "bit_length": 8,
+      "isqrt": 0,
+      "max": 20,
+      "min": 4,
+      "rom": 1,
+      "wide": 0
+    }
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "all_orders": {
+    "actions": {
+      "kept": 11482,
+      "replaced": 614
+    },
+    "attempted": 64881,
+    "bad_claims": 0,
+    "budget_failures": 0,
+    "corrected": 614,
+    "loss": 0,
+    "max_attempted": 1280,
+    "max_replacement_ppq": 3146546431564,
+    "max_terms": 128,
+    "n": 12096,
+    "new_words": 12,
+    "old": {
+      "FAIL": 614,
+      "PASS": 11482
+    },
+    "proof_fits": 1008,
+    "retries": {
+      "direction/-1/0.55/1.0": 8,
+      "direction/1/1.0/1.0": 12,
+      "exchange/1": 2,
+      "exchange/2": 2
+    },
+    "returned": {
+      "PASS": 12096
+    },
+    "terms": 50789
+  },
+  "archived_deferred": {
+    "actions": {
+      "kept": 335,
+      "replaced": 50
+    },
+    "attempted": 3373,
+    "bad_claims": 0,
+    "budget_failures": 0,
+    "corrected": 50,
+    "loss": 0,
+    "max_attempted": 208,
+    "max_replacement_ppq": 2898863629557,
+    "max_terms": 127,
+    "n": 385,
+    "new_words": 0,
+    "old": {
+      "FAIL": 50,
+      "PASS": 335
+    },
+    "proof_fits": 70,
+    "retries": {},
+    "returned": {
+      "PASS": 385
+    },
+    "terms": 3225
+  },
+  "by_panel": {
+    "challenge": {
+      "actions": {
+        "kept": 2187,
+        "replaced": 117
+      },
+      "attempted": 13408,
+      "bad_claims": 0,
+      "budget_failures": 0,
+      "corrected": 117,
+      "loss": 0,
+      "max_attempted": 640,
+      "max_replacement_ppq": 2442966679503,
+      "max_terms": 128,
+      "n": 2304,
+      "new_words": 1,
+      "old": {
+        "FAIL": 117,
+        "PASS": 2187
+      },
+      "proof_fits": 238,
+      "retries": {
+        "direction/-1/0.55/1.0": 1,
+        "direction/1/1.0/1.0": 3
+      },
+      "returned": {
+        "PASS": 2304
+      },
+      "terms": 10532
+    },
+    "first": {
+      "actions": {
+        "kept": 2761,
+        "replaced": 119
+      },
+      "attempted": 10392,
+      "bad_claims": 0,
+      "budget_failures": 0,
+      "corrected": 119,
+      "loss": 0,
+      "max_attempted": 640,
+      "max_replacement_ppq": 2898863629557,
+      "max_terms": 128,
+      "n": 2880,
+      "new_words": 1,
+      "old": {
+        "FAIL": 119,
+        "PASS": 2761
+      },
+      "proof_fits": 161,
+      "retries": {
+        "direction/-1/0.55/1.0": 1,
+        "direction/1/1.0/1.0": 2
+      },
+      "returned": {
+        "PASS": 2880
+      },
+      "terms": 9476
+    },
+    "unequal": {
+      "actions": {
+        "kept": 1632,
+        "replaced": 96
+      },
+      "attempted": 10327,
+      "bad_claims": 0,
+      "budget_failures": 0,
+      "corrected": 96,
+      "loss": 0,
+      "max_attempted": 1280,
+      "max_replacement_ppq": 3146546431564,
+      "max_terms": 128,
+      "n": 1728,
+      "new_words": 4,
+      "old": {
+        "FAIL": 96,
+        "PASS": 1632
+      },
+      "proof_fits": 140,
+      "retries": {
+        "direction/-1/0.55/1.0": 2,
+        "direction/1/1.0/1.0": 1,
+        "exchange/1": 1,
+        "exchange/2": 1
+      },
+      "returned": {
+        "PASS": 1728
+      },
+      "terms": 6999
+    }
+  },
+  "case_ids": {
+    "actions": {
+      "kept": 6580,
+      "replaced": 332
+    },
+    "attempted": 34127,
+    "bad_claims": 0,
+    "budget_failures": 0,
+    "corrected": 332,
+    "loss": 0,
+    "max_attempted": 1280,
+    "max_replacement_ppq": 3146546431564,
+    "max_terms": 128,
+    "n": 6912,
+    "new_words": 6,
+    "old": {
+      "FAIL": 332,
+      "PASS": 6580
+    },
+    "proof_fits": 539,
+    "retries": {
+      "direction/-1/0.55/1.0": 4,
+      "direction/1/1.0/1.0": 6,
+      "exchange/1": 1,
+      "exchange/2": 1
+    },
+    "returned": {
+      "PASS": 6912
+    },
+    "terms": 27007
+  },
+  "deferral_curve": {
+    "0": [
+      324,
+      0,
+      61
+    ],
+    "16": [
+      333,
+      11,
+      41
+    ],
+    "32": [
+      333,
+      22,
+      30
+    ],
+    "64": [
+      333,
+      24,
+      28
+    ],
+    "96": [
+      333,
+      39,
+      13
+    ],
+    "128": [
+      335,
+      50,
+      0
+    ]
+  },
+  "effective": {
+    "actions": {
+      "kept": 6462,
+      "replaced": 332
+    },
+    "attempted": 34127,
+    "bad_claims": 0,
+    "budget_failures": 0,
+    "corrected": 332,
+    "loss": 0,
+    "max_attempted": 1280,
+    "max_replacement_ppq": 3146546431564,
+    "max_terms": 128,
+    "n": 6794,
+    "new_words": 6,
+    "old": {
+      "FAIL": 332,
+      "PASS": 6462
+    },
+    "proof_fits": 539,
+    "retries": {
+      "direction/-1/0.55/1.0": 4,
+      "direction/1/1.0/1.0": 6,
+      "exchange/1": 1,
+      "exchange/2": 1
+    },
+    "returned": {
+      "PASS": 6794
+    },
+    "terms": 27007
+  },
+  "lock": {
+    "limit": 128,
+    "n": 12096,
+    "retries": 24,
+    "scope": "prior",
+    "streams": 168,
+    "uncompressed": {
+      "decisions.jsonl.gz": "789518751641fd38c3487046dbf12c8766422ca4fe6ae4c4322d9b1b96bf01bc",
+      "proofs.jsonl.gz": "a3ab7266291cc7f30c3c6122c9fc6e94e3b8466d4c7cd7c2dc740d4b45aa4db7",
+      "selected.jsonl.gz": "43f7cbc1674691d210c735458366badad542f3a32a090b3b965d15c32ee56481",
+      "states.jsonl": "144aa308b5ba234727d9b475bb5c94cf0a3ca41482078c07ce49e82f8d2bebcc",
+      "usage.jsonl.gz": "a7abeba5b3e3ec3ac2da15f68f05f513faeb3ae7eac65224dd3da26d7edb52d1"
+    }
+  },
+  "long12": {
+    "actions": {
+      "kept": 6,
+      "replaced": 6
+    },
+    "attempted": 6528,
+    "bad_claims": 0,
+    "budget_failures": 0,
+    "corrected": 6,
+    "loss": 0,
+    "max_attempted": 1280,
+    "max_replacement_ppq": 3063043333028,
+    "max_terms": 128,
+    "n": 12,
+    "new_words": 6,
+    "old": {
+      "FAIL": 6,
+      "PASS": 6
+    },
+    "proof_fits": 51,
+    "retries": {
+      "direction/-1/0.55/1.0": 4,
+      "direction/1/1.0/1.0": 6,
+      "exchange/1": 1,
+      "exchange/2": 1
+    },
+    "returned": {
+      "PASS": 12
+    },
+    "terms": 1536
+  },
+  "main": {
+    "actions": {
+      "kept": 1678,
+      "replaced": 50
+    },
+    "attempted": 3373,
+    "bad_claims": 0,
+    "budget_failures": 0,
+    "corrected": 50,
+    "loss": 0,
+    "max_attempted": 208,
+    "max_replacement_ppq": 2898863629557,
+    "max_terms": 127,
+    "n": 1728,
+    "new_words": 0,
+    "old": {
+      "FAIL": 50,
+      "PASS": 1678
+    },
+    "proof_fits": 70,
+    "retries": {},
+    "returned": {
+      "PASS": 1728
+    },
+    "terms": 3225
+  },
+  "main50": {
+    "actions": {
+      "replaced": 50
+    },
+    "attempted": 3111,
+    "bad_claims": 0,
+    "budget_failures": 0,
+    "corrected": 50,
+    "loss": 0,
+    "max_attempted": 208,
+    "max_replacement_ppq": 2898863629557,
+    "max_terms": 127,
+    "n": 50,
+    "new_words": 0,
+    "old": {
+      "FAIL": 50
+    },
+    "proof_fits": 59,
+    "retries": {},
+    "returned": {
+      "PASS": 50
+    },
+    "terms": 2963
+  },
+  "order_pairs": 5184,
+  "scope": "prior",
+  "sensitivity": {
+    "actions": {
+      "kept": 255,
+      "replaced": 33
+    },
+    "attempted": 3866,
+    "bad_claims": 0,
+    "budget_failures": 0,
+    "corrected": 33,
+    "loss": 0,
+    "max_attempted": 640,
+    "max_replacement_ppq": 2532199518329,
+    "max_terms": 128,
+    "n": 288,
+    "new_words": 1,
+    "old": {
+      "FAIL": 33,
+      "PASS": 255
+    },
+    "proof_fits": 47,
+    "retries": {
+      "direction/-1/0.55/1.0": 1,
+      "direction/1/1.0/1.0": 2
+    },
+    "returned": {
+      "PASS": 288
+    },
+    "terms": 3098
+  },
+  "unit": "ppq, fraction times 10^15"
+}

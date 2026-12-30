@@ -1,0 +1,162 @@
+{
+  "controls": [
+    {
+      "case": "order-lost-zero",
+      "expected": "FAIL",
+      "initial": "FAIL",
+      "now": "FAIL",
+      "precision": 96
+    },
+    {
+      "case": "order-lost-accurate",
+      "expected": "PASS",
+      "initial": "PASS",
+      "now": "PASS",
+      "precision": 96
+    },
+    {
+      "case": "order-kept-zero",
+      "expected": "FAIL",
+      "initial": "FAIL",
+      "now": "FAIL",
+      "precision": 96
+    },
+    {
+      "case": "order-kept-accurate",
+      "expected": "PASS",
+      "initial": "PASS",
+      "now": "PASS",
+      "precision": 96
+    },
+    {
+      "case": "zero-wrong",
+      "expected": "FAIL",
+      "initial": "FAIL",
+      "now": "FAIL",
+      "precision": 96
+    },
+    {
+      "case": "zero-correct",
+      "expected": "PASS",
+      "initial": "PASS",
+      "now": "PASS",
+      "precision": 96
+    },
+    {
+      "case": "upper-exact",
+      "expected": "PASS",
+      "initial": "PASS",
+      "now": "PASS",
+      "precision": 96
+    },
+    {
+      "case": "upper-inside",
+      "expected": "PASS",
+      "initial": "PASS",
+      "now": "PASS",
+      "precision": 96
+    },
+    {
+      "case": "upper-outside",
+      "expected": "FAIL",
+      "initial": "FAIL",
+      "now": "FAIL",
+      "precision": 96
+    },
+    {
+      "case": "upper-invisible",
+      "expected": "FAIL",
+      "initial": "FAIL",
+      "now": "FAIL",
+      "precision": 96
+    },
+    {
+      "case": "upper-farther",
+      "expected": "FAIL",
+      "initial": "FAIL",
+      "now": "FAIL",
+      "precision": 96
+    },
+    {
+      "case": "lower-exact",
+      "expected": "PASS",
+      "initial": "PASS",
+      "now": "PASS",
+      "precision": 96
+    },
+    {
+      "case": "lower-invisible",
+      "expected": "FAIL",
+      "initial": "FAIL",
+      "now": "FAIL",
+      "precision": 96
+    },
+    {
+      "case": "last-coordinate",
+      "expected": "FAIL",
+      "initial": "FAIL",
+      "now": "FAIL",
+      "precision": 96
+    },
+    {
+      "case": "axis-permuted",
+      "expected": "PASS",
+      "initial": "PASS",
+      "now": "PASS",
+      "precision": 96
+    },
+    {
+      "case": "both-components",
+      "expected": "PASS",
+      "initial": "PASS",
+      "now": "PASS",
+      "precision": 96
+    },
+    {
+      "case": "underflow-zero",
+      "expected": "FAIL",
+      "initial": "HOLD",
+      "now": "FAIL",
+      "precision": 96
+    },
+    {
+      "case": "underflow-zero-control",
+      "expected": "PASS",
+      "initial": "PASS",
+      "now": "PASS",
+      "precision": 96
+    },
+    {
+      "case": "tilted-cancel",
+      "expected": "FAIL",
+      "initial": "FAIL",
+      "now": "FAIL",
+      "precision": 384
+    },
+    {
+      "case": "tie-cancel",
+      "expected": "PASS",
+      "initial": "PASS",
+      "now": "PASS",
+      "precision": 96
+    },
+    {
+      "case": "many-scores-boundary",
+      "expected": "PASS",
+      "initial": "HOLD",
+      "now": "PASS",
+      "precision": 96
+    }
+  ],
+  "prior_HOLD_to_decision": [
+    "underflow-zero",
+    "many-scores-boundary"
+  ],
+  "scope": "relative accuracy of supplied 64 output words",
+  "source_sha256": "6b13df177aa3444c7db0b6f6aa674562982a08ae9f4fabb64dd581ee2edd5a34",
+  "synthetic_only": true,
+  "totals": {
+    "FAIL": 10,
+    "PASS": 11
+  }
+}

@@ -1,0 +1,12 @@
+Evidence Engine v3.6 • Supplemental check after freeze • 28 Dec 2026
+Run the script outside the extracted package, passing its root as the only argument.
+python3 -IBS Evidence_Engine_v3_6_Standby.py /path/to/Evidence_Engine_v3_6
+
+a142f201b00e1d444bdb45f54188ca65594d29be3f06a4c538714ff67f56999c  Evidence_Engine_v3_6_Standby.py
+b3193bc9f63668600c515a0cb08fa93f2e6e788e4410249f380f67aeda1528a2  Evidence_Engine_v3_6.zip
+
+A H 413984 first_w 413985 served 999237 refused 763 peak 736 max_reply 1475 max_provisional_from_offer 129 early_stops 2080 suffix_addresses 1462624 digest a914bf1f7218baccc0eb368180124d06145dc87d17b61c6b1c14c4e54a314fee
+B H 413854 first_w 413791 served 999237 refused 763 peak 736 max_reply 1475 max_provisional_from_offer 129 early_stops 2080 suffix_addresses 1462624 digest 3d386c8ff095711a22d69932dafd7b6e6578a1eef354f0f5f354703b295881aa
+PASS
+
+The two million-offer checks use the same inputs and answer set as the main million-offer runs. No gains may be added. The end-of-stream checks cover the first 65 windows per panel, all possible phase offsets. They verify queued suffix addresses and deadlines, and reread the provisional word. They do not replay the entire prefix separately for each possible ending. A pending offer can be declined with up to 129 ticks of latency, so it must be explicitly labeled provisional. A final stop signal must be reliable and immediate. Immediate binding without this option costs at most one extra refusal per stream on these schedules. The proof is in the script docstring. Logical prices only. CPU and GPU performance of the additional branch remain unmeasured.

@@ -1,0 +1,45 @@
+{
+  "failure_count": 0,
+  "failures": [],
+  "has_live_gpu_timing": false,
+  "json_receipt_count": 1,
+  "landed": true,
+  "receipts": [
+    {
+      "bound_rel": "swarm_tick127_audit/tick127_receipt.json",
+      "bytes": 17740,
+      "failures": [],
+      "highlights": {
+        "physical_and_adversarial_checks.adversarial_high_order_legal_banks.pm_127.holds_or_mismatches": 0,
+        "physical_and_adversarial_checks.adversarial_high_order_legal_banks.pm_131.holds_or_mismatches": 0,
+        "prerequisites.orders_table_entries_verified": 39,
+        "rebuild_3041.added_dual_prime_matrices_verified": 136,
+        "rebuild_3041.added_positive_ticks": 68,
+        "rebuild_3041.added_signed_ticks": 136,
+        "rebuild_3041.base_positive_ticks": 1452,
+        "rebuild_3041.base_signed_ticks": 2905,
+        "rebuild_3041.negative_L_at_node_sign_flip_equations_verified": 9,
+        "rebuild_3041.nonzero_integer_row_additions_verified": 789,
+        "rebuild_3041.rebuilt_positive_ticks": 1520,
+        "rebuild_3041.rebuilt_signed_ticks": 3041,
+        "rebuild_3041.shaped_equations_verified": 139,
+        "rebuild_3041.total_exact_inequalities_verified": 30400,
+        "rebuild_3041.total_full_rank_matrices_verified": 3040,
+        "state_and_integral_audit.integral_referee_independence.desktop_signs_records_verified": 132,
+        "status": "PASS",
+        "tick_127_mixed_multiplicity_extension.analytic_zero_multiplicity_count": 164,
+        "tick_127_mixed_multiplicity_extension.exact_Z_matrix_entries_verified": 169,
+        "tick_127_mixed_multiplicity_extension.extended_positive_ticks": 1521,
+        "tick_127_mixed_multiplicity_extension.extended_signed_ticks": 3043,
+        "tick_127_uniform_p12_obstruction.status": "PROVED_IMPOSSIBLE_IN_UNIFORM_P12_SINGLE_ROW_FAMILY"
+      },
+      "sha256": "a5a54f64c908e8f1f4fead48f0e7babfec3693d90cd63012df4ae9db19af05a0",
+      "source_rel": "tick127_receipt.json"
+    }
+  ],
+  "source_file_count": 0,
+  "sources": [],
+  "status": "LANDED_CLEAN",
+  "workspace": "tick127_audit",
+  "workspace_dir": "/opt/lantern/scratch/v72_11_convergence_swarm_2026-12-28/tick127_audit"
+}

@@ -1,0 +1,69 @@
+{
+  "grid": [
+    {
+      "orthogonal": false,
+      "cases": 32805,
+      "oracle": 20518,
+      "one": 20518,
+      "none": 20428,
+      "old": 20518,
+      "added_without_pivot": 0
+    },
+    {
+      "orthogonal": true,
+      "cases": 32805,
+      "oracle": 20046,
+      "one": 20046,
+      "none": 20040,
+      "old": 19514,
+      "added_without_pivot": 526
+    }
+  ],
+  "sparse_n_A": [
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      16,
+      7
+    ],
+    [
+      32,
+      10
+    ],
+    [
+      63,
+      13
+    ],
+    [
+      126,
+      26
+    ],
+    [
+      252,
+      52
+    ],
+    [
+      504,
+      103
+    ],
+    [
+      1008,
+      205
+    ]
+  ],
+  "controls": {
+    "sign_guard": "held",
+    "axis": "passed",
+    "rotation": "safe but held"
+  }
+}

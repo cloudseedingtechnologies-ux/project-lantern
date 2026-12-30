@@ -1,0 +1,313 @@
+{
+  "counts": {
+    "total": 59049,
+    "unsafe_omitting_rho": 14211,
+    "within": 39681
+  },
+  "first_additional_pass": {
+    "b_D_times_TV": {
+      "residual_numerator_over_256": 0,
+      "returned": [
+        28160,
+        78080
+      ],
+      "rows_w_v_factor100": [
+        [
+          1,
+          -1,
+          100
+        ],
+        [
+          1,
+          0,
+          100
+        ],
+        [
+          1,
+          2,
+          105
+        ]
+      ],
+      "target": [
+        1,
+        3
+      ]
+    },
+    "b_Desktop": {
+      "residual_numerator_over_256": 1,
+      "returned": [
+        -25129,
+        186112
+      ],
+      "rows_w_v_factor100": [
+        [
+          1,
+          -1,
+          101
+        ],
+        [
+          1,
+          0,
+          101
+        ],
+        [
+          5,
+          0,
+          105
+        ]
+      ],
+      "target": [
+        -1,
+        7
+      ]
+    },
+    "b_oracle_shift": {
+      "residual_numerator_over_256": 0,
+      "returned": [
+        28160,
+        78080
+      ],
+      "rows_w_v_factor100": [
+        [
+          1,
+          -1,
+          100
+        ],
+        [
+          1,
+          0,
+          100
+        ],
+        [
+          1,
+          2,
+          105
+        ]
+      ],
+      "target": [
+        1,
+        3
+      ]
+    },
+    "b_rational": {
+      "residual_numerator_over_256": 0,
+      "returned": [
+        -25600,
+        186880
+      ],
+      "rows_w_v_factor100": [
+        [
+          1,
+          -1,
+          100
+        ],
+        [
+          1,
+          0,
+          105
+        ],
+        [
+          5,
+          0,
+          105
+        ]
+      ],
+      "target": [
+        -1,
+        7
+      ]
+    },
+    "b_sharp": {
+      "residual_numerator_over_256": 0,
+      "returned": [
+        -25600,
+        186880
+      ],
+      "rows_w_v_factor100": [
+        [
+          1,
+          -1,
+          100
+        ],
+        [
+          1,
+          0,
+          105
+        ],
+        [
+          5,
+          0,
+          105
+        ]
+      ],
+      "target": [
+        -1,
+        7
+      ]
+    },
+    "h_D_times_TV": {
+      "residual_numerator_over_256": 0,
+      "returned": [
+        28160,
+        78080
+      ],
+      "rows_w_v_factor100": [
+        [
+          1,
+          -1,
+          100
+        ],
+        [
+          1,
+          0,
+          100
+        ],
+        [
+          1,
+          2,
+          105
+        ]
+      ],
+      "target": [
+        1,
+        3
+      ]
+    },
+    "h_oracle_shift": {
+      "residual_numerator_over_256": 0,
+      "returned": [
+        28160,
+        78080
+      ],
+      "rows_w_v_factor100": [
+        [
+          1,
+          -1,
+          100
+        ],
+        [
+          1,
+          0,
+          100
+        ],
+        [
+          1,
+          2,
+          105
+        ]
+      ],
+      "target": [
+        1,
+        3
+      ]
+    },
+    "h_rational": {
+      "residual_numerator_over_256": 0,
+      "returned": [
+        -25600,
+        186880
+      ],
+      "rows_w_v_factor100": [
+        [
+          1,
+          -1,
+          100
+        ],
+        [
+          1,
+          0,
+          105
+        ],
+        [
+          5,
+          0,
+          105
+        ]
+      ],
+      "target": [
+        -1,
+        7
+      ]
+    },
+    "h_sharp": {
+      "residual_numerator_over_256": 0,
+      "returned": [
+        -25600,
+        186880
+      ],
+      "rows_w_v_factor100": [
+        [
+          1,
+          -1,
+          100
+        ],
+        [
+          1,
+          0,
+          105
+        ],
+        [
+          5,
+          0,
+          105
+        ]
+      ],
+      "target": [
+        -1,
+        7
+      ]
+    }
+  },
+  "gates": {
+    "b_D_times_TV": {
+      "accepted": 36516,
+      "false_pass": 0,
+      "valid_held": 3165
+    },
+    "b_Desktop": {
+      "accepted": 34356,
+      "false_pass": 0,
+      "valid_held": 5325
+    },
+    "b_oracle_shift": {
+      "accepted": 38748,
+      "false_pass": 0,
+      "valid_held": 933
+    },
+    "b_rational": {
+      "accepted": 34443,
+      "false_pass": 0,
+      "valid_held": 5238
+    },
+    "b_sharp": {
+      "accepted": 34488,
+      "false_pass": 0,
+      "valid_held": 5193
+    },
+    "h_D_times_TV": {
+      "accepted": 36297,
+      "false_pass": 0,
+      "valid_held": 3384
+    },
+    "h_Desktop": {
+      "accepted": 34041,
+      "false_pass": 0,
+      "valid_held": 5640
+    },
+    "h_oracle_shift": {
+      "accepted": 38661,
+      "false_pass": 0,
+      "valid_held": 1020
+    },
+    "h_rational": {
+      "accepted": 34113,
+      "false_pass": 0,
+      "valid_held": 5568
+    },
+    "h_sharp": {
+      "accepted": 34146,
+      "false_pass": 0,
+      "valid_held": 5535
+    }
+  }
+}

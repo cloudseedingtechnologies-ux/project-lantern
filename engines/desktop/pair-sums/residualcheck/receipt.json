@@ -1,0 +1,258 @@
+{
+  "counts": {
+    "BF16_midpoint_and_neighbor_sign_cases": 195834,
+    "charged_deliveries": 392,
+    "charged_refusals": 28,
+    "contractions": 420,
+    "coupling_strictly_better": 108,
+    "cross_caps_checked": 24,
+    "directional_HOLD": 1339,
+    "directional_MISS": 1965,
+    "directional_PASS": 2359,
+    "exact_receiver_checks": 21,
+    "extra_directional_decisions_0": 0,
+    "extra_directional_decisions_1": 692,
+    "extra_directional_decisions_2": 62,
+    "independent_MISS": 2608,
+    "independent_PASS": 3055,
+    "order_and_mutation_bindings": 3,
+    "quality_100_proved": 85,
+    "quality_100_tried": 336,
+    "quality_10_proved": 125,
+    "quality_10_tried": 336,
+    "quality_11_proved": 121,
+    "quality_11_tried": 336,
+    "quality_16_proved": 112,
+    "quality_16_tried": 336,
+    "quality_200_proved": 84,
+    "quality_200_tried": 336,
+    "quality_25_proved": 99,
+    "quality_25_tried": 336,
+    "quality_50_proved": 87,
+    "quality_50_tried": 336,
+    "quantizer_coordinate_cases": 19008,
+    "scalar_HOLD": 2093,
+    "scalar_MISS": 1504,
+    "scalar_PASS": 2066,
+    "spectral_caps_checked": 116,
+    "sum_ordinary_HOLD": 259,
+    "sum_ordinary_MISS": 34,
+    "sum_ordinary_PASS": 43,
+    "sum_paired_HOLD": 137,
+    "sum_paired_MISS": 16,
+    "sum_paired_PASS": 15
+  },
+  "exact_routes": {
+    "constant_10": [
+      "constant_score",
+      "PASS"
+    ],
+    "constant_11": [
+      "constant_score",
+      "PASS"
+    ],
+    "constant_12": [
+      "constant_score",
+      "MISS"
+    ],
+    "constant_8": [
+      "constant_score",
+      "MISS"
+    ],
+    "constant_9": [
+      "constant_score",
+      "PASS"
+    ],
+    "cross_score": [
+      "ordinary proof required",
+      "MISS"
+    ],
+    "exact": [
+      "paired_zero",
+      "PASS"
+    ],
+    "mutated_low_bit": [
+      "paired_zero",
+      "MISS"
+    ],
+    "one_tick": [
+      "ordinary proof required",
+      "MISS"
+    ]
+  },
+  "grid": {
+    "BF16_finite_words": 65280,
+    "negative_zero": "wire rejected, integer zero canonicalized to +0",
+    "ticks": 1537
+  },
+  "seed": 38061439,
+  "specials": {
+    "Half": {
+      "boundary": [
+        [
+          8,
+          "MISS",
+          "MISS"
+        ],
+        [
+          9,
+          "PASS",
+          "HOLD"
+        ],
+        [
+          10,
+          "PASS",
+          "PASS"
+        ],
+        [
+          11,
+          "PASS",
+          "HOLD"
+        ],
+        [
+          12,
+          "MISS",
+          "MISS"
+        ]
+      ],
+      "center": [
+        [
+          "99/256",
+          "PASS",
+          "PASS"
+        ]
+      ],
+      "opposites": [
+        [
+          0,
+          "PASS",
+          "HOLD"
+        ],
+        [
+          1,
+          "MISS",
+          "MISS"
+        ]
+      ],
+      "zero": [
+        [
+          0,
+          "PASS",
+          "PASS"
+        ],
+        [
+          1,
+          "MISS",
+          "MISS"
+        ]
+      ]
+    },
+    "Small": {
+      "boundary": [
+        [
+          8,
+          "MISS",
+          "MISS"
+        ],
+        [
+          9,
+          "PASS",
+          "HOLD"
+        ],
+        [
+          10,
+          "PASS",
+          "PASS"
+        ],
+        [
+          11,
+          "PASS",
+          "HOLD"
+        ],
+        [
+          12,
+          "MISS",
+          "MISS"
+        ]
+      ],
+      "center": [
+        [
+          "99/256",
+          "PASS",
+          "PASS"
+        ]
+      ],
+      "opposites": [
+        [
+          0,
+          "PASS",
+          "HOLD"
+        ],
+        [
+          1,
+          "MISS",
+          "MISS"
+        ]
+      ],
+      "zero": [
+        [
+          0,
+          "PASS",
+          "PASS"
+        ],
+        [
+          1,
+          "MISS",
+          "MISS"
+        ]
+      ]
+    }
+  },
+  "status": "PASS",
+  "stress_streams": [
+    "dense",
+    "ordinary_with_partition",
+    "rank_one",
+    "pair_single",
+    "pair_multi",
+    "bad_delta"
+  ],
+  "withdrawn_guard_false_PASS_if_ordinary_uncertainty_dropped": [
+    [
+      "Small",
+      1
+    ],
+    [
+      "Small",
+      2
+    ],
+    [
+      "Small",
+      3
+    ],
+    [
+      "Small",
+      4
+    ],
+    [
+      "Half",
+      1
+    ],
+    [
+      "Half",
+      2
+    ],
+    [
+      "Half",
+      3
+    ],
+    [
+      "Half",
+      4
+    ],
+    [
+      "Half",
+      5
+    ]
+  ]
+}

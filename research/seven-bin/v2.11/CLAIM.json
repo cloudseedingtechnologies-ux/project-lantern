@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v2.11-Cancellation-20261228",
+  "cutoffDate": "2026-12-28",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "On the second fresh cancellation draw, the frozen three-limb reader and inherited routes used 64 online divmods per request. They agreed with both numerical readers on all 91648 nearest-even coordinates and on 779 YES and 653 NO votes at exactly 1/10. No universal coverage claim.",
+  "statement": {
+    "informal": "Lantern_v2_11.tex, pages 2 to 8 give the contract, error bounds and logical budget. Pages 1 and 9 record the confirmation. See review/limbs.md for independent arithmetic checks.",
+    "formalArtifact": null,
+    "statementHash": "cf4485c3ffdecfeaeb597b693dfcf9f2200639dbe7ce02cb0fb3f8f9ddbe19ac",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra and separate input design, arithmetic, archival and numerical reviewers. Earlier studies are preserved. Two prospective freezes separated by exploratory analysis.",
+    "humanInputs": [
+      "project lead requested a freeze of the cofactor checker, fresh cancellation challenges, removal of the 65th division at exact 1/10, and integration of crew findings."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Mathematical draft and reproducible synthetic results under logical arithmetic ceilings. No physical performance, formal kernel or general attention claim.",
+  "unresolvedGates": [
+    "Independent external reproduction and proof review",
+    "Unseen designs including the transition above 2^38",
+    "Universal decision outside observed inputs",
+    "Native memory layout and matched hardware measurements"
+  ],
+  "decision": "HOLD"
+}

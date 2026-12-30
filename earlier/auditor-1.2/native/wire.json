@@ -1,0 +1,59 @@
+{
+  "defaults": {
+    "driver": "6673e2a08d7977ee5b9f50859892a658ddc82c5c7700dd972a4f2a0731d2444b",
+    "inputs": {
+      "constant_23": "fb16a4a6b6d8ba93d36b1d280e1f0c22073b1267353d107e7af746c1f65d3871",
+      "constant_28": "e9875042872c485dbecccaf444350d2d12253cceb10d0c738c27123af26e2836",
+      "constant_edge": "e1b9b2d00cfaf6e9b6d0b96cccad9964afa1e5c0a564c7a70f6d7519a96c2472",
+      "constant_neutral": "d133b5146a48d36ed3cd6ce398321459b989178e50bec7b42a63b80a1df430fb",
+      "constant_shift": "bd067ef59e5c78a43a56ddc17d9aefe6349ad364d3fc41f6e20acb750953c93e",
+      "constant_threshold": "133a2180e0813d9bff49622b943e06413d4145945e63e673c5bffc7501f72369",
+      "positive_tail": "f09684f4470b43e8250be6f84f28dd71d586fec4086080b93d6027d8f32646e9",
+      "tail_704": "b9d2287d7c54f89b64325729f7a8e8801b0c7b6624858973c79dbb9a672bdf4d",
+      "tail_708": "2c20ece42778cab8687fbcdb63084193c3b35a7f2109056398a5782e5e60e9ca",
+      "tail_708_half": "2dd3a358adfdf14f53056ca03816bb1f5f532fa44c02f86b7855a2ab1f0372f1",
+      "tail_708_threequarters": "bf3b1cd153e2faba48d4afc387fcb7dbaf276ea7609c126f6c8ce5fc62bdc4fe",
+      "tail_709": "2cef8d0a2d48af194d59b2282f4dc271439fc494458536cc34de478f9e3018d6",
+      "tail_720": "dd3689e31e01ff2d67ad12eeb993131c1c51f1de095f45af0a071af073d5d147",
+      "tail_744": "c3d0c4e004ee30fba9727c56d0172d2fde9c92824c9bba0fd8da2b6e647df9b0",
+      "tail_768": "6ade4ecebe97db82005c7d4d7377a65a828050ac9ce4687e1b063701b855b52b",
+      "true_zero": "47950b226225bb4c1b4b5ab1a67913fd3198f41eff7ccb626047a90347ef4e76",
+      "uniform": "80228b4f96661298714f370cea1a48d50f269dfb01b67dfd6e13287ffc941251",
+      "unit_tail": "2be1391c8a55faa6d265f20304728541f9d97d2aa54582f3a6daac654aff333c"
+    },
+    "transcripts": {
+      "isolated_change-O0.txt": "e4105a76b5a448f59b0fe511899299e00cfa5ef49b4c654f326c50d9b68c6e2b",
+      "isolated_change-O3.txt": "e4105a76b5a448f59b0fe511899299e00cfa5ef49b4c654f326c50d9b68c6e2b",
+      "original-O0.txt": "e4105a76b5a448f59b0fe511899299e00cfa5ef49b4c654f326c50d9b68c6e2b",
+      "original-O3.txt": "e4105a76b5a448f59b0fe511899299e00cfa5ef49b4c654f326c50d9b68c6e2b"
+    }
+  },
+  "headers": {
+    "397_w140_v68_zero_libm_project_lantern_causal_second_read_exact_four_page_window_and_incremental_delta_engine.hpp": "80be5ba20b96c94893e75bad2e6c359c9b72a6a3ec6dc970195ff2143eb60c3a",
+    "402_w141_v71_zero_libm_scale_free_certification_spectral_split_padding_gram_and_matched_ledger_engine.hpp": "95aae1a02be5ff72c6d9e707bf22a3db2a7b8f2c926e4920376aa8db2f03f62b",
+    "407_w142_v72_zero_libm_certified_arithmetic_kulisch_rounded_centroid_and_hidden_geometry_engine.hpp": "46e64f001c346fd21c3086558ed32000e41ce9d6f6e0af7d582b55277dc1bb17"
+  },
+  "routes": {
+    "driver": "53308a283b193d151acb2e74bd043c42a1eb66a790a6545ce3e29c10630b3461",
+    "inputs": {
+      "at_threshold": "6b1347cbcf5a40a3a2efa7a9e07460f7015c0753c95bed69e8a7f16bfac6bff6",
+      "divider_constant": "2a3d0ee6b06ff3078c8b7f8a79e71dd2f146effab024ce3846878ed1224399fa",
+      "divider_pair": "b27fe1adb3ee72c43405d6baf71d86992160c15b38d485f6d2995b3bfed1f28f",
+      "first_carry": "0a7205be68aa68bbbeac062bbea122a2b1c06c9f02d32cec87990fad8d0c9867",
+      "last_exact": "333a1c928bd84afa5c740a57019b8126c2c8892bd0a1f024a4209453416fe70b",
+      "near_constant": "ffdffc3a7b2e8079b354ce78e26e5380bb648768327b9d81b1368769ff03b6eb",
+      "near_one_page": "dcf5ecbceca58cfe523f64f4c29810d36c5abd8fabdd13143e20ec45d3ab27ff",
+      "near_pair": "42862f3f42a1c0e72cb419f4c43de89ba429b6e1f571e0c9912e3b723a28aa28",
+      "near_translated": "73459aacfa246109b036681e1b8019fac355879eb38f986917c7f049c04bab9b",
+      "near_unit_pair": "5d0e72b1d18df2bae6e0858d052d3fbaec4f942bc21ed553eac84fa713c2b0d8",
+      "sum_constant": "923eeabc06cdabd6f2a936d7dee18611f66816e2e7fa1f9f8e607a5750171462",
+      "sum_pair": "f6b361d01a0afe9d4b6f47f136788887dc14bc9810a73033d907a49943bcc69d"
+    },
+    "transcripts": {
+      "isolated_change-O0.txt": "737c23edd603fad44db2ade3442f460360e5be19cd1afcd57807c8958e20ae00",
+      "isolated_change-O3.txt": "737c23edd603fad44db2ade3442f460360e5be19cd1afcd57807c8958e20ae00",
+      "original-O0.txt": "85e98a3520ac88ff29f911de2bccbb6238e41a12c43d12dcdf3431d9ebd11765",
+      "original-O3.txt": "85e98a3520ac88ff29f911de2bccbb6238e41a12c43d12dcdf3431d9ebd11765"
+    }
+  }
+}

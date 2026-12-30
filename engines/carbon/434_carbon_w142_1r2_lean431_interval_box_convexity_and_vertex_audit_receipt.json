@@ -1,0 +1,80 @@
+{
+  "wave": "142.1r2_lean_interval_vertex_addendum",
+  "gate": "Gate V72.1r2 Companion Formal Addendum (Real V72 = HOLD)",
+  "guardrails": {
+    "real_V72_qualification": "HOLD",
+    "qpu": false,
+    "clay_proof": 0,
+    "archived_407_permanently_quarantined": true,
+    "issue_426_paused_and_prefix_unused": true,
+    "artifacts_397_to_425_and_pkg_untouched": true,
+    "artifacts_427_to_430_untouched": true,
+    "nr09_epistemic_status": "SOURCE_STATIC_AUDIT_ONLY_AWAITING_COBALT_LEAN436_KERNEL",
+    "local_lean_binary_present_in_vm": false
+  },
+  "lean_module": {
+    "file": "431_Wave142_1R2_PureInit_Lean436_IntervalBoxSupportConvexity_PairwiseEndpointPush_AtMostOneFractionalSliceVertex_And_SortedGainTopQ_DraftV72_1R2.lean",
+    "sha256": "c8ed4cd7251797295002a064b6f1b423dc18da674298573c7c82b8774282fd94",
+    "bytes": 71157,
+    "lines": 985,
+    "namespace": "QForgeWave142_1R2IntervalVertex",
+    "theorem_count": 40,
+    "print_axioms_1to1_count": 40,
+    "freeze_lock_file": "432_Challenge_431_SourceAudit_Freeze.lock.json",
+    "freeze_lock_sha256": "22b911a689af5e5cdd7222a40d777b4708a6fc6f808ee1b10b705a7575d42c51"
+  },
+  "collimator_static_and_mutant_audit": {
+    "palomar_size_gate_passed": true,
+    "zero_retired_tombstones": true,
+    "all_17_pure_init_classical_choice_and_proj_bans_zero": true,
+    "mutants_tested": 11,
+    "mutants_killed": 11,
+    "mutant_kill_reasons": {
+      "inject_sorry": "forbidden_token_sorry",
+      "inject_admit": "forbidden_token_admit",
+      "inject_custom_axiom": "forbidden_token_axiom",
+      "inject_omega_classical_leak": "forbidden_token_omega",
+      "inject_simp_ban": "forbidden_token_simp",
+      "inject_import_ban": "forbidden_token_import",
+      "inject_dot_proj_nanoda_hazard": "forbidden_token_structure_dot_proj",
+      "drop_print_axioms_1to1": "theorem_vs_print_axioms_1to1_mismatch",
+      "reverse_hbox_convexity_inequality": "convexity_theorem_signature_mutated",
+      "drop_at_most_one_fractional_from_vertex_theorem": "headline_vertex_theorem_signature_mutated",
+      "drop_corner_attainment_from_vertex_theorem": "headline_vertex_theorem_signature_mutated"
+    }
+  },
+  "executable_sint_vs_exact_rational_875_interval_box_crosscheck": {
+    "total_rational_interval_boxes_verified": 875,
+    "exhaustive_2m_corner_exact_matches": 875,
+    "multi_fractional_interior_pushes_verified": 1218,
+    "euclidean_quotient_remainder_pinnings_verified": 1240,
+    "sorted_gain_top_q_slot_substitutions_verified": 2069,
+    "cases_strictly_above_naive_all_upper_corner": 270,
+    "control_16_all_upper_trap_witness": {
+      "box": "[0, 1]^2",
+      "naive_all_upper_value": "0",
+      "true_interval_box_opt": "1"
+    },
+    "control_25_non_dyadic_147_witness": {
+      "box": "[1/7, 3/7] x [1/3, 2/3] x [2/7, 5/7]",
+      "interior_3_fractional_value": "82/147",
+      "naive_all_upper_value": "94/147",
+      "pushed_1_fractional_vertex": [
+        0,
+        3,
+        6
+      ],
+      "optimal_mixed_sign_corner": [
+        "1/7",
+        "2/3",
+        "5/7"
+      ],
+      "true_interval_box_opt": "100/147"
+    },
+    "discrepancies_vs_lean431_definitions": 0
+  },
+  "cobalt_palomar_replay_commands": [
+    "lean 431_Wave142_1R2_PureInit_Lean436_IntervalBoxSupportConvexity_PairwiseEndpointPush_AtMostOneFractionalSliceVertex_And_SortedGainTopQ_DraftV72_1R2.lean",
+    "lean4export QForgeWave142_1R2IntervalVertex > 431_interval_vertex.export && con-ron --verified 431_interval_vertex.export && con-leche --verified 431_interval_vertex.export && nanoda_bin 431_interval_vertex.export"
+  ]
+}

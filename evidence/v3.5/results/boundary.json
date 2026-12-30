@@ -1,0 +1,98 @@
+{
+  "necessary": [
+    {
+      "expected_directory": "83a816238711c8d5f6a51ff7c370676bf4161a5ecd964ed635dca6eaee53dcaf",
+      "old_no": 30,
+      "old_yes": 2600,
+      "panel": "dev",
+      "three_tick_max": 2659,
+      "unavoidable_decision_losses": 0,
+      "unavoidable_yes_losses": 0
+    },
+    {
+      "expected_directory": "37787d02ae891b9fae1535213e448536928c9012545d56d5333e8ac09cbfedef",
+      "old_no": 31,
+      "old_yes": 2519,
+      "panel": "new1",
+      "three_tick_max": 2658,
+      "unavoidable_decision_losses": 0,
+      "unavoidable_yes_losses": 0
+    },
+    {
+      "expected_directory": "68cc0036e23dd5d57359fce3a32b0a71fbf9007c91ffae614fb0b93d06255ae7",
+      "old_no": 33,
+      "old_yes": 2677,
+      "panel": "new2",
+      "three_tick_max": 2658,
+      "unavoidable_decision_losses": 52,
+      "unavoidable_yes_losses": 19
+    },
+    {
+      "expected_directory": "935edd35b4db089d86f4d683fd1ce7cf74772625f75f242e38d62a127c5273b7",
+      "old_no": 30,
+      "old_yes": 2526,
+      "panel": "new3",
+      "three_tick_max": 2657,
+      "unavoidable_decision_losses": 0,
+      "unavoidable_yes_losses": 0
+    }
+  ],
+  "stress": [
+    {
+      "clock": "1153b9c610e9a0053114aad62daa7c3e436430ef9db4a10416e932f6a02bdcd8",
+      "fee": 0,
+      "max_delay": 294,
+      "pattern": 0,
+      "queue": 113
+    },
+    {
+      "clock": "260f3bd354ad97b4aaa80f0592a6383028ffea78ae93f0c3e189fb9dc30a2279",
+      "fee": 4,
+      "max_delay": 678,
+      "pattern": 0,
+      "queue": 285
+    },
+    {
+      "clock": "5d2fa9e0cd62fe74f59578d6d273208334c0a10982769ff6b8e19dded6b14d29",
+      "fee": 0,
+      "max_delay": 139,
+      "pattern": 1,
+      "queue": 2
+    },
+    {
+      "clock": "59c279576ec5d621739f5c8c8e67eace7adde385701e932d978db0293d5fb29c",
+      "fee": 4,
+      "max_delay": 143,
+      "pattern": 1,
+      "queue": 2
+    },
+    {
+      "clock": "9502b426334b95b308492f82a7450909fd66f9fee1d19352c5c3d56b7e3da215",
+      "fee": 0,
+      "max_delay": 199,
+      "pattern": 2,
+      "queue": 63
+    },
+    {
+      "clock": "cec1c092647995d7f41f90f5028f1064735b4a3529f97a750196c6a8b6fc20d7",
+      "fee": 4,
+      "max_delay": 206,
+      "pattern": 2,
+      "queue": 63
+    },
+    {
+      "clock": "65be238768fdc4f237b2053bdd60378f9f4fb0a71958137898edd582827caf12",
+      "fee": 0,
+      "max_delay": 178,
+      "pattern": 3,
+      "queue": 24
+    },
+    {
+      "clock": "8f56addc07f4978454f84f6d24d264f387ed816063d34c9baadd1396564b82ae",
+      "fee": 4,
+      "max_delay": 182,
+      "pattern": 3,
+      "queue": 24
+    }
+  ]
+}

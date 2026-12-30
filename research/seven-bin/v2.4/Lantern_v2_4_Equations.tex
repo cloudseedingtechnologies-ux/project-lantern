@@ -1,0 +1,63 @@
+\documentclass{article}
+\usepackage[paperwidth=846pt,paperheight=846pt,margin=22pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\definecolor{paper}{HTML}{FBFAF6}
+\definecolor{ink}{HTML}{141412}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\FF}{\mathbb F}
+\newcommand{\DD}{\overline D}
+\newcommand{\NN}{\overline N}
+\newcommand{\cp}{\mathcal C}
+\newcommand{\RN}{\operatorname{RN}}
+\newcommand{\V}{\mathcal V}
+\newcommand{\W}{\mathcal W}
+\newcommand{\bit}{\operatorname{bitlen}}
+\newcommand{\gapline}{\vfil{\color[gray]{.71}\hrule height .38pt}\vfil}
+\newcommand{\row}[1]{\setbox0=\hbox{$\displaystyle #1$}\ifdim\wd0>\linewidth\errmessage{Equation too wide}\fi\hbox to\linewidth{\hfil\box0\hfil}\vfil}
+\newcommand{\hero}[1]{{\fontsize{14.4}{17}\selectfont\row{#1}}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-2pt\relax{\offinterlineskip
+\fontsize{11.8}{14}\selectfont\vfil
+\hero{d=64,\quad k_i,q,q_*\in\RR^d,\quad v_i\in[-1,1]^d,\quad a_i=e^{q_*^\top k_i},\quad P_i=\frac{a_i}{\sum_j a_j},\quad t_i=(q-q_*)^\top k_i,\quad |t_i|\le1}
+\hero{f(t)=e^t,\qquad g_s(t)=1+st,\qquad s_*=\frac{38309}{50000},\quad g=g_{s_*},\qquad y=\frac{\mathbb E_P(fv)}{\mathbb E_P f},\quad \widehat y=\frac{\mathbb E_P(gv)}{\mathbb E_P g}}
+\hero{M=\sum_{i=1}^n a_i\binom{1}{k_i}\binom{1}{v_i}^{\!\top},\quad (D,N^\top)=(1,s_*(q-q_*)^\top)M,\qquad z=\RN_{\rm BF16}(N/D)}
+\hero{c=\mathbb E_Pv,\quad \sigma\ge0,\quad \sigma^2\ge\lambda_{\max}(\operatorname{Cov}_P v),\qquad \n c_2\ge\max\{4\sigma,2^{-100}\}\quad\Longrightarrow\quad100\n{y-z}_2^2\le\n y_2^2}
+\gapline
+\row{C(s)=\sup_{P\in\mathcal P_{\rm fin}([-1,1])}\left\|\frac f{\mathbb E_P f}-\frac{g_s}{\mathbb E_P g_s}\right\|_{L^2(P)},\qquad
+ \frac{30443}{100000}<\inf_{|s|<1}C(s)\le C(s_*)\le\frac{609}{2000}}
+\row{r=\frac{\mathbb E_P f}{\mathbb E_Pg}\in[7/8,13/8],\qquad w=f-rg,\qquad\mathbb E_P w=0,\qquad
+(\lambda,A)\in\left\{\left(0,\frac{609}{2000}\right),\left(\frac1{32},\frac{37973}{100000}\right)\right\}}
+\row{\forall r\in[7/8,13/8]\quad\exists a>0,\ b\in\RR\quad\forall t\in[-1,1]\qquad
+ a(w^2+\lambda f^2)+\frac1{4a}\le A\,r\,g+bw}
+\row{\alpha=\left\|\frac f{\mathbb E_P f}-\frac g{\mathbb E_P g}\right\|_{L^2(P)},\quad
+ \beta=\left\|\frac f{\mathbb E_P f}-1\right\|_{L^2(P)},\quad
+ \alpha^2+\lambda\beta^2\le A^2-\lambda,\quad\beta\le\sinh1<\frac65}
+\row{\mathbb P\{t=x\}=p=1-\mathbb P\{t=y'\},\qquad C(s)\ge
+ \frac{\sqrt{p(1-p)}\,|f(x)g_s(y')-f(y')g_s(x)|}{[pf(x)+(1-p)f(y')][pg_s(x)+(1-p)g_s(y')]}}
+\row{s_0=\frac{95773}{125000},\qquad (x,y',p)=\begin{cases}(-1,-7/64,109/125)&s\ge s_0\\(1,-15/32,14/125)&s<s_0\end{cases},
+ \qquad\frac{\partial}{\partial s}\frac{p g_s(x)}{p g_s(x)+(1-p)g_s(y')}=\frac{p(1-p)(x-y')}{[p g_s(x)+(1-p)g_s(y')]^2}}
+\gapline
+\row{J=\left(\frac{37973}{100000}\right)^2-\frac1{32},\qquad
+ \n c_2\ge K\sigma,\quad K\ge4,\qquad\eta_K=\sqrt{\frac{J}{K^2-32J}}<\frac{191}{2000}}
+\row{\n{\widehat y-y}_2\le\alpha\sigma,\quad \n{y-c}_2\le\beta\sigma,\quad
+ (\alpha/\eta_K+\beta)^2\le(\eta_K^{-2}+32)(\alpha^2+\beta^2/32)\le K^2}
+\row{\n{\widehat y-y}_2\le\eta_K(K-\beta)\sigma\le\eta_K\n y_2,\quad
+ \n{z-\widehat y}_2\le 2^{-8}\n{\widehat y}_2+8\cdot2^{-134},\quad \n y_2\ge\tfrac7{10}\n c_2}
+\hero{\frac{\n{z-y}_2}{\n y_2}\le\eta_K+\frac{1+\eta_K}{256}+2^{-30}
+ <\frac{13392150653}{134217728000}<\frac1{10}}
+\gapline
+\row{m_n=\sum_{i\le n}a_i,\qquad U_n=\sum_{i\le n}a_i v_i,\qquad S_n=\sum_{i\le n}a_i v_i v_i^\top-\frac{U_n U_n^\top}{m_n}=m_n\operatorname{Cov}_{P_n}v,\qquad c_n=U_n/m_n}
+\row{S_{n+1}-S_n=\frac{m_n a_{n+1}}{m_n+a_{n+1}}(v_{n+1}-c_n)(v_{n+1}-c_n)^\top\succeq0,\qquad
+ \lambda_{\max}(S_R)\le L_R}
+\row{\min_{\ell\le n\le R}\frac{\n{U_n}_2^2}{m_n}\ge K^2L_R\quad\Longrightarrow\quad
+ \forall n\in[\ell,R]\cap\mathbb N\quad\n{c_n}_2^2\ge K^2\lambda_{\max}(\operatorname{Cov}_{P_n}v)}
+\row{k_i=(j_i,b_i),\quad |j_i|\le60,\quad \n{b_i}_1\le4,\qquad
+ q_*=(\ln2,0,\ldots,0),\quad a_i=2^{j_i},\quad 60|\delta_1|+4\n{\delta_{2:64}}_\infty\le1,\quad\delta=q-q_*}
+\hero{\substack{n=1024,\dots,65536\\\text{stream }2412036}\qquad
+ \min_n\n{c_n}_2\ge2^{-100},\quad K\ge4.842772,\quad
+ \sup_{n,\delta}\frac{\n{z_n-y_n}_2}{\n{y_n}_2}\le\frac{7965496}{10^8}<\frac1{10}}
+\vfil}
+\end{document}

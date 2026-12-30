@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "ROM_floor": 129,
+    "ROM_size": 1,
+    "address": 544,
+    "delivery": 496,
+    "directed_boxes": 512,
+    "exclusion": 16,
+    "gate_cost": 512,
+    "independent_containment": 512,
+    "independent_gate": 512,
+    "independent_mass": 512,
+    "independent_numerator": 512,
+    "private_import": 1,
+    "query_tariff": 512,
+    "schedule": 544,
+    "split_error": 4097,
+    "traffic": 512,
+    "true_impossible": 16,
+    "unused_ROM": 1,
+    "unused_address": 545,
+    "zero_witness": 512
+  },
+  "cost": 185680,
+  "entries": 69632,
+  "outcomes": {
+    "IMPOSSIBLE": 16,
+    "YES": 496
+  },
+  "panel": "dev",
+  "pins": {
+    "bench": "5f39fdbf8c76c09786b094876d085848c2be8e6ea1e01e91dbf57ea69f965353",
+    "kernel": "0dff9f821d5d3bd131659d34932e9d8e1a11a472fedd0d18439e555e7c242058"
+  },
+  "requests": 512,
+  "seed": "07ab8d114f86276894024fece21247b45cb4dc0a10092702f2ef0367bfecb051",
+  "setup_estimate": 1156167940
+}

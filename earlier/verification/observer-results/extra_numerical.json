@@ -1,0 +1,3261 @@
+{
+  "baseline": "Dense",
+  "comparisons": [
+    {
+      "achieved_qps": {
+        "maximum": 999.4003597841295,
+        "median": 999.4003597841295,
+        "median_ci95": [
+          999.4003597841295,
+          999.4003597841295
+        ],
+        "minimum": 999.4003597841295,
+        "runs": 6
+      },
+      "baseline_also_qualified_ms": [
+        2,
+        5
+      ],
+      "certified_qps": {
+        "maximum": 999.4003597841295,
+        "median": 999.4003597841295,
+        "median_ci95": [
+          999.4003597841295,
+          999.4003597841295
+        ],
+        "minimum": 999.4003597841295,
+        "runs": 6
+      },
+      "correct_qps": {
+        "maximum": 999.4003597841295,
+        "median": 999.4003597841295,
+        "median_ci95": [
+          999.4003597841295,
+          999.4003597841295
+        ],
+        "minimum": 999.4003597841295,
+        "runs": 6
+      },
+      "holds": [],
+      "method": "Dense",
+      "offered_qps": 1000,
+      "paired_delta_correct_qps": {
+        "maximum": 0.0,
+        "median": 0.0,
+        "median_ci95": [
+          0.0,
+          0.0
+        ],
+        "minimum": 0.0,
+        "runs": 6
+      },
+      "qualified_limits_ms": [
+        2,
+        5
+      ],
+      "run_p99_ns": {
+        "maximum": 1600000,
+        "median": 1600000.0,
+        "median_ci95": [
+          1600000,
+          1600000
+        ],
+        "minimum": 1600000,
+        "runs": 6
+      },
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "achieved_qps": {
+        "maximum": 1000.0,
+        "median": 1000.0,
+        "median_ci95": [
+          1000.0,
+          1000.0
+        ],
+        "minimum": 1000.0,
+        "runs": 6
+      },
+      "baseline_also_qualified_ms": [
+        2,
+        5
+      ],
+      "certified_qps": {
+        "maximum": 1000.0,
+        "median": 1000.0,
+        "median_ci95": [
+          1000.0,
+          1000.0
+        ],
+        "minimum": 1000.0,
+        "runs": 6
+      },
+      "correct_qps": {
+        "maximum": 1000.0,
+        "median": 1000.0,
+        "median_ci95": [
+          1000.0,
+          1000.0
+        ],
+        "minimum": 1000.0,
+        "runs": 6
+      },
+      "holds": [],
+      "method": "V71.1",
+      "offered_qps": 1000,
+      "paired_delta_correct_qps": {
+        "maximum": 0.5996402158705223,
+        "median": 0.5996402158705223,
+        "median_ci95": [
+          0.5996402158705223,
+          0.5996402158705223
+        ],
+        "minimum": 0.5996402158705223,
+        "runs": 6
+      },
+      "qualified_limits_ms": [
+        1,
+        2,
+        5
+      ],
+      "run_p99_ns": {
+        "maximum": 800000,
+        "median": 800000.0,
+        "median_ci95": [
+          800000,
+          800000
+        ],
+        "minimum": 800000,
+        "runs": 6
+      },
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "achieved_qps": {
+        "maximum": 997.9044007584073,
+        "median": 997.9044007584073,
+        "median_ci95": [
+          997.9044007584073,
+          997.9044007584073
+        ],
+        "minimum": 997.9044007584073,
+        "runs": 6
+      },
+      "baseline_also_qualified_ms": [
+        5
+      ],
+      "certified_qps": {
+        "maximum": 997.9044007584073,
+        "median": 997.9044007584073,
+        "median_ci95": [
+          997.9044007584073,
+          997.9044007584073
+        ],
+        "minimum": 997.9044007584073,
+        "runs": 6
+      },
+      "correct_qps": {
+        "maximum": 997.9044007584073,
+        "median": 997.9044007584073,
+        "median_ci95": [
+          997.9044007584073,
+          997.9044007584073
+        ],
+        "minimum": 997.9044007584073,
+        "runs": 6
+      },
+      "holds": [],
+      "method": "V72",
+      "offered_qps": 1000,
+      "paired_delta_correct_qps": {
+        "maximum": -1.4959590257221862,
+        "median": -1.4959590257221862,
+        "median_ci95": [
+          -1.4959590257221862,
+          -1.4959590257221862
+        ],
+        "minimum": -1.4959590257221862,
+        "runs": 6
+      },
+      "qualified_limits_ms": [
+        5
+      ],
+      "run_p99_ns": {
+        "maximum": 3100000,
+        "median": 3100000.0,
+        "median_ci95": [
+          3100000,
+          3100000
+        ],
+        "minimum": 3100000,
+        "runs": 6
+      },
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    }
+  ],
+  "contract": {
+    "certificate_spec": "toy-exact-bound",
+    "fp_spec": "toy-fp64",
+    "gate": "certified",
+    "metric": "max per-head relative L2, zero target requires zero",
+    "oracle_spec": "toy-exact",
+    "tolerance_ppm": 100000
+  },
+  "evidence": {
+    "events.jsonl": "4534cd008b5b105aa22943b84e7145675eba15bf984ae46261029b3fbe0d1fbc",
+    "plan.json": "01687dd0a17682cf89ee4c4c96cdc47a8c2683e5751a2d2785aee24f65d9c5dc",
+    "runs.jsonl": "832acaefcb04a62ad061c2c8c0cef1ff3e8a3c075690a3cbfe26e6a53e5d41bc",
+    "witness.jsonl": "2e9c704646750032c58c139a5dfad6f62651d7e609157ff17c5144cef415c6b1"
+  },
+  "has_qualified_point": true,
+  "highest_observed": [
+    {
+      "limit_ms": 1,
+      "method": "Dense",
+      "point": null,
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 2,
+      "method": "Dense",
+      "point": {
+        "median_ci95": [
+          999.4003597841295,
+          999.4003597841295
+        ],
+        "median_correct_qps": 999.4003597841295,
+        "minimum_correct_qps": 999.4003597841295,
+        "offered_qps": 1000,
+        "worst_run_p99_ns": 1600000
+      },
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 5,
+      "method": "Dense",
+      "point": {
+        "median_ci95": [
+          999.4003597841295,
+          999.4003597841295
+        ],
+        "median_correct_qps": 999.4003597841295,
+        "minimum_correct_qps": 999.4003597841295,
+        "offered_qps": 1000,
+        "worst_run_p99_ns": 1600000
+      },
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 1,
+      "method": "V71.1",
+      "point": {
+        "median_ci95": [
+          1000.0,
+          1000.0
+        ],
+        "median_correct_qps": 1000.0,
+        "minimum_correct_qps": 1000.0,
+        "offered_qps": 1000,
+        "worst_run_p99_ns": 800000
+      },
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 2,
+      "method": "V71.1",
+      "point": {
+        "median_ci95": [
+          1000.0,
+          1000.0
+        ],
+        "median_correct_qps": 1000.0,
+        "minimum_correct_qps": 1000.0,
+        "offered_qps": 1000,
+        "worst_run_p99_ns": 800000
+      },
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 5,
+      "method": "V71.1",
+      "point": {
+        "median_ci95": [
+          1000.0,
+          1000.0
+        ],
+        "median_correct_qps": 1000.0,
+        "minimum_correct_qps": 1000.0,
+        "offered_qps": 1000,
+        "worst_run_p99_ns": 800000
+      },
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 1,
+      "method": "V72",
+      "point": null,
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 2,
+      "method": "V72",
+      "point": null,
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    },
+    {
+      "limit_ms": 5,
+      "method": "V72",
+      "point": {
+        "median_ci95": [
+          997.9044007584073,
+          997.9044007584073
+        ],
+        "median_correct_qps": 997.9044007584073,
+        "minimum_correct_qps": 997.9044007584073,
+        "offered_qps": 1000,
+        "worst_run_p99_ns": 3100000
+      },
+      "stratum": {
+        "budget": {
+          "affinity": "0-7",
+          "cpu_budget_milli": 8000,
+          "device": "none",
+          "host": "fiction",
+          "io_depth": 512,
+          "locked_bytes": 6291456,
+          "memory_bytes": 2147483648,
+          "queue_depth": 512,
+          "queue_policy": "open-loop",
+          "slots_per_worker": 8,
+          "storage": "model",
+          "threads": 8
+        },
+        "builds": {
+          "Dense": "0710262cd7babfc22e6560990125154265fd7f8d373079e06fb88d9ba31b215a",
+          "V71.1": "94ad62933e89d35af6d0bfee4704d022bb2bad0fdbf44b2d0c1e5bb5653953d8",
+          "V72": "fe30d60cc6249f8dca40edd5116e422d80dc2e669c1e452f97baa79564ec38d2"
+        },
+        "cache_mode": "cold",
+        "contract": {
+          "certificate_spec": "toy-exact-bound",
+          "fp_spec": "toy-fp64",
+          "gate": "certified",
+          "metric": "max per-head relative L2, zero target requires zero",
+          "oracle_spec": "toy-exact",
+          "tolerance_ppm": 100000
+        },
+        "duration_ns": 1000000000,
+        "profile": "flat",
+        "workload_id": "toy-32k",
+        "workload_sha256": "78c738ae05a2e433f6aa0cb75f3c96d176f5faf82dab1f330365cf849c00d8dd"
+      }
+    }
+  ],
+  "runs": [
+    {
+      "achieved_qps": 999.4003597841295,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "end": 1,
+        "growth_per_s": 1.0,
+        "late_minus_early": 0,
+        "mean_early": 1.6,
+        "mean_late": 1.6,
+        "peak": 2
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 999.4003597841295,
+      "cluster_id": "session-00",
+      "correct_qps": 999.4003597841295,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 600000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "fp_agreement_qps": 999.4003597841295,
+      "high_precision_qps": 999.4003597841295,
+      "holds": [],
+      "in_window_correct_qps": 999.0,
+      "last_terminal_tail_ns": 600000,
+      "method": "Dense",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-00",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "0-Dense",
+      "seed": 200,
+      "service_ns": {
+        "max": 1550000,
+        "p50": 1550000,
+        "p95": 1550000,
+        "p99": 1550000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 1000.0,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.8,
+        "mean_late": 0.8,
+        "peak": 1
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 1000.0,
+      "cluster_id": "session-00",
+      "correct_qps": 1000.0,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 0,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "fp_agreement_qps": 1000.0,
+      "high_precision_qps": 1000.0,
+      "holds": [],
+      "in_window_correct_qps": 1000.0,
+      "last_terminal_tail_ns": 0,
+      "method": "V71.1",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-00",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "0-V71.1",
+      "seed": 200,
+      "service_ns": {
+        "max": 750000,
+        "p50": 750000,
+        "p95": 750000,
+        "p99": 750000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 997.9044007584073,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3
+        ],
+        "end": 3,
+        "growth_per_s": 3.0,
+        "late_minus_early": 0,
+        "mean_early": 3.1,
+        "mean_late": 3.1,
+        "peak": 4
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 997.9044007584073,
+      "cluster_id": "session-00",
+      "correct_qps": 997.9044007584073,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 2100000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "fp_agreement_qps": 997.9044007584073,
+      "high_precision_qps": 997.9044007584073,
+      "holds": [],
+      "in_window_correct_qps": 997.0,
+      "last_terminal_tail_ns": 2100000,
+      "method": "V72",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-00",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "0-V72",
+      "seed": 200,
+      "service_ns": {
+        "max": 3050000,
+        "p50": 3050000,
+        "p95": 3050000,
+        "p99": 3050000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 999.4003597841295,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "end": 1,
+        "growth_per_s": 1.0,
+        "late_minus_early": 0,
+        "mean_early": 1.6,
+        "mean_late": 1.6,
+        "peak": 2
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 999.4003597841295,
+      "cluster_id": "session-01",
+      "correct_qps": 999.4003597841295,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 600000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "fp_agreement_qps": 999.4003597841295,
+      "high_precision_qps": 999.4003597841295,
+      "holds": [],
+      "in_window_correct_qps": 999.0,
+      "last_terminal_tail_ns": 600000,
+      "method": "Dense",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-01",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "1-Dense",
+      "seed": 201,
+      "service_ns": {
+        "max": 1550000,
+        "p50": 1550000,
+        "p95": 1550000,
+        "p99": 1550000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 1000.0,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.8,
+        "mean_late": 0.8,
+        "peak": 1
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 1000.0,
+      "cluster_id": "session-01",
+      "correct_qps": 1000.0,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 0,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "fp_agreement_qps": 1000.0,
+      "high_precision_qps": 1000.0,
+      "holds": [],
+      "in_window_correct_qps": 1000.0,
+      "last_terminal_tail_ns": 0,
+      "method": "V71.1",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-01",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "1-V71.1",
+      "seed": 201,
+      "service_ns": {
+        "max": 750000,
+        "p50": 750000,
+        "p95": 750000,
+        "p99": 750000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 997.9044007584073,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3
+        ],
+        "end": 3,
+        "growth_per_s": 3.0,
+        "late_minus_early": 0,
+        "mean_early": 3.1,
+        "mean_late": 3.1,
+        "peak": 4
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 997.9044007584073,
+      "cluster_id": "session-01",
+      "correct_qps": 997.9044007584073,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 2100000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "fp_agreement_qps": 997.9044007584073,
+      "high_precision_qps": 997.9044007584073,
+      "holds": [],
+      "in_window_correct_qps": 997.0,
+      "last_terminal_tail_ns": 2100000,
+      "method": "V72",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-01",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "1-V72",
+      "seed": 201,
+      "service_ns": {
+        "max": 3050000,
+        "p50": 3050000,
+        "p95": 3050000,
+        "p99": 3050000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 999.4003597841295,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "end": 1,
+        "growth_per_s": 1.0,
+        "late_minus_early": 0,
+        "mean_early": 1.6,
+        "mean_late": 1.6,
+        "peak": 2
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 999.4003597841295,
+      "cluster_id": "session-02",
+      "correct_qps": 999.4003597841295,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 600000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "fp_agreement_qps": 999.4003597841295,
+      "high_precision_qps": 999.4003597841295,
+      "holds": [],
+      "in_window_correct_qps": 999.0,
+      "last_terminal_tail_ns": 600000,
+      "method": "Dense",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-02",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "2-Dense",
+      "seed": 202,
+      "service_ns": {
+        "max": 1550000,
+        "p50": 1550000,
+        "p95": 1550000,
+        "p99": 1550000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 1000.0,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.8,
+        "mean_late": 0.8,
+        "peak": 1
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 1000.0,
+      "cluster_id": "session-02",
+      "correct_qps": 1000.0,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 0,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "fp_agreement_qps": 1000.0,
+      "high_precision_qps": 1000.0,
+      "holds": [],
+      "in_window_correct_qps": 1000.0,
+      "last_terminal_tail_ns": 0,
+      "method": "V71.1",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-02",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "2-V71.1",
+      "seed": 202,
+      "service_ns": {
+        "max": 750000,
+        "p50": 750000,
+        "p95": 750000,
+        "p99": 750000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 997.9044007584073,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3
+        ],
+        "end": 3,
+        "growth_per_s": 3.0,
+        "late_minus_early": 0,
+        "mean_early": 3.1,
+        "mean_late": 3.1,
+        "peak": 4
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 997.9044007584073,
+      "cluster_id": "session-02",
+      "correct_qps": 997.9044007584073,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 2100000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "fp_agreement_qps": 997.9044007584073,
+      "high_precision_qps": 997.9044007584073,
+      "holds": [],
+      "in_window_correct_qps": 997.0,
+      "last_terminal_tail_ns": 2100000,
+      "method": "V72",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-02",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "2-V72",
+      "seed": 202,
+      "service_ns": {
+        "max": 3050000,
+        "p50": 3050000,
+        "p95": 3050000,
+        "p99": 3050000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 999.4003597841295,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "end": 1,
+        "growth_per_s": 1.0,
+        "late_minus_early": 0,
+        "mean_early": 1.6,
+        "mean_late": 1.6,
+        "peak": 2
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 999.4003597841295,
+      "cluster_id": "session-03",
+      "correct_qps": 999.4003597841295,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 600000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "fp_agreement_qps": 999.4003597841295,
+      "high_precision_qps": 999.4003597841295,
+      "holds": [],
+      "in_window_correct_qps": 999.0,
+      "last_terminal_tail_ns": 600000,
+      "method": "Dense",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-03",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "3-Dense",
+      "seed": 203,
+      "service_ns": {
+        "max": 1550000,
+        "p50": 1550000,
+        "p95": 1550000,
+        "p99": 1550000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 1000.0,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.8,
+        "mean_late": 0.8,
+        "peak": 1
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 1000.0,
+      "cluster_id": "session-03",
+      "correct_qps": 1000.0,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 0,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "fp_agreement_qps": 1000.0,
+      "high_precision_qps": 1000.0,
+      "holds": [],
+      "in_window_correct_qps": 1000.0,
+      "last_terminal_tail_ns": 0,
+      "method": "V71.1",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-03",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "3-V71.1",
+      "seed": 203,
+      "service_ns": {
+        "max": 750000,
+        "p50": 750000,
+        "p95": 750000,
+        "p99": 750000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 997.9044007584073,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3
+        ],
+        "end": 3,
+        "growth_per_s": 3.0,
+        "late_minus_early": 0,
+        "mean_early": 3.1,
+        "mean_late": 3.1,
+        "peak": 4
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 997.9044007584073,
+      "cluster_id": "session-03",
+      "correct_qps": 997.9044007584073,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 2100000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "fp_agreement_qps": 997.9044007584073,
+      "high_precision_qps": 997.9044007584073,
+      "holds": [],
+      "in_window_correct_qps": 997.0,
+      "last_terminal_tail_ns": 2100000,
+      "method": "V72",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-03",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "3-V72",
+      "seed": 203,
+      "service_ns": {
+        "max": 3050000,
+        "p50": 3050000,
+        "p95": 3050000,
+        "p99": 3050000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 999.4003597841295,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "end": 1,
+        "growth_per_s": 1.0,
+        "late_minus_early": 0,
+        "mean_early": 1.6,
+        "mean_late": 1.6,
+        "peak": 2
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 999.4003597841295,
+      "cluster_id": "session-04",
+      "correct_qps": 999.4003597841295,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 600000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "fp_agreement_qps": 999.4003597841295,
+      "high_precision_qps": 999.4003597841295,
+      "holds": [],
+      "in_window_correct_qps": 999.0,
+      "last_terminal_tail_ns": 600000,
+      "method": "Dense",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-04",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "4-Dense",
+      "seed": 204,
+      "service_ns": {
+        "max": 1550000,
+        "p50": 1550000,
+        "p95": 1550000,
+        "p99": 1550000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 1000.0,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.8,
+        "mean_late": 0.8,
+        "peak": 1
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 1000.0,
+      "cluster_id": "session-04",
+      "correct_qps": 1000.0,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 0,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "fp_agreement_qps": 1000.0,
+      "high_precision_qps": 1000.0,
+      "holds": [],
+      "in_window_correct_qps": 1000.0,
+      "last_terminal_tail_ns": 0,
+      "method": "V71.1",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-04",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "4-V71.1",
+      "seed": 204,
+      "service_ns": {
+        "max": 750000,
+        "p50": 750000,
+        "p95": 750000,
+        "p99": 750000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 997.9044007584073,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3
+        ],
+        "end": 3,
+        "growth_per_s": 3.0,
+        "late_minus_early": 0,
+        "mean_early": 3.1,
+        "mean_late": 3.1,
+        "peak": 4
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 997.9044007584073,
+      "cluster_id": "session-04",
+      "correct_qps": 997.9044007584073,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 2100000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "fp_agreement_qps": 997.9044007584073,
+      "high_precision_qps": 997.9044007584073,
+      "holds": [],
+      "in_window_correct_qps": 997.0,
+      "last_terminal_tail_ns": 2100000,
+      "method": "V72",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-04",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "4-V72",
+      "seed": 204,
+      "service_ns": {
+        "max": 3050000,
+        "p50": 3050000,
+        "p95": 3050000,
+        "p99": 3050000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 999.4003597841295,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "end": 1,
+        "growth_per_s": 1.0,
+        "late_minus_early": 0,
+        "mean_early": 1.6,
+        "mean_late": 1.6,
+        "peak": 2
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 999.4003597841295,
+      "cluster_id": "session-05",
+      "correct_qps": 999.4003597841295,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 600000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "fp_agreement_qps": 999.4003597841295,
+      "high_precision_qps": 999.4003597841295,
+      "holds": [],
+      "in_window_correct_qps": 999.0,
+      "last_terminal_tail_ns": 600000,
+      "method": "Dense",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-05",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 1600000,
+        "p50": 1600000,
+        "p95": 1600000,
+        "p99": 1600000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "5-Dense",
+      "seed": 205,
+      "service_ns": {
+        "max": 1550000,
+        "p50": 1550000,
+        "p95": 1550000,
+        "p99": 1550000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 1000.0,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.8,
+        "mean_late": 0.8,
+        "peak": 1
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 1000.0,
+      "cluster_id": "session-05",
+      "correct_qps": 1000.0,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "2": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 0,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "fp_agreement_qps": 1000.0,
+      "high_precision_qps": 1000.0,
+      "holds": [],
+      "in_window_correct_qps": 1000.0,
+      "last_terminal_tail_ns": 0,
+      "method": "V71.1",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-05",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 800000,
+        "p50": 800000,
+        "p95": 800000,
+        "p99": 800000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "5-V71.1",
+      "seed": 205,
+      "service_ns": {
+        "max": 750000,
+        "p50": 750000,
+        "p95": 750000,
+        "p99": 750000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    },
+    {
+      "achieved_qps": 997.9044007584073,
+      "backlog": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          3
+        ],
+        "end": 3,
+        "growth_per_s": 3.0,
+        "late_minus_early": 0,
+        "mean_early": 3.1,
+        "mean_late": 3.1,
+        "peak": 4
+      },
+      "cache_mode": "cold",
+      "censored": false,
+      "certified_qps": 997.9044007584073,
+      "cluster_id": "session-05",
+      "correct_qps": 997.9044007584073,
+      "counts": {
+        "cert_failed": 0,
+        "cert_inconclusive": 0,
+        "certified": 1000,
+        "correct": 1000,
+        "dropped": 0,
+        "failed": 0,
+        "fallback": 18,
+        "fp_agree": 1000,
+        "high_precision_checked": 1000,
+        "high_precision_pass": 1000,
+        "ok": 1000,
+        "unfinished": 0
+      },
+      "deadlines_ms": {
+        "1": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "2": {
+          "late_completed": 1000,
+          "miss_or_noncompletion": 1000
+        },
+        "5": {
+          "late_completed": 0,
+          "miss_or_noncompletion": 0
+        }
+      },
+      "drain_ns": 2100000,
+      "duration_ns": 1000000000,
+      "fallback_fraction": 0.018,
+      "fallback_latency_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "fp_agreement_qps": 997.9044007584073,
+      "high_precision_qps": 997.9044007584073,
+      "holds": [],
+      "in_window_correct_qps": 997.0,
+      "last_terminal_tail_ns": 2100000,
+      "method": "V72",
+      "n": 1000,
+      "offered_qps": 1000.0,
+      "pair_id": "trial-05",
+      "queue": {
+        "after_drain": 0,
+        "at_deciles": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "end": 0,
+        "growth_per_s": 0.0,
+        "late_minus_early": 0,
+        "mean_early": 0.05,
+        "mean_late": 0.05,
+        "peak": 1
+      },
+      "queue_inclusive_ns": {
+        "max": 3100000,
+        "p50": 3100000,
+        "p95": 3100000,
+        "p99": 3100000
+      },
+      "queue_wait_ns": {
+        "max": 50000,
+        "p50": 50000,
+        "p95": 50000,
+        "p99": 50000
+      },
+      "run_id": "5-V72",
+      "seed": 205,
+      "service_ns": {
+        "max": 3050000,
+        "p50": 3050000,
+        "p95": 3050000,
+        "p99": 3050000
+      },
+      "span_ns_by_name": {
+        "cpu": 200000000,
+        "io": 200000000
+      },
+      "traffic_and_time": {
+        "K_bytes": 3968000,
+        "V_bytes": 4096000,
+        "busy_union_ns": 250000000,
+        "cold_bytes": 8192000,
+        "fallback_bytes": 0,
+        "fallback_ns": 900000,
+        "fixed_operations": 1000,
+        "metadata_bytes": 128000,
+        "ordinary_operations": 1000,
+        "other_bytes": 0,
+        "overlap_excess_ns": 150000000,
+        "physical_blocks": 2000,
+        "rescues": 18,
+        "resident_bytes": 0,
+        "retries": 0,
+        "stage0_bytes": 4096000
+      },
+      "workload_id": "toy-32k"
+    }
+  ],
+  "scope": "synthetic",
+  "status": "evaluated",
+  "valid_structure": true,
+  "warning": "Synthetic estimates are test fixtures only."
+}

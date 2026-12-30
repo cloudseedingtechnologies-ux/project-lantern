@@ -1,0 +1,329 @@
+{
+  "nodes": [
+    {
+      "area": "Formal",
+      "bind": [
+        {
+          "file": "formal_checks_graph_60.json",
+          "path": [
+            "flagship_count"
+          ],
+          "sha256": "9e0d08e27f14b914ecc681279e4ac128ef753a727edcc6acf76427091c7bde03",
+          "value": 60
+        },
+        {
+          "file": "formal_checks_graph_60.json",
+          "path": [
+            "gates"
+          ],
+          "sha256": "9e0d08e27f14b914ecc681279e4ac128ef753a727edcc6acf76427091c7bde03",
+          "value": {
+            "axiom_scan_constructive_modules_clean": true,
+            "axiom_scan_standard_clean": true,
+            "core_path_guard_clean": true,
+            "no_project_axioms_clean": true,
+            "roots_guard_init_only_clean": true,
+            "trust_escape_scan_clean": true
+          }
+        }
+      ],
+      "built_from": [
+        "toolchain:lean_4_36_0"
+      ],
+      "detail": "Zero-Mathlib Init-only lake build with -DwarningAsError=true, 0 sorryAx, 0 trust escapes, 7/7 gates + 4/4 GateTests.",
+      "evidence_tier": "recheck",
+      "id": "lean.checks.60flagships",
+      "kind": "observed",
+      "title": "Hardened Lean v4.36.0 LanternChecks (60 public flagships, 54 constructive incl. 5/5 V7291CrewSynergyProofs)"
+    },
+    {
+      "area": "GPU",
+      "bind": [
+        {
+          "file": "v72_9_rtx3090_d64_626heads_summary.json",
+          "path": [
+            "modes",
+            1,
+            "heads_certified"
+          ],
+          "sha256": "428a84531e78c7a3f3be4c05104c0aa4be41cb56b89d9792b08493cfeee84fd5",
+          "value": 626
+        },
+        {
+          "file": "v72_9_rtx3090_d64_626heads_summary.json",
+          "path": [
+            "modes",
+            2,
+            "sound_violations"
+          ],
+          "sha256": "428a84531e78c7a3f3be4c05104c0aa4be41cb56b89d9792b08493cfeee84fd5",
+          "value": 0
+        },
+        {
+          "file": "v72_9_rtx3090_d64_626heads_summary.json",
+          "path": [
+            "modes",
+            3,
+            "sound_violations"
+          ],
+          "sha256": "428a84531e78c7a3f3be4c05104c0aa4be41cb56b89d9792b08493cfeee84fd5",
+          "value": 0
+        },
+        {
+          "file": "v72_9_rtx3090_d128_32k_summary.json",
+          "path": [
+            "modes",
+            1,
+            "delivered_bf16_words_sha256"
+          ],
+          "sha256": "f625e720a861356fb982d4e6a94b6a46818abe3ef38001de4c35b8019aa72c5f",
+          "value": "adf7f456d3e3162e9ba65020f5a394dbef4a5480bfc03c222875d5daac26a210"
+        },
+        {
+          "file": "v72_9_rtx3080ti_d128_32k_summary.json",
+          "path": [
+            "modes",
+            1,
+            "delivered_bf16_words_sha256"
+          ],
+          "sha256": "199e70819b189ac48d172f6282cbd710bbf9d0f6d79508f6da349e1c2c13ec0b",
+          "value": "adf7f456d3e3162e9ba65020f5a394dbef4a5480bfc03c222875d5daac26a210"
+        },
+        {
+          "file": "v72_9_crew_and_gpu_hygiene_receipt.json",
+          "path": [
+            "gpu_v72_9_hygiene",
+            "two_gpu_d128_per_head_jsonl_cmp_exact"
+          ],
+          "sha256": "c6d713df9596bbd0d8b9fe5aa2cd203f25395a16eb51c440e9a9ec6a71ac3c14",
+          "value": true
+        }
+      ],
+      "built_from": [
+        "cuda:lantern_v72_9_progressive_gpu",
+        "corpus:44_rkv_626heads",
+        "corpus:d128_32k"
+      ],
+      "detail": "20/20 zero-spill kernels, 0/0/0 compute-sanitizer, zero 1e-8 slack, matched Fixed_K8_Vonly_Kraw control, complete per-head BF16 + mask receipts. Fixed_K8_KV hits 1.614x (3090) / 1.667x (3080 Ti) speedup at D=128 32K and 1.197x at D=64 32K; Fixed_K8_Vonly captures 98% of Progressive byte savings (+64.17% vs +65.48%).",
+      "evidence_tier": "recheck",
+      "id": "gpu.v72_9.real_packed_d64_and_d128",
+      "kind": "observed",
+      "title": "V72.9 Real Packed CUDA Engine on RTX 3090 & RTX 3080 Ti (626 D=64 + 44 D=128 heads, 0 violations, 2-GPU bit-exact)"
+    },
+    {
+      "area": "CrossPage",
+      "bind": [
+        {
+          "file": "v72_9_crew_and_gpu_hygiene_receipt.json",
+          "path": [
+            "astra_v2_3",
+            "verify_py_status"
+          ],
+          "sha256": "c6d713df9596bbd0d8b9fe5aa2cd203f25395a16eb51c440e9a9ec6a71ac3c14",
+          "value": "PASS"
+        },
+        {
+          "file": "v72_9_htight_ptight_vs_astra_v2_3_1152_receipt.json",
+          "path": [
+            "cobalt_all_1152",
+            "P-Tight",
+            "yes"
+          ],
+          "sha256": "9bd66d96e0b8f4bcd34e112929af0356a21fe25002e3d30cbb7608e67084a5d0",
+          "value": 1152
+        },
+        {
+          "file": "v72_9_htight_ptight_vs_astra_v2_3_1152_receipt.json",
+          "path": [
+            "total_violations"
+          ],
+          "sha256": "9bd66d96e0b8f4bcd34e112929af0356a21fe25002e3d30cbb7608e67084a5d0",
+          "value": 0
+        }
+      ],
+      "built_from": [
+        "astra:Lantern_v2_3",
+        "python:bench_htight_on_astra_v2_3"
+      ],
+      "detail": "Fusing Cobalt's 8B tight-hull root with Astra's P shards hits 1,152/1,152 (0 violations), cuts detail fallbacks 32% (53->36), and drops max credits from 9,208 to 2,645.",
+      "evidence_tier": "recheck",
+      "id": "astra.v2_3.audit_and_ptight",
+      "kind": "observed",
+      "title": "Independent Astra v2.3 verification (92/92 hashes, 12/12 PASS) & Cobalt P-Tight (1,152/1,152, 1,116 root, 3.48x lower max credits)"
+    },
+    {
+      "area": "NativeCPU",
+      "bind": [
+        {
+          "file": "v72_9_crew_and_gpu_hygiene_receipt.json",
+          "path": [
+            "desktop_sign_comparison",
+            "rank_audit_inequalities"
+          ],
+          "sha256": "c6d713df9596bbd0d8b9fe5aa2cd203f25395a16eb51c440e9a9ec6a71ac3c14",
+          "value": 29040
+        },
+        {
+          "file": "v72_9_desktop_native_cpp_cost_receipt.json",
+          "path": [
+            "bit_exact_parity_integral"
+          ],
+          "sha256": "d26a9583ca1456527b8878d336b970ffc142fbc28205368d07c8d2173f8d1637",
+          "value": 285
+        },
+        {
+          "file": "v72_9_desktop_native_cpp_cost_receipt.json",
+          "path": [
+            "bit_exact_parity_13coeff_seq"
+          ],
+          "sha256": "d26a9583ca1456527b8878d336b970ffc142fbc28205368d07c8d2173f8d1637",
+          "value": 285
+        }
+      ],
+      "built_from": [
+        "desktop:Sign-Comparison-v1.0.0",
+        "cpp:bench_desktop_native_cpp"
+      ],
+      "detail": "Native C++20 BigInt42 hits 8.9-9.2us direct, 77.8-86.8us lift, and only +0.50-1.74us for Desktop's integral first_term refinement.",
+      "evidence_tier": "recheck",
+      "id": "desktop.sign.audit_and_native_cpp",
+      "kind": "observed",
+      "title": "Independent Desktop Sign-Comparison audit (132/132 hashes, 29,040 ineq, 512/512 controls) & Native C++20 Zero-GMP BigInt42 (285/285 bit-exact)"
+    },
+    {
+      "area": "Continuity",
+      "bind": [
+        {
+          "file": "astralis_000001_000020_chain_audit.json",
+          "path": [
+            "all_sha256sums_ok"
+          ],
+          "sha256": "c83a0f34a74f492b05dd4a2fb20f0a48f3da1bf540e47ea479d2330ed7951bf0",
+          "value": true
+        },
+        {
+          "file": "astralis_000001_000020_chain_audit.json",
+          "path": [
+            "checkpoint_count"
+          ],
+          "sha256": "c83a0f34a74f492b05dd4a2fb20f0a48f3da1bf540e47ea479d2330ed7951bf0",
+          "value": 20
+        }
+      ],
+      "built_from": [
+        "astralis:lantern-v72-closure"
+      ],
+      "detail": "20/20 checkpoints, 110/110 hashed files, and 14/14 Base manifest SHA-256 links verified.",
+      "evidence_tier": "recheck",
+      "id": "astralis.chain.000001_000020",
+      "kind": "observed",
+      "title": "Astralis lantern-v72-closure 000001..000020 unbroken chain"
+    },
+    {
+      "area": "Governance",
+      "detail": "Unresolved external custody; Real V72 remains strictly HOLD.",
+      "id": "external.observer.custody",
+      "kind": "missing",
+      "title": "Independent external observer custody vouch for Real V72 production gate"
+    },
+    {
+      "area": "Formal",
+      "detail": "54/60 constructive (5/5 V7291 zero Classical.choice), 0 sorryAx, 0 trust escapes, 7/7 gates + 4/4 GateTests.",
+      "falsifiers": [
+        "Checks.GateTests",
+        "constructive_axiom_ceiling_gate"
+      ],
+      "id": "claim.v72_9_lean_60_flagships_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "lean.checks.60flagships"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "All 60 Lantern flagships (incl. 5/5 constructive V7291 crew synergy proofs) pass Lean 4.36 Checks"
+    },
+    {
+      "area": "GPU",
+      "detail": "626/626 D=64 + 44/44 D=128 heads pass exact 10% BF16 with zero 1e-8 slack, 2-GPU bit-exact parity, and real HBM wall-clock timing.",
+      "falsifiers": [
+        "compute_sanitizer_mem_init_race",
+        "exact_fp64_referee_zero_slack",
+        "two_gpu_bit_exact_parity"
+      ],
+      "id": "claim.v72_9_real_packed_gpu_and_k8_control_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "gpu.v72_9.real_packed_d64_and_d128"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "Real Packed V72.9 CUDA engine & Astra's matched Fixed_K8_Vonly_Kraw control verified on RTX 3090 + 3080 Ti (0 violations)"
+    },
+    {
+      "area": "CrewSynergy",
+      "corroboration_arms": [
+        [
+          "astra.v2_3.audit_and_ptight"
+        ],
+        [
+          "desktop.sign.audit_and_native_cpp"
+        ]
+      ],
+      "detail": "Independent replays pass 100%; native C++20 proves Desktop's integral refinement costs +0.50-1.74 us.",
+      "falsifiers": [
+        "astra_referee_1152_checks",
+        "desktop_512_altered_controls",
+        "cpp_285_13limb_parity"
+      ],
+      "id": "claim.v72_9_crew_audits_and_native_costs_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "astra.v2_3.audit_and_ptight",
+          "desktop.sign.audit_and_native_cpp"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "Astra v2.3 (92/92, P-Tight 1,152/1,152) and Codex Desktop Sign-Comparison (29,040 ineq, C++20 285/285 bit-exact) verified"
+    },
+    {
+      "area": "Continuity",
+      "detail": "All 20 checkpoints, 110 hashed files, and 14 Base manifest SHA-256 links verified.",
+      "falsifiers": [
+        "NC_EE12_astralis_tamper_control"
+      ],
+      "id": "claim.astralis_chain_000020_intact",
+      "kind": "claim",
+      "routes": [
+        [
+          "astralis.chain.000001_000020"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "Astralis lantern-v72-closure chain 000001..000020 is intact"
+    },
+    {
+      "area": "Governance",
+      "detail": "Held strictly in HOLD_OPEN pending external observer custody vouch.",
+      "falsifiers": [
+        "external_observer_blinded_challenge"
+      ],
+      "id": "claim.real_v72_production_gate",
+      "kind": "claim",
+      "requires_vouch": true,
+      "routes": [
+        [
+          "claim.v72_9_lean_60_flagships_verified",
+          "claim.v72_9_real_packed_gpu_and_k8_control_verified",
+          "claim.v72_9_crew_audits_and_native_costs_verified",
+          "external.observer.custody"
+        ]
+      ],
+      "scope": "stronger",
+      "title": "Real V72 external production qualification gate"
+    }
+  ],
+  "version": "2.1"
+}

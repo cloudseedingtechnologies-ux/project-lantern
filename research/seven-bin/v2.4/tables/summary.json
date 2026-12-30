@@ -1,0 +1,148 @@
+{
+  "historical_vector_count": 1728,
+  "inputs": {
+    "cubic_verdict": "7ad41feab4ee01fcfbaaa0223890308567eb7900918e97929279f91945ed56fe",
+    "main": "220248fcce953660b575aa118acc2aa4bf601bc1d3da44dacf51d57d08e645ff",
+    "main_verdict": "44c6b697bf95bac26a31b88752d10a12be49747b441ec694872052f730584c16",
+    "parent_verdict": "fec8f56474763f1354def36ec59fda8208fde4b3288b4e723e23ac8b65e5a4fb",
+    "reject": "28f1c2c4522d34577350ac5156bd73e7d41fa971cc982f6bbcd09e5f77443ed8",
+    "small": "6fed9ab8b4d8675869b745418d51654da6146daf6f4c27aa01402a1e79d03644"
+  },
+  "limit": "1/10",
+  "merged_bf16_be_sha256": "a4c81da7cdc854e619d3c54dd9b8f424443cc697a4334c083b4ac04cd3fdea27",
+  "old_payload_sha256": "b90edc8de2ba3c9cacaa061be420a6dfc11a826a8b875518b83101c56eaae074",
+  "output_sha256": {
+    "Lantern_v2_4_Repairs.csv": "f88313e11ef338a8000d2c70b3be1e2c5ebb1d3c755823383f2c2a3870d92699",
+    "merged.jsonl": "5ecf7ff85a90be9a35066aa63989d20d0f793acf8bf8cfb83c3556f0e688c7ee"
+  },
+  "preserved": 1678,
+  "relative_units": "1 ppq = 10^-15 relative = 10^-13 percent",
+  "repair_degrees": {
+    "2": 4,
+    "3": 46
+  },
+  "replaced": 50,
+  "secondary_incorrect_pairs": 33,
+  "secondary_pairs": 288,
+  "worst": {
+    "all_cubic": {
+      "count": 2304,
+      "lower_pct": "5.0854531968662",
+      "lower_ppq": 50854531968662,
+      "maximizing_keys": [
+        [
+          "two_cell",
+          "signed",
+          128,
+          4,
+          2,
+          16
+        ]
+      ],
+      "upper_pct": "5.0854531968663",
+      "upper_ppq": 50854531968663
+    },
+    "historical_cubic": {
+      "count": 1728,
+      "lower_pct": "5.0854531968662",
+      "lower_ppq": 50854531968662,
+      "maximizing_keys": [
+        [
+          "two_cell",
+          "signed",
+          128,
+          4,
+          2,
+          16
+        ]
+      ],
+      "upper_pct": "5.0854531968663",
+      "upper_ppq": 50854531968663
+    },
+    "merged": {
+      "count": 1728,
+      "lower_pct": "9.9239988833358",
+      "lower_ppq": 99239988833358,
+      "maximizing_keys": [
+        [
+          "plain",
+          "paired",
+          512,
+          4,
+          2,
+          8
+        ]
+      ],
+      "upper_pct": "9.9239988833359",
+      "upper_ppq": 99239988833359
+    },
+    "old_replaced": {
+      "count": 50,
+      "lower_pct": "47.2364149083736",
+      "lower_ppq": 472364149083736,
+      "maximizing_keys": [
+        [
+          "two_cell",
+          "paired",
+          512,
+          1,
+          1,
+          16
+        ]
+      ],
+      "upper_pct": "47.2364149083737",
+      "upper_ppq": 472364149083737
+    },
+    "repairs": {
+      "count": 50,
+      "lower_pct": "1.5787080671834",
+      "lower_ppq": 15787080671834,
+      "maximizing_keys": [
+        [
+          "plain",
+          "paired",
+          128,
+          5,
+          1,
+          8
+        ]
+      ],
+      "upper_pct": "1.5787080671835",
+      "upper_ppq": 15787080671835
+    },
+    "secondary": {
+      "count": 288,
+      "lower_pct": "1.1451764130695",
+      "lower_ppq": 11451764130695,
+      "maximizing_keys": [
+        [
+          "original",
+          23301,
+          512,
+          2,
+          2,
+          8
+        ]
+      ],
+      "upper_pct": "1.1451764130696",
+      "upper_ppq": 11451764130696
+    },
+    "secondary_repairs": {
+      "count": 33,
+      "lower_pct": "1.0722431359048",
+      "lower_ppq": 10722431359048,
+      "maximizing_keys": [
+        [
+          "original",
+          23301,
+          512,
+          2,
+          1,
+          16
+        ]
+      ],
+      "upper_pct": "1.0722431359049",
+      "upper_ppq": 10722431359049
+    }
+  }
+}

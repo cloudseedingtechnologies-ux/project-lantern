@@ -1,0 +1,14 @@
+{
+  "criterion": "All 64 requests, 18 originals and Trim32, both S schedules, Extra338 and Reserve. Record lost answers, exclusions, impossible cases, unverified votes and cost. No score filtering. New independent verification code after freeze. No reroll.",
+  "pins": {
+    "marked_probe/SHA256SUMS": "a2f28942d9d339a3f6b765f4d0ea1257cd708113bbd3b8b55be10bbcb913356e",
+    "marked_probe/apex/family.py": "14c173d1e2f36d1abc2a79059a0c4ed4cca4d9d355369de009eb3ef1f4a637ee",
+    "marked_probe/candidate.json": "b9a88244e9372de36d9a16573e6ab1eb89626d1a7ae02e0d1c0196e13e7ba040",
+    "reserve/SPEC.md": "5824a392b4a04f175ba4d7c55d41d60834409e545df3b3a5f1e0b853df585fc7",
+    "reserve/reader.py": "6ba2854106118ee2aff09e78fa4d71ce9c403fa9d5c6672a99a27d549ddaf8de",
+    "reserve/stress.py": "54b5712ca2b2468cf25f7e0aaa552ed6c121edba25bd4defa066c01345b2b25e",
+    "trim_s/draw.json": "b0ae1a87263c8bc23267691091e56ce19331709b425b3e0947d1fa5eb7c544d3",
+    "trim_s/lock.json": "c008e232e964dd67d96f6b2e1d1dab922ae544caacde00947c63b9f17f7e4182"
+  },
+  "utc": "2026-12-29T00:19:39.515767+00:00"
+}

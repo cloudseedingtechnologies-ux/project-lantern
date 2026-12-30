@@ -1,0 +1,231 @@
+{
+  "decimal_exp_checks": 248,
+  "dense": {
+    "FAIL": 12,
+    "PASS": 6
+  },
+  "large": {
+    "answers": [
+      {
+        "answer": 64,
+        "bits": 64,
+        "interval_sha256": "ffd76a95f03c50e066222f90ee5e49ece41947db4e67edd0fdaf04eb47aed926",
+        "status": "PASS"
+      },
+      {
+        "answer": 80,
+        "bits": 64,
+        "interval_sha256": "50323e55853496295e05dc28cc3c06a1725c27c82678b984d420c489b4b5ba9a",
+        "status": "FAIL"
+      },
+      {
+        "answer": 0,
+        "bits": 64,
+        "interval_sha256": "8252addfa6545cfdf3fd3bd6aad756af332ec2da50ae6963b355b25ead454b42",
+        "status": "FAIL"
+      }
+    ],
+    "baseline": "component range and convexity",
+    "distinct_scores": 32768,
+    "frame_sha256": "7e07d3bf955dfe92a30f44d1738dee0e5723f00efbf18886eb48d18f7728bef9",
+    "rkv1_sha256": "32f5479c9232793e42598612e6f3dcb63fd260bee10f38dd19d938d2c74e34e3",
+    "shape": [
+      32768,
+      64
+    ]
+  },
+  "linear_held": [
+    "many-scores-boundary"
+  ],
+  "synthetic": [
+    {
+      "case": "axis-permuted",
+      "factored": "PASS",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "def32ecab1e10fca1301ddf700af26bddbc0a3aa4cd140bdf7a56da42d00badb",
+        "status": "PASS"
+      }
+    },
+    {
+      "case": "both-components",
+      "factored": "PASS",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "def32ecab1e10fca1301ddf700af26bddbc0a3aa4cd140bdf7a56da42d00badb",
+        "status": "PASS"
+      }
+    },
+    {
+      "case": "last-coordinate",
+      "factored": "FAIL",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "a43c43b935aaeb907781d76ed1417835ba40064187afb6f707eb92c092bc8536",
+        "status": "FAIL"
+      }
+    },
+    {
+      "case": "lower-exact",
+      "factored": "PASS",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "def32ecab1e10fca1301ddf700af26bddbc0a3aa4cd140bdf7a56da42d00badb",
+        "status": "PASS"
+      }
+    },
+    {
+      "case": "lower-invisible",
+      "factored": "FAIL",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "5fcca04e1f44183f13337f8b9615a2a0c51ede37650c715465a359b3664016ba",
+        "status": "FAIL"
+      }
+    },
+    {
+      "case": "many-scores-boundary",
+      "factored": "PASS",
+      "linear": {
+        "bits": 768,
+        "interval_sha256": "1e2023ae50b75a855e6ce4285bef0c9a6fe9aeb388ebfa15c0c49e8aca69c138",
+        "status": "HOLD"
+      }
+    },
+    {
+      "case": "order-kept-accurate",
+      "factored": "PASS",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "b2178a8eb38beb5b69c75594d84f2a326b2b13527247bc5b26023bfdc31f2967",
+        "status": "PASS"
+      }
+    },
+    {
+      "case": "order-kept-zero",
+      "factored": "FAIL",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "dec1ce46c744160f10468d0b2e67344b7bf03cf04ce7fbf3c755bf5d91fe9c07",
+        "status": "FAIL"
+      }
+    },
+    {
+      "case": "order-lost-accurate",
+      "factored": "PASS",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "b2178a8eb38beb5b69c75594d84f2a326b2b13527247bc5b26023bfdc31f2967",
+        "status": "PASS"
+      }
+    },
+    {
+      "case": "order-lost-zero",
+      "factored": "FAIL",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "dec1ce46c744160f10468d0b2e67344b7bf03cf04ce7fbf3c755bf5d91fe9c07",
+        "status": "FAIL"
+      }
+    },
+    {
+      "case": "tie-cancel",
+      "factored": "PASS",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "0d61b425abcb89fda2f691e752025bceed02b159c66f385f07bb78a0519d1a15",
+        "status": "PASS"
+      }
+    },
+    {
+      "case": "tilted-cancel",
+      "factored": "FAIL",
+      "linear": {
+        "bits": 320,
+        "interval_sha256": "a9b7d1d1bfa4751dda72f146b497d8370409496fd019cdbcc3f5e0178a65311f",
+        "status": "FAIL"
+      }
+    },
+    {
+      "case": "underflow-zero-control",
+      "factored": "PASS",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "0d61b425abcb89fda2f691e752025bceed02b159c66f385f07bb78a0519d1a15",
+        "status": "PASS"
+      }
+    },
+    {
+      "case": "underflow-zero",
+      "factored": "FAIL",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "2a19056c54dadca35998f69326e044fd9a41320fceae4c3867bfd5f5e37383a0",
+        "status": "FAIL"
+      }
+    },
+    {
+      "case": "upper-exact",
+      "factored": "PASS",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "def32ecab1e10fca1301ddf700af26bddbc0a3aa4cd140bdf7a56da42d00badb",
+        "status": "PASS"
+      }
+    },
+    {
+      "case": "upper-farther",
+      "factored": "FAIL",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "ba8a0f6b250a775ebcd97c66f1cbd60ca13c1ab4a9d1351feebbb0ee2dfe0fb7",
+        "status": "FAIL"
+      }
+    },
+    {
+      "case": "upper-inside",
+      "factored": "PASS",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "8afe0ebbbb7a35f5f431297598847deb747f9f5b7778e4a8aa052e459ea10cbb",
+        "status": "PASS"
+      }
+    },
+    {
+      "case": "upper-invisible",
+      "factored": "FAIL",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "2f51259670440feb5961218adc4c871129764f4a32cb33d1ce52e24bd9c831e4",
+        "status": "FAIL"
+      }
+    },
+    {
+      "case": "upper-outside",
+      "factored": "FAIL",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "2ca798ac76b7589421b8cc7dd9deb765c2a97d0dfe34f40d68c918b999a00304",
+        "status": "FAIL"
+      }
+    },
+    {
+      "case": "zero-correct",
+      "factored": "PASS",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "0d61b425abcb89fda2f691e752025bceed02b159c66f385f07bb78a0519d1a15",
+        "status": "PASS"
+      }
+    },
+    {
+      "case": "zero-wrong",
+      "factored": "FAIL",
+      "linear": {
+        "bits": 64,
+        "interval_sha256": "03e64787b90185f5a5f66b954d782ed3bc1f38c56e20e13a80869a31767db60e",
+        "status": "FAIL"
+      }
+    }
+  ]
+}

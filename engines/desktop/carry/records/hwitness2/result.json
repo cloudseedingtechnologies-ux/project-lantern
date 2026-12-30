@@ -1,0 +1,2624 @@
+{
+  "cuts": [
+    [
+      "HOLD",
+      "HOLD",
+      false,
+      1
+    ],
+    [
+      "HOLD",
+      "IMPOSSIBLE",
+      true,
+      2
+    ],
+    [
+      "IMPOSSIBLE",
+      "IMPOSSIBLE",
+      false,
+      1
+    ],
+    [
+      "IMPOSSIBLE",
+      "IMPOSSIBLE",
+      true,
+      1
+    ],
+    [
+      "YES",
+      "YES",
+      false,
+      1
+    ],
+    [
+      "YES",
+      "YES",
+      true,
+      1
+    ]
+  ],
+  "data": {
+    "originalA": {
+      "bills": {
+        "Axis480": 53306,
+        "Halo": 70947,
+        "Jump": 57535,
+        "Key480": 53306,
+        "Lite": 60847,
+        "Prism": 53306,
+        "Quartz": 114472,
+        "RayGuard": 53306
+      },
+      "build": {
+        "Axis480": {
+          "bits": 326,
+          "extra_estimate": 177770,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 893,
+          "extra_units": {
+            "Add": 103949,
+            "BitAnd": 3324,
+            "Compare": 11145,
+            "FloorDiv": 1227,
+            "LShift": 5402,
+            "Mult": 17738,
+            "RShift": 616,
+            "Sub": 2675,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 63,
+            "wide": 1532
+          },
+          "formula": 1,
+          "header_estimate": 27634,
+          "policy": "Axis",
+          "predict": {
+            "Gather": 103400,
+            "Project": 1368800,
+            "X": 67840,
+            "Y": 776400
+          },
+          "route": "X",
+          "sites": 28,
+          "tails": 50,
+          "width": 42
+        },
+        "Halo": {
+          "bits": 24,
+          "buckets": 2688,
+          "extra_estimate": 208156,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 247589,
+          "extra_units": {
+            "Add": 49922,
+            "BitAnd": 16128,
+            "Compare": 20836,
+            "FloorDiv": 1408,
+            "LShift": 15808,
+            "Mult": 23870,
+            "RShift": 4542,
+            "Sub": 3168,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512,
+            "rom": 4585,
+            "wide": 9180
+          },
+          "flagged": 96,
+          "full_products": 4542,
+          "header_estimate": 27680,
+          "mode": "Fold",
+          "sites": 28,
+          "tails": 96,
+          "ungrouped_account": {
+            "bits": 24,
+            "buckets": 2688,
+            "extra_estimate": 2691068,
+            "extra_raw_bytes": 1376256,
+            "extra_rom_bytes": 917064,
+            "extra_units": {
+              "Add": 1395008,
+              "BitAnd": 34944,
+              "Compare": 234852,
+              "FloorDiv": 1408,
+              "LShift": 37312,
+              "Mult": 420840,
+              "RShift": 13672,
+              "Sub": 3168,
+              "abs": 512,
+              "bit_length": 512,
+              "max": 512,
+              "min": 512,
+              "rom": 15560,
+              "wide": 27440
+            },
+            "flagged": 96,
+            "full_products": 13672,
+            "header_estimate": 27680,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 96
+          }
+        },
+        "Jump": {
+          "bits": 24,
+          "buckets": 2688,
+          "extra_estimate": 208156,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 247589,
+          "extra_units": {
+            "Add": 49922,
+            "BitAnd": 16128,
+            "Compare": 20836,
+            "FloorDiv": 1408,
+            "LShift": 15808,
+            "Mult": 23870,
+            "RShift": 4542,
+            "Sub": 3168,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512,
+            "rom": 4585,
+            "wide": 9180
+          },
+          "flagged": 96,
+          "full_products": 4542,
+          "header_estimate": 27680,
+          "mode": "Fold",
+          "sites": 28,
+          "tails": 96,
+          "ungrouped_account": {
+            "bits": 24,
+            "buckets": 2688,
+            "extra_estimate": 2691068,
+            "extra_raw_bytes": 1376256,
+            "extra_rom_bytes": 917064,
+            "extra_units": {
+              "Add": 1395008,
+              "BitAnd": 34944,
+              "Compare": 234852,
+              "FloorDiv": 1408,
+              "LShift": 37312,
+              "Mult": 420840,
+              "RShift": 13672,
+              "Sub": 3168,
+              "abs": 512,
+              "bit_length": 512,
+              "max": 512,
+              "min": 512,
+              "rom": 15560,
+              "wide": 27440
+            },
+            "flagged": 96,
+            "full_products": 13672,
+            "header_estimate": 27680,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 96
+          }
+        },
+        "Key480": {
+          "bits": 326,
+          "extra_estimate": 206172,
+          "extra_raw_bytes": 86016,
+          "extra_rom_bytes": 893,
+          "extra_units": {
+            "Add": 111652,
+            "BitAnd": 9688,
+            "Compare": 20544,
+            "FloorDiv": 1227,
+            "LShift": 10472,
+            "Mult": 12936,
+            "RShift": 2610,
+            "Sub": 2675,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 63,
+            "wide": 5270
+          },
+          "formula": 0,
+          "header_estimate": 27634,
+          "policy": "Direct",
+          "predict": {
+            "Gather": 103400,
+            "Project": 1368800,
+            "X": 67840,
+            "Y": 776400
+          },
+          "route": "Gather",
+          "sites": 28,
+          "tails": 50,
+          "width": 42
+        },
+        "Lite": {
+          "bits": 0,
+          "buckets": 0,
+          "extra_estimate": 27680,
+          "extra_raw_bytes": 0,
+          "extra_rom_bytes": 0,
+          "extra_units": {
+            "Add": 3776,
+            "BitAnd": 2688,
+            "Compare": 2656,
+            "FloorDiv": 1024,
+            "LShift": 4672,
+            "Mult": 512,
+            "Sub": 2624,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512
+          },
+          "flagged": 96,
+          "full_products": 0,
+          "header_estimate": 27680,
+          "mode": "Lite",
+          "sites": null,
+          "tails": 0
+        },
+        "Prism": {
+          "bits": 326,
+          "extra_estimate": 177769,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 893,
+          "extra_units": {
+            "Add": 103949,
+            "BitAnd": 3324,
+            "Compare": 11144,
+            "FloorDiv": 1227,
+            "LShift": 5402,
+            "Mult": 17738,
+            "RShift": 616,
+            "Sub": 2675,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 63,
+            "wide": 1532
+          },
+          "formula": 1,
+          "header_estimate": 27634,
+          "policy": "Auto",
+          "predict": {
+            "Gather": 103400,
+            "Project": 1368800,
+            "X": 67840,
+            "Y": 776400
+          },
+          "route": "X",
+          "sites": 28,
+          "tails": 50,
+          "width": 42
+        }
+      },
+      "charges": {
+        "Axis480": 1323082,
+        "Halo": 1353468,
+        "Jump": 1353468,
+        "Key480": 1351484,
+        "Lite": 1172992,
+        "Prism": 1323081
+      },
+      "guard": {
+        "direction": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "extra_estimate": 31815,
+        "extra_raw_bytes": 71680,
+        "extra_units": {
+          "Add": 27138,
+          "Compare": 4297,
+          "FloorDiv": 4,
+          "Mult": 172,
+          "abs": 4
+        }
+      },
+      "records": {
+        "Axis480": "42b7d84c8f04d29d4c2b9f481918aa5b49ba2edb58beabf016904451ebcc10e4",
+        "Halo": "67cd3fcf3bb6359aceaae4ffab7fcdd02dfcc91dc0dcb2e3bfe57f220ab0bcba",
+        "Jump": "67cd3fcf3bb6359aceaae4ffab7fcdd02dfcc91dc0dcb2e3bfe57f220ab0bcba",
+        "Key480": "8beaecde467ae4988b91ae8854a2214a5b805de5be3f3151eda66493c89f2a95",
+        "Lite": "14a3b16f3afeb0e5958493df9762d36ee23b1c70e4263fedccc855fc21933b49",
+        "Prism": "42b7d84c8f04d29d4c2b9f481918aa5b49ba2edb58beabf016904451ebcc10e4",
+        "Quartz": "e8746194df758bf2e1fa171e45c5bdceb9670bcc933def439f4952c9d3ad0112",
+        "RayGuard": "89cc6103f013ccd15cb4507e77ab6db0f9beae29b0ba1290c2d9abf7dc1f8721",
+        "physical": "51307333ac99f2d9453af9e6809202f6865bfab55216471c66f744ee9f3c9191"
+      },
+      "targets": {
+        "Axis480_YES": 50,
+        "Halo_HOLD": 50,
+        "Jump_HOLD": 50,
+        "Key480_YES": 50,
+        "Lite_HOLD": 50,
+        "Prism_YES": 50,
+        "Quartz_YES": 50,
+        "RayGuard_YES": 50
+      },
+      "totals": {
+        "Axis480_IMPOSSIBLE": 174,
+        "Axis480_YES": 370,
+        "Halo_HOLD": 50,
+        "Halo_IMPOSSIBLE": 174,
+        "Halo_YES": 320,
+        "Jump_HOLD": 50,
+        "Jump_IMPOSSIBLE": 174,
+        "Jump_YES": 320,
+        "Key480_IMPOSSIBLE": 174,
+        "Key480_YES": 370,
+        "Lite_HOLD": 50,
+        "Lite_IMPOSSIBLE": 174,
+        "Lite_YES": 320,
+        "Prism_IMPOSSIBLE": 174,
+        "Prism_YES": 370,
+        "Quartz_IMPOSSIBLE": 174,
+        "Quartz_YES": 370,
+        "RayGuard_IMPOSSIBLE": 174,
+        "RayGuard_YES": 370
+      }
+    },
+    "originalB": {
+      "bills": {
+        "Axis480": 57356,
+        "Halo": 70947,
+        "Jump": 57535,
+        "Key480": 57356,
+        "Lite": 60847,
+        "Prism": 57356,
+        "Quartz": 123297,
+        "RayGuard": 57356
+      },
+      "build": {
+        "Axis480": {
+          "bits": 326,
+          "extra_estimate": 177770,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 893,
+          "extra_units": {
+            "Add": 103949,
+            "BitAnd": 3324,
+            "Compare": 11145,
+            "FloorDiv": 1227,
+            "LShift": 5402,
+            "Mult": 17738,
+            "RShift": 616,
+            "Sub": 2675,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 63,
+            "wide": 1532
+          },
+          "formula": 1,
+          "header_estimate": 27634,
+          "policy": "Axis",
+          "predict": {
+            "Gather": 103400,
+            "Project": 1368800,
+            "X": 67840,
+            "Y": 776400
+          },
+          "route": "X",
+          "sites": 28,
+          "tails": 50,
+          "width": 42
+        },
+        "Halo": {
+          "bits": 24,
+          "buckets": 2688,
+          "extra_estimate": 208156,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 247589,
+          "extra_units": {
+            "Add": 49922,
+            "BitAnd": 16128,
+            "Compare": 20836,
+            "FloorDiv": 1408,
+            "LShift": 15808,
+            "Mult": 23870,
+            "RShift": 4542,
+            "Sub": 3168,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512,
+            "rom": 4585,
+            "wide": 9180
+          },
+          "flagged": 96,
+          "full_products": 4542,
+          "header_estimate": 27680,
+          "mode": "Fold",
+          "sites": 28,
+          "tails": 96,
+          "ungrouped_account": {
+            "bits": 24,
+            "buckets": 2688,
+            "extra_estimate": 2691068,
+            "extra_raw_bytes": 1376256,
+            "extra_rom_bytes": 917064,
+            "extra_units": {
+              "Add": 1395008,
+              "BitAnd": 34944,
+              "Compare": 234852,
+              "FloorDiv": 1408,
+              "LShift": 37312,
+              "Mult": 420840,
+              "RShift": 13672,
+              "Sub": 3168,
+              "abs": 512,
+              "bit_length": 512,
+              "max": 512,
+              "min": 512,
+              "rom": 15560,
+              "wide": 27440
+            },
+            "flagged": 96,
+            "full_products": 13672,
+            "header_estimate": 27680,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 96
+          }
+        },
+        "Jump": {
+          "bits": 24,
+          "buckets": 2688,
+          "extra_estimate": 208156,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 247589,
+          "extra_units": {
+            "Add": 49922,
+            "BitAnd": 16128,
+            "Compare": 20836,
+            "FloorDiv": 1408,
+            "LShift": 15808,
+            "Mult": 23870,
+            "RShift": 4542,
+            "Sub": 3168,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512,
+            "rom": 4585,
+            "wide": 9180
+          },
+          "flagged": 96,
+          "full_products": 4542,
+          "header_estimate": 27680,
+          "mode": "Fold",
+          "sites": 28,
+          "tails": 96,
+          "ungrouped_account": {
+            "bits": 24,
+            "buckets": 2688,
+            "extra_estimate": 2691068,
+            "extra_raw_bytes": 1376256,
+            "extra_rom_bytes": 917064,
+            "extra_units": {
+              "Add": 1395008,
+              "BitAnd": 34944,
+              "Compare": 234852,
+              "FloorDiv": 1408,
+              "LShift": 37312,
+              "Mult": 420840,
+              "RShift": 13672,
+              "Sub": 3168,
+              "abs": 512,
+              "bit_length": 512,
+              "max": 512,
+              "min": 512,
+              "rom": 15560,
+              "wide": 27440
+            },
+            "flagged": 96,
+            "full_products": 13672,
+            "header_estimate": 27680,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 96
+          }
+        },
+        "Key480": {
+          "bits": 326,
+          "extra_estimate": 206172,
+          "extra_raw_bytes": 86016,
+          "extra_rom_bytes": 893,
+          "extra_units": {
+            "Add": 111652,
+            "BitAnd": 9688,
+            "Compare": 20544,
+            "FloorDiv": 1227,
+            "LShift": 10472,
+            "Mult": 12936,
+            "RShift": 2610,
+            "Sub": 2675,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 63,
+            "wide": 5270
+          },
+          "formula": 0,
+          "header_estimate": 27634,
+          "policy": "Direct",
+          "predict": {
+            "Gather": 103400,
+            "Project": 1368800,
+            "X": 67840,
+            "Y": 776400
+          },
+          "route": "Gather",
+          "sites": 28,
+          "tails": 50,
+          "width": 42
+        },
+        "Lite": {
+          "bits": 0,
+          "buckets": 0,
+          "extra_estimate": 27680,
+          "extra_raw_bytes": 0,
+          "extra_rom_bytes": 0,
+          "extra_units": {
+            "Add": 3776,
+            "BitAnd": 2688,
+            "Compare": 2656,
+            "FloorDiv": 1024,
+            "LShift": 4672,
+            "Mult": 512,
+            "Sub": 2624,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512
+          },
+          "flagged": 96,
+          "full_products": 0,
+          "header_estimate": 27680,
+          "mode": "Lite",
+          "sites": null,
+          "tails": 0
+        },
+        "Prism": {
+          "bits": 326,
+          "extra_estimate": 177769,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 893,
+          "extra_units": {
+            "Add": 103949,
+            "BitAnd": 3324,
+            "Compare": 11144,
+            "FloorDiv": 1227,
+            "LShift": 5402,
+            "Mult": 17738,
+            "RShift": 616,
+            "Sub": 2675,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 63,
+            "wide": 1532
+          },
+          "formula": 1,
+          "header_estimate": 27634,
+          "policy": "Auto",
+          "predict": {
+            "Gather": 103400,
+            "Project": 1368800,
+            "X": 67840,
+            "Y": 776400
+          },
+          "route": "X",
+          "sites": 28,
+          "tails": 50,
+          "width": 42
+        }
+      },
+      "charges": {
+        "Axis480": 1323082,
+        "Halo": 1353468,
+        "Jump": 1353468,
+        "Key480": 1351484,
+        "Lite": 1172992,
+        "Prism": 1323081
+      },
+      "guard": {
+        "direction": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "extra_estimate": 31815,
+        "extra_raw_bytes": 71680,
+        "extra_units": {
+          "Add": 27138,
+          "Compare": 4297,
+          "FloorDiv": 4,
+          "Mult": 172,
+          "abs": 4
+        }
+      },
+      "records": {
+        "Axis480": "9afaf1ff396be9ef7380d1149cafcd403d941b8b3e5df2109bda3d548111aa3c",
+        "Halo": "67cd3fcf3bb6359aceaae4ffab7fcdd02dfcc91dc0dcb2e3bfe57f220ab0bcba",
+        "Jump": "67cd3fcf3bb6359aceaae4ffab7fcdd02dfcc91dc0dcb2e3bfe57f220ab0bcba",
+        "Key480": "83f16f720c47b5c8aedf21226a97a17c91b74295344ba57efddcec8b58fd4c1a",
+        "Lite": "14a3b16f3afeb0e5958493df9762d36ee23b1c70e4263fedccc855fc21933b49",
+        "Prism": "9afaf1ff396be9ef7380d1149cafcd403d941b8b3e5df2109bda3d548111aa3c",
+        "Quartz": "95af0ce020efd3ef70da615afef1edde06384ce68d8aa1e7108546fbd5c39936",
+        "RayGuard": "6441abef4174b859d2f1360667f8ad617ce16baaaf12ce8c4761c953c17b26d7",
+        "physical": "bd19b856cb265007896387e6ceda01ee26799dfcf770cade7842612996e0a06c"
+      },
+      "targets": {
+        "Axis480_IMPOSSIBLE": 50,
+        "Halo_HOLD": 50,
+        "Jump_HOLD": 50,
+        "Key480_IMPOSSIBLE": 50,
+        "Lite_HOLD": 50,
+        "Prism_IMPOSSIBLE": 50,
+        "Quartz_IMPOSSIBLE": 50,
+        "RayGuard_IMPOSSIBLE": 50
+      },
+      "totals": {
+        "Axis480_IMPOSSIBLE": 224,
+        "Axis480_YES": 320,
+        "Halo_HOLD": 50,
+        "Halo_IMPOSSIBLE": 174,
+        "Halo_YES": 320,
+        "Jump_HOLD": 50,
+        "Jump_IMPOSSIBLE": 174,
+        "Jump_YES": 320,
+        "Key480_IMPOSSIBLE": 224,
+        "Key480_YES": 320,
+        "Lite_HOLD": 50,
+        "Lite_IMPOSSIBLE": 174,
+        "Lite_YES": 320,
+        "Prism_IMPOSSIBLE": 224,
+        "Prism_YES": 320,
+        "Quartz_IMPOSSIBLE": 224,
+        "Quartz_YES": 320,
+        "RayGuard_IMPOSSIBLE": 224,
+        "RayGuard_YES": 320
+      }
+    },
+    "split": {
+      "bills": {
+        "Axis480": 94706,
+        "Halo": 108656,
+        "Jump": 94086,
+        "Key480": 94706,
+        "Lite": 98026,
+        "Prism": 94706,
+        "Quartz": 235590,
+        "RayGuard": 94708
+      },
+      "build": {
+        "Axis480": {
+          "bits": 248,
+          "extra_estimate": 261175,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 917,
+          "extra_units": {
+            "Add": 111109,
+            "BitAnd": 8040,
+            "Compare": 17421,
+            "FloorDiv": 4347,
+            "LShift": 18852,
+            "Mult": 21853,
+            "RShift": 1825,
+            "Sub": 7295,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2049,
+            "min": 2050,
+            "rom": 75,
+            "wide": 4828
+          },
+          "formula": 1,
+          "header_estimate": 87550,
+          "policy": "Axis",
+          "predict": {
+            "Gather": 1499224,
+            "Project": 4698112,
+            "X": 87760,
+            "Y": 1979312
+          },
+          "route": "X",
+          "sites": 512,
+          "tails": 62,
+          "width": 32
+        },
+        "Halo": {
+          "bits": 248,
+          "buckets": 31744,
+          "extra_estimate": 1761218,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 2894867,
+          "extra_units": {
+            "Add": 259232,
+            "BitAnd": 162944,
+            "Compare": 169154,
+            "FloorDiv": 4344,
+            "LShift": 142648,
+            "Mult": 272196,
+            "RShift": 47940,
+            "Sub": 7776,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2048,
+            "min": 2048,
+            "rom": 47983,
+            "wide": 96128
+          },
+          "flagged": 62,
+          "full_products": 47940,
+          "header_estimate": 87550,
+          "mode": "Fold",
+          "sites": 512,
+          "tails": 62,
+          "ungrouped_account": {
+            "bits": 248,
+            "buckets": 16832,
+            "extra_estimate": 3551286,
+            "extra_raw_bytes": 888832,
+            "extra_rom_bytes": 6150376,
+            "extra_units": {
+              "Add": 991387,
+              "BitAnd": 206208,
+              "Compare": 352130,
+              "FloorDiv": 4344,
+              "LShift": 217656,
+              "Mult": 432583,
+              "RShift": 92423,
+              "Sub": 7776,
+              "abs": 2048,
+              "bit_length": 2048,
+              "max": 2048,
+              "min": 2048,
+              "rom": 101352,
+              "wide": 185094
+            },
+            "flagged": 62,
+            "full_products": 92423,
+            "header_estimate": 87550,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 62
+          }
+        },
+        "Jump": {
+          "bits": 248,
+          "buckets": 31744,
+          "extra_estimate": 1761218,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 2894867,
+          "extra_units": {
+            "Add": 259232,
+            "BitAnd": 162944,
+            "Compare": 169154,
+            "FloorDiv": 4344,
+            "LShift": 142648,
+            "Mult": 272196,
+            "RShift": 47940,
+            "Sub": 7776,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2048,
+            "min": 2048,
+            "rom": 47983,
+            "wide": 96128
+          },
+          "flagged": 62,
+          "full_products": 47940,
+          "header_estimate": 87550,
+          "mode": "Fold",
+          "sites": 512,
+          "tails": 62,
+          "ungrouped_account": {
+            "bits": 248,
+            "buckets": 16832,
+            "extra_estimate": 3551286,
+            "extra_raw_bytes": 888832,
+            "extra_rom_bytes": 6150376,
+            "extra_units": {
+              "Add": 991387,
+              "BitAnd": 206208,
+              "Compare": 352130,
+              "FloorDiv": 4344,
+              "LShift": 217656,
+              "Mult": 432583,
+              "RShift": 92423,
+              "Sub": 7776,
+              "abs": 2048,
+              "bit_length": 2048,
+              "max": 2048,
+              "min": 2048,
+              "rom": 101352,
+              "wide": 185094
+            },
+            "flagged": 62,
+            "full_products": 92423,
+            "header_estimate": 87550,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 62
+          }
+        },
+        "Key480": {
+          "bits": 248,
+          "extra_estimate": 1646286,
+          "extra_raw_bytes": 86016,
+          "extra_rom_bytes": 917,
+          "extra_units": {
+            "Add": 330152,
+            "BitAnd": 162944,
+            "Compare": 175360,
+            "FloorDiv": 4347,
+            "LShift": 142648,
+            "Mult": 272210,
+            "RShift": 47940,
+            "Sub": 7295,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2049,
+            "min": 2050,
+            "rom": 75,
+            "wide": 96128
+          },
+          "formula": 0,
+          "header_estimate": 87550,
+          "policy": "Direct",
+          "predict": {
+            "Gather": 1499224,
+            "Project": 4698112,
+            "X": 87760,
+            "Y": 1979312
+          },
+          "route": "Gather",
+          "sites": 512,
+          "tails": 62,
+          "width": 32
+        },
+        "Lite": {
+          "bits": 0,
+          "buckets": 0,
+          "extra_estimate": 87550,
+          "extra_raw_bytes": 0,
+          "extra_rom_bytes": 0,
+          "extra_units": {
+            "Add": 9886,
+            "BitAnd": 4224,
+            "Compare": 5728,
+            "FloorDiv": 4096,
+            "LShift": 15424,
+            "Mult": 2048,
+            "Sub": 7232,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2048,
+            "min": 2048
+          },
+          "flagged": 62,
+          "full_products": 0,
+          "header_estimate": 87550,
+          "mode": "Lite",
+          "sites": null,
+          "tails": 0
+        },
+        "Prism": {
+          "bits": 248,
+          "extra_estimate": 261174,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 917,
+          "extra_units": {
+            "Add": 111109,
+            "BitAnd": 8040,
+            "Compare": 17420,
+            "FloorDiv": 4347,
+            "LShift": 18852,
+            "Mult": 21853,
+            "RShift": 1825,
+            "Sub": 7295,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2049,
+            "min": 2050,
+            "rom": 75,
+            "wide": 4828
+          },
+          "formula": 1,
+          "header_estimate": 87550,
+          "policy": "Auto",
+          "predict": {
+            "Gather": 1499224,
+            "Project": 4698112,
+            "X": 87760,
+            "Y": 1979312
+          },
+          "route": "X",
+          "sites": 512,
+          "tails": 62,
+          "width": 32
+        }
+      },
+      "charges": {
+        "Axis480": 1420631,
+        "Halo": 2920674,
+        "Jump": 2920674,
+        "Key480": 2805742,
+        "Lite": 1247006,
+        "Prism": 1420630
+      },
+      "guard": {
+        "direction": null,
+        "extra_estimate": 31351,
+        "extra_raw_bytes": 71680,
+        "extra_units": {
+          "Add": 27138,
+          "Compare": 4121,
+          "FloorDiv": 4,
+          "Mult": 28,
+          "abs": 4
+        }
+      },
+      "records": {
+        "Axis480": "cb760fcd4133d14b8fde03b8658b281137798360925c2795193ee9b9a361c358",
+        "Halo": "b1cca7754baa30558854b2a8d87a469056eb1ba4854f409ed1b03556f0765ec4",
+        "Jump": "b1cca7754baa30558854b2a8d87a469056eb1ba4854f409ed1b03556f0765ec4",
+        "Key480": "6af70d1bc912451ecb4229f0f432152649bbe3440ed3d7d19416c4607835d12f",
+        "Lite": "eae9c5373585bc51c92c53b3716b9f0b6df9357ea0b03e8c56f11f1400b6ff3e",
+        "Prism": "cb760fcd4133d14b8fde03b8658b281137798360925c2795193ee9b9a361c358",
+        "Quartz": "31a30c8c47e3a95c7585ca9d34772182b29031e19b710c50e05d77752286326d",
+        "RayGuard": "cb760fcd4133d14b8fde03b8658b281137798360925c2795193ee9b9a361c358",
+        "physical": "b87452d5220f5c7f7c8ba629790611b7562afd3576d9fe9900c8398f54400daf"
+      },
+      "targets": {
+        "Axis480_HOLD": 2,
+        "Halo_HOLD": 2,
+        "Jump_HOLD": 2,
+        "Key480_HOLD": 2,
+        "Lite_HOLD": 2,
+        "Prism_HOLD": 2,
+        "Quartz_HOLD": 2,
+        "RayGuard_HOLD": 2
+      },
+      "totals": {
+        "Axis480_HOLD": 2,
+        "Axis480_IMPOSSIBLE": 30,
+        "Axis480_YES": 512,
+        "Halo_HOLD": 2,
+        "Halo_IMPOSSIBLE": 30,
+        "Halo_YES": 512,
+        "Jump_HOLD": 2,
+        "Jump_IMPOSSIBLE": 30,
+        "Jump_YES": 512,
+        "Key480_HOLD": 2,
+        "Key480_IMPOSSIBLE": 30,
+        "Key480_YES": 512,
+        "Lite_HOLD": 62,
+        "Lite_YES": 482,
+        "Prism_HOLD": 2,
+        "Prism_IMPOSSIBLE": 30,
+        "Prism_YES": 512,
+        "Quartz_HOLD": 2,
+        "Quartz_IMPOSSIBLE": 30,
+        "Quartz_YES": 512,
+        "RayGuard_HOLD": 2,
+        "RayGuard_IMPOSSIBLE": 30,
+        "RayGuard_YES": 512
+      }
+    },
+    "tightA": {
+      "bills": {
+        "Axis480": 55449,
+        "Halo": 70947,
+        "Jump": 57535,
+        "Key480": 55449,
+        "Lite": 60847,
+        "Prism": 55449,
+        "Quartz": 114392,
+        "RayGuard": 55449
+      },
+      "build": {
+        "Axis480": {
+          "bits": 160,
+          "extra_estimate": 245448,
+          "extra_raw_bytes": 100352,
+          "extra_rom_bytes": 985,
+          "extra_units": {
+            "Add": 125151,
+            "BitAnd": 4896,
+            "Compare": 13837,
+            "FloorDiv": 1411,
+            "LShift": 6896,
+            "Mult": 35310,
+            "RShift": 1280,
+            "Sub": 2721,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 109,
+            "wide": 3136
+          },
+          "formula": 1,
+          "header_estimate": 27680,
+          "policy": "Axis",
+          "predict": {
+            "Gather": 339288,
+            "Project": 3012096,
+            "X": 131312,
+            "Y": 1145616
+          },
+          "route": "X",
+          "sites": 68,
+          "tails": 96,
+          "width": 21
+        },
+        "Halo": {
+          "bits": 24,
+          "buckets": 6528,
+          "extra_estimate": 405916,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 598949,
+          "extra_units": {
+            "Add": 76802,
+            "BitAnd": 35328,
+            "Compare": 40036,
+            "FloorDiv": 1408,
+            "LShift": 31168,
+            "Mult": 56510,
+            "RShift": 10302,
+            "Sub": 3168,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512,
+            "rom": 10345,
+            "wide": 20700
+          },
+          "flagged": 96,
+          "full_products": 10302,
+          "header_estimate": 27680,
+          "mode": "Fold",
+          "sites": 68,
+          "tails": 96,
+          "ungrouped_account": {
+            "bits": 24,
+            "buckets": 6528,
+            "extra_estimate": 3108556,
+            "extra_raw_bytes": 1376256,
+            "extra_rom_bytes": 2188792,
+            "extra_units": {
+              "Add": 1416128,
+              "BitAnd": 81024,
+              "Compare": 284772,
+              "FloorDiv": 1408,
+              "LShift": 83392,
+              "Mult": 458968,
+              "RShift": 32600,
+              "Sub": 3168,
+              "abs": 512,
+              "bit_length": 512,
+              "max": 512,
+              "min": 512,
+              "rom": 36408,
+              "wide": 65296
+            },
+            "flagged": 96,
+            "full_products": 32600,
+            "header_estimate": 27680,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 96
+          }
+        },
+        "Jump": {
+          "bits": 24,
+          "buckets": 6528,
+          "extra_estimate": 405916,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 598949,
+          "extra_units": {
+            "Add": 76802,
+            "BitAnd": 35328,
+            "Compare": 40036,
+            "FloorDiv": 1408,
+            "LShift": 31168,
+            "Mult": 56510,
+            "RShift": 10302,
+            "Sub": 3168,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512,
+            "rom": 10345,
+            "wide": 20700
+          },
+          "flagged": 96,
+          "full_products": 10302,
+          "header_estimate": 27680,
+          "mode": "Fold",
+          "sites": 68,
+          "tails": 96,
+          "ungrouped_account": {
+            "bits": 24,
+            "buckets": 6528,
+            "extra_estimate": 3108556,
+            "extra_raw_bytes": 1376256,
+            "extra_rom_bytes": 2188792,
+            "extra_units": {
+              "Add": 1416128,
+              "BitAnd": 81024,
+              "Compare": 284772,
+              "FloorDiv": 1408,
+              "LShift": 83392,
+              "Mult": 458968,
+              "RShift": 32600,
+              "Sub": 3168,
+              "abs": 512,
+              "bit_length": 512,
+              "max": 512,
+              "min": 512,
+              "rom": 36408,
+              "wide": 65296
+            },
+            "flagged": 96,
+            "full_products": 32600,
+            "header_estimate": 27680,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 96
+          }
+        },
+        "Key480": {
+          "bits": 160,
+          "extra_estimate": 441842,
+          "extra_raw_bytes": 86016,
+          "extra_rom_bytes": 985,
+          "extra_units": {
+            "Add": 147824,
+            "BitAnd": 35328,
+            "Compare": 46276,
+            "FloorDiv": 1411,
+            "LShift": 31168,
+            "Mult": 56524,
+            "RShift": 10302,
+            "Sub": 2721,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 109,
+            "wide": 20700
+          },
+          "formula": 0,
+          "header_estimate": 27680,
+          "policy": "Direct",
+          "predict": {
+            "Gather": 339288,
+            "Project": 3012096,
+            "X": 131312,
+            "Y": 1145616
+          },
+          "route": "Gather",
+          "sites": 68,
+          "tails": 96,
+          "width": 21
+        },
+        "Lite": {
+          "bits": 0,
+          "buckets": 0,
+          "extra_estimate": 27680,
+          "extra_raw_bytes": 0,
+          "extra_rom_bytes": 0,
+          "extra_units": {
+            "Add": 3776,
+            "BitAnd": 2688,
+            "Compare": 2656,
+            "FloorDiv": 1024,
+            "LShift": 4672,
+            "Mult": 512,
+            "Sub": 2624,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512
+          },
+          "flagged": 96,
+          "full_products": 0,
+          "header_estimate": 27680,
+          "mode": "Lite",
+          "sites": null,
+          "tails": 0
+        },
+        "Prism": {
+          "bits": 160,
+          "extra_estimate": 245447,
+          "extra_raw_bytes": 100352,
+          "extra_rom_bytes": 985,
+          "extra_units": {
+            "Add": 125151,
+            "BitAnd": 4896,
+            "Compare": 13836,
+            "FloorDiv": 1411,
+            "LShift": 6896,
+            "Mult": 35310,
+            "RShift": 1280,
+            "Sub": 2721,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 109,
+            "wide": 3136
+          },
+          "formula": 1,
+          "header_estimate": 27680,
+          "policy": "Auto",
+          "predict": {
+            "Gather": 339288,
+            "Project": 3012096,
+            "X": 131312,
+            "Y": 1145616
+          },
+          "route": "X",
+          "sites": 68,
+          "tails": 96,
+          "width": 21
+        }
+      },
+      "charges": {
+        "Axis480": 1390760,
+        "Halo": 1551228,
+        "Jump": 1551228,
+        "Key480": 1587154,
+        "Lite": 1172992,
+        "Prism": 1390759
+      },
+      "guard": {
+        "direction": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "extra_estimate": 32775,
+        "extra_raw_bytes": 71680,
+        "extra_units": {
+          "Add": 27138,
+          "Compare": 4617,
+          "FloorDiv": 4,
+          "Mult": 492,
+          "abs": 4
+        }
+      },
+      "records": {
+        "Axis480": "101b03c8dd659e6a97529d8839284546b59e347774d39a6869ca3b4b745d84ce",
+        "Halo": "a02e7093031b2c311c24082b0f494386fcaa0ceb883abbdef418afe41d88b9ef",
+        "Jump": "a02e7093031b2c311c24082b0f494386fcaa0ceb883abbdef418afe41d88b9ef",
+        "Key480": "a472b376e56276f5ec9a0b0124c0c4f2a12198f985ad053d2be0c4eb261d3340",
+        "Lite": "97213332931055c80534308a1f15b079c04a7ddaaac885b9c0c8a90aa8ce8d4b",
+        "Prism": "101b03c8dd659e6a97529d8839284546b59e347774d39a6869ca3b4b745d84ce",
+        "Quartz": "3ddbfee487acfd43e6a93af28f28f8ea68b23b7cd68227cd6daf315ad3de41c9",
+        "RayGuard": "911b6c440255a001a1368d9967311897f8bc58e964b509c01c255a787b356ba2",
+        "physical": "1bd61259b81f2098601491e73ebe6b75642aab4007dea38be17c9858f6f92196"
+      },
+      "targets": {
+        "Axis480_YES": 50,
+        "Halo_HOLD": 50,
+        "Jump_HOLD": 50,
+        "Key480_YES": 50,
+        "Lite_HOLD": 50,
+        "Prism_YES": 50,
+        "Quartz_YES": 50,
+        "RayGuard_YES": 50
+      },
+      "totals": {
+        "Axis480_IMPOSSIBLE": 174,
+        "Axis480_YES": 370,
+        "Halo_HOLD": 50,
+        "Halo_IMPOSSIBLE": 174,
+        "Halo_YES": 320,
+        "Jump_HOLD": 50,
+        "Jump_IMPOSSIBLE": 174,
+        "Jump_YES": 320,
+        "Key480_IMPOSSIBLE": 174,
+        "Key480_YES": 370,
+        "Lite_HOLD": 50,
+        "Lite_IMPOSSIBLE": 174,
+        "Lite_YES": 320,
+        "Prism_IMPOSSIBLE": 174,
+        "Prism_YES": 370,
+        "Quartz_IMPOSSIBLE": 174,
+        "Quartz_YES": 370,
+        "RayGuard_IMPOSSIBLE": 174,
+        "RayGuard_YES": 370
+      }
+    },
+    "tightB": {
+      "bills": {
+        "Axis480": 58399,
+        "Halo": 70947,
+        "Jump": 57535,
+        "Key480": 58399,
+        "Lite": 60847,
+        "Prism": 58399,
+        "Quartz": 123217,
+        "RayGuard": 58399
+      },
+      "build": {
+        "Axis480": {
+          "bits": 160,
+          "extra_estimate": 245448,
+          "extra_raw_bytes": 100352,
+          "extra_rom_bytes": 985,
+          "extra_units": {
+            "Add": 125151,
+            "BitAnd": 4896,
+            "Compare": 13837,
+            "FloorDiv": 1411,
+            "LShift": 6896,
+            "Mult": 35310,
+            "RShift": 1280,
+            "Sub": 2721,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 109,
+            "wide": 3136
+          },
+          "formula": 1,
+          "header_estimate": 27680,
+          "policy": "Axis",
+          "predict": {
+            "Gather": 339288,
+            "Project": 3012096,
+            "X": 131312,
+            "Y": 1145616
+          },
+          "route": "X",
+          "sites": 68,
+          "tails": 96,
+          "width": 21
+        },
+        "Halo": {
+          "bits": 24,
+          "buckets": 6528,
+          "extra_estimate": 405916,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 598949,
+          "extra_units": {
+            "Add": 76802,
+            "BitAnd": 35328,
+            "Compare": 40036,
+            "FloorDiv": 1408,
+            "LShift": 31168,
+            "Mult": 56510,
+            "RShift": 10302,
+            "Sub": 3168,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512,
+            "rom": 10345,
+            "wide": 20700
+          },
+          "flagged": 96,
+          "full_products": 10302,
+          "header_estimate": 27680,
+          "mode": "Fold",
+          "sites": 68,
+          "tails": 96,
+          "ungrouped_account": {
+            "bits": 24,
+            "buckets": 6528,
+            "extra_estimate": 3108556,
+            "extra_raw_bytes": 1376256,
+            "extra_rom_bytes": 2188792,
+            "extra_units": {
+              "Add": 1416128,
+              "BitAnd": 81024,
+              "Compare": 284772,
+              "FloorDiv": 1408,
+              "LShift": 83392,
+              "Mult": 458968,
+              "RShift": 32600,
+              "Sub": 3168,
+              "abs": 512,
+              "bit_length": 512,
+              "max": 512,
+              "min": 512,
+              "rom": 36408,
+              "wide": 65296
+            },
+            "flagged": 96,
+            "full_products": 32600,
+            "header_estimate": 27680,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 96
+          }
+        },
+        "Jump": {
+          "bits": 24,
+          "buckets": 6528,
+          "extra_estimate": 405916,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 598949,
+          "extra_units": {
+            "Add": 76802,
+            "BitAnd": 35328,
+            "Compare": 40036,
+            "FloorDiv": 1408,
+            "LShift": 31168,
+            "Mult": 56510,
+            "RShift": 10302,
+            "Sub": 3168,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512,
+            "rom": 10345,
+            "wide": 20700
+          },
+          "flagged": 96,
+          "full_products": 10302,
+          "header_estimate": 27680,
+          "mode": "Fold",
+          "sites": 68,
+          "tails": 96,
+          "ungrouped_account": {
+            "bits": 24,
+            "buckets": 6528,
+            "extra_estimate": 3108556,
+            "extra_raw_bytes": 1376256,
+            "extra_rom_bytes": 2188792,
+            "extra_units": {
+              "Add": 1416128,
+              "BitAnd": 81024,
+              "Compare": 284772,
+              "FloorDiv": 1408,
+              "LShift": 83392,
+              "Mult": 458968,
+              "RShift": 32600,
+              "Sub": 3168,
+              "abs": 512,
+              "bit_length": 512,
+              "max": 512,
+              "min": 512,
+              "rom": 36408,
+              "wide": 65296
+            },
+            "flagged": 96,
+            "full_products": 32600,
+            "header_estimate": 27680,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 96
+          }
+        },
+        "Key480": {
+          "bits": 160,
+          "extra_estimate": 441842,
+          "extra_raw_bytes": 86016,
+          "extra_rom_bytes": 985,
+          "extra_units": {
+            "Add": 147824,
+            "BitAnd": 35328,
+            "Compare": 46276,
+            "FloorDiv": 1411,
+            "LShift": 31168,
+            "Mult": 56524,
+            "RShift": 10302,
+            "Sub": 2721,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 109,
+            "wide": 20700
+          },
+          "formula": 0,
+          "header_estimate": 27680,
+          "policy": "Direct",
+          "predict": {
+            "Gather": 339288,
+            "Project": 3012096,
+            "X": 131312,
+            "Y": 1145616
+          },
+          "route": "Gather",
+          "sites": 68,
+          "tails": 96,
+          "width": 21
+        },
+        "Lite": {
+          "bits": 0,
+          "buckets": 0,
+          "extra_estimate": 27680,
+          "extra_raw_bytes": 0,
+          "extra_rom_bytes": 0,
+          "extra_units": {
+            "Add": 3776,
+            "BitAnd": 2688,
+            "Compare": 2656,
+            "FloorDiv": 1024,
+            "LShift": 4672,
+            "Mult": 512,
+            "Sub": 2624,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 512,
+            "min": 512
+          },
+          "flagged": 96,
+          "full_products": 0,
+          "header_estimate": 27680,
+          "mode": "Lite",
+          "sites": null,
+          "tails": 0
+        },
+        "Prism": {
+          "bits": 160,
+          "extra_estimate": 245447,
+          "extra_raw_bytes": 100352,
+          "extra_rom_bytes": 985,
+          "extra_units": {
+            "Add": 125151,
+            "BitAnd": 4896,
+            "Compare": 13836,
+            "FloorDiv": 1411,
+            "LShift": 6896,
+            "Mult": 35310,
+            "RShift": 1280,
+            "Sub": 2721,
+            "abs": 512,
+            "bit_length": 512,
+            "max": 513,
+            "min": 514,
+            "rom": 109,
+            "wide": 3136
+          },
+          "formula": 1,
+          "header_estimate": 27680,
+          "policy": "Auto",
+          "predict": {
+            "Gather": 339288,
+            "Project": 3012096,
+            "X": 131312,
+            "Y": 1145616
+          },
+          "route": "X",
+          "sites": 68,
+          "tails": 96,
+          "width": 21
+        }
+      },
+      "charges": {
+        "Axis480": 1390760,
+        "Halo": 1551228,
+        "Jump": 1551228,
+        "Key480": 1587154,
+        "Lite": 1172992,
+        "Prism": 1390759
+      },
+      "guard": {
+        "direction": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "extra_estimate": 32775,
+        "extra_raw_bytes": 71680,
+        "extra_units": {
+          "Add": 27138,
+          "Compare": 4617,
+          "FloorDiv": 4,
+          "Mult": 492,
+          "abs": 4
+        }
+      },
+      "records": {
+        "Axis480": "58bcff0c07f9534f8880766e182e844dd2a4fa61ac44d1fea471e22e31dd49b3",
+        "Halo": "a02e7093031b2c311c24082b0f494386fcaa0ceb883abbdef418afe41d88b9ef",
+        "Jump": "a02e7093031b2c311c24082b0f494386fcaa0ceb883abbdef418afe41d88b9ef",
+        "Key480": "7b453014a92ec47592497fa775cf15d7976adce82cb7550cbdc39ecc425dbf4a",
+        "Lite": "97213332931055c80534308a1f15b079c04a7ddaaac885b9c0c8a90aa8ce8d4b",
+        "Prism": "58bcff0c07f9534f8880766e182e844dd2a4fa61ac44d1fea471e22e31dd49b3",
+        "Quartz": "6e0dd855089c0bfc9bad426b8c4f1349300910b3de2e47bd6a54df4d3a8d48d4",
+        "RayGuard": "6128cc946b44332f0e9ecf4e59b2e3689b114dd21673e1bbdeda13632bd5bcb7",
+        "physical": "f5506d3a704523bc8cba56ee55fb9e660e5f7230d39d56eb747cbd32589a60fe"
+      },
+      "targets": {
+        "Axis480_IMPOSSIBLE": 50,
+        "Halo_HOLD": 50,
+        "Jump_HOLD": 50,
+        "Key480_IMPOSSIBLE": 50,
+        "Lite_HOLD": 50,
+        "Prism_IMPOSSIBLE": 50,
+        "Quartz_IMPOSSIBLE": 50,
+        "RayGuard_IMPOSSIBLE": 50
+      },
+      "totals": {
+        "Axis480_IMPOSSIBLE": 224,
+        "Axis480_YES": 320,
+        "Halo_HOLD": 50,
+        "Halo_IMPOSSIBLE": 174,
+        "Halo_YES": 320,
+        "Jump_HOLD": 50,
+        "Jump_IMPOSSIBLE": 174,
+        "Jump_YES": 320,
+        "Key480_IMPOSSIBLE": 224,
+        "Key480_YES": 320,
+        "Lite_HOLD": 50,
+        "Lite_IMPOSSIBLE": 174,
+        "Lite_YES": 320,
+        "Prism_IMPOSSIBLE": 224,
+        "Prism_YES": 320,
+        "Quartz_IMPOSSIBLE": 224,
+        "Quartz_YES": 320,
+        "RayGuard_IMPOSSIBLE": 224,
+        "RayGuard_YES": 320
+      }
+    },
+    "touch": {
+      "bills": {
+        "Axis480": 96476,
+        "Halo": 110426,
+        "Jump": 95856,
+        "Key480": 96476,
+        "Lite": 98026,
+        "Prism": 96476,
+        "Quartz": 239830,
+        "RayGuard": 101002
+      },
+      "build": {
+        "Axis480": {
+          "bits": 248,
+          "extra_estimate": 255903,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 917,
+          "extra_units": {
+            "Add": 110679,
+            "BitAnd": 7668,
+            "Compare": 17049,
+            "FloorDiv": 4347,
+            "LShift": 18542,
+            "Mult": 21179,
+            "RShift": 1585,
+            "Sub": 7295,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2049,
+            "min": 2050,
+            "rom": 75,
+            "wide": 3728
+          },
+          "formula": 1,
+          "header_estimate": 87550,
+          "policy": "Axis",
+          "predict": {
+            "Gather": 769112,
+            "Project": 3110912,
+            "X": 83296,
+            "Y": 1978320
+          },
+          "route": "X",
+          "sites": 256,
+          "tails": 62,
+          "width": 32
+        },
+        "Halo": {
+          "bits": 248,
+          "buckets": 15872,
+          "extra_estimate": 944895,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 1448252,
+          "extra_units": {
+            "Add": 148190,
+            "BitAnd": 83584,
+            "Compare": 89794,
+            "FloorDiv": 4344,
+            "LShift": 79160,
+            "Mult": 137377,
+            "RShift": 24225,
+            "Sub": 7776,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2048,
+            "min": 2048,
+            "rom": 24268,
+            "wide": 48698
+          },
+          "flagged": 62,
+          "full_products": 24225,
+          "header_estimate": 87550,
+          "mode": "Fold",
+          "sites": 256,
+          "tails": 62,
+          "ungrouped_account": {
+            "bits": 248,
+            "buckets": 15872,
+            "extra_estimate": 3441546,
+            "extra_raw_bytes": 888832,
+            "extra_rom_bytes": 5802676,
+            "extra_units": {
+              "Add": 986107,
+              "BitAnd": 194688,
+              "Compare": 339650,
+              "FloorDiv": 4344,
+              "LShift": 206136,
+              "Mult": 422563,
+              "RShift": 87203,
+              "Sub": 7776,
+              "abs": 2048,
+              "bit_length": 2048,
+              "max": 2048,
+              "min": 2048,
+              "rom": 95652,
+              "wide": 174654
+            },
+            "flagged": 62,
+            "full_products": 87203,
+            "header_estimate": 87550,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 62
+          }
+        },
+        "Jump": {
+          "bits": 248,
+          "buckets": 15872,
+          "extra_estimate": 944895,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 1448252,
+          "extra_units": {
+            "Add": 148190,
+            "BitAnd": 83584,
+            "Compare": 89794,
+            "FloorDiv": 4344,
+            "LShift": 79160,
+            "Mult": 137377,
+            "RShift": 24225,
+            "Sub": 7776,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2048,
+            "min": 2048,
+            "rom": 24268,
+            "wide": 48698
+          },
+          "flagged": 62,
+          "full_products": 24225,
+          "header_estimate": 87550,
+          "mode": "Fold",
+          "sites": 256,
+          "tails": 62,
+          "ungrouped_account": {
+            "bits": 248,
+            "buckets": 15872,
+            "extra_estimate": 3441546,
+            "extra_raw_bytes": 888832,
+            "extra_rom_bytes": 5802676,
+            "extra_units": {
+              "Add": 986107,
+              "BitAnd": 194688,
+              "Compare": 339650,
+              "FloorDiv": 4344,
+              "LShift": 206136,
+              "Mult": 422563,
+              "RShift": 87203,
+              "Sub": 7776,
+              "abs": 2048,
+              "bit_length": 2048,
+              "max": 2048,
+              "min": 2048,
+              "rom": 95652,
+              "wide": 174654
+            },
+            "flagged": 62,
+            "full_products": 87203,
+            "header_estimate": 87550,
+            "mode": "Direct",
+            "sites": null,
+            "tails": 62
+          }
+        },
+        "Key480": {
+          "bits": 248,
+          "extra_estimate": 924823,
+          "extra_raw_bytes": 86016,
+          "extra_rom_bytes": 917,
+          "extra_units": {
+            "Add": 219110,
+            "BitAnd": 83584,
+            "Compare": 96000,
+            "FloorDiv": 4347,
+            "LShift": 79160,
+            "Mult": 137391,
+            "RShift": 24225,
+            "Sub": 7295,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2049,
+            "min": 2050,
+            "rom": 75,
+            "wide": 48698
+          },
+          "formula": 0,
+          "header_estimate": 87550,
+          "policy": "Direct",
+          "predict": {
+            "Gather": 769112,
+            "Project": 3110912,
+            "X": 83296,
+            "Y": 1978320
+          },
+          "route": "Gather",
+          "sites": 256,
+          "tails": 62,
+          "width": 32
+        },
+        "Lite": {
+          "bits": 0,
+          "buckets": 0,
+          "extra_estimate": 87550,
+          "extra_raw_bytes": 0,
+          "extra_rom_bytes": 0,
+          "extra_units": {
+            "Add": 9886,
+            "BitAnd": 4224,
+            "Compare": 5728,
+            "FloorDiv": 4096,
+            "LShift": 15424,
+            "Mult": 2048,
+            "Sub": 7232,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2048,
+            "min": 2048
+          },
+          "flagged": 62,
+          "full_products": 0,
+          "header_estimate": 87550,
+          "mode": "Lite",
+          "sites": null,
+          "tails": 0
+        },
+        "Prism": {
+          "bits": 248,
+          "extra_estimate": 255902,
+          "extra_raw_bytes": 71680,
+          "extra_rom_bytes": 917,
+          "extra_units": {
+            "Add": 110679,
+            "BitAnd": 7668,
+            "Compare": 17048,
+            "FloorDiv": 4347,
+            "LShift": 18542,
+            "Mult": 21179,
+            "RShift": 1585,
+            "Sub": 7295,
+            "abs": 2048,
+            "bit_length": 2048,
+            "max": 2049,
+            "min": 2050,
+            "rom": 75,
+            "wide": 3728
+          },
+          "formula": 1,
+          "header_estimate": 87550,
+          "policy": "Auto",
+          "predict": {
+            "Gather": 769112,
+            "Project": 3110912,
+            "X": 83296,
+            "Y": 1978320
+          },
+          "route": "X",
+          "sites": 256,
+          "tails": 62,
+          "width": 32
+        }
+      },
+      "charges": {
+        "Axis480": 1401215,
+        "Halo": 2090207,
+        "Jump": 2090207,
+        "Key480": 2070135,
+        "Lite": 1232862,
+        "Prism": 1401214
+      },
+      "guard": {
+        "direction": [
+          1,
+          2,
+          2,
+          4
+        ],
+        "extra_estimate": 37407,
+        "extra_raw_bytes": 71680,
+        "extra_units": {
+          "Add": 27138,
+          "Compare": 6145,
+          "FloorDiv": 4,
+          "Mult": 2044,
+          "abs": 4
+        }
+      },
+      "records": {
+        "Axis480": "8c4b1bb8eed8e820f90845b3ef1843465f7fe4c96ca38f6379eef57f3e731b16",
+        "Halo": "940795e364c10839bd7cecdf84f298147f1acbf60b83265784ad96a81c134a92",
+        "Jump": "940795e364c10839bd7cecdf84f298147f1acbf60b83265784ad96a81c134a92",
+        "Key480": "6a300b2195c2852d7357c7fab359e4e25c44af0a60e008cd301056ae96d15701",
+        "Lite": "d6920e1820d6b41fd56742edbefc7b964af5f11d0e0142b6fa0a4b4110ce8481",
+        "Prism": "8c4b1bb8eed8e820f90845b3ef1843465f7fe4c96ca38f6379eef57f3e731b16",
+        "Quartz": "87bd303f44ac913f7ee5dea906c777ddb75d13e2e464920dbd3231ddc662248c",
+        "RayGuard": "d5e4955841ba0d671fb3c47f3791775dc4e9dc1fd44e5c20c131a652353417d5",
+        "physical": "abc4208cd0cace4a08491f003fcc99d4b5d433d673718d31f3bd247759e83a8b"
+      },
+      "targets": {
+        "Axis480_HOLD": 62,
+        "Halo_HOLD": 62,
+        "Jump_HOLD": 62,
+        "Key480_HOLD": 62,
+        "Lite_HOLD": 62,
+        "Prism_HOLD": 62,
+        "Quartz_HOLD": 62,
+        "RayGuard_IMPOSSIBLE": 62
+      },
+      "totals": {
+        "Axis480_HOLD": 62,
+        "Axis480_YES": 482,
+        "Halo_HOLD": 62,
+        "Halo_YES": 482,
+        "Jump_HOLD": 62,
+        "Jump_YES": 482,
+        "Key480_HOLD": 62,
+        "Key480_YES": 482,
+        "Lite_HOLD": 62,
+        "Lite_YES": 482,
+        "Prism_HOLD": 62,
+        "Prism_YES": 482,
+        "Quartz_HOLD": 62,
+        "Quartz_YES": 482,
+        "RayGuard_IMPOSSIBLE": 62,
+        "RayGuard_YES": 482
+      }
+    }
+  },
+  "examples": {
+    "originalA": {
+      "delta": [
+        -159347995753073505040705079325610195100356679849072231880590962673774275550097870027987371731043441430769501,
+        -159347995753073505040705079325610195100356679849072231880590962673774275550097870027987371731043441430769500,
+        1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      ],
+      "nearest": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "proof": {
+        "attempts": 1,
+        "credits": 178,
+        "denied": null,
+        "negative": null,
+        "opens": [],
+        "outcome": "YES",
+        "reason": "tail",
+        "rom_bytes": 2,
+        "status": "YES",
+        "trace": [
+          {
+            "action": "tail",
+            "centers": [
+              124275609380673922317348762920254775364862242247260695720884623797293739857295178895140215584414765,
+              0,
+              0,
+              0
+            ],
+            "cost": 178,
+            "fraction": 326,
+            "mask": 0,
+            "ok": true,
+            "radius": 2,
+            "words": [
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "units": {
+          "Add": 21,
+          "BitAnd": 4,
+          "Compare": 13,
+          "FloorDiv": 1,
+          "LShift": 24,
+          "Mult": 22,
+          "RShift": 4,
+          "Sub": 17,
+          "USub": 0,
+          "abs": 8,
+          "bit_length": 4,
+          "isqrt": 0,
+          "max": 4,
+          "min": 1,
+          "rom": 1,
+          "wide": 11
+        },
+        "visits": [
+          9,
+          25
+        ],
+        "words": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "status": "POSSIBLE"
+    },
+    "originalB": {
+      "delta": [
+        73082252887680611199697154080514503453880175621703064875144148083182388400540094213787190932739463372196021,
+        73082252887680611199697154080514503453880175621703064875144148083182388400540094213787190932739463372196022,
+        1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      ],
+      "nearest": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "proof": {
+        "attempts": 1,
+        "credits": 259,
+        "denied": null,
+        "negative": {
+          "cost": 259,
+          "impossible": true,
+          "rule": "tiny_or_distance"
+        },
+        "opens": [],
+        "outcome": "IMPOSSIBLE",
+        "reason": "tail",
+        "rom_bytes": 2,
+        "status": "HOLD",
+        "trace": [
+          {
+            "action": "tail",
+            "centers": [
+              124275609354414457966064968723991400670605026516091096053235024727708043310508669308954662816661926,
+              0,
+              0,
+              0
+            ],
+            "cost": 178,
+            "fraction": 326,
+            "mask": 0,
+            "negative": {
+              "cost": 259,
+              "impossible": true,
+              "rule": "tiny_or_distance"
+            },
+            "ok": false,
+            "radius": 2,
+            "words": [
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "units": {
+          "Add": 33,
+          "BitAnd": 4,
+          "Compare": 18,
+          "FloorDiv": 1,
+          "LShift": 25,
+          "Mult": 34,
+          "RShift": 4,
+          "Sub": 26,
+          "USub": 0,
+          "abs": 12,
+          "bit_length": 4,
+          "isqrt": 0,
+          "max": 8,
+          "min": 1,
+          "rom": 1,
+          "wide": 22
+        },
+        "visits": [
+          9,
+          25
+        ],
+        "words": []
+      },
+      "status": "IMPOSSIBLE"
+    },
+    "split": {
+      "delta": [
+        556514914816432131109748263139945207273,
+        556514914816432131109748263139945207274,
+        1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      ],
+      "nearest": [
+        1,
+        3,
+        3,
+        5
+      ],
+      "proof": {
+        "attempts": 1,
+        "credits": 216,
+        "denied": null,
+        "negative": {
+          "cost": 215,
+          "impossible": false,
+          "rule": "tiny_or_distance"
+        },
+        "opens": [],
+        "outcome": "HOLD",
+        "reason": "uncertain",
+        "rom_bytes": 2,
+        "status": "HOLD",
+        "trace": [
+          {
+            "action": "tail",
+            "centers": [
+              603083798111021851164432213586916186735983385179222247895100289949436675672,
+              1206167596222043702328864427173832373471966770358444495790200579898873351345,
+              1206167596222043702328864427173832373471966770358444495790200579898873351345,
+              2412335192444087404657728854347664746943933540716888991580401159797746702691
+            ],
+            "cost": 156,
+            "fraction": 248,
+            "mask": 0,
+            "negative": {
+              "cost": 215,
+              "impossible": false,
+              "rule": "tiny_or_distance"
+            },
+            "ok": false,
+            "radius": 2,
+            "words": [
+              1,
+              3,
+              3,
+              5
+            ]
+          }
+        ],
+        "units": {
+          "Add": 34,
+          "BitAnd": 4,
+          "Compare": 18,
+          "FloorDiv": 1,
+          "LShift": 25,
+          "Mult": 34,
+          "RShift": 4,
+          "Sub": 26,
+          "USub": 0,
+          "abs": 12,
+          "bit_length": 4,
+          "isqrt": 0,
+          "max": 8,
+          "min": 1,
+          "rom": 1,
+          "wide": 0
+        },
+        "visits": [
+          7,
+          24
+        ],
+        "words": []
+      },
+      "status": "IMPOSSIBLE"
+    },
+    "tightA": {
+      "delta": [
+        -242752316831265752722217866577914346895978876782502914661815831388154032191833851149900931678067888658949198,
+        -242752316831265752722217866577914346895978876782502914661815831388154032191833851149900931678067888658949197,
+        1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      ],
+      "nearest": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "proof": {
+        "attempts": 1,
+        "credits": 156,
+        "denied": null,
+        "negative": null,
+        "opens": [],
+        "outcome": "YES",
+        "reason": "tail",
+        "rom_bytes": 2,
+        "status": "YES",
+        "trace": [
+          {
+            "action": "tail",
+            "centers": [
+              1328637852412211668278605951230733172006523029602,
+              0,
+              0,
+              0
+            ],
+            "cost": 156,
+            "fraction": 160,
+            "mask": 0,
+            "ok": true,
+            "radius": 2,
+            "words": [
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "units": {
+          "Add": 21,
+          "BitAnd": 4,
+          "Compare": 13,
+          "FloorDiv": 1,
+          "LShift": 24,
+          "Mult": 22,
+          "RShift": 4,
+          "Sub": 17,
+          "USub": 0,
+          "abs": 8,
+          "bit_length": 4,
+          "isqrt": 0,
+          "max": 4,
+          "min": 1,
+          "rom": 1,
+          "wide": 0
+        },
+        "visits": [
+          9,
+          23
+        ],
+        "words": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "status": "POSSIBLE"
+    },
+    "tightB": {
+      "delta": [
+        269020756088563386920762557840476044697303788546283290495694423686695012662729471088100633047919728495021705,
+        269020756088563386920762557840476044697303788546283290495694423686695012662729471088100633047919728495021706,
+        1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      ],
+      "nearest": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "proof": {
+        "attempts": 1,
+        "credits": 215,
+        "denied": null,
+        "negative": {
+          "cost": 215,
+          "impossible": true,
+          "rule": "tiny_or_distance"
+        },
+        "opens": [],
+        "outcome": "IMPOSSIBLE",
+        "reason": "tail",
+        "rom_bytes": 2,
+        "status": "HOLD",
+        "trace": [
+          {
+            "action": "tail",
+            "centers": [
+              1328637851794065235223782526070049669559176903415,
+              0,
+              0,
+              0
+            ],
+            "cost": 156,
+            "fraction": 160,
+            "mask": 0,
+            "negative": {
+              "cost": 215,
+              "impossible": true,
+              "rule": "tiny_or_distance"
+            },
+            "ok": false,
+            "radius": 2,
+            "words": [
+              1,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "units": {
+          "Add": 33,
+          "BitAnd": 4,
+          "Compare": 18,
+          "FloorDiv": 1,
+          "LShift": 25,
+          "Mult": 34,
+          "RShift": 4,
+          "Sub": 26,
+          "USub": 0,
+          "abs": 12,
+          "bit_length": 4,
+          "isqrt": 0,
+          "max": 8,
+          "min": 1,
+          "rom": 1,
+          "wide": 0
+        },
+        "visits": [
+          9,
+          23
+        ],
+        "words": []
+      },
+      "status": "IMPOSSIBLE"
+    },
+    "touch": {
+      "delta": [
+        556514914816432131109748263139945207273,
+        556514914816432131109748263139945207274,
+        1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+      ],
+      "nearest": [
+        1,
+        3,
+        3,
+        5
+      ],
+      "proof": {
+        "attempts": 2,
+        "credits": 288,
+        "denied": null,
+        "negative": {
+          "cost": 288,
+          "impossible": true,
+          "rule": "exact_span"
+        },
+        "opens": [],
+        "outcome": "IMPOSSIBLE",
+        "reason": "line",
+        "rom_bytes": 2,
+        "status": "HOLD",
+        "trace": [
+          {
+            "action": "tail",
+            "centers": [
+              603083798111021851164432213586916186735983385179222247895100289949436675672,
+              1206167596222043702328864427173832373471966770358444495790200579898873351345,
+              1206167596222043702328864427173832373471966770358444495790200579898873351345,
+              2412335192444087404657728854347664746943933540716888991580401159797746702691
+            ],
+            "cost": 156,
+            "fraction": 248,
+            "mask": 0,
+            "negative": {
+              "cost": 215,
+              "impossible": false,
+              "rule": "tiny_or_distance"
+            },
+            "ok": false,
+            "radius": 2,
+            "words": [
+              1,
+              3,
+              3,
+              5
+            ]
+          },
+          {
+            "action": "line",
+            "cell": true,
+            "cost": 288,
+            "direction": [
+              1,
+              2,
+              2,
+              4
+            ],
+            "left": 108900,
+            "negative": {
+              "cost": 288,
+              "impossible": true,
+              "rule": "exact_span"
+            },
+            "nonzero": true,
+            "ok": false,
+            "right": 108900,
+            "words": [
+              1,
+              3,
+              3,
+              5
+            ]
+          }
+        ],
+        "units": {
+          "Add": 50,
+          "BitAnd": 4,
+          "Compare": 28,
+          "FloorDiv": 1,
+          "LShift": 30,
+          "Mult": 50,
+          "RShift": 4,
+          "Sub": 31,
+          "USub": 0,
+          "abs": 16,
+          "bit_length": 4,
+          "isqrt": 0,
+          "max": 8,
+          "min": 1,
+          "rom": 1,
+          "wide": 0
+        },
+        "visits": [
+          7,
+          24
+        ],
+        "words": []
+      },
+      "status": "IMPOSSIBLE"
+    }
+  },
+  "status": "PASS",
+  "stencils": [
+    [
+      8,
+      10,
+      13,
+      23
+    ],
+    [
+      -9,
+      7,
+      17,
+      33
+    ],
+    [
+      -10,
+      12,
+      18,
+      37
+    ],
+    [
+      10,
+      3,
+      4,
+      6
+    ],
+    [
+      11,
+      6,
+      6,
+      29
+    ],
+    [
+      -12,
+      5,
+      17,
+      46
+    ],
+    [
+      -12,
+      1,
+      2,
+      7
+    ],
+    [
+      13,
+      5,
+      8,
+      42
+    ],
+    [
+      14,
+      3,
+      24,
+      27
+    ],
+    [
+      15,
+      9,
+      12,
+      52
+    ],
+    [
+      -16,
+      3,
+      11,
+      27
+    ],
+    [
+      -17,
+      13,
+      17,
+      17
+    ],
+    [
+      17,
+      1,
+      2,
+      8
+    ],
+    [
+      -18,
+      8,
+      9,
+      9
+    ],
+    [
+      -18,
+      2,
+      6,
+      16
+    ],
+    [
+      18,
+      1,
+      1,
+      2
+    ]
+  ],
+  "unequal_bytes": {
+    "original": {
+      "Axis480": 1900,
+      "Halo": 0,
+      "Jump": 0,
+      "Key480": 1900,
+      "Lite": 0,
+      "Prism": 1900,
+      "Quartz": 888,
+      "RayGuard": 1900,
+      "physical": 12
+    },
+    "tight": {
+      "Axis480": 1632,
+      "Halo": 0,
+      "Jump": 0,
+      "Key480": 1632,
+      "Lite": 0,
+      "Prism": 1632,
+      "Quartz": 912,
+      "RayGuard": 1632,
+      "physical": 60
+    }
+  },
+  "vote_digest": "c8fd8689d73d9b237be9e1acca4e2381894370be08dd90fef3a7a0b5956d4b22"
+}

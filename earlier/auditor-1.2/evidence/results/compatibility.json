@@ -1,0 +1,1520 @@
+{
+  "changes": {
+    "consumer record absent": {
+      "certificate": [
+        "PASS",
+        "HOLD"
+      ],
+      "resources": [
+        "PASS",
+        "HOLD"
+      ]
+    },
+    "hidden completion exceeds i16": {
+      "resources": [
+        "PASS",
+        "HOLD"
+      ]
+    },
+    "logical order disagrees with clock": {
+      "deadline": [
+        "PASS",
+        "FAIL"
+      ]
+    },
+    "missing work": {
+      "deadline": [
+        "PASS",
+        "HOLD"
+      ]
+    },
+    "substituted observer against detached custody": {
+      "downstream": [
+        "HOLD",
+        "PASS"
+      ],
+      "numerical": [
+        "HOLD",
+        "FAIL"
+      ]
+    }
+  },
+  "rows": [
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "all linked, dense retry accurate",
+      "observed_changes": {},
+      "prior": {
+        "accept": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "q0.reference": "unresolved",
+        "q2.numerical": "PASS",
+        "q4.claim": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": true,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "PASS",
+        "lineage": "PASS",
+        "numerical": "PASS",
+        "q0.reference": "unresolved",
+        "q2.numerical": "PASS",
+        "q4.claim": "PASS",
+        "registration": "PASS",
+        "resources": "PASS",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "proof absent",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "numerical": "PASS",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "numerical": "PASS",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "delivered bytes absent",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "numerical": "HOLD"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "numerical": "HOLD"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "missing numerical object",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "HOLD"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "HOLD"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "consumer record absent",
+      "observed_changes": {
+        "certificate": [
+          "PASS",
+          "HOLD"
+        ],
+        "resources": [
+          "PASS",
+          "HOLD"
+        ]
+      },
+      "prior": {
+        "accept": false,
+        "agreement": "HOLD"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "agreement": "HOLD"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "wrong bytes stale witness and proof",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "agreement": "FAIL",
+        "certificate": "FAIL",
+        "numerical": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "agreement": "FAIL",
+        "certificate": "FAIL",
+        "numerical": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "fresh witness stale proof",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "numerical": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "numerical": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "edited output digest stale arithmetic",
+      "observed_changes": {},
+      "prior": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "agreement": "PASS",
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "honest proof of an incorrect computation",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "numerical": "FAIL",
+        "q1.claim": "FAIL",
+        "q1.specified_fp": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "numerical": "FAIL",
+        "q1.claim": "FAIL",
+        "q1.specified_fp": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "honest active path omits all signal",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "numerical": "FAIL",
+        "q1.claim": "FAIL",
+        "q1.specified_fp": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "agreement": "PASS",
+        "certificate": "PASS",
+        "deadline": "FAIL",
+        "numerical": "FAIL",
+        "q1.claim": "FAIL",
+        "q1.specified_fp": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "substituted observer against detached custody",
+      "observed_changes": {
+        "downstream": [
+          "HOLD",
+          "PASS"
+        ],
+        "numerical": [
+          "HOLD",
+          "FAIL"
+        ]
+      },
+      "prior": {
+        "accept": false,
+        "agreement": "FAIL",
+        "numerical": "HOLD",
+        "transfer": "PASS"
+      },
+      "selected_equal": false,
+      "updated": {
+        "accept": false,
+        "agreement": "FAIL",
+        "numerical": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "dense reroute inaccurate",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "deadline": "FAIL",
+        "lineage": "PASS",
+        "numerical": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "deadline": "FAIL",
+        "lineage": "PASS",
+        "numerical": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "argmax flip despite small vector error",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "FAIL",
+        "numerical": "PASS",
+        "q3.label": 1,
+        "q3.specified_fp": "FAIL",
+        "q3.target": 0
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "PASS",
+        "deadline": "PASS",
+        "downstream": "FAIL",
+        "numerical": "PASS",
+        "q3.label": 1,
+        "q3.specified_fp": "FAIL",
+        "q3.target": 0
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "no registered task",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "PASS",
+        "downstream": "NOT APPLICABLE"
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "PASS",
+        "downstream": "NOT APPLICABLE"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "missing task answer",
+      "observed_changes": {},
+      "prior": {
+        "downstream": "HOLD",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "downstream": "HOLD",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding run another",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding trial another",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding query_id q3",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding head 1",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding head False",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding precision binary32le",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding shape [8, 32]",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding mask [True, True, True, True]",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding attempt 2",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding contract loose",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding algorithm other",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding checker other",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding build {}",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "binding score_exponents [2, 1, 0, 0]",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "HOLD",
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "changed input bytes",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "registration": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "registration": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "replaced registration",
+      "observed_changes": {},
+      "prior": {
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "fresh pins unsupported deadline switch",
+      "observed_changes": {},
+      "prior": {
+        "registration": "FAIL",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "registration": "FAIL",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "changed producer deadline",
+      "observed_changes": {},
+      "prior": {
+        "deadline": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "deadline": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "proof belongs to a different head",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "omitted omitted_mass",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "omitted score_approximation",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "omitted decoded_value",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "omitted exp_evaluation",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "omitted normalization",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "omitted hot_accumulation",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "omitted cold_accumulation",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "omitted reduction_order",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "omitted fallback_arithmetic",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "omitted final_output_rounding",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "understated hot error",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "insufficient bound despite correct answer",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "HOLD",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "HOLD",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "reference contradiction",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "reference consistent",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "PASS",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "PASS",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "reference reversed",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "reference excludes actual",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "straddling proof interval",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "HOLD",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "HOLD",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "straddling interval marked accepted",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": true,
+      "id": "omitted alternate completion",
+      "observed_changes": {},
+      "prior": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "certificate": "FAIL",
+        "numerical": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "actual correct universal false",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "PASS",
+        "numerical": "PASS",
+        "q4.claim": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "PASS",
+        "numerical": "PASS",
+        "q4.claim": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "tighter upper bound really is smaller",
+      "observed_changes": {},
+      "prior": true,
+      "selected_equal": true,
+      "updated": true
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "tighter valid arithmetic enclosure",
+      "observed_changes": {},
+      "prior": {
+        "accept": true,
+        "certificate": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": true,
+        "certificate": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "reference excludes actual q1",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "reference excludes actual q4",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "extra observer field",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "agreement": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "agreement": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "hidden completion exceeds i16",
+      "observed_changes": {
+        "resources": [
+          "PASS",
+          "HOLD"
+        ]
+      },
+      "prior": {
+        "accept": false,
+        "registration": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "registration": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "nonfinite",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "truncated",
+      "observed_changes": {},
+      "prior": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "certificate": "FAIL",
+        "numerical": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "permuted physical rows",
+      "observed_changes": {},
+      "prior": {
+        "accept": true,
+        "agreement": "PASS",
+        "lineage": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": true,
+        "agreement": "PASS",
+        "lineage": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "missing work",
+      "observed_changes": {
+        "deadline": [
+          "PASS",
+          "HOLD"
+        ]
+      },
+      "prior": {
+        "accept": false,
+        "lineage": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "lineage": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "logical order disagrees with clock",
+      "observed_changes": {
+        "deadline": [
+          "PASS",
+          "FAIL"
+        ]
+      },
+      "prior": {
+        "accept": false,
+        "agreement": "FAIL"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": false,
+        "agreement": "FAIL"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "extra member",
+      "observed_changes": {},
+      "prior": "FAIL",
+      "selected_equal": true,
+      "updated": "FAIL"
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "stale manifest",
+      "observed_changes": {},
+      "prior": "FAIL",
+      "selected_equal": true,
+      "updated": "FAIL"
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "absent custody",
+      "observed_changes": {},
+      "prior": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "agreement": "HOLD",
+        "certificate": "HOLD",
+        "deadline": "HOLD",
+        "downstream": "HOLD",
+        "lineage": "HOLD",
+        "numerical": "HOLD",
+        "registration": "HOLD",
+        "resources": "HOLD",
+        "sustainable": "HOLD",
+        "transfer": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "duplicate keys",
+      "observed_changes": {},
+      "prior": "FAIL",
+      "selected_equal": true,
+      "updated": "FAIL"
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "nan",
+      "observed_changes": {},
+      "prior": "FAIL",
+      "selected_equal": true,
+      "updated": "FAIL"
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "float",
+      "observed_changes": {},
+      "prior": "FAIL",
+      "selected_equal": true,
+      "updated": "FAIL"
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "nearest multiplication false acceptance",
+      "observed_changes": {},
+      "prior": [
+        true,
+        "HOLD",
+        "FAIL"
+      ],
+      "selected_equal": true,
+      "updated": [
+        true,
+        "HOLD",
+        "FAIL"
+      ]
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "both endpoint equalities",
+      "observed_changes": {},
+      "prior": [
+        "consistent",
+        "unresolved",
+        "PASS"
+      ],
+      "selected_equal": true,
+      "updated": [
+        "consistent",
+        "unresolved",
+        "PASS"
+      ]
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "exact zero",
+      "observed_changes": {},
+      "prior": "PASS",
+      "selected_equal": true,
+      "updated": "PASS"
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "smallest positive half",
+      "observed_changes": {},
+      "prior": "FAIL",
+      "selected_equal": true,
+      "updated": "FAIL"
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "boundary 9",
+      "observed_changes": {},
+      "prior": "PASS",
+      "selected_equal": true,
+      "updated": "PASS"
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "boundary 11",
+      "observed_changes": {},
+      "prior": "PASS",
+      "selected_equal": true,
+      "updated": "PASS"
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "boundary 11.0078125",
+      "observed_changes": {},
+      "prior": "FAIL",
+      "selected_equal": true,
+      "updated": "FAIL"
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": true,
+      "full_gate_record": true,
+      "id": "indistinguishable history, original bytes reproduced",
+      "observed_changes": {},
+      "prior": {
+        "accept": true,
+        "agreement": "PASS",
+        "certificate": "PASS"
+      },
+      "selected_equal": true,
+      "updated": {
+        "accept": true,
+        "agreement": "PASS",
+        "certificate": "PASS"
+      }
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "partial receipt",
+      "observed_changes": {},
+      "prior": "FAIL",
+      "selected_equal": true,
+      "updated": "FAIL"
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "fresh receiver replay",
+      "observed_changes": {},
+      "prior": [
+        true,
+        true
+      ],
+      "selected_equal": true,
+      "updated": [
+        true,
+        true
+      ]
+    },
+    {
+      "acceptance_changed": false,
+      "acceptance_field": false,
+      "full_gate_record": false,
+      "id": "recovery destination exists",
+      "observed_changes": {},
+      "prior": true,
+      "selected_equal": true,
+      "updated": true
+    }
+  ],
+  "summary": {
+    "acceptance_changes": 0,
+    "changed_scope": 1,
+    "different_gate_records": 5,
+    "explicit_acceptance_fields": 48,
+    "gate_records": 65,
+    "identical_expected": 81,
+    "v11_bridge_matches_v12_on_selected_fields": true,
+    "v11_controls_rerun_with_new_receiver": 82,
+    "v11_original": 248
+  }
+}

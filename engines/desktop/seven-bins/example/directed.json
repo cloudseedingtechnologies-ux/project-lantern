@@ -1,0 +1,181 @@
+{
+  "fifth": {
+    "count": 768,
+    "counts": {
+      "NO": 168,
+      "YES": 600,
+      "nonzero_exact": 96,
+      "ties": 4429,
+      "zero": 24
+    },
+    "from_method": "series",
+    "gap_exponents": {
+      "044fb3facb07f9a43435549a8f4d89616f248fc6c8b9341d0e463bea0fd83bd1": 4822,
+      "0dde0ed2d3e9dbac06d0e24a0fa7f4bad52065d7542acdb12d3df7f0baabfc9b": 4743,
+      "0de3d1daffe412cfbcd67c6f9348f58123a4932e149366dcb3e4243769a16a43": 5056,
+      "1616021bbe273495a22af1f755b3e2e5118a8d54f8c8091109f2bc339e0e9cf6": 5072,
+      "22aad94d9108270fcaa8725223b7bec251165147e3b580ebac29eef129019371": 5109,
+      "324ac94347819aac207ce7c5affcb36a2e0b865e002d02384953312dc210dfa1": 4631,
+      "38cbadd596a0d6c3c2d3a24ecba91356b3bc6895c82d461601faaa504b744cdb": 4670,
+      "3973c004bf206ce292d19c694d20f1f6bc6d35c0a3f36eb32d5887916bcbb985": 4978,
+      "3a836868545b44fe8f19b877bf0542f10a30b3ce75c48857ef7a9a0833a5c120": 4566,
+      "3b1709590935d1417a63115379c291a9daf470314d39f7e43a5233749503ce9d": 4681,
+      "3e8d86be5aa574cd0d37e0543e893043a8bb631891b7824382c23ca8c9e0120c": 4670,
+      "4504883ecfdc6dff9a6d8b9e09c17138799e5f675bcf9537ea2f34214640b299": 4892,
+      "4522317cc0c4d0d8fb6e5db6c128856607b51b688684853177da59d36850bb97": 4814,
+      "495d2d62ba6d61ce99ba35ef1edab44467c65c68066a169bcb817c1723defffb": 4846,
+      "4e8a07c67d37f7657f6e4cac07940ad127b43c28310e429b1356684370add43a": 4743,
+      "4fabe9479007641894f4275962f95e83e9b0b036bfe76be9afd9f238a9627a07": 4774,
+      "53984a3d2a40c391fd85fb55147f7e6c6657d5cd06471e6005cd632f53782f5e": 4696,
+      "6c09fbd38561057efefccfd2a30a198bdd7852826e56f551bdaf6418e53b5466": 5090,
+      "6e1838e31fac82bcabbbe3228b4a4ff3e5310af55a1ababfd112991bdb22dbd8": 4899,
+      "6e48551d43520a2603cc721e77f36cde9b6d12cd3a4114ed6ea81af9ed6fea1d": 4880,
+      "705ecf631ee33d3550faa42de066fb154650bf37e243abf613fc1d24d3a4ad7b": 4592,
+      "7219025460c26414f709c5d35045769853529060e9b4a128c85f3d8de38bbf0c": 4870,
+      "73e41abb6ec49240202b277cb4cf804d80e4347d1849338757947d1009303f6b": 4793,
+      "774176cf313c6c8ecb8eac0aa3d6e9cc449d4cd3a7f912d08dc178f833854470": 5042,
+      "7ab5f9119a41de23d9f8df0d4fc944db260048d2b4b327014c97bde536be4e7b": 4696,
+      "7b463e0854e29c28c45b4a80749ef8a8d432e9c81288ca7dd023e933a44c88ec": 4805,
+      "7b4c58fb3e9d5f24f1dc1d17de88a7abfdd96af173fd2f3b77ea771f99d6982e": 5128,
+      "7ea59e520a8279838b8f3b4bad648e433b75a887cb20cf1688391a90ad4a1db0": 4790,
+      "93eb0a184923f4832cbb41783e07e4eea897e6a9fa5373f4d51cf24d42e3cc10": 4837,
+      "9cd822610c144343fd8f04ddbde17c4f146fa058a6c64ee9f15608acf721a06b": 4997,
+      "9e80dc99053f9665621a57843992a9968c58d11ac051b1c32c1c0bfad7ad559a": 5115,
+      "9f288fe25dd2c9638b006ca46256828d855c43e4d5e70f20048802afc1b29784": 4809,
+      "a0c411d2e01d79703dd4928f37a5f0e1c89d3bab446b910889a5b598847ba7be": 5078,
+      "a51de235e5745ed48f0a11808d16ca9c80c2341ad78c12db2a7fe09de595e22b": 4762,
+      "a69bc5b4b10e8ffc5a9e5eb8b11778f5c5206c5486cce6e3d30fd520f3f46183": 4634,
+      "a96978f20e9395054c4d6dfb708bd603e81ebb5827ded318179a31286b504dc1": 4786,
+      "b18db2da34f6384e4e0de065e7d6d0088c4df245fdc0502b56010f47a19b2813": 4663,
+      "bc4540f330de95fdc46683d5e24fb95401d5fa10819df31c76a2ed48d0219263": 4743,
+      "c7160808e1ad5666a9164593c2247e1f9b2108454f1dcab45177e81037a82508": 4635,
+      "ca5ee36b0bbbb52997dd29d5e6c850a131fad8a9b9879b94db2c3b9df63e1663": 4810,
+      "d086534574247245193ff2c9eaa212744093a1062807581407541f88402ff881": 5038,
+      "d1cde22acbbc16051f8b6609b8c9d912e6b32471a71b4a294de59c73e5e48bbe": 5156,
+      "dbbfb3be6391bed768994a44c687ad8fbe3fe9264341e0d0482afdfc70c350e2": 4646,
+      "e8727339088f822766c7b24d959d513672e8628e387d48958b5235986bc4ac3f": 4645,
+      "f4fd4b0b86ba1609624860436e7e03f626c40168a747d8a09e9d915481c93273": 5037,
+      "f7fd7493e852aef26b78646e93948b1cd1a71354c1e0316a9de5a9e4dad68260": 4860,
+      "fc5864b1b3a2d5befa1b684cacecfb0c563c1fcbb0eae4440e9ba28c4479dbef": 5187
+    },
+    "methods": {
+      "astra": {
+        "HOLD": 416,
+        "NO": 40,
+        "YES": 312,
+        "nonnearest_on_YES": 30
+      },
+      "centered": {
+        "NO": 168,
+        "YES": 600,
+        "nonnearest_on_YES": 0
+      },
+      "patch": {
+        "HOLD": 416,
+        "NO": 40,
+        "YES": 312,
+        "nonnearest_on_YES": 30
+      },
+      "series": {
+        "HOLD": 47,
+        "NO": 168,
+        "YES": 553,
+        "nonnearest_on_YES": 0
+      },
+      "wide": {
+        "HOLD": 270,
+        "NO": 87,
+        "YES": 411,
+        "nonnearest_on_YES": 0
+      }
+    },
+    "paired": {
+      "HOLD_YES": 47,
+      "NO_NO": 168,
+      "YES_YES": 553
+    },
+    "referee_sha256": "a8a8bcd73760135ea627fabc7e8c9979853e62ae1e61ce770d7279d67236f97a",
+    "to_method": "centered"
+  },
+  "fourth": {
+    "count": 768,
+    "counts": {
+      "NO": 368,
+      "YES": 400,
+      "nonzero_exact": 64,
+      "ties": 2048,
+      "zero": 32
+    },
+    "from_method": "wide",
+    "gap_exponents": {},
+    "methods": {
+      "astra": {
+        "HOLD": 459,
+        "NO": 32,
+        "YES": 277,
+        "nonnearest_on_YES": 15
+      },
+      "compact": {
+        "HOLD": 451,
+        "NO": 32,
+        "YES": 285,
+        "nonnearest_on_YES": 15
+      },
+      "direct": {
+        "HOLD": 451,
+        "NO": 32,
+        "YES": 285,
+        "nonnearest_on_YES": 15
+      },
+      "fixed": {
+        "HOLD": 451,
+        "NO": 32,
+        "YES": 285,
+        "nonnearest_on_YES": 15
+      },
+      "limbs": {
+        "HOLD": 384,
+        "NO": 48,
+        "YES": 336,
+        "nonnearest_on_YES": 0
+      },
+      "no_geo": {
+        "HOLD": 384,
+        "NO": 48,
+        "YES": 336,
+        "nonnearest_on_YES": 0
+      },
+      "patch": {
+        "HOLD": 456,
+        "NO": 32,
+        "YES": 280,
+        "nonnearest_on_YES": 15
+      },
+      "polar": {
+        "HOLD": 128,
+        "NO": 304,
+        "YES": 336,
+        "nonnearest_on_YES": 0
+      },
+      "series": {
+        "NO": 368,
+        "YES": 400,
+        "nonnearest_on_YES": 0
+      },
+      "wide": {
+        "HOLD": 92,
+        "NO": 322,
+        "YES": 354,
+        "nonnearest_on_YES": 0
+      }
+    },
+    "paired": {
+      "HOLD_NO": 46,
+      "HOLD_YES": 46,
+      "NO_NO": 322,
+      "YES_YES": 354
+    },
+    "referee_sha256": "aa2a26faf6d60d6e23a60042853f171246ef41808decfb76ba60e9485d519a2e",
+    "to_method": "series"
+  }
+}

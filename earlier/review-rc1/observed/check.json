@@ -1,0 +1,65 @@
+{
+  "accurate_false_proxy": 36,
+  "by_family": {
+    "max accurate possible": 1476,
+    "max refused possible": 576,
+    "max wrong possible": 252,
+    "tail accurate possible": 108,
+    "tail refused excluded": 312,
+    "tail refused possible": 120,
+    "tail wrong excluded": 648,
+    "tail wrong possible": 216
+  },
+  "distinct_stored_inputs": 570,
+  "fallback_on_to_off": {
+    "accurate -> accurate": 630,
+    "accurate -> refused": 324,
+    "refused -> refused": 216,
+    "wrong -> refused": 252,
+    "wrong -> wrong": 432
+  },
+  "fixture28": {
+    "delivered": "4878899596318037/4503599627370496",
+    "proxy": "4878899596318037/4503599627370496",
+    "radius": "562949953421321/5070602400912917605986812821504",
+    "ratio": "422550200076076091865598787584/562949953421321",
+    "ratio_floor": 750599937895070,
+    "target": "1"
+  },
+  "inferred_negative_zero_underbounds": 36,
+  "intersection": 0,
+  "nonzero_tails": {
+    "181439/256": {
+      "center_units": 0,
+      "radius_units": 0,
+      "refused": 0,
+      "wrong": 432
+    },
+    "712": {
+      "center_units": 0,
+      "radius_units": 0,
+      "refused": 0,
+      "wrong": 432
+    },
+    "90719/128": {
+      "center_units": 24328925257086,
+      "radius_units": 11,
+      "refused": 432,
+      "wrong": 0
+    }
+  },
+  "offline_pairs_with_radius": 2748,
+  "offline_worst_percent": 0.555751885877617,
+  "paired_differences": 0,
+  "raw_sha256": "8180489322b4b53bf5d5e9bf06b88b9e4fc9c371c9ab6d0bc4e6b3339cd72a66",
+  "register_sha256": "8565366983ecf794b6cfc2bbbe95cd60c2ea9c10fe41e338b4131bff494c6d69",
+  "rows": 3708,
+  "totals": {
+    "accurate": 1584,
+    "false_proxy": 1152,
+    "refused": 1008,
+    "representable": 2748,
+    "reversed": 288,
+    "wrong": 1116
+  }
+}

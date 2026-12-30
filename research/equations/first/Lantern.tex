@@ -1,0 +1,129 @@
+% XeLaTeX twice. IBM Plex Sans, Lora and Latin Modern Math.
+\documentclass{article}
+\usepackage[paperwidth=800pt,paperheight=800pt,margin=0pt]{geometry}
+\usepackage{amsmath,tikz,fontspec,unicode-math}
+\setmainfont{IBM Plex Sans}
+\newfontfamily\display{Lora}
+\setmathfont{Latin Modern Math}
+\definecolor{nav}{HTML}{121F2A}
+\definecolor{green}{HTML}{005B50}
+\definecolor{jade}{HTML}{047266}
+\definecolor{light}{HTML}{E3F1EC}
+\definecolor{rust}{HTML}{A54318}
+\definecolor{paper}{HTML}{FFFCF5}
+\definecolor{line}{HTML}{A9BCB6}
+\definecolor{mute}{HTML}{405563}
+\definecolor{sun}{HTML}{C58226}
+\definecolor{pale}{HTML}{F5EADA}
+\pagecolor{paper}\color{nav}
+\pagestyle{empty}\pagestyle{empty}\setlength{\parindent}{0pt}
+\newcommand{\N}[1]{\left\lVert#1\right\rVert}
+\newcommand{\B}{\mathcal{B}}
+\newcommand{\bs}{\bar N}
+\newcommand{\bd}{\bar D}
+\newcommand{\Lft}[5]{\node[anchor=west,text=#4,font=\fontsize{#3}{#3}\selectfont] at (#1,#2) {#5};}
+\newcommand{\Rgt}[5]{\node[anchor=east,text=#4,font=\fontsize{#3}{#3}\selectfont] at (#1,#2) {#5};}
+\newcommand{\Ctr}[5]{\node[text=#4,font=\fontsize{#3}{#3}\selectfont] at (#1,#2) {#5};}
+\newcommand{\eq}[5]{\Ctr{#1}{#2}{#3}{#4}{$\displaystyle #5$}}
+\newcommand{\ruleat}[1]{\draw[line,line width=.65pt] (36,#1)--(764,#1);}
+\newcommand{\smallcap}[1]{{\bfseries\addfontfeatures{LetterSpace=9}#1}}
+\newcommand{\displaytype}[1]{{\display\bfseries #1}}
+\newcommand{\heading}[3]{
+ \Lft{36}{29}{12}{green}{\smallcap{PROJECT LANTERN}}
+ \Rgt{764}{29}{11.5}{green}{\smallcap{CONSTELLATION CREW}\quad / \quad #1}
+ \draw[green,line width=1.1pt] (36,46)--(764,46);
+ \Lft{35}{79}{32}{nav}{\displaytype{#2}}
+ \Lft{36}{112}{15.3}{mute}{#3}
+}
+\newcommand{\sect}[3]{\Lft{36}{#1}{14}{rust}{\smallcap{#2}}\Lft{67}{#1}{17}{green}{\bfseries #3}}
+\newcommand{\base}[2]{\ruleat{753}\Lft{36}{775}{12.1}{mute}{#1}\Rgt{764}{775}{11.4}{green}{\smallcap{#2}}}
+\begin{document}
+\null
+\begin{tikzpicture}[remember picture,overlay,shift={(current page.north west)},x=1pt,y=-1pt,every node/.style={inner sep=0pt,outer sep=0pt}]
+\heading{01\enspace / \enspace 03}{When can attention stop reading?}{A four-corner certificate for the final rounded vector. The same tail mass enters both sums.}
+\fill[green] (36,137) rectangle (764,239);
+\Ctr{400}{160}{12.5}{white}{\smallcap{RELATIVE ERROR}\quad\textbullet\quad $y=N/D$ \qquad $D>0$ \qquad $z\ne 0$ \qquad $\N{\cdot}=\N{\cdot}_2$}
+\eq{400}{202}{23.4}{white}{\N{y-z}\le\tfrac{1}{10}\N{y}\quad\Longleftrightarrow\quad\N{99N-100Dz}\le 10D\N{z}}
+\sect{266}{01}{Keep the shared mass in the enclosure}
+\Lft{36}{295}{15}{nav}{Let $N$ be the weighted value sum, $D$ the weight sum and $z$ the vector sent after all rounding.}
+\eq{400}{329}{18.1}{nav}{N=m(s)+f,\qquad \N{f}\le r(s),\qquad D=\bd+s+e,\qquad |e|\le E_D}
+\fill[light] (36,353) rectangle (764,380);
+\Lft{49}{366}{12}{green}{\smallcap{ROUTE}}
+\Ctr{241}{366}{12}{green}{\smallcap{MASS RANGE}}
+\Ctr{453}{366}{12}{green}{\smallcap{CENTER}\enspace $m(s)$}
+\Ctr{659}{366}{12}{green}{\smallcap{RADIUS}\enspace $r(s)$}
+\Lft{49}{401}{16.5}{nav}{$\B_0$}
+\eq{241}{401}{16.8}{nav}{0\le s\le R^+}
+\eq{453}{401}{16.8}{nav}{\bs}
+\eq{659}{401}{16.8}{nav}{E+s\,v_*}
+\ruleat{422}
+\Lft{49}{443}{16.5}{nav}{$\B_8$}
+\eq{241}{443}{16.8}{nav}{-h_8\le s\le h_8}
+\eq{453}{443}{16.8}{nav}{\bs+s\,c_v}
+\eq{659}{443}{16.8}{nav}{E+V_8^+}
+\ruleat{464}
+\sect{491}{02}{Test both mass endpoints against both denominator errors}
+\Lft{36}{520}{15}{nav}{Require $\bd+s_{\min}-E_D>0$. At each $s\in\{s_{\min},s_{\max}\}$ and $e\in\{-E_D,E_D\}$, check}
+\fill[light] (36,541) rectangle (764,599);
+\eq{400}{570}{21.5}{green}{\N{99\,m(s)-100D z}+99\,r(s)\ \le\ 10D\N{z}}
+\Lft{36}{621}{14.8}{nav}{The ball adds $99r(s)$ in the worst direction. The remaining gap is convex in $(s,e)$.}
+\Lft{36}{644}{14.8}{nav}{Every corner passing certifies the whole enclosure. Otherwise refine the bounds or read more.}
+\ruleat{665}
+\Lft{36}{688}{12.7}{rust}{\smallcap{WORKED EXAMPLE}\quad $\B_8$}
+\Lft{36}{719}{17.3}{nav}{\bfseries Same output at a 10\% limit}
+\Ctr{482}{695}{26}{rust}{\displaytype{10.43\%}}
+\Ctr{482}{725}{13}{mute}{Separate bounds}
+\draw[line,line width=.65pt] (579,681)--(579,732);
+\Ctr{672}{695}{26}{green}{\displaytype{9.95\%}}
+\Ctr{672}{725}{13}{mute}{Shared mass}
+\base{All error bounds must include arithmetic uncertainty. Return zero only with proof of zero.}{EXACT TEST}
+\end{tikzpicture}
+\newpage\null
+\begin{tikzpicture}[remember picture,overlay,shift={(current page.north west)},x=1pt,y=-1pt,every node/.style={inner sep=0pt,outer sep=0pt}]
+\heading{02\enspace / \enspace 03}{One weight, two linked sums}{A two-coordinate example for $\B_8$. The omitted values are all $c_v=(0,1)$ and only the tail mass varies.}
+\fill[light] (36,133) rectangle (764,202);
+\eq{400}{167}{18}{green}{N(s)=(\tfrac12,\tfrac12+s),\quad D(s)=1+s,\quad |s|\le\tfrac1{11},\quad z=(\tfrac12,\tfrac12)}
+\sect{227}{01}{Hold the delivered vector fixed}
+\Lft{36}{256}{15}{nav}{Set $E=E_D=V_8^+=0$. Bounding the residual above and $\N{N}$ below gives}
+\eq{400}{294}{19}{rust}{\B_8(z)=\frac{h_8\N{c_v-z}}{\N{\bs}-h_8\N{c_v}}=\frac{1}{11-\sqrt{2}}\ \approx\ 10.43\%}
+\Lft{36}{332}{15}{nav}{Keeping the same $s$ in both sums makes the negative endpoint the worst case.}
+\eq{400}{371}{19}{green}{\max_{|s|\le1/11}\frac{\N{y(s)-z}}{\N{y(s)}}=\max_{|s|\le1/11}\frac{|s|}{\sqrt{(1+s)^2+s^2}}=\frac{1}{\sqrt{101}}\ \approx\ 9.95\%}
+\ruleat{409}
+\sect{433}{02}{If the output can change, choose a better center}
+\Lft{36}{462}{15}{nav}{Every feasible $y(s)$ lies on the segment between $y_-$ and $y_+$. Write $b_\pm=\N{y_\pm}$.}
+\eq{400}{499}{18.2}{nav}{y_-=\left(\tfrac{11}{20},\tfrac{9}{20}\right),\qquad y_+=\left(\tfrac{11}{24},\tfrac{13}{24}\right),\qquad z_*=\frac{b_+y_-+b_-y_+}{b_++b_-}}
+\Lft{36}{536}{15}{nav}{The best real center balances both relative errors. Round once to BF16 and check both ends again.}
+\fill[light] (36,558) rectangle (764,658);
+\draw[line,line width=.75pt] (396,572)--(396,645);
+\Ctr{216}{581}{12.5}{green}{\smallcap{BEST REAL VECTOR}}
+\eq{216}{621}{18.8}{green}{\frac{\N{y_+-y_-}}{b_++b_-}\approx 9.13\%}
+\Ctr{580}{581}{12.5}{green}{\smallcap{BEST BF16 PAIR}}
+\eq{580}{621}{18.5}{green}{\left(\tfrac{129}{256},\tfrac{127}{256}\right)\ \longrightarrow\ 9.17\%}
+\Lft{36}{685}{14.8}{nav}{At $y_-$, the 10\% test confines both coordinates to $[3/8,5/8]$. This leaves 97 BF16 values per axis.}
+\Lft{36}{710}{14.8}{nav}{Of 9,409 pairs, 78 pass. One minimizes the worst error, exactly $59/(64\sqrt{101})$.}
+\base{Percentages are rounded for display. All decisions use the exact limit $1/10$.}{WORKED EXAMPLE}
+\end{tikzpicture}
+\newpage\null
+\begin{tikzpicture}[remember picture,overlay,shift={(current page.north west)},x=1pt,y=-1pt,every node/.style={inner sep=0pt,outer sep=0pt}]
+\heading{03\enspace / \enspace 03}{How to bound the unread values}{Use the same retained set and score intervals. Bound the numerator before applying the four checks.}
+\sect{152}{01}{Center each omitted weight in its interval}
+\Lft{36}{181}{15}{nav}{For each omitted row $i\in T$, bound its unnormalized attention weight $w_i$ and value vector $v_i$.}
+\eq{400}{223}{18.4}{nav}{0\le l_i\le w_i\le u_i,\qquad a_i=\frac{l_i+u_i}{2},\qquad h_i=\frac{u_i-l_i}{2},\qquad d_i\ge\N{v_i-c_v}}
+\Lft{36}{263}{15}{nav}{Let $(D_R,N_R)$ be the retained sums. Approximate the midpoint sums with certified errors.}
+\eq{400}{298}{17.5}{nav}{\left|\bd-D_R-\sum\nolimits_{i\in T} a_i\right|\le E_D,\qquad\left\lVert\bs-N_R-\sum\nolimits_{i\in T} a_i v_i\right\rVert\le E}
+\Lft{36}{340}{14.6}{mute}{Use cached summaries if available. Include their errors in $E$. Computing the exact sum may require a read.}
+\ruleat{361}
+\sect{386}{02}{Charge the uncertainty left after centering}
+\eq{400}{426}{18}{nav}{s=\sum_{i\in T}(w_i-a_i),\qquad |s|\le h=\sum_{i\in T} h_i,\qquad D=\bd+s+e,\quad |e|\le E_D}
+\fill[light] (36,460) rectangle (764,524);
+\eq{400}{492}{18.6}{green}{\N{N-\bs-s c_v}\ \le\ E+\left\lVert\sum\nolimits_{i\in T}(w_i-a_i)(v_i-c_v)\right\rVert\ \le\ E+\sum\nolimits_{i\in T}h_i d_i}
+\Lft{36}{547}{15}{nav}{Use $h$ and $\sum_i h_i d_i$ in the $\B_8$ row on page 1. The new center can also change $E$ and $z$.}
+\Lft{36}{571}{15}{nav}{When the weights are known exactly, every $h_i$ vanishes. Any uncertainty in the values still costs $E$.}
+\ruleat{592}
+\sect{616}{03}{Check the returned vector without square roots}
+\eq{400}{654}{17.7}{nav}{X=\N{99m(s)-100D z}^2,\qquad Y=(99r(s))^2,\qquad H=100D^2\N z^2-X-Y}
+\eq{400}{696}{20.4}{green}{\boxed{\ H\ge0\quad\text{and}\quad H^2\ge 4XY\ }}
+\Lft{36}{731}{14.5}{nav}{Check the sign before squaring. Use exact arithmetic or outward bounds. Refine if a comparison is uncertain.}
+\base{The bounds assume a common scale and a disjoint partition of the same stored keys and values.}{IMPLEMENTATION}
+\end{tikzpicture}
+\end{document}

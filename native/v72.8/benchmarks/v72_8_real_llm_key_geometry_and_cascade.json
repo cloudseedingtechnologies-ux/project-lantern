@@ -1,0 +1,18 @@
+{
+  "diagnostic": "Project Lantern V72.8 — Real-LLM Key Geometry Overshoot & Certified K2/K4/K8 Cascade (626 heads)",
+  "head_page_pairs": 64992,
+  "overshoot_logits": {
+    "page_aabb": {"p50": 22.205405, "p90": 37.347327, "p99": 75.600351},
+    "page_ball": {"p50": 25.575547, "p90": 199.840681, "p99": 1004.671174},
+    "per_token_k2": {"p50": 7.055953, "p90": 13.825142, "p99": 24.210795},
+    "per_token_k4": {"p50": 1.763988, "p90": 3.456285, "p99": 6.052699},
+    "per_token_k8": {"p50": 0.110249, "p90": 0.216018, "p99": 0.378294}
+  },
+  "modes": [
+    {"name":"K2_Shadow_Plus_C2V","k_index_bytes_per_page":2436,"heads_certified":626,"heads_total":626,"sound_violations":0,"v_pages_opened":50087,"pages_available":64992,"v_pages_opened_pct":77.066408,"v_pages_opened_32k_pct":73.206314,"k_promo_pages":0,"k_exact_pages":50087,"total_byte_reduction_pct":15.494846,"total_byte_reduction_32k_pct":19.357241,"max_rel_err":0.031820},
+    {"name":"K4_Shadow_Plus_C2V","k_index_bytes_per_page":4484,"heads_certified":626,"heads_total":626,"sound_violations":0,"v_pages_opened":24231,"pages_available":64992,"v_pages_opened_pct":37.283050,"v_pages_opened_32k_pct":30.664062,"k_promo_pages":0,"k_exact_pages":24231,"total_byte_reduction_pct":49.018113,"total_byte_reduction_32k_pct":55.645063,"max_rel_err":0.022959},
+    {"name":"K8_Shadow_Plus_C2V","k_index_bytes_per_page":8580,"heads_certified":626,"heads_total":626,"sound_violations":0,"v_pages_opened":14213,"pages_available":64992,"v_pages_opened_pct":21.868845,"v_pages_opened_32k_pct":16.641422,"k_promo_pages":0,"k_exact_pages":14213,"total_byte_reduction_pct":51.931441,"total_byte_reduction_32k_pct":57.167517,"max_rel_err":0.041389},
+    {"name":"Cascade_K2_to_K4_to_V","k_index_bytes_per_page":2436,"heads_certified":626,"heads_total":626,"sound_violations":0,"v_pages_opened":49655,"pages_available":64992,"v_pages_opened_pct":76.401711,"v_pages_opened_32k_pct":72.165976,"k_promo_pages":520,"k_exact_pages":49655,"total_byte_reduction_pct":16.059361,"total_byte_reduction_32k_pct":20.234546,"max_rel_err":0.033404},
+    {"name":"Progressive_K4_K8_Vonly","k_index_bytes_per_page":4484,"heads_certified":626,"heads_total":626,"sound_violations":0,"v_pages_opened":17230,"pages_available":64992,"v_pages_opened_pct":26.510955,"v_pages_opened_32k_pct":20.671237,"k_promo_pages":33616,"k_exact_pages":3547,"total_byte_reduction_pct":63.847014,"total_byte_reduction_32k_pct":68.438463,"max_rel_err":0.029222}
+  ]
+}

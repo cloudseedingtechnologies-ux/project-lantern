@@ -1,0 +1,72 @@
+[
+  {
+    "pages": 8,
+    "tau": 32,
+    "cone_checks": 8,
+    "pass_box": true,
+    "margin": 0
+  },
+  {
+    "pages": 8,
+    "tau": 31,
+    "cone_checks": 1,
+    "pass_box": false,
+    "margin": -63
+  },
+  {
+    "pages": 64,
+    "tau": 2048,
+    "cone_checks": 64,
+    "pass_box": true,
+    "margin": 0
+  },
+  {
+    "pages": 64,
+    "tau": 2047,
+    "cone_checks": 1,
+    "pass_box": false,
+    "margin": -4095
+  },
+  {
+    "pages": 512,
+    "tau": 131072,
+    "cone_checks": 512,
+    "pass_box": true,
+    "margin": 0
+  },
+  {
+    "pages": 512,
+    "tau": 131071,
+    "cone_checks": 1,
+    "pass_box": false,
+    "margin": -262143
+  },
+  {
+    "pages": 4096,
+    "tau": 8388608,
+    "cone_checks": 4096,
+    "pass_box": true,
+    "margin": 0
+  },
+  {
+    "pages": 4096,
+    "tau": 8388607,
+    "cone_checks": 1,
+    "pass_box": false,
+    "margin": -16777215
+  },
+  {
+    "pages": 65536,
+    "tau": 2147483648,
+    "cone_checks": 65536,
+    "pass_box": true,
+    "margin": 0
+  },
+  {
+    "pages": 65536,
+    "tau": 2147483647,
+    "cone_checks": 1,
+    "pass_box": false,
+    "margin": -4294967295
+  }
+]

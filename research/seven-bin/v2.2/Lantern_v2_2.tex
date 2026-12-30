@@ -1,0 +1,330 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.7in,paperheight=10.45in,top=.87in,bottom=.86in,left=.72in,right=.72in,headheight=16pt,headsep=15pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{navy}{HTML}{162B3A}
+\definecolor{dim}{HTML}{496271}
+\definecolor{light}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Certified compression of attention moments},pdfauthor={Constellation Crew}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{teal}PROJECT LANTERN\enspace / \enspace V2.2}
+\fancyhead[R]{\sffamily\footnotesize\color{dim}THEORY NOTE\enspace / \enspace 27 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{dim}CONSTELLATION CREW\enspace / \enspace Research draft\enspace / \enspace Real V72 HOLD}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.38pt}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries #1}\par\vspace{1pt}{\color{navy}\sffamily\fontsize{22}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sshead}[1]{\par\vspace{5pt}{\color{teal}\sffamily\large\bfseries #1}\par\nobreak}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\R}{\mathbb R}\newcommand{\F}{\mathcal F}
+\newcommand{\haty}{\widehat y}\newcommand{\hatN}{\widehat N}\newcommand{\hatD}{\widehat D}
+\newcommand{\Prob}{\mathbb P}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\smin}{\operatorname{dist}}
+\newcommand{\bfmt}{\mathrm{BF16}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{navy}
+\newcommand{\bb}{\overline}
+\newcommand{\RN}{\operatorname{RN}}
+\newcommand{\vv}{\bar v}
+\newcommand{\ga}{\gamma}
+\newcommand{\cb}{\mathcal B}
+\newcommand{\pp}{\mathcal P}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\op}{\mathrm{op}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\comp}{\mathcal C}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\hd{01 \quad RESULTS}{Certified compression of attention moments}
+For one attention head we want a small, reusable state, including the evidence needed to accept its output. For every query the target is
+\[
+ w_i=e^{s_i},\qquad y=\frac{\sum_i w_iv_i}{\sum_i w_i},\qquad
+ z\in{\rm BF16}^{64},\qquad \boxed{100\norm{z-y}^2\le\norm y^2}.
+\]
+The norm is Euclidean. Zero requires an exact zero. We give credit only to a pass on the delivered vector. Every reported test uses signed values.
+
+\highlight{\textbf{The most useful change was to the error bound.} On 1,728 synthetic calls, D64 certified 1,343 outputs. Its predecessor J64 certified 1,233. All 1,728 pairs had identical BF16 coordinates. The extra 110 passes came from tracking the directions the query actually used. The dense checker found zero incorrect passes.}
+
+\sshead{What the larger state buys}
+\begingroup\small
+\renewcommand{\arraystretch}{1.19}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Method & Scalar entries & Initial & Mixed & Wide & Total \\
+& & /864 & /432 & /432 & /1,728 \\ \midrule
+E63 & 87,211 & 546 & 244 & 268 & 1,058\\
+E64 & 146,686 & 580 & 263 & 280 & 1,123\\
+J64 & 425,146 & 697 & 257 & 279 & 1,233\\
+D63 & 302,231 & 659 & 270 & 299 & 1,228\\
+\textbf{D64} & \textbf{480,656} & \textbf{725} & \textbf{298} & \textbf{320} & \textbf{1,343}\\
+D66 & 1,063,511 & 732 & 307 & 331 & 1,370\\
+\bottomrule
+\end{tabular*}\endgroup
+
+E uses an affine residual. J adds a convexity bound for mixtures of signed axes. D tightens that same bound by axis. The two digits give polynomial degrees on the three-coordinate core and on its interaction with the remaining 61 coordinates. All fields are explained on pages 2--6. D64 is the suggested research configuration. D66 more than doubles its state for 27 additional passes.
+
+\sshead{Where flat inference stands}
+The proof gives constant work in history length $n$ under explicit conditions for a single head, with fixed dimensions and exact real operations. A four-token collision rules out universal delivery from this state. The strongest run still deferred 358 calls. Of those, 308 candidate vectors were accurate and 50 were wrong.
+
+These are exploratory, correlated tests. D was developed after inspecting J on both batches. They provide no estimate of a deployed model's acceptance probability. No speed, byte reduction or end-to-end model claim follows.
+
+\newpage
+\hd{02 \quad REPRESENTATION}{What survives compression}
+Take any fixed orthogonal change of key and query coordinates. In this basis write $s_i=t_i+\delta_i$ with
+\[
+ t_i=\langle x,a_i\rangle,\quad a_i\in\R^r,\quad |t_i|\le T,\qquad
+ \delta_i=\langle d,b_i\rangle/4,\quad \norm{b_i}_1\le4,\quad \norm d_\infty\le h\le1.
+\]
+Here $r=3$ and $b_i\in\R^{61}$. One can rescale the radius 4. Bounds must follow from the data contract or a maintained enclosure. A global common score shift cancels. The projection stays fixed while the stream grows.
+
+\sshead{A structured low-rank approximation}
+A degree-$m$ scalar polynomial of a dot product in 64 dimensions uses up to $\binom{64+m}m$ symmetric monomials. Instead store contractions of key tensor modes into a fixed rank-$r$ subspace. In the lifted branch the proxy has form
+\[
+ q_i=\alpha p_6(t_i)+p_\ell(t_i)\langle f(b_i),u(d)\rangle .
+\]
+Here $f$ is fixed at append and $u$ is evaluated at query. In particular D uses $\alpha=1$. For multi-indices $\nu\in\mathbb N_0^r$, let $A_i^\nu=\prod_j a_{ij}^{\nu_j}$ and $W_i=(1,v_i)$. The numerator and mass use
+\[
+ \sum_i A_i^\nu W_i\quad (|\nu|\le6),\qquad
+ \sum_i A_i^\nu f(b_i)\otimes W_i\quad (|\nu|\le\ell).
+\]
+The multinomial theorem gives the query coefficients. This is low rank in the repeated key modes, with one additional feature mode. The nonlinear residual lift changes the kernel. It does not require the full key matrix to be rank three.
+
+\sshead{A scalar error polynomial is cheaper}
+Let $p_i=p_6(t_i)>0$. We will establish $|w_i-q_i|\le p_i c_i$ and need upper bounds $B_1,B_2$ on $\sum_i p_i c_i,\sum_i p_i^2 c_i^2$. These use scalar moments through degree 12 in only three dimensions, hence just $\binom{15}{3}=455$ monomials per multiplier. The query never forms a degree-12 value tensor.
+
+\highlight{\textbf{What is compressed.} The fully populated 64-dimensional degree-six bank has $65\binom{70}6=8{,}522{,}539{,}025$ scalar entries for mass and signed values. D64 uses 480,656 entries including its certificate. They represent different kernels. This comparison measures the cost of moment representations.}
+
+\newpage
+\hd{03 \quad THE POLYNOMIAL}{Certifying the entire interval}
+We use coefficients over $2^{32}$. Write $e_m$ for a proved upper bound on $|p_m(t)e^{-t}-1|$ on $[-T,T]$, and $L_m=1-e_m$, $U_m=1+e_m$. The bounds below are exact terminating decimals.
+\begin{center}\small
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$T$ & $e_2$ & $e_3$ & $e_4$ & $e_5$ & $e_6$\\\midrule
+1 & .03974013 & .00500389 & .00050305 & .00004210 & .00000302\\
+2 & .27047197 & .07086758 & .01449613 & .00245646 & .00035563\\
+\bottomrule
+\end{tabular}
+\end{center}
+For example, on $[-2,2]$ the ascending quartic numerator coefficients are
+\[
+ (4232959995,\ 4246866032,\ 2319849887,\ 856159879,\ 151271137).
+\]
+All ten arrays, root brackets, and rational lower and upper certificates are in \texttt{poly.json}. The script brackets $m$ distinct roots of $p'_m-p_m$ by strict signs, exhausting this degree-$m$ polynomial. Interval Horner evaluation and rational exponential enclosures at the root intervals and endpoints prove the bounds. The fit itself is never trusted.
+
+\sshead{Why degree four matters on the wider interval}
+The five cubic extrema alternate with magnitude at least $0.070867576499062$. A cubic with uniformly smaller relative error would differ from it with alternating signs at five points and hence have four distinct roots. This contradicts its degree. This also applies after constant rescaling.
+
+For a positive polynomial proxy, let $l,u$ be the actual extrema of $pe^{-t}$. The best rescaled kernel deviation is $e=(u-l)/(u+l)$. With one nonzero scalar value among arbitrarily many zeros, the ratio of proxy output to true output approaches $u/l$ or $l/u$ by interchanging the two score extrema. A single fixed output multiplier must incur worst-case relative error at least
+\[
+ \min_{\beta}\max\{|1-\beta u/l|,|1-\beta l/u|\}
+ =\frac{2e}{1+e^2}.
+\]
+For a cubic this exceeds 14\%. The claim is restricted to this fixed multiplier and unrounded proxy. A quartic gives an upper bound below 3\% before rounding on the nonnegative cone by the same ratio bound applied componentwise. Signed values require further work.
+
+\sshead{Why two nonnegative streams do not settle it}
+For scores $(1,-1)$ and values $(1/8,-1)$, the v2.1 scaled quadratic yields BF16 magnitudes $223/2048$ and $65/512$. Each is within 10\%. Their difference $-37/2048$ misses $(e^2-8)/(8(e^2+1))$ by $98.46\%$. We test the combined signed vector.
+
+\newpage
+\hd{04 \quad THE RESIDUAL}{A controlled nonlinear correction}
+Define signed axes $j=(k,\pm)$, $\lambda_{ij}=(\pm b_{ik})_+/4$ and $d_j=\pm d_k$ with the same choice of sign. Put unused mass at zero. Then $\sum_j\lambda_{ij}\le1$ and $\delta_i=\sum_j\lambda_{ij}d_j$. For $A(u)=e^u-1-u$, convexity gives
+\[
+ 0\le A(\delta_i)\le J_i:=\sum_j\lambda_{ij}A(d_j)
+ \le \tfrac14\norm{b_i}_1 A(h).
+\]
+If $b_i=0$ or $b_i=\pm4e_k$, call the row pure. Then $A(\delta_i)=J_i$ exactly. For a mixed row the midpoint of $[0,J_i]$ has worst error at most $J_i/2$. Accordingly take
+\[
+ \theta_i=\begin{cases}1&\text{pure},\\1/2&\text{mixed},\end{cases}\qquad
+ k_i=\begin{cases}0&\text{pure},\\\norm{b_i}_1&\text{mixed}.\end{cases}
+\]
+The letter $k_i$ here records mixed mass. Keys on these pages are $(a_i,b_i)$.
+
+\sshead{The J and D candidates}
+Evaluate downward estimates $\widetilde A_j$ with $0\le A(d_j)-\widetilde A_j\le\omega=2/2^{20}$. Define
+\[
+ \psi_i=\delta_i+\theta_i J_i,\quad
+ \widetilde\psi_i=\delta_i+\theta_i\sum_j\lambda_{ij}\widetilde A_j,\qquad
+ q_i=p_i+p_\ell(t_i)\widetilde\psi_i .
+\]
+The features are 61 linear residual coordinates and 122 signed axis masses multiplied by $\theta_i$. Thus only 183 interaction channels are required. Since $|\psi_i|\le e^h-1$ and $|\psi_i-\widetilde\psi_i|\le\omega$, triangular expansion yields
+\[
+ \begin{aligned}
+ |w_i-q_i|
+ &\le e^{t_i}\left[e_6+e_\ell(e^h-1)+U_\ell\omega+
+ \tfrac12\mathbf 1_{\rm mix}J_i\right]\\
+ &\le p_i(a+b k_i),\qquad
+ a=\frac{e_6+e_\ell(e^h-1)+U_\ell\omega}{L_6},\qquad
+ b=\frac{A(h)}{8L_6}.
+ \end{aligned}
+\]
+The expansion first compares $w_i$ with $e^{t_i}(1+\psi_i)$, then replaces the two exponential factors and finally the axis values. J aggregates $B_1=\sum p_i(a+bk_i)$ and $B_2=\sum p_i^2(a+bk_i)^2$ via scalar channels $1,k_i,k_i^2$.
+
+\highlight{\textbf{Why this helps.} Even a large residual is cheap to certify if it lies on one signed axis. Mixing axes introduces the unresolved cross terms. Page 8 shows exactly where that information matters.}
+
+\newpage
+\hd{05 \quad FROM ERROR TO A DECISION}{Charge only the directions used}
+For mixed rows put $m_{ij}=\lambda_{ij}$, and for pure rows put $m_{ij}=0$. Let $u_j$ bound $A(d_j)/(2L_6)$ from above. We use the smaller of $4b$ and $(\widetilde A_j+\omega)/(2L_6)$. Then
+\[
+ |w_i-q_i|\le p_i\Big(a+\sum_jm_{ij}u_j\Big),\qquad \sum_jm_{ij}\le1.
+\]
+With the remaining mass at $u=0$, convexity of the square gives the D bounds
+\[
+ \begin{aligned}
+ B'_1&=a\sum_i p_i+\sum_j u_j\sum_i p_i m_{ij},\\
+ B'_2&=a^2\sum_i p_i^2+\sum_j(2au_j+u_j^2)\sum_i p_i^2m_{ij}.
+ \end{aligned}
+\]
+Use $\min(B_1,B'_1)$ and $\min(B_2,B'_2)$ separately. This cannot lose a J pass. The extra information consists of $122\cdot455=55{,}510$ scalar moments. The vector stays fixed. Below $B_1,B_2$ denote the chosen valid bounds.
+
+\sshead{A variance bound that keeps the signs}
+Let $Q=\sum q_i>0$, $\mu=\sum q_i v_i/Q$, $\vv=n^{-1}\sum v_i$. Maintain $G=n\sum v_iv_i^\top-(\sum v_i)(\sum v_i)^\top$ and $\Lambda\ge\lambda_{\max}(G)$. With $V_\mu$ the matrix of rows $(v_i-\mu)^\top$, one has
+\[
+ V_\mu^\top V_\mu=G/n+n(\vv-\mu)(\vv-\mu)^\top,\qquad
+ H=\Lambda/n+n\norm{\vv-\mu}^2 .
+\]
+For $\Delta_i=w_i-q_i$ the identity $\sum_i q_i(v_i-\mu)=0$ yields
+\[
+ y-\mu=\frac{V_\mu^\top\Delta}{\sum_i w_i},\qquad
+ D_-=Q-B_1>0\quad\Longrightarrow\quad
+ \norm{y-\mu}^2\le R^2=\frac{H B_2}{D_-^2}.
+\]
+The implementation uses the smaller of $\tr G$ and the upward eighth root of $\norm{G^8}_\infty$ (maximum absolute row sum) in scaled integer units. Both dominate the largest eigenvalue of the positive semidefinite $G$.
+
+\highlight{\textbf{Final test.} For $z=\RN_{\rm BF16}(\mu)$ require
+$\norm{99\mu-100z}+99R\le10\norm z$.
+Maximizing the left norm over the entire ball gives this exact ball test. Squaring $\norm{99y-100z}\le10\norm z$ gives $100\norm{y-z}^2\le\norm y^2$. The ball itself can be conservative.}
+
+\newpage
+\hd{06 \quad COST AND A SMALLER ALTERNATIVE}{Counting the state honestly}
+Let $M_j=\binom{3+j}{j}$. Logical counts for one configuration include all proof channels, with the count and value sum shared with the constant monomial. They exclude fixed tables, the basis and temporary workspace.
+\[
+\begin{aligned}
+ S_E(\ell)&=65(M_6+61M_\ell)+2080+M_{12}-M_6,\\
+ S_J(\ell)&=65(M_6+183M_\ell)+2080+3M_{12}-M_6,\\
+ S_D(\ell)&=S_J(\ell)+122M_{12}.
+\end{aligned}
+\]
+Here $2080=64\cdot65/2$ stores a symmetric second moment of values. The term $-M_6$ removes duplicated scalar moments. The Python sweep shares a larger bank, includes scratch and also keeps original rows for validation. Its memory use differs from these counts.
+
+\sshead{E63 for a tighter budget}
+In E use $q_i=\alpha p_i+\delta_i p_\ell(t_i)$. Because
+$0\le e^\delta-1-\delta\le A(h)$ and $p_\ell e^{-t}\in[1-e_\ell,1+e_\ell]$,
+\[
+ l=\frac{1-e_\ell h}{U_6}\le
+ \frac{w_i-\delta_i p_\ell(t_i)}{p_i}
+ \le\frac{e^h-h+e_\ell h}{L_6}=u.
+\]
+Take $\alpha$ as a rounded midpoint and $\gamma=\max(u-\alpha,\alpha-l)$. Now use $B_1=\gamma\sum p_i$, $B_2=\gamma^2\sum p_i^2$ on page 5. E63 uses 87,211 entries. It retained every pass of the fifth-degree affine baseline on the initial batch and added 86. It lost to D64 on all three batches.
+
+\sshead{What is flat}
+At fixed rank, degree and dimensions, append and query require a bounded number of real operations in $n$. The projected read uses only the bank. One may cache the covariance bound until the next append. Reading the raw cache in a fallback costs linear work. At fixed cost per attempt and with dense fallback probability $p_n$, expected work is $\Theta(1+np_n)$.
+
+\highlight{\textbf{Practical constraint.} Raw 64-by-64 KV takes $128n$ scalars. D64 crosses that count only at $n=3{,}756$. Even E63 exceeds the raw scalar count at $n=512$. Wider accumulators, per-append traffic and the cost of the covariance calculation may move an actual crossover substantially. The experiments establish no such crossover.}
+
+\newpage
+\hd{07 \quad A SUFFICIENT THEOREM}{When every prefix can pass}
+There is also an a priori certificate for J64 and D64. Let $\norm{v_i}\le V$, $V>0$, and $k_i\le K$. Use a bound $h$ on the signed axis logits, including those absent from a given row. Set
+\[
+ c=U_6e^h(a+bK)<1,\qquad
+ \rho=1/128,\qquad \norm{z-\mu}\le\rho\norm{\mu}.
+\]
+The rounding premise is checked on the actual cast. We give no automatic relative guarantee for BF16 subnormals. From page 4, $|q_i-w_i|\le c w_i$, so $q_i>0$. Under probabilities proportional to the true $w_i$, set $X_i=q_i/w_i$, $\tau=\E X$. Then
+\[
+ \mu-y=\frac{\E[(X-\tau)(v-y)]}{\tau},\qquad
+ \norm{\mu-y}^2\le V^2\frac{(1+c-\tau)(\tau-1+c)}{\tau^2}
+ \le V^2\frac{c^2}{1-c^2}.
+\]
+The first inequality follows from Cauchy--Schwarz, $\E\norm{v-y}^2\le V^2$ and $\E[(1+c-X)(X-1+c)]\ge0$. The maximum occurs at $\tau=1-c^2$. With this alternative radius, the final test on page 5 follows whenever
+\[
+ \boxed{99^2 c^2 V^2\le(9-110\rho)^2(1-c^2)\norm\mu^2.}
+\]
+Indeed $\norm{99\mu-100z}\le(1+100\rho)\norm{\mu}$ and $\norm z\ge(1-\rho)\norm{\mu}$. All four rows below were verified by exact rational inequalities using outward exponential bounds.
+
+\begin{center}\small
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}rrrrl@{}}
+\toprule
+$T$ & $h$ & $K$ & Upper bound on $c$ & Sufficient $\norm\mu/V$ \\\midrule
+2 & $1/4$ & 4 & .027610183 & $\ge 34\%$\\
+2 & $1/8$ & 4 & .007214141 & $\ge 9\%$\\
+2 & $1/16$ & 4 & .002439123 & $\ge 3\%$\\
+1 & 1 & 0 & .002363044 & $\ge 3\%$ (pure rows)\\
+\bottomrule
+\end{tabular}
+\end{center}
+\highlight{\textbf{All-prefix conclusion.} If each query satisfies one of these regimes with the stated rounding check, fixed dimensions and a fixed admissible basis, this additional gate certifies every prefix at fixed real-operation cost. It was not counted as an extra route in the measured results.}
+The condition uses the observable $\mu$, so testing it requires no dense answer. Scores may be chosen adaptively. A common positive multiplier per fixed cell cancels in $q_i/w_i$ when applied to both terms.
+
+\newpage
+\hd{08 \quad AN EXACT OBSTRUCTION}{Four tokens the state cannot separate}
+Choose four rows indexed by $(s,t)\in\{-1,1\}^2$. Set the projected key to zero, $b_{st}=(2s,2t,0,\ldots)$, and query the first two residual axes with $d_1=d_2=1$. In two histories indexed by $\zeta=\pm1$, take $v_{st}=\zeta st\,e_1$.
+\[
+ s_{st}=(s+t)/2,\qquad
+ y_\zeta=\zeta\,\frac{(e^{1/2}-e^{-1/2})^2}{(e^{1/2}+e^{-1/2})^2}e_1
+ =\zeta\tanh^2(1/2)e_1.
+\]
+The signs disappear from every scalar mass and every second value moment. All stored value interactions vanish because their dependence on $(s,t)$ is a sum of single-axis functions, each orthogonal to $st$ on the four rows. The projected key is constant. This remains true at any degree and with the D error channels. The two admissible 10\% output balls are disjoint.
+
+\sshead{A repair with a precise scope}
+For these histories, adding $\sum_i b_{i1}b_{i2}v_i$ recovers the missing sign. In stored integer value units its first component is $\pm256$. Returning $\pm(219/1024)e_1$ gave a certified dense-check error below $0.148\%$ on each example. The original gate correctly deferred both. This repair exploits the known family and is excluded from the delivery counts.
+
+\sshead{What remains general}
+The companion \texttt{TT\_theorem.md} studies a second construction that requires no prescribed key subspace. For an order-$q$ stream of rank-one tensors $X_t=\bigotimes_j a_{tj}$, a tensor train with fixed bond cap $r$ obeys the draft bound
+\[
+ \sup_{\norm{u_j}\le1}
+ \left|\left\langle\sum_t X_t-\widehat T,\bigotimes_j u_j\right\rangle\right|
+ \le\frac{q-1}{r+1}\sum_t\prod_j\norm{a_{tj}} .
+\]
+At a full bond, subtract the smallest singular value from all $r+1$ singular values. The local cost in product directions is at most the amount subtracted. Its nuclear norm saving is $r+1$ times as large and other cuts cannot increase their nuclear norms. Summing the potential proves this exact-SVD version.
+
+\highlight{The train result controls absolute error. Relative accuracy additionally needs protection against cancellation. The appendix gives a variant using elementary real operations and a residual check for finite stored cores. These are proof drafts. The measured banks use the structured projection on page 2.}
+
+\newpage
+\hd{09 \quad REPLAY DESIGN}{How the evidence was built}
+Each stored key and query is rotated by an orthogonal Walsh matrix with entries $\pm1/8$. In the latent basis let the integer arrays be $A,B,u,r,V_i$. The actual vectors are $(A/8,B/16)$, $(u/4,gr/16)$ and $V_i/16$. We require
+\[
+ \norm A_\infty\le8,\quad \norm B_1\le4,\quad \norm u_1\le4T,\quad
+ \norm r_\infty\le4,\quad \norm{V_i}_\infty\le16.
+\]
+Hence $t=u^\top A/32$, $\delta=g r^\top B/256$, $d=gr/16$, $h=g/16$. The dense reader forms scores from the ambient coordinates. All local scores lie in $[-3,3]$.
+
+\sshead{Three sets, with their dependencies}
+Initial tests use three streams, four prefixes $(64,128,256,512)$, six directions, two core radii $T=1,2$ and six gains $g=0,1,2,4,8,16$. Families have coherent signed values, general signed values and nearly cancelling pairs. Every initial prefix contains 61 pure signed residual axes and three projected basis vectors. They give full ambient key rank. This deliberately favors J early.
+
+The transfer test removed all pure rows. Every residual has four occupied coordinates of magnitude one. At prefixes 128 and 512, the same 432 queries were also tested with a fixed $\log 256$ bias on the first two rows. Opposite key pairs in both cells guarantee a score span of at least $\log 256>5.54$. Both the bank and oracle use exact multiplicity 256, at most 1,022 expanded rows. This costs extra updates. General fixed cells can multiply their moments by positive center weights with certified arithmetic. Query-time sorting or rebuilding has no free cost.
+
+\sshead{What was verified}
+The numerical reader encloses every exact exponential at the 1,537 local grid points with rational Taylor sums and reciprocal bounds on a $2^{-320}$ grid. It then bounds the squared error against the true target. A second check encloses the distance from the unrounded proxy to the target for each D variant. It also compares each output to both adjacent representable BF16 magnitudes with ties to even.
+
+\highlight{For D63, D64 and D66 there were 5,184 successful radius checks and 331,776 coordinate rounding checks, including deferred cases. All 1,728 D64 vectors matched J64 exactly. Omitting the discarded component charge in the initial projected quartic control led to 183 incorrect accepts among 588 passes. That control earned no credit.}
+
+\newpage
+\hd{10 \quad NUMERICS AND NEXT TEST}{Spend precision where it matters}
+The reference uses unbounded Python integers and exact fractions. The following are bounds for the specific scaled D bank, including any expanded copies. For $n\le2^{20}$ and the page 9 integer inputs, scalar degree-12 monomials have magnitude at most $2^{36}$. Even with $k_i^2\le16$, the sum fits within $2^{60}$ in magnitude. Center the scatter by exact products before any conversion. The reference forms $G$ exactly in stored integer value units.
+
+\sshead{Packing and the final comparison}
+The common scale for the polynomial and residual product is $F=2^{32}32^6\cdot2^{23}=2^{85}$. The D proxy obeys $|q_i|<32$ by page 4, $e^2<7.4$, $h\le1$ and the tabulated errors. Thus $|\sum Fq_i|<2^{110}$ and each packed value sum has magnitude below $2^{114}$. Signed 128-bit lanes suffice at decode. All packed intermediate products are unbounded. This does not authorize 128-bit intermediate or final arithmetic.
+
+For scaled mass $D$, integer weighted sum $N$ in value units, $S=2^{133}$ and returned integers $Z=Sz$, let $a/b$ now denote the squared radius for $16y$, $b>0$. The root-free check is
+\[
+\begin{aligned}
+ X&=\norm{99SN-1600DZ}^2,\quad W=100(16D)^2\norm Z^2,\\
+ Y&=(99DS)^2a,\qquad H=b(W-X)-Y,\qquad H\ge0,\quad H^2\ge4bXY.
+\end{aligned}
+\]
+With $L=\operatorname{bitlen}(\max(1,bW,bX+Y))$, both unsigned comparisons after the sign test fit $2L$ bits by $4bXY\le(bX+Y)^2$. The largest $L$ measured on D was 1,025. This is an observed width for this representation. Fresh inputs need fresh bounds.
+
+\sshead{The highest-value next experiment}
+Of the 385 D64 deferrals, 335 vectors were accurate by the dense reader. Test a precommitted, small set of mixed-axis features on untouched data. Account for every additional update, stored bit and fallback. A useful implementation must beat direct KV reads at matched accuracy and equal residency.
+
+\sshead{Provenance and related methods}
+{\small
+Parent \emph{Lantern v2.1}, retained privately. See \texttt{MISSION.md} for its digest.
+Background includes Kressner, Vandereycken and Voorhaar, \href{https://doi.org/10.1137/22M1515045}{\emph{Streaming Tensor Train Approximation}}, and Yi et al., \href{https://doi.org/10.1109/TNNLS.2022.3181097}{\emph{Effective Streaming Low-Tubal-Rank Tensor Approximation via Frequent Directions}}. These concern distinct methods. No claim of novelty, formal verification or external review is made here.}
+\end{document}

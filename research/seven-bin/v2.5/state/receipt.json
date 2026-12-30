@@ -1,0 +1,24 @@
+{
+  "paired_stream": {
+    "all_zero_triples": 122,
+    "answers_sha256": "d1c13fadd05205808f6b463ca80b087595828b4ab53b7462e7d5b29d121e369f",
+    "control_rejections": 7,
+    "minimum_observed_nonzero": "1/2658455991569831750419300138988077057",
+    "persistent_bits": 67,
+    "physical_rows_may_exceed_counter": true,
+    "proved_cap": "271/3584",
+    "saturated": 2010,
+    "total": 8134,
+    "worst_observed": "2305843009213693969/34587645138205409280"
+  },
+  "positive_stream": {
+    "depth": 4,
+    "exhaustive_transition_schedules": 65536,
+    "peak_deficit": 4,
+    "positive_center_ratio_squared_floor": "2688/121",
+    "real_output_feasible": 0,
+    "width": 2,
+    "width_strictly_greater_than_n_times": "361/2662"
+  },
+  "tolerance": "1/10"
+}

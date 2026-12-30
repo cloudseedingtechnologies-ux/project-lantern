@@ -1,0 +1,805 @@
+{
+  "certified_numerical_acceptance": true,
+  "checker_sources": {
+    "numerics.py": "df8d378f7722dc5a894e164c52270dfa0183830d1e8969270d12a7d34b8ac99a",
+    "receiver.py": "a7861b7b4da958469801f2747bfb3d6c080021c14e45958787a448d6adbe0e83"
+  },
+  "cross_checks": {
+    "agreement": "PASS",
+    "deadline": "PASS",
+    "per_query": {
+      "q0": "PASS",
+      "q1": "PASS",
+      "q2": "PASS",
+      "q3": "PASS",
+      "q4": "PASS",
+      "q5": "PASS"
+    },
+    "reasons": [],
+    "resources": "PASS"
+  },
+  "custody": {
+    "observer": "PASS",
+    "plan": "PASS"
+  },
+  "evidence": {
+    "claim": "PASS",
+    "delivered_downstream": "PASS",
+    "delivered_numerical": "PASS",
+    "proof_presence": "PASS",
+    "proof_verification": "PASS",
+    "reference_consistency": "PASS",
+    "specified_fp": "PASS"
+  },
+  "heads": {
+    "q0": {
+      "agreement": "PASS",
+      "bound": "768283/8388608",
+      "bound_vs_reference": "unresolved",
+      "certificate": "PASS",
+      "certified_numerical_acceptance": true,
+      "claim": "PASS",
+      "decimal120": "PASS",
+      "decimal70": "PASS",
+      "deficit": "-955440685/262144",
+      "delivered_downstream": "PASS",
+      "delivered_numerical": "PASS",
+      "downstream": "PASS",
+      "error2": "249531/51380224",
+      "identity": "PASS",
+      "kind": "budget",
+      "label": 0,
+      "numerical": "PASS",
+      "point_disagreement": false,
+      "proof_presence": "PASS",
+      "proof_reason": "complete sufficient budget",
+      "proof_verification": "PASS",
+      "reasons": [],
+      "reference": "unresolved",
+      "reference_check": {
+        "interval": [
+          "0",
+          "10"
+        ],
+        "observed": true,
+        "reason": "contains actual error",
+        "status": "PASS",
+        "well_formed": true
+      },
+      "reference_consistency": "PASS",
+      "specified_fp": "PASS",
+      "sum_terms": "768283/8388608",
+      "target": 0,
+      "target2": "60104935/802816"
+    },
+    "q1": {
+      "agreement": "PASS",
+      "bound_vs_reference": "NOT APPLICABLE",
+      "certificate": "PASS",
+      "certified_numerical_acceptance": true,
+      "claim": "PASS",
+      "decimal120": "PASS",
+      "decimal70": "PASS",
+      "deficit": "-997632429/262144",
+      "delivered_downstream": "PASS",
+      "delivered_numerical": "PASS",
+      "downstream": "PASS",
+      "error2": "242587/51380224",
+      "identity": "PASS",
+      "kind": "direct",
+      "label": 0,
+      "numerical": "PASS",
+      "point_disagreement": false,
+      "proof_presence": "PASS",
+      "proof_reason": "direct signed enclosure",
+      "proof_verification": "PASS",
+      "reasons": [],
+      "reference": "absent",
+      "reference_check": {
+        "observed": false,
+        "reason": "absent",
+        "status": "NOT APPLICABLE"
+      },
+      "reference_consistency": "NOT APPLICABLE",
+      "specified_fp": "PASS",
+      "target": 0,
+      "target2": "62731069/802816"
+    },
+    "q2": {
+      "agreement": "PASS",
+      "bound": "28087/8388608",
+      "bound_vs_reference": "unresolved",
+      "certificate": "PASS",
+      "certified_numerical_acceptance": true,
+      "claim": "PASS",
+      "decimal120": "PASS",
+      "decimal70": "PASS",
+      "deficit": "-65412751/16384",
+      "delivered_downstream": "PASS",
+      "delivered_numerical": "PASS",
+      "downstream": "PASS",
+      "error2": "9/802816",
+      "identity": "PASS",
+      "kind": "budget",
+      "label": 0,
+      "numerical": "PASS",
+      "point_disagreement": false,
+      "proof_presence": "PASS",
+      "proof_reason": "complete sufficient budget",
+      "proof_verification": "PASS",
+      "reasons": [],
+      "reference": "unresolved",
+      "reference_check": {
+        "interval": [
+          "0",
+          "10"
+        ],
+        "observed": true,
+        "reason": "contains actual error",
+        "status": "PASS",
+        "well_formed": true
+      },
+      "reference_consistency": "PASS",
+      "specified_fp": "PASS",
+      "sum_terms": "28087/8388608",
+      "target": 0,
+      "target2": "65413651/802816"
+    },
+    "q3": {
+      "agreement": "PASS",
+      "bound_vs_reference": "NOT APPLICABLE",
+      "certificate": "PASS",
+      "certified_numerical_acceptance": true,
+      "claim": "PASS",
+      "decimal120": "PASS",
+      "decimal70": "PASS",
+      "deficit": "-67787431/16384",
+      "delivered_downstream": "PASS",
+      "delivered_numerical": "PASS",
+      "downstream": "PASS",
+      "error2": "7305/1605632",
+      "identity": "PASS",
+      "kind": "direct",
+      "label": 0,
+      "numerical": "PASS",
+      "point_disagreement": false,
+      "proof_presence": "PASS",
+      "proof_reason": "direct signed enclosure",
+      "proof_verification": "PASS",
+      "reasons": [],
+      "reference": "absent",
+      "reference_check": {
+        "observed": false,
+        "reason": "absent",
+        "status": "NOT APPLICABLE"
+      },
+      "reference_consistency": "NOT APPLICABLE",
+      "specified_fp": "PASS",
+      "target": 0,
+      "target2": "68152681/802816"
+    },
+    "q4": {
+      "agreement": "PASS",
+      "bound_vs_reference": "NOT APPLICABLE",
+      "certificate": "PASS",
+      "certified_numerical_acceptance": true,
+      "claim": "PASS",
+      "completion_count": 3,
+      "decimal120": "PASS",
+      "decimal70": "PASS",
+      "deficit": "-1128932269/262144",
+      "delivered_downstream": "PASS",
+      "delivered_numerical": "PASS",
+      "downstream": "PASS",
+      "error2": "249531/51380224",
+      "identity": "PASS",
+      "kind": "finite",
+      "label": 0,
+      "numerical": "PASS",
+      "point_disagreement": false,
+      "proof_presence": "PASS",
+      "proof_reason": "all registered completions replayed",
+      "proof_verification": "PASS",
+      "reasons": [],
+      "reference": "absent",
+      "reference_check": {
+        "observed": false,
+        "reason": "absent",
+        "status": "NOT APPLICABLE"
+      },
+      "reference_consistency": "NOT APPLICABLE",
+      "specified_fp": "PASS",
+      "target": 0,
+      "target2": "70948159/802816",
+      "worst_deficit": "-1128879533/262144",
+      "worst_delta": -8
+    },
+    "q5": {
+      "agreement": "PASS",
+      "bound_vs_reference": "NOT APPLICABLE",
+      "certificate": "PASS",
+      "certified_numerical_acceptance": true,
+      "claim": "PASS",
+      "decimal120": "PASS",
+      "decimal70": "PASS",
+      "deficit": "-1174736685/262144",
+      "delivered_downstream": "PASS",
+      "delivered_numerical": "PASS",
+      "downstream": "PASS",
+      "error2": "242587/51380224",
+      "identity": "PASS",
+      "kind": "direct",
+      "label": 0,
+      "numerical": "PASS",
+      "point_disagreement": false,
+      "proof_presence": "PASS",
+      "proof_reason": "direct signed enclosure",
+      "proof_verification": "PASS",
+      "reasons": [],
+      "reference": "absent",
+      "reference_check": {
+        "observed": false,
+        "reason": "absent",
+        "status": "NOT APPLICABLE"
+      },
+      "reference_consistency": "NOT APPLICABLE",
+      "specified_fp": "PASS",
+      "target": 0,
+      "target2": "73800085/802816"
+    }
+  },
+  "ledger": {
+    "agreement": "PASS",
+    "lineage": "PASS",
+    "metrics": {
+      "child_counts": {
+        "q0": 0,
+        "q1": 2,
+        "q2": 0,
+        "q3": 0,
+        "q4": 0,
+        "q5": 0
+      },
+      "closed_attempts": {
+        "abandoned": 0,
+        "declined": 1,
+        "failed": 0,
+        "interrupted": 1
+      },
+      "completion_order": [
+        "q0.a1",
+        "q1.a1",
+        "q2.a1",
+        "q1.a1.c1",
+        "q1.a1.c0",
+        "q2.a2",
+        "q1.a2",
+        "q3.a1",
+        "q4.a1",
+        "q5.a1"
+      ],
+      "delivered_attempts": {
+        "q0": 1,
+        "q1": 2,
+        "q2": 2,
+        "q3": 1,
+        "q4": 1,
+        "q5": 1
+      },
+      "delivery_ids": {
+        "q0": "q0.a1",
+        "q1": "q1.a2",
+        "q2": "q2.a2",
+        "q3": "q3.a1",
+        "q4": "q4.a1",
+        "q5": "q5.a1"
+      },
+      "failed_queries": 0,
+      "fallback_ids": [
+        "q1",
+        "q2"
+      ],
+      "observed": 10,
+      "query_count": 6,
+      "registered": 10
+    },
+    "reasons": {}
+  },
+  "reasons": [],
+  "receiver": "1.2.0",
+  "scope": "synthetic only / submitted bytes / no historical attestation",
+  "sha256": {
+    "observer.json": "fea11a2b2c6534b061a311e64e67589890908e7fa1aba33b500a293ef5449676",
+    "plan.json": "bf5141a8e81d9e2b2acb553574d501e2da3b17241f4fc51281103ce00215568b",
+    "response.json": "3ec58047fa1afd9bc972f7d354bdd8abaf3c2e2afffdeed9699142cf2826af01"
+  },
+  "submitted_schema": "lantern/1.1",
+  "time": {
+    "correct_by_deadline_fraction": 1.0,
+    "counts": {
+      "completed": 6,
+      "completed_by_cut": 6,
+      "correct_by_cut": 6,
+      "correct_late": 0,
+      "correct_on_time": 6,
+      "dropped": 0,
+      "incorrect": 0,
+      "missing": 0,
+      "possible_on_time_upper": 6,
+      "scheduled": 6,
+      "unfinished": 0,
+      "unknown_result": 0
+    },
+    "deadline": "PASS",
+    "deadline_ms": 2,
+    "diagnostic_ns": 0,
+    "drain_ns": 0,
+    "invalid_for_performance_claims": false,
+    "known_incorrect_deliveries": [],
+    "limits": {
+      "app_read_bytes": 16777216,
+      "app_write_bytes": 0,
+      "cpu_ns": 6000000,
+      "device_read_bytes": 0,
+      "device_write_bytes": 0,
+      "gpu_ns": 0,
+      "rss_peak_bytes": 67108864
+    },
+    "meter_totals": {
+      "app_read_bytes": 3072,
+      "app_write_bytes": 0,
+      "cpu_ns": 1700000,
+      "device_read_bytes": 0,
+      "device_write_bytes": 0,
+      "gpu_ns": 0,
+      "rss_peak_bytes": 1048576
+    },
+    "observed": {
+      "all": {
+        "overlap_excess_ns": 440000,
+        "span_count": 10,
+        "union_intervals": [
+          [
+            50000,
+            200000
+          ],
+          [
+            310000,
+            420000
+          ],
+          [
+            450000,
+            700000
+          ],
+          [
+            710000,
+            1010000
+          ],
+          [
+            1510000,
+            1660000
+          ],
+          [
+            2010000,
+            2160000
+          ],
+          [
+            2510000,
+            2660000
+          ]
+        ],
+        "union_ns": 1260000,
+        "worker_ns": 1700000
+      },
+      "cold": {
+        "declared_count": 0,
+        "overlap_excess_ns": 0,
+        "span_count": 0,
+        "spans_supplied": true,
+        "union_intervals": [],
+        "union_ns": 0,
+        "worker_ns": 0
+      },
+      "fallback": {
+        "declared_count": 4,
+        "overlap_excess_ns": 350000,
+        "span_count": 4,
+        "spans_supplied": true,
+        "union_intervals": [
+          [
+            450000,
+            700000
+          ],
+          [
+            710000,
+            1010000
+          ]
+        ],
+        "union_ns": 550000,
+        "worker_ns": 900000
+      },
+      "hot": {
+        "declared_count": 6,
+        "overlap_excess_ns": 0,
+        "span_count": 6,
+        "spans_supplied": true,
+        "union_intervals": [
+          [
+            50000,
+            200000
+          ],
+          [
+            310000,
+            420000
+          ],
+          [
+            510000,
+            600000
+          ],
+          [
+            1510000,
+            1660000
+          ],
+          [
+            2010000,
+            2160000
+          ],
+          [
+            2510000,
+            2660000
+          ]
+        ],
+        "union_ns": 800000,
+        "worker_ns": 800000
+      },
+      "merge": {
+        "declared_count": 0,
+        "overlap_excess_ns": 0,
+        "span_count": 0,
+        "spans_supplied": true,
+        "union_intervals": [],
+        "union_ns": 0,
+        "worker_ns": 0
+      },
+      "proof": {
+        "declared_count": 0,
+        "overlap_excess_ns": 0,
+        "span_count": 0,
+        "spans_supplied": true,
+        "union_intervals": [],
+        "union_ns": 0,
+        "worker_ns": 0
+      },
+      "setup": {
+        "declared_count": 0,
+        "overlap_excess_ns": 0,
+        "span_count": 0,
+        "spans_supplied": true,
+        "union_intervals": [],
+        "union_ns": 0,
+        "worker_ns": 0
+      },
+      "worker_unions": {
+        "cpu0": [
+          [
+            50000,
+            200000
+          ],
+          [
+            310000,
+            420000
+          ],
+          [
+            510000,
+            600000
+          ],
+          [
+            1510000,
+            1660000
+          ],
+          [
+            2010000,
+            2160000
+          ],
+          [
+            2510000,
+            2660000
+          ]
+        ],
+        "cpu1": [
+          [
+            450000,
+            700000
+          ],
+          [
+            710000,
+            1010000
+          ]
+        ],
+        "cpu2": [
+          [
+            460000,
+            660000
+          ],
+          [
+            720000,
+            870000
+          ]
+        ]
+      }
+    },
+    "outstanding": {
+      "at_end": 0,
+      "early_mean": 1.2222222222222223,
+      "growth": false,
+      "late_mean": 0.37777777777777777,
+      "mean_by_decile": [
+        0.7,
+        1.3333333333333333,
+        1.9333333333333333,
+        0.4,
+        0.0,
+        0.5666666666666667,
+        0.3333333333333333,
+        0.23333333333333334,
+        0.5666666666666667,
+        0.0
+      ],
+      "peak": 2,
+      "residual": 0,
+      "snapshot_rise": false,
+      "snapshots": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    "p99_completed_ns": 720000,
+    "point_screen": "HOLD",
+    "purpose": "exploratory",
+    "rates_qps": {
+      "completed_in_window": 2000.0,
+      "completed_including_drain": 2000.0,
+      "correct_in_window": 2000.0,
+      "correct_including_drain": 2000.0,
+      "offered": 2000.0
+    },
+    "reasons": [
+      "point_screen HOLD \u2014 short or small run",
+      "sustainable HOLD \u2014 single run, requires confirmatory paired series"
+    ],
+    "reported": {
+      "all": {
+        "overlap_excess_ns": 440000,
+        "span_count": 10,
+        "union_intervals": [
+          [
+            50000,
+            200000
+          ],
+          [
+            310000,
+            420000
+          ],
+          [
+            450000,
+            700000
+          ],
+          [
+            710000,
+            1010000
+          ],
+          [
+            1510000,
+            1660000
+          ],
+          [
+            2010000,
+            2160000
+          ],
+          [
+            2510000,
+            2660000
+          ]
+        ],
+        "union_ns": 1260000,
+        "worker_ns": 1700000
+      },
+      "cold": {
+        "declared_count": 0,
+        "overlap_excess_ns": 0,
+        "span_count": 0,
+        "spans_supplied": true,
+        "union_intervals": [],
+        "union_ns": 0,
+        "worker_ns": 0
+      },
+      "fallback": {
+        "declared_count": 4,
+        "overlap_excess_ns": 350000,
+        "span_count": 4,
+        "spans_supplied": true,
+        "union_intervals": [
+          [
+            450000,
+            700000
+          ],
+          [
+            710000,
+            1010000
+          ]
+        ],
+        "union_ns": 550000,
+        "worker_ns": 900000
+      },
+      "hot": {
+        "declared_count": 6,
+        "overlap_excess_ns": 0,
+        "span_count": 6,
+        "spans_supplied": true,
+        "union_intervals": [
+          [
+            50000,
+            200000
+          ],
+          [
+            310000,
+            420000
+          ],
+          [
+            510000,
+            600000
+          ],
+          [
+            1510000,
+            1660000
+          ],
+          [
+            2010000,
+            2160000
+          ],
+          [
+            2510000,
+            2660000
+          ]
+        ],
+        "union_ns": 800000,
+        "worker_ns": 800000
+      },
+      "merge": {
+        "declared_count": 0,
+        "overlap_excess_ns": 0,
+        "span_count": 0,
+        "spans_supplied": true,
+        "union_intervals": [],
+        "union_ns": 0,
+        "worker_ns": 0
+      },
+      "proof": {
+        "declared_count": 0,
+        "overlap_excess_ns": 0,
+        "span_count": 0,
+        "spans_supplied": true,
+        "union_intervals": [],
+        "union_ns": 0,
+        "worker_ns": 0
+      },
+      "setup": {
+        "declared_count": 0,
+        "overlap_excess_ns": 0,
+        "span_count": 0,
+        "spans_supplied": true,
+        "union_intervals": [],
+        "union_ns": 0,
+        "worker_ns": 0
+      },
+      "worker_unions": {
+        "cpu0": [
+          [
+            50000,
+            200000
+          ],
+          [
+            310000,
+            420000
+          ],
+          [
+            510000,
+            600000
+          ],
+          [
+            1510000,
+            1660000
+          ],
+          [
+            2010000,
+            2160000
+          ],
+          [
+            2510000,
+            2660000
+          ]
+        ],
+        "cpu1": [
+          [
+            450000,
+            700000
+          ],
+          [
+            710000,
+            1010000
+          ]
+        ],
+        "cpu2": [
+          [
+            460000,
+            660000
+          ],
+          [
+            720000,
+            870000
+          ]
+        ]
+      }
+    },
+    "resources": "PASS",
+    "run": "run-A",
+    "sustainable": "HOLD",
+    "timing": "PASS",
+    "waiting": {
+      "at_end": 0,
+      "early_mean": 0.022222222222222223,
+      "growth": false,
+      "late_mean": 0.022222222222222223,
+      "mean_by_decile": [
+        0.16666666666666666,
+        0.06666666666666667,
+        0.0,
+        0.0,
+        0.0,
+        0.03333333333333333,
+        0.03333333333333333,
+        0.0,
+        0.03333333333333333,
+        0.0
+      ],
+      "peak": 1,
+      "residual": 0,
+      "snapshot_rise": false,
+      "snapshots": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "window_ns": 3000000
+  },
+  "verdicts": {
+    "agreement": "PASS",
+    "certificate": "PASS",
+    "deadline": "PASS",
+    "downstream": "PASS",
+    "lineage": "PASS",
+    "numerical": "PASS",
+    "registration": "PASS",
+    "resources": "PASS",
+    "sustainable": "HOLD",
+    "transfer": "PASS"
+  }
+}

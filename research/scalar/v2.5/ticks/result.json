@@ -1,0 +1,99 @@
+{
+  "added_positive": 449,
+  "added_signed_over_carbon": 896,
+  "carbon": {
+    "max_entry_bits": 23313,
+    "midpoint_ceiling_1e35": 4710827,
+    "new_discrete_trillionths": 33380780971,
+    "peak_bernstein_trillionths": 191109660054,
+    "per_row_bernstein_trillionths": [
+      12397813741,
+      3677639546,
+      5702639807,
+      845578431,
+      191109660054,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      111,
+      33380780971
+    ]
+  },
+  "carbon_signed": 3043,
+  "exact_bounds": 8980,
+  "exact_entries_and_second_prime_ranks": [
+    2398,
+    22
+  ],
+  "failed_173_margin_ceil_1e6": 72235659463763966911730,
+  "first_omitted": 173,
+  "largest_margin_bound_at": 27487790694400,
+  "max_margin_ceil_1e12": 853484679198,
+  "max_mid_ceil_1e24": 336418051435046521483168,
+  "negative_controls": 3,
+  "positive_digest": "e0b88d3011bc2d7526e96ed2e68390293a7642d83d34b58276cd8d454f1ec2b5",
+  "prior_signed": 3041,
+  "rank_tests_mod_1000000007": 898,
+  "scope": "conditional on inherited tick list and centered reader transfer lemmas",
+  "selected": {
+    "127": {
+      "margin_ceil_1e35": 382380307058,
+      "mid_ceil_1e35": 4710827,
+      "peak_bits": 23212
+    },
+    "131": {
+      "margin_ceil_1e35": 49768292818615,
+      "mid_ceil_1e35": 11225075,
+      "peak_bits": 23211
+    },
+    "137": {
+      "margin_ceil_1e35": 56341832891894421,
+      "mid_ceil_1e35": 39334067,
+      "peak_bits": 23211
+    },
+    "139": {
+      "margin_ceil_1e35": 548012007973470912,
+      "mid_ceil_1e35": 59021110,
+      "peak_bits": 23211
+    },
+    "149": {
+      "margin_ceil_1e35": 29899226685846955196458,
+      "mid_ceil_1e35": 412865392,
+      "peak_bits": 23210
+    },
+    "151": {
+      "margin_ceil_1e35": 242487898380299468962831,
+      "mid_ceil_1e35": 599718558,
+      "peak_bits": 23210
+    },
+    "157": {
+      "margin_ceil_1e35": 3610279625858988826517000410,
+      "mid_ceil_1e35": 1785596110,
+      "peak_bits": 23216
+    },
+    "163": {
+      "margin_ceil_1e35": 6472420179822096115533311574207,
+      "mid_ceil_1e35": 5103238751,
+      "peak_bits": 23216
+    },
+    "167": {
+      "margin_ceil_1e35": 298328728830937197499701615000891,
+      "mid_ceil_1e35": 10061301322,
+      "peak_bits": 23216
+    },
+    "169": {
+      "margin_ceil_1e35": 153533139922093476921,
+      "mid_ceil_1e35": 83087175,
+      "peak_bits": 23175
+    },
+    "171": {
+      "margin_ceil_1e35": 575865351507849487500,
+      "mid_ceil_1e35": 5800,
+      "peak_bits": 20658
+    }
+  },
+  "signed": 3939
+}

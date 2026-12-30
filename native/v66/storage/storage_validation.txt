@@ -1,0 +1,9 @@
+64 codec round trips, 64 truncated frames, 64 small destinations, 256 non-finite words checked
+96 palette round trips, 96 truncated and 96 overlong frames checked
+groups, exact-V bypasses, corruptions caught 54 9 245
+baseline model / packed pread / duplicate-aware pread 1055 947 911
+groups, exact-V bypasses, corruptions caught 54 9 266
+baseline model / packed pread / duplicate-aware pread 1055 1001 965
+raw 108 [1.19325    2.79929258]
+palette 108 [2.89882813 7.43201641]
+arithmetic 108 [1198.6145 3047.7605]

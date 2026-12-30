@@ -1,0 +1,94 @@
+{
+  "main_comparison": {
+    "old": {
+      "double_median_upper_ppq": 331601704869551,
+      "max_upper_ppq": 472364149083737,
+      "min_upper_ppq": 101524160574266
+    },
+    "primary": {
+      "by_128": 21,
+      "double_median_upper_ppq": 3273626386330,
+      "max_terms": 211,
+      "max_upper_ppq": 1979628780846,
+      "min_upper_ppq": 1213247859632,
+      "sum_final_terms": 6859
+    },
+    "rebuilt": {
+      "by_128": 49,
+      "double_median_upper_ppq": 45252669652733,
+      "max_terms": 160,
+      "max_upper_ppq": 48815035765993,
+      "min_upper_ppq": 1353120271961,
+      "sum_final_terms": 3412
+    },
+    "strictly_smaller_error": 50
+  },
+  "methods": {
+    "adj_blend": {
+      "PASS": 2016,
+      "all_output_bytes_equal_to_primary": 1734,
+      "changed_correct": 199,
+      "count": 2016,
+      "matched_pairs": 288,
+      "max_changed_upper_ppq": 74097204282847,
+      "maximum_delivered_upper_ppq": 74097204282847,
+      "shuffle_words_changed": 94,
+      "witnessed_changes": 282
+    },
+    "adj_direct": {
+      "PASS": 2016,
+      "all_output_bytes_equal_to_primary": 1744,
+      "changed_correct": 189,
+      "count": 2016,
+      "matched_pairs": 288,
+      "max_changed_upper_ppq": 65498280187020,
+      "maximum_delivered_upper_ppq": 68584466415813,
+      "shuffle_words_changed": 96,
+      "witnessed_changes": 272
+    },
+    "canon_blend": {
+      "PASS": 288,
+      "all_output_bytes_equal_to_primary": 198,
+      "changed_correct": 57,
+      "count": 288,
+      "matched_pairs": 288,
+      "max_changed_upper_ppq": 36428883614781,
+      "maximum_delivered_upper_ppq": 36428883614781,
+      "shuffle_words_changed": 0,
+      "witnessed_changes": 90
+    },
+    "canon_direct": {
+      "PASS": 288,
+      "all_output_bytes_equal_to_primary": 198,
+      "changed_correct": 57,
+      "count": 288,
+      "matched_pairs": 288,
+      "max_changed_upper_ppq": 35132506520732,
+      "maximum_delivered_upper_ppq": 35132506520732,
+      "shuffle_words_changed": 0,
+      "witnessed_changes": 90
+    },
+    "raw_keep": {
+      "PASS": 2880,
+      "all_output_bytes_equal_to_primary": 2762,
+      "changed_correct": 0,
+      "count": 2880,
+      "matched_pairs": 1152,
+      "max_changed_upper_ppq": 2002520037038,
+      "maximum_delivered_upper_ppq": 99791686450344,
+      "shuffle_words_changed": 0,
+      "witnessed_changes": 119
+    },
+    "raw_new": {
+      "PASS": 2880,
+      "all_output_bytes_equal_to_primary": 490,
+      "changed_correct": 2272,
+      "count": 2880,
+      "matched_pairs": 1152,
+      "max_changed_upper_ppq": 2257545872814,
+      "maximum_delivered_upper_ppq": 2257545872814,
+      "shuffle_words_changed": 0,
+      "witnessed_changes": 2391
+    }
+  }
+}

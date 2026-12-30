@@ -1,0 +1,18 @@
+{
+  "scope": "Original synthetic example only. It supplies two FP64 observations and leaves four settings missing.",
+  "source_sha256": "bc545687e28984f0b800bf7895bfe728f53cf9198aeeca6762e29e1d261ac89b",
+  "request": "49a0b268faca2f4c4b11a89c74a67ad64780bee8595b913d279abcf4b0426293",
+  "answer": "9dd2828a97e8ed57a91f9b64831c790fb22b15edab469ed2b17ef811d66c8e1b",
+  "stored_sha256": "a7b9be88e1e9037b89906fcf81e2990dcb68ce60cbeaf44f81b5d311aadf9f3f",
+  "query_sha256": "5bb3d144511912709850882534f462a9667d6e022a4a23b758a711e16a285751",
+  "observed_kv8_wire": "708edd4adc1b310f58c20045abc0f1c871edf02edfd28e39c34108ea570b908b",
+  "returned": 1,
+  "refused": 1,
+  "missing": 4,
+  "word_count_per_vector": 64,
+  "output_charge": "1/32",
+  "canonical_binding": "PASS",
+  "sample_files_manifest_sha256": "f3f6b4ecc39c9ea7d6d41e7ccc9a857d93405ef860109a39d88e929e6b113c24",
+  "historical_freeze_manifest_label": "231018a718825e0372419c4985d8e66449ecb8fe658b015263533739a96ff162",
+  "note": "The earlier in-memory manifest field has no identified byte object in this package. It is preserved verbatim. Verify the materialized sample with its own SHA256SUMS and the new publication inventory."
+}

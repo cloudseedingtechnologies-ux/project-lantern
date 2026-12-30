@@ -1,0 +1,23 @@
+{
+  "abstract_matrix": {
+    "failed_simple_tests": 4,
+    "shifted_degree_2": -1101,
+    "shifted_degree_6": 7540
+  },
+  "earlier_sha256": "13c5a83d980f4ea18591b6c19aeb9c6edaedcf5dbe6d844870658c30a8864766",
+  "locked_sha256": "25ae6f047209ba224cdae8ae77bbcb73c48f3e4411ede88054ccfd4b23fd4a8a",
+  "pivot_orders": 210,
+  "scope": "Symbolic identities and integer bounds only. No reader execution.",
+  "symbolic": {
+    "adjugate_entries": 18,
+    "border_terms": 24
+  },
+  "work": {
+    "dominance_adds": 82,
+    "pivot_adds": 101,
+    "pivot_products": 169,
+    "row_sum_adds": 42,
+    "tie_adds": 512,
+    "tie_products": 512
+  }
+}

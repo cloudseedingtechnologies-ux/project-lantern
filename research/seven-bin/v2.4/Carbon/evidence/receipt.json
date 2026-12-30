@@ -1,0 +1,357 @@
+{
+  "archive": "d53b3933ee9448319974df8ed5890d2d33c6c80824113875b61a4dc5443c93ff",
+  "boundary": {
+    "archived_m5_corners": 41860,
+    "certified": 129,
+    "extra_corners": 13952,
+    "large_proved_without_enumeration": [
+      12
+    ],
+    "modes": {
+      "BF16": 46,
+      "FP32": 45,
+      "FP64": 38
+    },
+    "new_vectors": [
+      35,
+      179,
+      263,
+      273,
+      295,
+      492,
+      503
+    ],
+    "outcomes": {
+      "center_ball": 299,
+      "certified_same_proposal": 27,
+      "corner_ball": 48,
+      "dual": 35,
+      "invalid_denominator": 1,
+      "kept": 95,
+      "new_vector": 7
+    },
+    "pairs": {
+      "m0 to m1": {
+        "added": 13,
+        "kept": 38,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m0 to m2": {
+        "added": 24,
+        "kept": 37,
+        "lost": 1,
+        "lost_ids": [
+          12
+        ]
+      },
+      "m0 to m3": {
+        "added": 34,
+        "kept": 38,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m0 to m4": {
+        "added": 46,
+        "kept": 38,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m0 to m5": {
+        "added": 57,
+        "kept": 38,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m1 to m2": {
+        "added": 11,
+        "kept": 50,
+        "lost": 1,
+        "lost_ids": [
+          12
+        ]
+      },
+      "m1 to m3": {
+        "added": 21,
+        "kept": 51,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m1 to m4": {
+        "added": 33,
+        "kept": 51,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m1 to m5": {
+        "added": 44,
+        "kept": 51,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m2 to m3": {
+        "added": 15,
+        "kept": 57,
+        "lost": 4,
+        "lost_ids": [
+          5,
+          7,
+          9,
+          177
+        ]
+      },
+      "m2 to m4": {
+        "added": 23,
+        "kept": 61,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m2 to m5": {
+        "added": 34,
+        "kept": 61,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m3 to m4": {
+        "added": 12,
+        "kept": 72,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m3 to m5": {
+        "added": 23,
+        "kept": 72,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m4 to m5": {
+        "added": 11,
+        "kept": 84,
+        "lost": 0,
+        "lost_ids": []
+      }
+    },
+    "reused_ids": [
+      16,
+      74,
+      76,
+      81,
+      84,
+      116,
+      128,
+      136,
+      151,
+      209,
+      222,
+      278,
+      282,
+      290,
+      298,
+      310,
+      311,
+      319,
+      326,
+      362,
+      369,
+      374,
+      385,
+      424,
+      433,
+      462,
+      487
+    ],
+    "sets": {
+      "m0": 38,
+      "m1": 51,
+      "m2": 61,
+      "m3": 72,
+      "m4": 84,
+      "m5": 95
+    },
+    "tests": {
+      "absolute": 76,
+      "split1": 2,
+      "split2": 1,
+      "split3": 3,
+      "split4": 3,
+      "split5": 1,
+      "triangle": 43
+    }
+  },
+  "manifest_hashes": 10,
+  "members": 11,
+  "native": false,
+  "real_V72": "HOLD",
+  "tolerance": "1/10",
+  "trials": {
+    "checks": {
+      "archived_additional": 81408,
+      "hidden_reconstruction_corners": 7680,
+      "hidden_star_ids": [
+        10,
+        68,
+        429,
+        552,
+        621,
+        679,
+        721,
+        775,
+        783,
+        980,
+        1616,
+        1699,
+        1791,
+        1808,
+        1818
+      ],
+      "matched_visible_star": 551,
+      "z0_corners": 1024000
+    },
+    "m5_successes_using_other_words": 159,
+    "pairs": {
+      "m0 to m1": {
+        "added": 75,
+        "kept": 13,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m0 to m2": {
+        "added": 359,
+        "kept": 13,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m0 to m3": {
+        "added": 687,
+        "kept": 13,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m0 to m3b": {
+        "added": 702,
+        "kept": 13,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m0 to m4": {
+        "added": 1436,
+        "kept": 13,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m0 to m5": {
+        "added": 1595,
+        "kept": 13,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m1 to m2": {
+        "added": 284,
+        "kept": 88,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m1 to m3": {
+        "added": 612,
+        "kept": 88,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m1 to m3b": {
+        "added": 627,
+        "kept": 88,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m1 to m4": {
+        "added": 1361,
+        "kept": 88,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m1 to m5": {
+        "added": 1520,
+        "kept": 88,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m2 to m3": {
+        "added": 328,
+        "kept": 372,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m2 to m3b": {
+        "added": 343,
+        "kept": 372,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m2 to m4": {
+        "added": 1077,
+        "kept": 372,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m2 to m5": {
+        "added": 1236,
+        "kept": 372,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m3 to m3b": {
+        "added": 15,
+        "kept": 700,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m3 to m4": {
+        "added": 749,
+        "kept": 700,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m3 to m5": {
+        "added": 908,
+        "kept": 700,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m3b to m4": {
+        "added": 734,
+        "kept": 715,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m3b to m5": {
+        "added": 893,
+        "kept": 715,
+        "lost": 0,
+        "lost_ids": []
+      },
+      "m4 to m5": {
+        "added": 159,
+        "kept": 1449,
+        "lost": 0,
+        "lost_ids": []
+      }
+    },
+    "polynomial_z0": {
+      "absolute": 856,
+      "split1": 1,
+      "split1,9": 1,
+      "triangle": 1142
+    },
+    "rescued_m5_declines": 392,
+    "sets": {
+      "m0": 13,
+      "m1": 88,
+      "m2": 372,
+      "m3": 700,
+      "m3b": 715,
+      "m4": 1449,
+      "m5": 1608
+    },
+    "unchanged_m5_words": 1449
+  }
+}

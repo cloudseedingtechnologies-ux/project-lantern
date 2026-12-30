@@ -1,0 +1,90 @@
+[
+  {
+    "local": "sync.md",
+    "name": "00_START_HERE_ASTRA_DESKTOP_FULL_SYNC_V72_10_TO_V72_11_M5.md",
+    "expected_sha256": "5e01deaabf99f4cfe96a6d3f1e3c00c52edca9c517e17b28a3fe8e2bf1a56f05",
+    "observed_size": 28248,
+    "observed_sha256": "5e01deaabf99f4cfe96a6d3f1e3c00c52edca9c517e17b28a3fe8e2bf1a56f05",
+    "mode": "Original bytes"
+  },
+  {
+    "local": "sync.zip",
+    "name": "Lantern_V72_11_Mission5_PostAudit_And_AstraDesktop_Sync_2026-12-28.zip",
+    "expected_sha256": "319f75783eda8ddd2439f963215a1fe31bb53e0e4a3571b1013ce50ca8d82a60",
+    "observed_size": 221023,
+    "observed_sha256": "319f75783eda8ddd2439f963215a1fe31bb53e0e4a3571b1013ce50ca8d82a60",
+    "mode": "Original bytes"
+  },
+  {
+    "local": "sync.sha256",
+    "name": "Lantern_V72_11_Mission5_PostAudit_And_AstraDesktop_Sync_2026-12-28.zip.sha256",
+    "expected_sha256": "54826e7030beb645e98e5bd28922213e67b9eb320a7c63f08a6288674d3a86cf",
+    "observed_size": 137,
+    "observed_sha256": "54826e7030beb645e98e5bd28922213e67b9eb320a7c63f08a6288674d3a86cf",
+    "mode": "Original bytes"
+  },
+  {
+    "local": "swarm.zip",
+    "name": "Lantern_V72_11_Convergence_Swarm_2026-12-28.zip",
+    "expected_sha256": "b3cb5c3748c266aed115daa7d8b9f870a475ad1c344ae5067eddfdae85550f7e",
+    "observed_size": 544881,
+    "observed_sha256": "b3cb5c3748c266aed115daa7d8b9f870a475ad1c344ae5067eddfdae85550f7e",
+    "mode": "Original bytes"
+  },
+  {
+    "local": "swarm.sha256",
+    "name": "Lantern_V72_11_Convergence_Swarm_2026-12-28.zip.sha256",
+    "expected_sha256": "c2ced2fd1d4ef6f20099b3598ac5957fb0f9bafc579f199e583ff95659533609",
+    "observed_size": 114,
+    "observed_sha256": "c2ced2fd1d4ef6f20099b3598ac5957fb0f9bafc579f199e583ff95659533609",
+    "mode": "Original bytes"
+  },
+  {
+    "local": "swarm.md",
+    "name": "00_START_HERE_V72_11_CONVERGENCE_SWARM_REPORT.md",
+    "expected_sha256": "7e674cb5cc6cc920cafb64fc18b3bbcdc13e9121e446360c21a94cc353c45c8f",
+    "observed_size": 12855,
+    "observed_sha256": "7e674cb5cc6cc920cafb64fc18b3bbcdc13e9121e446360c21a94cc353c45c8f",
+    "mode": "Original bytes"
+  },
+  {
+    "local": "M5.zip",
+    "name": "Lantern_V72_11_Colab_NVIDIA_A100_SXM4_40GB_Qwen2_5_7B_D128_Receipts_20261228T222726Z.zip",
+    "expected_sha256": "c9193329f2eac9b3558b2b01c096363135356f5204bc6f0f710c0dd1ace0dad2",
+    "observed_size": 970644,
+    "observed_sha256": "c9193329f2eac9b3558b2b01c096363135356f5204bc6f0f710c0dd1ace0dad2",
+    "mode": "Original bytes"
+  },
+  {
+    "local": "M5.sha256",
+    "name": "Lantern_V72_11_Colab_NVIDIA_A100_SXM4_40GB_Qwen2_5_7B_D128_Receipts_20261228T222726Z.zip.sha256",
+    "expected_sha256": "6f4c47abef8a0ea994a3486682089059fc3023b62154389fe1434b1fa8eb444e",
+    "observed_size": 155,
+    "observed_sha256": "6f4c47abef8a0ea994a3486682089059fc3023b62154389fe1434b1fa8eb444e",
+    "mode": "Original bytes"
+  },
+  {
+    "local": "M5.json",
+    "name": "SUMMARY_RECEIPT_NVIDIA_A100_SXM4_40GB_Qwen2_5_7B_D128_V72_11_20261228T222726Z.json",
+    "expected_sha256": "47534956311916c1ae95538def30b482dd24d56439c591edc291372451e9168d",
+    "observed_size": 122455,
+    "observed_sha256": "47534956311916c1ae95538def30b482dd24d56439c591edc291372451e9168d",
+    "mode": "Original bytes"
+  },
+  {
+    "local": "M5.ipynb",
+    "name": "Lantern_V72_11_Colab_DP4A_SplitK_Qwen7B_D128_128K.ipynb",
+    "expected_sha256": "f23c6dd02f941adba39e3d5b5339d8c81963668d4fb9858b0dee6f521a0c95bf",
+    "observed_size": 234688,
+    "observed_sha256": "7887b13f502a709ad653e73a9a0a5828024426af2f86ee2da69af6300c52b574",
+    "mode": "Reconstructed by sync template. Current notebook includes outputs."
+  },
+  {
+    "local": "M4.zip",
+    "name": "Lantern_V72_10_Colab_NVIDIA_A100_SXM4_80GB_Qwen2_5_7B_D128_Receipts_20261228T191411Z.zip",
+    "expected_sha256": "f9f58258e5cdcfb3367287f3a3e60305533347d0b985f5b688a454c4a94329ba",
+    "observed_size": 933160,
+    "observed_sha256": "f9f58258e5cdcfb3367287f3a3e60305533347d0b985f5b688a454c4a94329ba",
+    "mode": "Original bytes"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "archive": {
+    "ledger_hashes": {
+      "All": "55accf562ec199e26425122538e90c9ae0aaeaf41624d449b29a14367ebadb99",
+      "RelayGrid": "05aa0dbbfa0a2c37396354addedd06ba4507c8c81fd0e436ce9a62c72492c1a5",
+      "SealGrid": "02a5e7cf64f2f235cba647675d50512bf43c6e7a5b0c49ec39bf4c6f6b164725",
+      "Side": "fa28179e7fab2d4fd71c28b575579ce3d6656d34bbbf541e5cf634b9d963796d"
+    },
+    "regeneration": "exact",
+    "verdict_and_nearest_matches": 6656
+  },
+  "controls": {
+    "named": [
+      "zero",
+      "zero signs",
+      "zero vs subnormal",
+      "exact 1/10 contact",
+      "next word fails",
+      "closer word passes",
+      "contact plus one tiny coordinate",
+      "proportional ties",
+      "NaN rejected",
+      "missing word rejected",
+      "query 0 rejected",
+      "query 17 rejected",
+      "short rejected",
+      "key range rejected"
+    ],
+    "positive_midpoint_flanks": 65278,
+    "signed_adjacent_midpoints": 65278
+  },
+  "grid": {
+    "bits": {
+      "224": 6373,
+      "480": 251,
+      "864": 32
+    },
+    "classes": {
+      "words": {
+        "groups": 2748,
+        "minimum_binary_errors": 157,
+        "mixed": 44,
+        "mixed_requests": 495
+      },
+      "words+q": {
+        "groups": 3475,
+        "minimum_binary_errors": 140,
+        "mixed": 75,
+        "mixed_requests": 329
+      },
+      "words+q+panel": {
+        "groups": 3562,
+        "minimum_binary_errors": 90,
+        "mixed": 75,
+        "mixed_requests": 242
+      }
+    },
+    "method": {
+      "interval": 6656
+    },
+    "panel": {
+      "Four": 2560,
+      "Relay": 1536,
+      "Seal": 1536,
+      "Side": 1024
+    },
+    "verdict": {
+      "IMPOSSIBLE": 479,
+      "YES": 6177
+    }
+  },
+  "truth_sha256": "77779c4a418207319ccea781e13663b536813bc77cb1e2d7c40ead365b674bb7"
+}

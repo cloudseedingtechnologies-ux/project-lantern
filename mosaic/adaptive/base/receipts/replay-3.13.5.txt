@@ -1,0 +1,95 @@
+lock.sha256 123 files match
+Frozen threshold + RNE controls {'signed_midpoints': 32512, 'zero_and_sign': 4, 'threshold_and_neighbors': 3}
+Archive controls 22
+OK 5248 1408 12 6 {'YES>YES': 1378, 'IMPOSSIBLE>IMPOSSIBLE': 18, 'HOLD>YES': 12}
+zero zero00 zero MSC1 {'YES>YES': 16}
+zero zero01 zero MSC1 {'YES>YES': 32}
+primary ms00 spread MSC1 {'YES>YES': 16}
+zero zero02 zero MSC1 {'YES>YES': 48}
+wide wd000 shoal MSW1 {'YES>YES': 15, 'HOLD>YES': 1}
+primary ms01 spread MSC1 {'YES>YES': 32}
+zero zero03 zero MSC1 {'YES>YES': 64}
+wide wd003 shelf MSW1 {'YES>YES': 31, 'HOLD>YES': 1}
+zero zero04 zero MSC1 {'YES>YES': 80}
+primary ms02 spread MSC1 {'YES>YES': 48}
+wide wd004 shoal MSW1 {'YES>YES': 46, 'HOLD>YES': 2}
+zero zero05 zero MSC1 {'YES>YES': 96}
+primary ms03 spread MSC1 {'YES>YES': 64}
+zero zero06 zero MSC1 {'YES>YES': 112}
+wide wd006 shelf MSW1 {'YES>YES': 62, 'HOLD>YES': 2}
+primary ms04 spread MSC1 {'YES>YES': 80}
+zero zero07 zero MSC1 {'YES>YES': 128}
+wide wd007 shoal MSW1 {'YES>YES': 77, 'HOLD>YES': 3}
+primary ms05 spread MSC1 {'YES>YES': 96}
+wide wd008 shelf MSW1 {'YES>YES': 93, 'HOLD>YES': 3}
+primary ms06 spread MSC1 {'YES>YES': 112}
+stress ms48 stress Compass {'YES>YES': 16}
+wide wd013 shoal MSW1 {'YES>YES': 108, 'HOLD>YES': 4}
+stress ms49 stress Compass {'YES>YES': 32}
+primary ms07 spread MSC1 {'YES>YES': 128}
+stress ms50 stress Compass {'YES>YES': 48}
+wide wd023 shelf MSW1 {'YES>YES': 124, 'HOLD>YES': 4}
+primary ms08 spread MSC1 {'YES>YES': 144}
+stress ms51 stress Compass {'YES>YES': 64}
+stress ms52 stress Compass {'YES>YES': 80}
+wide wd100 shelf MSW1 {'YES>YES': 140, 'HOLD>YES': 4}
+primary ms09 spread MSC1 {'YES>YES': 160}
+stress ms53 stress Compass {'YES>YES': 96}
+wide wd104 shoal MSW1 {'YES>YES': 155, 'HOLD>YES': 5}
+primary ms10 spread MSC1 {'YES>YES': 176}
+stress ms54 stress Compass {'YES>YES': 112}
+primary ms11 spread MSC1 {'YES>YES': 192}
+stress ms55 stress Compass {'YES>YES': 128}
+wide wd107 shelf MSW1 {'YES>YES': 171, 'HOLD>YES': 5}
+primary ms12 tiny MSC1 {'YES>YES': 207, 'IMPOSSIBLE>IMPOSSIBLE': 1}
+wide wd113 shoal MSW1 {'YES>YES': 186, 'HOLD>YES': 6}
+primary ms13 tiny MSC1 {'YES>YES': 222, 'IMPOSSIBLE>IMPOSSIBLE': 2}
+wide wd114 shelf MSW1 {'YES>YES': 202, 'HOLD>YES': 6}
+wide wd119 shoal MSW1 {'YES>YES': 217, 'HOLD>YES': 7}
+primary ms14 tiny MSC1 {'YES>YES': 237, 'IMPOSSIBLE>IMPOSSIBLE': 3}
+wide wd121 shoal MSW1 {'YES>YES': 232, 'HOLD>YES': 8}
+primary ms15 tiny MSC1 {'YES>YES': 252, 'IMPOSSIBLE>IMPOSSIBLE': 4}
+wide wd122 shelf MSW1 {'YES>YES': 248, 'HOLD>YES': 8}
+wide wd200 shoal MSW1 {'YES>YES': 263, 'HOLD>YES': 9}
+primary ms16 tiny MSC1 {'YES>YES': 267, 'IMPOSSIBLE>IMPOSSIBLE': 5}
+wide wd208 shoal MSW1 {'YES>YES': 278, 'HOLD>YES': 10}
+wide wd212 shoal MSW1 {'YES>YES': 293, 'HOLD>YES': 11}
+primary ms17 tiny MSC1 {'YES>YES': 282, 'IMPOSSIBLE>IMPOSSIBLE': 6}
+wide wd213 shelf MSW1 {'YES>YES': 309, 'HOLD>YES': 11}
+primary ms18 tiny MSC1 {'YES>YES': 297, 'IMPOSSIBLE>IMPOSSIBLE': 7}
+primary ms19 tiny MSC1 {'YES>YES': 312, 'IMPOSSIBLE>IMPOSSIBLE': 8}
+wide wd217 shelf MSW1 {'YES>YES': 325, 'HOLD>YES': 11}
+primary ms20 tiny MSC1 {'YES>YES': 327, 'IMPOSSIBLE>IMPOSSIBLE': 9}
+primary ms21 tiny MSC1 {'YES>YES': 342, 'IMPOSSIBLE>IMPOSSIBLE': 10}
+wide wd218 shoal MSW1 {'YES>YES': 340, 'HOLD>YES': 12}
+primary ms22 tiny MSC1 {'YES>YES': 357, 'IMPOSSIBLE>IMPOSSIBLE': 11}
+primary ms23 tiny MSC1 {'YES>YES': 372, 'IMPOSSIBLE>IMPOSSIBLE': 12}
+wide wd219 shelf MSW1 {'YES>YES': 356, 'HOLD>YES': 12}
+primary ms24 edge MSC1 {'YES>YES': 388, 'IMPOSSIBLE>IMPOSSIBLE': 12}
+primary ms25 edge MSC1 {'YES>YES': 403, 'IMPOSSIBLE>IMPOSSIBLE': 13}
+primary ms26 edge MSC1 {'YES>YES': 419, 'IMPOSSIBLE>IMPOSSIBLE': 13}
+wide wd223 shelf MSW1 {'YES>YES': 372, 'HOLD>YES': 12}
+primary ms27 edge MSC1 {'YES>YES': 434, 'IMPOSSIBLE>IMPOSSIBLE': 14}
+primary ms28 edge MSC1 {'YES>YES': 450, 'IMPOSSIBLE>IMPOSSIBLE': 14}
+primary ms29 edge MSC1 {'YES>YES': 465, 'IMPOSSIBLE>IMPOSSIBLE': 15}
+primary ms30 edge MSC1 {'YES>YES': 481, 'IMPOSSIBLE>IMPOSSIBLE': 15}
+primary ms31 edge MSC1 {'YES>YES': 496, 'IMPOSSIBLE>IMPOSSIBLE': 16}
+primary ms32 edge MSC1 {'YES>YES': 512, 'IMPOSSIBLE>IMPOSSIBLE': 16}
+primary ms33 edge MSC1 {'YES>YES': 527, 'IMPOSSIBLE>IMPOSSIBLE': 17}
+primary ms34 edge MSC1 {'YES>YES': 543, 'IMPOSSIBLE>IMPOSSIBLE': 17}
+primary ms35 edge MSC1 {'YES>YES': 558, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms36 tie MSC1 {'YES>YES': 574, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms37 tie MSC1 {'YES>YES': 590, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms38 tie MSC1 {'YES>YES': 606, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms39 tie MSC1 {'YES>YES': 622, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms40 tie MSC1 {'YES>YES': 638, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms41 tie MSC1 {'YES>YES': 654, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms42 tie MSC1 {'YES>YES': 670, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms43 tie MSC1 {'YES>YES': 686, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms44 tie MSC1 {'YES>YES': 702, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms45 tie MSC1 {'YES>YES': 718, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms46 tie MSC1 {'YES>YES': 734, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+primary ms47 tie MSC1 {'YES>YES': 750, 'IMPOSSIBLE>IMPOSSIBLE': 18}
+{"decisions": {"IMPOSSIBLE": 183, "YES": 5065}, "distinct_wires": 64, "peak": {"attempts": 2, "mul": 504, "v": 22562, "visits": 15, "width": 994}, "query_bytes": 135921784, "query_credits": 97148111, "rows": 5248, "signed_deliveries": 5065}
+OK 5248 1408 12 6 {'YES>YES': 1378, 'IMPOSSIBLE>IMPOSSIBLE': 18, 'HOLD>YES': 12}
+PASS · full replay 28 comparisons

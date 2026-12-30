@@ -1,0 +1,28 @@
+import csv
+Q=list(range(-16,0))+list(range(1,17))
+def enc(w):return 49151-w if w&32768 else 16384+w
+def z(x):return 2*abs(x)-(x<0)
+def lane(v):
+ r=[(0,)]
+ for j in range(1,33):
+  best=None
+  l=32768;h=-1
+  for i in range(j-1,-1,-1):
+   w=v[i:j];n=len(w);l=min(l,v[i]);h=max(h,v[i]); k=(h-l).bit_length()
+   best=min(best or (9999,), (r[i][0]+9+15+n*k,0,i,k))
+   if n>=3:
+    a=w[0];b=w[-1];d=n-1
+    k=max((z(w[t]-((a*(d-t)+b*t+d//2)//d)) for t in range(1,n-1))).bit_length()
+    best=min(best,(r[i][0]+9+30+(n-2)*k,1,i,k))
+  r.append(best)
+ return r[-1][0]
+C=list(csv.DictReader(open('../../../ee34/kit/paired/costs.csv')))
+D={(i['name'],int(i['q'])):[enc(int(x,16))for x in i['words'].split()]for i in csv.DictReader(open('../../../ee34/kit/paired/calls.csv'))}
+A=0
+for i in C:
+ cols=list(zip(*(D[i['name'],q]for q in Q)))
+ a=sum(lane(v) for v in cols)
+ s=(a+7)//8+(4 if int(i['IMPOSSIBLE']) else 0)
+ A+=s
+ if i['name'].endswith('00'):print(i['family'],s)
+print(A)

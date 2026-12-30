@@ -1,0 +1,45 @@
+{
+  "baseline": {
+    "n": 3708,
+    "stored": 570,
+    "uniqueSettings": 3420,
+    "outcomes": {
+      "A": 1584,
+      "R": 1008,
+      "W": 1116
+    },
+    "evidence": {
+      "FAIL": 2376,
+      "PASS": 324,
+      "NO_DELIVERY": 1008
+    },
+    "uniqueOutcomes": {
+      "A": 1368,
+      "R": 936,
+      "W": 1116
+    },
+    "repeatDisagreements": []
+  },
+  "checkpoint": {
+    "hash": "92a5836707cf3daa22eef578167199b6a27f00ef30d8c8559ad96f2b9bfc70c2",
+    "records": 7
+  },
+  "other": {
+    "LanternInputs-20261227T193738Z-21105ae574e3ef96.zip": {
+      "state": "MISSING"
+    },
+    "LanternReview-20261227T194154Z-83b1e14c845a0257.zip": {
+      "state": "MISSING"
+    },
+    "418_Lantern_W142_1_Carbon_V72_1_Repair_And_JointCentroid_Package.zip": {
+      "state": "PINNED",
+      "members": 12,
+      "expanded": 570165,
+      "manifest": "not interpreted",
+      "header": "MATCH"
+    },
+    "Lantern45-20261227T184944Z-b1110bd7db404b17.zip": {
+      "state": "MISSING"
+    }
+  }
+}

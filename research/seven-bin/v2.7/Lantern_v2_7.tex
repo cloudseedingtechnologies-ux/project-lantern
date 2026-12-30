@@ -1,0 +1,302 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.7in,paperheight=10.45in,top=.87in,bottom=.86in,left=.72in,right=.72in,headheight=16pt,headsep=15pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{navy}{HTML}{162B3A}
+\definecolor{dim}{HTML}{496271}
+\definecolor{light}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Signed corrections at the BF16 boundary},pdfauthor={Constellation Crew}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{teal}PROJECT LANTERN\enspace / \enspace V2.7}
+\fancyhead[R]{\sffamily\footnotesize\color{dim}THEORY NOTE\enspace / \enspace 27 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{dim}CONSTELLATION CREW\enspace / \enspace Research draft\enspace / \enspace Real V72 HOLD}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.38pt}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries #1}\par\vspace{1pt}{\color{navy}\sffamily\fontsize{22}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sshead}[1]{\par\vspace{5pt}{\color{teal}\sffamily\large\bfseries #1}\par\nobreak}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\R}{\mathbb R}\newcommand{\F}{\mathcal F}
+\newcommand{\haty}{\widehat y}\newcommand{\hatN}{\widehat N}\newcommand{\hatD}{\widehat D}
+\newcommand{\Prob}{\mathbb P}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\smin}{\operatorname{dist}}
+\newcommand{\bfmt}{\mathrm{BF16}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{navy}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\bs}{\bar\sigma}
+\newcommand{\bb}{\mathbb B}
+\newcommand{\nn}[1]{\lVert#1\rVert_2}
+\newcommand{\rn}{\operatorname{RN}}
+\newcommand{\cQ}{Q}
+\hd{01 \quad RESULT}{Signed corrections at the BF16 boundary}
+{\large For the seven-bin Lantern model, a finite adaptive test decides whether \emph{any} BF16 answer meets the exact relative limit of $1/10$.}
+
+\highlight{\textbf{Two different guarantees.}\enspace With extra arithmetic at fixed exponential precision, the sufficient error threshold moves from $9.999\%$ to $9.99999999997\%$. With adaptive precision, the decision includes the exact $10\%$ endpoint. Two constructed inputs distinguish these guarantees.}
+
+\sshead{What changed}
+Near cancellation, the last bits of an exponent can move the actual answer in either direction. The signed test asks which way they move the \emph{squared accuracy margin}. Close to repeated roots, a second test removes squared factors whose sign is already known. It verifies every proposed factor by integer multiplication.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+BF16 answers certified & Main & Rotated & Same cell\\
+Requests & 8,036 & 768 & 2\\\midrule
+Feasible by independent referee & 6,056 & 256 & 1\\
+Signed first pass & 6,020 & 192 & 0\\
+With radial factor split & 6,056 & 240 & 0\\
+With rational factor split & \textbf{6,056} & \textbf{256} & 0\\
+Separate rational interval test & 6,056 & 256 & 0\\
+Adaptive exact decision & \textbf{6,056} & \textbf{256} & \textbf{1}\\
+\bottomrule
+\end{tabular}
+\end{center}
+The main and rotated panels contain 8,804 distinct synthetic inputs. The two final probes were designed separately to expose the fixed-grid limit. Across all 8,806, the adaptive procedure agrees with a second implementation on all 563,584 output words and all verdicts. There were 6,313 feasible cases and 2,493 infeasible ones.
+
+\sshead{How much did direction alone buy?}
+On a targeted 195-case grid sweep, a symmetric bound certified 92 of 99 feasible requests. The signed bound certified all 99. Both used the same exponent, pivot, proposal and error charges. A separate center-distance bound also passed all 99.
+
+\smallskip
+{\small\color{dim}The factor refinements followed inspection of the failure cases. These panels establish regression coverage. They give no estimate of real-model coverage or hardware cost. This draft contains a mathematical proof and executable checks. External review remains open.}
+\newpage
+\hd{02 \quad MODEL}{Decide the sign of one polynomial}
+Each row has integer $-144\le j_i\le0$, integer $0\le b_i\le6$, positive integer multiplicity $c_i$ and a 64-dimensional BF16 value $v_i$ with coordinates in $[-1,1]$. Total multiplicity lies in $[1,65536]$. Take $A=2^{149}$ and integer $|T|\le A$. Then
+\[
+ w_i=c_i\,2^{j_i}e^{b_i T/A},\qquad
+ y=\frac{\sum_i w_i v_i}{\sum_i w_i},\qquad X=e^{|T|/A}.
+\]
+For negative $T$, replace $b_i$ by $6-b_i$. The common factor cancels in the ratio. This special score family assumes exact powers of two. Any conversion of a general score into this model needs its own error bound.
+
+\sshead{Exact state and delivered words}
+Write $V_i=2^{133}v_i$ and $Z=2^{133}z$ for the actual BF16 input and output words in minimum-subnormal units. For the oriented slopes store
+\[
+ (D,N)(X)=\sum_{b=0}^6 X^b\!\!\sum_{i:b_i=b} c_i\,2^{144+j_i}(1,V_i),
+ \qquad 2^{133}y=N(X)/D(X).
+\]
+All coefficients are integers and $D(X)>0$. Expanding the two squared norms gives
+\highlight{\centering
+$\displaystyle P_Z=\nn{N}^2-100\nn{N-ZD}^2
+=-99\nn{N}^2+200D\langle Z,N\rangle-100D^2\nn{Z}^2.$\\[4pt]
+$\displaystyle P_Z(X)\ge0 \quad\Longleftrightarrow\quad
+ 10\nn{z-y}\le\nn y.$}
+At $y=0$ only zero passes. A contact with $P_Z(X)=0$ passes exactly. At nonzero $y$ this is an ordinary relative error test. No tolerance buffer enters the decision.
+
+\sshead{Accuracy of a proposal versus existence}
+The nearest BF16 vector minimizes squared distance by choosing a nearest word in each coordinate. Thus a negative sign for that proven nearest vector excludes \emph{all} BF16 answers. For an arbitrary proposal, a negative sign excludes only that proposal. Check the neighboring midpoints using the signs of
+\[
+ 2N_i-(Z_i+Z_i')D .
+\]
+Parity resolves exact ties. All proposed and nearest outputs lie in $[-1,1]^{64}$. The coefficient $\ell_1$ bounds for $D,N_i$ are $2^{160},2^{293}$. The margin has degree at most 12 and norm at most $401\cdot 2^{592}<2^{601}$. Midpoint norms are at most $2^{295}$. These bounds also cover signed cancellation.
+\newpage
+\hd{03 \quad FIXED PRECISION}{Move the sufficient threshold}
+Set $Q=2^{184}$. Page 4 constructs a center $c/Q$ with $|X-c/Q|\le11/Q$, both arguments at least one. Propose $z$ by rounding the \emph{exact} center ratio $y_c=y(c/Q)$ to nearest-even BF16. A short guard gives a worst-case statement for all inputs.
+
+\sshead{A uniform bound on motion}
+Along the log argument, the directional derivative of the value mean, projected onto any unit vector $a$, equals $\operatorname{Cov}(\langle a,v_i\rangle,b_i)$. Projections lie in $[-8,8]$ and slopes in $[0,6]$. Their standard deviations are at most 8 and 3. Hence
+\[
+ \nn{y-y_c}\le24|\log X-\log(c/Q)|\le264/Q.
+\]
+Use integer units with $H=2^{96}$, $S=2^{133}H$, and let $h=\lfloor S y_c\rfloor$ coordinatewise. A full 64-vector of flooring errors has norm at most eight. Set
+\[
+ B=8+264\cdot2^{45},\quad C=\nn h,\quad R=\nn{h-HZ}.
+\]
+Then $\nn{h-Sy}\le B$. The following test needs only integer divisions and integer square roots beyond the center calculation.
+\highlight{\centering$\displaystyle
+10\lceil R\rceil+11B\le\lfloor C\rfloor
+\quad\Longrightarrow\quad 10\nn{z-y}\le\nn y.$}
+Indeed, $S\nn{z-y}\le R+B$ and $S\nn y\ge C-B$.
+
+\sshead{Why this guard must pass sufficiently good cases}
+Suppose $y\ne0$ and a BF16 witness has error at most $\eta\nn y$, with $\eta\le1/10$. The witness is nonzero, so $S\nn y\ge10H/11$. Nearest rounding at the center gives $R\le\eta S\nn y+B$. Consequently the guard passes whenever
+\[
+ (1-10\eta)\frac{10H}{11}\ge22B+11.
+\]
+For $\eta=1/10-3\cdot10^{-13}$ the inequality holds by integer comparison. The sufficient gap is now at most $3\cdot10^{-11}$ percentage points, over 33 million times smaller than the earlier stated gap of $0.001$ percentage point.
+
+\highlight{\textbf{Scope.} This guarantee comes from the center guard and the finer exponential grid. It need not hold for the signed Taylor test alone. A failed guard passes control to another proof. No guard changes the requested limit.}
+\newpage
+\hd{04 \quad EXPONENTIAL}{An eleven-tick enclosure}
+Let $t=|T|/A$, $i=\min(\lfloor 2^{30}t\rfloor,2^{30}-1)$, $a=(i+1/2)2^{-30}$ and $\delta=t-a$. Split $i$ into five base-64 digits $d_1,\dots,d_5$, most significant first. Thus
+\[
+ a=\sum_{j=1}^5 a_j,\qquad
+ a_j=(d_j+\tfrac12{\bf 1}_{j=5})2^{-6j},\qquad
+ |\delta|\le d=2^{-31}.
+\]
+Store each $e^{a_j}$ and $1/k!$ for $0\le k\le5$ rounded to nearest-even on the grid of step $Q^{-1}$. For all 320 factors, exact 64th degree Taylor sums with an upper remainder of $2/65!$ certify the stored rounding. Zero is exact.
+
+\sshead{A polynomial followed by five products}
+Evaluate the quintic in $\delta$ by Horner rounding each product. Multiply by the five factors in digit order, rounding once per product. The initial error in ticks satisfies
+\[
+ E_0\le\tfrac12\sum_{k=0}^4 d^k+
+ \tfrac12\sum_{k=3}^5 d^k+\frac{Qd^6}{720(1-d)}<0.501.
+\]
+Here the first three coefficients are exact. The first sum pays for five rounded products. The second pays for the other coefficients. The last term bounds the exponential tail.
+
+Each factor differs from its exact value by at most $1/(2Q)$. Telescoping the product, each of the five table errors has amplification at most $e(1+1/(2Q))^5<11/4$, since $a+\delta=t\le1$ and the exact factors are at least one. The same bound covers the initial error. After the first digit the sum of remaining exponents is at most $1/64$. Each product rounding is amplified by at most $e^{1/64}(1+1/(2Q))^5<33/32$. Therefore
+\[
+ Q|X-c/Q|\le\tfrac{11}4(E_0+5/2)+\tfrac{33}{32}\tfrac52<11.
+\]
+Use $\ell=\max(Q,c-11)$ and $h=\min(3Q,c+11)$. At $T=0$ take $\ell=c=h=Q$.
+
+\sshead{Cost of the extra resolution}
+The front end consumes 11 arithmetic slots, one for the displacement, five for Horner and five for composed products, under the v2.6 addressing and preload rules. The image occupies $128+24(320+6)=7,952$ bytes. The older 14-tick method consumed 10 slots and 7,808 bytes. Both fit the stated 12-slot, 8,192-byte ceilings. Verification work is charged separately on page 9.
+\newpage
+\hd{05 \quad SIGNED CORRECTION}{Keep the direction of the last bits}
+Let $P$ be a margin or midpoint polynomial. First accept its exact sign by evaluation at 1 if $T=0$, and return exact zero for the zero polynomial. Otherwise choose $r=1$ if $c/Q<3/2$ and $r=2$ elsewhere. Let $\sigma=\mathrm{sgn}(X-r)$. For $r=2$ compute it by comparing $|T|$ with $\lfloor A\log 2\rfloor$, pinned by the series for $2\operatorname{atanh}(1/3)$. Then
+\[
+ U=\sigma(X-r)>0,\qquad P(r+\sigma U)=U^m g(U),\quad g(0)\ne0.
+\]
+The exact power $U^m$ can be discarded even for odd $m$. Its sign is known. The count of initial zero coefficients gives $m$. The growth of the coefficient norm under translation is at most $3^{12}$.
+
+\sshead{One value, one derivative and a remainder}
+Round $c$ to the nearest multiple $p$ of $2^{24}$, retaining a 160-bit fractional pivot. Write
+\[
+ u_0=\sigma(p/Q-r),\qquad [a,b]=\operatorname{sort}\{\sigma(\ell-p),\sigma(h-p)\},
+ \qquad R=\max(|a|,|b|).
+\]
+Thus $U=u_0+d'/Q$ for some $d'\in[a,b]$. The pivot and every point on the displacement segment have magnitude at most one. Evaluate $V\approx Q^2g(u_0)$ and $W\approx Q^2g'(u_0)$ by Horner with nearest rounding to an integer at every step. Each error is at most six ticks because there are at most 12 steps.
+\[
+ M=\sum_{j\ge2}\binom j2|g_j|,\qquad
+ E=6+\lceil6R/Q\rceil+MR^2 .
+\]
+Taylor's theorem bounds $|g''|/2$ by $M$. The full interval is
+\highlight{\centering$\displaystyle
+ V+\left\lfloor\frac{\min(Wa,Wb)}Q\right\rfloor-E
+ \ \le\ Q^2g(U)\ \le\
+ V+\left\lceil\frac{\max(Wa,Wb)}Q\right\rceil+E.$}
+The sign is certified if the lower endpoint is positive or the upper endpoint negative. If the interval touches zero, keep the case open. Algebraic zero is handled before this step.
+
+\sshead{Direction in isolation}
+Replace $[a,b]$ by $[-R,R]$ while keeping the same $V,W,M$ and output. Exactly seven feasible queries in the grid panel lose their proof. All seven have zero tick offset in their three-request groups. The two intervals have the same maximum displacement.
+\newpage
+\hd{06 \quad REPEATED ROOTS}{Factor the contact before squaring}
+On the 8,036 main inputs the signed test left 318 open signs. Of these, 36 corresponded to a feasible answer. Direct polynomial arithmetic resolved every sign with unrestricted integers. One intermediate coefficient after subtraction reached 2,798 bits. A guarded implementation stopped on eight cases, four of them feasible.
+
+\sshead{The two radial contacts}
+With $Z$ fixed, let $h_a=aN-10ZD$ for $a\in\{9,11\}$. Exact expansion gives
+\[
+ 11P_Z=20D\langle Z,h_{11}\rangle-9\nn{h_{11}}^2,\qquad
+ 9P_Z=-20D\langle Z,h_9\rangle-11\nn{h_9}^2 .
+\]
+When the coordinates of $h_a$ are multiples of a common polynomial $v$, that polynomial divides $P_Z$ over the rationals. Take primitive integer $v$ with positive leading coefficient. Exact integer division and a product check establish $P_Z=vg$. The two signs can now be evaluated separately. This early split resolved all eight width stops. It resolved 72 main cases directly, with the general reduction used on the remaining 246 open signs.
+
+\sshead{Rotated contacts expose a missed assumption}
+In two coordinates, take the proposal $Z=(1,0)$ in minimum-subnormal units. For $a^2+b^2=r^2$, the target
+\[
+ Y_0=\frac{(100r+10a,10b)}{99r}
+ \quad\text{satisfies}\quad \nn{99Y_0-100Z}=10\nn Z .
+\]
+This point need not lie on the proposal ray. Perturb in either radial direction relative to the circle center, or along its tangent. The tangent changes the squared margin only at second order. Of 768 distinct trials, 32 reached the radial method's cap, including 16 feasible trials. All 32 involved $(X^2+X-4)^3$ at scale $2^{-144}$.
+
+\sshead{Rational proposal, exact proof}
+Choose a largest-magnitude coordinate of $Z$. At $c/Q$ take the last continued-fraction convergent $a/b$ to $N_i/D$ with $b\le65536$. Propose $v=\operatorname{prim}(bN_i-aD)$. Accept the split only if $v$ is nonconstant and exact division gives $P_Z=vg$. Otherwise use the full margin. This variant was designed after the rotated failures. It certified all 256 feasible rotated cases and preserved all 6,056 main deliveries.
+\newpage
+\hd{07 \quad COMPLETENESS}{How the adaptive test reaches equality}
+\textbf{Claim.} With sufficiently large integer arithmetic and variable work, every valid input in the model on page 2 admits a terminating decision of BF16 feasibility at exactly $1/10$.
+
+For $T=0$ every required expression is rational. For $u=|T|>0$, the following argument shows that a nonzero integer polynomial $P$ cannot vanish at $X=e^{u/A}$. It also applies to the factors on page 6. Remove powers of $X$, and write $P=\sum_{j=0}^d c_j X^j$ with $c_0\ne0$. Constants are immediate. For $d>0$ choose arbitrarily large $n\equiv1\bmod |c_0|Aud!$. Define
+\[
+ r_j=ju/A,\quad f(x)=\frac{(Ax)^{n-1}\prod_{k=1}^d(Ax-ku)^n}{(n-1)!},
+ \quad F(x)=\sum_{k=0}^{(d+1)n-1}f^{(k)}(x).
+\]
+Expanding the numerator around $r_j$ gives integer coefficients. Every derivative of order at least $n$ at $r_j$ is divisible by $n$. Below that order only the $(n-1)$st derivative at zero contributes. Therefore the integer
+\[
+ J=\sum_j c_j F(r_j)\equiv c_0 A^{n-1}((-u)^d d!)^n\not\equiv0\pmod n.
+\]
+Since $F-F'=f$, integration gives
+\[
+ F(0)P(X)-J=\sum_j c_j\int_0^{r_j} e^{r_j-x}f(x)\,dx .
+\]
+The right side tends to zero, bounded in magnitude by $\|P\|_1\,d\,3^d(Ad)^{(d+1)n-1}/(n-1)!$ for coefficient norm $\|P\|_1$. If $P(X)=0$ this contradicts $|J|\ge1$.
+
+\sshead{A terminating decision}
+Use a directed exponential interval, doubling the fractional precision after any unresolved midpoint or margin. The enclosures converge. For example, the adaptive sum rounds at $p+24$ fractional bits until the next retained term is at most one tick. The remaining tail is at most a tick and the accumulated error is $O(p\,2^{-p})$. Exact polynomial identities settle ties by parity. Every nonidentity comparison eventually separates. Only finitely many BF16 midpoints are possible.
+
+Removing a factor $S^2$ from $P=\lambda S^2R$ preserves the sign of $\lambda R$ for nonzero $T$ after the exact identity is checked. This saves precision but is optional. The independent power-sum verifier and an explicit, impractically large uniform separation estimate appear in \texttt{ref/FULL.md}.
+\newpage
+\hd{08 \quad OBSTRUCTIONS}{Two sides of a single grid cell}
+For the old two-bin example $y=(qX-p)/(qX+p)$, the cutoff for the smallest positive BF16 word is $X_*=p(11\cdot2^{133}+10)/(q(11\cdot2^{133}-10))$. For $(p,q)=(154,87)$ and
+\begin{center}\small\ttfamily 407510960938781792102614973228054261146878280\end{center}
+the lower neighbor on the old $2^{-160}$ grid lies below $X_*$ and $X$ lies above it. The new signed check passes. A symmetric check at the higher precision passes as well. One query tick lower, the nearest word fails.
+
+\sshead{Moving the obstruction to 184 bits}
+Let $T=A$, so $X=e$. Define $K=\lfloor 2^{200}e\rfloor$. A directed integer expansion at 368 fractional bits proves, with $m=\lfloor Qe\rfloor$,
+\[
+ m/Q<K/2^{200}<e<(K+1)/2^{200}<(m+1)/Q.
+\]
+For $k=K$ or $K+1$ build a single-coordinate input in subnormal units:
+\[
+ D(x)=11H(x),\qquad N(x)=10H(x)+2^{56}x-k\,2^{-144}.
+\]
+Here $H$ sums the weights of groups. One group of 11 rows of weight $x$ contributes values $10,2^{56}$ and nine zeros. For each set bit $i$ of $k$, use 11 rows of weight $2^{\min(0,i-144)}$ with values $10,-2^{\max(0,i-144)}$ and nine zeros. All values are exact BF16 words in these units. The larger instance uses only 1,166 rows.
+
+Throughout the cell, $H(x)\ge x>2$ and the perturbation has magnitude at most $2^{-128}$. Therefore $N/D$ stays close to $10/11$ and the nearest word is 1. It passes precisely when $2^{200}x\ge k$. The two actual requests have opposite verdicts.
+\highlight{\textbf{Consequence.} Even the tightest outward 184-bit dyadic interval for $e$ contains infeasible points for the feasible input. A proof required to cover its entire interval must decline that input. This argument concerns interval coverage. It leaves room for other fixed-width representations and direct symbolic tests.}
+The two fixed variants and the projective interval test held both requests. Adaptive evaluation separated them at 368 fractional bits. The independent referee used 384.
+\newpage
+\hd{09 \quad RESOURCE ACCOUNTING}{What the certificates cost}
+\sshead{Storage and arithmetic}
+The previous logical allowance is 16,727 bytes of state, 8,192 bytes of policy and a 24,576-byte proof arena. The bank is unchanged. The new table fits. The numerical experiments implement exact arithmetic in Python. All byte counts here describe potential packed layouts. No Python memory or hardware performance claim follows.
+
+\begin{center}\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Signed first pass, dense accounting & Work or bound\\\midrule
+Seven central powers, with shifts & at most 6 products\\
+65 central contractions, seven bins & 455 products\\
+28 symmetric bin pairs, 64 coordinates & 1,792 products\\
+Scalar products against $Z$ and its squared norm & 512 products\\
+Combine $D$ with cross terms & 56 products plus constants\\
+Translate the margin by 1 or 2 & 91 terms\\
+Value and derivative & at most 23 Horner products\\
+\bottomrule
+\end{tabular}
+\end{center}
+Charge also 64 nearest conversions, additions, the sign interval, shifts, branches and checks. The center guard adds 64 scaled divisions, two sums of 64 squares and two integer square roots, which can be cached. The center's numerator is below $2^{1407}$ and flooring with 96 extra bits stays below $2^{1503}$. Products in the signed test fit 1,200 magnitude bits. The first pass can stream one coordinate at a time. For example, 7 power lanes of 160 bytes, 96 scratch lanes of 192 bytes and a 2,048-byte input and control reserve occupy 21,600 bytes.
+
+\sshead{Extra work is significant}
+The optional bounded factor routine allows 192 polynomial division steps and 8,192 counted polynomial products with checked 2,560-bit lanes. The rational guess adds up to 32 scalar divisions, plus primitive normalization, integer GCDs and exact sign checks. The experiment observed at most 152 steps, 859 counted products and 11 continued-fraction divisions. This is a different verification budget from v2.6. Packing all factor scratch into 24,576 bytes remains unverified.
+
+The projective alternative preserves seven margin checks and 2,560-bit widths by rounding arguments outward to rational neighbors with denominators at most $2^{160}$. It adds up to 699 Euclidean iterations and terminal work. The main panel observed a maximum of 482. See \texttt{checks/PROJECTIVE.md}. The adaptive proof has a separate, variable resource contract.
+\newpage
+\hd{10 \quad EVIDENCE}{Keep gains and losses paired}
+\begin{center}\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Panel & Inputs & Feasible & v2.6 & Signed & Rational split\\\midrule
+Development & 4,676 & 4,106 & 4,106 & 4,106 & 4,106\\
+Legacy & 603 & 343 & 343 & 343 & 343\\
+Transfer & 1,200 & 908 & 908 & 908 & 908\\
+Two disputed cutoffs & 6 & 4 & 3 & 4 & 4\\
+Independent stress & 1,152 & 528 & 528 & 528 & 528\\
+Other cancellation roots & 204 & 68 & 68 & 32 & 68\\
+Grid sweep & 195 & 99 & 65 & 99 & 99\\\midrule
+Main total & 8,036 & 6,056 & 6,021 & 6,020 & 6,056\\
+Rotated follow-up & 768 & 256 & --- & 192 & 256\\
+Same-cell pair & 2 & 1 & --- & 0 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+The raw signed method gained 35 but lost 36 main deliveries against v2.6. Only after factoring did it preserve all 6,021 and add the 35. No delivered word failed the independent accuracy test. All 128 nonzero exact contacts and 61 exact zero targets on the main panel passed.
+
+\sshead{Precision escalation on 8,036 requests}
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Highest fractional scale & 184 & 368 & 736 & 1,472\\\midrule
+Adaptive without square removal & 7,708 & 186 & 121 & 21\\
+Adaptive with square removal & 8,026 & 4 & 6 & 0\\\bottomrule
+\end{tabular}
+\end{center}
+The remaining ten escalations in the second row proved nearest-word decisions on infeasible legacy cases. Their first-pass margins were already negative. On the rotated panel the adaptive route completed all cases at 184 fractional bits. Fractional scales are distinct from intermediate integer widths.
+
+\sshead{Interpretation and next test}
+There are three useful strategies. The guard has a simple sufficient theorem. The projective and factored approaches tied on coverage, with different arithmetic costs. The exact finisher alone resolved the deliberately subgrid pair. A next comparison should fix the same scratch, integer-operation and retry budgets and use untouched cancellation geometries.
+
+\highlight{\textbf{Research decision \quad HOLD.} The complete decision is for the seven-bin model. Arbitrary logits, bounded-latency inference, production kernels, independent custody and real-head performance remain open. Archived 407 stays quarantined and campaign 426 remains paused.}
+\end{document}

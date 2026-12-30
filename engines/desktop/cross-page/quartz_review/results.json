@@ -1,0 +1,68 @@
+{
+  "axis_ticks": 1913,
+  "cases": {
+    "dense": [
+      "YES",
+      358,
+      24,
+      4
+    ],
+    "edge": [
+      "HOLD",
+      579,
+      17,
+      0
+    ],
+    "empty": [
+      "YES",
+      62,
+      17,
+      15
+    ],
+    "extreme": [
+      "YES",
+      454,
+      31,
+      0
+    ],
+    "minimum": [
+      "YES",
+      454,
+      1,
+      0
+    ],
+    "near": [
+      "YES",
+      438,
+      17,
+      0
+    ],
+    "projection": [
+      "YES",
+      163,
+      25,
+      13
+    ],
+    "strict": [
+      "IMPOSSIBLE",
+      579,
+      17,
+      0
+    ],
+    "tiny": [
+      "IMPOSSIBLE",
+      558,
+      17,
+      0
+    ]
+  },
+  "inputs": {
+    "atlas/bench.py": "5f39fdbf8c76c09786b094876d085848c2be8e6ea1e01e91dbf57ea69f965353",
+    "atlas/kernel.py": "0dff9f821d5d3bd131659d34932e9d8e1a11a472fedd0d18439e555e7c242058",
+    "plane_math/audit.py": "7c333015033b24240d83f52d1837fa66c78d2192737f1b1f5cf08683369a1b37",
+    "plane_truth/oracle.py": "be3a21709711ca9f2ebd06ea9d5a4dce30d1f8817e2856906d8cd353a17200eb",
+    "referee/truth.py": "f241e44e6ad646aa6822a0669454df0148212101ce11066a2261cedf6416b516"
+  },
+  "mutations_rejected": 40,
+  "rom_sha256": "8f44ecee3892a7c4332d2fc153209993f1d34659c64baeec3718a6ae8b3775e1"
+}

@@ -1,0 +1,780 @@
+{
+  "archived_rc1": {
+    "capture_sha256": "8180489322b4b53bf5d5e9bf06b88b9e4fc9c371c9ab6d0bc4e6b3339cd72a66",
+    "html": "PASS",
+    "key_comparison": {
+      "accurate_false_proxy_to_refusal": 36,
+      "astra": {
+        "constructive_format_witnesses": 2748,
+        "input_sha256": "8565366983ecf794b6cfc2bbbe95cd60c2ea9c10fe41e338b4131bff494c6d69",
+        "matched": 3708,
+        "negative_zero_ids_matched": 36,
+        "scope": "Astra calls.csv supplies request keys and individual checks, without a separate full-pass label. The full-pass set is from verified rc1 evidence.",
+        "shared_fields": [
+          "accuracy",
+          "attainable",
+          "axis",
+          "fallback",
+          "family",
+          "index",
+          "mode",
+          "proxy",
+          "reversed_weights",
+          "route",
+          "stored_sha256"
+        ]
+      },
+      "counts": {
+        "accurate_false_proxy": 36,
+        "accurate_proxy_bad_weights": 1224,
+        "fixtures": 618,
+        "full_by_family": {
+          "max": 288,
+          "tail": 36
+        },
+        "full_off": 18,
+        "full_on": 306,
+        "full_passes": 324,
+        "full_settings": 252,
+        "indexed_requests": 3708,
+        "intersection": 0,
+        "negative_zero_refusal": 36,
+        "outcomes": {
+          "A": 1584,
+          "R": 1008,
+          "W": 1116
+        },
+        "outcomes_unique": {
+          "A": 1368,
+          "R": 936,
+          "W": 1116
+        },
+        "settings": 3420,
+        "settings_by_multiplicity": {
+          "1": 180,
+          "2": 72
+        },
+        "tensors": 570,
+        "unique_full_by_family": {
+          "max": 216,
+          "tail": 36
+        }
+      },
+      "coverage": {
+        "compare": "actual full keys from rc1 rows, archived keys re-read by frozen receiver, precommitted guard keys and independent fixture slots",
+        "comparison_unique_settings": "exact set equality on stored SHA-256, format and boolean fallback",
+        "duplicate_indexed_keys": 0,
+        "encoding": "Compact JSON arrays ending with LF, boolean switches. Unique settings omit index.",
+        "extra": [],
+        "indexed_key_sha256": "af0e4a88eb9f2193c2eaf581860f7472f8516b1b721ae054bb80f96e3059411a",
+        "indexed_order": "request order",
+        "missing": [],
+        "repeated_status_disagreements": 0,
+        "setting_key_sha256": "cae1419311eb84a0c2e406816b4aeb7f535bb69e9e72b63c86c7f6b5ad74c8d5",
+        "setting_order": "lexicographic [stored, format, fallback] with false before true"
+      },
+      "digest_rc1_rows": "ba6317db41ec342248368bab658e6aa5cb6cd1e054fa41036996d5948771b34d",
+      "full_both": 18,
+      "full_to_no_delivery": 288,
+      "methods": "Merge on all four fields, including index despite repeated stored words. Independently compare rc1 opaque keys to its raw ledger and archived raw transcript row commitments. Exact fractions for the 36 false bounds.",
+      "newly_full_when_off": 0,
+      "paired_calls": 1854,
+      "receipt_rc2_rounding": "HOLD on the 2700 archived deliveries. The old fixture evidence label does not answer this new question.",
+      "scope": "Archived 407 finite grid. A is accurate, W wrong and R refused. All status labels and full passes refer to rc1. New provenance and rounding are separate.",
+      "switches": {
+        "BF16": {
+          "OFF_to_ON": {
+            "A->A": 210,
+            "A->R": 0,
+            "A->W": 0,
+            "R->A": 108,
+            "R->R": 72,
+            "R->W": 84,
+            "W->A": 0,
+            "W->R": 0,
+            "W->W": 144
+          },
+          "ON_to_OFF": {
+            "A->A": 210,
+            "A->R": 108,
+            "A->W": 0,
+            "R->A": 0,
+            "R->R": 72,
+            "R->W": 0,
+            "W->A": 0,
+            "W->R": 84,
+            "W->W": 144
+          }
+        },
+        "FP32": {
+          "OFF_to_ON": {
+            "A->A": 210,
+            "A->R": 0,
+            "A->W": 0,
+            "R->A": 108,
+            "R->R": 72,
+            "R->W": 84,
+            "W->A": 0,
+            "W->R": 0,
+            "W->W": 144
+          },
+          "ON_to_OFF": {
+            "A->A": 210,
+            "A->R": 108,
+            "A->W": 0,
+            "R->A": 0,
+            "R->R": 72,
+            "R->W": 0,
+            "W->A": 0,
+            "W->R": 84,
+            "W->W": 144
+          }
+        },
+        "FP64": {
+          "OFF_to_ON": {
+            "A->A": 210,
+            "A->R": 0,
+            "A->W": 0,
+            "R->A": 108,
+            "R->R": 72,
+            "R->W": 84,
+            "W->A": 0,
+            "W->R": 0,
+            "W->W": 144
+          },
+          "ON_to_OFF": {
+            "A->A": 210,
+            "A->R": 108,
+            "A->W": 0,
+            "R->A": 0,
+            "R->R": 72,
+            "R->W": 0,
+            "W->A": 0,
+            "W->R": 84,
+            "W->W": 144
+          }
+        },
+        "all": {
+          "OFF_to_ON": {
+            "A->A": 630,
+            "A->R": 0,
+            "A->W": 0,
+            "R->A": 324,
+            "R->R": 216,
+            "R->W": 252,
+            "W->A": 0,
+            "W->R": 0,
+            "W->W": 432
+          },
+          "ON_to_OFF": {
+            "A->A": 630,
+            "A->R": 324,
+            "A->W": 0,
+            "R->A": 0,
+            "R->R": 216,
+            "R->W": 0,
+            "W->A": 0,
+            "W->R": 252,
+            "W->W": 432
+          }
+        }
+      }
+    },
+    "original_407_native_execution": false,
+    "readback": {
+      "actual_vs_sealed_rows": 3708,
+      "archived_body_file_sha256": "825dd6f74f15dd2efeb09f78e2e4ab42e82c5664c2ad23a91e7ad01f173e471b",
+      "category_differences": 0,
+      "decisions": {
+        "accurate_false_proxy": 36,
+        "accurate_proxy_bad_weights": 1224,
+        "refused": 1008,
+        "witness_pass": 324,
+        "wrong": 1116
+      },
+      "delivery_pairs_of_64": 2700,
+      "divisions": "Integer units 2^-1074 and rational endpoints. Exact relative limit 1/10. Convex interval maximum at endpoints, minimum at the constrained vertex.",
+      "final_reencoding_bitwise_roundtrip": 2700,
+      "numerically_identical_nominal_and_final": 2604,
+      "raw_repeat_disagreements": 0,
+      "raw_repeated_settings_compared": 288,
+      "scope": "Fresh integer check of all original raw decisions and words against the pinned reference. Weight and full labels retained from the verified 17 reports. The stored f64 delivery is re-encoded only if it widens back to the exact original bits. This check does not infer an unrecorded rounding path.",
+      "sealed_expectation_sha256": "533076c301deea6d48a6a300130506c40b72998123a360726d8503a1e5e2c9cb",
+      "signed_zero_diagnostic_counts": 36,
+      "signed_zero_interpretation": "The exact logged fast center times the one nonzero stored V coordinate lies in (-2^-1075,0) while the logged arithmetic charge is zero. The negative zero product is inferred under FP64 nearest rounding, without any refusal counted as delivered.",
+      "status": "PASS"
+    },
+    "reports_matching_byte_for_byte": 17,
+    "weight_consistency": {
+      "archived_order_envelope_equals_one": {
+        "FAIL": 180,
+        "HOLD": 144
+      },
+      "calls": 2700,
+      "full_key_count": 324,
+      "interpretation": "Center sum is a separate diagnostic. The primary model has 324 nonunit sums. The archived envelope excludes one for 180 and leaves 144 unresolved. Neither an exact center sum nor a separate experimental rule has been added to the frozen gates.",
+      "interval_normalization_feasible_on_passes": 324,
+      "matched_full_key_sha256": "af0e4a88eb9f2193c2eaf581860f7472f8516b1b721ae054bb80f96e3059411a",
+      "partition": {
+        "contained": 324,
+        "outside": 2088,
+        "reversed": 288
+      },
+      "physical_cases": 618,
+      "reported_center_equals_one_on_primary_model": {
+        "FAIL": 324
+      },
+      "routes": {
+        "fast": 2124,
+        "tier1b": 576
+      },
+      "scope": "Consistency of archived 407 tables with pinned mathematical weight intervals, logged public helpers and rounded basis centers. Internal tier1b endpoints remain rc1 reconstruction. No native proof or exact execution order inferred.",
+      "sources_for_passing_calls": {
+        "integer_reconstruction_plus_basis": 288,
+        "public_fast_helper": 36
+      },
+      "weight_positions": 356400
+    }
+  },
+  "deliverables": [
+    {
+      "bytes": 9698,
+      "path": "RESULTS.md",
+      "sha256": "83736a0775f78b509163195d59113fe4e8315b7f6dc9f911d504c8b3294c3f3a"
+    },
+    {
+      "bytes": 4468,
+      "path": "HANDOFF.md",
+      "sha256": "a98fd4851b6d2262d83697511f6832f42a80c7a55d51988bb557f23c24c5983e"
+    },
+    {
+      "bytes": 4587,
+      "path": "README.md",
+      "sha256": "2f03b15bf3382367bb88ba3a7239d84c52bc369f0f851d061328a8bf2bb2eeac"
+    },
+    {
+      "bytes": 9438,
+      "path": "verify_offline.py",
+      "sha256": "964113c5459ee94483e0cfbec05d451b0f8eb7ff18f07efbe0e967a003f9b2f5"
+    },
+    {
+      "bytes": 679,
+      "path": "reports/rc1-replay.txt",
+      "sha256": "3d93b581fcb4f5e0e57663804d135cddf1804e84aa381be1311023f7129ac242"
+    },
+    {
+      "bytes": 2154,
+      "path": "reports/zip64.json",
+      "sha256": "2b6448078487e6a5e4971209a63b86816b61ac40cadf45b26bb373c1d5a6a82d"
+    },
+    {
+      "bytes": 108365,
+      "path": "reports/stored-gaps.json",
+      "sha256": "6bb9cb6785856c2ab9d43eaf84c20a519f86181558e543dfc80eec7154b27488"
+    },
+    {
+      "bytes": 8366,
+      "path": "reports/double-rounding.json",
+      "sha256": "da9ee486e93b44fabdffc56ee068c402ecb12a9fbc32b6708bc667cc52416f60"
+    },
+    {
+      "bytes": 1166,
+      "path": "reports/weight-review.json",
+      "sha256": "61b6e64e70a958741288b8b2a9235f9cf9085140b3776a1cb9bb71b112e2367d"
+    },
+    {
+      "bytes": 27498,
+      "path": "reconciled/full-pass-keys.jsonl",
+      "sha256": "af0e4a88eb9f2193c2eaf581860f7472f8516b1b721ae054bb80f96e3059411a"
+    },
+    {
+      "bytes": 20430,
+      "path": "reconciled/full-pass-settings.jsonl",
+      "sha256": "cae1419311eb84a0c2e406816b4aeb7f535bb69e9e72b63c86c7f6b5ad74c8d5"
+    },
+    {
+      "bytes": 9954870,
+      "path": "raw-evidence/raw-results.jsonl",
+      "sha256": "825dd6f74f15dd2efeb09f78e2e4ab42e82c5664c2ad23a91e7ad01f173e471b"
+    },
+    {
+      "bytes": 436633,
+      "path": "route-study/unpaired.csv",
+      "sha256": "747542dd86b29bf9373bb7b0977f61112c7cee7a793d2fa46536b9e393daaf2c"
+    },
+    {
+      "bytes": 5910,
+      "path": "legacy-study/evidence/legacy.json",
+      "sha256": "19e6064771683b5d0d4edcb3f563f6ca5a6bcda8a41c4953418bfdefd773133a"
+    }
+  ],
+  "detached_checksums": 4,
+  "environment": {
+    "architecture": "x86_64",
+    "cpu": "Intel Xeon Platinum 8573C as reported by guest",
+    "execution": "Codex Cloud, original conversation",
+    "host_allocation": "shared, cgroup limit 4 CPU equivalents and 16 GiB, CPU only",
+    "kernel": "6.18.64",
+    "network": "Authorized private Drive reads for assigned evidence only. All computation and replay offline. No outbound handoff.",
+    "node": "v24.22.3",
+    "os": "Debian 13",
+    "parallelism": "Sequential replay, one V8 worker pool thread, threaded numerical library limits set to one. No reservation changes.",
+    "python": "3.12.14",
+    "seed": null
+  },
+  "gaps": {
+    "by_index": {
+      "28": {
+        "near_gap": "680564733841876926926749214863536422911/10384593717069655257060992658440192",
+        "q112_deficit": "1/2"
+      },
+      "29": {
+        "near_gap": "680564733841876926926749214863536422911/10384593717069655257060992658440192",
+        "q112_deficit": "1/2"
+      },
+      "30": {
+        "near_gap": "87112285931760246646623899502532662132735/1329227995784915872903807060280344576",
+        "q112_deficit": "1/256"
+      },
+      "31": {
+        "near_gap": "87112285931760246646623899502532662132735/1329227995784915872903807060280344576",
+        "q112_deficit": "1/256"
+      }
+    },
+    "dot_products": 3168,
+    "fixtures": 24,
+    "matching_independent_methods": [
+      "signed integer BF16 quanta multiplied then summed",
+      "independently widen words to binary32 and sum exact Fraction products"
+    ],
+    "order": "Frozen using only stored inputs before opening summaries",
+    "q112_ceiling": 340282366920938463463374607431768211456,
+    "q112_floor": 340282366920938463463374607431768211455,
+    "source": "28d5fe342103d3d2841617ff0396c8736a5c300c6229b290c7df155b71b51167"
+  },
+  "inputs": [
+    {
+      "bytes": 5483,
+      "name": "01_Desktop_Prompt.txt",
+      "sha256": "118b00b38c47ae0e71fc663b10eec3223d9cddc4ae3a1c1fecacd715009ea4b1"
+    },
+    {
+      "bytes": 3134159,
+      "name": "Lantern-Evidence-Auditor-v1.3.0-rc1.zip",
+      "sha256": "bbfe4b110d8dafa657c6ab46c45e5fc9b75b53693a0380f530ba796f8fbde279"
+    },
+    {
+      "bytes": 106,
+      "name": "Lantern-Evidence-Auditor-v1.3.0-rc1.zip.sha256",
+      "sha256": "bc8e55b3497b90605eb81e631993c8d3462b8af2a6387f20df6139478bede912"
+    },
+    {
+      "bytes": 2222,
+      "name": "Lantern-Evidence-Auditor-v1.3.0-rc1-verification.json",
+      "sha256": "71390566f30a3c59eb597f4977f2e1c8de873d85be3deed9e55d11d689bb5dac"
+    },
+    {
+      "bytes": 300185,
+      "name": "LanternInputs-20261227T193738Z-21105ae574e3ef96.zip",
+      "sha256": "1d9129571c160baef30e689b7ea9944ced40ca363664f4cc1650e2de78fdea0a"
+    },
+    {
+      "bytes": 118,
+      "name": "LanternInputs-20261227T193738Z-21105ae574e3ef96.zip.sha256",
+      "sha256": "298587bd6783e8f85677e43ca0e635367b6e448a2ef665b1274c0f03344cd546"
+    },
+    {
+      "bytes": 105203,
+      "name": "LanternReview-20261227T194154Z-83b1e14c845a0257.zip",
+      "sha256": "0552fcde850d894abbc7682bfa772994d8ee450650da93bc1e0984ee386d774b"
+    },
+    {
+      "bytes": 118,
+      "name": "LanternReview-20261227T194154Z-83b1e14c845a0257.zip.sha256",
+      "sha256": "17f9cc65e0ce91cd507cb8e9d1056ed3573d80bea62a1b596d596eae2cb36c2c"
+    },
+    {
+      "bytes": 11368,
+      "name": "Lantern_Independent_Review.txt",
+      "sha256": "5c80ef893c34b947310f98e959eaa4ad2d40a8db01fb5f665d85dcd87a57462f"
+    },
+    {
+      "bytes": 165484,
+      "name": "418_Lantern_W142_1_Carbon_V72_1_Repair_And_JointCentroid_Package.zip",
+      "sha256": "cd449925d4bb3be646c48155cc1b705ad2bee3db1344d42a999b1d2784381ccc"
+    },
+    {
+      "bytes": 70195,
+      "name": "413_w142_1_v72_1_repaired_u192_q112_divider_kulisch2304_and_joint_centroid_engine.hpp",
+      "sha256": "7bef69b52f1c8a549dd02a56779729d3908d7a20c4d4b3813173f6173c83b8fa"
+    },
+    {
+      "bytes": 186924,
+      "name": "Lantern45-20261227T184944Z-b1110bd7db404b17.zip",
+      "sha256": "799115f43d01e6288ac5fd783652150d9cfd91b829e1c7adaf9dffdf8b275968"
+    },
+    {
+      "bytes": 114,
+      "name": "Lantern45-20261227T184944Z-b1110bd7db404b17.zip.sha256",
+      "sha256": "a4c03da5e5cba2c215e3d1263438633b62d7aa56ed8f4204c7cb83b7930f7d68"
+    }
+  ],
+  "legacy": {
+    "by_switch": {
+      "off": {
+        "accurate": 30,
+        "impossible_by_minpos": 21,
+        "refused": 60,
+        "refused_with_paired_legal_word": 39,
+        "routes": {
+          "fast": 30,
+          "refused": 60
+        },
+        "total": 90
+      },
+      "on": {
+        "accurate": 69,
+        "impossible_by_minpos": 21,
+        "refused": 21,
+        "refused_with_paired_legal_word": 0,
+        "routes": {
+          "fast": 30,
+          "refused": 21,
+          "tier1B": 39
+        },
+        "total": 90
+      }
+    },
+    "cobalt": {
+      "gains": null,
+      "losses": null,
+      "next": "Pin original Cobalt JSONL before parsing. Obtain physical transcripts, independently decode and check shape, query, packets, ordered stored words and settings. Resolve ambiguity before any bidirectional join. Missing records are incomplete.",
+      "paired": null,
+      "sha256_required": "925c0c6a08ce0a58955687a0d5917102bdd403eab20cbb3369b1548848f8c478",
+      "status": "HOLD"
+    },
+    "folded_pages": 11,
+    "inventory": {
+      "checked_files": 3,
+      "manifest_sha256": "ced0181059c99fee06f1071e4e10202f60ba35a694402c34012fa140a9b95f91"
+    },
+    "physical_inputs": 30,
+    "trailer_cases": 7,
+    "verified_side_only": {
+      "accurate": 99,
+      "impossible_by_minpos": 42,
+      "refused": 81,
+      "refused_with_paired_legal_word": 39,
+      "routes": {
+        "fast": 60,
+        "refused": 81,
+        "tier1B": 39
+      },
+      "total": 180
+    }
+  },
+  "limitations": [
+    "Original volatile objects lost. Separately preserved reconstruction matches all supplied pins.",
+    "The historical in-memory FREEZE.manifest field lacks an identified object. Actual sample and publication inventories verified separately.",
+    "The unchanged supplemental JS sources operation rejects 73 valid ZIP64 local size records across three supporting archives. The independent reader verified all 172 entries across five ZIPs. Standalone rc1 comparison passed.",
+    "The first supplemental join treated format feasibility witnesses as actual proxy values and stopped before producing rows. The corrected join keeps all 2748 constructive witnesses separate.",
+    "Original rc1 full passes do not establish candidate rounding or native observation. Missing deliveries never count as refusals. No experimental F5 rule adopted.",
+    "No supplied original Build 4 archive, Cobalt historical addendum with transcripts or Carbon 413 output and proof ledger. External observer custody unresolved."
+  ],
+  "package_checks": {
+    "418": {
+      "crc": "PASS",
+      "expanded": 570165,
+      "manifest": "4e665c0443ed729d94e8fd65bc93c181d272348b6592bc84a54644422fec2db1",
+      "members": 12,
+      "records": 11
+    },
+    "grid": {
+      "crc": "PASS",
+      "expanded": 41626914,
+      "manifest": "0b34c6f3e1735221ec25c38a680ec3e6e49e788b09372cd6f56ab3279380b1ef",
+      "members": 8,
+      "records": 7
+    },
+    "legacy": {
+      "crc": "PASS",
+      "expanded": 10619473,
+      "manifest": "9abe0955a41b6266bac7b7c55fb77f3a010d90cc8dee3ef443a9af4923274fa2",
+      "members": 43,
+      "records": 42
+    },
+    "rc1": {
+      "crc": "PASS",
+      "expanded": 118853262,
+      "manifest": "068e2da0a859c6e757ead81353b30f03ac2262741dd28c82ae059dd4d8a3f56a",
+      "members": 78,
+      "records": 77
+    },
+    "review": {
+      "crc": "PASS",
+      "expanded": 642549,
+      "manifest": "af9877301d77839a8148ee868a1a9ef3fb1750836c9ad8b02740a1c8d28c2317",
+      "members": 31,
+      "records": 30
+    }
+  },
+  "pending": {
+    "#426": "PAUSED",
+    "addendum": {
+      "gains": null,
+      "historical_calls": 180,
+      "losses": null,
+      "paired": null,
+      "pin": "925c0c6a08ce0a58955687a0d5917102bdd403eab20cbb3369b1548848f8c478",
+      "status": "HOLD"
+    },
+    "archived_407": "QUARANTINE",
+    "build4": {
+      "PUBLIC_STORE": {
+        "explicit_route_binding": "required",
+        "full_pass_keys_unpaired": 324,
+        "full_pass_settings_unpaired": 252,
+        "gains": null,
+        "indexed_identities_required": 3708,
+        "losses": null,
+        "native_proof_coverage_required": 618,
+        "native_proofs_checked": 0,
+        "paired": null,
+        "received_for_scoring": 0,
+        "refusals": null,
+        "status": "HOLD",
+        "unique_settings": 3420,
+        "unpaired": 3708
+      },
+      "WIRE": {
+        "explicit_route_binding": "required",
+        "full_pass_keys_unpaired": 324,
+        "full_pass_settings_unpaired": 252,
+        "gains": null,
+        "indexed_identities_required": 3708,
+        "losses": null,
+        "native_proof_coverage_required": 618,
+        "native_proofs_checked": 0,
+        "paired": null,
+        "received_for_scoring": 0,
+        "refusals": null,
+        "status": "HOLD",
+        "unique_settings": 3420,
+        "unpaired": 3708
+      }
+    },
+    "build4_pin_verified": false,
+    "build4_zip_pin": "b4d5127277217261455bc5f92a36a2a7b117e5e44a23188e1c6644c8e4e61749",
+    "carbon413": {
+      "full_pass_keys_unpaired": 324,
+      "full_pass_settings_unpaired": 252,
+      "gains": null,
+      "indexed_identities_required": 3708,
+      "losses": null,
+      "paired": null,
+      "received_for_scoring": 0,
+      "refusals": null,
+      "source_header_verified": true,
+      "source_pin": "7bef69b52f1c8a549dd02a56779729d3908d7a20c4d4b3813173f6173c83b8fa",
+      "status": "HOLD",
+      "unique_settings": 3420,
+      "unpaired": 3708
+    },
+    "observational_custody": "UNRESOLVED",
+    "real_V72": "HOLD",
+    "scope": "No candidate output supplied in this run. Null means unmeasured, not zero. The reference wire hash alone cannot bind a PUBLIC_STORE run."
+  },
+  "preservation": {
+    "archive": {
+      "bytes": 3209608,
+      "path": "preserved-reconstruction/Lantern-Evidence-Auditor-v1.3.0-rc2-preflight.1.zip",
+      "sha256": "d9c810b2a6c77dc72b07253abcdba6cbeb74d2b7903c4afda1e9787dacc65095"
+    },
+    "checkpoint": {
+      "checked_files": 6,
+      "manifest_sha256": "b457a6c6bbfb5cf3971e62b5f779e6a04dd2f1185aa058a149b3c8e5b0e855ec"
+    },
+    "historical_receipt": {
+      "bytes": 5574,
+      "path": "preserved-reconstruction/RECEIPT.json",
+      "sha256": "87d233cfaabab7f31ad1d92b5f138a29bce9dfa01a6c93021973680e88423ee8"
+    },
+    "preflight": {
+      "checked_files": 38,
+      "manifest_sha256": "7633783fab4d26cb2f59cc51ec876121146c3a884921e3a7b8984bf4960a8ddf"
+    },
+    "preservation_receipt": {
+      "bytes": 1552,
+      "path": "preserved-reconstruction/PRESERVATION-RECEIPT.json",
+      "sha256": "8840df8c976b2033740af9b21b3638b3a184e1c5d950bc4a7f781a2d97f2228a"
+    },
+    "provenance": "The original memory store was lost when the executor was replaced. Reassembled from transcribed same-thread source and verified original inputs. All user-supplied digests match. This is a reconstruction, not a claim of continuous custody.",
+    "receiver": {
+      "bytes": 87943,
+      "path": "pinned-intake/receiver.cjs",
+      "sha256": "237425693992cf62c2f406dcdbd5ed9274adc679cab1b99ec31da0e85c2e1b47"
+    },
+    "retained": {
+      "checked_files": 4,
+      "manifest_sha256": "4a25e1fb34a49ca5491d79884eaad52da3acbbf14fdaa936fa85993e6ecd8159"
+    },
+    "sidecar": {
+      "bytes": 118,
+      "path": "preserved-reconstruction/Lantern-Evidence-Auditor-v1.3.0-rc2-preflight.1.zip.sha256",
+      "sha256": "b03df8d265b9398aaa3325e9703b32eb972985345f34cc670a4495f8d7dc9864"
+    },
+    "zip_members": 39
+  },
+  "previous_checkpoints": {
+    "lantern-v12/000006": {
+      "checked_files": 9,
+      "manifest_sha256": "810d2d823c009cefb603ce5296ac7c643b52e60512d68704e4b5fc4dee220c8f"
+    },
+    "lantern-v13/000003": {
+      "checked_files": 7,
+      "manifest_sha256": "92a5836707cf3daa22eef578167199b6a27f00ef30d8c8559ad96f2b9bfc70c2"
+    }
+  },
+  "private_intake": {
+    "build4_zip": "b4d5127277217261455bc5f92a36a2a7b117e5e44a23188e1c6644c8e4e61749",
+    "carbon": "separate",
+    "checked_files": 19,
+    "distinct_settings": 3420,
+    "distinct_tensors": 570,
+    "example": {
+      "answer": "9dd2828a97e8ed57a91f9b64831c790fb22b15edab469ed2b17ef811d66c8e1b",
+      "canonical_binding": "PASS",
+      "historical_freeze_manifest_label": "231018a718825e0372419c4985d8e66449ecb8fe658b015263533739a96ff162",
+      "missing": 4,
+      "note": "The earlier in-memory manifest field has no identified byte object in this package. It is preserved verbatim. Verify the materialized sample with its own SHA256SUMS and the new publication inventory.",
+      "observed_kv8_wire": "708edd4adc1b310f58c20045abc0f1c871edf02edfd28e39c34108ea570b908b",
+      "output_charge": "1/32",
+      "query_sha256": "5bb3d144511912709850882534f462a9667d6e022a4a23b758a711e16a285751",
+      "refused": 1,
+      "request": "49a0b268faca2f4c4b11a89c74a67ad64780bee8595b913d279abcf4b0426293",
+      "returned": 1,
+      "sample_files_manifest_sha256": "f3f6b4ecc39c9ea7d6d41e7ccc9a857d93405ef860109a39d88e929e6b113c24",
+      "scope": "Original synthetic example only. It supplies two FP64 observations and leaves four settings missing.",
+      "source_sha256": "bc545687e28984f0b800bf7895bfe728f53cf9198aeeca6762e29e1d261ac89b",
+      "stored_sha256": "a7b9be88e1e9037b89906fcf81e2990dcb68ce60cbeaf44f81b5d311aadf9f3f",
+      "word_count_per_vector": 64
+    },
+    "frames": 618,
+    "legacy_cobalt_jsonl": "925c0c6a08ce0a58955687a0d5917102bdd403eab20cbb3369b1548848f8c478",
+    "manifest_sha256": "1d61fd94fb3fc402eda0211d86bd8b33b6cbc605b0a734dfea727867e300c7d7",
+    "packets": 4944,
+    "protocol": "db34818638932c5cd9595175263320e1fde3e8486f3b77c5a5ad0dbec0c0b763",
+    "public_store_policy": "Verify stored bytes and observed framing independently. The reference wire hash identifies the common input, never an inferred capture.",
+    "published_utc": "2026-12-28T01:15:59.891413+00:00",
+    "receiver": "237425693992cf62c2f406dcdbd5ed9274adc679cab1b99ec31da0e85c2e1b47",
+    "requests_per_route": 3708,
+    "routes": "fb33d4af74594670e30aa7f20a78784a9b499eda4fe8666997146608cd952f98",
+    "sample": "bc545687e28984f0b800bf7895bfe728f53cf9198aeeca6762e29e1d261ac89b",
+    "scope": "local private branch only, no new candidate outcomes received or opened",
+    "stream": "28d5fe342103d3d2841617ff0396c8736a5c300c6229b290c7df155b71b51167",
+    "wire": "68698f5f223a1edf8e3dd478d31456a55a338ed1c8b17fc1f55f23cac20cfbdd"
+  },
+  "recorded_utc": "2026-12-28T01:31:39.660968+00:00",
+  "replay": "python3 -IBS verify_offline.py ../fresh-replay",
+  "scope": "Local Codex Cloud CPU replay. No build, native execution, GPU, upload or permission changes. No automatic monitoring.",
+  "status": "PREFLIGHT AND ARCHIVED READBACK VERIFIED. NEW CANDIDATE EVIDENCE HELD.",
+  "tests": {
+    "double_rounding": [
+      "FP32",
+      "BF16"
+    ],
+    "preflight_replay": {
+      "checked_files": 13,
+      "manifest_sha256": "e513af655b7597c030a693a53764e3729d30e46fb4bb10ff498c2503d724d748"
+    },
+    "receipt_scope": "Rehearsals used fresh private preliminary bundles. The detached final release verification records the final immutable archive and its fresh replay.",
+    "receiver": {
+      "alternate": {
+        "disagreements": 0,
+        "distinctGaps": 3,
+        "fit": {
+          "BF16 excluded": 432,
+          "BF16 pass": 804,
+          "FP32 excluded": 432,
+          "FP32 pass": 804,
+          "FP64 excluded": 96,
+          "FP64 pass": 1140
+        },
+        "matched": 618,
+        "method": "decode integer BF16 scores. For three tails enclose exp(-g) by 512 outward squarings on 2^-3072, starting at 1-x and 1/(1+x) for x=g/2^512. For maxima use the common-gap bound with H=2^4096. Test subnormal integer bands independently.",
+        "pairs": 3708,
+        "points": 210,
+        "possible": 2748,
+        "strict": 408,
+        "weightsTested": 81576
+      },
+      "attainable": {
+        "FAIL": 960,
+        "PASS": 2748
+      },
+      "reference": {
+        "bytes": 20962564,
+        "fixtures": 618,
+        "ref": "6cf8dd7c20de2cdd284c026786bad28fa4aeb5109e71368c1c89fb8405697976",
+        "referenceBytes": 3019545,
+        "settings": 3708,
+        "stream": "28d5fe342103d3d2841617ff0396c8736a5c300c6229b290c7df155b71b51167",
+        "unique": 570
+      },
+      "sample_manifest": "f3f6b4ecc39c9ea7d6d41e7ccc9a857d93405ef860109a39d88e929e6b113c24",
+      "tests": 192
+    },
+    "rehearsals": [
+      {
+        "bytes": 3542,
+        "checks": 20,
+        "includes_weight_supplement": false,
+        "node": "v24.22.3",
+        "path": "notes/rehearsal-01-python313.json",
+        "python": "3.13.5",
+        "sha256": "646761b980c588b5ea23152cc7b5f89b5931bc44d3e0b0d529f234573944be44"
+      },
+      {
+        "bytes": 3694,
+        "checks": 21,
+        "includes_weight_supplement": true,
+        "node": "v24.22.3",
+        "path": "notes/rehearsal-02-python312.json",
+        "python": "3.12.14",
+        "sha256": "81b840712056c5c45dd5d13c3abb903d890de7487fdbfa901d65ef965b9f9a6d"
+      }
+    ],
+    "supplementary_route_controls": 38,
+    "synthetic_grid": {
+      "anchors": 3708,
+      "codecs": [
+        "kv8",
+        "row8"
+      ],
+      "order": "reverse",
+      "positive_keys": "af0e4a88eb9f2193c2eaf581860f7472f8516b1b721ae054bb80f96e3059411a",
+      "proofs": 324,
+      "report": {
+        "evidence": {
+          "NO_DELIVERY": 3384,
+          "PASS": 324
+        },
+        "n": 3708,
+        "outcomes": {
+          "A": 324,
+          "R": 3384
+        },
+        "repeatDisagreements": [],
+        "stored": 570,
+        "uniqueOutcomes": {
+          "A": 252,
+          "R": 3168
+        },
+        "uniqueSettings": 3420
+      },
+      "scope": "Synthetic transport stress only. 324 deliberately constructed positive controls, all other slots explicitly refused. No 407, Carbon or Cobalt measurements.",
+      "transport": "PASS"
+    }
+  },
+  "version": "Lantern-rc2-resume.1"
+}

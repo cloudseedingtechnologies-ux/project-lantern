@@ -1,0 +1,292 @@
+{
+  "counts": {
+    "confirm": {
+      "IMPOSSIBLE": 36,
+      "IMPOSSIBLE->IMPOSSIBLE": 36,
+      "POSSIBLE": 4316,
+      "YES->YES": 4316,
+      "calls": 4352,
+      "changed": 0,
+      "cost": 1947952,
+      "extensions": 0,
+      "feasible_holds": 0,
+      "lost": 0,
+      "max_cost": 582,
+      "max_visits": 1,
+      "nearest_word_mismatch": 0,
+      "nonnearest": 0,
+      "old_cost": 1947952,
+      "plus_IMPOSSIBLE->IMPOSSIBLE": 36,
+      "plus_YES->YES": 4316,
+      "plus_changed": 0,
+      "plus_cost": 1956212,
+      "plus_lost": 0,
+      "records": 4352
+    },
+    "control": {
+      "HOLD->IMPOSSIBLE": 3,
+      "HOLD->YES": 4,
+      "IMPOSSIBLE": 5,
+      "IMPOSSIBLE->IMPOSSIBLE": 2,
+      "POSSIBLE": 2198,
+      "YES->YES": 2194,
+      "calls": 2203,
+      "changed": 0,
+      "cost": 995614,
+      "extensions": 7,
+      "feasible_holds": 0,
+      "lost": 0,
+      "max_cost": 1190,
+      "max_visits": 2,
+      "nearest_word_mismatch": 0,
+      "nonnearest": 0,
+      "old_cost": 993554,
+      "plus_IMPOSSIBLE->IMPOSSIBLE": 5,
+      "plus_YES->YES": 2198,
+      "plus_changed": 0,
+      "plus_cost": 997032,
+      "plus_lost": 0,
+      "records": 2210
+    },
+    "grid": {
+      "POSSIBLE": 4352,
+      "YES->YES": 4352,
+      "calls": 4352,
+      "changed": 0,
+      "cost": 1898111,
+      "extensions": 0,
+      "feasible_holds": 0,
+      "lost": 0,
+      "max_cost": 464,
+      "max_visits": 1,
+      "nearest_word_mismatch": 0,
+      "nonnearest": 0,
+      "old_cost": 1898111,
+      "plus_YES->YES": 4352,
+      "plus_changed": 0,
+      "plus_cost": 1906763,
+      "plus_lost": 0,
+      "records": 4352
+    },
+    "last": {
+      "HOLD->IMPOSSIBLE": 124,
+      "HOLD->YES": 124,
+      "IMPOSSIBLE": 124,
+      "POSSIBLE": 2052,
+      "YES->YES": 1928,
+      "calls": 2176,
+      "changed": 0,
+      "cost": 1101852,
+      "extensions": 248,
+      "feasible_holds": 0,
+      "lost": 0,
+      "max_cost": 1179,
+      "max_visits": 3,
+      "nearest_word_mismatch": 0,
+      "nonnearest": 0,
+      "old_cost": 973264,
+      "plus_HOLD->IMPOSSIBLE": 120,
+      "plus_HOLD->YES": 120,
+      "plus_IMPOSSIBLE->IMPOSSIBLE": 4,
+      "plus_YES->YES": 1932,
+      "plus_changed": 0,
+      "plus_cost": 976836,
+      "plus_lost": 0,
+      "records": 2506
+    },
+    "precision": {
+      "HOLD->IMPOSSIBLE": 42,
+      "HOLD->YES": 42,
+      "IMPOSSIBLE": 42,
+      "POSSIBLE": 4310,
+      "YES->YES": 4268,
+      "calls": 4352,
+      "changed": 0,
+      "cost": 2024092,
+      "extensions": 84,
+      "feasible_holds": 0,
+      "lost": 0,
+      "max_cost": 1457,
+      "max_visits": 2,
+      "nearest_word_mismatch": 32,
+      "nonnearest": 0,
+      "old_cost": 1968506,
+      "plus_HOLD->IMPOSSIBLE": 8,
+      "plus_HOLD->YES": 8,
+      "plus_IMPOSSIBLE->IMPOSSIBLE": 34,
+      "plus_YES->YES": 4302,
+      "plus_changed": 0,
+      "plus_cost": 1998949,
+      "plus_lost": 0,
+      "records": 4436
+    },
+    "repeat": {
+      "POSSIBLE": 4352,
+      "YES->YES": 4352,
+      "calls": 4352,
+      "changed": 0,
+      "cost": 1921144,
+      "extensions": 0,
+      "feasible_holds": 0,
+      "lost": 0,
+      "max_cost": 464,
+      "max_visits": 1,
+      "nearest_word_mismatch": 0,
+      "nonnearest": 0,
+      "old_cost": 1921144,
+      "plus_YES->YES": 4352,
+      "plus_changed": 0,
+      "plus_cost": 1929848,
+      "plus_lost": 0,
+      "records": 4352
+    }
+  },
+  "cut_tests": [
+    [
+      "deep",
+      0,
+      1,
+      "IMPOSSIBLE",
+      "IMPOSSIBLE"
+    ],
+    [
+      "deep",
+      0,
+      1,
+      "YES",
+      "YES"
+    ],
+    [
+      "deep",
+      1,
+      1,
+      "IMPOSSIBLE",
+      "IMPOSSIBLE"
+    ],
+    [
+      "deep",
+      1,
+      1,
+      "YES",
+      "YES"
+    ],
+    [
+      "deep",
+      1,
+      2,
+      "HOLD",
+      "IMPOSSIBLE"
+    ],
+    [
+      "deep",
+      1,
+      2,
+      "HOLD",
+      "YES"
+    ],
+    [
+      "ordinary",
+      0,
+      1,
+      "IMPOSSIBLE",
+      "IMPOSSIBLE"
+    ],
+    [
+      "ordinary",
+      0,
+      1,
+      "YES",
+      "YES"
+    ],
+    [
+      "suffix16",
+      0,
+      1,
+      "YES",
+      "YES"
+    ],
+    [
+      "suffix16",
+      1,
+      1,
+      "HOLD",
+      "IMPOSSIBLE"
+    ],
+    [
+      "suffix16",
+      1,
+      1,
+      "HOLD",
+      "YES"
+    ],
+    [
+      "suffix16",
+      1,
+      2,
+      "HOLD",
+      "IMPOSSIBLE"
+    ],
+    [
+      "suffix16",
+      1,
+      2,
+      "HOLD",
+      "YES"
+    ],
+    [
+      "suffix16",
+      1,
+      3,
+      "HOLD",
+      "IMPOSSIBLE"
+    ],
+    [
+      "suffix16",
+      1,
+      3,
+      "HOLD",
+      "YES"
+    ],
+    [
+      "suffix32",
+      0,
+      1,
+      "YES",
+      "YES"
+    ],
+    [
+      "suffix32",
+      1,
+      1,
+      "IMPOSSIBLE",
+      "IMPOSSIBLE"
+    ],
+    [
+      "suffix32",
+      1,
+      1,
+      "YES",
+      "YES"
+    ],
+    [
+      "suffix32",
+      1,
+      2,
+      "HOLD",
+      "IMPOSSIBLE"
+    ],
+    [
+      "suffix32",
+      1,
+      2,
+      "HOLD",
+      "YES"
+    ]
+  ],
+  "draw": "d794998d8fe9d772728588cf4a06fc64900b8e9d55188d3216b1a44e2f7bc9a2",
+  "freeze": "d302bcc09291e408a86047825cb1e8e656d260373268f4fd6ceee84a7b767ff1",
+  "rom": "c5d51c67f4ea97ad5cabc6d521e076b4b01289a50c24d47005e831493b771b67",
+  "rows": 21787,
+  "status": "PASS",
+  "streams": 52
+}

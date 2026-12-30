@@ -1,0 +1,64 @@
+{
+  "archive": "Lantern-Evidence-Auditor-v1.3.0-rc1.zip",
+  "bytes": 3134159,
+  "checkpoint": "lantern-v13/000003",
+  "cobalt_feature_E": "PENDING",
+  "environment": "Codex Cloud x86-64 Debian 13",
+  "fresh_replays": {
+    "3.12.14": {
+      "command": "python3 -IBS replay.py",
+      "exit_code": 0,
+      "regenerated_reports": 17,
+      "sha256_stdout": "3d93b581fcb4f5e0e57663804d135cddf1804e84aa381be1311023f7129ac242",
+      "table_identical": true
+    },
+    "3.13.5": {
+      "command": "python3 -IBS replay.py",
+      "exit_code": 0,
+      "regenerated_reports": 17,
+      "sha256_stdout": "3d93b581fcb4f5e0e57663804d135cddf1804e84aa381be1311023f7129ac242",
+      "table_identical": true
+    }
+  },
+  "independent_rows_agree": 3708,
+  "outer": {
+    "archive": "Lantern-Evidence-Auditor-v1.3.0-rc1.zip",
+    "bytes": 3134159,
+    "crc": "PASS",
+    "expanded_bytes": 118853262,
+    "inventory": "PASS",
+    "manifest": "068e2da0a859c6e757ead81353b30f03ac2262741dd28c82ae059dd4d8a3f56a",
+    "manifest_entries": 77,
+    "members": 78,
+    "sha256": "bbfe4b110d8dafa657c6ab46c45e5fc9b75b53693a0380f530ba796f8fbde279",
+    "utc": "2026-12-27T18:59:44.185069+00:00",
+    "verified_members": 78
+  },
+  "preserved_prior": "lantern-v12/000006",
+  "real_V72": "HOLD",
+  "scope": "Offline verification after private extraction. One original CPU capture, no native repetition. No upload.",
+  "seal_receipt_sha256": "92b2cd8a5a35374dbd073beedff5bd1d91d1767d817609f39a74430e4e78eba3",
+  "sha256": "bbfe4b110d8dafa657c6ab46c45e5fc9b75b53693a0380f530ba796f8fbde279",
+  "sidecar_sha256": "bc8e55b3497b90605eb81e631993c8d3462b8af2a6387f20df6139478bede912",
+  "summary": {
+    "accurate": 1584,
+    "accurate_false_proxy": 36,
+    "accurate_proxy_bad_weights": 1224,
+    "calls": 3708,
+    "center_nonunit": 1404,
+    "center_sum_one": 1152,
+    "center_uncertain": 144,
+    "delivered": 2700,
+    "false_proxy": 1152,
+    "no_legal_output": 960,
+    "refused": 1008,
+    "refused_despite_feasible": 696,
+    "refused_unattainable": 312,
+    "reversed": 288,
+    "weight_contained": 324,
+    "witness_pass": 324,
+    "wrong": 1116,
+    "wrong_despite_feasible": 468
+  },
+  "verification_utc": "2026-12-27T19:00:34.065145+00:00"
+}

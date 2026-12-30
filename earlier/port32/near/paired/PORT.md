@@ -1,0 +1,9 @@
+# Port32 • fixed-grid compact reader
+
+This is the planned primary single-record method for a separate 64-stream challenge. Use the Lens32 ROM, zero mask, Q250 marks [1/4,16), Q480 high branch, exact gate and same physical stream restriction. Address flags as Beam32. First 7 bytes n,W,mask then 32-bit flags. Fields in ascending active-lane order. All words little endian, zero pad to 15,872 B, only the first 512 potentially nonzero.
+
+Let a be the number of active lanes. J=ceil(18a/8). Ordinary records come first, then marked, within each group sorted by q. W=0 if no marks, else W=min(42, floor((505-(32-n)J)/(a n))). Marked records and their precision follow Lens32 with this W, F=min(330,8W-6) when W>=14 (Q480), F=8W-5 when W<=13 (Q250). Thus with a=4 and n=2 obtain W=29 and F=226. With n=1 get W=42. The marked reader uses radius 2.
+
+Each ordinary address has J bytes containing consecutive 18-bit unsigned fields (low lane first), excess high bits zero. Let B be the four component mean using Q250, in least BF16 units. For active lane i set u=8 abs(B_i), h=max(0,bit_length(floor(u))-10), m=floor(u/2^h), then set its low bit to 1 if u is not exactly m times 2^h. Store m + (h<<10) + (int(B_i<0)<<17). Interpret as sign times m shifted left h at scale F=3. H=max h across all active lanes or zero. Use r=2<<H on active lanes. Masked centers and individual radius exactly zero. No offline proposal or acceptance computation.
+
+For m=max_i abs(B_i)<1/4 all field magnitudes are <=1, H=0. For m>=16 with H=0, center norm L>=128, nearest errors bounded by 4 per lane (step 8) and joint radius 4, so every corner has relative error <=12/124. If H>0, L>=512 s with s=2^H, use (8+L/256+4s)/(L-4s). Exact mathematical justification of nearest rounding of the Q250 center before jamming is of interest, particularly on boundary binades. This alone says nothing about a tie at the true target versus the approximate rational.

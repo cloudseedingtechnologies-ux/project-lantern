@@ -1,0 +1,135 @@
+{
+  "already_wrong": [
+    28,
+    42
+  ],
+  "archives": {
+    "Lantern-Audit-v1.0.0.zip": {
+      "archive_members": 441,
+      "bytes": 9493657,
+      "crc": "PASS",
+      "exact": true,
+      "manifest_entries": 440,
+      "manifest_sha256": "4e8e1e863f65d5e317c78eb20710ac91d1aa4490405be9099342aa7315a7b637",
+      "sha256": "65b73926169e9a80991de438af45aef364cb1819a01d56753680ee76e2dcb232"
+    },
+    "Lantern-Evidence-Auditor-v1.1.0.zip": {
+      "archive_members": 60,
+      "bytes": 30839501,
+      "crc": "PASS",
+      "exact": true,
+      "manifest_entries": 59,
+      "manifest_sha256": "0fa271a92869448dd6752bd46df66ab858c2330d5c4c3cf9e6dda1750772e05a",
+      "sha256": "9f3a8fca3fe750be503a4415f9398d60a7a5d2123ba09afe3ef1aa7ca6c6bae7"
+    },
+    "Lantern_Independent_Checks.zip": {
+      "archive_members": 14,
+      "bytes": 18017,
+      "crc": "PASS",
+      "exact": true,
+      "manifest_entries": 13,
+      "manifest_sha256": "162c5cb7bfc38b3f554976deb0ea203e389258e87c78d1d6462012f7b0c1fdf2",
+      "sha256": "625dc08b94d78104b3507963d8f7eb2469998701cc86531e5c4275e5c15bb1da"
+    },
+    "Lantern_Total_Error_Kit.zip": {
+      "archive_members": 57,
+      "bytes": 21098602,
+      "crc": "PASS",
+      "exact": true,
+      "manifest_entries": 56,
+      "manifest_sha256": "95e128cb1d4cf750703614aedd9f4e625bbc8541060c44bda6431459059de3ed",
+      "sha256": "02cfb13e2ad1d006be71c9d9859b3430d8ec0ae1ead801fe9c6a55128817e027"
+    }
+  },
+  "astra_auditor_only_recorded_difference": "3.12.14 vs 3.12.16",
+  "astra_equal": [
+    "heads.json",
+    "q112.json"
+  ],
+  "baseline_reproduced_on": [
+    "3.12.14",
+    "3.13.5"
+  ],
+  "control_unrelated": "credit study delegated separately",
+  "extra": {
+    "Lantern-Evidence-Auditor-v1.1.0-verification.json": "6958af38a6cfb379761c59302321528113b23d829142fc1e2c35db2520961ca4",
+    "Lantern-Evidence-Auditor-v1.1.0.zip.sha256": "cb57ccb83b3623564c39d97be00ae30cd19e27e8ba7111df1fcde0acd42f7bfc"
+  },
+  "historical_result_hashes": {
+    "controls.json": "70b857e008c6d244b3981b2c6718cfd6b214cc80290baa86b59cb9c13b824343",
+    "example-result.json": "1a9b5302ed585df279b1f16c2e51f2d93e65a1a60fc55883152c1c386acf4e34",
+    "inputs.json": "6569a9dd17111af6462c6fb94092dffa994acd478acf98ef5188643e05a42a3b",
+    "legacy-timing.json": "d7a103413d31a557da20dcf8cb1bf0b9c50498302f5a5df3f776b076d41ecf66",
+    "legacy.json": "d558e4890cb1bc7fb888921232c1c2703d6cb640d7e335f9ecab47f533e63b65",
+    "reconstructed.json": "e7549fae8bb52426bc899579f3484ce195e15d129b747fe3d4775be2b4c57d2e",
+    "recovery.json": "1bffc83edb164ac01a837efa1a1990f5f1260fbece0ff7fe662aa01240b315e6",
+    "summary.json": "de6f46d7c7b81f1db04f1eed64782ef5b96741bf60662ee1ddafb42b3631b54e",
+    "timing.json": "87c6d15f52adb6ff54e289130081addf785639e304de1586a4f4b6a247f9b8a9"
+  },
+  "historical_summary": {
+    "counts": {
+      "archived": {
+        "matched": 16,
+        "total": 16
+      },
+      "integrated": {
+        "matched": 82,
+        "total": 82
+      },
+      "legacy": {
+        "matched": 52,
+        "total": 52
+      },
+      "lineage": {
+        "matched": 43,
+        "total": 43
+      },
+      "phase_variants": {
+        "matched": 3,
+        "total": 3
+      },
+      "timing": {
+        "matched": 52,
+        "total": 52
+      }
+    },
+    "gates": {
+      "agreement": "PASS",
+      "certificate": "PASS",
+      "deadline": "PASS",
+      "downstream": "PASS",
+      "lineage": "PASS",
+      "numerical": "PASS",
+      "registration": "PASS",
+      "resources": "PASS",
+      "sustainable": "HOLD",
+      "transfer": "PASS"
+    },
+    "heads": {
+      "budget_accepts": 21,
+      "ceilings_checked": 300,
+      "correct": 38,
+      "decimal_agree": 60,
+      "flips": 7,
+      "fp_agree": 60,
+      "hold": 0,
+      "incorrect": 22,
+      "offset_failures": 9,
+      "offsets": 9
+    },
+    "legacy": 52,
+    "new_controls": 196,
+    "pass_all": true,
+    "real_V72": "HOLD",
+    "release": "1.1.0",
+    "scope": "synthetic qualification only",
+    "unexpected": [],
+    "uniform": {
+      "correct": 20,
+      "declined": 16,
+      "incorrect": 20
+    }
+  },
+  "official_controls": 248,
+  "v11_submission_bytes_equal": true
+}

@@ -1,0 +1,6 @@
+Independent clean build of the same source in a fresh replay directory
+Python 3.12.16  NumPy 2.3.5  g++ 14.2  Linux x86-64
+All nine deterministic files matched byte for byte.
+The second run's median seal times in milliseconds were
+6 bytes 187.49 | 24 bytes 189.78 | largest table 804.85
+See timing.csv and thin_timing.csv for the original sweep.

@@ -1,0 +1,481 @@
+{
+  "ceilings": {
+    "Project": {
+      "identity_dense": 18204,
+      "identity_other": 22598,
+      "max_dispatch": 13,
+      "max_records": 15,
+      "redirect": 17697
+    },
+    "RayBank": {
+      "identity_dense": 18239,
+      "identity_other": 22598,
+      "max_dispatch": 48,
+      "max_records": 15,
+      "redirect": 778
+    },
+    "Relift": {
+      "identity_dense": 18204,
+      "identity_other": 22598,
+      "max_dispatch": 13,
+      "max_records": 15,
+      "redirect": 17697
+    }
+  },
+  "covered_bank_indices": 126,
+  "denials": {
+    "Add": 82,
+    "BitAnd": 53,
+    "Compare": 198,
+    "FloorDiv": 50,
+    "LShift": 53,
+    "Mult": 56,
+    "RShift": 41,
+    "Sub": 50,
+    "USub": 50,
+    "abs": 76,
+    "bit_length": 50,
+    "max": 50,
+    "min": 93,
+    "rom": 226,
+    "wide": 85
+  },
+  "inputs": {
+    "input/old/meter.py": "4551aaff3d4667e1cd2ee20c8a8ff7d193887dca8c29e80fce2e0ab286a54c8a",
+    "oblique/candidate.py": "a1fe2080bb44b4de3ecc85391f6f079981699a2653795489e041196b5853695d",
+    "oblique_review/audit.py": "84a303d47db3846e6eac97411ce77140e5f79d8b760b2de2879a8b5773cb038a",
+    "plane_math/audit.py": "7c333015033b24240d83f52d1837fa66c78d2192737f1b1f5cf08683369a1b37",
+    "rays/bank.py": "fa617d7433483abf1e7fa76be28784d79a3da4dd8f8cfffab98780325d1e7b35",
+    "rays/extension.py": "69594fb7453f4f8fdc413aab0f6845dbb6fd7f76e2656e254c5649dd6be006c3",
+    "rays/kernel.py": "02d1cf6370db880b10f86d0787f2a703607ab33e012ca14f3a2f360519e942c4",
+    "stride/numeric.py": "cc962cf4c07abee951a2d85c4f0017607de131028b7b8fde3d238cad8756884f",
+    "stride/receiver.py": "713cdb3be4e3807295257d2a8eb7930d930c3f6b27fc5e593324ed40e26dbe1e",
+    "stride_review/audit.py": "89704bb793f06244f24ade7c814d9f95e897c4e9e372bab0c5d87b6b72251436",
+    "stride_review/checks.py": "1ff34e810732d10277785e37d2a59e80aec086f5dc653c64f81efa132a488cf4",
+    "stride_review/prefix.py": "8103e1a8a61121237b13c5b06f1a167d80b244d744fd5643588d25657019d21e",
+    "study/fast.py": "c3d5b98233fcf72d6ce73edfadbafe4b8fb36b36889ecd7d0d0c1ded58289083",
+    "weave/basis.py": "265cec43d87faeeff6ee45ef291007e7aadb50f0aed3cd861b73a074890d7678",
+    "weave/sealer.py": "e36accb969cc5060ecd0d91812a44cb6b7289e207705f0118be2bb80379903d2",
+    "weave_review/public.py": "fb7e869397b069d09bdf2b1ed2bb97034e5ea956dbb7d96b99b3c258c4072f5a"
+  },
+  "observed": {
+    "Project": {
+      "attempts": 3,
+      "credits": 16521,
+      "mult": 483,
+      "peak": 967,
+      "rom_bytes": 29892,
+      "virtual": 15,
+      "visits": 15
+    },
+    "RayBank": {
+      "attempts": 3,
+      "credits": 15248,
+      "mult": 483,
+      "peak": 967,
+      "rom_bytes": 3947,
+      "virtual": 15,
+      "visits": 15
+    },
+    "Relift": {
+      "attempts": 3,
+      "credits": 16521,
+      "mult": 483,
+      "peak": 967,
+      "rom_bytes": 29892,
+      "virtual": 15,
+      "visits": 15
+    }
+  },
+  "outcomes": {
+    "IMPOSSIBLE/strict": 3,
+    "IMPOSSIBLE/tiny": 9,
+    "YES/bank": 132,
+    "YES/dense10": 78,
+    "YES/dense22": 3,
+    "YES/direct": 18,
+    "YES/factor10": 282,
+    "YES/zero": 18
+  },
+  "profiles": {
+    "dense": {
+      "Project": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 3,
+        "stages": {
+          "dense10": 6
+        }
+      },
+      "RayBank": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 3,
+        "stages": {
+          "dense10": 6
+        }
+      },
+      "Relift": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 3,
+        "stages": {
+          "dense10": 6
+        }
+      }
+    },
+    "direct": {
+      "Project": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 1,
+        "stages": {
+          "direct": 6
+        }
+      },
+      "RayBank": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 1,
+        "stages": {
+          "direct": 6
+        }
+      },
+      "Relift": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 1,
+        "stages": {
+          "direct": 6
+        }
+      }
+    },
+    "large": {
+      "Project": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [
+          17
+        ],
+        "mode": 3,
+        "stages": {
+          "dense10": 4,
+          "tiny": 2
+        }
+      },
+      "RayBank": {
+        "entries": 16,
+        "factors": 0,
+        "labels": [
+          17
+        ],
+        "mode": 3,
+        "stages": {
+          "dense10": 4,
+          "tiny": 2
+        }
+      },
+      "Relift": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [
+          17
+        ],
+        "mode": 3,
+        "stages": {
+          "dense10": 4,
+          "tiny": 2
+        }
+      }
+    },
+    "relift": {
+      "Project": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "dense10": 4,
+          "factor10": 2
+        }
+      },
+      "RayBank": {
+        "entries": 32,
+        "factors": 0,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "bank": 2,
+          "dense10": 4
+        }
+      },
+      "Relift": {
+        "entries": 0,
+        "factors": 2,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "dense10": 4,
+          "factor10": 2
+        }
+      }
+    },
+    "seven": {
+      "Project": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [
+          0,
+          14,
+          15,
+          16,
+          17,
+          38,
+          39
+        ],
+        "mode": 3,
+        "stages": {
+          "dense22": 1,
+          "factor10": 126
+        }
+      },
+      "RayBank": {
+        "entries": 126,
+        "factors": 0,
+        "labels": [
+          0,
+          16,
+          15,
+          17,
+          14,
+          38,
+          39
+        ],
+        "mode": 3,
+        "stages": {
+          "bank": 126,
+          "dense22": 1
+        }
+      },
+      "Relift": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [
+          0,
+          14,
+          15,
+          16,
+          17,
+          38,
+          39
+        ],
+        "mode": 3,
+        "stages": {
+          "dense22": 1,
+          "factor10": 126
+        }
+      }
+    },
+    "strict": {
+      "Project": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "dense10": 4,
+          "factor10": 1,
+          "strict": 1
+        }
+      },
+      "RayBank": {
+        "entries": 32,
+        "factors": 0,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "bank": 1,
+          "dense10": 4,
+          "strict": 1
+        }
+      },
+      "Relift": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "dense10": 4,
+          "factor10": 1,
+          "strict": 1
+        }
+      }
+    },
+    "stride": {
+      "Project": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 4,
+        "stages": {
+          "factor10": 6
+        }
+      },
+      "RayBank": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 4,
+        "stages": {
+          "factor10": 6
+        }
+      },
+      "Relift": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 4,
+        "stages": {
+          "factor10": 6
+        }
+      }
+    },
+    "tiny": {
+      "Project": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "dense10": 4,
+          "factor10": 1,
+          "tiny": 1
+        }
+      },
+      "RayBank": {
+        "entries": 32,
+        "factors": 0,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "bank": 1,
+          "dense10": 4,
+          "tiny": 1
+        }
+      },
+      "Relift": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "dense10": 4,
+          "factor10": 1,
+          "tiny": 1
+        }
+      }
+    },
+    "yes": {
+      "Project": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "dense10": 4,
+          "factor10": 2
+        }
+      },
+      "RayBank": {
+        "entries": 32,
+        "factors": 0,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "bank": 2,
+          "dense10": 4
+        }
+      },
+      "Relift": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [
+          16
+        ],
+        "mode": 3,
+        "stages": {
+          "dense10": 4,
+          "factor10": 2
+        }
+      }
+    },
+    "zero": {
+      "Project": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 0,
+        "stages": {
+          "zero": 6
+        }
+      },
+      "RayBank": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 0,
+        "stages": {
+          "zero": 6
+        }
+      },
+      "Relift": {
+        "entries": 0,
+        "factors": 0,
+        "labels": [],
+        "mode": 0,
+        "stages": {
+          "zero": 6
+        }
+      }
+    }
+  },
+  "table_sha256": "81c7fb756628c963ddadc347b6785808805864e37f04e2fc0b6eb13631cde395",
+  "totals": {
+    "budget_holds": 1213,
+    "decoder_only": 1,
+    "exact_caps": 28,
+    "full": 543,
+    "gates": 557,
+    "mutations": 306,
+    "redirects": 408,
+    "timing": 134
+  }
+}

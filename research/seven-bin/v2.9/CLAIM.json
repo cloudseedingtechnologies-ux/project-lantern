@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v2.9-Fixed-Sign-20261227",
+  "cutoffDate": "2026-12-27",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "Under the v2.8 seven-bin input bounds, the signed fixed-cost reader returns only certified outputs or nearest-vector impossibility verdicts, or abstains. A nonzero target with a BF16 witness at relative error at most 1/10 minus 2^-1761 suffices for certification. All 2400 locked synthetic requests were classified. Post-study counterexamples rule out completeness.",
+  "statement": {
+    "informal": "Lantern_v2_9.tex pages 2 through 7 for the method and sufficient bound, 8 through 10 for comparison and limits.",
+    "formalArtifact": null,
+    "statementHash": "3031327d7ca72371d015588cd5181f9fd132cb29a22c9e410bff146dab12c809",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra with separate generator author, independent numerical reference, integer review and theory review in the same session. Main decisions were pinned before grading. Additional scale control, two stress suites and the experimental tiny-query fix came after grading.",
+    "humanInputs": [
+      "project lead set the exact tolerance and experiment and supplied research handoffs."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": false
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Mathematical draft and reproducible synthetic results under logical arithmetic ceilings. No physical performance, formal kernel or general attention claim.",
+  "unresolvedGates": [
+    "Independent review of the proof and arithmetic model",
+    "Fresh test of small-query follow-up and near-midpoint inputs",
+    "Practical uniform exact decision without abstention",
+    "Matched physical resource accounting and external custody"
+  ],
+  "decision": "HOLD"
+}

@@ -1,0 +1,31 @@
+{
+  "builds": [
+    {
+      "R": 0,
+      "e": 10,
+      "front_adds": 664,
+      "front_products": 669,
+      "m": 325,
+      "no_gap_power": -2101,
+      "rom_bytes": 411,
+      "upper_exclusive_ticks": 651,
+      "yes_gap_power": -2106
+    },
+    {
+      "R": 30,
+      "e": 39,
+      "front_adds": 234,
+      "front_products": 269,
+      "m": 65,
+      "no_gap_power": -2072,
+      "rom_bytes": 338,
+      "upper_exclusive_ticks": 425201762301,
+      "yes_gap_power": -2077
+    }
+  ],
+  "mass_exponents": 161,
+  "python": "3.12.14",
+  "scope": "source pin and rational inequalities only",
+  "source_sha256": "c9057303364c7d2cefb254f23a60873502b3eeb29a472eeb84319dd3b1bb7250",
+  "status": "PASS"
+}

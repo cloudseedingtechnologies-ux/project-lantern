@@ -1,0 +1,46 @@
+{
+  "limits": {
+    "hits": 0,
+    "peaks": {
+      "denominator": 11,
+      "divmods": 4,
+      "peak": 520,
+      "products": 65,
+      "steps": 25
+    },
+    "tried": 2
+  },
+  "main": {
+    "hits": 266,
+    "peaks": {
+      "denominator": 11,
+      "divmods": 5,
+      "peak": 564,
+      "products": 859,
+      "steps": 152
+    },
+    "tried": 318
+  },
+  "rational_ledger": {
+    "bytes": 56814,
+    "sha256": "09f808e053e607793426a8f18f8538011500682273bf7e3431add8fdf6043468"
+  },
+  "rotated": {
+    "abstained_split": 32,
+    "escalated": 0,
+    "hits": 288,
+    "ordered_keys": "90253d14d4f2e3841541926d26275bf27567d51be3a19880426a21889cc81d5a",
+    "peaks": {
+      "denominator": 1683,
+      "divmods": 11,
+      "peak": 268,
+      "products": 400,
+      "steps": 55
+    },
+    "tried": 288
+  },
+  "rotation_ledger": {
+    "bytes": 330584,
+    "sha256": "5d4b2a2c2a9ec40143b1a6e24803c5fc96efe562a122a50c8d7b391d467a56de"
+  }
+}

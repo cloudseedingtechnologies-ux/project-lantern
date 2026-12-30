@@ -1,0 +1,4 @@
+PASS 65536 BF16 words (7424 accepted), query/shape guards, 124416 edge and seeded Q70 comparisons
+PASS 349384 boundary, adjacent digit and seeded exp interval pairs
+PASS 39192 archived exp pairs, 39190 eligible for fused prefix
+PASS 39192 Q70 scores, 108 cases / 216 heads, Q45 output and all 7 counters identical, rANS / Palette 831 / 885 blocks

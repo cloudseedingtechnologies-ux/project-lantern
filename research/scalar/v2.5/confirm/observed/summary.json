@@ -1,0 +1,264 @@
+{
+  "centered": {
+    "adjacent": {
+      "added": 0,
+      "changed": 4,
+      "cost": 177003,
+      "div": 167,
+      "first_cost": 117348,
+      "folded": {
+        "detail": 9,
+        "fold": 21,
+        "root": 98
+      },
+      "folded_detail": 9796,
+      "impossible": 0,
+      "lost": 0,
+      "n": 128,
+      "ordinary": {
+        "detail": 30,
+        "root": 98
+      },
+      "ordinary_detail": 32756,
+      "orig_cost": 150104,
+      "orig_div": 158,
+      "peak": 3749,
+      "retry": 49859,
+      "worst": 0.00628719653886169
+    },
+    "all": {
+      "added": 0,
+      "changed": 4,
+      "cost": 967982,
+      "div": 995,
+      "first_cost": 509934,
+      "folded": {
+        "detail": 72,
+        "fold": 21,
+        "hold": 64,
+        "root": 355
+      },
+      "folded_detail": 171216,
+      "impossible": 6,
+      "lost": 0,
+      "n": 512,
+      "ordinary": {
+        "detail": 93,
+        "hold": 64,
+        "root": 355
+      },
+      "ordinary_detail": 194176,
+      "orig_cost": 704110,
+      "orig_div": 828,
+      "peak": 4936,
+      "retry": 286832,
+      "worst": 0.06660557207909777
+    },
+    "duplex": {
+      "added": 0,
+      "changed": 0,
+      "cost": 262019,
+      "div": 380,
+      "first_cost": 150279,
+      "folded": {
+        "detail": 31,
+        "root": 97
+      },
+      "folded_detail": 40617,
+      "impossible": 0,
+      "lost": 0,
+      "n": 128,
+      "ordinary": {
+        "detail": 31,
+        "root": 97
+      },
+      "ordinary_detail": 40617,
+      "orig_cost": 190896,
+      "orig_div": 318,
+      "peak": 4936,
+      "retry": 71123,
+      "worst": 0.0033227662843764642
+    },
+    "epsilon": {
+      "added": 0,
+      "changed": 0,
+      "cost": 325723,
+      "div": 256,
+      "first_cost": 126953,
+      "folded": {
+        "hold": 64,
+        "root": 64
+      },
+      "folded_detail": 85954,
+      "impossible": 6,
+      "lost": 0,
+      "n": 128,
+      "ordinary": {
+        "hold": 64,
+        "root": 64
+      },
+      "ordinary_detail": 85954,
+      "orig_cost": 212907,
+      "orig_div": 192,
+      "peak": 4166,
+      "retry": 112816,
+      "worst": 0.06660557207909777
+    },
+    "strided": {
+      "added": 0,
+      "changed": 0,
+      "cost": 203237,
+      "div": 192,
+      "first_cost": 115354,
+      "folded": {
+        "detail": 32,
+        "root": 96
+      },
+      "folded_detail": 34849,
+      "impossible": 0,
+      "lost": 0,
+      "n": 128,
+      "ordinary": {
+        "detail": 32,
+        "root": 96
+      },
+      "ordinary_detail": 34849,
+      "orig_cost": 150203,
+      "orig_div": 160,
+      "peak": 3733,
+      "retry": 53034,
+      "worst": 0.006742072058092132
+    }
+  },
+  "weighted": {
+    "adjacent": {
+      "added": 0,
+      "changed": 5,
+      "cost": 176992,
+      "div": 171,
+      "first_cost": 112490,
+      "folded": {
+        "detail": 10,
+        "fold": 23,
+        "root": 95
+      },
+      "folded_detail": 10910,
+      "impossible": 0,
+      "lost": 0,
+      "n": 128,
+      "ordinary": {
+        "detail": 33,
+        "root": 95
+      },
+      "ordinary_detail": 36164,
+      "orig_cost": 148654,
+      "orig_div": 161,
+      "peak": 3677,
+      "retry": 53592,
+      "worst": 0.00628719653886169
+    },
+    "all": {
+      "added": 0,
+      "changed": 5,
+      "cost": 954045,
+      "div": 999,
+      "first_cost": 494061,
+      "folded": {
+        "detail": 73,
+        "fold": 23,
+        "hold": 64,
+        "root": 352
+      },
+      "folded_detail": 172330,
+      "impossible": 6,
+      "lost": 0,
+      "n": 512,
+      "ordinary": {
+        "detail": 96,
+        "hold": 64,
+        "root": 352
+      },
+      "ordinary_detail": 197584,
+      "orig_cost": 691645,
+      "orig_div": 831,
+      "peak": 4823,
+      "retry": 287654,
+      "worst": 0.06660557207909777
+    },
+    "duplex": {
+      "added": 0,
+      "changed": 0,
+      "cost": 253677,
+      "div": 380,
+      "first_cost": 143666,
+      "folded": {
+        "detail": 31,
+        "root": 97
+      },
+      "folded_detail": 40617,
+      "impossible": 0,
+      "lost": 0,
+      "n": 128,
+      "ordinary": {
+        "detail": 31,
+        "root": 97
+      },
+      "ordinary_detail": 40617,
+      "orig_cost": 184283,
+      "orig_div": 318,
+      "peak": 4823,
+      "retry": 69394,
+      "worst": 0.0033227662843764642
+    },
+    "epsilon": {
+      "added": 0,
+      "changed": 0,
+      "cost": 325723,
+      "div": 256,
+      "first_cost": 126953,
+      "folded": {
+        "hold": 64,
+        "root": 64
+      },
+      "folded_detail": 85954,
+      "impossible": 6,
+      "lost": 0,
+      "n": 128,
+      "ordinary": {
+        "hold": 64,
+        "root": 64
+      },
+      "ordinary_detail": 85954,
+      "orig_cost": 212907,
+      "orig_div": 192,
+      "peak": 4166,
+      "retry": 112816,
+      "worst": 0.06660557207909777
+    },
+    "strided": {
+      "added": 0,
+      "changed": 0,
+      "cost": 197653,
+      "div": 192,
+      "first_cost": 110952,
+      "folded": {
+        "detail": 32,
+        "root": 96
+      },
+      "folded_detail": 34849,
+      "impossible": 0,
+      "lost": 0,
+      "n": 128,
+      "ordinary": {
+        "detail": 32,
+        "root": 96
+      },
+      "ordinary_detail": 34849,
+      "orig_cost": 145801,
+      "orig_div": 160,
+      "peak": 3683,
+      "retry": 51852,
+      "worst": 0.006742072058092132
+    }
+  }
+}

@@ -1,0 +1,497 @@
+[
+  {
+    "binding": {
+      "length": 12,
+      "packet": "b60c5ed7d81e3a6f4f537f6ac105ec08b6801c9a24c7bec99d5878cc15b95831",
+      "policy": "Harbor-post-1-Pruned-Shore",
+      "raw": "46f59a5b00c2fb659ad44c64e58be5667022ffa617da0688b2740b4aab18fa04",
+      "route": "Shore",
+      "version": "Harbor-post-1"
+    },
+    "cap": 24576,
+    "case": "sky00",
+    "cuts": [
+      [
+        18078,
+        18077,
+        "wide"
+      ],
+      [
+        0,
+        0,
+        "Compare"
+      ]
+    ],
+    "decision": "YES",
+    "delivered": "3f00 8000 8000 bf02",
+    "detected": 4,
+    "negative_underflow": 6,
+    "offline_nearest": "3f00 8000 8000 bf02",
+    "preparation": 395042,
+    "public_start": 39159,
+    "query": [
+      -4,
+      1
+    ],
+    "query_cost": 18079,
+    "reads": 35402,
+    "setup_read_bytes": 46080,
+    "signed_proof": true,
+    "ties": 0,
+    "trace_sha256": "bcf0deb7ececbb317eec79dd47c81bdeafb45192b2d815743aac47859632f6d3",
+    "truth": "POSSIBLE",
+    "uncertain_mask": 0,
+    "visits": 15,
+    "zero": 0
+  },
+  {
+    "binding": {
+      "length": 12,
+      "packet": "eb3ad6c1222c3e7b40c172570938c7c600233a7d4e493ebfbabc590bfa6619f6",
+      "policy": "Harbor-post-1-Pruned-Shore",
+      "raw": "12bd5932146ef3756c90b53a9e9e38a33d8a787ddbe911d28e6da8c46840d2a9",
+      "route": "Shore",
+      "version": "Harbor-post-1"
+    },
+    "cap": 24576,
+    "case": "sky05",
+    "cuts": [
+      [
+        15339,
+        15338,
+        "wide"
+      ],
+      [
+        0,
+        0,
+        "Compare"
+      ]
+    ],
+    "decision": "YES",
+    "delivered": "bebf 3e81 3e81 3f00",
+    "detected": 4,
+    "negative_underflow": 0,
+    "offline_nearest": "bebf 3e81 3e81 3f00",
+    "preparation": 63959,
+    "public_start": 39159,
+    "query": [
+      -1,
+      1
+    ],
+    "query_cost": 15340,
+    "reads": 21903,
+    "setup_read_bytes": 23040,
+    "signed_proof": true,
+    "ties": 8,
+    "trace_sha256": "09996b7294da99b987c9e42846da5936311f834fc67307583247bf4998c8fa46",
+    "truth": "POSSIBLE",
+    "uncertain_mask": 0,
+    "visits": 5,
+    "zero": 0
+  },
+  {
+    "binding": {
+      "length": 14,
+      "packet": "f8649b61c3240f26641c63958a881f6c49e722ec689286245aa70a015c03e12b",
+      "policy": "Harbor-post-1-Pruned-Shore",
+      "raw": "9f0e2ffba74b7aafc63646cbddcd86fc35cbb55dc30d3d6f78689c94102754ba",
+      "route": "Shore",
+      "version": "Harbor-post-1"
+    },
+    "cap": 24576,
+    "case": "valley04",
+    "cuts": [
+      [
+        14437,
+        14437,
+        "Compare"
+      ],
+      [
+        0,
+        0,
+        "Compare"
+      ]
+    ],
+    "decision": "YES",
+    "delivered": "bf03 8000 0000 0000",
+    "detected": 4,
+    "negative_underflow": 2,
+    "offline_nearest": "bf03 8000 0000 0000",
+    "preparation": 233030,
+    "public_start": 39159,
+    "query": [
+      5,
+      3
+    ],
+    "query_cost": 14438,
+    "reads": 35402,
+    "setup_read_bytes": 43680,
+    "signed_proof": true,
+    "ties": 0,
+    "trace_sha256": "d58aebee5cec0ffe0ed142e246b212ff915dc129afd5d488fbccf8254aec1feb",
+    "truth": "POSSIBLE",
+    "uncertain_mask": 0,
+    "visits": 15,
+    "zero": 0
+  },
+  {
+    "binding": {
+      "length": 14,
+      "packet": "f43565ac0474a5bee2edbcf1463a58b2a426a21630f0ee1f30b51737130b5197",
+      "policy": "Tide-preview-1-Pruned-Shore",
+      "raw": "9f0e2ffba74b7aafc63646cbddcd86fc35cbb55dc30d3d6f78689c94102754ba",
+      "route": "Shore",
+      "version": "Tide-preview-1"
+    },
+    "cap": 24576,
+    "case": "valley04",
+    "cuts": [
+      [
+        14474,
+        14474,
+        "Compare"
+      ],
+      [
+        0,
+        0,
+        "Compare"
+      ]
+    ],
+    "decision": "YES",
+    "delivered": "bf03 8000 8000 8000",
+    "detected": 4,
+    "negative_underflow": 2,
+    "offline_nearest": "bf03 8000 0000 0000",
+    "preparation": 216002,
+    "public_start": 39159,
+    "query": [
+      5,
+      3
+    ],
+    "query_cost": 14475,
+    "reads": 35402,
+    "setup_read_bytes": 43680,
+    "signed_proof": false,
+    "ties": 0,
+    "trace_sha256": "6e05e8bd26e3c20824feb6e161db515772692e77490f5c339754e1b10cb34bc9",
+    "truth": "POSSIBLE",
+    "uncertain_mask": 12,
+    "visits": 15,
+    "zero": 0
+  },
+  {
+    "binding": {
+      "length": 14,
+      "packet": "f43565ac0474a5bee2edbcf1463a58b2a426a21630f0ee1f30b51737130b5197",
+      "policy": "Tide-preview-1-Pruned-Ripple",
+      "raw": "9f0e2ffba74b7aafc63646cbddcd86fc35cbb55dc30d3d6f78689c94102754ba",
+      "route": "Ripple",
+      "version": "Tide-preview-1"
+    },
+    "cap": 24576,
+    "case": "valley04",
+    "cuts": [
+      [
+        22249,
+        22249,
+        "Add"
+      ],
+      [
+        0,
+        0,
+        "Compare"
+      ]
+    ],
+    "decision": "YES",
+    "delivered": "bf03 8000 0000 0000",
+    "detected": 4,
+    "negative_underflow": 2,
+    "offline_nearest": "bf03 8000 0000 0000",
+    "preparation": 216005,
+    "public_start": 33251,
+    "query": [
+      5,
+      3
+    ],
+    "query_cost": 22250,
+    "reads": 16124,
+    "setup_read_bytes": 43680,
+    "signed_proof": true,
+    "ties": 0,
+    "trace_sha256": "425eda6d66188ef38930d0d3d1a0209f91103f61d797fc43200202e9809d4455",
+    "truth": "POSSIBLE",
+    "uncertain_mask": 0,
+    "visits": 15,
+    "zero": 0
+  },
+  {
+    "binding": {
+      "length": 14,
+      "packet": "f8649b61c3240f26641c63958a881f6c49e722ec689286245aa70a015c03e12b",
+      "policy": "Harbor-post-1-Pruned-Ripple",
+      "raw": "9f0e2ffba74b7aafc63646cbddcd86fc35cbb55dc30d3d6f78689c94102754ba",
+      "route": "Ripple",
+      "version": "Harbor-post-1"
+    },
+    "cap": 24576,
+    "case": "valley04",
+    "cuts": [
+      [
+        22251,
+        22251,
+        "Add"
+      ],
+      [
+        0,
+        0,
+        "Compare"
+      ]
+    ],
+    "decision": "YES",
+    "delivered": "bf03 8000 0000 0000",
+    "detected": 4,
+    "negative_underflow": 2,
+    "offline_nearest": "bf03 8000 0000 0000",
+    "preparation": 233033,
+    "public_start": 33251,
+    "query": [
+      5,
+      3
+    ],
+    "query_cost": 22252,
+    "reads": 16124,
+    "setup_read_bytes": 43680,
+    "signed_proof": true,
+    "ties": 0,
+    "trace_sha256": "ba347eab77936428edd66168e04c7714c6fc0288afe6e353988e2a71205f7318",
+    "truth": "POSSIBLE",
+    "uncertain_mask": 0,
+    "visits": 15,
+    "zero": 0
+  },
+  {
+    "binding": {
+      "length": 14,
+      "packet": "f75ab376bd04e436408e5c9750b7209dea2253bac018c56a82cee81c52f4da30",
+      "policy": "Harbor-post-1-Pruned-Shore",
+      "raw": "aa0b1266b79a234edc23ac6581de01c5094b82682d74487a8f55884e8674a713",
+      "route": "Shore",
+      "version": "Harbor-post-1"
+    },
+    "cap": 24576,
+    "case": "valley10",
+    "cuts": [
+      [
+        4,
+        4,
+        "Compare"
+      ],
+      [
+        0,
+        0,
+        "Compare"
+      ]
+    ],
+    "decision": "YES",
+    "delivered": "0000 0000 0000 0000",
+    "detected": 4,
+    "negative_underflow": 0,
+    "offline_nearest": "0000 0000 0000 0000",
+    "preparation": 86665,
+    "public_start": 39159,
+    "query": [
+      -2,
+      -2
+    ],
+    "query_cost": 5,
+    "reads": 512,
+    "setup_read_bytes": 28160,
+    "signed_proof": true,
+    "ties": 0,
+    "trace_sha256": "05e812b17bfa0a17392408a52bbbe5621896fec5aae592265471272a85ace271",
+    "truth": "POSSIBLE",
+    "uncertain_mask": 0,
+    "visits": 1,
+    "zero": 15
+  },
+  {
+    "binding": {
+      "length": 14,
+      "packet": "f98d4cc0744db3d6c254721536d43a43a5ace81d22ea5030e3027263c2aed2c6",
+      "policy": "Harbor-post-1-Pruned-Shore",
+      "raw": "1eda89e64186b64499388413c0f1150d32be69e08520f4f1c05102a9c1e5cbe8",
+      "route": "Shore",
+      "version": "Harbor-post-1"
+    },
+    "cap": 24576,
+    "case": "valley13",
+    "cuts": [
+      [
+        16108,
+        16108,
+        "Compare"
+      ],
+      [
+        0,
+        0,
+        "Compare"
+      ]
+    ],
+    "decision": "YES",
+    "delivered": "0006 8002 0002 8002",
+    "detected": 4,
+    "negative_underflow": 0,
+    "offline_nearest": "0006 8002 0002 8002",
+    "preparation": 62935,
+    "public_start": 39159,
+    "query": [
+      -2,
+      1
+    ],
+    "query_cost": 16109,
+    "reads": 29731,
+    "setup_read_bytes": 23040,
+    "signed_proof": true,
+    "ties": 0,
+    "trace_sha256": "f531c4862c03842568ea883d45847a093763430e8e97b0f009aa555062f55e06",
+    "truth": "POSSIBLE",
+    "uncertain_mask": 0,
+    "visits": 5,
+    "zero": 0
+  },
+  {
+    "binding": {
+      "length": 14,
+      "packet": "d5aaf83d37208f3ad70d59b51444964c71059f321ce5fb88881ada387587fb36",
+      "policy": "Harbor-post-1-Pruned-Shore",
+      "raw": "76678aa34c4f8e1fa49b43c9f6d1e2e2b5899a4a008cc368021b3990242eeef2",
+      "route": "Shore",
+      "version": "Harbor-post-1"
+    },
+    "cap": 24576,
+    "case": "valley16",
+    "cuts": [
+      [
+        16113,
+        16113,
+        "Compare"
+      ],
+      [
+        0,
+        0,
+        "Compare"
+      ]
+    ],
+    "decision": "IMPOSSIBLE",
+    "delivered": null,
+    "detected": 4,
+    "negative_underflow": 0,
+    "offline_nearest": "0006 8002 0002 8002",
+    "preparation": 62935,
+    "public_start": 39159,
+    "query": [
+      -2,
+      1
+    ],
+    "query_cost": 16114,
+    "reads": 29814,
+    "setup_read_bytes": 23040,
+    "signed_proof": false,
+    "ties": 0,
+    "trace_sha256": "5b47bdbd9d207548c742a61f651490770fb9df26c68e588d3de521008a205abc",
+    "truth": "IMPOSSIBLE",
+    "uncertain_mask": 0,
+    "visits": 5,
+    "zero": 0
+  },
+  {
+    "binding": {
+      "length": 14,
+      "packet": "31b4ae1b6fd19f5e458cb898c099e4cd242596f00475aa50be81ce164ba0bb9b",
+      "policy": "Harbor-post-1-Pruned-Shore",
+      "raw": "41f2af491cf1334a350de5e2a3880eebfb67c605f418ef8b91a9cf3b0aaa5df6",
+      "route": "Shore",
+      "version": "Harbor-post-1"
+    },
+    "cap": 24576,
+    "case": "valley19",
+    "cuts": [
+      [
+        88,
+        88,
+        "Add"
+      ],
+      [
+        0,
+        0,
+        "Compare"
+      ]
+    ],
+    "decision": "YES",
+    "delivered": "0000 3f00 3f02 bf02",
+    "detected": 4,
+    "negative_underflow": 0,
+    "offline_nearest": "0000 3f00 3f02 bf02",
+    "preparation": 74377,
+    "public_start": 39159,
+    "query": [
+      -2,
+      -9
+    ],
+    "query_cost": 89,
+    "reads": 512,
+    "setup_read_bytes": 25088,
+    "signed_proof": true,
+    "ties": 14,
+    "trace_sha256": "68de97f174c811f5fcb488d58e3e7400fee4daf777ade80658edc8cb66b8c99c",
+    "truth": "POSSIBLE",
+    "uncertain_mask": 0,
+    "visits": 1,
+    "zero": 1
+  },
+  {
+    "binding": {
+      "length": 48,
+      "packet": "6f07af07af06bdf3cc0ae355028620987c8901c7b246a96788cc3e5bb95beb14",
+      "policy": "Harbor-post-1-Pruned-Shore",
+      "raw": "0dc66cf094ab70eb9f3fafcba389208ea8e81bf5401a7c5e3df348122bdea7a1",
+      "route": "Horner",
+      "version": "Harbor-post-1"
+    },
+    "cap": 24576,
+    "case": "fog00",
+    "cuts": [
+      [
+        74,
+        74,
+        "Compare"
+      ],
+      [
+        0,
+        0,
+        "rom"
+      ]
+    ],
+    "decision": "YES",
+    "delivered": "3c6b bd32 bb92 3c96",
+    "detected": 4,
+    "negative_underflow": 0,
+    "offline_nearest": "3c6b bd32 bb92 3c96",
+    "preparation": 2303354,
+    "public_start": 91033,
+    "query": [
+      4,
+      3
+    ],
+    "query_cost": 75,
+    "reads": 514,
+    "setup_read_bytes": 1298038,
+    "signed_proof": true,
+    "ties": 0,
+    "trace_sha256": "a0168c6566409958197fbd659f4929081f0068253ba419fc6a712ba5d2621318",
+    "truth": "POSSIBLE",
+    "uncertain_mask": 0,
+    "visits": 1,
+    "zero": 0
+  }
+]

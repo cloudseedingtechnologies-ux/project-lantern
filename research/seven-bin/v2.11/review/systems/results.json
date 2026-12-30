@@ -1,0 +1,550 @@
+{
+  "Carbon": {
+    "first_split_t1": 315,
+    "independent_anchor_checks": 4,
+    "independent_seven_bin_residual": "2^-1276 < residual < 2^-1275",
+    "reported_cohort_sums": {
+      "atlas_feas": 6337,
+      "feas": 6413,
+      "hold": 2,
+      "infeas": 2567,
+      "n": 8980,
+      "v27_feas": 6336,
+      "v28poly_feas": 6364,
+      "v29_cert_infeas": 2566,
+      "v29_feas": 6412
+    },
+    "reported_contact_cohort": {
+      "atlas_feas": 0,
+      "feas": 48,
+      "infeas": 48,
+      "max_lane_bits": 2061,
+      "max_referee_p": 1536,
+      "n": 96,
+      "v27_feas": 0,
+      "v28poly_feas": 0,
+      "v29_cert_infeas": 48,
+      "v29_feas": 48
+    },
+    "reported_peak_evaluation_bits": 2462,
+    "source": {
+      "file": "Lantern_W142_1R5_V2_8_Audit_And_V2_9_Fixed_Cost_Sign_Package.zip",
+      "sha256": "627749f398fe99c996fd810ea34469b64003d641a4b0661f39fd28731a11c9c3",
+      "verified_payloads": 5
+    },
+    "sufficient_absolute_monomial_precision_checks": [
+      {
+        "d": 1,
+        "n": 4,
+        "p": 1241,
+        "z": "T_eq_1_page8_tick"
+      },
+      {
+        "d": 6,
+        "n": 5,
+        "p": 5288,
+        "z": "T_eq_1_page8_tick"
+      },
+      {
+        "d": 12,
+        "n": 5,
+        "p": 10029,
+        "z": "T_eq_1_page8_tick"
+      },
+      {
+        "d": 1,
+        "n": 87,
+        "p": 1331,
+        "z": "T_eq_2pow149_X_eq_e"
+      },
+      {
+        "d": 6,
+        "n": 823,
+        "p": 67634,
+        "z": "T_eq_2pow149_X_eq_e"
+      },
+      {
+        "d": 12,
+        "n": 325515777,
+        "p": 131074493786,
+        "z": "T_eq_2pow149_X_eq_e"
+      },
+      {
+        "d": 1,
+        "n": 78,
+        "p": 1325,
+        "z": "anchor_t_1_2"
+      },
+      {
+        "d": 6,
+        "n": 539,
+        "p": 45774,
+        "z": "anchor_t_1_2"
+      },
+      {
+        "d": 12,
+        "n": 162758103,
+        "p": 65537337307,
+        "z": "anchor_t_1_2"
+      },
+      {
+        "d": 1,
+        "n": 70,
+        "p": 1313,
+        "z": "anchor_t_1_4"
+      },
+      {
+        "d": 6,
+        "n": 377,
+        "p": 33304,
+        "z": "anchor_t_1_4"
+      },
+      {
+        "d": 12,
+        "n": 81379266,
+        "p": 32768759067,
+        "z": "anchor_t_1_4"
+      },
+      {
+        "d": 1,
+        "n": 101,
+        "p": 1667,
+        "z": "anchor_t_3_4"
+      },
+      {
+        "d": 6,
+        "n": 267949,
+        "p": 38447073,
+        "z": "anchor_t_3_4"
+      },
+      {
+        "d": 12,
+        "n": 129744146867723,
+        "p": 84323474766290355,
+        "z": "anchor_t_3_4"
+      }
+    ]
+  },
+  "T4": {
+    "B": 16,
+    "D": 128,
+    "G1": {
+      "bf16_attack_calls": 51,
+      "bf16_false_accepts": 0,
+      "bf16_sound_pass": 51,
+      "cross_gpu_digest_hex": "c098c9718d26638f",
+      "fp64_cpu_parity_matches": 0,
+      "fp64_false_accepts": 0,
+      "fp64_total_calls": 0,
+      "gpu": "Tesla T4",
+      "mode": "g1_adversarial_v72_6_d128",
+      "total_false_accepts": 0
+    },
+    "GPU": "Tesla T4 sm_75",
+    "Hkv": 2,
+    "Hq": 16,
+    "KV_before_rescue": [
+      1102,
+      4760
+    ],
+    "RNE_coordinates": 40960,
+    "affine_report_only": {
+      "model": "Qwen/Qwen2.5-3B-Instruct",
+      "regimes": {
+        "next_step_plus1_rope": {
+          "evaluated_heads": 30,
+          "median_c_over_sigma": 0.949,
+          "median_max_abs_t": 5.2044,
+          "median_rel_err": 0.45435,
+          "pct_in_astra_max_abs_t_le_1": 0.0,
+          "pct_passing_astra_K4_cert": 0.0,
+          "pct_within_10pct_rel_err": 10.0
+        },
+        "per_page_local_kcenter": {
+          "median_page_max_abs_t": 5.2023,
+          "p90_page_max_abs_t": 7.969,
+          "pct_pages_with_max_abs_t_le_1": 0.0,
+          "sampled_cold_pages": 710
+        }
+      },
+      "s_star": 0.76618
+    },
+    "by_length": [
+      {
+        "T": 4100,
+        "counts_S0_S1_T15": [
+          17,
+          62,
+          1
+        ],
+        "denominator": 320,
+        "dense_mean_p50_ms": 2.276564,
+        "exact_untouched": 51,
+        "first_strict_win_same_seal_batch_calls": null,
+        "lantern_mean_p50_ms": 2.636844,
+        "layers_faster": 0,
+        "max_reported_rel_error": 0.0493284,
+        "ratio_of_sums": 0.8633669644468918,
+        "savings_per_call_ms": -0.36028,
+        "seal_mean_ms": 8035.864
+      },
+      {
+        "T": 8196,
+        "counts_S0_S1_T15": [
+          16,
+          63,
+          1
+        ],
+        "denominator": 640,
+        "dense_mean_p50_ms": 4.31564,
+        "exact_untouched": 88,
+        "first_strict_win_same_seal_batch_calls": 33331,
+        "lantern_mean_p50_ms": 3.824712,
+        "layers_faster": 3,
+        "max_reported_rel_error": 0.050245,
+        "ratio_of_sums": 1.128356854058554,
+        "savings_per_call_ms": 0.490928,
+        "seal_mean_ms": 16362.72
+      },
+      {
+        "T": 16388,
+        "counts_S0_S1_T15": [
+          11,
+          66,
+          3
+        ],
+        "denominator": 1280,
+        "dense_mean_p50_ms": 9.120178,
+        "exact_untouched": 215,
+        "first_strict_win_same_seal_batch_calls": 12133,
+        "lantern_mean_p50_ms": 5.99447,
+        "layers_faster": 5,
+        "max_reported_rel_error": 0.0581885,
+        "ratio_of_sums": 1.5214319197527053,
+        "savings_per_call_ms": 3.125708,
+        "seal_mean_ms": 37922.92
+      },
+      {
+        "T": 32772,
+        "counts_S0_S1_T15": [
+          10,
+          65,
+          5
+        ],
+        "denominator": 2560,
+        "dense_mean_p50_ms": 18.31212,
+        "exact_untouched": 561,
+        "first_strict_win_same_seal_batch_calls": 9119,
+        "lantern_mean_p50_ms": 11.051672,
+        "layers_faster": 5,
+        "max_reported_rel_error": 0.0523132,
+        "ratio_of_sums": 1.6569547123729333,
+        "savings_per_call_ms": 7.260448,
+        "seal_mean_ms": 66207.5
+      }
+    ],
+    "exact_KV_common_denom": [
+      915,
+      4800
+    ],
+    "gate": "HOLD (external_observer_custody = MISSING_PENDING_EXTERNAL_CUSTODY)",
+    "head_rows": 320,
+    "head_skips": [
+      26943,
+      38080
+    ],
+    "layers": [
+      0,
+      8,
+      17,
+      26,
+      35
+    ],
+    "max_reported_rel_error": 0.0581885,
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "reported_refusals": 0,
+    "reported_violations": 0,
+    "sanitizer_logs_zero_errors": 3,
+    "separate_FP64_AB": [
+      {
+        "B": 8,
+        "case": "real_escalated_layer",
+        "dense_ms": 9.18771,
+        "matched_digest": "26a8d19bbae7341d",
+        "t2": 3,
+        "taylor_ms": 446.743,
+        "taylor_over_v26": 1.007459943396439,
+        "v26_ms": 443.435,
+        "v26_over_dense": 48.263930838043436
+      },
+      {
+        "B": 4,
+        "case": "real_32772_L00_q3p5x_fp64_stress",
+        "dense_ms": 4.62643,
+        "matched_digest": "a9e3c5fb770a05df",
+        "t2": 1,
+        "taylor_ms": 227.822,
+        "taylor_over_v26": 1.0069703197860727,
+        "v26_ms": 226.245,
+        "v26_over_dense": 48.902717646219656
+      }
+    ],
+    "source": {
+      "detached_summary": true,
+      "file": "Lantern_V72_6_Colab_Tesla_T4_Qwen7B_D128_Receipts_20261228T082014Z.zip",
+      "sha256": "013a1c9feadc0c2276d07106a49c70371cc417dbe8dbdd21df19592c63075957",
+      "sidecar": true,
+      "verified_payloads": 20
+    },
+    "ties": [
+      {
+        "T": 4100,
+        "coordinate": 94,
+        "delivered": "bfe5800000000000",
+        "head": 3,
+        "layer": 17,
+        "nominal": "bfe5900000000000"
+      }
+    ],
+    "zero_spill_kernels": 9
+  },
+  "independent_width_witness": {
+    "coefficient_units": "2^-266",
+    "columns": [
+      "product_bits",
+      "subtraction_bits",
+      "primitive_bits"
+    ],
+    "coordinate0_bf16_hex": [
+      "3f80",
+      "3f40",
+      "0001",
+      "0002",
+      "0003",
+      "0004",
+      "0005"
+    ],
+    "first_cancellation_exceeding_2560": 6,
+    "gcd": [
+      1
+    ],
+    "margin_coefficients_ascending": [
+      "-6551053240690401072283952047851527074706602652443280551096352272831693222509019136",
+      "-8714975804357366132359646615693886696668512125874771411865735602771573789220143104",
+      "1548834985638341429985685495476209455443727737597870620028822101549049167814328320",
+      "7410693711188236507108543040556026102604983294000986171362523735462221655054483456",
+      "6669624340069412856397688736500423492341915696617687700451737498280046666845257629",
+      "5928554968950589205686834432444820882079392551021462731082492660469762507774361204",
+      "5187485597831765554975980128389218271817413857212311263254789222031369177841794082",
+      "81667768061025231231209905783624370747460",
+      "-3705346855594118253554271520278013051296472732494395526139521697674857711403011465",
+      "-2964277484475294602843417216222410441036089282421369417828534559396104510845751556",
+      "-2223208113356470952132562912166807830776250284135416811059088820489242139426820554",
+      "-1482138742237647301421708608111205220516955737636537705831184480954270597146218360",
+      "-741069371118823650710854304055602610258205642924732102144821540791189884003944875"
+    ],
+    "max_completed_remainder_bits": 3916,
+    "model": "seven bins, one token per bin, 64 coordinates, T=1",
+    "other_coordinates": "all zero",
+    "peaks": [
+      11472,
+      11467,
+      7557
+    ],
+    "proposal0_bf16_hex": "3e80",
+    "trace": [
+      {
+        "cancellations": [
+          [
+            274,
+            274,
+            274
+          ],
+          [
+            542,
+            542,
+            542
+          ]
+        ],
+        "divisor_degree": 11,
+        "remainder_bits": 542
+      },
+      {
+        "cancellations": [
+          [
+            810,
+            810,
+            810
+          ],
+          [
+            1344,
+            1344,
+            1077
+          ]
+        ],
+        "divisor_degree": 10,
+        "remainder_bits": 1077
+      },
+      {
+        "cancellations": [
+          [
+            1610,
+            1610,
+            1610
+          ],
+          [
+            2682,
+            2682,
+            1615
+          ]
+        ],
+        "divisor_degree": 9,
+        "remainder_bits": 1615
+      },
+      {
+        "cancellations": [
+          [
+            2687,
+            2687,
+            2687
+          ],
+          [
+            4299,
+            3773,
+            2158
+          ]
+        ],
+        "divisor_degree": 8,
+        "remainder_bits": 2158
+      },
+      {
+        "cancellations": [
+          [
+            3771,
+            3771,
+            3639
+          ],
+          [
+            5794,
+            5792,
+            2567
+          ]
+        ],
+        "divisor_degree": 7,
+        "remainder_bits": 2567
+      },
+      {
+        "cancellations": [
+          [
+            4723,
+            4723,
+            4594
+          ],
+          [
+            7159,
+            7153,
+            2840
+          ]
+        ],
+        "divisor_degree": 6,
+        "remainder_bits": 2840
+      },
+      {
+        "cancellations": [
+          [
+            5405,
+            5405,
+            5403
+          ],
+          [
+            8239,
+            8240,
+            3108
+          ]
+        ],
+        "divisor_degree": 5,
+        "remainder_bits": 3108
+      },
+      {
+        "cancellations": [
+          [
+            5944,
+            5945,
+            5945
+          ],
+          [
+            9049,
+            9048,
+            3375
+          ]
+        ],
+        "divisor_degree": 4,
+        "remainder_bits": 3375
+      },
+      {
+        "cancellations": [
+          [
+            6481,
+            6481,
+            6481
+          ],
+          [
+            9855,
+            9854,
+            3646
+          ]
+        ],
+        "divisor_degree": 3,
+        "remainder_bits": 3646
+      },
+      {
+        "cancellations": [
+          [
+            7020,
+            7019,
+            7019
+          ],
+          [
+            10663,
+            10663,
+            3916
+          ]
+        ],
+        "divisor_degree": 2,
+        "remainder_bits": 3916
+      },
+      {
+        "cancellations": [
+          [
+            7561,
+            7561,
+            7557
+          ],
+          [
+            11472,
+            11467,
+            1
+          ]
+        ],
+        "divisor_degree": 1,
+        "remainder_bits": 1
+      },
+      {
+        "cancellations": [
+          [
+            3916,
+            3916,
+            1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "divisor_degree": 0,
+        "remainder_bits": 0
+      }
+    ]
+  }
+}

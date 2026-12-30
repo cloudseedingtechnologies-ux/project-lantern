@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "bank": 14042,
+    "packet": "a941f95a7aa26129600b3db36bf009043121dece9a5b728accda45fe807b76d0",
+    "packet_bytes": 999,
+    "prep_reads": 20480,
+    "route": "Mosaic",
+    "scan_bits": 14,
+    "scan_mul": 10,
+    "setup": 51510,
+    "wire": "58d038186904ac5bfed65e9cff6892cdd345ff8166274591f56f42497c962d15"
+  },
+  "query": [
+    1,
+    1
+  ],
+  "reference": {
+    "all_zero_magnitude": 0,
+    "bits": 1280,
+    "margin_hi": -99947064527634601612522786430518668103907404798054165317600577886934539078622424248395152076931741414233301931786063836902226132096040515301717294236729942817063729835961725190799761836593086964535202092224547,
+    "margin_lo": -99947064527634601612522786430518668103907404798054165317600577886934539078622424248395152076931741414233301931786063836902226132096040515301717294236729942817063729835961725190799761836593086964535202092224548,
+    "nearest": "38dd 367f 0000 0000",
+    "ties": 0,
+    "truth": "YES",
+    "zero_lanes": 2
+  },
+  "results": {
+    "adaptive": {
+      "attempts": 1,
+      "batch": 1,
+      "cancelled": 0,
+      "factors": 31,
+      "hits": 1,
+      "jobs": 32,
+      "mul": 420,
+      "reads": 27718,
+      "risk": 0,
+      "terms": 32,
+      "v": 8066,
+      "visits": 2,
+      "width": 947,
+      "words": "38dd 367f 0000 0000",
+      "y": "YES"
+    },
+    "direct": {
+      "attempts": 1,
+      "cancelled": 0,
+      "factors": 32,
+      "mul": 420,
+      "reads": 27718,
+      "risk": 0,
+      "terms": 32,
+      "v": 8193,
+      "visits": 2,
+      "width": 947,
+      "words": "38dd 367f 0000 0000",
+      "y": "YES"
+    },
+    "frozen": {
+      "attempts": 1,
+      "cancelled": 0,
+      "factors": 31,
+      "mul": 420,
+      "reads": 27718,
+      "risk": 0,
+      "terms": 32,
+      "v": 8257,
+      "visits": 2,
+      "width": 947,
+      "words": "38dd 367f 0000 0000",
+      "y": "YES"
+    },
+    "fused": {
+      "attempts": 1,
+      "batch": 0,
+      "cancelled": 0,
+      "factors": 31,
+      "hits": 1,
+      "jobs": 32,
+      "mul": 420,
+      "reads": 27718,
+      "risk": 0,
+      "terms": 32,
+      "v": 8198,
+      "visits": 2,
+      "width": 947,
+      "words": "38dd 367f 0000 0000",
+      "y": "YES"
+    },
+    "split": {
+      "attempts": 1,
+      "batch": 1,
+      "cancelled": 0,
+      "factors": 32,
+      "hits": 0,
+      "jobs": 32,
+      "mul": 420,
+      "reads": 27718,
+      "risk": 0,
+      "terms": 32,
+      "v": 8061,
+      "visits": 2,
+      "width": 947,
+      "words": "38dd 367f 0000 0000",
+      "y": "YES"
+    }
+  },
+  "scope": "constructed after scoring, never pooled"
+}

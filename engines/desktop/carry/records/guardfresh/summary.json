@@ -1,0 +1,50 @@
+{
+  "controls": [
+    [
+      "IMPOSSIBLE",
+      "IMPOSSIBLE",
+      false,
+      1
+    ],
+    [
+      "IMPOSSIBLE",
+      "IMPOSSIBLE",
+      true,
+      1
+    ],
+    [
+      "YES",
+      "YES",
+      false,
+      1
+    ],
+    [
+      "YES",
+      "YES",
+      true,
+      1
+    ]
+  ],
+  "counts": {
+    "IMPOSSIBLE": 162,
+    "YES": 5278,
+    "calls": 5440,
+    "extra_cost": 0,
+    "line_calls": 0,
+    "online": 1001574,
+    "peak": 287,
+    "rescued_exclusions": 0,
+    "streams": 10,
+    "with_direction": 2
+  },
+  "digests": {
+    "builds.jsonl": "82bdea19be3b1ee89b7d87c63674a11a6f01bbf61a0c3b8804adca0b15d20c0b",
+    "events.jsonl.xz": "c0727d64a5f736c34b8ff30cf4d34305cfa1b43d479a1c758d1d1cdd610b8d16",
+    "ledger.csv": "e712cf3c3dd8f00f08d00f3f9f0b6255ade5efceea67d2a841282ae674a86d6d",
+    "packets.bin.xz": "b934290d7f71b48b1c1aa1247fe41bde309d09dd9976139cbee2ec131ef2f77b"
+  },
+  "key": "fresh",
+  "prior": "a2ff85cb8041df4d0cfd94317b1a20439d13ffe209ab95a21844459c3fe611c6",
+  "queries": 5440,
+  "status": "PASS"
+}

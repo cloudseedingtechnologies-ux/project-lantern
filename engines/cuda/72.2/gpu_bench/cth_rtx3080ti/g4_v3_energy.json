@@ -1,0 +1,51 @@
+{
+  "gpu": "host-b RTX 3080 Ti",
+  "energy_scope": "GPU_BOARD_ONLY_NVIDIA_SMI",
+  "rows": [
+    {
+      "mode": "Dense_V2_MultiSM_32K_B16",
+      "B": 16,
+      "P": 256,
+      "T": 32772,
+      "iters": 5140,
+      "elapsed_s": 5.0064,
+      "heads_total": 82240,
+      "heads_per_s": 16427.05,
+      "pages_skipped_pct": 0.0,
+      "mean_board_power_W": 293.77,
+      "max_temp_C": 62.1,
+      "board_energy_J": 1470.75,
+      "mJ_per_certified_head": 17.884
+    },
+    {
+      "mode": "B5_V3_Full_Certified_32K_B16",
+      "B": 16,
+      "P": 256,
+      "T": 32772,
+      "iters": 700,
+      "elapsed_s": 5.0219,
+      "heads_total": 11200,
+      "heads_per_s": 2230.25,
+      "pages_skipped_pct": 0.0,
+      "mean_board_power_W": 259.97,
+      "max_temp_C": 60.3,
+      "board_energy_J": 1305.53,
+      "mJ_per_certified_head": 116.565
+    },
+    {
+      "mode": "B5_V3_C2Skip_Certified_32K_B16",
+      "B": 16,
+      "P": 256,
+      "T": 32772,
+      "iters": 1500,
+      "elapsed_s": 5.0617,
+      "heads_total": 24000,
+      "heads_per_s": 4741.53,
+      "pages_skipped_pct": 91.41,
+      "mean_board_power_W": 266.41,
+      "max_temp_C": 60.9,
+      "board_energy_J": 1348.5,
+      "mJ_per_certified_head": 56.187
+    }
+  ]
+}

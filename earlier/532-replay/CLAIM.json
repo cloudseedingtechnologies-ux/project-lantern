@@ -1,0 +1,14 @@
+{
+ "schemaVersion":"evidence-gated-claim.v1",
+ "claimId":"lantern-532-grid-v1",
+ "claimText":"The sign-guarded two-group rule recovers the prior 532 withheld safe rows and agrees with every corner verdict on the defined 65,610 ordered grid.",
+ "cutoffDate":"2026-12-27",
+ "resultKind":"BENCHMARK","scope":"FINITE_INSTANCE","novelty":"UNCERTAIN",
+ "primarySources":["[private source]","https://doi.org/10.1103/PhysRevB.77.214432"],
+ "statement":{"informal":"Covered Euclidean balls and independent mass intervals. Positive total lower mass. Compare a fixed delivered vector to the stated relative tolerance.","formalArtifact":null,"statementHash":null,"fidelityReviewed":false},
+ "agency":{"aiRole":"AI-generated reasoning, internal independent implementations, quality review and CPU replay on a shared host. No new crew dispatch. No training-overlap audit.","humanInputs":["Cloud Seeder requested independent recovery and generalization of the 532."],"humanRepairs":[],"attemptsDisclosed":true},
+ "verification":{"formalKernel":false,"independentKernel":false,"exactChecker":true,"expertReview":false,"peerReview":false,"independentReplay":false},
+ "claimCeiling":"Finite integer comparisons plus conditional mathematical derivations. No novelty or production claim.",
+ "unresolvedGates":["Independent machine replay","Expert review of general proofs","Actual kernel arithmetic and endpoint enclosures","Held-out trace cost and coverage"],
+ "decision":"HOLD"
+}

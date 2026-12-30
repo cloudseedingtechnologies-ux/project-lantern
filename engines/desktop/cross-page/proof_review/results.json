@@ -1,0 +1,144 @@
+{
+  "edges": {
+    "source_sha256": {
+      "input/old/numeric.py": "5d5cd5fa8597b8fc3f1cd49deca266f45fd78f445eef6be33dd7522fa8c464e4",
+      "study/fast.py": "c3d5b98233fcf72d6ce73edfadbafe4b8fb36b36889ecd7d0d0c1ded58289083"
+    },
+    "synthetic_boxes": [
+      {
+        "case": "verified_zero",
+        "excluded": false,
+        "first_word": 0,
+        "yes": true
+      },
+      {
+        "case": "half_ulp",
+        "excluded": true,
+        "first_word": 0,
+        "yes": false
+      },
+      {
+        "case": "negative_half_ulp",
+        "excluded": true,
+        "first_word": 0,
+        "yes": false
+      },
+      {
+        "case": "one_and_half",
+        "excluded": true,
+        "first_word": 2,
+        "yes": false
+      },
+      {
+        "case": "one_ulp",
+        "excluded": false,
+        "first_word": 1,
+        "yes": true
+      },
+      {
+        "case": "abstract_inclusive_boundary",
+        "excluded": false,
+        "first_word": 1,
+        "yes": true
+      },
+      {
+        "case": "unit_clip",
+        "excluded": false,
+        "first_word": 16256,
+        "yes": true
+      },
+      {
+        "case": "verified_zero_uncertain_interval",
+        "excluded": false,
+        "first_word": 0,
+        "yes": false
+      },
+      {
+        "case": "positive_margin",
+        "excluded": false,
+        "first_word": 1,
+        "yes": true
+      },
+      {
+        "case": "negative_margin",
+        "excluded": true,
+        "first_word": 1,
+        "yes": false
+      }
+    ]
+  },
+  "polynomial": {
+    "clipped_1_over_55": "0.0772136872291939",
+    "clipped_1_over_70": "0.0991023861077802",
+    "mass_radius": "118/48828125",
+    "physical_1_over_129": "0.0992421416407332",
+    "physical_1_over_55": "0.0405598944991242",
+    "sufficient_physical_norm": "0.0077005593954933",
+    "tolerance": "59/50000000000",
+    "vector_radius": "30208/48828125"
+  },
+  "q344": {
+    "equality_max_target_in_subnormals": "10.4065040650406505",
+    "exclude_bound_over_margin": "0.9678405761718750",
+    "exclude_power": 198,
+    "far_bound_times_2pow197": "0.8603027343750001",
+    "radius": 1678,
+    "shift": 1512,
+    "yes_bound_over_margin": "0.9913964843750001",
+    "yes_power": 199
+  },
+  "weights": {
+    "checked": 4097,
+    "max_upper_gap_q344": "49.2468085234395106",
+    "rom_sha256": "f12af21f0cc515ddd27d2785ff3c0b672dbb9d17700539b55fe8117f6685d22a",
+    "split_sha256": "d188b72b4cb55e0a66c2ee813b0d3e64c0c9d939639f93ba9e560319d754fc61"
+  },
+  "witness": {
+    "continuum_upper": "0.0000000010888171024439",
+    "degree15_lower_exact": "58605338025/14093559269106384896",
+    "degree15_nodes": [
+      -2048,
+      -1920,
+      -1792,
+      -1664,
+      -1408,
+      -1152,
+      -768,
+      -384,
+      0,
+      384,
+      768,
+      1152,
+      1408,
+      1664,
+      1792,
+      1920,
+      2048
+    ],
+    "grid_points": 4097,
+    "grid_upper": "0.0000000010367821739257",
+    "max_taylor_gap_tick": 2014,
+    "monomial_coefficients_q36": [
+      68719476743,
+      274877905884,
+      549755812778,
+      733007802583,
+      733007781358,
+      586405494117,
+      390937165877,
+      223397260881,
+      111697963374,
+      49628223725,
+      19852712564,
+      7248128522,
+      2414361026,
+      711692282,
+      204375615,
+      72321898,
+      17821734
+    ],
+    "taylor_chebyshev_upper": "0.0000000010318692176942",
+    "terms": 17,
+    "variable": "x=t/2048"
+  }
+}

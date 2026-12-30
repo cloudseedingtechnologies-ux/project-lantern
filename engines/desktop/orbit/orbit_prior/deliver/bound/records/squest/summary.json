@@ -1,0 +1,53 @@
+{
+  "archived": [
+    "Split"
+  ],
+  "controls": [
+    [
+      "IMPOSSIBLE",
+      522,
+      true,
+      2
+    ],
+    [
+      "YES",
+      4,
+      false,
+      1
+    ],
+    [
+      "YES",
+      522,
+      true,
+      2
+    ]
+  ],
+  "counts": {
+    "IMPOSSIBLE": 6,
+    "YES": 3258,
+    "added_exclusion": 2,
+    "changed": 0,
+    "changed_value": 0,
+    "gain": 2,
+    "lost": 0,
+    "nonnearest": 0,
+    "online": 602758,
+    "peak": 925,
+    "revised": 12,
+    "visits": 3276
+  },
+  "digests": {
+    "builds.jsonl": "64f6820cc5c6d3a81f8af07f5f6c5c361a8c5398ee529d2287bf269afca3a5db",
+    "events.jsonl.xz": "4b9bc8445f1f2d43ab9ca12b83e893e4962b2d368d2aa185f2dca62a6f046fa9",
+    "ledger.csv": "18e813b95886fe811b8471f29b04b4d49741cf4e067a530e557ad1907edd9538",
+    "packets.bin.xz": "e1159b1deec5277bb05006deac7c0838c60d30c0d51e4a2e0e95965b2825ec59"
+  },
+  "key": "quest",
+  "methods": [
+    "Split"
+  ],
+  "prior": "c5b55232541af5d9c74b11b88624e4fb7fed915294e0baf5ce6836df2ebb1af4",
+  "queries": 3264,
+  "status": "PASS",
+  "streams": 6
+}

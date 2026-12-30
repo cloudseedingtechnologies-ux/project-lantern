@@ -1,0 +1,161 @@
+{
+  "batch_comparison": {
+    "BF16_same": 1236,
+    "FP32_same": 1236,
+    "FP64_improved": 640,
+    "FP64_same": 596
+  },
+  "conditional_by_setting": {
+    "BF16_OFF": {
+      "AA": 210,
+      "AR": 0,
+      "AW": 0,
+      "RA": 192,
+      "RR": 72,
+      "RW": 0,
+      "WA": 0,
+      "WR": 144,
+      "WW": 0
+    },
+    "BF16_ON": {
+      "AA": 318,
+      "AR": 0,
+      "AW": 0,
+      "RA": 0,
+      "RR": 72,
+      "RW": 0,
+      "WA": 84,
+      "WR": 144,
+      "WW": 0
+    },
+    "FP32_OFF": {
+      "AA": 210,
+      "AR": 0,
+      "AW": 0,
+      "RA": 192,
+      "RR": 72,
+      "RW": 0,
+      "WA": 0,
+      "WR": 144,
+      "WW": 0
+    },
+    "FP32_ON": {
+      "AA": 318,
+      "AR": 0,
+      "AW": 0,
+      "RA": 0,
+      "RR": 72,
+      "RW": 0,
+      "WA": 84,
+      "WR": 144,
+      "WW": 0
+    },
+    "FP64_OFF": {
+      "AA": 210,
+      "AR": 0,
+      "AW": 0,
+      "RA": 252,
+      "RR": 12,
+      "RW": 0,
+      "WA": 108,
+      "WR": 36,
+      "WW": 0
+    },
+    "FP64_ON": {
+      "AA": 318,
+      "AR": 0,
+      "AW": 0,
+      "RA": 60,
+      "RR": 12,
+      "RW": 0,
+      "WA": 192,
+      "WR": 36,
+      "WW": 0
+    }
+  },
+  "conditional_rc1_to_saturated_grid": {
+    "AA": 1584,
+    "AR": 0,
+    "AW": 0,
+    "RA": 696,
+    "RR": 312,
+    "RW": 0,
+    "WA": 468,
+    "WR": 648,
+    "WW": 0
+  },
+  "counts": {
+    "grouped_BF16_accept": 804,
+    "grouped_BF16_withhold": 432,
+    "grouped_FP32_accept": 804,
+    "grouped_FP32_withhold": 432,
+    "grouped_FP64_accept": 1140,
+    "grouped_FP64_withhold": 96,
+    "sequential_BF16_accept": 804,
+    "sequential_BF16_withhold": 432,
+    "sequential_FP32_accept": 804,
+    "sequential_FP32_withhold": 432,
+    "sequential_FP64_accept": 1140,
+    "sequential_FP64_withhold": 96
+  },
+  "families": {
+    "grouped_nonidentical": 0,
+    "sequential_nonidentical": 112
+  },
+  "grid_positions_per_variant": 81576,
+  "native_calls": 0,
+  "order_by_layout": [
+    {
+      "grouped_offset": 2,
+      "grouped_pre_hex": "3cb000000000008a",
+      "indices": 64,
+      "layout": "m1_original",
+      "sequential_offset": 132,
+      "sequential_pre_hex": "3d1080000000008a"
+    },
+    {
+      "grouped_offset": 2,
+      "grouped_pre_hex": "3cb0000000000008",
+      "indices": 64,
+      "layout": "m1_split",
+      "sequential_offset": 2,
+      "sequential_pre_hex": "3cb0000000000008"
+    },
+    {
+      "grouped_offset": 2,
+      "grouped_pre_hex": "3cb0000000000087",
+      "indices": 64,
+      "layout": "m1_swap4",
+      "sequential_offset": 128,
+      "sequential_pre_hex": "3d10200000000087"
+    },
+    {
+      "grouped_offset": 0,
+      "grouped_pre_hex": "3cc0000000000089",
+      "indices": 64,
+      "layout": "m2_original",
+      "sequential_offset": 128,
+      "sequential_pre_hex": "3d10a00000000089"
+    },
+    {
+      "grouped_offset": 0,
+      "grouped_pre_hex": "3cc0000000000048",
+      "indices": 64,
+      "layout": "m2_split",
+      "sequential_offset": 64,
+      "sequential_pre_hex": "3d01000000000048"
+    },
+    {
+      "grouped_offset": 0,
+      "grouped_pre_hex": "3cc0000000000086",
+      "indices": 64,
+      "layout": "m2_swap4",
+      "sequential_offset": 126,
+      "sequential_pre_hex": "3d10400000000086"
+    }
+  ],
+  "reported_claims_used_to_generate_our_values": false,
+  "scope": "Independent one-axis numerical model. No candidate code or native evidence used. Conditional transitions assume complete and accurate reports.",
+  "target_hulls": 618,
+  "weight_classes": 39
+}

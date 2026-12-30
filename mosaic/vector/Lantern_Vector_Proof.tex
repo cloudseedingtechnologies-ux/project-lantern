@@ -1,0 +1,137 @@
+% Standalone pdfLaTeX research note.
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=19mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,lmodern,xcolor,booktabs}
+\definecolor{teal}{HTML}{006A63}
+\definecolor{ink}{HTML}{12232A}
+\definecolor{mist}{HTML}{E6F2EF}
+\linespread{1.075}
+\color{ink}\pagestyle{empty}\raggedright
+\setlength{\parindent}{0pt}\setlength{\parskip}{4.7pt}
+\newcommand{\nn}[1]{\lVert#1\rVert}
+\newcommand{\K}{\mathcal K}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries PROJECT LANTERN\quad /\quad VECTOR CANCELLATION\hfill RESEARCH NOTE\quad #1 / 04}\par
+{\LARGE\bfseries #2}\par\smallskip{\color{teal}\hrule}\vspace{4pt}}
+\newcommand{\sub}[1]{\par\vspace{4pt}{\color{teal}\large\bfseries #1}\par\nopagebreak}
+\newcommand{\note}[1]{\par\vspace{2pt}\begingroup\setlength{\fboxsep}{8pt}\colorbox{mist}{\parbox{\dimexpr\linewidth-16pt}{#1}}\endgroup\par}
+\pdfinfo{/Title (Lantern - Vector cancellation under an exact one-tenth limit) /Author (Constellation Crew)}
+\begin{document}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}
+\hd{01}{All 1,060 safe holds recovered}
+The original experiment asked whether every allowed configuration of unread pages meets a fixed error limit. A page-by-page rule declined 1,060 safe configurations of bounds. Keeping the correlations between page directions recovered every one. All candidate vectors, interval endpoints and tolerances stayed fixed.
+\note{\textbf{On the 12,000 original multi-page boxes}\hfill
+$5{,}528\ \longrightarrow\ 6{,}588$ certified\\[3pt]
+$995$ vector and $65$ scalar recoveries\hfill $0$ previous passes lost\quad $\cdot$\quad $0$ unsafe passes}
+\sub{Why directions matter}
+Take the returned answer $z=m=(1,0)$ and two omitted pages whose means are $(1,1)$ and $(1,-1)$. Let each page have between zero and one ninth as much unnormalized softmax mass as the active set. With no other uncertainty,
+\[
+ y=\left(1,\frac{r_+-r_-}{1+r_++r_-}\right),\qquad
+ \max_{0\le r_\pm\le 1/9}\frac{\nn{y-z}}{\nn y}=\frac{1}{\sqrt{101}}<\frac1{10}.
+\]
+For $r_+\ge r_-$ the second coordinate increases with $r_+$ and decreases with $r_-$. Its magnitude peaks at $1/10$. The two worst directions cannot occur together. The earlier rule requires a total share $2(\sqrt{99}-1)/9>1$ and declines even with infinite precision.
+\sub{What changed in the original panel}
+\begin{center}\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{lrrr}
+\toprule
+First sufficient step & Previous passes & Newly certified & Total\\ \midrule
+Sum of absolute pair interactions &4,950&544&5,494\\
+Merge dominant pairs &578&515&1,093\\
+Account for two incompatible triangles &0&1&1\\ \midrule
+Total &5,528&1,060&6,588\\\bottomrule
+\end{tabular}\end{center}
+All 995 recoveries in dimensions two through seven needed only the first two steps. The final scalar case, index 2709, informed the second triangle rule during development. The scalar two-direction test also certifies it. Seven recovered boxes touch the cone boundary. At index 6308 the extremal pair is $((-60,25),65)$ and $60^2+25^2=65^2$.
+
+For every recovered box the old rounded share numerators $p_b=\lceil 2^{20}\lambda_b^\star\rceil$ satisfy $\sum_b p_b-n\ge 2^{20}$. Since $p_b-1<2^{20}\lambda_b^\star$, the continuous shares themselves sum to more than one. The gain comes from geometry.
+
+\sub{Scope}
+The original inputs are integer tests of the certificate after reduction. They are synthetic and already seen. An independent corner walk checked every original identity, including 12,000 single-page and 5,000 scalar controls. Relation to dense attention is tested separately on page 4. Real V72 remains on HOLD.
+\newpage
+\hd{02}{A finite test in any vector dimension}
+Fix one query and one head. With original logits $a_j$ let $Z_J=\sum_{j\in J}e^{a_j}$ and $y_J=\sum_{j\in J}e^{a_j}v_j/Z_J$. Use a nonempty active set $A$ and disjoint nonempty omitted pages $b$ partitioning the remaining eligible tokens. For each page $r_b=Z_b/Z_A$ lies in $[l_b,u_b]\subset[0,\infty)$ and
+\[
+ y=\frac{y_A+\sum_b r_by_b}{1+\sum_b r_b},\qquad
+ \nn{y_A-m}\le E,\quad \nn{y_b-c_b}\le R_b .
+\]
+All norms are Euclidean. For the finite delivered vector $z$ after rounding, expanding squares gives
+\[
+ \nn{99y-100z}^2-100\nn z^2=99\big(100\nn{y-z}^2-\nn y^2\big).
+\]
+Thus the limit is exactly $1/10$, with no additive floor. A zero target admits only zero.
+\sub{Model and certificate}
+Write $\K=\{(g,t):\nn g\le t\}$, $\kappa=10\nn z$ and
+\[
+\begin{aligned}
+ W_b&=(99c_b-100z,\ \kappa-99R_b),& V_b&=(g_b,t_b)=(u_b-l_b)W_b,\\
+ C&=(x,\tau)=(99m-100z,\ \kappa-99E)+\sum_b l_b W_b .
+\end{aligned}
+\]
+For fixed masses, independent errors in the active and page balls can increase the numerator norm by exactly $99(E+\sum_b r_bR_b)$ in the worst case. Align them with the residual, choosing any common direction when it vanishes. Clearing the positive denominator therefore gives an equivalence for this uncertainty model:
+\[
+\begin{aligned}
+ \mathsf{Safe}
+ &\iff \forall\theta\in[0,1]^n:\ C+\textstyle\sum_b\theta_b V_b\in\K\\
+ &\iff \max_{\nn p=1}\left(\langle p,x\rangle+\sum_b[\langle p,g_b\rangle-t_b]_+\right)\le\tau .
+\end{aligned}
+\]
+Here $r_b=l_b+(u_b-l_b)\theta_b$. The second line uses the dual Euclidean norm and independent interval endpoints. Each scalar direction contributes a positive part. Physical dependencies may make the model conservative. A failed box alone cannot establish an incorrect returned answer.
+\sub{Replace a continuum by a finite signed quadratic}
+The box is the convex hull of its corners and $\K$ is convex. Test the minimum scalar component $\tau+\sum_b\min(0,t_b)\ge0$ first. Only then may each corner be squared. This order matters on 23 original multi-page cases. Put $V_0=2C+\sum_{b=1}^nV_b$, $B((g,t),(h,s))=g^\top h-ts$, $c=\sum_{i=0}^n B(V_i,V_i)$ and $J_{ij}=2B(V_i,V_j)$ for $i\ne j$. For signs $\sigma_i=\pm1$, choose $\theta_b=(1+\sigma_0\sigma_b)/2$. Every corner occurs and
+\[
+ \sum_{i=0}^n\sigma_i V_i=2\sigma_0\Big(C+\sum_b\theta_b V_b\Big),\qquad
+ F(\sigma)=c+\sum_{i<j}J_{ij}\sigma_i\sigma_j.
+\]
+$F$ equals four times the squared vector norm minus four times the squared scalar at that corner. Hence, after the sign test, safety is equivalent to $\max F\le0$. Convexity was used before squaring. The quadratic itself need not be convex.
+
+\sub{Why earlier sound successes survive}
+The previous share rule requires $C\in\K$, $\lambda_b\ge0$, $\sum_b\lambda_b\le1$ and $\lambda_b C+V_b\in\K$ for every page. Then
+\[
+ C+\sum_b\theta_bV_b =
+ (1-\sum_b\theta_b\lambda_b)C+\sum_b\theta_b(\lambda_b C+V_b)\in\K .
+\]
+This follows from closure under addition and nonnegative scaling. Consequently the exact test includes all valid share proofs under the same model. With limited work, honor a previously verified pass on the identical input and output before trying a new method on holds.
+\newpage
+\hd{03}{How to verify fewer combinations}
+\sub{A sufficient test without branching}
+Start with $U=c+\sum_{i<j}|J_{ij}|$. If $U\le0$, accept. If
+$|J_{ij}|\ge\sum_{k\ne i,j}|J_{ik}|$ for a nonzero edge, some maximizer has
+$\sigma_i=\operatorname{sgn}(J_{ij})\sigma_j$. Indeed, after all other signs are fixed, that choice maximizes the incident terms even in a tie. Substitute it, add $|J_{ij}|$ to $c$, add $\operatorname{sgn}(J_{ij})J_{ik}$ to $J_{jk}$, delete $i$, and repeat.
+
+When $J_{ij}J_{jk}J_{ki}<0$ at least one edge must disagree with its preferred sign. For triangle weights $a_T\ge0$ satisfying $\sum_{T\ni e}a_T\le |J_e|$ for every edge, this proves $\max F\le U-2\sum_Ta_T$. The implementation spends at most two triangle weights, taking the largest remaining minimum edge capacity each time. A positive upper bound alone is inconclusive. For $n$ pages in $d$ dimensions this implementation uses $O(n^2d+n^3)$ arithmetic and $O(n^2+nd)$ storage including the vectors.
+\sub{Exact fallback}
+If three nonzero interactions remain at vertex $i$, maximizing its sign adds
+$|a\sigma_j+b\sigma_k+d'\sigma_l|$. This is invariant under simultaneous reversal of its three arguments. Set $s=\sigma_j\sigma_k$, $t=\sigma_j\sigma_l$ and $H(s,t)=|a+bs+d't|$. Four values suffice:
+\[
+ H(s,t)=h_0+h_1s+h_2t+h_3st,\qquad
+ (h_0,h_1,h_2,h_3)=\tfrac14\sum_{s,t=\pm1} H(s,t)(1,s,t,st).
+\]
+As $st=\sigma_k\sigma_l$, only a constant and pairs remain. Multiply the child by four and divide the exact maximum on return. Degree one or two already has a dominant edge. When stuck, solve both $\sigma_i=\pm\sigma_j$ branches and take the larger maximum. Each branch eliminates one variable. Reconstruct a maximizing mask and recheck its original squared excess. The worst case is exponential. For $n\ge1$ the leaf count is at most $2^{\max(0,n-3)}$ because four remaining signs always reduce without a split.
+
+\textbf{Why the shortcut needs a fallback.} Take $C=(0,2)$ in three spatial dimensions and four zero-scalar increments with spatial entries $(+++),(+--),(-+-),(--+)$, each sign denoting a unit component. All pair sums have norm 2. The other corners have norm 0 or $\sqrt3$. The two-triangle greedy rule stalls while exact elimination accepts.
+\sub{Special case in the plane}
+Sweep $p=((1-u^2),2u)/(1+u^2)$ and select $b$ when $p^\top g_b-t_b>0$. The sign changes at most twice per page. On each open arc, check the entire selected corner against $\K$. This is necessary for safety and sufficient by the directional formula and continuity at ties. Sort quadratic roots with exact radical comparisons, toggle ties together, and handle the pole at infinity. The cost is $O(n\log n)$ comparisons and at most $\max(1,2n)$ cone checks. No directional grid is used.
+
+\textbf{Large exact control.} Take $2m$ increments $\pm(2m,2j-m-1)$, $j=1,\ldots,m$, with zero scalar parts. Let $x=0$. All unnegated vectors have positive pairwise dot products. Thus the longest subset sum takes every positive representative or every negative one. The norm is $2m^2$. At $m=32{,}768$ the sweep used 65,536 cone checks at equality and rejected $\tau=2m^2-1$. The negative control violated the first tested corner.
+\newpage
+\hd{04}{Validation beyond the development panel}
+\sub{Direct attention checks}
+We constructed 588 synthetic BF16 heads in 64 and 128 dimensions with two to six omitted pages. Token masses are positive integers $h$, equivalently scores $\log h$. Let $D=\sum h$ and $N=\sum h v$. A separate dense calculation checks $100\nn{N-Dz}^2\le\nn N^2$ with integer coordinates in units of $1/512$. The inputs cover opposed and aligned page means, mixed signs, rounding, page radii and adjacent boundary masses. These are controlled fixtures.
+\note{\textbf{384 previous passes retained. 116 added. 500 of 588 certified.}\\
+Of 88 holds, 51 answers were inaccurate and 37 were accurate for their actual masses. The supplied enclosures did not guarantee the latter 37. All 16 exact boundary cases passed.}
+For the boundary triplets, use $m=z$, $h_\perp\perp z$ with $\nn{h_\perp}^2=99\nn z^2$, page means $z\pm h_\perp$ and masses $r_1,r_2$ relative to the active mass. The test reduces to $99|r_1-r_2|\le1+r_1+r_2$. One unit of mass on either side of equality tests both decisions.
+\sub{Fresh boundary challenge}
+After fixing the methods and generator, we drew 384 shapes in dimensions 2, 3, 8, 16, 64 and 128 with 5, 6, 8 or 10 pages. Each shape supplied the smallest safe integer scalar $\tau$ and the neighbor $\tau-1$. This deliberately selects hard cases. A separate Gray-code walk checked all 264,192 corners. The quick test passed 341 safe cases. Of 98 unresolved cases, exact refinement proved 43 safe and rejected 55. The final total was 384 safe and 384 rejected. No false passes occurred. The exact solver used up to 59 leaves.
+\sub{Cost depends on workload}
+\begin{center}\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{lrrrrr}
+\toprule
+Resident cohort, ms & Old shares & Quick & Exact & Staged & Corners\\ \midrule
+Original 12,000 &388.0&431.8&682.2&425.0&377.7\\
+BF16 heads, 588 &173.2&121.1&185.7&118.7&358.5\\
+Boundary cases, 768 &160.8&280.5&356.7&359.3&4,859.5\\\bottomrule
+\end{tabular}\end{center}
+Median elapsed milliseconds for a complete cohort, five rotating orders, CPython 3.12.16 on a shared x86-64 CPU. The staged reader uses the quick rule then exact refinement on unresolved cases. Old shares and quick alone can withhold safe cases. The last column uses the prior direct endpoint checker. The staged method took 9.5\% longer than old shares on the small original panel and 31.5\% less time on the BF16 panel. Timing includes building interactions. Input generation, loading, summaries, output storage, dense attention and GPU costs are outside this comparison.
+\sub{Reproducibility and limits}
+The archive contains the original card, scripts, draws, keyed decisions, tests and raw timings. Use exact integers or certified outward arithmetic. A bounded implementation must abstain on unresolved overflow or exhausted budgets. A model failure calls for better bounds, reading more pages or abstaining. These results concern one head. They do not establish general flat inference or production performance.
+\end{document}

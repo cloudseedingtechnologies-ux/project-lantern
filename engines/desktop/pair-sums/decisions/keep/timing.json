@@ -1,0 +1,646 @@
+[
+  {
+    "fingerprint_ns": 12859212,
+    "key": [
+      "initial",
+      "coherent",
+      64
+    ],
+    "seal_ns": 115421685,
+    "trial_ns": 121336495
+  },
+  {
+    "fingerprint_ns": 14953674,
+    "key": [
+      "initial",
+      "coherent",
+      128
+    ],
+    "seal_ns": 148298754,
+    "trial_ns": 180073725
+  },
+  {
+    "fingerprint_ns": 13307447,
+    "key": [
+      "initial",
+      "coherent",
+      256
+    ],
+    "seal_ns": 190538242,
+    "trial_ns": 178723540
+  },
+  {
+    "fingerprint_ns": 13725161,
+    "key": [
+      "initial",
+      "coherent",
+      512
+    ],
+    "seal_ns": 312109210,
+    "trial_ns": 210108790
+  },
+  {
+    "fingerprint_ns": 12199441,
+    "key": [
+      "initial",
+      "signed",
+      64
+    ],
+    "seal_ns": 107678226,
+    "trial_ns": 114682670
+  },
+  {
+    "fingerprint_ns": 14285793,
+    "key": [
+      "initial",
+      "signed",
+      128
+    ],
+    "seal_ns": 134106412,
+    "trial_ns": 145155814
+  },
+  {
+    "fingerprint_ns": 14275610,
+    "key": [
+      "initial",
+      "signed",
+      256
+    ],
+    "seal_ns": 217295898,
+    "trial_ns": 242596750
+  },
+  {
+    "fingerprint_ns": 14814387,
+    "key": [
+      "initial",
+      "signed",
+      512
+    ],
+    "seal_ns": 317526289,
+    "trial_ns": 268257146
+  },
+  {
+    "fingerprint_ns": 11008531,
+    "key": [
+      "initial",
+      "paired",
+      64
+    ],
+    "seal_ns": 81495148,
+    "trial_ns": 143874617
+  },
+  {
+    "fingerprint_ns": 14178089,
+    "key": [
+      "initial",
+      "paired",
+      128
+    ],
+    "seal_ns": 113146876,
+    "trial_ns": 173714142
+  },
+  {
+    "columns_scored": 467208,
+    "dictionary_bytes": 7241744,
+    "fingerprint_ns": 12393160,
+    "key": [
+      "initial",
+      "paired",
+      256
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 72,
+    "seal_ns": 168669469,
+    "trial_ns": 629715466
+  },
+  {
+    "columns_scored": 77868,
+    "dictionary_bytes": 14416812,
+    "fingerprint_ns": 13133962,
+    "key": [
+      "initial",
+      "paired",
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 12,
+    "seal_ns": 272127642,
+    "trial_ns": 463269376
+  },
+  {
+    "fingerprint_ns": 12073504,
+    "key": [
+      "plain",
+      "coherent",
+      128
+    ],
+    "seal_ns": 159897116,
+    "trial_ns": 170283496
+  },
+  {
+    "fingerprint_ns": 14876842,
+    "key": [
+      "plain",
+      "coherent",
+      512
+    ],
+    "seal_ns": 355659317,
+    "trial_ns": 238326260
+  },
+  {
+    "fingerprint_ns": 12256747,
+    "key": [
+      "plain",
+      "signed",
+      128
+    ],
+    "seal_ns": 182311900,
+    "trial_ns": 177803576
+  },
+  {
+    "columns_scored": 181692,
+    "dictionary_bytes": 66417368,
+    "fingerprint_ns": 14594512,
+    "key": [
+      "plain",
+      "signed",
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 28,
+    "seal_ns": 372686493,
+    "trial_ns": 763770471
+  },
+  {
+    "columns_scored": 103824,
+    "dictionary_bytes": 3806304,
+    "fingerprint_ns": 12288052,
+    "key": [
+      "plain",
+      "paired",
+      128
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 16,
+    "seal_ns": 127175223,
+    "trial_ns": 267005404
+  },
+  {
+    "columns_scored": 2180304,
+    "dictionary_bytes": 15018744,
+    "fingerprint_ns": 13070606,
+    "key": [
+      "plain",
+      "paired",
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 336,
+    "seal_ns": 330347909,
+    "trial_ns": 714571536
+  },
+  {
+    "fingerprint_ns": 13399897,
+    "key": [
+      "two_cell",
+      "coherent",
+      128
+    ],
+    "seal_ns": 186432364,
+    "trial_ns": 178590774
+  },
+  {
+    "fingerprint_ns": 13000394,
+    "key": [
+      "two_cell",
+      "coherent",
+      512
+    ],
+    "seal_ns": 375873523,
+    "trial_ns": 232648642
+  },
+  {
+    "fingerprint_ns": 12697850,
+    "key": [
+      "two_cell",
+      "signed",
+      128
+    ],
+    "seal_ns": 191792325,
+    "trial_ns": 176555959
+  },
+  {
+    "fingerprint_ns": 14228164,
+    "key": [
+      "two_cell",
+      "signed",
+      512
+    ],
+    "seal_ns": 402317770,
+    "trial_ns": 294966969
+  },
+  {
+    "fingerprint_ns": 18315593,
+    "key": [
+      "two_cell",
+      "paired",
+      128
+    ],
+    "seal_ns": 159191162,
+    "trial_ns": 178804004
+  },
+  {
+    "fingerprint_ns": 15275195,
+    "key": [
+      "two_cell",
+      "paired",
+      512
+    ],
+    "seal_ns": 341978682,
+    "trial_ns": 378330313
+  },
+  {
+    "columns_scored": 2517732,
+    "dictionary_bytes": 14401056,
+    "fingerprint_ns": 12968339,
+    "key": [
+      "original",
+      23301,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 388,
+    "seal_ns": 272824871,
+    "trial_ns": 606280552
+  },
+  {
+    "columns_scored": 2517732,
+    "dictionary_bytes": 14401056,
+    "fingerprint_ns": 14077118,
+    "key": [
+      "permuted",
+      23301,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 388,
+    "seal_ns": 286853445,
+    "trial_ns": 576712216
+  },
+  {
+    "columns_scored": 233604,
+    "dictionary_bytes": 14424660,
+    "fingerprint_ns": 15468033,
+    "key": [
+      "original",
+      23302,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 36,
+    "seal_ns": 276326392,
+    "trial_ns": 467666537
+  },
+  {
+    "columns_scored": 233604,
+    "dictionary_bytes": 14424660,
+    "fingerprint_ns": 13412126,
+    "key": [
+      "permuted",
+      23302,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 36,
+    "seal_ns": 284150117,
+    "trial_ns": 462933526
+  },
+  {
+    "columns_scored": 2206260,
+    "dictionary_bytes": 14396592,
+    "fingerprint_ns": 15450127,
+    "key": [
+      "original",
+      23303,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 340,
+    "seal_ns": 271410066,
+    "trial_ns": 603053314
+  },
+  {
+    "columns_scored": 2206260,
+    "dictionary_bytes": 14396592,
+    "fingerprint_ns": 12419088,
+    "key": [
+      "permuted",
+      23303,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 340,
+    "seal_ns": 272332003,
+    "trial_ns": 599911222
+  },
+  {
+    "columns_scored": 3296412,
+    "dictionary_bytes": 14432328,
+    "fingerprint_ns": 15378540,
+    "key": [
+      "original",
+      23304,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 508,
+    "seal_ns": 271236861,
+    "trial_ns": 700604801
+  },
+  {
+    "columns_scored": 3296412,
+    "dictionary_bytes": 14432328,
+    "fingerprint_ns": 14165804,
+    "key": [
+      "permuted",
+      23304,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 508,
+    "seal_ns": 269553638,
+    "trial_ns": 622239722
+  },
+  {
+    "fingerprint_ns": 14443934,
+    "key": [
+      "original",
+      372810,
+      512
+    ],
+    "seal_ns": 300546764,
+    "trial_ns": 217439540
+  },
+  {
+    "fingerprint_ns": 12825724,
+    "key": [
+      "permuted",
+      372810,
+      512
+    ],
+    "seal_ns": 314219660,
+    "trial_ns": 215099913
+  },
+  {
+    "fingerprint_ns": 12613972,
+    "key": [
+      "original",
+      372811,
+      512
+    ],
+    "seal_ns": 306056734,
+    "trial_ns": 214366513
+  },
+  {
+    "fingerprint_ns": 18830599,
+    "key": [
+      "permuted",
+      372811,
+      512
+    ],
+    "seal_ns": 322829919,
+    "trial_ns": 213681783
+  },
+  {
+    "fingerprint_ns": 12406753,
+    "key": [
+      "original",
+      372812,
+      512
+    ],
+    "seal_ns": 304190158,
+    "trial_ns": 216914207
+  },
+  {
+    "fingerprint_ns": 15634769,
+    "key": [
+      "permuted",
+      372812,
+      512
+    ],
+    "seal_ns": 329313866,
+    "trial_ns": 211088993
+  },
+  {
+    "fingerprint_ns": 13923972,
+    "key": [
+      "original",
+      372813,
+      512
+    ],
+    "seal_ns": 324268193,
+    "trial_ns": 215720803
+  },
+  {
+    "fingerprint_ns": 13148811,
+    "key": [
+      "permuted",
+      372813,
+      512
+    ],
+    "seal_ns": 326847845,
+    "trial_ns": 254273791
+  },
+  {
+    "fingerprint_ns": 14709835,
+    "key": [
+      "original",
+      372820,
+      512
+    ],
+    "seal_ns": 339127975,
+    "trial_ns": 312438240
+  },
+  {
+    "fingerprint_ns": 14472610,
+    "key": [
+      "permuted",
+      372820,
+      512
+    ],
+    "seal_ns": 393648871,
+    "trial_ns": 296812280
+  },
+  {
+    "fingerprint_ns": 14698603,
+    "key": [
+      "original",
+      372821,
+      512
+    ],
+    "seal_ns": 327804568,
+    "trial_ns": 270923488
+  },
+  {
+    "fingerprint_ns": 12580914,
+    "key": [
+      "permuted",
+      372821,
+      512
+    ],
+    "seal_ns": 431049769,
+    "trial_ns": 287126415
+  },
+  {
+    "fingerprint_ns": 16706633,
+    "key": [
+      "original",
+      372822,
+      512
+    ],
+    "seal_ns": 325336031,
+    "trial_ns": 289207576
+  },
+  {
+    "fingerprint_ns": 13824803,
+    "key": [
+      "permuted",
+      372822,
+      512
+    ],
+    "seal_ns": 328176422,
+    "trial_ns": 271106930
+  },
+  {
+    "fingerprint_ns": 13180965,
+    "key": [
+      "original",
+      372823,
+      512
+    ],
+    "seal_ns": 337435052,
+    "trial_ns": 287078049
+  },
+  {
+    "fingerprint_ns": 14452895,
+    "key": [
+      "permuted",
+      372823,
+      512
+    ],
+    "seal_ns": 318541521,
+    "trial_ns": 276227699
+  },
+  {
+    "columns_scored": 3504060,
+    "dictionary_bytes": 14390916,
+    "fingerprint_ns": 15820423,
+    "key": [
+      "original",
+      372830,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 540,
+    "seal_ns": 271190619,
+    "trial_ns": 688219316
+  },
+  {
+    "columns_scored": 3504060,
+    "dictionary_bytes": 14390916,
+    "fingerprint_ns": 12981081,
+    "key": [
+      "permuted",
+      372830,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 540,
+    "seal_ns": 277916829,
+    "trial_ns": 654621661
+  },
+  {
+    "columns_scored": 674856,
+    "dictionary_bytes": 14414364,
+    "fingerprint_ns": 14131254,
+    "key": [
+      "original",
+      372831,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 104,
+    "seal_ns": 283873489,
+    "trial_ns": 493661274
+  },
+  {
+    "columns_scored": 674856,
+    "dictionary_bytes": 14414364,
+    "fingerprint_ns": 14549314,
+    "key": [
+      "permuted",
+      372831,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 104,
+    "seal_ns": 287567783,
+    "trial_ns": 511646024
+  },
+  {
+    "columns_scored": 1038240,
+    "dictionary_bytes": 14351580,
+    "fingerprint_ns": 13512563,
+    "key": [
+      "original",
+      372832,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 160,
+    "seal_ns": 278093241,
+    "trial_ns": 584794424
+  },
+  {
+    "columns_scored": 1038240,
+    "dictionary_bytes": 14351580,
+    "fingerprint_ns": 12841366,
+    "key": [
+      "permuted",
+      372832,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 160,
+    "seal_ns": 309491500,
+    "trial_ns": 520912918
+  },
+  {
+    "columns_scored": 882504,
+    "dictionary_bytes": 14407068,
+    "fingerprint_ns": 13369770,
+    "key": [
+      "original",
+      372833,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 136,
+    "seal_ns": 309628527,
+    "trial_ns": 571179219
+  },
+  {
+    "columns_scored": 882504,
+    "dictionary_bytes": 14407068,
+    "fingerprint_ns": 15371642,
+    "key": [
+      "permuted",
+      372833,
+      512
+    ],
+    "key_dictionaries": 1,
+    "scored_dictionaries": 136,
+    "seal_ns": 286318416,
+    "trial_ns": 538780848
+  }
+]

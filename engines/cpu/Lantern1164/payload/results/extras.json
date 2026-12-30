@@ -1,0 +1,188 @@
+{
+  "accepted_by_mode": {
+    "BF16": 20,
+    "FP32": 22,
+    "FP64": 28
+  },
+  "calls": 120,
+  "capture": "92c2e50b598caae40e00db98fa9b90dd0f6e21d7e43b1fd3271211b4c1cb4bce",
+  "cases": [
+    {
+      "case": "true-zero",
+      "decisions": "AAAAAA",
+      "raw_sha256": "7a2eff60bce7b06dd6ba3a412c2c18eb0d539ba63d96c67f4a7cca968d733a0d"
+    },
+    {
+      "case": "uncertain-zero",
+      "decisions": "RRRRRR",
+      "raw_sha256": "b36cb6d52b9ab623073e68db133c25dd096cb743fa756889da7771de93ba06e1"
+    },
+    {
+      "case": "uniform-mean",
+      "decisions": "AAAAAA",
+      "raw_sha256": "ed84357c378420bfde6580b633a39486874b8b1db25a9f675fd90938b578db58"
+    },
+    {
+      "case": "signed-reorder",
+      "decisions": "AAAAAA",
+      "raw_sha256": "7b34632a4c27c9c915d4c4ec3d941b7821c981ad3bdde239f55932a96db53839"
+    },
+    {
+      "case": "tiny-cancel",
+      "decisions": "RRRRRR",
+      "raw_sha256": "eaac3b21ce3094fa0aef960ca70bac9a32cd910b096f3af861add41bbaf5227b"
+    },
+    {
+      "case": "four-groups",
+      "decisions": "AAAAAA",
+      "raw_sha256": "2bf1bf278fcff3fb79a21a811a798d4e29eb085647dc7d95544337f7a75892b8"
+    },
+    {
+      "case": "six-groups",
+      "decisions": "AAAAAA",
+      "raw_sha256": "de7c8e9776baafca1869d60762d97138f811382a45e0ae74ef8f59d736a5242a"
+    },
+    {
+      "case": "bf16-min",
+      "decisions": "AAAAAA",
+      "raw_sha256": "f6082d9409753672546f654da1e217276821fcb637cacbac2439c81a6e9a900f"
+    },
+    {
+      "case": "below-bf16",
+      "decisions": "AAAARR",
+      "raw_sha256": "67f28553f630a953a10c78bdb680d2d972d4bc339b5e3d48b85cd4fbae64096d"
+    },
+    {
+      "case": "many-groups",
+      "decisions": "AAAAAA",
+      "raw_sha256": "590dc5bb2aac07a180c56cc151e7d6169ef1342f91f1b6e77af83f74f9dd9fce"
+    },
+    {
+      "case": "short-gap",
+      "decisions": "AAAAAA",
+      "raw_sha256": "1ee80b05080939e934de2b8c328754c20e84372efd86d6d22ef68dd56dc19744"
+    },
+    {
+      "case": "signed-short",
+      "decisions": "AAAAAA",
+      "raw_sha256": "2b2d45eb15b1fb0c140ba1fef6429155d1959b40dee4f83d07996c0f660dbe1c"
+    },
+    {
+      "case": "subnormal-bf16",
+      "decisions": "AAAAAA",
+      "raw_sha256": "734ca6bbf74c4a5117d38bd58215bfdb223e29a06b9ae1094c2cedcd0e43efcc"
+    },
+    {
+      "case": "below-fp32",
+      "decisions": "AARRRR",
+      "raw_sha256": "08703e580a4bf0cade9dc3b8cdc9ac1acab9906c3c13acfe3684b84864adecee"
+    },
+    {
+      "case": "tiny-multiaxis",
+      "decisions": "AARRRR",
+      "raw_sha256": "29081dc3994b832f50a3b16120331e8d9177ac0f9d8d9d6bba3bdffc2054a917"
+    },
+    {
+      "case": "subnormal-fp64",
+      "decisions": "AARRRR",
+      "raw_sha256": "392935832c5d3bd5e2852c27816755f5d62203eb82b0b4fd697fac460eaabadb"
+    },
+    {
+      "case": "one-quantum",
+      "decisions": "RRRRRR",
+      "raw_sha256": "99a8e7e3f6c93a0530bc2a4bd9e70b9257469890887f327df05d6ed95da944f3"
+    },
+    {
+      "case": "between-quanta",
+      "decisions": "RRRRRR",
+      "raw_sha256": "37356ea3573b56e845a438eed5a461e8e8b6993f571beadbade3b3884050cae4"
+    },
+    {
+      "case": "below-fp64",
+      "decisions": "RRRRRR",
+      "raw_sha256": "9937f1f978cdb617de0a5fd3c6a7837b634e58ea0e6b79cde4eec30185d13d2c"
+    },
+    {
+      "case": "cutoff",
+      "decisions": "RRRRRR",
+      "raw_sha256": "5f3f179a4adf7e11ab17f1041317cf14fe4b0ae4b9be85278424ba25f595f57a"
+    }
+  ],
+  "feasible_declines": [
+    {
+      "case": "uncertain-zero",
+      "fallback": true,
+      "mode": "FP64"
+    },
+    {
+      "case": "uncertain-zero",
+      "fallback": false,
+      "mode": "FP64"
+    },
+    {
+      "case": "uncertain-zero",
+      "fallback": true,
+      "mode": "FP32"
+    },
+    {
+      "case": "uncertain-zero",
+      "fallback": false,
+      "mode": "FP32"
+    },
+    {
+      "case": "uncertain-zero",
+      "fallback": true,
+      "mode": "BF16"
+    },
+    {
+      "case": "uncertain-zero",
+      "fallback": false,
+      "mode": "BF16"
+    },
+    {
+      "case": "tiny-cancel",
+      "fallback": true,
+      "mode": "FP64"
+    },
+    {
+      "case": "tiny-cancel",
+      "fallback": false,
+      "mode": "FP64"
+    },
+    {
+      "case": "tiny-cancel",
+      "fallback": true,
+      "mode": "FP32"
+    },
+    {
+      "case": "tiny-cancel",
+      "fallback": false,
+      "mode": "FP32"
+    },
+    {
+      "case": "tiny-cancel",
+      "fallback": true,
+      "mode": "BF16"
+    },
+    {
+      "case": "tiny-cancel",
+      "fallback": false,
+      "mode": "BF16"
+    },
+    {
+      "case": "one-quantum",
+      "fallback": true,
+      "mode": "FP64"
+    },
+    {
+      "case": "one-quantum",
+      "fallback": false,
+      "mode": "FP64"
+    }
+  ],
+  "fixtures": 20,
+  "format_excluded": 36,
+  "input": "b3dcbc954d4535418ba2a826b568cd75db174e5e95e3f936dd3ab0741d5ff1df",
+  "scope": "additional arithmetic only, excluded from main scores",
+  "worst_nonzero_error_ppb": 10734568
+}

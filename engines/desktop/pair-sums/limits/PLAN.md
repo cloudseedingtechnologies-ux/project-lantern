@@ -1,0 +1,7 @@
+# Separate information tests
+
+The original 12,096 records and their frozen results have already been scored. The next experiments are independent stress controls. Never add them to the original denominator. The first 20, four staggered-key fixtures and ten opposed fixtures are development cases. The nine-byte, per-key and isolated-axis options are separately reported, including all earlier HOLDs.
+
+The final sparse fallback is a separate option with a 64-byte cap (one byte per output dimension). At preparation compare two canonical encodings of the exact key totals. Use the shorter valid representation or emit a single disabled byte. Query-time operation uses a new outward exponential calculation on the recovered totals only after HOLD. Original resolved decisions keep their words. A false packet must fail the raw-to-state check at seal time. A capped-out entry is not a result.
+
+After the cap and program are fixed, measure coverage on all 168 earlier stream presentations, and on 12 further synthetic finite-difference streams. The width sweep uses orders 7, 8, 9 crossed with 1, 2, 4, 8 active output coordinates, seeded from 1803401. Use three directions at every point. Record both successes and refusals, required bytes, valid deliveries and complete evidence. No increase in the byte cap after inspecting results. These structured inputs measure this representation's limits. They do not estimate model accuracy or production frequency.

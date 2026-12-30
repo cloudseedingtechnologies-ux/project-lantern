@@ -1,0 +1,139 @@
+{
+  "exact_limit": {
+    "bound": 100000,
+    "certificate": "certified",
+    "fp": false,
+    "gate": "certified",
+    "hp": 100000,
+    "returned": {
+      "certified": true,
+      "correct": true,
+      "fp_agree": false,
+      "hp_pass": true
+    },
+    "status": "pass"
+  },
+  "failed_proof": {
+    "bound": null,
+    "certificate": "failed",
+    "fp": true,
+    "gate": "certified",
+    "hp": 0,
+    "returned": {
+      "certified": false,
+      "correct": false,
+      "fp_agree": true,
+      "hp_pass": true
+    },
+    "status": "fail"
+  },
+  "fp_inconclusive": {
+    "bound": null,
+    "certificate": "inconclusive",
+    "fp": true,
+    "gate": "fp",
+    "hp": null,
+    "returned": {
+      "certified": false,
+      "correct": true,
+      "fp_agree": true,
+      "hp_pass": false
+    },
+    "status": "pass"
+  },
+  "hp_conflict_fp": {
+    "bound": null,
+    "certificate": "inconclusive",
+    "fp": true,
+    "gate": "fp",
+    "hp": 100001,
+    "returned": {
+      "certified": false,
+      "correct": true,
+      "fp_agree": true,
+      "hp_pass": false
+    },
+    "status": "pass"
+  },
+  "hp_fails": {
+    "bound": null,
+    "certificate": "inconclusive",
+    "fp": true,
+    "gate": "high_precision",
+    "hp": 100001,
+    "returned": {
+      "certified": false,
+      "correct": false,
+      "fp_agree": true,
+      "hp_pass": false
+    },
+    "status": "fail"
+  },
+  "hp_inconclusive": {
+    "bound": null,
+    "certificate": "inconclusive",
+    "fp": true,
+    "gate": "high_precision",
+    "hp": null,
+    "returned": {
+      "certified": false,
+      "correct": false,
+      "fp_agree": true,
+      "hp_pass": false
+    },
+    "status": "unverified"
+  },
+  "hp_pass": {
+    "bound": null,
+    "certificate": "inconclusive",
+    "fp": false,
+    "gate": "high_precision",
+    "hp": 90000,
+    "returned": {
+      "certified": false,
+      "correct": true,
+      "fp_agree": false,
+      "hp_pass": true
+    },
+    "status": "pass"
+  },
+  "loose_upper": {
+    "bound": 0,
+    "certificate": "certified",
+    "fp": true,
+    "gate": "certified",
+    "hp": 1,
+    "returned": {
+      "rejected": "bound conflicts with reference"
+    },
+    "status": "pass"
+  },
+  "loose_upper_equal_bound": {
+    "bound": 1,
+    "certificate": "certified",
+    "fp": true,
+    "gate": "certified",
+    "hp": 1,
+    "returned": {
+      "certified": true,
+      "correct": true,
+      "fp_agree": true,
+      "hp_pass": true
+    },
+    "status": "pass"
+  },
+  "unknown_reference": {
+    "bound": 0,
+    "certificate": "certified",
+    "fp": false,
+    "gate": "certified",
+    "hp": null,
+    "returned": {
+      "certified": true,
+      "correct": true,
+      "fp_agree": false,
+      "hp_pass": false
+    },
+    "status": "pass"
+  }
+}

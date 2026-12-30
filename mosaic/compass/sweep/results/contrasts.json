@@ -1,0 +1,143 @@
+{
+  "adjacent_extra_pairs": [
+    {
+      "nearest": "0000 0000 0004 0004",
+      "pair": [
+        {
+          "gap_1e210": [
+            -13781276309569655381211539940414318547661996869281205111735,
+            -13781276309569655381211539940414318547661996869281205111734
+          ],
+          "precision": 1280,
+          "q": [
+            -14,
+            -1
+          ],
+          "truth": "POSSIBLE"
+        },
+        {
+          "gap_1e210": [
+            3842728274267173370862478779646785299476571966433109445075,
+            3842728274267173370862478779646785299476571966433109445076
+          ],
+          "precision": 1280,
+          "q": [
+            -13,
+            -1
+          ],
+          "truth": "IMPOSSIBLE"
+        }
+      ],
+      "stream": "break05",
+      "wire": "cac954746d78dda4a6cfd5f0fe36390d5b46df46ed05734b3aabc2835b0ab5e1"
+    }
+  ],
+  "all_exclusion_slices": {
+    "break02": {
+      "axis": "y",
+      "constant": -1,
+      "rest_possible": 513,
+      "slice": {
+        "IMPOSSIBLE": 17,
+        "POSSIBLE": 14
+      }
+    },
+    "break03": {
+      "axis": "x",
+      "constant": 1,
+      "rest_possible": 513,
+      "slice": {
+        "IMPOSSIBLE": 16,
+        "POSSIBLE": 15
+      }
+    },
+    "break05": {
+      "axis": "y",
+      "constant": -1,
+      "rest_possible": 513,
+      "slice": {
+        "IMPOSSIBLE": 21,
+        "POSSIBLE": 10
+      }
+    },
+    "break12": {
+      "axis": "y",
+      "constant": 1,
+      "rest_possible": 513,
+      "slice": {
+        "IMPOSSIBLE": 18,
+        "POSSIBLE": 13
+      }
+    }
+  },
+  "extra_mixed_groups": [
+    {
+      "counts": {
+        "IMPOSSIBLE": 5,
+        "POSSIBLE": 4
+      },
+      "nearest": "8000 8004 0000 0004",
+      "stream": "break02"
+    },
+    {
+      "counts": {
+        "IMPOSSIBLE": 2,
+        "POSSIBLE": 2
+      },
+      "nearest": "8001 8004 8000 0004",
+      "stream": "break02"
+    },
+    {
+      "counts": {
+        "IMPOSSIBLE": 3,
+        "POSSIBLE": 7
+      },
+      "nearest": "0000 8004 8000 0004",
+      "stream": "break03"
+    },
+    {
+      "counts": {
+        "IMPOSSIBLE": 3,
+        "POSSIBLE": 1
+      },
+      "nearest": "8000 8004 8001 0004",
+      "stream": "break03"
+    },
+    {
+      "counts": {
+        "IMPOSSIBLE": 6,
+        "POSSIBLE": 2
+      },
+      "nearest": "0000 0000 0004 0004",
+      "stream": "break05"
+    },
+    {
+      "counts": {
+        "IMPOSSIBLE": 2,
+        "POSSIBLE": 2
+      },
+      "nearest": "8000 0001 0004 0004",
+      "stream": "break05"
+    },
+    {
+      "counts": {
+        "IMPOSSIBLE": 5,
+        "POSSIBLE": 4
+      },
+      "nearest": "8004 8000 0000 0004",
+      "stream": "break12"
+    },
+    {
+      "counts": {
+        "IMPOSSIBLE": 2,
+        "POSSIBLE": 2
+      },
+      "nearest": "8004 0000 0001 0004",
+      "stream": "break12"
+    }
+  ],
+  "extra_mixed_rows": 52,
+  "negated_possible": 72,
+  "sweep_csv": "5e627eab1956b4566c8e1cc1e366c4490d64960a886479348ce447b48275a0b7",
+  "total_impossible": 72
+}

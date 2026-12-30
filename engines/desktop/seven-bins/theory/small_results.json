@@ -1,0 +1,57 @@
+{
+  "example_65536": {
+    "nonnegative_contact_64_bits": 237,
+    "signed_64_bits": 1025,
+    "strong_scalar_positive_potential": 595369496,
+    "strong_scalar_positive_width": 9821
+  },
+  "minimum_anchor_mass_widths": {
+    "1024": 131,
+    "1048576": 141,
+    "18446744073709551616": 185,
+    "4294967296": 153,
+    "65536": 137
+  },
+  "one_over_2pow130": "feasible",
+  "one_over_2pow134": "infeasible",
+  "positive_nonzero": {
+    "exhaustive_pairs": 15004,
+    "larger_pairs": 512,
+    "seed": 120132
+  },
+  "signed_distinctions": 76750,
+  "strong_scalar_constant": "26567/191664",
+  "transitions": {
+    "layers": {
+      "1": {
+        "feasible_terminal_sets": 2,
+        "reachable_count_sets": 4
+      },
+      "2": {
+        "feasible_terminal_sets": 2,
+        "reachable_count_sets": 12
+      },
+      "3": {
+        "feasible_terminal_sets": 0,
+        "reachable_count_sets": 28
+      },
+      "4": {
+        "feasible_terminal_sets": 0,
+        "reachable_count_sets": 48
+      },
+      "5": {
+        "feasible_terminal_sets": 0,
+        "reachable_count_sets": 78
+      },
+      "6": {
+        "feasible_terminal_sets": 0,
+        "reachable_count_sets": 112
+      },
+      "7": {
+        "feasible_terminal_sets": 0,
+        "reachable_count_sets": 156
+      }
+    },
+    "transition_checks": 4528
+  }
+}

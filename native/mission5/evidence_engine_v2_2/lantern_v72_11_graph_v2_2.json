@@ -1,0 +1,910 @@
+{
+  "metadata": {
+    "engine": "Evidence Engine v2.2",
+    "policy_426": "PAUSED",
+    "project": "Project Lantern V72.11 Convergence Swarm",
+    "real_v72_gate_policy": "HOLD (external_observer_custody = MISSING_PENDING_EXTERNAL_CUSTODY)",
+    "zero_407_verified": true
+  },
+  "nodes": [
+    {
+      "area": "Formal",
+      "bind": [
+        {
+          "file": "lean_v72_11_formal_checks_graph.json",
+          "path": [
+            "flagship_count"
+          ],
+          "sha256": "e4530cdc7cf23b5c215062c35e5b881503c458a05f8630ee40f8c862f2b87eb4",
+          "value": 77
+        },
+        {
+          "file": "lean_v72_11_formal_checks_graph.json",
+          "path": [
+            "gates"
+          ],
+          "sha256": "e4530cdc7cf23b5c215062c35e5b881503c458a05f8630ee40f8c862f2b87eb4",
+          "value": {
+            "axiom_scan_constructive_modules_clean": true,
+            "axiom_scan_standard_clean": true,
+            "core_path_guard_clean": true,
+            "no_project_axioms_clean": true,
+            "roots_guard_init_only_clean": true,
+            "trust_escape_scan_clean": true
+          }
+        }
+      ],
+      "built_from": [
+        "toolchain:lean_4_36_0"
+      ],
+      "detail": "Zero-Mathlib Init-only lake build with -DwarningAsError=true, 0 sorryAx, 0 trust escapes, all 6 compiler gates clean.",
+      "evidence_tier": "recheck",
+      "id": "lean.checks.baseline",
+      "kind": "observed",
+      "title": "Hardened Lean v4.36.0 LanternChecks (77 flagships, 71 constructive, 0 sorryAx)"
+    },
+    {
+      "area": "V72_9_Baseline",
+      "bind": [
+        {
+          "file": "v72_9_rtx3090_d64_626heads_summary.json",
+          "path": [
+            "modes",
+            1,
+            "heads_certified"
+          ],
+          "sha256": "428a84531e78c7a3f3be4c05104c0aa4be41cb56b89d9792b08493cfeee84fd5",
+          "value": 626
+        },
+        {
+          "file": "v72_9_rtx3090_d128_32k_summary.json",
+          "path": [
+            "modes",
+            1,
+            "delivered_bf16_words_sha256"
+          ],
+          "sha256": "f625e720a861356fb982d4e6a94b6a46818abe3ef38001de4c35b8019aa72c5f",
+          "value": "adf7f456d3e3162e9ba65020f5a394dbef4a5480bfc03c222875d5daac26a210"
+        },
+        {
+          "file": "v72_9_rtx3080ti_d128_32k_summary.json",
+          "path": [
+            "modes",
+            1,
+            "delivered_bf16_words_sha256"
+          ],
+          "sha256": "199e70819b189ac48d172f6282cbd710bbf9d0f6d79508f6da349e1c2c13ec0b",
+          "value": "adf7f456d3e3162e9ba65020f5a394dbef4a5480bfc03c222875d5daac26a210"
+        },
+        {
+          "file": "v72_9_htight_ptight_vs_astra_v2_3_1152_receipt.json",
+          "path": [
+            "cobalt_all_1152",
+            "P-Tight",
+            "yes"
+          ],
+          "sha256": "9bd66d96e0b8f4bcd34e112929af0356a21fe25002e3d30cbb7608e67084a5d0",
+          "value": 1152
+        },
+        {
+          "file": "v72_9_htight_ptight_vs_astra_v2_3_1152_receipt.json",
+          "path": [
+            "total_violations"
+          ],
+          "sha256": "9bd66d96e0b8f4bcd34e112929af0356a21fe25002e3d30cbb7608e67084a5d0",
+          "value": 0
+        },
+        {
+          "file": "v72_9_desktop_native_cpp_cost_receipt.json",
+          "path": [
+            "bit_exact_parity_integral"
+          ],
+          "sha256": "d26a9583ca1456527b8878d336b970ffc142fbc28205368d07c8d2173f8d1637",
+          "value": 285
+        },
+        {
+          "file": "v72_9_crew_and_gpu_hygiene_receipt.json",
+          "path": [
+            "gpu_v72_9_hygiene",
+            "two_gpu_d128_per_head_jsonl_cmp_exact"
+          ],
+          "sha256": "c6d713df9596bbd0d8b9fe5aa2cd203f25395a16eb51c440e9a9ec6a71ac3c14",
+          "value": true
+        }
+      ],
+      "built_from": [
+        "gpu:v72_9_rtx3090_3080ti",
+        "astra:v2_3",
+        "desktop:bigint42_cpp20"
+      ],
+      "detail": "20/20 zero-spill, 0/0/0 compute-sanitizer, zero 1e-8 slack, 2-GPU byte-exact JSONL parity, Astra v2.3 92/92 & 12/12 PASS, Desktop 29,040 ineq + C++20 BigInt42.",
+      "evidence_tier": "recheck",
+      "id": "v72_9.gpu_and_crew_synergy",
+      "kind": "observed",
+      "title": "V72.9 Real Packed CUDA (626 D=64 + 44 D=128 heads, 2-GPU bit-exact) + Astra v2.3 P-Tight (1,152/1,152) + Desktop C++20 (285/285)"
+    },
+    {
+      "area": "GPU_V72_10",
+      "bind": [
+        {
+          "file": "v72_10_a100_80gb_summary_receipt.json",
+          "path": [
+            "d128_zero_spill_kernels"
+          ],
+          "sha256": "b89e74a2c0696508898b8596836c00b48fe03cebd73b2316bdb7397bbd03ea0d",
+          "value": "22/22"
+        },
+        {
+          "file": "v72_10_a100_80gb_summary_receipt.json",
+          "path": [
+            "d128_gpu_centroid_audit_all_pass"
+          ],
+          "sha256": "b89e74a2c0696508898b8596836c00b48fe03cebd73b2316bdb7397bbd03ea0d",
+          "value": true
+        },
+        {
+          "file": "v72_10_a100_80gb_summary_receipt.json",
+          "path": [
+            "d128_g1_multi_arch_parity_digest"
+          ],
+          "sha256": "b89e74a2c0696508898b8596836c00b48fe03cebd73b2316bdb7397bbd03ea0d",
+          "value": "c098c9718d26638f"
+        },
+        {
+          "file": "v72_10_a100_80gb_summary_receipt.json",
+          "path": [
+            "live_colab_gpu_seal_bench_maxT",
+            "speedup_gpu_vs_cpu_omp"
+          ],
+          "sha256": "b89e74a2c0696508898b8596836c00b48fe03cebd73b2316bdb7397bbd03ea0d",
+          "value": 1516.87
+        },
+        {
+          "file": "v72_10_a100_80gb_summary_receipt.json",
+          "path": [
+            "real_d128_4way_scaling",
+            "total_heads"
+          ],
+          "sha256": "b89e74a2c0696508898b8596836c00b48fe03cebd73b2316bdb7397bbd03ea0d",
+          "value": 840
+        },
+        {
+          "file": "v72_10_a100_80gb_summary_receipt.json",
+          "path": [
+            "real_d128_4way_scaling",
+            "total_sound_violations"
+          ],
+          "sha256": "b89e74a2c0696508898b8596836c00b48fe03cebd73b2316bdb7397bbd03ea0d",
+          "value": 0
+        },
+        {
+          "file": "v72_10_a100_80gb_summary_receipt.json",
+          "path": [
+            "real_d128_4way_scaling",
+            "v710_eq_v77_bitexact_all_heads"
+          ],
+          "sha256": "b89e74a2c0696508898b8596836c00b48fe03cebd73b2316bdb7397bbd03ea0d",
+          "value": true
+        },
+        {
+          "file": "v72_10_a100_80gb_T131076_batched.json",
+          "path": [
+            "files",
+            0,
+            "hbm_v72_10_gqa_p50_ms"
+          ],
+          "sha256": "dd37782e6636aec5e97118da302d3ebfe45bbd8e205d1b6b94cbe55ded99c65b",
+          "value": 309.534
+        },
+        {
+          "file": "v72_10_a100_80gb_T131076_batched.json",
+          "path": [
+            "files",
+            1,
+            "speedup_v10_vs_dense_gqa"
+          ],
+          "sha256": "dd37782e6636aec5e97118da302d3ebfe45bbd8e205d1b6b94cbe55ded99c65b",
+          "value": 0.822781
+        },
+        {
+          "file": "crypto_intake_and_m4_verification.json",
+          "path": [
+            "m4_a100_80gb_sha256sums",
+            "ok"
+          ],
+          "sha256": "f40614ad353ffb0111ad0c621a9efab9f1fd29fcae015ac7f98b68b4231e2ebf",
+          "value": true
+        }
+      ],
+      "built_from": [
+        "gpu:colab_a100_sxm4_80gb_sm80",
+        "model:Qwen2_5_7B_Instruct_128K"
+      ],
+      "detail": "22/22 zero-spill, 0/0/0 compute-sanitizer, 32/32 SHA256SUMS, V72.10==V72.7 bit-exact across all 840 heads, max_rel=0.048963, 4092/4092 bit-exact c_v & tighter sigma_v. Honestly preserves L00/L27 single-block Tier-2 (309.5/335.4 ms) and L07 FP32-ALU (0.823x vs Dense_GQA) bottlenecks.",
+      "evidence_tier": "recheck",
+      "id": "v72_10.a100_80gb.mission4_128k",
+      "kind": "observed",
+      "nominal_id": "d128_g1_multi_arch_parity",
+      "payload_digest": "c098c9718d26638f",
+      "title": "V72.10 A100-SXM4-80GB Mission (4): 840/840 real Qwen2.5-7B heads (4K->128K YaRN 4x), 1,516.9x sealer, 0 violations"
+    },
+    {
+      "area": "GPU_V72_10",
+      "bind": [
+        {
+          "file": "v72_10_rtx3090_g1.json",
+          "path": [
+            "total_false_accepts"
+          ],
+          "sha256": "981cec9737d24cf5ee63e3451b8649aa97f8704d9790618ab4ad758e04d0fdd0",
+          "value": 0
+        },
+        {
+          "file": "v72_10_rtx3090_g1.json",
+          "path": [
+            "cross_gpu_digest_hex"
+          ],
+          "sha256": "981cec9737d24cf5ee63e3451b8649aa97f8704d9790618ab4ad758e04d0fdd0",
+          "value": "c098c9718d26638f"
+        }
+      ],
+      "built_from": [
+        "gpu:local_rtx3090_sm86"
+      ],
+      "detail": "Independent RTX 3090 hardware architecture G1 adversarial run (51 calls, 0 false accepts).",
+      "evidence_tier": "recheck",
+      "id": "v72_10.parity.rtx3090",
+      "kind": "observed",
+      "nominal_id": "d128_g1_multi_arch_parity",
+      "payload_digest": "c098c9718d26638f",
+      "title": "RTX 3090 (sm_86) V72.10 D=128 G1 bit-exact parity (FA=0, c098c9718d26638f)"
+    },
+    {
+      "area": "GPU_V72_10",
+      "bind": [
+        {
+          "file": "v72_10_rtx3080ti_g1.json",
+          "path": [
+            "total_false_accepts"
+          ],
+          "sha256": "77ae5058e3bd2e1b3718e946aff30755de56fff6c7f63824fb29d8d69797c4a0",
+          "value": 0
+        },
+        {
+          "file": "v72_10_rtx3080ti_g1.json",
+          "path": [
+            "cross_gpu_digest_hex"
+          ],
+          "sha256": "77ae5058e3bd2e1b3718e946aff30755de56fff6c7f63824fb29d8d69797c4a0",
+          "value": "c098c9718d26638f"
+        }
+      ],
+      "built_from": [
+        "gpu:local_rtx3080ti_sm86"
+      ],
+      "detail": "Independent RTX 3080 Ti hardware device G1 adversarial run (51 calls, 0 false accepts).",
+      "evidence_tier": "recheck",
+      "id": "v72_10.parity.rtx3080ti",
+      "kind": "observed",
+      "nominal_id": "d128_g1_multi_arch_parity",
+      "payload_digest": "c098c9718d26638f",
+      "title": "RTX 3080 Ti (sm_86) V72.10 D=128 G1 bit-exact parity (FA=0, c098c9718d26638f)"
+    },
+    {
+      "area": "GPU_V72_10",
+      "bind": [
+        {
+          "file": "v72_7_tesla_t4_summary_receipt.json",
+          "path": [
+            "d128_g1_multi_arch_parity_digest"
+          ],
+          "sha256": "f70b1eaf5a459ae11f5da154f00c7ed188c9e936e7adfe5c4d31810a12d6dc74",
+          "value": "c098c9718d26638f"
+        },
+        {
+          "file": "v72_7_tesla_t4_summary_receipt.json",
+          "path": [
+            "real_d128_L_n_scaling",
+            "total_sound_violations"
+          ],
+          "sha256": "f70b1eaf5a459ae11f5da154f00c7ed188c9e936e7adfe5c4d31810a12d6dc74",
+          "value": 0
+        }
+      ],
+      "built_from": [
+        "gpu:colab_tesla_t4_sm75"
+      ],
+      "detail": "Independent Turing sm_75 architecture G1 parity + 320/320 real Qwen2.5-3B heads (0 violations).",
+      "evidence_tier": "recheck",
+      "id": "v72_7.parity.colab_t4",
+      "kind": "observed",
+      "nominal_id": "d128_g1_multi_arch_parity",
+      "payload_digest": "c098c9718d26638f",
+      "title": "Colab Tesla T4 (sm_75) D=128 G1 bit-exact parity (FA=0, c098c9718d26638f)"
+    },
+    {
+      "area": "Astra_v2_4",
+      "bind": [
+        {
+          "file": "crypto_intake_and_m4_verification.json",
+          "path": [
+            "astra_v2_4_zip_sha256"
+          ],
+          "sha256": "f40614ad353ffb0111ad0c621a9efab9f1fd29fcae015ac7f98b68b4231e2ebf",
+          "value": "449943d29f5855ff11699305eab4d4b78a0ad7d7393eb531cf2fc34d09181946"
+        },
+        {
+          "file": "crypto_intake_and_m4_verification.json",
+          "path": [
+            "astra_v2_4_sha256sums",
+            "ok"
+          ],
+          "sha256": "f40614ad353ffb0111ad0c621a9efab9f1fd29fcae015ac7f98b68b4231e2ebf",
+          "value": true
+        },
+        {
+          "file": "crypto_intake_and_m4_verification.json",
+          "path": [
+            "astra_v2_4_sha256sums",
+            "verified"
+          ],
+          "sha256": "f40614ad353ffb0111ad0c621a9efab9f1fd29fcae015ac7f98b68b4231e2ebf",
+          "value": 126
+        },
+        {
+          "file": "astra_v2_4_independent24.json",
+          "path": [
+            "status"
+          ],
+          "sha256": "4b7fe3c8f858c9496053f0ed31095c2efd11045a002fec08766ffa330fbb2279",
+          "value": "PASS"
+        },
+        {
+          "file": "astra_v2_4_independent24.json",
+          "path": [
+            "checks",
+            "yes"
+          ],
+          "sha256": "4b7fe3c8f858c9496053f0ed31095c2efd11045a002fec08766ffa330fbb2279",
+          "value": 1664
+        },
+        {
+          "file": "astra_v2_4_measured_summary.json",
+          "path": [
+            "panels",
+            "all",
+            "A13",
+            "yes"
+          ],
+          "sha256": "c8f1e07b34533be2a3d10510d39c3577d051c0aa7dca6cb37c3756312baac584",
+          "value": 1664
+        },
+        {
+          "file": "astra_v2_4_measured_summary.json",
+          "path": [
+            "target",
+            "A13",
+            "yes"
+          ],
+          "sha256": "c8f1e07b34533be2a3d10510d39c3577d051c0aa7dca6cb37c3756312baac584",
+          "value": 34
+        },
+        {
+          "file": "astra_v2_4_desktop_result.json",
+          "path": [
+            "signed_ticks"
+          ],
+          "sha256": "f887c51dd87adea71220761b416ff8e9d4a9d8798cbb54bc09ef5b3939530c58",
+          "value": 3041
+        },
+        {
+          "file": "astra_v2_4_desktop_result.json",
+          "path": [
+            "first_missing"
+          ],
+          "sha256": "f887c51dd87adea71220761b416ff8e9d4a9d8798cbb54bc09ef5b3939530c58",
+          "value": 127
+        },
+        {
+          "file": "astra_v2_4_rows24.json",
+          "path": [
+            "status"
+          ],
+          "sha256": "1f5401ab82e2ef4752d81335be1596667100c9ca22c52b20321d42b0916c616d",
+          "value": "PASS"
+        },
+        {
+          "file": "astra_v2_4_local_seal.json",
+          "path": [
+            "status"
+          ],
+          "sha256": "9be7822869b82fdde9a3bf3143dee38a81f0bdc95d6e3a03f59e77f5cbbc463e",
+          "value": "PASS"
+        },
+        {
+          "file": "astra_v2_4_claim.json",
+          "path": [
+            "decision"
+          ],
+          "sha256": "e1a1c01d2bea1a7a299ab2266b465d0476db2c85421e50ca4e64d2ff1f802f2e",
+          "value": "HOLD"
+        }
+      ],
+      "built_from": [
+        "astra:Lantern_v2_4_Near_Keys_449943d2"
+      ],
+      "detail": "ZIP SHA-256 & 126/126 SHA256SUMS verified live; independent24 PASS (1,664/1,664 yes, 8,320 enclosures, 53,248 corners); 34/34 reconstructed Cobalt H-Tight recoveries; 3,041 signed ticks (first_missing=127), rows24 PASS, local_seal PASS, CLAIM.json HOLD.",
+      "evidence_tier": "recheck",
+      "id": "astra.v2_4.intake_verified",
+      "kind": "observed",
+      "title": "Astra v2.4 Near-Keys Intake (449943d2..., 126/126 SHA256SUMS, 1,664/1,664 A13, 34/34 recoveries, 3,041 ticks)"
+    },
+    {
+      "area": "Continuity",
+      "bind": [
+        {
+          "file": "astralis_chain_audit.json",
+          "path": [
+            "all_sha256sums_ok"
+          ],
+          "sha256": "15ce525bc4c59cd768ed6dc32e8e2e3beb84e1e2ccb384efcdd57e5051418b3a",
+          "value": true
+        },
+        {
+          "file": "astralis_chain_audit.json",
+          "path": [
+            "checkpoint_count"
+          ],
+          "sha256": "15ce525bc4c59cd768ed6dc32e8e2e3beb84e1e2ccb384efcdd57e5051418b3a",
+          "value": 25
+        },
+        {
+          "file": "astralis_chain_audit.json",
+          "path": [
+            "content_addressed_chain_head"
+          ],
+          "sha256": "15ce525bc4c59cd768ed6dc32e8e2e3beb84e1e2ccb384efcdd57e5051418b3a",
+          "value": "be35060a44b7dcd0cdb8b78cf4cf7def4f5e251e4ff48f91db1726fba91d5474"
+        }
+      ],
+      "built_from": [
+        "astralis:lantern-v72-closure"
+      ],
+      "detail": "All 25 checkpoints, 145 hashed files, and 19 Base manifest SHA-256 links verified live.",
+      "evidence_tier": "recheck",
+      "id": "astralis.chain.intact",
+      "kind": "observed",
+      "title": "Astralis lantern-v72-closure 000001..000025 unbroken chain (25 checkpoints)"
+    },
+    {
+      "area": "Governance",
+      "bind": [
+        {
+          "file": "crypto_intake_and_m4_verification.json",
+          "path": [
+            "zero_407_guard",
+            "zero_407_paths"
+          ],
+          "sha256": "f40614ad353ffb0111ad0c621a9efab9f1fd29fcae015ac7f98b68b4231e2ebf",
+          "value": true
+        }
+      ],
+      "built_from": [
+        "guard:zero_407_scanner"
+      ],
+      "detail": "Live recursive scan verified zero quarantined 407 filenames or archive paths.",
+      "evidence_tier": "recheck",
+      "id": "guardrails.zero_407_verified",
+      "kind": "observed",
+      "title": "Zero quarantined 407 paths verified across V72.11 swarm & Mission 4 A100 receipts"
+    },
+    {
+      "area": "V72_11_Swarm",
+      "bind": [
+        {
+          "file": "lean_v72_11_formal_checks_graph.json",
+          "path": [
+            "flagship_count"
+          ],
+          "sha256": "e4530cdc7cf23b5c215062c35e5b881503c458a05f8630ee40f8c862f2b87eb4",
+          "value": 77
+        },
+        {
+          "file": "lean_v72_11_formal_checks_graph.json",
+          "path": [
+            "gates"
+          ],
+          "sha256": "e4530cdc7cf23b5c215062c35e5b881503c458a05f8630ee40f8c862f2b87eb4",
+          "value": {
+            "axiom_scan_constructive_modules_clean": true,
+            "axiom_scan_standard_clean": true,
+            "core_path_guard_clean": true,
+            "no_project_axioms_clean": true,
+            "roots_guard_init_only_clean": true,
+            "trust_escape_scan_clean": true
+          }
+        }
+      ],
+      "built_from": [
+        "swarm:lean_v72_11",
+        "toolchain:lean_4_36_0"
+      ],
+      "detail": "Auto-discovered expanded formal_checks_graph.json (77 flagships, 71 constructive, 0 sorryAx).",
+      "evidence_tier": "recheck",
+      "id": "swarm.lean_v72_11.expansion",
+      "kind": "observed",
+      "title": "V72.11 Lean 4.36 expansion (77 flagships, modules=[])"
+    },
+    {
+      "area": "V72_11_Swarm",
+      "bind": [
+        {
+          "file": "swarm_tick127_audit_discovery_index.json",
+          "path": [
+            "status"
+          ],
+          "sha256": "d315232048e8424565ad2766e74a4d79e3fa3ba26412365617534c1ca0d5b9df",
+          "value": "LANDED_CLEAN"
+        },
+        {
+          "file": "swarm_tick127_audit_discovery_index.json",
+          "path": [
+            "json_receipt_count"
+          ],
+          "sha256": "d315232048e8424565ad2766e74a4d79e3fa3ba26412365617534c1ca0d5b9df",
+          "value": 1
+        },
+        {
+          "file": "swarm_tick127_audit_discovery_index.json",
+          "path": [
+            "failure_count"
+          ],
+          "sha256": "d315232048e8424565ad2766e74a4d79e3fa3ba26412365617534c1ca0d5b9df",
+          "value": 0
+        }
+      ],
+      "built_from": [
+        "swarm:tick127_audit"
+      ],
+      "detail": "Auto-discovered & SHA-256 bound cleanly from tick127_audit/.",
+      "evidence_tier": "recheck",
+      "id": "swarm.tick127_audit",
+      "kind": "observed",
+      "title": "V72.11 Tick-127 Boundary Audit (1 receipts, 0 sources, 0 failures)"
+    },
+    {
+      "area": "V72_11_Swarm",
+      "bind": [
+        {
+          "file": "swarm_v24_cobalt_audit_discovery_index.json",
+          "path": [
+            "status"
+          ],
+          "sha256": "806a5de52d4439f3a229084ed1e063a7efc8454ca2daed9e97980fccf17e252e",
+          "value": "LANDED_CLEAN"
+        },
+        {
+          "file": "swarm_v24_cobalt_audit_discovery_index.json",
+          "path": [
+            "json_receipt_count"
+          ],
+          "sha256": "806a5de52d4439f3a229084ed1e063a7efc8454ca2daed9e97980fccf17e252e",
+          "value": 1
+        },
+        {
+          "file": "swarm_v24_cobalt_audit_discovery_index.json",
+          "path": [
+            "failure_count"
+          ],
+          "sha256": "806a5de52d4439f3a229084ed1e063a7efc8454ca2daed9e97980fccf17e252e",
+          "value": 0
+        }
+      ],
+      "built_from": [
+        "swarm:v24_cobalt_audit"
+      ],
+      "detail": "Auto-discovered & SHA-256 bound cleanly from v24_cobalt_audit/.",
+      "evidence_tier": "recheck",
+      "id": "swarm.v24_cobalt_audit",
+      "kind": "observed",
+      "title": "V72.11 Independent Cobalt Audit of Astra v2.4 (1 receipts, 0 sources, 0 failures)"
+    },
+    {
+      "area": "V72_11_Swarm",
+      "bind": [
+        {
+          "file": "swarm_v25_selective_translation_discovery_index.json",
+          "path": [
+            "status"
+          ],
+          "sha256": "785fc84e5654fcd78de1b613ba82e1fea71e8c607d12f4a8c6442cdffff452d9",
+          "value": "LANDED_CLEAN"
+        },
+        {
+          "file": "swarm_v25_selective_translation_discovery_index.json",
+          "path": [
+            "json_receipt_count"
+          ],
+          "sha256": "785fc84e5654fcd78de1b613ba82e1fea71e8c607d12f4a8c6442cdffff452d9",
+          "value": 1
+        },
+        {
+          "file": "swarm_v25_selective_translation_discovery_index.json",
+          "path": [
+            "failure_count"
+          ],
+          "sha256": "785fc84e5654fcd78de1b613ba82e1fea71e8c607d12f4a8c6442cdffff452d9",
+          "value": 0
+        }
+      ],
+      "built_from": [
+        "swarm:v25_selective_translation"
+      ],
+      "detail": "Auto-discovered & SHA-256 bound cleanly from v25_selective_translation/.",
+      "evidence_tier": "recheck",
+      "id": "swarm.v25_selective_translation",
+      "kind": "observed",
+      "title": "V72.11 Selective Translation (v2.5) Audit (1 receipts, 0 sources, 0 failures)"
+    },
+    {
+      "area": "V72_11_Swarm",
+      "bind": [
+        {
+          "file": "swarm_gpu_v72_11_discovery_index.json",
+          "path": [
+            "status"
+          ],
+          "sha256": "e79a07347aefcb2c2d2c80976c70cd4645b9ac0cf074e77007fcf7843ca6e625",
+          "value": "LANDED_CLEAN"
+        },
+        {
+          "file": "swarm_gpu_v72_11_discovery_index.json",
+          "path": [
+            "json_receipt_count"
+          ],
+          "sha256": "e79a07347aefcb2c2d2c80976c70cd4645b9ac0cf074e77007fcf7843ca6e625",
+          "value": 1
+        },
+        {
+          "file": "swarm_gpu_v72_11_discovery_index.json",
+          "path": [
+            "failure_count"
+          ],
+          "sha256": "e79a07347aefcb2c2d2c80976c70cd4645b9ac0cf074e77007fcf7843ca6e625",
+          "value": 0
+        }
+      ],
+      "built_from": [
+        "swarm:gpu_v72_11"
+      ],
+      "detail": "Auto-discovered & SHA-256 bound cleanly from gpu_v72_11/.",
+      "evidence_tier": "recheck",
+      "id": "swarm.gpu_v72_11.source_and_audit",
+      "kind": "observed",
+      "title": "V72.11 CUDA Engine (__dp4a + Split-K) Source & Static Audit (1 receipts, 1 sources, 0 failures)"
+    },
+    {
+      "area": "V72_11_Swarm",
+      "bind": [
+        {
+          "file": "swarm_colab_mission5_live_index.json",
+          "path": [
+            "live_m5_landed"
+          ],
+          "sha256": "3ba641c1e65bf78a5f0ecfbd22a766e35dce0b036275a8b79e8cc083202ead74",
+          "value": true
+        },
+        {
+          "file": "swarm_colab_mission5_live_index.json",
+          "path": [
+            "failure_count"
+          ],
+          "sha256": "3ba641c1e65bf78a5f0ecfbd22a766e35dce0b036275a8b79e8cc083202ead74",
+          "value": 0
+        }
+      ],
+      "built_from": [
+        "gpu:colab_mission5_v72_11"
+      ],
+      "detail": "Live Colab Mission (5) GPU execution receipts auto-discovered and bound cleanly.",
+      "evidence_tier": "recheck",
+      "id": "swarm.colab_mission5.live_gpu_receipts",
+      "kind": "observed",
+      "title": "Colab Ultra Mission (5) live V72.11 5-way GPU receipts landed"
+    },
+    {
+      "area": "Governance",
+      "detail": "Unresolved external observer custody; Real V72 remains strictly HOLD_OPEN.",
+      "id": "external.observer.custody",
+      "kind": "missing",
+      "title": "Independent external observer custody vouch for Real V72 production gate"
+    },
+    {
+      "area": "Formal",
+      "detail": "Compiler-verified formal_checks_graph.json with zero trust escapes and zero project axioms.",
+      "falsifiers": [
+        "Checks.GateTests",
+        "constructive_axiom_ceiling_gate"
+      ],
+      "id": "claim.lean_checks_baseline_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "lean.checks.baseline"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "All 77 Lean v4.36.0 LanternChecks flagships pass with 0 sorryAx and 6/6 compiler gates"
+    },
+    {
+      "area": "V72_9_Baseline",
+      "detail": "Preserved verified V72.9 pillar with 2-GPU byte-exact parity and zero violations.",
+      "falsifiers": [
+        "compute_sanitizer_0_0_0",
+        "two_gpu_byte_exact_jsonl"
+      ],
+      "id": "claim.v72_9_packed_gpu_and_crew_synergy_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "v72_9.gpu_and_crew_synergy"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "V72.9 Dual-GPU Packed CUDA (626+44 heads), Astra v2.3 P-Tight (1,152/1,152) & Desktop C++20 (285/285) verified"
+    },
+    {
+      "area": "GPU_V72_10",
+      "corroboration_arms": [
+        [
+          "v72_10.a100_80gb.mission4_128k"
+        ],
+        [
+          "v72_10.parity.rtx3090"
+        ],
+        [
+          "v72_10.parity.rtx3080ti"
+        ],
+        [
+          "v72_7.parity.colab_t4"
+        ]
+      ],
+      "detail": "Corroborated across 4 independent GPU hardware devices/architectures (A100-80GB sm_80 == RTX 3090 sm_86 == RTX 3080 Ti sm_86 == Tesla T4 sm_75 -> c098c9718d26638f) with zero equivocation.",
+      "falsifiers": [
+        "compute_sanitizer_0_0_0",
+        "gpu_centroid_audit_all_pass",
+        "multi_arch_equivocation_check"
+      ],
+      "id": "claim.v72_10_a100_128k_and_4gpu_parity_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "v72_10.a100_80gb.mission4_128k",
+          "v72_10.parity.rtx3090",
+          "v72_10.parity.rtx3080ti",
+          "v72_7.parity.colab_t4",
+          "guardrails.zero_407_verified"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "V72.10 A100-SXM4-80GB 128K (840/840 real heads, 1,516.9x sealer, 0 violations) & 4-GPU bit-exact parity verified"
+    },
+    {
+      "area": "Astra_v2_4",
+      "detail": "Cryptographically verified intake with independent24 PASS, rows24 PASS, local_seal PASS, and honest CLAIM.json HOLD scope.",
+      "falsifiers": [
+        "sha256sums_126_entries",
+        "independent24_112digit_recheck",
+        "rows24_mod_998244353"
+      ],
+      "id": "claim.astra_v2_4_intake_cryptographically_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "astra.v2_4.intake_verified",
+          "guardrails.zero_407_verified"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "Astra v2.4 Near-Keys archive verified (449943d2..., 126/126 SHA256SUMS, 1,664/1,664 A13, 34/34 recoveries, 3,041 ticks)"
+    },
+    {
+      "area": "Continuity",
+      "detail": "All 25 checkpoints and 145 files verified byte-for-byte.",
+      "falsifiers": [
+        "NC_EE12_astralis_tamper_control"
+      ],
+      "id": "claim.astralis_chain_unbroken",
+      "kind": "claim",
+      "routes": [
+        [
+          "astralis.chain.intact"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "Astralis lantern-v72-closure chain 000001..000025 is unbroken"
+    },
+    {
+      "area": "V72_11_Swarm",
+      "corroboration_arms": [
+        [
+          "swarm.lean_v72_11.expansion"
+        ],
+        [
+          "swarm.tick127_audit"
+        ],
+        [
+          "swarm.v24_cobalt_audit"
+        ],
+        [
+          "swarm.v25_selective_translation"
+        ],
+        [
+          "swarm.gpu_v72_11.source_and_audit"
+        ]
+      ],
+      "detail": "Automatically promotes from HOLD_OPEN to CORE_CHECKED once all 5 peer swarm workspaces land verified zero-failure receipts.",
+      "falsifiers": [
+        "lean_checks_0_sorryAx",
+        "swarm_receipt_zero_failures"
+      ],
+      "id": "claim.v72_11_swarm_cpu_and_formal_deliverables_complete",
+      "kind": "claim",
+      "routes": [
+        [
+          "swarm.lean_v72_11.expansion",
+          "swarm.tick127_audit",
+          "swarm.v24_cobalt_audit",
+          "swarm.v25_selective_translation",
+          "swarm.gpu_v72_11.source_and_audit",
+          "guardrails.zero_407_verified"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "All 5 V72.11 Convergence Swarm deliverables (Lean expansion, tick127, v2.4 Cobalt audit, v2.5 selective translation, gpu_v72_11 source) landed cleanly"
+    },
+    {
+      "area": "V72_11_Swarm",
+      "detail": "Remains HOLD_OPEN until live Colab Mission (5) GPU receipts are returned and bound.",
+      "falsifiers": [
+        "compute_sanitizer_0_0_0",
+        "g1_v72_10_and_v72_11_zero_fa",
+        "exact_fp64_referee"
+      ],
+      "id": "claim.v72_11_colab_mission5_live_gpu_verified",
+      "kind": "claim",
+      "routes": [
+        [
+          "swarm.gpu_v72_11.source_and_audit",
+          "swarm.colab_mission5.live_gpu_receipts"
+        ]
+      ],
+      "scope": "recheck",
+      "title": "Colab Ultra Mission (5) live V72.11 5-way GPU receipts verified (0 violations, L00/L27 Split-K & L07 __dp4a)"
+    },
+    {
+      "area": "Governance",
+      "detail": "Strictly held in HOLD_OPEN pending external observer custody vouch.",
+      "falsifiers": [
+        "external_observer_blinded_challenge"
+      ],
+      "id": "claim.real_v72_production_gate",
+      "kind": "claim",
+      "requires_vouch": true,
+      "routes": [
+        [
+          "claim.lean_checks_baseline_verified",
+          "claim.v72_9_packed_gpu_and_crew_synergy_verified",
+          "claim.v72_10_a100_128k_and_4gpu_parity_verified",
+          "claim.astra_v2_4_intake_cryptographically_verified",
+          "claim.v72_11_swarm_cpu_and_formal_deliverables_complete",
+          "claim.v72_11_colab_mission5_live_gpu_verified",
+          "external.observer.custody"
+        ]
+      ],
+      "scope": "stronger",
+      "title": "Real V72 external production qualification gate"
+    }
+  ],
+  "version": "2.2"
+}

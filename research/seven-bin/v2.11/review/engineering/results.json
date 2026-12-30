@@ -1,0 +1,321 @@
+{
+  "page_masks": {
+    "full_rescue_untouched": [],
+    "regular_untouched": [
+      3,
+      4
+    ],
+    "rejected": [
+      "incomplete",
+      "duplicate",
+      "stale generation",
+      "provisional",
+      "out of range"
+    ],
+    "scope": "synthetic only",
+    "two_head_five_page_cases": 1024
+  },
+  "status": "PASS",
+  "timings": {
+    "archive": {
+      "digest_comparisons": 2304,
+      "first_sample_below_direct": {
+        "ordinary": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "resident": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "weighted": [
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      "prefixes": [
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 0
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -22.55341,
+            "resident": 7.21857,
+            "weighted": -8.30838
+          },
+          "median_seconds": {
+            "direct": 0.653739705,
+            "ordinary": 0.8011802785,
+            "resident": 0.606549068,
+            "weighted": 0.7080548715
+          },
+          "queries_per_stream": 12
+        },
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 4
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -14.19444,
+            "resident": 13.93493,
+            "weighted": 5.47709
+          },
+          "median_seconds": {
+            "direct": 1.033838442,
+            "ordinary": 1.18058607,
+            "resident": 0.8897738175,
+            "weighted": 0.977214151
+          },
+          "queries_per_stream": 24
+        },
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 4
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -10.83092,
+            "resident": 16.82158,
+            "weighted": 10.89501
+          },
+          "median_seconds": {
+            "direct": 1.404650506,
+            "ordinary": 1.556787037,
+            "resident": 1.1683661295,
+            "weighted": 1.2516137385
+          },
+          "queries_per_stream": 36
+        },
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 4
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -7.3159,
+            "resident": 19.012,
+            "weighted": 12.69288
+          },
+          "median_seconds": {
+            "direct": 1.7845286605,
+            "ordinary": 1.9150830385,
+            "resident": 1.4452540205,
+            "weighted": 1.5580205715
+          },
+          "queries_per_stream": 48
+        },
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 4
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -6.0481,
+            "resident": 20.058,
+            "weighted": 14.66091
+          },
+          "median_seconds": {
+            "direct": 2.1631530025,
+            "ordinary": 2.293982718,
+            "resident": 1.729267877,
+            "weighted": 1.846015151
+          },
+          "queries_per_stream": 60
+        },
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 4
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -8.19339,
+            "resident": 20.51479,
+            "weighted": 15.73583
+          },
+          "median_seconds": {
+            "direct": 2.5268165115,
+            "ordinary": 2.7338484275,
+            "resident": 2.0084453015,
+            "weighted": 2.12920108
+          },
+          "queries_per_stream": 72
+        }
+      ],
+      "python": "3.12.14",
+      "rotations": 4,
+      "timing_rows": 384
+    },
+    "local": {
+      "digest_comparisons": 2304,
+      "first_sample_below_direct": {
+        "ordinary": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "resident": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "weighted": [
+          36,
+          24,
+          36,
+          24
+        ]
+      },
+      "prefixes": [
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 0
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -31.48245,
+            "resident": 5.79815,
+            "weighted": -13.1479
+          },
+          "median_seconds": {
+            "direct": 0.5725926705,
+            "ordinary": 0.7528588645,
+            "resident": 0.5393928815,
+            "weighted": 0.6478766095
+          },
+          "queries_per_stream": 12
+        },
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 2
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -20.20997,
+            "resident": 11.33359,
+            "weighted": -1.02839
+          },
+          "median_seconds": {
+            "direct": 0.903668048,
+            "ordinary": 1.086299092,
+            "resident": 0.801250032,
+            "weighted": 0.9129612565
+          },
+          "queries_per_stream": 24
+        },
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 4
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -13.97043,
+            "resident": 15.887,
+            "weighted": 7.37335
+          },
+          "median_seconds": {
+            "direct": 1.254607084,
+            "ordinary": 1.4298810325,
+            "resident": 1.055287652,
+            "weighted": 1.1621005495
+          },
+          "queries_per_stream": 36
+        },
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 4
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -10.97548,
+            "resident": 16.94776,
+            "weighted": 11.62195
+          },
+          "median_seconds": {
+            "direct": 1.5968645965,
+            "ordinary": 1.772128081,
+            "resident": 1.3262317525,
+            "weighted": 1.411277801
+          },
+          "queries_per_stream": 48
+        },
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 4
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -8.85121,
+            "resident": 18.71706,
+            "weighted": 14.07096
+          },
+          "median_seconds": {
+            "direct": 1.9370104805,
+            "ordinary": 2.1084593115,
+            "resident": 1.574459044,
+            "weighted": 1.664454574
+          },
+          "queries_per_stream": 60
+        },
+        {
+          "faster_rotations_vs_direct": {
+            "ordinary": 0,
+            "resident": 4,
+            "weighted": 4
+          },
+          "median_reduction_pct_vs_direct": {
+            "ordinary": -7.76671,
+            "resident": 19.41712,
+            "weighted": 14.45127
+          },
+          "median_seconds": {
+            "direct": 2.272682573,
+            "ordinary": 2.4491952295,
+            "resident": 1.831393069,
+            "weighted": 1.9442511705
+          },
+          "queries_per_stream": 72
+        }
+      ],
+      "python": "3.12.16",
+      "rotations": 4,
+      "timing_rows": 384
+    }
+  },
+  "weighted_pairs": {
+    "exact_zero_charge": "accepted",
+    "forward_and_reverse_cases": 1935,
+    "four_row_permutations": 24,
+    "incorrect_signed_sum_charge": 0,
+    "rejected": [
+      "missing pair",
+      "duplicate index",
+      "illegal signed unit",
+      "zero charge",
+      "one unit undercharge"
+    ],
+    "symbols": 129,
+    "two_pair_single_lane": 320,
+    "unequal_mass_single_lane": 160
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "lantern-output-64d-20261226",
+  "cutoffDate": "2026-12-26",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "claimText": "At fixed relative tolerance, one can decide robust feasibility of a finite BF16 return over a common-centered coordinate box intersected with a Euclidean ball. In 64 dimensions at tolerance 1/10 the sweep needs at most 193 whole vectors.",
+  "primarySources": [
+    "https://optimization-online.org/2008/02/1902/",
+    "private-source"
+  ],
+  "statement": {
+    "informal": "See JOINT.md for exact hypotheses, proof and rounding conventions. The hash refers to JOINT.md.",
+    "statementHash": "14af8d6964ef99d621a6e628f7a4fb4849ad1bd624f5907c789ca5077abb0544",
+    "formalArtifact": null,
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Derivation, small exact comparisons, offline experiments and internal review",
+    "humanInputs": [
+      "Research direction and archived Lantern fixtures through the Constellation Crew"
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "decision": "HOLD",
+  "claimCeiling": "Informal derivation supported by exact arithmetic and limited same-environment experiments",
+  "unresolvedGates": [
+    "Independent proof review and outside replication",
+    "New data with realistic read decisions and actual receiver arithmetic",
+    "Hardware cost and throughput remain unmeasured"
+  ]
+}

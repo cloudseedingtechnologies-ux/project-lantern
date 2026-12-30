@@ -1,0 +1,36 @@
+{
+  "calls": 3708,
+  "candidate_executions": 0,
+  "capture_sha256": "8180489322b4b53bf5d5e9bf06b88b9e4fc9c371c9ab6d0bc4e6b3339cd72a66",
+  "exact_counts": {
+    "FAIL": 1116,
+    "PASS": 1584,
+    "REFUSAL": 1008
+  },
+  "exact_then_legacy": {
+    "FAIL/FAIL": 252,
+    "FAIL/PASS": 864,
+    "PASS/PASS": 1584,
+    "REFUSAL/REFUSAL": 1008
+  },
+  "interpretation": "Serial host reporting model on archived rc1 returns, independent exact references",
+  "miss_causes": {
+    "reference_zero": 144,
+    "squares_zero": 720
+  },
+  "miss_count": 864,
+  "miss_indices": 144,
+  "missed_settings": 864,
+  "misses_by_mode_switch": {
+    "BF16/0": 144,
+    "BF16/1": 144,
+    "FP32/0": 144,
+    "FP32/1": 144,
+    "FP64/0": 144,
+    "FP64/1": 144
+  },
+  "oracle_sha256": "9b2b2c0944af8dc032ff59dec93501c00ad64d3200a8ba2a7e0a17f6ce4eefb9",
+  "ordered_missed_raw_hashes_sha256": "4a98fcf5a0e414e2011b67faa83ce6aec541700e303ceb392915e5930c77e01b",
+  "original_zip_sha256": "6b13df177aa3444c7db0b6f6aa674562982a08ae9f4fabb64dd581ee2edd5a34",
+  "source_sha256": "d88cb24daf2d13e2aa6cab8ef7607140c6e1ac888e408b53c4b60d680bd834f7"
+}

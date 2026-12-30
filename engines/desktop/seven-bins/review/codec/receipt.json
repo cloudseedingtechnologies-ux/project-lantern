@@ -1,0 +1,101 @@
+{
+  "digit_checks": 2742,
+  "example_bits": {
+    "dense envelope": 131557,
+    "empty": 0,
+    "highest rank 64512": 131552,
+    "highest rank 64513": 131546,
+    "highest rank 65536": 131557,
+    "last permutation": 63027,
+    "last status": 9,
+    "low count": 62138,
+    "stable ties": 62174
+  },
+  "header": {
+    "count_codes": 65537,
+    "leaves_occupied": 1047157,
+    "max_bits_by_class": {
+      "7": {
+        "max_bits": 131553,
+        "max_count": 65536
+      },
+      "8": {
+        "max_bits": 131553,
+        "max_count": 65516
+      },
+      "9": {
+        "max_bits": 131553,
+        "max_count": 65416
+      },
+      "10": {
+        "max_bits": 131553,
+        "max_count": 65316
+      },
+      "11": {
+        "max_bits": 131553,
+        "max_count": 65216
+      },
+      "12": {
+        "max_bits": 131553,
+        "max_count": 65116
+      },
+      "13": {
+        "max_bits": 131553,
+        "max_count": 65016
+      },
+      "14": {
+        "max_bits": 131553,
+        "max_count": 64916
+      },
+      "15": {
+        "max_bits": 131553,
+        "max_count": 64816
+      },
+      "16": {
+        "max_bits": 131553,
+        "max_count": 64716
+      },
+      "17": {
+        "max_bits": 131553,
+        "max_count": 64616
+      },
+      "18": {
+        "max_bits": 131553,
+        "max_count": 64516
+      },
+      "19": {
+        "max_bits": 131553,
+        "max_count": 64416
+      },
+      "20": {
+        "max_bits": 131553,
+        "max_count": 64316
+      }
+    },
+    "original_max_bits": [
+      131552,
+      131557
+    ]
+  },
+  "lower_ratio_vs_16444B_floor_millionths": 1226581,
+  "malformed": {
+    "all ones": "composition range",
+    "bad tie order": "noncanonical tie permutation",
+    "count lower mass": "total mass",
+    "invalid numerator": "numerator",
+    "long": "frame",
+    "low header overflow": "count",
+    "nonzero rank at count zero": "composition range",
+    "permutation overflow": "permutation rank",
+    "short": "frame",
+    "top bit": "composition range"
+  },
+  "seed": 9404327,
+  "sha256": "73e30973f1adf2d3df8b50dc17dffc9c5cfbaf7b2a55e891f619f031bc6cd89a",
+  "source_sha256": {
+    "engineering/composition.py": "057d4d23eebe4d154562dc0ffefa470e0f5ed28b197e8a75ab0a74b0035ffafc",
+    "engineering/frame_test.py": "3cc889366037130da3e570138da5e1240ea8652b7dfb3dd305e33aae616c36d2",
+    "theory/packed_bank.py": "a8dca45948e7a02e1db1760d84826c118bc12c7dfc98e785f793f74f4e354a4b"
+  },
+  "valid_bit_flip": "different valid status"
+}

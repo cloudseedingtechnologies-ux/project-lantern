@@ -1,0 +1,93 @@
+{
+  "archive": "25315e749b21191d702c2909ff1ed3a3acd447b327073cb51abdea91a31b8b40",
+  "harness": "3af56800ed51c87774bb9499bb9234d4678f60ea4bd0afdd8682272273f33ca6",
+  "panels": {
+    "sblind": {
+      "IMPOSSIBLE": 94,
+      "YES": 5346,
+      "calls": 5440,
+      "credits": 1015661,
+      "public_reads": 10880,
+      "raw_reads": 6021120,
+      "seal_public": 26996804,
+      "setup": 37600761,
+      "streams": 10,
+      "visits": 5600
+    },
+    "sdev": {
+      "IMPOSSIBLE": 571,
+      "YES": 13029,
+      "calls": 13600,
+      "credits": 2447120,
+      "public_reads": 27200,
+      "raw_reads": 14938112,
+      "seal_public": 11209660,
+      "setup": 38711247,
+      "streams": 25,
+      "visits": 15028
+    },
+    "sfresh": {
+      "IMPOSSIBLE": 162,
+      "YES": 5278,
+      "calls": 5440,
+      "credits": 1050392,
+      "public_reads": 10880,
+      "raw_reads": 6709248,
+      "seal_public": 27732358,
+      "setup": 40944600,
+      "streams": 10,
+      "visits": 5764
+    },
+    "shistory": {
+      "IMPOSSIBLE": 395,
+      "YES": 30096,
+      "calls": 30491,
+      "credits": 5682290,
+      "public_reads": 60982,
+      "raw_reads": 39294976,
+      "seal_public": 109360928,
+      "setup": 165124165,
+      "streams": 68,
+      "visits": 31693
+    },
+    "squest": {
+      "IMPOSSIBLE": 6,
+      "YES": 3258,
+      "calls": 3264,
+      "credits": 602758,
+      "public_reads": 6528,
+      "raw_reads": 3411968,
+      "seal_public": 15738094,
+      "setup": 21793502,
+      "streams": 6,
+      "visits": 3276
+    },
+    "switness": {
+      "IMPOSSIBLE": 890,
+      "YES": 2374,
+      "calls": 3264,
+      "credits": 426848,
+      "public_reads": 6528,
+      "raw_reads": 3612672,
+      "seal_public": 1762274,
+      "setup": 8228778,
+      "streams": 6,
+      "visits": 3680
+    }
+  },
+  "records": "2a1140d0ae18464f50123be499868f8df03a47e120b77011dcdc6c5947078939",
+  "status": "PASS",
+  "totals": {
+    "IMPOSSIBLE": 2118,
+    "YES": 59381,
+    "calls": 61499,
+    "credits": 11225069,
+    "public_reads": 122998,
+    "raw_reads": 73988096,
+    "seal_public": 192800118,
+    "setup": 312403053,
+    "streams": 125,
+    "visits": 65041
+  },
+  "verifier": "cf9d018d32cd7cbec2c3dde742a11ad8d5223f70c635602e78ebe688982282e4"
+}

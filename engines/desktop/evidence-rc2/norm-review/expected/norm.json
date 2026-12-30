@@ -1,0 +1,158 @@
+{
+  "ablation_only_certificate_example": {
+    "actual_relative_error": "47/465",
+    "bit4_removed_lhs_eta": 11,
+    "default_lhs_eta": 12,
+    "exact_squared_lhs_eta2": 121,
+    "exact_squared_norm_eta2": 116,
+    "full_budget_eta": 1,
+    "pre_and_final_eta": [
+      10,
+      4
+    ],
+    "true_error_squared_eta2": "64061/65536",
+    "true_scale": "465/512"
+  },
+  "abstract_lattice_pairs": 24576,
+  "archive_sha256": "8eea433ccb50058707c926f0caf407773152554623e68b6525f7800ee5391a3b",
+  "controls": [
+    {
+      "bit4_removed_accept": false,
+      "charge_eta": 1,
+      "claimed_lower_valid": false,
+      "components_eta": [
+        1,
+        1,
+        1
+      ],
+      "default_accept": false,
+      "exact_11E_condition": false,
+      "lower_eta": 2,
+      "norm_squared_eta2": 3,
+      "restored_lower_eta": 1,
+      "upper_eta": 3
+    },
+    {
+      "bit4_removed_accept": true,
+      "charge_eta": 1,
+      "claimed_lower_valid": false,
+      "components_eta": [
+        10,
+        4
+      ],
+      "default_accept": false,
+      "exact_11E_condition": false,
+      "lower_eta": 11,
+      "norm_squared_eta2": 116,
+      "restored_lower_eta": 10,
+      "upper_eta": 12
+    },
+    {
+      "bit4_removed_accept": true,
+      "charge_eta": 1,
+      "claimed_lower_valid": true,
+      "components_eta": [
+        11
+      ],
+      "default_accept": false,
+      "exact_11E_condition": true,
+      "lower_eta": 11,
+      "norm_squared_eta2": 121,
+      "restored_lower_eta": 11,
+      "upper_eta": 12
+    },
+    {
+      "bit4_removed_accept": true,
+      "charge_eta": 1,
+      "claimed_lower_valid": true,
+      "components_eta": [
+        12
+      ],
+      "default_accept": true,
+      "exact_11E_condition": true,
+      "lower_eta": 12,
+      "norm_squared_eta2": 144,
+      "restored_lower_eta": 12,
+      "upper_eta": 13
+    },
+    {
+      "bit4_removed_accept": true,
+      "charge_eta": 1,
+      "claimed_lower_valid": false,
+      "components_eta": [
+        12,
+        4
+      ],
+      "default_accept": true,
+      "exact_11E_condition": true,
+      "lower_eta": 13,
+      "norm_squared_eta2": 160,
+      "restored_lower_eta": 12,
+      "upper_eta": 14
+    },
+    {
+      "bit4_removed_accept": false,
+      "charge_eta": 1,
+      "claimed_lower_valid": true,
+      "components_eta": [
+        6,
+        8
+      ],
+      "default_accept": false,
+      "exact_11E_condition": false,
+      "lower_eta": 10,
+      "norm_squared_eta2": 100,
+      "restored_lower_eta": 9,
+      "upper_eta": 11
+    },
+    {
+      "bit4_removed_accept": false,
+      "charge_eta": 1,
+      "claimed_lower_valid": true,
+      "components_eta": "64 ones",
+      "default_accept": false,
+      "exact_11E_condition": false,
+      "lower_eta": 8,
+      "norm_squared_eta2": 64,
+      "restored_lower_eta": 7,
+      "upper_eta": 9
+    }
+  ],
+  "eta": "2^-1074",
+  "header_sha256": {
+    "src/feature_e_build5_engine.hpp": "4af53063dd77244cbdbc53d13ae0e073a899ba51360d9556b26a496e90b3d997",
+    "src/feature_e_build5_wire_bridge.hpp": "a29d49f5887d7dc179ab4a7b7bbc64637f0eda24dbccb41d84d1644e9cf50e7f",
+    "src/lantern_v72_2_build5.hpp": "535d304c5a83f5ed38c344e485fb39a0111014b247247ba24a067c665400b044"
+  },
+  "lattice_bit4_removed_unsafe": 160,
+  "lattice_default_unsafe": 0,
+  "native_calls": 0,
+  "newton_last_bound_over_u": "56668397794435752525825/37778931862957161709568",
+  "newton_upper_bounds": [
+    "9007199254740997/36028797018963968",
+    "14178431955039185548074419021223578587/340282366920938463463374607431768211456",
+    "308226781631346046863168383380808167/340282366920938463463374607431768211456",
+    "34930505638764234792646615295567/85070591730234615865843651857942052864",
+    "28742038998625783124091545/340282366920938463463374607431768211456",
+    "28334198897825596040341/170141183460469231731687303715884105728",
+    "56668397794435752525825/340282366920938463463374607431768211456",
+    "56668397794435752525825/340282366920938463463374607431768211456",
+    "56668397794435752525825/340282366920938463463374607431768211456"
+  ],
+  "normal_ablation": {
+    "E": "3275345183542179/36028797018963968",
+    "bit4_removed_accept": true,
+    "default_accept": false,
+    "exact_11E": "36028797018963969/36028797018963968",
+    "exact_relative_error": "3275345183542179/32753451835421789",
+    "excess": "1/327534518354217890",
+    "pre_and_final": [
+      1
+    ],
+    "target": "32753451835421789/36028797018963968"
+  },
+  "other_scaled_controls": 16,
+  "positive_overflow_control": "5 components of 2^1023, rescaled lower overflows",
+  "scope": "Static CPU source review and exact synthetic arithmetic. No candidate executed.",
+  "u": "2^-53"
+}

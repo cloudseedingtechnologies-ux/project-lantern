@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v2.6-Adaptive-Cancellation-20261227",
+  "cutoffDate": "2026-12-27",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "private-source-omitted"
+  ],
+  "claimText": "On the separately generated 1200-case transfer panel, at the 12-slot cap the composed method certifies all 908 BF16-feasible cases versus 884 by the segmented one-center comparator, with exact tolerance 1/10. A sufficient completeness statement for the 14-tick refinement is given on page 8. Neither is a claim for arbitrary attention.",
+  "statement": {
+    "informal": "Hash covers Lantern_v2_6.tex. Pages 2 to 5 fix the primary experiment. Pages 6 to 10 give the adaptive extension, transfer tests and limitations.",
+    "formalArtifact": null,
+    "statementHash": "26de233b8a3b4a5f4766fd6bf631e3db225b4eb50333aa495e29e2c4a9689afd",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "Astra with separate same-session numerical readers, transfer designer and budget review. The composed policy was developed after the first comparison. The radius tightening and two directed examples are exploratory.",
+    "humanInputs": [
+      "project lead set the exact tolerance and experiment and supplied research handoffs."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": false
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Research proof draft and finite exact checks within the declared arithmetic model. No formal kernel, external review, independent custody, real-model or performance claim.",
+  "unresolvedGates": [
+    "Review the analytical derivation outside this session",
+    "Address the strict one-tick obstruction without weakening the target",
+    "Test real inputs and fully priced execution on authorized hardware",
+    "Independent observer and real V72 release gates"
+  ],
+  "decision": "HOLD"
+}

@@ -1,0 +1,197 @@
+{
+  "scope": "Later V72.3-Audit fallback arithmetic only",
+  "assumptions": "Logged weight and arithmetic charges, zero representation and omission",
+  "excluded": "Original outcomes, actual Q/K/V, attention accuracy, referee intervals",
+  "pins": {
+    "Lantern_V72_4_1_Spectral_DesktopReferee_15FallbackAudit_2026-12-28.zip": "34ae9ea70d2afa93277e950738d7db57e5f9e8da1815cf52bd36857d3fc8573c",
+    "Lantern_V72_2_Build5_Unified_CPU_GPU_2026-12-27.zip": "8eea433ccb50058707c926f0caf407773152554623e68b6525f7800ee5391a3b"
+  },
+  "header_sha256": "4af53063dd77244cbdbc53d13ae0e073a899ba51360d9556b26a496e90b3d997",
+  "devices_checked": {
+    "cth": "NVIDIA GeForce RTX 3080 Ti",
+    "jag": "NVIDIA GeForce RTX 3090"
+  },
+  "coordinates_per_device": 960,
+  "matching_metrics": [
+    {
+      "file": "qwen2_5-0_5b-instruct_needle_haystack_T32772_L00.rkv",
+      "layer": 0,
+      "head": 9,
+      "gpu_11E_over_zlo": 1.0244481521683526,
+      "cpu_lhs_over_zlo": 0.020591800448999272,
+      "conversion_norm_over_delivered_norm": 0.0018719818588237703,
+      "output_charge": 9.893105141996648e-05,
+      "cpu_total_hi": 9.893105142927596e-05,
+      "cpu_lhs": 0.0010882415657220358,
+      "cpu_zlo": 0.052848296020415374
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv",
+      "layer": 0,
+      "head": 3,
+      "gpu_11E_over_zlo": 1.2229545927913477,
+      "cpu_lhs_over_zlo": 0.018025151420974935,
+      "conversion_norm_over_delivered_norm": 0.0016386501290225584,
+      "output_charge": 0.0001078010973109067,
+      "cpu_total_hi": 0.00010780109732123338,
+      "cpu_lhs": 0.0011858120705335673,
+      "cpu_zlo": 0.06578652477524817
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv",
+      "layer": 0,
+      "head": 4,
+      "gpu_11E_over_zlo": 1.0844744949688054,
+      "cpu_lhs_over_zlo": 0.019965979472652842,
+      "conversion_norm_over_delivered_norm": 0.001815089042825111,
+      "output_charge": 9.918902583749793e-05,
+      "cpu_total_hi": 9.918902584532995e-05,
+      "cpu_lhs": 0.0010910792842986296,
+      "cpu_zlo": 0.05464692006686011
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T4100_L00.rkv",
+      "layer": 0,
+      "head": 12,
+      "gpu_11E_over_zlo": 1.1930504171857346,
+      "cpu_lhs_over_zlo": 0.012084191870249665,
+      "conversion_norm_over_delivered_norm": 0.0010985628970794244,
+      "output_charge": 7.015943414719716e-05,
+      "cpu_total_hi": 7.015943416099149e-05,
+      "cpu_lhs": 0.0007717537757709065,
+      "cpu_zlo": 0.0638647403200295
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv",
+      "layer": 7,
+      "head": 0,
+      "gpu_11E_over_zlo": 1.463525544694102,
+      "cpu_lhs_over_zlo": 0.0200201421914348,
+      "conversion_norm_over_delivered_norm": 0.0018200129259581318,
+      "output_charge": 0.0007473329836588159,
+      "cpu_total_hi": 0.0007473329838788808,
+      "cpu_lhs": 0.008220662822667691,
+      "cpu_zlo": 0.41061960220166316
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv",
+      "layer": 7,
+      "head": 6,
+      "gpu_11E_over_zlo": 2.8780329055893814,
+      "cpu_lhs_over_zlo": 0.01913843467333357,
+      "conversion_norm_over_delivered_norm": 0.0017398576966971909,
+      "output_charge": 0.0002899154796717328,
+      "cpu_total_hi": 0.0002899154798181322,
+      "cpu_lhs": 0.0031890702779994546,
+      "cpu_zlo": 0.1666317194918207
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv",
+      "layer": 7,
+      "head": 9,
+      "gpu_11E_over_zlo": 1.094703075933213,
+      "cpu_lhs_over_zlo": 0.019177173537600272,
+      "conversion_norm_over_delivered_norm": 0.001743379411703987,
+      "output_charge": 0.0010367480170807967,
+      "cpu_total_hi": 0.001036748017559584,
+      "cpu_lhs": 0.011404228193155426,
+      "cpu_zlo": 0.5946772172028063
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T4100_L07.rkv",
+      "layer": 7,
+      "head": 14,
+      "gpu_11E_over_zlo": 1.244885204351073,
+      "cpu_lhs_over_zlo": 0.017317981646819164,
+      "conversion_norm_over_delivered_norm": 0.0015743619672477854,
+      "output_charge": 0.0009190596829122263,
+      "cpu_total_hi": 0.0009190596832886729,
+      "cpu_lhs": 0.010109656516175404,
+      "cpu_zlo": 0.5837664412834316
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv",
+      "layer": 0,
+      "head": 3,
+      "gpu_11E_over_zlo": 1.0076604248707453,
+      "cpu_lhs_over_zlo": 0.024623903858254248,
+      "conversion_norm_over_delivered_norm": 0.002238536714111221,
+      "output_charge": 0.0001623805221291572,
+      "cpu_total_hi": 0.00016238052214914293,
+      "cpu_lhs": 0.0017861857436405725,
+      "cpu_zlo": 0.07253869061228568
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T8196_L00.rkv",
+      "layer": 0,
+      "head": 4,
+      "gpu_11E_over_zlo": 1.2856439871900993,
+      "cpu_lhs_over_zlo": 0.020837615393844593,
+      "conversion_norm_over_delivered_norm": 0.0018943286719515114,
+      "output_charge": 0.00011641696725227908,
+      "cpu_total_hi": 0.000116416967265564,
+      "cpu_lhs": 0.0012805866399212041,
+      "cpu_zlo": 0.061455527214476176
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+      "layer": 7,
+      "head": 0,
+      "gpu_11E_over_zlo": 2.14394502574544,
+      "cpu_lhs_over_zlo": 0.01839364263299707,
+      "conversion_norm_over_delivered_norm": 0.001672149329576848,
+      "output_charge": 0.0005241721620692704,
+      "cpu_total_hi": 0.0005241721622873232,
+      "cpu_lhs": 0.005765893785160556,
+      "cpu_zlo": 0.31347210012751336
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+      "layer": 7,
+      "head": 6,
+      "gpu_11E_over_zlo": 4.9130675590838715,
+      "cpu_lhs_over_zlo": 0.015982983083846228,
+      "conversion_norm_over_delivered_norm": 0.0014529984613361937,
+      "output_charge": 0.0002195626814109177,
+      "cpu_total_hi": 0.00021956268153658668,
+      "cpu_lhs": 0.002415189496902454,
+      "cpu_zlo": 0.15111005775532926
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+      "layer": 7,
+      "head": 9,
+      "gpu_11E_over_zlo": 1.7940000362892368,
+      "cpu_lhs_over_zlo": 0.023022038371010432,
+      "conversion_norm_over_delivered_norm": 0.0020929125783622497,
+      "output_charge": 0.0011748791049733716,
+      "cpu_total_hi": 0.001174879105433972,
+      "cpu_lhs": 0.012923670159773694,
+      "cpu_zlo": 0.5613608122574977
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+      "layer": 7,
+      "head": 12,
+      "gpu_11E_over_zlo": 1.0132794687012021,
+      "cpu_lhs_over_zlo": 0.019301013896146843,
+      "conversion_norm_over_delivered_norm": 0.0017546376265830243,
+      "output_charge": 0.0017772312557716695,
+      "cpu_total_hi": 0.0017772312561154485,
+      "cpu_lhs": 0.01954954381726994,
+      "cpu_zlo": 1.0128765215371773
+    },
+    {
+      "file": "smollm2-360m-instruct_needle_haystack_T8196_L07.rkv",
+      "layer": 7,
+      "head": 14,
+      "gpu_11E_over_zlo": 1.3257998241901814,
+      "cpu_lhs_over_zlo": 0.01970927724738426,
+      "conversion_norm_over_delivered_norm": 0.0017917524765688698,
+      "output_charge": 0.0012740850718949031,
+      "cpu_total_hi": 0.0012740850722263062,
+      "cpu_lhs": 0.01401493579448937,
+      "cpu_zlo": 0.7110831928831576
+    }
+  ]
+}

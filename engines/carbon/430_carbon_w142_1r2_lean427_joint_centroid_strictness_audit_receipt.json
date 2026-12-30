@@ -1,0 +1,57 @@
+{
+  "wave": "142.1r2_lean_addendum",
+  "gate": "Gate V72.1r2 Formal Addendum (Real V72 = HOLD)",
+  "guardrails": {
+    "real_V72_qualification": "HOLD",
+    "qpu": false,
+    "clay_proof": 0,
+    "archived_407_permanently_quarantined": true,
+    "issue_426_paused_and_prefix_unused": true,
+    "artifacts_397_to_425_and_pkg_untouched": true,
+    "nr09_epistemic_status": "SOURCE_STATIC_AUDIT_ONLY_AWAITING_COBALT_LEAN436_KERNEL",
+    "local_lean_binary_present_in_vm": false
+  },
+  "lean_module": {
+    "file": "427_Wave142_1R2_PureInit_Lean436_JointCentroidDualDropStrictness_TwoRowCounterexample_FourRow11Over4_And_IntervalSimplexSeparation_DraftV72_1R2.lean",
+    "sha256": "ec5c14096b1c83e4fb313f68cfc397f9077d9029a0536ab76ecd16bfa84ec971",
+    "bytes": 46583,
+    "lines": 984,
+    "namespace": "QForgeWave142_1R2JointCentroid",
+    "theorem_count": 40,
+    "print_axioms_1to1_count": 40,
+    "freeze_lock_file": "428_Challenge_427_SourceAudit_Freeze.lock.json",
+    "freeze_lock_sha256": "c073b0d620e59aab046d1734843b6454a121e25dd2d55db8eb62e76cef32eac0"
+  },
+  "collimator_static_and_mutant_audit": {
+    "palomar_size_gate_passed": true,
+    "zero_retired_tombstones": true,
+    "all_16_pure_init_and_classical_choice_bans_zero": true,
+    "mutants_tested": 9,
+    "mutants_killed": 9,
+    "mutant_kill_reasons": {
+      "inject_sorry": "forbidden_token_sorry",
+      "inject_admit": "forbidden_token_admit",
+      "inject_custom_axiom": "forbidden_token_axiom",
+      "inject_omega_classical_leak": "forbidden_token_omega",
+      "inject_simp_ban": "forbidden_token_simp",
+      "inject_import_ban": "forbidden_token_import",
+      "drop_print_axioms_1to1": "theorem_vs_print_axioms_1to1_mismatch",
+      "weaken_headline_iff_to_implication": "headline_theorem_signature_mutated",
+      "drop_above_c_from_headline_statement": "headline_theorem_signature_mutated"
+    }
+  },
+  "executable_nat_vs_exact_rational_4410_crosscheck": {
+    "total_fixed_rational_cases_verified": 4410,
+    "open_interior_wedge_cases": 1080,
+    "strict_dual_drop_improvements": 203,
+    "regime_I_collapse_to_phi2_cases": 1440,
+    "regime_II_collapse_to_phi1_cases": 720,
+    "exterior_delta_ge_r_constant_r_cases": 1260,
+    "two_row_wedge_universal_eq_phi1_cases": 144,
+    "discrepancies_vs_lean427_definitions": 0
+  },
+  "cobalt_palomar_replay_commands": [
+    "lean 427_Wave142_1R2_PureInit_Lean436_JointCentroidDualDropStrictness_TwoRowCounterexample_FourRow11Over4_And_IntervalSimplexSeparation_DraftV72_1R2.lean",
+    "lean4export QForgeWave142_1R2JointCentroid > 427_joint_centroid.export && con-ron --verified 427_joint_centroid.export && con-leche --verified 427_joint_centroid.export && nanoda_bin 427_joint_centroid.export"
+  ]
+}

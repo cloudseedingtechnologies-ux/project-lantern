@@ -1,0 +1,21 @@
+\documentclass[11pt]{article}
+\usepackage[margin=20mm]{geometry}
+\usepackage{amsmath,amssymb,graphicx}
+\pagestyle{empty}
+\begin{document}
+\begin{center}\Large Lantern v2.3 $\mid$ Cross-page cancellation\end{center}
+\noindent Exact limit $1/10$ for the returned vector. See PROOF.md and ADDENDUM.md for hypotheses.
+
+\par\bigskip\noindent\textbf{1    Merge by exact key before taking absolute values.}
+\[\displaystyle S_k=\sum_{i:k_i=k}v_i,\quad w_k=e^{qk/512},\quad (D,N)=\sum_k w_k(n_k,S_k),\quad y=\frac{N}{128D}\]
+\par\bigskip\noindent\textbf{2    Both signed remainder buckets shrink by the same amount.}
+\[\displaystyle \Delta=\frac{1}{2}\sum_k|\phi(k)|\left(\sum_p|s_{pk}|-\left|\sum_p s_{pk}\right|\right)\geq 0,\quad\phi(k)=\prod_{j=0}^m(k-g_j)\]
+\par\bigskip\noindent\textbf{3    Check the four delivered BF16 words with D strictly positive.}
+\[\displaystyle 100\Vert y-z\Vert^2\leq\Vert y\Vert^2\quad\Longleftrightarrow\quad\Vert99N-12800Dz\Vert\leq1280D\Vert z\Vert\]
+\par\bigskip\noindent\textbf{4    Bound the direct Q128 enclosure for a nonzero numerator.}
+\[\displaystyle \kappa=\frac{\Vert\sum_k w_k |S_k|\Vert}{\Vert N\Vert},\quad d=55\cdot2^{-128},\quad \eta=\frac{(\kappa+1)d}{1-d}\]
+\par\bigskip\noindent\textbf{5    Include rounding and both displacements.}
+\[\displaystyle \frac{2\eta+(1+\eta)/256+2^{-133}/\Vert y\Vert}{1-\eta}<\frac{1}{15}<\frac{1}{10}\]
+\par\bigskip\noindent\textbf{6    Alternating binomial rows admit a stronger direct guarantee.}
+\[\displaystyle h=\frac{|e^{q/512}-1|}{e^{q/512}+1},\quad\kappa=h^{-p},\quad \Vert y\Vert=\frac{h^p\Vert v\Vert}{128},\quad B_{\rm direct}<\frac{1}{256}\]
+\end{document}

@@ -1,0 +1,26 @@
+Python 3.12.16  / file digests 76 596 8 5 5
+Checkpoint hashes 14
+PASS optimal.py prefix_bounds.json
+PASS prefixcheck/prefixcheck.py prefixcheck/results.json
+PASS prefixcheck/verify.py Dense Walsh cross-check passed for all 3200 coordinates and 200 error intervals.
+PASS score.py comparison.json
+PASS score.py matched.csv
+PASS nearest.py {"source": "836ad1e40279cb9e0bf5a0baf72838c3390a50d8da8d1069cb4dc70cd853991b", "status": ["kept", "replaced"], "terms": 128}
+PASS fullscan.py {"actions": {"kept": 1, "replaced": 1}, "input_sha256": "836ad1e40279cb9e0bf5a0baf72838c3390a50d8da8d1069cb4dc70cd853991b", "m
+PASS fullscan.py {"actions": {"kept": 1, "replaced": 1}, "input_sha256": "836ad1e40279cb9e0bf5a0baf72838c3390a50d8da8d1069cb4dc70cd853991b", "m
+PASS fullscan.py {"actions": {"kept": 1, "replaced": 1}, "input_sha256": "836ad1e40279cb9e0bf5a0baf72838c3390a50d8da8d1069cb4dc70cd853991b", "m
+PASS fullscan.py {"actions": {"kept": 1, "replaced": 1}, "input_sha256": "836ad1e40279cb9e0bf5a0baf72838c3390a50d8da8d1069cb4dc70cd853991b", "m
+PASS fullscan.py {"actions": {"kept": 1, "replaced": 1}, "input_sha256": "836ad1e40279cb9e0bf5a0baf72838c3390a50d8da8d1069cb4dc70cd853991b", "m
+PASS controls.py controls.json
+PASS 216 stream timings and output digests, three rotations
+PASS scan_test.py 432 full-information timing records checked
+PASS scan_test.py 432 full-information timing records checked
+PASS reuse.py 384 reuse timing records and 2304 blocks checked
+PASS run.py 6b51fa71babe48b6aa4c46bd3bdc13e66301736ce174b699e796ec4126a42d6d Counter({'wide coefficient': 32, 'proved': 18})
+PASS audit.py audit.json
+PASS panel.py checked 8
+PASS grade_fresh.py fresh_scores.json
+PASS scan_test.py scan_results.json
+PASS reuse.py {"calls": 1728, "counts": {"MISS": 105, "PASS": 1623}, "methods": ["direct", "resident", "ordinary", "weighted"], "sha256": "8
+PASS reuse_oracle.py reuse_grades.json
+PASS full integer replay, 50 corrections, 288 order pairs and 1728 reuse calls

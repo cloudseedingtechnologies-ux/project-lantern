@@ -1,0 +1,65 @@
+[
+  {
+    "atlas": false,
+    "feasible": true,
+    "key": "623e5db2f7c11049309ebfd9d5b8408ced765c03ad441ff6db50dbfd901bf81d",
+    "name": "positive",
+    "nonzero": [
+      [
+        8,
+        19694000161827551029353137026614105267978063571574969610642373484969116081696321671109017600
+      ]
+    ],
+    "oracle_bits": 1536,
+    "shift": true,
+    "tiered": false,
+    "total": 25344
+  },
+  {
+    "atlas": false,
+    "feasible": false,
+    "key": "fe4928d09d12ea892e8214327b4f41c3b9954e184268dc552511da2a1cbef7d3",
+    "name": "negative",
+    "nonzero": [
+      [
+        8,
+        -19694000161827551029353137026614105267978063571574969610642373484969116081696321671109017600
+      ]
+    ],
+    "oracle_bits": 1536,
+    "shift": false,
+    "tiered": false,
+    "total": 25344
+  },
+  {
+    "atlas": false,
+    "feasible": true,
+    "key": "3f0f9206db6c34d0cf8cf680e48e28dc030ae76ae12f370e88932e661b8bbbaa",
+    "name": "zero",
+    "nonzero": [],
+    "oracle_bits": 192,
+    "shift": true,
+    "tiered": true,
+    "total": 25344
+  },
+  {
+    "atlas": false,
+    "feasible": true,
+    "key": "699ca7b158381b2ea9f89e908e7c14d04e5bc48d6e8b2130f424d8ea5ad45b33",
+    "name": "mixed",
+    "nonzero": [
+      [
+        7,
+        39388000323655102058706274053228210535956127143149939221284746969938232163392643342218035200
+      ],
+      [
+        8,
+        -19694000161827551029353137026614105267978063571574969610642373484969116081696321671109017600
+      ]
+    ],
+    "oracle_bits": 1536,
+    "shift": false,
+    "tiered": false,
+    "total": 25344
+  }
+]

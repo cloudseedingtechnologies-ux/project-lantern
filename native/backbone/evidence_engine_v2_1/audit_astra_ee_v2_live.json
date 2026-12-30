@@ -1,0 +1,1377 @@
+{
+  "audit_target": "Astra Evidence_Engine_v2 (99 members)",
+  "autodiscovery_highlights": {
+    "atlas_wave_equivocation_auto_discovered": [
+      {
+        "equivocal_mismatches": 2558,
+        "exact_payload_matches": 2,
+        "incompatible_even_if_permuted": 1790,
+        "is_equivocal": true,
+        "max_matches_under_group_permutation": 770,
+        "overlapping_nominal_ids": 2560,
+        "sample_mismatches": [
+          {
+            "nominal_id": [
+              "dualkonig_cat36_mirror292",
+              "X",
+              106402,
+              0
+            ],
+            "streams": {
+              "atlas/sources/208_carbon_wave107_extended_2560shot_dualkonig_cat36_strict_cs1_flag_raw_receipt.json::cells_4_circuits_p003": [
+                59,
+                6
+              ],
+              "atlas/sources/213_carbon_wave108_nullspace_cs3_bnb_omitted_mass_2560shot_paired_and_fresh_raw_receipt.json::paired_w107_2560": [
+                24,
+                1
+              ]
+            }
+          },
+          {
+            "nominal_id": [
+              "dualkonig_cat36_mirror292",
+              "X",
+              106402,
+              1
+            ],
+            "streams": {
+              "atlas/sources/208_carbon_wave107_extended_2560shot_dualkonig_cat36_strict_cs1_flag_raw_receipt.json::cells_4_circuits_p003": [
+                41,
+                5
+              ],
+              "atlas/sources/213_carbon_wave108_nullspace_cs3_bnb_omitted_mass_2560shot_paired_and_fresh_raw_receipt.json::paired_w107_2560": [
+                97,
+                6
+              ]
+            }
+          },
+          {
+            "nominal_id": [
+              "dualkonig_cat36_mirror292",
+              "X",
+              106402,
+              2
+            ],
+            "streams": {
+              "atlas/sources/208_carbon_wave107_extended_2560shot_dualkonig_cat36_strict_cs1_flag_raw_receipt.json::cells_4_circuits_p003": [
+                23,
+                13
+              ],
+              "atlas/sources/213_carbon_wave108_nullspace_cs3_bnb_omitted_mass_2560shot_paired_and_fresh_raw_receipt.json::paired_w107_2560": [
+                84,
+                5
+              ]
+            }
+          },
+          {
+            "nominal_id": [
+              "dualkonig_cat36_mirror292",
+              "X",
+              106402,
+              3
+            ],
+            "streams": {
+              "atlas/sources/208_carbon_wave107_extended_2560shot_dualkonig_cat36_strict_cs1_flag_raw_receipt.json::cells_4_circuits_p003": [
+                89,
+                3
+              ],
+              "atlas/sources/213_carbon_wave108_nullspace_cs3_bnb_omitted_mass_2560shot_paired_and_fresh_raw_receipt.json::paired_w107_2560": [
+                62,
+                7
+              ]
+            }
+          },
+          {
+            "nominal_id": [
+              "dualkonig_cat36_mirror292",
+              "X",
+              106402,
+              4
+            ],
+            "streams": {
+              "atlas/sources/208_carbon_wave107_extended_2560shot_dualkonig_cat36_strict_cs1_flag_raw_receipt.json::cells_4_circuits_p003": [
+                91,
+                6
+              ],
+              "atlas/sources/213_carbon_wave108_nullspace_cs3_bnb_omitted_mass_2560shot_paired_and_fresh_raw_receipt.json::paired_w107_2560": [
+                120,
+                3
+              ]
+            }
+          }
+        ],
+        "streams": [
+          "atlas/sources/208_carbon_wave107_extended_2560shot_dualkonig_cat36_strict_cs1_flag_raw_receipt.json::cells_4_circuits_p003",
+          "atlas/sources/213_carbon_wave108_nullspace_cs3_bnb_omitted_mass_2560shot_paired_and_fresh_raw_receipt.json::paired_w107_2560"
+        ],
+        "total_distinct_nominal_ids": 2560
+      }
+    ],
+    "byte_exact_duplicate_files_in_unpacked": [
+      {
+        "files": [
+          ".astralis/evidence-engine-v2/000001/artifacts/baseline.json",
+          "baseline.json"
+        ],
+        "sha256": "054e3ad9f9643d415b263a5dd5d3dd04e877928bb276ba6ff23ed85fbd311e26"
+      },
+      {
+        "files": [
+          ".astralis/evidence-engine-v2/000001/artifacts/challenges.json",
+          "challenges.json"
+        ],
+        "sha256": "154b8049cc97c4612d9a2bb07d7efc8662c08b11b11857dd24aa688f836d0b3d"
+      },
+      {
+        "files": [
+          ".astralis/evidence-engine-v2/000001/artifacts/Evidence_Engine_v2.md",
+          "Evidence_Engine_v2.md"
+        ],
+        "sha256": "3295a8773fccd4cde67d93380ce7b640dfe9dc1791fbc7f19b20e5f8cbbace49"
+      },
+      {
+        "files": [
+          ".astralis/evidence-engine-v2/000001/artifacts/graph.json",
+          "graph.json"
+        ],
+        "sha256": "c7f653d5c9d7aa12efe8fabcc88eea97366732399ce7819f840bdae63ec31cc5"
+      },
+      {
+        "files": [
+          ".astralis/evidence-engine-v2/000001/artifacts/bridge.json",
+          "bridge.json"
+        ],
+        "sha256": "e79c6655c86e9df3644d1bdfcac84cf9242ffe41046781f66adc6ed633a17898"
+      }
+    ],
+    "cross_file_exact_ast_match_groups": 5,
+    "lantern_cross_file_script_refs": [
+      {
+        "file": "lantern/context/confirm.py",
+        "referenced_scripts": [
+          "cases211.py"
+        ]
+      },
+      {
+        "file": "lantern/subset.py",
+        "referenced_scripts": [
+          "inspect_lantern.py"
+        ]
+      }
+    ],
+    "lantern_intra_file_shared_helpers": [
+      {
+        "file": "formal/geometry.py",
+        "shared_helpers": {
+          "solve": 5
+        }
+      },
+      {
+        "file": "formal/inspect_formal.py",
+        "shared_helpers": {
+          "check": 16
+        }
+      },
+      {
+        "file": "formal/sources/429_verify_w142_1r2_lean427_collimator_and_rational_oracle.py",
+        "shared_helpers": {
+          "phi_slice_q": 3
+        }
+      },
+      {
+        "file": "parity/second.py",
+        "shared_helpers": {
+          "check": 15
+        }
+      }
+    ],
+    "phi_slice_q_ast_sha256": "eb192e87d93ca07b588dde51090b37d0b0a26d185209e2a10cf32cfbb1e06521",
+    "phi_slice_q_auto_discovered": true,
+    "phi_slice_q_files": [
+      "formal/sources/429_verify_w142_1r2_lean427_collimator_and_rational_oracle.py",
+      "formal/sources/433_verify_w142_1r2_lean431_collimator_and_875_interval_oracle.py"
+    ],
+    "python_files_scanned": 27,
+    "qforge_rolling_snapshot_inflations": [
+      {
+        "directory": "qforge/sources",
+        "distinct_records": 109,
+        "field": "files",
+        "inflation_ratio": 0.745921,
+        "per_file_counts": {
+          "qforge/sources/wave80_lean_comparator_v3_3_105of105.json": 105,
+          "qforge/sources/wave81_lean_comparator_v3_3_107of107.json": 107,
+          "qforge/sources/wave82_lean_comparator_v3_3_108of108.json": 108,
+          "qforge/sources/wave82_lean_comparator_v3_3_109of109.json": 109
+        },
+        "repeated_records": 320,
+        "schema_keys": [
+          "dual_kernel_log",
+          "dual_kernel_verified",
+          "file",
+          "mutants",
+          "nanoda_checked_decls",
+          "sha256",
+          "statement_pin_count",
+          "taint_bits",
+          "yaml"
+        ],
+        "snapshot_files": [
+          "qforge/sources/wave80_lean_comparator_v3_3_105of105.json",
+          "qforge/sources/wave81_lean_comparator_v3_3_107of107.json",
+          "qforge/sources/wave82_lean_comparator_v3_3_108of108.json",
+          "qforge/sources/wave82_lean_comparator_v3_3_109of109.json"
+        ],
+        "total_appearances": 429
+      }
+    ],
+    "qforge_shared_c77_cubin_auto_discovered": [
+      {
+        "bits": 256,
+        "digest": "e7b75c2519df24b7a37f7b27fe7a876d6c1cde374072a92e6a06053795b38deb",
+        "fields": [
+          "c77_cubin_sha256"
+        ],
+        "file_count": 6,
+        "files": [
+          "qforge/sources/wave80_c60_w80_05_deep_d24_node-a.json",
+          "qforge/sources/wave82_c54_d26_strike_node-a_sh34.json",
+          "qforge/sources/wave82_c54_d26_strike_jaguar_sh012.json",
+          "qforge/sources/wave82_c54_w82fix_05_d24_jaguar.json",
+          "qforge/sources/wave83_c84s3_01_d24_jaguar.json",
+          "qforge/sources/wave83_c84s3_01_d26_solo_jaguar.json"
+        ]
+      }
+    ],
+    "total_functions_scanned": 373
+  },
+  "carbon_427_431_live_lean436_summary": {
+    "427": {
+      "clean_theorems_no_sorryAx": 28,
+      "error_count": 1,
+      "exit_code": 1,
+      "failed_theorems_with_sorryAx": 12,
+      "uses_classical_choice_count": 0
+    },
+    "431": {
+      "clean_theorems_no_sorryAx": 24,
+      "error_count": 17,
+      "exit_code": 1,
+      "failed_theorems_with_sorryAx": 16,
+      "uses_classical_choice_count": 0
+    }
+  },
+  "v2_0_baseline_exact_parity": true,
+  "v2_0_claim_count": 28,
+  "v2_0_status_counts": {
+    "BLOCKED": 3,
+    "CHECKED": 5,
+    "CONDITIONAL": 13,
+    "OPEN": 7
+  },
+  "v2_1_evaluation": {
+    "bindings": {
+      "atlas/results.json": "b98c2866d467b004814b4740b4e4d9592f2866870b211ac540b0a40f649a7b85",
+      "bridge.json": "e79c6655c86e9df3644d1bdfcac84cf9242ffe41046781f66adc6ed633a17898",
+      "formal/results.json": "ac01fd26e1430f35284e5192bc4c7d73dc8a59dfe0232bc648680db6ea9bea04",
+      "lantern/controls.json": "7328c6601ee2ece982b73c5ed531aef8fe3065d997901f7ae89d49491d84fef0",
+      "lantern/receipt.json": "138385b9059d42c1a268725dcdf451ba2e4bdbc7c0d1a36b343dcd9211f684a8",
+      "lantern/subset.json": "627b31314a7697d6ce692b0aa65cdcb4702bedc71490a89feb8869bd24d3f127",
+      "masks/results.json": "ef43a65e22a19f15fdd2b0862a087a9fce5aa97d41f0835e252091f9c303dae5",
+      "parity/results.json": "3ee41c34addc0232e0ae46f91c0179049d25d878f429660148ce7adf45a4779d",
+      "parity/second.json": "a5e6beba2317927cd5595910f89f4843bc142135ef4aa922ab69e85b7fe49b98",
+      "qforge/results.json": "e0702bb977308644bc99effdad30dd6b6ddd8dd523347338e761c8ac7057c96a"
+    },
+    "claims": {
+      "control.match": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "controls"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "controls"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "controls"
+          ]
+        ],
+        "scope": "record",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "corroboration": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "HOLD_OPEN",
+        "faults": [
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 3,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "coverage": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "chart",
+            "patch",
+            "runtime",
+            "shard.a",
+            "shard.b",
+            "shard.c"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "chart"
+          ],
+          [
+            "patch"
+          ],
+          [
+            "runtime"
+          ],
+          [
+            "shard.a"
+          ],
+          [
+            "shard.b"
+          ],
+          [
+            "shard.c"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "chart",
+            "patch",
+            "runtime",
+            "shard.a",
+            "shard.b",
+            "shard.c"
+          ]
+        ],
+        "scope": "record",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "distance": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "HOLD_OPEN",
+        "faults": [
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "division": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "HOLD_OPEN",
+        "faults": [
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "formal.inputs": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "common",
+            "source"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "common"
+          ],
+          [
+            "source"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "common",
+            "source"
+          ]
+        ],
+        "scope": "record",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "gains": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "panel",
+            "primal",
+            "runtime"
+          ],
+          [
+            "common",
+            "panel",
+            "prefix",
+            "source"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "panel"
+          ],
+          [
+            "common",
+            "primal"
+          ],
+          [
+            "common",
+            "runtime"
+          ],
+          [
+            "prefix",
+            "primal"
+          ],
+          [
+            "prefix",
+            "runtime"
+          ],
+          [
+            "primal",
+            "source"
+          ],
+          [
+            "runtime",
+            "source"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "panel",
+            "primal",
+            "runtime"
+          ],
+          [
+            "common",
+            "panel",
+            "prefix",
+            "source"
+          ]
+        ],
+        "scope": "interpretation",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "independent.draw": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "QUARANTINED_SHADOWED",
+        "faults": [
+          "shadowed",
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "lean": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "HOLD_OPEN",
+        "faults": [
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "ledger": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "capture",
+            "grade"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "capture"
+          ],
+          [
+            "grade"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "capture",
+            "grade"
+          ]
+        ],
+        "scope": "record",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "local": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "fresh",
+            "runtime",
+            "w108"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "fresh"
+          ],
+          [
+            "runtime"
+          ],
+          [
+            "w108"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "fresh",
+            "runtime",
+            "w108"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "mask.early": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "masks",
+            "runtime"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "masks"
+          ],
+          [
+            "runtime"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "masks",
+            "runtime"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "mask.final": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "masks",
+            "rescue",
+            "rescue.rule",
+            "runtime"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "masks"
+          ],
+          [
+            "rescue"
+          ],
+          [
+            "rescue.rule"
+          ],
+          [
+            "runtime"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "masks",
+            "rescue",
+            "rescue.rule",
+            "runtime"
+          ]
+        ],
+        "scope": "interpretation",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "mirror.count": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "mirrors"
+          ]
+        ],
+        "core_status": "CORE_CHECKED",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "mirrors"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "mirrors"
+          ]
+        ],
+        "scope": "record",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "nested": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "QUARANTINED_INFLATED",
+        "faults": [
+          "inflatedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 1,
+        "raw_available_routes": [
+          [
+            "snapshot"
+          ]
+        ],
+        "scope": "record",
+        "survives_in_core": false,
+        "unentailed_reasons": []
+      },
+      "paired": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "decode",
+            "rejoin",
+            "runtime",
+            "w107",
+            "w108"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "decode"
+          ],
+          [
+            "rejoin"
+          ],
+          [
+            "runtime"
+          ],
+          [
+            "w107"
+          ],
+          [
+            "w108"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "decode",
+            "rejoin",
+            "runtime",
+            "w107",
+            "w108"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "panel.order": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "capture",
+            "runtime",
+            "swap"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "capture"
+          ],
+          [
+            "runtime"
+          ],
+          [
+            "swap"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "capture",
+            "runtime",
+            "swap"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "partition": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "chart",
+            "runtime",
+            "shard.a",
+            "shard.b"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "chart"
+          ],
+          [
+            "runtime"
+          ],
+          [
+            "shard.a"
+          ],
+          [
+            "shard.b"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "chart",
+            "runtime",
+            "shard.a",
+            "shard.b"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "physical": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "HOLD_OPEN",
+        "faults": [
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "runs": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "HOLD_OPEN",
+        "faults": [
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "same.shots": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "QUARANTINED_SHADOWED",
+        "faults": [
+          "shadowed",
+          "equivocal",
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 3,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "support.only": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "QUARANTINED_SHADOWED",
+        "faults": [
+          "shadowed",
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "triangulation": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "capture",
+            "contract",
+            "grade",
+            "independent",
+            "oldmath",
+            "runtime"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "capture"
+          ],
+          [
+            "contract"
+          ],
+          [
+            "grade"
+          ],
+          [
+            "independent"
+          ],
+          [
+            "oldmath"
+          ],
+          [
+            "runtime"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "capture",
+            "contract",
+            "grade",
+            "independent",
+            "oldmath",
+            "runtime"
+          ]
+        ],
+        "scope": "interpretation",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "two.methods": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "affine",
+            "convention",
+            "labels",
+            "perm",
+            "runtime"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "affine"
+          ],
+          [
+            "convention"
+          ],
+          [
+            "labels"
+          ],
+          [
+            "perm"
+          ],
+          [
+            "runtime"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "affine",
+            "convention",
+            "labels",
+            "perm",
+            "runtime"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "upper": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "affine",
+            "convention",
+            "labels",
+            "runtime"
+          ],
+          [
+            "convention",
+            "labels",
+            "perm",
+            "runtime"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "convention"
+          ],
+          [
+            "labels"
+          ],
+          [
+            "runtime"
+          ],
+          [
+            "affine",
+            "perm"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "affine",
+            "convention",
+            "labels",
+            "runtime"
+          ],
+          [
+            "convention",
+            "labels",
+            "perm",
+            "runtime"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "upper.other": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "other",
+            "runtime"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "other"
+          ],
+          [
+            "runtime"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "other",
+            "runtime"
+          ]
+        ],
+        "scope": "recheck",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      },
+      "v21.claim.carbon_427_431_kernel_green": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "QUARANTINED_SHADOWED",
+        "faults": [
+          "shadowed",
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 2,
+        "raw_available_routes": [],
+        "scope": "recheck",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "lean_sorryAx_in_every_route"
+        ]
+      },
+      "v21.claim.carbon_429_433_independent_corroboration": {
+        "accommodated_pairs": [
+          {
+            "arm_a": [
+              "v21.carbon429.evaluator"
+            ],
+            "arm_b": [
+              "v21.carbon433.evaluator"
+            ],
+            "shared_built_from": [
+              "ast:phi_slice_q:eb192e87d93ca07b"
+            ]
+          }
+        ],
+        "core_routes": [
+          [
+            "v21.carbon429.evaluator",
+            "v21.carbon433.evaluator"
+          ]
+        ],
+        "core_status": "QUARANTINED_ACCOMMODATED",
+        "faults": [
+          "accommodatedPart"
+        ],
+        "minimal_cuts_core": [
+          [
+            "v21.carbon429.evaluator"
+          ],
+          [
+            "v21.carbon433.evaluator"
+          ]
+        ],
+        "owed_count": 1,
+        "raw_available_routes": [
+          [
+            "v21.carbon429.evaluator",
+            "v21.carbon433.evaluator"
+          ]
+        ],
+        "scope": "interpretation",
+        "survives_in_core": false,
+        "unentailed_reasons": []
+      },
+      "v72": {
+        "accommodated_pairs": [],
+        "core_routes": [],
+        "core_status": "HOLD_OPEN",
+        "faults": [
+          "unentailedPart"
+        ],
+        "minimal_cuts_core": [],
+        "owed_count": 3,
+        "raw_available_routes": [],
+        "scope": "stronger",
+        "survives_in_core": false,
+        "unentailed_reasons": [
+          "missing_or_blocked_premises"
+        ]
+      },
+      "words": {
+        "accommodated_pairs": [],
+        "core_routes": [
+          [
+            "capture",
+            "contract",
+            "grade",
+            "oldmath"
+          ],
+          [
+            "capture",
+            "contract",
+            "independent",
+            "runtime"
+          ]
+        ],
+        "core_status": "CORE_CONDITIONAL",
+        "faults": [],
+        "minimal_cuts_core": [
+          [
+            "capture"
+          ],
+          [
+            "contract"
+          ],
+          [
+            "grade",
+            "independent"
+          ],
+          [
+            "grade",
+            "runtime"
+          ],
+          [
+            "independent",
+            "oldmath"
+          ],
+          [
+            "oldmath",
+            "runtime"
+          ]
+        ],
+        "owed_count": 0,
+        "raw_available_routes": [
+          [
+            "capture",
+            "contract",
+            "grade",
+            "oldmath"
+          ],
+          [
+            "capture",
+            "contract",
+            "independent",
+            "runtime"
+          ]
+        ],
+        "scope": "interpretation",
+        "survives_in_core": true,
+        "unentailed_reasons": []
+      }
+    },
+    "engine_version": "2.1",
+    "evidence_core": {
+      "core_certified_claims": [
+        "control.match",
+        "coverage",
+        "formal.inputs",
+        "gains",
+        "ledger",
+        "local",
+        "mask.early",
+        "mask.final",
+        "mirror.count",
+        "paired",
+        "panel.order",
+        "partition",
+        "triangulation",
+        "two.methods",
+        "upper",
+        "upper.other",
+        "words"
+      ],
+      "core_excluded_claims": [
+        "corroboration",
+        "distance",
+        "division",
+        "independent.draw",
+        "lean",
+        "nested",
+        "physical",
+        "runs",
+        "same.shots",
+        "support.only",
+        "v21.claim.carbon_427_431_kernel_green",
+        "v21.claim.carbon_429_433_independent_corroboration",
+        "v72"
+      ],
+      "core_roots": [
+        "affine",
+        "capture",
+        "chart",
+        "common",
+        "contract",
+        "controls",
+        "convention",
+        "custody",
+        "decode",
+        "fresh",
+        "grade",
+        "independent",
+        "labels",
+        "masks",
+        "mirrors",
+        "oldmath",
+        "other",
+        "panel",
+        "patch",
+        "perm",
+        "prefix",
+        "primal",
+        "rejoin",
+        "rescue",
+        "rescue.rule",
+        "runtime",
+        "shard.a",
+        "shard.b",
+        "shard.c",
+        "source",
+        "swap",
+        "v21.carbon429.evaluator",
+        "v21.carbon433.evaluator",
+        "w107",
+        "w108"
+      ],
+      "core_status_counts": {
+        "CORE_CHECKED": 4,
+        "CORE_CONDITIONAL": 13,
+        "HOLD_OPEN": 7,
+        "QUARANTINED_ACCOMMODATED": 1,
+        "QUARANTINED_INFLATED": 1,
+        "QUARANTINED_SHADOWED": 4
+      },
+      "quarantined_roots": [
+        "flip",
+        "genconflict",
+        "identity",
+        "snapshot",
+        "v21.carbon427.live_lean436",
+        "v21.carbon431.live_lean436"
+      ]
+    },
+    "fault_summary": {
+      "accommodatedPart": {
+        "v21.claim.carbon_429_433_independent_corroboration": [
+          {
+            "arm_a": [
+              "v21.carbon429.evaluator"
+            ],
+            "arm_b": [
+              "v21.carbon433.evaluator"
+            ],
+            "shared_built_from": [
+              "ast:phi_slice_q:eb192e87d93ca07b"
+            ]
+          }
+        ]
+      },
+      "circularPart": [],
+      "equivocal_collisions": {},
+      "equivocal_roots": [
+        "identity"
+      ],
+      "inflatedPart": {
+        "snapshot": {
+          "appearances": 429,
+          "distinct": 109,
+          "inflation_ratio": 0.745921,
+          "repeats": 320
+        }
+      },
+      "sealedB_unfalsifiable": [],
+      "shadowed_claims": [
+        "independent.draw",
+        "same.shots",
+        "support.only",
+        "v21.claim.carbon_427_431_kernel_green"
+      ],
+      "shadowed_roots": [
+        "flip",
+        "genconflict",
+        "identity",
+        "v21.carbon427.live_lean436",
+        "v21.carbon431.live_lean436"
+      ],
+      "shadowed_targets": {},
+      "unentailedPart": {
+        "corroboration": [
+          "missing_or_blocked_premises"
+        ],
+        "distance": [
+          "missing_or_blocked_premises"
+        ],
+        "division": [
+          "missing_or_blocked_premises"
+        ],
+        "independent.draw": [
+          "missing_or_blocked_premises"
+        ],
+        "lean": [
+          "missing_or_blocked_premises"
+        ],
+        "physical": [
+          "missing_or_blocked_premises"
+        ],
+        "runs": [
+          "missing_or_blocked_premises"
+        ],
+        "same.shots": [
+          "missing_or_blocked_premises"
+        ],
+        "support.only": [
+          "missing_or_blocked_premises"
+        ],
+        "v21.claim.carbon_427_431_kernel_green": [
+          "lean_sorryAx_in_every_route"
+        ],
+        "v72": [
+          "missing_or_blocked_premises"
+        ]
+      }
+    },
+    "graph_version": "2.1",
+    "model_sha256": "c016d8537b998f1210daea4aa7ef66798c49441ca7a5493c3fda7b73c11a4cd4",
+    "owed_count_total": 27
+  }
+}

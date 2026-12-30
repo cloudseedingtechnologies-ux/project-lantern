@@ -1,0 +1,288 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.7in,paperheight=10.45in,top=.87in,bottom=.86in,left=.72in,right=.72in,headheight=16pt,headsep=15pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{navy}{HTML}{162B3A}
+\definecolor{dim}{HTML}{496271}
+\definecolor{light}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Exact rounding at adversarial midpoints},pdfauthor={Constellation Crew}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{teal}PROJECT LANTERN\enspace / \enspace V2.10}
+\fancyhead[R]{\sffamily\footnotesize\color{dim}THEORY NOTE\enspace / \enspace 28 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{dim}CONSTELLATION CREW\enspace / \enspace Research draft\enspace / \enspace Real V72 HOLD}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.38pt}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries #1}\par\vspace{1pt}{\color{navy}\sffamily\fontsize{22}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sshead}[1]{\par\vspace{5pt}{\color{teal}\sffamily\large\bfseries #1}\par\nobreak}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\R}{\mathbb R}\newcommand{\F}{\mathcal F}
+\newcommand{\haty}{\widehat y}\newcommand{\hatN}{\widehat N}\newcommand{\hatD}{\widehat D}
+\newcommand{\Prob}{\mathbb P}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\smin}{\operatorname{dist}}
+\newcommand{\bfmt}{\mathrm{BF16}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{navy}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\bs}{\bar\sigma}
+\newcommand{\bb}{\mathbb B}
+\newcommand{\nn}[1]{\lVert#1\rVert_2}
+\newcommand{\rn}{\operatorname{RN}}
+\hd{01 \quad RESEARCH RESULT}{Exact rounding at adversarial midpoints}
+\highlight{\textbf{On the final fresh draw, two fixed-budget readers proved the nearest BF16 word for every one of 104,448 coordinates.} Each certified 1,032 deliveries and ruled out all 600 infeasible requests. Both kept the exact inclusive threshold $1/10$. Neither abstained on this draw.}
+
+\sshead{The distinction that changed the experiment}
+A vector can meet the relative error requirement with some coordinates rounded the wrong way. On the first draw, Wide's accuracy test alone would release 1,007 answers. Of those, 50 lacked a nearest proof and three actually contained misrounded words. The stricter decision withheld all 50.
+
+\sshead{What changed across draws}
+Every line below describes a standalone reader on all 1,632 requests of that draw. The generator stayed fixed. Each intervention was locked before its next seed. The final draw is the first prospective comparison of Zoom and Split.
+
+\begin{center}\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Draw & Method & All words proved & YES & NO & HOLD & Extra divmods\\
+\midrule
+I & Frozen repair & 1,087 & 688 & 368 & 576 & 1,372\\
+I & Wide & 1,493 & 957 & 523 & 152 & 0\\
+II & Wide & 1,487 & 945 & 527 & 160 & 0\\
+II & Split & 1,630 & 1,030 & 600 & 2 & 1,050\\
+III & Wide & 1,496 & 949 & 531 & 152 & 0\\
+III & Split & 1,632 & 1,032 & 600 & 0 & 1,062\\
+III & Zoom & 1,632 & 1,032 & 600 & 0 & 1,062\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each line also costs $64\times1{,}632=104{,}448$ quotient--remainder pairs for BF16. Operand widths differ. The two best readers tie on draw III. Zoom resolves more rounding questions on its development sets.
+
+\sshead{What the result covers}
+This is a synthetic seven-bin experiment with a finite arithmetic budget. A separate integer proof covers every valid bank through absolute tick 32 for nearest rounding. It makes no universal accuracy-sign claim. The work establishes neither general flat inference nor measured acceleration.
+
+\newpage
+\hd{02 \quad CONTRACT}{Two proofs for one output}
+A request has 1 to 65,536 tokens, grouped by repeated rows. A row has a multiplicity $m$, a dyadic exponent $e\in[-144,0]\cap\mathbb Z$, a slope in $\{0,\ldots,6\}$ and 64 BF16 values in $[-1,1]$. Measure each component in units of $2^{-133}$, giving integers bounded by $U=2^{133}$. The tick $T$ is an integer with $|T|\le A=2^{149}$. For a negative tick reverse the slope order. The common exponential factor cancels. In each oriented bin sum row masses $m2^{144+e}$ into $D_j$ and mass-weighted vectors into $N_j$. Thus
+\[
+ 0<\sum_jD_j\le2^{160},\quad |N_{j,i}|\le UD_j,\quad X=e^{|T|/A},
+ \qquad (D,N)=\sum_{j=0}^6 X^j(D_j,N_j).
+\]
+\sshead{First prove the discrete answer}
+Let $Y=N/D$. Each coordinate independently chooses a closest legal word. At a midpoint the even low bit wins. Only positive zero is emitted. For two neighboring integers $a,b$ in these scaled units, set $s=a+b$. The decision reduces to a polynomial of degree at most six,
+\[
+ C(X)=2[N(X)]_i-sD(X)=\sum_j c_jX^j,\qquad c_j=2N_{j,i}-sD_j.
+\]
+The sign tells which side of $s/2$ contains $Y_i$. All-zero coefficients certify a permanent tie. At $T=0$, summation is exact even if terms cancel across bins. Exterior guard words just beyond $\pm1$ cannot be selected.
+
+\sshead{Then prove the vector error}
+For the proposed encoded vector $Z$, form the exact coefficients of
+\[
+ P_Z(X)=\nn N^2-100\nn{N-DZ}^2.
+\]
+Since $D>0$, $P_Z(X)\ge0$ is equivalent to $10\nn{Z-Y}\le\nn Y$. The test includes equality. When $Y=0$, only the zero vector qualifies. The sum of coordinatewise minima minimizes squared Euclidean distance. Hence a strict negative sign at the nearest vector rules out every BF16 answer.
+
+\highlight{\textbf{YES} requires both nearest and $P_Z\ge0$. \textbf{NO} requires nearest and $P_Z<0$. \textbf{HOLD} covers every missing proof. A reference match never counts as an online certificate.}
+
+\newpage
+\hd{03 \quad FREEZE AND DESIGN}{A new challenge after each change}
+The v2.9 archive had 23,297,061 bytes. Its verified source tree and 179 internal hashes are preserved under \texttt{v29/}. The frozen repair calls the original \texttt{post/midpoint.py} for $1\le|T|\le16$ and v2.9 elsewhere. The policy and its pinned table are unchanged. Extending the cutoff to 321 is a separate arm.
+
+\sshead{Constructing difficult midpoints}
+A separate generator author knew the earlier construction but did not see the new policies. For pole multiplicities $m_j$, set $Q(z)=\prod_j(z-j)^{m_j}$. With a low-degree polynomial $h$, build the sum of residues of $h(z)e^{tz}/Q(z)$ at the finite poles for $t=|T|/A$. Taylor terms through order $\sum m_j-2-\deg h$ vanish by the Laurent expansion at infinity. Seven triple poles and constant $h$ give order 20. Clearing denominators and packing signed BF16 digits places this displacement next to a midpoint. Additional coordinates probe the 10\% surface. Full construction details are in \texttt{PANEL.md}.
+
+\begin{center}\small
+\begin{tabular}{@{}lrlr@{}}
+\toprule
+Family & Count & Family & Count\\
+\midrule
+Double poles &448& Triple poles &384\\
+Mixed multiplicities &192& Tangent and transverse &192\\
+Two residuals &96& Larger ticks &64\\
+Zero-tick ties &96& Adjacent word edges &96\\
+Sparse controls &64& Total &1,632\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\sshead{What was held out}
+The four original policies, generator and then seed were committed in that order for draw I. Draw I informed Split. After two rounding holds on draw II, Zoom was fixed for draw III. Each seed came from a single 32-byte OS draw. No request was removed. The 4,896 canonical requests and their oriented banks were distinct, even ignoring the tick in the bank identity. There were no canonical overlaps with 12,462 historical controls.
+
+The three draws share a design and class balance. They do not estimate real-world prevalence. The timing evidence is from one workspace, with no external custody or independent timestamp.
+
+\newpage
+\hd{04 \quad PRIMARY COMPARISON}{What the frozen repair buys}
+For the small repair let $F=13!$ and $J=F2^{1937}$. Each weight is the exact degree-13 Taylor polynomial at $j|T|/A$ scaled by $J$. The shifted proposal uses $2^{32}W_j$. For the sign input, recover $\lfloor W_1/(2F)\rfloor$ by long division, including all seven 288-bit digits. Each dividend is below $(2F)2^{288}<2^{322}$. The divisor has 34 bits. A one-unit bound on the raw remainder holds through tick 321 and fails at 322. That particular sufficient condition is stronger than the shifted guard needs.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Draw I & YES & NO & HOLD & Wrong guesses & Main divs & Extra divs\\
+\midrule
+Parent &668&357&607&257&104,448&0\\
+Repair 16 &688&368&576&257&104,448&1,372\\
+Repair 321 &770&414&448&257&104,448&3,507\\
+Wide &957&523&152&33&104,448&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Wrong guesses count requests whose proposed vector differed from the exact reference. Every such request was withheld by the strict rule. Wide retained all 1,056 strict verdicts from Repair 16. It added 269 YES and 155 NO.
+
+\sshead{A larger scale without extra division}
+Wide uses $S=2^{2240}$. Evaluate a degree-56 lower Taylor approximation at $|T|/(A2^{35})$ with coefficient and product floors, then square 35 times and form five more powers. The first omitted tail is below one scale unit since $2S<57!\,2^{35\cdot57}$. The initial error is below 114 ticks. The factors in the squaring error product are bounded by twice the corresponding exact exponential, giving a total amplification below $3\cdot2^{35}$. Hence
+\[
+ 0\le SX-V_1<2^{44},\qquad
+ 0\le SX^j-V_j<6\cdot3^5\,2^{44}+5\cdot3^4<2^{55}.
+\]
+For every boundary, including a guard, $\nn c\le\lVert c\rVert_1\le(4+2^{-7})2^{293}$. This gives an absolute slack error below $2^{351}$. A strict gap above that guard proves the side. The other boundary has gap at least the high denominator. Exact ties use the identity rule.
+
+\newpage
+\hd{05 \quad SECOND AND THIRD DRAWS}{Recover the side before rounding}
+Both alternatives choose a route using only the tick. Split uses the middle row for all $0<|T|\le2^{60}$. Zoom changes only the first range.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Zoom range & Degree $K$ & Exponent $g$ & Low bits $b$ & Extra division\\
+\midrule
+$0<|T|\le2^{34}$ &22&2,448&280& $2{,}518\times70$\\
+$2^{34}<|T|\le2^{60}$ &27&2,366&224& $2{,}460\times94$\\
+Zero or larger &\multicolumn{3}{c}{Wide with its fixed table}& none\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here $\times$ separates upper bounds on dividend and divisor bit lengths. Set $F=K!$, $J=F2^g$, $R=2^b$ and $r=j|T|/A$. Start with $W_{j,K}=2^g$ and descend from $K-1$ to zero by
+\[
+ W_{j,i}=2^g(F/i!)+\lfloor rW_{j,i+1}\rfloor,\qquad W_j=W_{j,0}=RH_j+L_j.
+\]
+The factorial ratios use reverse multiplication. The only extra quotient is $\lfloor W_1/F\rfloor$ for the error proof. Geometric bounds on the floor losses and the omitted tail give
+\[
+ 0\le JX^j-W_j <\frac1{1-r}+\frac{2^{g+1}r^{K+1}}{K+1}<9/8.
+\]
+Each $H_j$ also has deficit below $9/8$ at scale $J/R$. Thus $G=2^{296}$ bounds slack error at either scale by $(9/8)\lVert c\rVert_1<G$.
+
+\sshead{One adjacent change is enough}
+Use $H$ to get the initial cell. Select its closer boundary by absolute slack. Write $q=c\cdot H$. If $c=0$, keep the even word. If $|q|>G$, the side is strict. Otherwise compute $u=Rq+c\cdot L$. If $|u|\le G$, withhold certification. Else move one word only when the strict side requires it.
+
+The farther boundary has slack at least $D_H=\sum D_jH_j>2^{2200}$. Beyond the closer boundary the next boundary has slack at least $2D_H-G$, since adjacent midpoints are at least one unit apart. Neither can be crossed. The final words enter a single accuracy calculation.
+\newpage
+\hd{06 \quad SIGN AND EQUALITY}{Why the square test matters}
+For each coordinate compute the seven-bin contribution. Accumulate the triangular Gram matrix of $N_j$, the seven dot products with $Z$ and $\nn Z^2$. With $u_j=100\langle N_j,Z\rangle-50D_j\nn Z^2$, the coefficient of $X^k$ in $P_Z$ is
+\[
+ \sum_{i+j=k}\left(-99\langle N_i,N_j\rangle+D_i u_j+D_j u_i\right).
+\]
+The double sum includes both off-diagonal orders. The sum of the absolute contributions is below $401\cdot 2^{592}<2^{601}$.
+
+\sshead{A narrow interval in a translated variable}
+Enclose $2^pX$ by $[x,x+e]$. On Split's small route and Zoom's two small routes, $p=g$, $x=\lfloor W_1/F\rfloor$, $e=2$. On Wide use $p=2240$, $x=V_1$ and $e=2^{44}$, reduced to zero when $T=0$. Let $B=2^{160}$ and $a=\lfloor Bx/2^p\rfloor$. Translate exactly before directed Horner evaluation,
+\[
+ Q(v)=B^{12}P_Z((a+v)/B),\quad
+ v\in[Bx/2^p-a,\ B(x+e)/2^p-a].
+\]
+The variable stays nonnegative. Each product is bounded using the endpoint selected by its sign, rounding the lower value down and the upper value up. The resulting $[\ell,h]$ contains $B^{12}P_Z(X)$. A lower bound of zero passes. An upper bound of zero cannot prove impossibility.
+
+\sshead{A strict negative without a negative upper bound}
+Keep the nonidentity boundary polynomial $C$ with the smallest high gap. Once nearest is certified its true value is nonzero, including after a one-word correction. Convolve $C$ with itself to get coefficients $v_i$. The first nonzero $v_j$ is positive. For $f_i=[X^i]P_Z$, the exact tests
+\[
+ f_j<0,\qquad f_i v_j=f_j v_i\quad(0\le i\le12)
+\]
+prove $P_Z=(f_j/v_j)C^2<0$ at the true argument. No quotient is formed. The offline checker instead evaluates the identity at 13 distinct integers. On draw III this test established 15 of Zoom's 600 NO verdicts that the interval alone could not prove.
+
+\newpage
+\hd{07 \quad FINITE THEOREM}{All banks through tick 32}
+\highlight{\textbf{Nearest-even theorem.} For $1\le|T|\le32$, every legal bank and any interior adjacent sum $s$, either the seven coefficients of $C$ vanish or $|C(X)|>2^{-1831}$. Thus Wide, Split and Zoom certify nearest rounding throughout this range. At tick zero all three compute it exactly.}
+This is an integer computer-assisted proof. The complete inequalities, generator and determinant checks are in \texttt{smallproof/}. It concerns the rounding step alone.
+
+\sshead{Using the input geometry}
+Set $K_0=2^{134}$. Since $q_j=2N_{j,i}/D_j$ and $s$ lie in $[-K_0,K_0]$, the chord between the endpoints bounds $|q_j-s|$ by $K_0-sq_j/K_0$. Empty bins contribute zero. Consequently
+\[
+ \lVert c\rVert_1\le 2^{294}+\big|\textstyle\sum c_j\big|,\qquad
+ \nn c^2\le\big(\lVert c\rVert_1^2+(\textstyle\sum c_j)^2\big)/2.
+\]
+Set $J_0=14!A^{14}$ and let $W_j^*$ be the degree-14 Taylor sum for $X^j$ scaled by $J_0$. It is an integer with error below $2^{-36}$ and $|W_j^*/J_0-1|<2^{-140}$. If $|c\cdot W^*|\le2^{292}$, then $|\sum c_j|<2^{156}$ by the initial $\lVert c\rVert_1\le2^{295}$ bound.
+
+\sshead{A finite exclusion}
+The seven-dimensional integer graph $(c,c\cdot W^*)$ now has an explicit squared-length bound. For each tick the checker verifies a basis with determinant $\pm1$ on its first seven columns. Orthogonal projection onto each row's complement to the other six bounds its integer multiplier by a ratio of Gram determinants. For ticks 1 through 31 all multipliers must vanish. For tick 32 only $3^5-1=242$ nonzero combinations remain. Every one violates a bound. Thus a nonzero $c$ has
+\[
+ |C(X)|>(2^{292}-2^{259})/J_0>2^{-1831}.
+\]
+Wide has normalized uncertainty below $2^{-1889}$, and the full Split and Zoom slacks have still smaller uncertainty. In each case the gap exceeds twice the corresponding uncertainty. This reasoning uses the full correction if the high gap is inconclusive.
+
+\newpage
+\hd{08 \quad RESOURCE LEDGER}{A division is a separate charge}
+The arithmetic model begins after the validated bank is built. A divmod returns one quotient and one remainder. The policy does not count precomputing a constant table, recording traces or evaluating the two offline references as online work. Fixed ceilings are distinct from constant latency.
+
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Route & Products & Adds & BF16 divmods & Extra divmods\\
+\midrule
+Parent &3,799&3,832&64&0\\
+Repair on selected ticks &3,776&3,769&64&7 short\\
+Wide &3,830&3,853&64&0\\
+Split, degree 27 &4,247&4,251&64&1 wide\\
+Zoom, degree 22 &4,212&4,221&64&1 wide\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Upper bounds count six low products per active coordinate and the full square test. The degree-22 specialization removes 35 products and 30 adds. Up to 64 additional rank adjustments, shifts, comparisons, masks, addresses, BF16 encoding and control flow are separate. Even charging those rank increments, the split routes fit 5,158 products and 4,522 adds. The scalar Python path is data dependent.
+
+\sshead{Draw III \quad Zoom's 105,510 divisions}
+All 1,632 requests spend 64 ordinary divisions. The largest observed main operand lengths were 2,533 and 2,525 bits. There were 580 extra divisions with up to 2,518-bit dividends by a 70-bit divisor, and 482 with up to 2,460 bits by a 94-bit divisor. The other 570 required none. Every ordinary quotient and each short or wide extra quotient has a checked event in the trace count. Wide alone fits a hard 64-divmod limit.
+
+\sshead{Widths and footprint}
+The largest conservative Zoom pre-shift product occupies 2,555 magnitude bits of the 2,559 available. Split a scaled product before multiplication. The translated coefficient sum is below $2^{601}(3B)^{12}<2^{2541}$. The signed interval states stay below $2^{2542}$. Sequential scratch can use 16,512 bytes. With 16,727 state bytes and a conservative 8,112-byte table and parameter reservation, Zoom needs 41,351 of 49,495 logical bytes. A single bank sweep and the active table suffice. These are layout estimates. Native memory traffic and latency remain unmeasured.
+
+\newpage
+\hd{09 \quad REPLICATION}{What the last draw established}
+Two numerical readers independently recovered all nearest words and best attainable error signs. One uses direct factorial enclosures and midpoint tests. The other uses directed Euler products, interval ratios and an independently expanded margin. The most demanding calls reached 3,072 fractional bits offline. Neither reference was available to the decision routines.
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Draw III & Proved nearest & YES & NO & HOLD\\
+\midrule
+Wide &1,496&949&531&152\\
+Split &1,632&1,032&600&0\\
+Zoom &1,632&1,032&600&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Zoom changed 136 internal cell choices on 29 requests. There were 419 low-slack checks, 8,531 exact coordinate ties and 48 vectors exactly on the inclusive threshold. Compared with Wide, Zoom added 83 deliveries and 69 impossibility proofs with no lost verdicts. Split also resolved all 152 Wide holds. Neither won the head-to-head comparison on this draw.
+
+\sshead{Development cases remain identifiable}
+On draw II, Split issued 1,030 YES, 600 NO and two rounding holds. Zoom then proved all rounding decisions on draws I and II. Its sign intervals still straddled zero on one feasible request in I and two in II. Counting these as delivered would overstate the evidence. The algebra on the next page was developed after the experiment.
+
+\sshead{Prior regressions and reproducibility}
+In a separate comparison, Wide matched every archived nearest vector and strict verdict target on 10,034 older cases, the 2,400 original v2.9 cases and 28 follow-up controls. Both repairs resolved the ten old midpoint cases. No historical request enters the fresh score.
+
+The independent scorer re-derived each bank, checked per-coordinate slacks, signed enclosures, paired division profiles and all output words. No strict false delivery or false impossibility was found. A fresh execution regenerated all 15 compressed ledgers by content and four tables byte for byte. Same-session reproducibility is the scope of that check. No native or GPU integration was run.
+
+\newpage
+\hd{10 \quad POST-STUDY PROOF}{The three remaining signs}
+All three development holds had interval $[-1,1]$ for the scaled margin. Their certified midpoint residuals reveal a common factor. With $C$ the selected boundary polynomial and $D$ the mass polynomial, a coefficient-by-coefficient check gives
+\[
+ P_Z=C(aD+bC).
+\]
+\begin{center}\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Draw & Request & Coordinate & $s$ & $a$ & $b$\\
+\midrule
+I&\texttt{triple-0061}&7&$-5$&$-471/2$&$-693/4$\\
+II&\texttt{triple-0125}&2&$-5$&$-319/2$&$-495/4$\\
+II&\texttt{triple-0204}&28&$-1$&$-2893/2$&$-8613/4$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each $C(X)<0$. The same high comparison gives $|C(X)|/D(X)<2^{-32}$ because $2^{32}(|q|+G)<D_H$. Since $|b|<2^{32}|a|$, the sign of $aD+bC$ is the sign of $a$. All three margins are strictly positive.
+
+\sshead{A division-free verification}
+Let $u=C D$, $v=C^2$, $f=P_Z$ denote coefficient arrays. Find two indices $i,j$ with $h=u_i v_j-u_jv_i\ne0$. Form $\alpha=f_i v_j-f_j v_i$ and $\beta=f_j u_i-f_i u_j$. Check all 13 identities
+\[
+ h f_k=\alpha u_k+\beta v_k,\qquad |\beta|<2^{32}|\alpha|.
+\]
+Only signs and integers are required. With $v$ already formed, the increment is at most 118 products and 65 adds under the same convention. Every comparison fits the signed lanes. A separate rational reconstruction agrees. All 39 one-coefficient perturbations were rejected. The checker is supplemental. No locked decision is rewritten.
+
+\highlight{\textbf{Next experiment.} Freeze this cofactor check and test on unrelated midpoint constructions, including contacts with no degree-six factor. Keep a strict 64-division control, account for each operand width, and report the sign-only holds separately. Real V72 stays on HOLD.}
+\end{document}

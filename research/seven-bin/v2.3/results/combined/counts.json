@@ -1,0 +1,62 @@
+{
+  "hist": {
+    "initial_paired": {
+      "cap64": 66,
+      "deferred": 87,
+      "max": 128,
+      "recovered": 72
+    },
+    "initial_signed": {
+      "cap64": 44,
+      "deferred": 52,
+      "max": 128,
+      "recovered": 52
+    },
+    "plain_paired": {
+      "cap64": 51,
+      "deferred": 90,
+      "max": 256,
+      "recovered": 60
+    },
+    "plain_signed": {
+      "cap64": 32,
+      "deferred": 44,
+      "max": 320,
+      "recovered": 44
+    },
+    "two_cell_coherent": {
+      "cap64": 15,
+      "deferred": 15,
+      "max": 1,
+      "recovered": 15
+    },
+    "two_cell_paired": {
+      "cap64": 56,
+      "deferred": 68,
+      "max": 128,
+      "recovered": 63
+    },
+    "two_cell_signed": {
+      "cap64": 27,
+      "deferred": 29,
+      "max": 128,
+      "recovered": 29
+    }
+  },
+  "paired_change": {
+    "equal": 212,
+    "improved": 123
+  },
+  "stats": {
+    "accepted": 1678,
+    "all": 1728,
+    "hybrid_at_most_half": 330,
+    "hybrid_at_most_quarter": 313,
+    "hybrid_full_count": 0,
+    "hybrid_use_pairs": 195,
+    "hybrid_used_extra": 101,
+    "kept": 1343,
+    "pair_alone_improved": 128,
+    "pair_alone_lost_efficiency": 5
+  }
+}

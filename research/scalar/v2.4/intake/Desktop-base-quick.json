@@ -1,0 +1,56 @@
+{
+  "environment": {
+    "machine": "x86_64",
+    "platform": "Linux",
+    "python": "3.12.16"
+  },
+  "mode": "quick",
+  "package": {
+    "entries": 422,
+    "manifest_sha256": "31835e96eb9ed44f665c82953f0bfaf1b3e7837d137623029978fdcd5166ed8d"
+  },
+  "scope": "private synthetic seven-bin verifier, inclusive 1/10, HOLD is not a delivery",
+  "source": {
+    "bytes": 23297061,
+    "crc": "PASS",
+    "manifest_hashes": 179,
+    "manifest_sha256": "6b7b0439f59b60110b1f5bf337571d688aed27c0d91f092c70eafd456838a53f",
+    "members": 180,
+    "sha256": "3bafa5d6e4c130f0e8fb4f5c4ee072b726af4a9b46f459ec02caa8439d0368e9",
+    "zip": "Lantern_v2_9_Portable.zip"
+  },
+  "status": "PASS",
+  "tests": [
+    "all-lanes",
+    "check-ceiling",
+    "check-centered",
+    "check-codec",
+    "check-lazy",
+    "check-limbs",
+    "check-polar",
+    "check-proof",
+    "check-quick",
+    "check-series",
+    "check-short_proof",
+    "check-state",
+    "check-state_audit",
+    "check-wide",
+    "claim-fields",
+    "cube",
+    "cutoff",
+    "disjointness",
+    "pair-proof",
+    "pair-wide",
+    "proof-inequalities",
+    "reconcile",
+    "record-audit",
+    "selfcheck",
+    "small-streams",
+    "spotlight",
+    "states",
+    "stress-proof",
+    "stress-series",
+    "stress-wide",
+    "witness"
+  ]
+}

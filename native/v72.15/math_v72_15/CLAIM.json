@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "constellation-lantern-v72-15-gqa8-hbm-crusher-offline-prep-2026-12-29",
+  "claimText": "Designed, C++20-type-checked (0 errors/0 warnings), Lean 4.36 formally proved (125/125 flagships, 119/125 zero-Classical.choice, 8 zero-axiom, 8/8 trust gates, 125/125 #p2m_type_eq frozen specs, 7/7 negative GateTests, 17/17 prior modules byte-identical), and exact-rational CPU-verified Project Lantern V72.15 (GQA-8 HBM Crusher): single-pass GQA-8 uint4 Stage-1, 6-barrier batched FMA Stage-0, and 1-barrier batched GQA-8 Tier-1.5, plus forensic Mission (8) L4 page-mask audit quantifying exact eliminated 2x HBM passes across Qwen2.5-7B 128K. Live GPU compilation, sanitizer, and latency speedup remain pending Colab Mission (9).",
+  "cutoffDate": "2026-12-29",
+  "resultKind": "ALGORITHM",
+  "scope": "SPECIAL_CASE",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "[private source]",
+    "[private source]"
+  ],
+  "statement": {
+    "informal": "Single-pass GQA-8 Stage-1 with coalesced uint4 V-tile addressing and isolated per-head FP64 hot-token re-evaluation preserves exact 1/10 certified attention accuracy with zero cross-head bleed while cutting K+V HBM passes strictly in half (2 -> 1) on every cold KV page shared by 5..8 active heads; batched FMA Stage-0 preserves the -18.0f trivial-exit enclosure and exact write-once partition while cutting block barriers from 38 to 6.",
+    "formalArtifact": "/opt/lantern/scratch/v72_15_gqa8_hbm_crusher_2026-12-29/lean_v72_15/Checks/ChallengeSpecs.lean",
+    "statementHash": "0d3e6fb28b137a652279434fe81eeaad477c72888d29d5d496cd787083cee737",
+    "fidelityReviewed": true
+  },
+  "agency": {
+    "aiRole": "Cobalt/Neon designed V72.15 CUDA kernels, authored Lean 4.36 proofs, and ran exact CPU/real-receipt referee under Cloud Seeder direction",
+    "humanInputs": [
+      "Cloud Seeder approved pivot to V72.15 offline prep and Mission (9) Colab staging while Astra and Desktop reset"
+    ],
+    "humanRepairs": [
+      "None (Colab Mission 9 live GPU run and crew review pending)"
+    ],
+    "attemptsDisclosed": true
+  },
+  "verification": {
+    "formalKernel": true,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "LEAN4_KERNEL_AND_CPU_REFEREE_VERIFIED_PENDING_LIVE_GPU_BENCHMARK",
+  "unresolvedGates": [
+    "Live Colab Mission (9) nvcc zero-spill compile, 84-call G1, 0/0/0 compute-sanitizer, and A100/L4 paired latency benchmark not yet executed",
+    "External nanoda second-kernel replay and independent Astra/Desktop review pending",
+    "Real V72 qualification remains HOLD_OPEN pending external observer custody"
+  ],
+  "decision": "HOLD"
+}

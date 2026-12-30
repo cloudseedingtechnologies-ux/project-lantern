@@ -1,0 +1,808 @@
+{
+  "cap": 24576,
+  "controls": {
+    "signed_midpoints": 32512,
+    "threshold_and_neighbors": 3,
+    "zero_and_sign": 4
+  },
+  "costs": {
+    "bank_per_stream": 14042,
+    "cold_logical_reads": 107610185,
+    "cold_with_bank_per_stream": 81796081,
+    "input_bytes": 163840,
+    "packet_bytes": 36352,
+    "setup": 230736
+  },
+  "csv_sha256": "5e627eab1956b4566c8e1cc1e366c4490d64960a886479348ce447b48275a0b7",
+  "groups": {
+    "all": {
+      "additional": {
+        "cap_stops": 0,
+        "checked_accurate": 4188,
+        "count": 4224,
+        "credits": 79166325,
+        "decision": {
+          "IMPOSSIBLE": 36,
+          "YES": 4188
+        },
+        "exact_words": 4188,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 103358321,
+        "oracle_precision": {
+          "1280": 4224
+        },
+        "peaks": {
+          "cost": 22562,
+          "mult": 425,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 958
+        },
+        "signed_proof": 4188,
+        "truth": {
+          "IMPOSSIBLE": 36,
+          "POSSIBLE": 4188
+        },
+        "worst_nonzero": {
+          "id": "break03",
+          "q": [
+            1,
+            -1
+          ],
+          "relative_error_upper_1e210": 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999992533873244166804778871070123734436700205062658937118071030
+        }
+      },
+      "all": {
+        "cap_stops": 0,
+        "checked_accurate": 4280,
+        "count": 4352,
+        "credits": 81453009,
+        "decision": {
+          "IMPOSSIBLE": 72,
+          "YES": 4280
+        },
+        "exact_words": 4280,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 107446345,
+        "oracle_precision": {
+          "1280": 4352
+        },
+        "peaks": {
+          "cost": 22562,
+          "mult": 426,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 958
+        },
+        "signed_proof": 4280,
+        "truth": {
+          "IMPOSSIBLE": 72,
+          "POSSIBLE": 4280
+        },
+        "worst_nonzero": {
+          "id": "break12",
+          "q": [
+            -2,
+            1
+          ],
+          "relative_error_upper_1e210": 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999994368004796181531990746914582456734619335697483729580000204
+        }
+      },
+      "seen": {
+        "cap_stops": 0,
+        "checked_accurate": 92,
+        "count": 128,
+        "credits": 2286684,
+        "decision": {
+          "IMPOSSIBLE": 36,
+          "YES": 92
+        },
+        "exact_words": 92,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 4088024,
+        "oracle_precision": {
+          "1280": 128
+        },
+        "peaks": {
+          "cost": 18373,
+          "mult": 426,
+          "rom_read": 27186,
+          "visits": 10,
+          "width": 850
+        },
+        "signed_proof": 92,
+        "truth": {
+          "IMPOSSIBLE": 36,
+          "POSSIBLE": 92
+        },
+        "worst_nonzero": {
+          "id": "break12",
+          "q": [
+            -2,
+            1
+          ],
+          "relative_error_upper_1e210": 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999994368004796181531990746914582456734619335697483729580000204
+        }
+      }
+    },
+    "shelf": {
+      "additional": {
+        "cap_stops": 0,
+        "checked_accurate": 2112,
+        "count": 2112,
+        "credits": 40491992,
+        "decision": {
+          "YES": 2112
+        },
+        "exact_words": 2112,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 51927831,
+        "oracle_precision": {
+          "1280": 2112
+        },
+        "peaks": {
+          "cost": 22556,
+          "mult": 423,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 958
+        },
+        "signed_proof": 2112,
+        "truth": {
+          "POSSIBLE": 2112
+        },
+        "worst_nonzero": {
+          "id": "break07",
+          "q": [
+            10,
+            -4
+          ],
+          "relative_error_upper_1e210": 3308190737139745754541419362961122334818450857846116269982340960824706985951123139573727106656741031271752608813826115653446781600353822398789103996616661249615666861820390670150292835712444057922390526915702
+        }
+      },
+      "all": {
+        "cap_stops": 0,
+        "checked_accurate": 2176,
+        "count": 2176,
+        "credits": 41655881,
+        "decision": {
+          "YES": 2176
+        },
+        "exact_words": 2176,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 53980241,
+        "oracle_precision": {
+          "1280": 2176
+        },
+        "peaks": {
+          "cost": 22556,
+          "mult": 423,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 958
+        },
+        "signed_proof": 2176,
+        "truth": {
+          "POSSIBLE": 2176
+        },
+        "worst_nonzero": {
+          "id": "break07",
+          "q": [
+            10,
+            -4
+          ],
+          "relative_error_upper_1e210": 3308190737139745754541419362961122334818450857846116269982340960824706985951123139573727106656741031271752608813826115653446781600353822398789103996616661249615666861820390670150292835712444057922390526915702
+        }
+      },
+      "seen": {
+        "cap_stops": 0,
+        "checked_accurate": 64,
+        "count": 64,
+        "credits": 1163889,
+        "decision": {
+          "YES": 64
+        },
+        "exact_words": 64,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 2052410,
+        "oracle_precision": {
+          "1280": 64
+        },
+        "peaks": {
+          "cost": 18211,
+          "mult": 423,
+          "rom_read": 27186,
+          "visits": 10,
+          "width": 839
+        },
+        "signed_proof": 64,
+        "truth": {
+          "POSSIBLE": 64
+        },
+        "worst_nonzero": {
+          "id": "break20",
+          "q": [
+            3,
+            -1
+          ],
+          "relative_error_upper_1e210": 3193584528642113472975963088317425585472729351531640451808059893488449582400490016160787986666895244609955699594436637913264835974292930129659351747867012163016852505395775398531271138713168490817232966578559
+        }
+      }
+    },
+    "shoal": {
+      "additional": {
+        "cap_stops": 0,
+        "checked_accurate": 2076,
+        "count": 2112,
+        "credits": 38674333,
+        "decision": {
+          "IMPOSSIBLE": 36,
+          "YES": 2076
+        },
+        "exact_words": 2076,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 51430490,
+        "oracle_precision": {
+          "1280": 2112
+        },
+        "peaks": {
+          "cost": 22562,
+          "mult": 425,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 958
+        },
+        "signed_proof": 2076,
+        "truth": {
+          "IMPOSSIBLE": 36,
+          "POSSIBLE": 2076
+        },
+        "worst_nonzero": {
+          "id": "break03",
+          "q": [
+            1,
+            -1
+          ],
+          "relative_error_upper_1e210": 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999992533873244166804778871070123734436700205062658937118071030
+        }
+      },
+      "all": {
+        "cap_stops": 0,
+        "checked_accurate": 2104,
+        "count": 2176,
+        "credits": 39797128,
+        "decision": {
+          "IMPOSSIBLE": 72,
+          "YES": 2104
+        },
+        "exact_words": 2104,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 53466104,
+        "oracle_precision": {
+          "1280": 2176
+        },
+        "peaks": {
+          "cost": 22562,
+          "mult": 426,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 958
+        },
+        "signed_proof": 2104,
+        "truth": {
+          "IMPOSSIBLE": 72,
+          "POSSIBLE": 2104
+        },
+        "worst_nonzero": {
+          "id": "break12",
+          "q": [
+            -2,
+            1
+          ],
+          "relative_error_upper_1e210": 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999994368004796181531990746914582456734619335697483729580000204
+        }
+      },
+      "seen": {
+        "cap_stops": 0,
+        "checked_accurate": 28,
+        "count": 64,
+        "credits": 1122795,
+        "decision": {
+          "IMPOSSIBLE": 36,
+          "YES": 28
+        },
+        "exact_words": 28,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 2035614,
+        "oracle_precision": {
+          "1280": 64
+        },
+        "peaks": {
+          "cost": 18373,
+          "mult": 426,
+          "rom_read": 27186,
+          "visits": 10,
+          "width": 850
+        },
+        "signed_proof": 28,
+        "truth": {
+          "IMPOSSIBLE": 36,
+          "POSSIBLE": 28
+        },
+        "worst_nonzero": {
+          "id": "break12",
+          "q": [
+            -2,
+            1
+          ],
+          "relative_error_upper_1e210": 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999994368004796181531990746914582456734619335697483729580000204
+        }
+      }
+    }
+  },
+  "reader_sha256": "9fee8eea3e981d9ac6c261ceecbf486c619402aa6d125c6448379c97f36e1579",
+  "receipt_sha256": "46e6402f5ab3a2f34b539178365571ddb36250fb7fe48c18691b01de7e2452c3",
+  "referee_sha256": "4b1577df96d4126cd3bf1e47daada8ec8f7f2228a1b0fbfc36810fa691ab7d05",
+  "standalone_bank": {
+    "constants": 151,
+    "credits": 14042,
+    "mult": 486,
+    "ops": {
+      "Add": 948,
+      "BitAnd": 287,
+      "FloorDiv": 192,
+      "LShift": 198,
+      "Mult": 1136,
+      "RShift": 1128,
+      "Sub": 98,
+      "USub": 1,
+      "wide": 3787
+    },
+    "rom_bytes": 28119,
+    "sha256": "5cd1be3fcc19663e585ff6d7b4039433eb3d0be2345f3c0c7e106bbd27f300e2",
+    "width": 966
+  },
+  "streams": {
+    "break01": {
+      "preparation": {
+        "active": true,
+        "bytes": 4672,
+        "mult": 0,
+        "packet_sha256": "92bcea27a43bf0fe481d076801405e88bca779c47c1c95541e1f03cffb34bd73",
+        "raw_bytes": 20480,
+        "records": 10,
+        "setup": 28554,
+        "setup_ops": {
+          "Add": 10240,
+          "Compare": 13194,
+          "abs": 5120
+        },
+        "width": 9,
+        "wire_sha256": "bf823c74bde2ba01529d790cf55e6f28d8572ab8f07073fe771e3723f252ce14"
+      },
+      "statistics": {
+        "cap_stops": 0,
+        "checked_accurate": 544,
+        "count": 544,
+        "credits": 10417492,
+        "decision": {
+          "YES": 544
+        },
+        "exact_words": 544,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 13485385,
+        "oracle_precision": {
+          "1280": 544
+        },
+        "peaks": {
+          "cost": 22556,
+          "mult": 423,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 957
+        },
+        "signed_proof": 544,
+        "truth": {
+          "POSSIBLE": 544
+        },
+        "worst_nonzero": {
+          "id": "break01",
+          "q": [
+            3,
+            1
+          ],
+          "relative_error_upper_1e210": 3193584528642113472975963088317425585472729351531640451808059893488449582400490016160787986666895244609955699594436637913264835974292930129659351747865841555363436596241078149690567960706615267658430372098947
+        }
+      }
+    },
+    "break02": {
+      "preparation": {
+        "active": true,
+        "bytes": 4160,
+        "mult": 0,
+        "packet_sha256": "6563704f220b7e486e5fae4b8d94cdf9b58adc4dd5d423d1d258f40b6939a7dc",
+        "raw_bytes": 20480,
+        "records": 9,
+        "setup": 29459,
+        "setup_ops": {
+          "Add": 10240,
+          "Compare": 14099,
+          "abs": 5120
+        },
+        "width": 8,
+        "wire_sha256": "ba7370e3961ed51a7514f8d10b5b539941c2a16e93ded7eed603b824312e2095"
+      },
+      "statistics": {
+        "cap_stops": 0,
+        "checked_accurate": 527,
+        "count": 544,
+        "credits": 9474594,
+        "decision": {
+          "IMPOSSIBLE": 17,
+          "YES": 527
+        },
+        "exact_words": 527,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 13232750,
+        "oracle_precision": {
+          "1280": 544
+        },
+        "peaks": {
+          "cost": 20480,
+          "mult": 426,
+          "rom_read": 28016,
+          "visits": 9,
+          "width": 958
+        },
+        "signed_proof": 527,
+        "truth": {
+          "IMPOSSIBLE": 17,
+          "POSSIBLE": 527
+        },
+        "worst_nonzero": {
+          "id": "break02",
+          "q": [
+            2,
+            -1
+          ],
+          "relative_error_upper_1e210": 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999990794606755749781808710872374126870034623285652710910023043
+        }
+      }
+    },
+    "break03": {
+      "preparation": {
+        "active": true,
+        "bytes": 4160,
+        "mult": 0,
+        "packet_sha256": "df037690e4772fa38bfd1be5846ed4e097a1f8b297a0cfddb902fd12739dd384",
+        "raw_bytes": 20480,
+        "records": 9,
+        "setup": 28754,
+        "setup_ops": {
+          "Add": 10240,
+          "Compare": 13394,
+          "abs": 5120
+        },
+        "width": 8,
+        "wire_sha256": "8c02b64d0ec284d3f4f0d6d3f88653a3dca653a548f072d22a048d7de953857c"
+      },
+      "statistics": {
+        "cap_stops": 0,
+        "checked_accurate": 528,
+        "count": 544,
+        "credits": 9475771,
+        "decision": {
+          "IMPOSSIBLE": 16,
+          "YES": 528
+        },
+        "exact_words": 528,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 13236826,
+        "oracle_precision": {
+          "1280": 544
+        },
+        "peaks": {
+          "cost": 20480,
+          "mult": 426,
+          "rom_read": 28016,
+          "visits": 9,
+          "width": 957
+        },
+        "signed_proof": 528,
+        "truth": {
+          "IMPOSSIBLE": 16,
+          "POSSIBLE": 528
+        },
+        "worst_nonzero": {
+          "id": "break03",
+          "q": [
+            1,
+            1
+          ],
+          "relative_error_upper_1e210": 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999992626976670520929321941104187009586903234571734918396572447
+        }
+      }
+    },
+    "break05": {
+      "preparation": {
+        "active": true,
+        "bytes": 4672,
+        "mult": 0,
+        "packet_sha256": "ebd7c31669755afb5123d9908aad02704e39b2459b6c247363033cf904bf5a8b",
+        "raw_bytes": 20480,
+        "records": 10,
+        "setup": 29202,
+        "setup_ops": {
+          "Add": 10240,
+          "Compare": 13842,
+          "abs": 5120
+        },
+        "width": 8,
+        "wire_sha256": "cac954746d78dda4a6cfd5f0fe36390d5b46df46ed05734b3aabc2835b0ab5e1"
+      },
+      "statistics": {
+        "cap_stops": 0,
+        "checked_accurate": 523,
+        "count": 544,
+        "credits": 10422912,
+        "decision": {
+          "IMPOSSIBLE": 21,
+          "YES": 523
+        },
+        "exact_words": 523,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 13495855,
+        "oracle_precision": {
+          "1280": 544
+        },
+        "peaks": {
+          "cost": 22562,
+          "mult": 425,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 957
+        },
+        "signed_proof": 523,
+        "truth": {
+          "IMPOSSIBLE": 21,
+          "POSSIBLE": 523
+        },
+        "worst_nonzero": {
+          "id": "break05",
+          "q": [
+            13,
+            -1
+          ],
+          "relative_error_upper_1e210": 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999993592242238616977837157787971040676549357235695926291482002
+        }
+      }
+    },
+    "break07": {
+      "preparation": {
+        "active": true,
+        "bytes": 4672,
+        "mult": 0,
+        "packet_sha256": "7da89923f4ee6599afc98a7789a9428fb88e891708281d200bee5023361b83d8",
+        "raw_bytes": 20480,
+        "records": 10,
+        "setup": 28582,
+        "setup_ops": {
+          "Add": 10240,
+          "Compare": 13222,
+          "abs": 5120
+        },
+        "width": 9,
+        "wire_sha256": "5cbe2d4b145a5cbea9476099b1c1829b36926cf857a2ab5f67e05c6680d706e7"
+      },
+      "statistics": {
+        "cap_stops": 0,
+        "checked_accurate": 544,
+        "count": 544,
+        "credits": 10417333,
+        "decision": {
+          "YES": 544
+        },
+        "exact_words": 544,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 13497320,
+        "oracle_precision": {
+          "1280": 544
+        },
+        "peaks": {
+          "cost": 22552,
+          "mult": 423,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 958
+        },
+        "signed_proof": 544,
+        "truth": {
+          "POSSIBLE": 544
+        },
+        "worst_nonzero": {
+          "id": "break07",
+          "q": [
+            10,
+            -4
+          ],
+          "relative_error_upper_1e210": 3308190737139745754541419362961122334818450857846116269982340960824706985951123139573727106656741031271752608813826115653446781600353822398789103996616661249615666861820390670150292835712444057922390526915702
+        }
+      }
+    },
+    "break12": {
+      "preparation": {
+        "active": true,
+        "bytes": 4672,
+        "mult": 0,
+        "packet_sha256": "cebb4cebe8d35d22d6efdcac831dcb182374f3696bda447dccba18461956f460",
+        "raw_bytes": 20480,
+        "records": 10,
+        "setup": 28510,
+        "setup_ops": {
+          "Add": 10240,
+          "Compare": 13150,
+          "abs": 5120
+        },
+        "width": 8,
+        "wire_sha256": "9c7353b85d8bf15969f86db6157f5551bd34732c721c90f2d9c2600875f66797"
+      },
+      "statistics": {
+        "cap_stops": 0,
+        "checked_accurate": 526,
+        "count": 544,
+        "credits": 10423851,
+        "decision": {
+          "IMPOSSIBLE": 18,
+          "YES": 526
+        },
+        "exact_words": 526,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 13500673,
+        "oracle_precision": {
+          "1280": 544
+        },
+        "peaks": {
+          "cost": 22558,
+          "mult": 426,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 957
+        },
+        "signed_proof": 526,
+        "truth": {
+          "IMPOSSIBLE": 18,
+          "POSSIBLE": 526
+        },
+        "worst_nonzero": {
+          "id": "break12",
+          "q": [
+            -2,
+            1
+          ],
+          "relative_error_upper_1e210": 99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999994368004796181531990746914582456734619335697483729580000204
+        }
+      }
+    },
+    "break15": {
+      "preparation": {
+        "active": true,
+        "bytes": 4672,
+        "mult": 0,
+        "packet_sha256": "5713d61ea052cb10e8482405e5cedee6aa3aa3fdda8c7e17300836b27533fb1a",
+        "raw_bytes": 20480,
+        "records": 10,
+        "setup": 28847,
+        "setup_ops": {
+          "Add": 10240,
+          "Compare": 13487,
+          "abs": 5120
+        },
+        "width": 9,
+        "wire_sha256": "b052d69801ea846c1ef7fecb051b9d8e38f2250e616283525638ede42f3a0212"
+      },
+      "statistics": {
+        "cap_stops": 0,
+        "checked_accurate": 544,
+        "count": 544,
+        "credits": 10411740,
+        "decision": {
+          "YES": 544
+        },
+        "exact_words": 544,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 13515809,
+        "oracle_precision": {
+          "1280": 544
+        },
+        "peaks": {
+          "cost": 22554,
+          "mult": 423,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 958
+        },
+        "signed_proof": 544,
+        "truth": {
+          "POSSIBLE": 544
+        },
+        "worst_nonzero": {
+          "id": "break15",
+          "q": [
+            5,
+            -3
+          ],
+          "relative_error_upper_1e210": 3217211882317962699909949354636875515653465587357578463839038786511693293743332925552490641064047574424920272250561769543083287280863131106523779265616146309840858572296484089920832392995002024953564333110621
+        }
+      }
+    },
+    "break20": {
+      "preparation": {
+        "active": true,
+        "bytes": 4672,
+        "mult": 0,
+        "packet_sha256": "3cde3263901e829681c1c1ff9f86f5bc20498612d802427a73689f5e0c0cae1e",
+        "raw_bytes": 20480,
+        "records": 10,
+        "setup": 28828,
+        "setup_ops": {
+          "Add": 10240,
+          "Compare": 13468,
+          "abs": 5120
+        },
+        "width": 9,
+        "wire_sha256": "7a8861fad3c1ae8c03379de64cdd664f22101bf586ca28f976a5792731ed4e8d"
+      },
+      "statistics": {
+        "cap_stops": 0,
+        "checked_accurate": 544,
+        "count": 544,
+        "credits": 10409316,
+        "decision": {
+          "YES": 544
+        },
+        "exact_words": 544,
+        "held": {},
+        "issue_rows": 0,
+        "logical_reads": 13481727,
+        "oracle_precision": {
+          "1280": 544
+        },
+        "peaks": {
+          "cost": 22552,
+          "mult": 423,
+          "rom_read": 28016,
+          "visits": 10,
+          "width": 957
+        },
+        "signed_proof": 544,
+        "truth": {
+          "POSSIBLE": 544
+        },
+        "worst_nonzero": {
+          "id": "break20",
+          "q": [
+            4,
+            -1
+          ],
+          "relative_error_upper_1e210": 3193584528642113472975963088317425585472729351531640451808059893488449582400490016160787986666895244609955699594436637913264835974292930129659351747867177635791747285329487045465956063471228209923730585213937
+        }
+      }
+    }
+  }
+}

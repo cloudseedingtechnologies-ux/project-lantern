@@ -1,0 +1,1490 @@
+{
+  "cross_gpu_parity": {
+    "verify_orig_176_plus_10k": {
+      "bit_exact_match": true,
+      "jag_viol": {
+        "violations_f64": 0,
+        "violations_bf16": 0,
+        "cpu_gpu_mismatch": 0,
+        "radius_debt_sum_f64": {
+          "M0_Orig": 81985.7963582,
+          "M1_UnwMed": 24358.9446754,
+          "M2a_Bitonic": 24358.9446754,
+          "M2b_Ballot32": 24358.9446754,
+          "M3_AstraMean": 24518.6658402,
+          "M4a_S8": 25076.9216214,
+          "M4b_S16": 24765.7758732,
+          "M4c_S32": 24458.7385797,
+          "M4d_RegMed4": 24399.4330109
+        },
+        "radius_debt_sum_bf16": {
+          "M0_Orig": 81985.149386,
+          "M1_UnwMed": 24402.1425565,
+          "M2a_Bitonic": 24402.0466401,
+          "M2b_Ballot32": 24402.0466401,
+          "M3_AstraMean": 24559.4374749,
+          "M4a_S8": 25118.7314768,
+          "M4b_S16": 24807.9194784,
+          "M4c_S32": 24501.5848265,
+          "M4d_RegMed4": 24442.7889563
+        }
+      },
+      "cth_viol": {
+        "violations_f64": 0,
+        "violations_bf16": 0,
+        "cpu_gpu_mismatch": 0,
+        "radius_debt_sum_f64": {
+          "M0_Orig": 81985.7963582,
+          "M1_UnwMed": 24358.9446754,
+          "M2a_Bitonic": 24358.9446754,
+          "M2b_Ballot32": 24358.9446754,
+          "M3_AstraMean": 24518.6658402,
+          "M4a_S8": 25076.9216214,
+          "M4b_S16": 24765.7758732,
+          "M4c_S32": 24458.7385797,
+          "M4d_RegMed4": 24399.4330109
+        },
+        "radius_debt_sum_bf16": {
+          "M0_Orig": 81985.149386,
+          "M1_UnwMed": 24402.1425565,
+          "M2a_Bitonic": 24402.0466401,
+          "M2b_Ballot32": 24402.0466401,
+          "M3_AstraMean": 24559.4374749,
+          "M4a_S8": 25118.7314768,
+          "M4b_S16": 24807.9194784,
+          "M4c_S32": 24501.5848265,
+          "M4d_RegMed4": 24442.7889563
+        }
+      }
+    },
+    "verify_trueQ_shadow4_176": {
+      "bit_exact_match": true,
+      "jag_viol": {
+        "violations_f64": 0,
+        "violations_bf16": 0,
+        "cpu_gpu_mismatch": 0,
+        "radius_debt_sum_f64": {
+          "M0_Orig": 11123.4227609,
+          "M1_UnwMed": 10691.902957,
+          "M2a_Bitonic": 10691.902957,
+          "M2b_Ballot32": 10691.902957,
+          "M3_AstraMean": 10774.6049886,
+          "M4a_S8": 10744.377416,
+          "M4b_S16": 10706.2001415,
+          "M4c_S32": 10698.5782366,
+          "M4d_RegMed4": 10697.7079111
+        },
+        "radius_debt_sum_bf16": {
+          "M0_Orig": 11122.2309836,
+          "M1_UnwMed": 10691.2029828,
+          "M2a_Bitonic": 10691.1952231,
+          "M2b_Ballot32": 10691.1952231,
+          "M3_AstraMean": 10773.77795,
+          "M4a_S8": 10743.5789339,
+          "M4b_S16": 10705.476285,
+          "M4c_S32": 10697.865999,
+          "M4d_RegMed4": 10697.0763468
+        }
+      },
+      "cth_viol": {
+        "violations_f64": 0,
+        "violations_bf16": 0,
+        "cpu_gpu_mismatch": 0,
+        "radius_debt_sum_f64": {
+          "M0_Orig": 11123.4227609,
+          "M1_UnwMed": 10691.902957,
+          "M2a_Bitonic": 10691.902957,
+          "M2b_Ballot32": 10691.902957,
+          "M3_AstraMean": 10774.6049886,
+          "M4a_S8": 10744.377416,
+          "M4b_S16": 10706.2001415,
+          "M4c_S32": 10698.5782366,
+          "M4d_RegMed4": 10697.7079111
+        },
+        "radius_debt_sum_bf16": {
+          "M0_Orig": 11122.2309836,
+          "M1_UnwMed": 10691.2029828,
+          "M2a_Bitonic": 10691.1952231,
+          "M2b_Ballot32": 10691.1952231,
+          "M3_AstraMean": 10773.77795,
+          "M4a_S8": 10743.5789339,
+          "M4b_S16": 10705.476285,
+          "M4c_S32": 10697.865999,
+          "M4d_RegMed4": 10697.0763468
+        }
+      }
+    },
+    "verify_trueQ_exactk_176": {
+      "bit_exact_match": true,
+      "jag_viol": {
+        "violations_f64": 0,
+        "violations_bf16": 0,
+        "cpu_gpu_mismatch": 0,
+        "radius_debt_sum_f64": {
+          "M0_Orig": 2432.39359046,
+          "M1_UnwMed": 2067.87031292,
+          "M2a_Bitonic": 2067.87031292,
+          "M2b_Ballot32": 2067.87031292,
+          "M3_AstraMean": 2118.35273843,
+          "M4a_S8": 2109.08735618,
+          "M4b_S16": 2078.0049877,
+          "M4c_S32": 2073.34323776,
+          "M4d_RegMed4": 2071.34254872
+        },
+        "radius_debt_sum_bf16": {
+          "M0_Orig": 2432.17028931,
+          "M1_UnwMed": 2068.00724654,
+          "M2a_Bitonic": 2068.00510166,
+          "M2b_Ballot32": 2068.00510166,
+          "M3_AstraMean": 2118.43354425,
+          "M4a_S8": 2109.17449765,
+          "M4b_S16": 2078.12324075,
+          "M4c_S32": 2073.47570357,
+          "M4d_RegMed4": 2071.51232236
+        }
+      },
+      "cth_viol": {
+        "violations_f64": 0,
+        "violations_bf16": 0,
+        "cpu_gpu_mismatch": 0,
+        "radius_debt_sum_f64": {
+          "M0_Orig": 2432.39359046,
+          "M1_UnwMed": 2067.87031292,
+          "M2a_Bitonic": 2067.87031292,
+          "M2b_Ballot32": 2067.87031292,
+          "M3_AstraMean": 2118.35273843,
+          "M4a_S8": 2109.08735618,
+          "M4b_S16": 2078.0049877,
+          "M4c_S32": 2073.34323776,
+          "M4d_RegMed4": 2071.34254872
+        },
+        "radius_debt_sum_bf16": {
+          "M0_Orig": 2432.17028931,
+          "M1_UnwMed": 2068.00724654,
+          "M2a_Bitonic": 2068.00510166,
+          "M2b_Ballot32": 2068.00510166,
+          "M3_AstraMean": 2118.43354425,
+          "M4a_S8": 2109.17449765,
+          "M4b_S16": 2078.12324075,
+          "M4c_S32": 2073.47570357,
+          "M4d_RegMed4": 2071.51232236
+        }
+      }
+    },
+    "track_c_17_suites_exact_match": true,
+    "track_c_suite_mismatches": 0,
+    "track_a_shared_seed_debt_mismatches": 0,
+    "cth_f32_below_f64_opt_total": 0
+  },
+  "per_gpu_128K_B256": {
+    "node-b_rtx3090_3seed": {
+      "F64_M0_Orig": {
+        "prec": "FP64",
+        "p50_us": 1012.99,
+        "p99_us": 1040.73,
+        "mpages_s": 258.81,
+        "eff_gbps": 536.5,
+        "debt_vs_M0": 1.0
+      },
+      "F64_M3_Pure": {
+        "prec": "FP64",
+        "p50_us": 3164.84,
+        "p99_us": 3782.7,
+        "mpages_s": 82.83,
+        "eff_gbps": 171.7,
+        "debt_vs_M0": 0.6914
+      },
+      "F64_M3_WithLB": {
+        "prec": "FP64",
+        "p50_us": 5095.37,
+        "p99_us": 5772.12,
+        "mpages_s": 51.5,
+        "eff_gbps": 106.8,
+        "debt_vs_M0": 0.6914
+      },
+      "F64_M4a_S8": {
+        "prec": "FP64",
+        "p50_us": 2978.57,
+        "p99_us": 3553.92,
+        "mpages_s": 88.01,
+        "eff_gbps": 182.4,
+        "debt_vs_M0": 0.6567
+      },
+      "F64_M4b_S16": {
+        "prec": "FP64",
+        "p50_us": 3231.74,
+        "p99_us": 3709.88,
+        "mpages_s": 81.12,
+        "eff_gbps": 168.2,
+        "debt_vs_M0": 0.6484
+      },
+      "F64_M4c_S32": {
+        "prec": "FP64",
+        "p50_us": 3542.36,
+        "p99_us": 4046.51,
+        "mpages_s": 74.0,
+        "eff_gbps": 153.4,
+        "debt_vs_M0": 0.6438
+      },
+      "F64_M4d_RegMed4": {
+        "prec": "FP64",
+        "p50_us": 4044.8,
+        "p99_us": 4567.91,
+        "mpages_s": 64.81,
+        "eff_gbps": 134.4,
+        "debt_vs_M0": 0.6413
+      },
+      "F64_M2b_Ballot32": {
+        "prec": "FP64",
+        "p50_us": 2993.21,
+        "p99_us": 3410.94,
+        "mpages_s": 87.58,
+        "eff_gbps": 181.6,
+        "debt_vs_M0": 0.6402
+      },
+      "F64_M2a_F32Piv": {
+        "prec": "FP64",
+        "p50_us": 3038.9,
+        "p99_us": 3570.42,
+        "mpages_s": 86.26,
+        "eff_gbps": 178.8,
+        "debt_vs_M0": 0.6402
+      },
+      "F64_M2a_Bitonic": {
+        "prec": "FP64",
+        "p50_us": 7787.75,
+        "p99_us": 8540.84,
+        "mpages_s": 33.66,
+        "eff_gbps": 69.8,
+        "debt_vs_M0": 0.6402
+      },
+      "F32_M0_Orig": {
+        "prec": "FP32_RU",
+        "p50_us": 313.34,
+        "p99_us": 329.05,
+        "mpages_s": 836.6,
+        "eff_gbps": 867.6,
+        "debt_vs_M0": 1.0
+      },
+      "F32_M3_Pure": {
+        "prec": "FP32_RU",
+        "p50_us": 313.93,
+        "p99_us": 332.46,
+        "mpages_s": 835.04,
+        "eff_gbps": 865.9,
+        "debt_vs_M0": 0.6914
+      },
+      "F32_M4a_S8": {
+        "prec": "FP32_RU",
+        "p50_us": 484.93,
+        "p99_us": 492.53,
+        "mpages_s": 540.59,
+        "eff_gbps": 560.6,
+        "debt_vs_M0": 0.6567
+      },
+      "F32_M4b_S16": {
+        "prec": "FP32_RU",
+        "p50_us": 482.61,
+        "p99_us": 491.17,
+        "mpages_s": 543.18,
+        "eff_gbps": 563.3,
+        "debt_vs_M0": 0.6484
+      },
+      "F32_M4c_S32": {
+        "prec": "FP32_RU",
+        "p50_us": 484.07,
+        "p99_us": 498.35,
+        "mpages_s": 541.54,
+        "eff_gbps": 561.6,
+        "debt_vs_M0": 0.6438
+      },
+      "F32_M4d_RegMed4": {
+        "prec": "FP32_RU",
+        "p50_us": 485.38,
+        "p99_us": 494.25,
+        "mpages_s": 540.09,
+        "eff_gbps": 560.1,
+        "debt_vs_M0": 0.6413
+      },
+      "F32_M2b_Ballot32": {
+        "prec": "FP32_RU",
+        "p50_us": 560.13,
+        "p99_us": 583.95,
+        "mpages_s": 468.02,
+        "eff_gbps": 485.3,
+        "debt_vs_M0": 0.6402
+      },
+      "F32_M2a_Bitonic": {
+        "prec": "FP32_RU",
+        "p50_us": 526.26,
+        "p99_us": 531.8,
+        "mpages_s": 498.13,
+        "eff_gbps": 516.6,
+        "debt_vs_M0": 0.6402
+      }
+    },
+    "node-a_rtx3080ti_3disjoint_seed": {
+      "F64_M0_Orig": {
+        "prec": "FP64",
+        "p50_us": 1025.31,
+        "p99_us": 1037.25,
+        "mpages_s": 255.7,
+        "eff_gbps": 530.1,
+        "debt_vs_M0": 1.0
+      },
+      "F64_M3_Pure": {
+        "prec": "FP64",
+        "p50_us": 3144.67,
+        "p99_us": 3153.14,
+        "mpages_s": 83.36,
+        "eff_gbps": 172.8,
+        "debt_vs_M0": 0.6914
+      },
+      "F64_M3_WithLB": {
+        "prec": "FP64",
+        "p50_us": 4861.15,
+        "p99_us": 4861.95,
+        "mpages_s": 53.93,
+        "eff_gbps": 111.8,
+        "debt_vs_M0": 0.6914
+      },
+      "F64_M4a_S8": {
+        "prec": "FP64",
+        "p50_us": 2959.69,
+        "p99_us": 2961.01,
+        "mpages_s": 88.57,
+        "eff_gbps": 183.6,
+        "debt_vs_M0": 0.6567
+      },
+      "F64_M4b_S16": {
+        "prec": "FP64",
+        "p50_us": 3210.92,
+        "p99_us": 3211.85,
+        "mpages_s": 81.64,
+        "eff_gbps": 169.2,
+        "debt_vs_M0": 0.6484
+      },
+      "F64_M4c_S32": {
+        "prec": "FP64",
+        "p50_us": 3521.41,
+        "p99_us": 3522.46,
+        "mpages_s": 74.44,
+        "eff_gbps": 154.3,
+        "debt_vs_M0": 0.6438
+      },
+      "F64_M4d_RegMed4": {
+        "prec": "FP64",
+        "p50_us": 4019.06,
+        "p99_us": 4019.79,
+        "mpages_s": 65.23,
+        "eff_gbps": 135.2,
+        "debt_vs_M0": 0.6414
+      },
+      "F64_M2b_Ballot32": {
+        "prec": "FP64",
+        "p50_us": 2973.9,
+        "p99_us": 2974.7,
+        "mpages_s": 88.15,
+        "eff_gbps": 182.7,
+        "debt_vs_M0": 0.6403
+      },
+      "F64_M2a_F32Piv": {
+        "prec": "FP64",
+        "p50_us": 3018.75,
+        "p99_us": 3019.78,
+        "mpages_s": 86.84,
+        "eff_gbps": 180.0,
+        "debt_vs_M0": 0.6403
+      },
+      "F64_M2a_Bitonic": {
+        "prec": "FP64",
+        "p50_us": 7443.84,
+        "p99_us": 7445.56,
+        "mpages_s": 35.22,
+        "eff_gbps": 73.0,
+        "debt_vs_M0": 0.6403
+      },
+      "F32_M0_Orig": {
+        "prec": "FP32_RU",
+        "p50_us": 321.54,
+        "p99_us": 325.97,
+        "mpages_s": 815.29,
+        "eff_gbps": 845.5,
+        "debt_vs_M0": 1.0
+      },
+      "F32_M3_Pure": {
+        "prec": "FP32_RU",
+        "p50_us": 321.54,
+        "p99_us": 326.76,
+        "mpages_s": 815.29,
+        "eff_gbps": 845.5,
+        "debt_vs_M0": 0.6914
+      },
+      "F32_M4a_S8": {
+        "prec": "FP32_RU",
+        "p50_us": 476.29,
+        "p99_us": 482.69,
+        "mpages_s": 550.42,
+        "eff_gbps": 570.8,
+        "debt_vs_M0": 0.6567
+      },
+      "F32_M4b_S16": {
+        "prec": "FP32_RU",
+        "p50_us": 479.79,
+        "p99_us": 480.48,
+        "mpages_s": 546.38,
+        "eff_gbps": 566.6,
+        "debt_vs_M0": 0.6484
+      },
+      "F32_M4c_S32": {
+        "prec": "FP32_RU",
+        "p50_us": 482.65,
+        "p99_us": 484.62,
+        "mpages_s": 543.14,
+        "eff_gbps": 563.2,
+        "debt_vs_M0": 0.6438
+      },
+      "F32_M4d_RegMed4": {
+        "prec": "FP32_RU",
+        "p50_us": 483.66,
+        "p99_us": 484.5,
+        "mpages_s": 542.01,
+        "eff_gbps": 562.1,
+        "debt_vs_M0": 0.6414
+      },
+      "F32_M2b_Ballot32": {
+        "prec": "FP32_RU",
+        "p50_us": 563.81,
+        "p99_us": 574.11,
+        "mpages_s": 465.01,
+        "eff_gbps": 482.2,
+        "debt_vs_M0": 0.6403
+      },
+      "F32_M2a_Bitonic": {
+        "prec": "FP32_RU",
+        "p50_us": 530.04,
+        "p99_us": 531.02,
+        "mpages_s": 494.59,
+        "eff_gbps": 512.9,
+        "debt_vs_M0": 0.6403
+      }
+    }
+  },
+  "per_gpu_32K_B64": {
+    "node-b_rtx3090_3seed": {
+      "F64_M0_Orig": {
+        "prec": "FP64",
+        "p50_us": 65.45,
+        "p99_us": 68.95,
+        "mpages_s": 250.33,
+        "eff_gbps": 518.9,
+        "debt_vs_M0": 1.0
+      },
+      "F64_M3_Pure": {
+        "prec": "FP64",
+        "p50_us": 201.96,
+        "p99_us": 202.49,
+        "mpages_s": 81.13,
+        "eff_gbps": 168.2,
+        "debt_vs_M0": 0.692
+      },
+      "F64_M3_WithLB": {
+        "prec": "FP64",
+        "p50_us": 309.59,
+        "p99_us": 311.04,
+        "mpages_s": 52.92,
+        "eff_gbps": 109.7,
+        "debt_vs_M0": 0.692
+      },
+      "F64_M4a_S8": {
+        "prec": "FP64",
+        "p50_us": 190.09,
+        "p99_us": 254.95,
+        "mpages_s": 86.19,
+        "eff_gbps": 178.7,
+        "debt_vs_M0": 0.6572
+      },
+      "F64_M4b_S16": {
+        "prec": "FP64",
+        "p50_us": 206.09,
+        "p99_us": 208.23,
+        "mpages_s": 79.5,
+        "eff_gbps": 164.8,
+        "debt_vs_M0": 0.6488
+      },
+      "F64_M4c_S32": {
+        "prec": "FP64",
+        "p50_us": 225.61,
+        "p99_us": 227.03,
+        "mpages_s": 72.62,
+        "eff_gbps": 150.5,
+        "debt_vs_M0": 0.6442
+      },
+      "F64_M4d_RegMed4": {
+        "prec": "FP64",
+        "p50_us": 256.42,
+        "p99_us": 257.37,
+        "mpages_s": 63.9,
+        "eff_gbps": 132.5,
+        "debt_vs_M0": 0.6418
+      },
+      "F64_M2b_Ballot32": {
+        "prec": "FP64",
+        "p50_us": 192.05,
+        "p99_us": 193.88,
+        "mpages_s": 85.31,
+        "eff_gbps": 176.9,
+        "debt_vs_M0": 0.6407
+      },
+      "F64_M2a_F32Piv": {
+        "prec": "FP64",
+        "p50_us": 194.27,
+        "p99_us": 195.24,
+        "mpages_s": 84.34,
+        "eff_gbps": 174.8,
+        "debt_vs_M0": 0.6407
+      },
+      "F64_M2a_Bitonic": {
+        "prec": "FP64",
+        "p50_us": 471.81,
+        "p99_us": 473.69,
+        "mpages_s": 34.73,
+        "eff_gbps": 72.0,
+        "debt_vs_M0": 0.6407
+      },
+      "F32_M0_Orig": {
+        "prec": "FP32_RU",
+        "p50_us": 23.37,
+        "p99_us": 24.58,
+        "mpages_s": 701.05,
+        "eff_gbps": 727.0,
+        "debt_vs_M0": 1.0
+      },
+      "F32_M3_Pure": {
+        "prec": "FP32_RU",
+        "p50_us": 23.55,
+        "p99_us": 24.55,
+        "mpages_s": 695.65,
+        "eff_gbps": 721.4,
+        "debt_vs_M0": 0.692
+      },
+      "F32_M4a_S8": {
+        "prec": "FP32_RU",
+        "p50_us": 33.79,
+        "p99_us": 36.17,
+        "mpages_s": 484.85,
+        "eff_gbps": 502.8,
+        "debt_vs_M0": 0.6572
+      },
+      "F32_M4b_S16": {
+        "prec": "FP32_RU",
+        "p50_us": 34.02,
+        "p99_us": 186.26,
+        "mpages_s": 481.7,
+        "eff_gbps": 499.5,
+        "debt_vs_M0": 0.6488
+      },
+      "F32_M4c_S32": {
+        "prec": "FP32_RU",
+        "p50_us": 34.3,
+        "p99_us": 41.29,
+        "mpages_s": 477.67,
+        "eff_gbps": 495.3,
+        "debt_vs_M0": 0.6442
+      },
+      "F32_M4d_RegMed4": {
+        "prec": "FP32_RU",
+        "p50_us": 33.79,
+        "p99_us": 35.16,
+        "mpages_s": 484.85,
+        "eff_gbps": 502.8,
+        "debt_vs_M0": 0.6418
+      },
+      "F32_M2b_Ballot32": {
+        "prec": "FP32_RU",
+        "p50_us": 41.43,
+        "p99_us": 45.74,
+        "mpages_s": 395.49,
+        "eff_gbps": 410.1,
+        "debt_vs_M0": 0.6407
+      },
+      "F32_M2a_Bitonic": {
+        "prec": "FP32_RU",
+        "p50_us": 35.84,
+        "p99_us": 42.62,
+        "mpages_s": 457.14,
+        "eff_gbps": 474.1,
+        "debt_vs_M0": 0.6407
+      }
+    },
+    "node-a_rtx3080ti_3disjoint_seed": {
+      "F64_M0_Orig": {
+        "prec": "FP64",
+        "p50_us": 65.46,
+        "p99_us": 66.12,
+        "mpages_s": 250.29,
+        "eff_gbps": 518.8,
+        "debt_vs_M0": 1.0
+      },
+      "F64_M3_Pure": {
+        "prec": "FP64",
+        "p50_us": 203.68,
+        "p99_us": 204.12,
+        "mpages_s": 80.44,
+        "eff_gbps": 166.8,
+        "debt_vs_M0": 0.6916
+      },
+      "F64_M3_WithLB": {
+        "prec": "FP64",
+        "p50_us": 313.13,
+        "p99_us": 314.14,
+        "mpages_s": 52.32,
+        "eff_gbps": 108.5,
+        "debt_vs_M0": 0.6916
+      },
+      "F64_M4a_S8": {
+        "prec": "FP64",
+        "p50_us": 191.83,
+        "p99_us": 192.61,
+        "mpages_s": 85.41,
+        "eff_gbps": 177.1,
+        "debt_vs_M0": 0.6566
+      },
+      "F64_M4b_S16": {
+        "prec": "FP64",
+        "p50_us": 208.04,
+        "p99_us": 208.66,
+        "mpages_s": 78.75,
+        "eff_gbps": 163.3,
+        "debt_vs_M0": 0.6483
+      },
+      "F64_M4c_S32": {
+        "prec": "FP64",
+        "p50_us": 227.67,
+        "p99_us": 228.64,
+        "mpages_s": 71.97,
+        "eff_gbps": 149.2,
+        "debt_vs_M0": 0.6438
+      },
+      "F64_M4d_RegMed4": {
+        "prec": "FP64",
+        "p50_us": 259.36,
+        "p99_us": 268.22,
+        "mpages_s": 63.17,
+        "eff_gbps": 131.0,
+        "debt_vs_M0": 0.6413
+      },
+      "F64_M2b_Ballot32": {
+        "prec": "FP64",
+        "p50_us": 193.73,
+        "p99_us": 197.51,
+        "mpages_s": 84.57,
+        "eff_gbps": 175.3,
+        "debt_vs_M0": 0.6402
+      },
+      "F64_M2a_F32Piv": {
+        "prec": "FP64",
+        "p50_us": 196.19,
+        "p99_us": 196.84,
+        "mpages_s": 83.51,
+        "eff_gbps": 173.1,
+        "debt_vs_M0": 0.6402
+      },
+      "F64_M2a_Bitonic": {
+        "prec": "FP64",
+        "p50_us": 477.53,
+        "p99_us": 478.51,
+        "mpages_s": 34.31,
+        "eff_gbps": 71.1,
+        "debt_vs_M0": 0.6402
+      },
+      "F32_M0_Orig": {
+        "prec": "FP32_RU",
+        "p50_us": 23.49,
+        "p99_us": 24.18,
+        "mpages_s": 697.55,
+        "eff_gbps": 723.4,
+        "debt_vs_M0": 1.0
+      },
+      "F32_M3_Pure": {
+        "prec": "FP32_RU",
+        "p50_us": 23.55,
+        "p99_us": 24.5,
+        "mpages_s": 695.65,
+        "eff_gbps": 721.4,
+        "debt_vs_M0": 0.6916
+      },
+      "F32_M4a_S8": {
+        "prec": "FP32_RU",
+        "p50_us": 33.79,
+        "p99_us": 34.46,
+        "mpages_s": 484.85,
+        "eff_gbps": 502.8,
+        "debt_vs_M0": 0.6566
+      },
+      "F32_M4b_S16": {
+        "prec": "FP32_RU",
+        "p50_us": 33.79,
+        "p99_us": 34.75,
+        "mpages_s": 484.85,
+        "eff_gbps": 502.8,
+        "debt_vs_M0": 0.6483
+      },
+      "F32_M4c_S32": {
+        "prec": "FP32_RU",
+        "p50_us": 34.26,
+        "p99_us": 34.81,
+        "mpages_s": 478.25,
+        "eff_gbps": 495.9,
+        "debt_vs_M0": 0.6438
+      },
+      "F32_M4d_RegMed4": {
+        "prec": "FP32_RU",
+        "p50_us": 33.79,
+        "p99_us": 35.14,
+        "mpages_s": 484.85,
+        "eff_gbps": 502.8,
+        "debt_vs_M0": 0.6413
+      },
+      "F32_M2b_Ballot32": {
+        "prec": "FP32_RU",
+        "p50_us": 40.94,
+        "p99_us": 41.64,
+        "mpages_s": 400.21,
+        "eff_gbps": 415.0,
+        "debt_vs_M0": 0.6402
+      },
+      "F32_M2a_Bitonic": {
+        "prec": "FP32_RU",
+        "p50_us": 35.84,
+        "p99_us": 36.43,
+        "mpages_s": 457.14,
+        "eff_gbps": 474.1,
+        "debt_vs_M0": 0.6402
+      }
+    }
+  },
+  "per_gpu_32K_B1": {
+    "node-b_rtx3090_3seed": {
+      "F64_M0_Orig": {
+        "prec": "FP64",
+        "p50_us": 5.12,
+        "p99_us": 6.14,
+        "mpages_s": 50.0,
+        "eff_gbps": 103.7,
+        "debt_vs_M0": 1.0
+      },
+      "F64_M3_Pure": {
+        "prec": "FP64",
+        "p50_us": 11.14,
+        "p99_us": 13.56,
+        "mpages_s": 22.99,
+        "eff_gbps": 47.7,
+        "debt_vs_M0": 0.6918
+      },
+      "F64_M3_WithLB": {
+        "prec": "FP64",
+        "p50_us": 15.34,
+        "p99_us": 18.37,
+        "mpages_s": 16.69,
+        "eff_gbps": 34.6,
+        "debt_vs_M0": 0.6918
+      },
+      "F64_M4a_S8": {
+        "prec": "FP64",
+        "p50_us": 10.24,
+        "p99_us": 11.25,
+        "mpages_s": 25.0,
+        "eff_gbps": 51.8,
+        "debt_vs_M0": 0.6565
+      },
+      "F64_M4b_S16": {
+        "prec": "FP64",
+        "p50_us": 11.24,
+        "p99_us": 11.86,
+        "mpages_s": 22.77,
+        "eff_gbps": 47.2,
+        "debt_vs_M0": 0.6477
+      },
+      "F64_M4c_S32": {
+        "prec": "FP64",
+        "p50_us": 12.1,
+        "p99_us": 15.02,
+        "mpages_s": 21.17,
+        "eff_gbps": 43.9,
+        "debt_vs_M0": 0.6436
+      },
+      "F64_M4d_RegMed4": {
+        "prec": "FP64",
+        "p50_us": 13.28,
+        "p99_us": 13.31,
+        "mpages_s": 19.28,
+        "eff_gbps": 40.0,
+        "debt_vs_M0": 0.6411
+      },
+      "F64_M2b_Ballot32": {
+        "prec": "FP64",
+        "p50_us": 12.23,
+        "p99_us": 14.83,
+        "mpages_s": 20.92,
+        "eff_gbps": 43.4,
+        "debt_vs_M0": 0.64
+      },
+      "F64_M2a_F32Piv": {
+        "prec": "FP64",
+        "p50_us": 11.26,
+        "p99_us": 12.29,
+        "mpages_s": 22.73,
+        "eff_gbps": 47.1,
+        "debt_vs_M0": 0.64
+      },
+      "F64_M2a_Bitonic": {
+        "prec": "FP64",
+        "p50_us": 21.5,
+        "p99_us": 22.46,
+        "mpages_s": 11.9,
+        "eff_gbps": 24.7,
+        "debt_vs_M0": 0.64
+      },
+      "F32_M0_Orig": {
+        "prec": "FP32_RU",
+        "p50_us": 3.07,
+        "p99_us": 4.09,
+        "mpages_s": 83.33,
+        "eff_gbps": 86.4,
+        "debt_vs_M0": 1.0
+      },
+      "F32_M3_Pure": {
+        "prec": "FP32_RU",
+        "p50_us": 3.85,
+        "p99_us": 6.14,
+        "mpages_s": 66.5,
+        "eff_gbps": 69.0,
+        "debt_vs_M0": 0.6918
+      },
+      "F32_M4a_S8": {
+        "prec": "FP32_RU",
+        "p50_us": 5.01,
+        "p99_us": 5.35,
+        "mpages_s": 51.08,
+        "eff_gbps": 53.0,
+        "debt_vs_M0": 0.6565
+      },
+      "F32_M4b_S16": {
+        "prec": "FP32_RU",
+        "p50_us": 5.07,
+        "p99_us": 5.71,
+        "mpages_s": 50.53,
+        "eff_gbps": 52.4,
+        "debt_vs_M0": 0.6477
+      },
+      "F32_M4c_S32": {
+        "prec": "FP32_RU",
+        "p50_us": 5.1,
+        "p99_us": 5.61,
+        "mpages_s": 50.21,
+        "eff_gbps": 52.1,
+        "debt_vs_M0": 0.6436
+      },
+      "F32_M4d_RegMed4": {
+        "prec": "FP32_RU",
+        "p50_us": 5.11,
+        "p99_us": 5.51,
+        "mpages_s": 50.1,
+        "eff_gbps": 52.0,
+        "debt_vs_M0": 0.6411
+      },
+      "F32_M2b_Ballot32": {
+        "prec": "FP32_RU",
+        "p50_us": 7.1,
+        "p99_us": 7.51,
+        "mpages_s": 36.04,
+        "eff_gbps": 37.4,
+        "debt_vs_M0": 0.64
+      },
+      "F32_M2a_Bitonic": {
+        "prec": "FP32_RU",
+        "p50_us": 6.04,
+        "p99_us": 6.14,
+        "mpages_s": 42.4,
+        "eff_gbps": 44.0,
+        "debt_vs_M0": 0.64
+      }
+    },
+    "node-a_rtx3080ti_3disjoint_seed": {
+      "F64_M0_Orig": {
+        "prec": "FP64",
+        "p50_us": 5.12,
+        "p99_us": 6.05,
+        "mpages_s": 50.0,
+        "eff_gbps": 103.7,
+        "debt_vs_M0": 1.0
+      },
+      "F64_M3_Pure": {
+        "prec": "FP64",
+        "p50_us": 10.33,
+        "p99_us": 11.26,
+        "mpages_s": 24.8,
+        "eff_gbps": 51.4,
+        "debt_vs_M0": 0.6939
+      },
+      "F64_M3_WithLB": {
+        "prec": "FP64",
+        "p50_us": 14.55,
+        "p99_us": 23.21,
+        "mpages_s": 17.6,
+        "eff_gbps": 36.5,
+        "debt_vs_M0": 0.6939
+      },
+      "F64_M4a_S8": {
+        "prec": "FP64",
+        "p50_us": 10.23,
+        "p99_us": 10.66,
+        "mpages_s": 25.03,
+        "eff_gbps": 51.9,
+        "debt_vs_M0": 0.6573
+      },
+      "F64_M4b_S16": {
+        "prec": "FP64",
+        "p50_us": 10.5,
+        "p99_us": 11.26,
+        "mpages_s": 24.41,
+        "eff_gbps": 50.6,
+        "debt_vs_M0": 0.651
+      },
+      "F64_M4c_S32": {
+        "prec": "FP64",
+        "p50_us": 11.26,
+        "p99_us": 12.26,
+        "mpages_s": 22.73,
+        "eff_gbps": 47.1,
+        "debt_vs_M0": 0.6455
+      },
+      "F64_M4d_RegMed4": {
+        "prec": "FP64",
+        "p50_us": 12.5,
+        "p99_us": 13.31,
+        "mpages_s": 20.49,
+        "eff_gbps": 42.5,
+        "debt_vs_M0": 0.6432
+      },
+      "F64_M2b_Ballot32": {
+        "prec": "FP64",
+        "p50_us": 11.7,
+        "p99_us": 13.96,
+        "mpages_s": 21.89,
+        "eff_gbps": 45.4,
+        "debt_vs_M0": 0.6421
+      },
+      "F64_M2a_F32Piv": {
+        "prec": "FP64",
+        "p50_us": 11.26,
+        "p99_us": 11.77,
+        "mpages_s": 22.73,
+        "eff_gbps": 47.1,
+        "debt_vs_M0": 0.6421
+      },
+      "F64_M2a_Bitonic": {
+        "prec": "FP64",
+        "p50_us": 21.12,
+        "p99_us": 21.89,
+        "mpages_s": 12.12,
+        "eff_gbps": 25.1,
+        "debt_vs_M0": 0.6421
+      },
+      "F32_M0_Orig": {
+        "prec": "FP32_RU",
+        "p50_us": 3.07,
+        "p99_us": 3.83,
+        "mpages_s": 83.33,
+        "eff_gbps": 86.4,
+        "debt_vs_M0": 1.0
+      },
+      "F32_M3_Pure": {
+        "prec": "FP32_RU",
+        "p50_us": 3.21,
+        "p99_us": 4.1,
+        "mpages_s": 79.81,
+        "eff_gbps": 82.8,
+        "debt_vs_M0": 0.6939
+      },
+      "F32_M4a_S8": {
+        "prec": "FP32_RU",
+        "p50_us": 4.75,
+        "p99_us": 5.46,
+        "mpages_s": 53.94,
+        "eff_gbps": 55.9,
+        "debt_vs_M0": 0.6573
+      },
+      "F32_M4b_S16": {
+        "prec": "FP32_RU",
+        "p50_us": 4.63,
+        "p99_us": 5.12,
+        "mpages_s": 55.4,
+        "eff_gbps": 57.5,
+        "debt_vs_M0": 0.651
+      },
+      "F32_M4c_S32": {
+        "prec": "FP32_RU",
+        "p50_us": 4.84,
+        "p99_us": 5.12,
+        "mpages_s": 52.86,
+        "eff_gbps": 54.8,
+        "debt_vs_M0": 0.6455
+      },
+      "F32_M4d_RegMed4": {
+        "prec": "FP32_RU",
+        "p50_us": 4.81,
+        "p99_us": 5.12,
+        "mpages_s": 53.23,
+        "eff_gbps": 55.2,
+        "debt_vs_M0": 0.6432
+      },
+      "F32_M2b_Ballot32": {
+        "prec": "FP32_RU",
+        "p50_us": 6.59,
+        "p99_us": 7.13,
+        "mpages_s": 38.93,
+        "eff_gbps": 40.4,
+        "debt_vs_M0": 0.6421
+      },
+      "F32_M2a_Bitonic": {
+        "prec": "FP32_RU",
+        "p50_us": 5.34,
+        "p99_us": 6.14,
+        "mpages_s": 48.07,
+        "eff_gbps": 49.8,
+        "debt_vs_M0": 0.6421
+      }
+    }
+  },
+  "energy_comparison": {
+    "node-b_rtx3090": [
+      {
+        "variant": "F64_M3_Pure",
+        "B": 64,
+        "P": 256,
+        "iters": 18900,
+        "elapsed_s": 4.0083,
+        "heads_total": 1209600,
+        "pages_total": 309657600,
+        "heads_per_s": 301773.2,
+        "mpages_per_s": 77.25,
+        "mean_power_W": 216.65,
+        "max_temp_C": 61.69,
+        "uJ_per_head_32K": 717.922,
+        "nJ_per_page": 2804.382
+      },
+      {
+        "variant": "F32_M0_Orig",
+        "B": 64,
+        "P": 256,
+        "iters": 175650,
+        "elapsed_s": 4.0002,
+        "heads_total": 11241600,
+        "pages_total": 2877849600,
+        "heads_per_s": 2810249.0,
+        "mpages_per_s": 719.42,
+        "mean_power_W": 307.46,
+        "max_temp_C": 65.03,
+        "uJ_per_head_32K": 109.405,
+        "nJ_per_page": 427.364
+      },
+      {
+        "variant": "F32_M3_Pure",
+        "B": 64,
+        "P": 256,
+        "iters": 172300,
+        "elapsed_s": 4.0009,
+        "heads_total": 11027200,
+        "pages_total": 2822963200,
+        "heads_per_s": 2756193.2,
+        "mpages_per_s": 705.59,
+        "mean_power_W": 310.84,
+        "max_temp_C": 65.16,
+        "uJ_per_head_32K": 112.781,
+        "nJ_per_page": 440.55
+      },
+      {
+        "variant": "F32_M4d_RegMed4",
+        "B": 64,
+        "P": 256,
+        "iters": 115100,
+        "elapsed_s": 4.0003,
+        "heads_total": 7366400,
+        "pages_total": 1885798400,
+        "heads_per_s": 1841457.3,
+        "mpages_per_s": 471.41,
+        "mean_power_W": 312.05,
+        "max_temp_C": 65.94,
+        "uJ_per_head_32K": 169.455,
+        "nJ_per_page": 661.935
+      },
+      {
+        "variant": "F32_M2b_Ballot32",
+        "B": 64,
+        "P": 256,
+        "iters": 88000,
+        "elapsed_s": 4.001,
+        "heads_total": 5632000,
+        "pages_total": 1441792000,
+        "heads_per_s": 1407658.4,
+        "mpages_per_s": 360.36,
+        "mean_power_W": 312.1,
+        "max_temp_C": 65.84,
+        "uJ_per_head_32K": 221.715,
+        "nJ_per_page": 866.073
+      },
+      {
+        "variant": "F32_M2a_Bitonic",
+        "B": 64,
+        "P": 256,
+        "iters": 103200,
+        "elapsed_s": 4.0004,
+        "heads_total": 6604800,
+        "pages_total": 1690828800,
+        "heads_per_s": 1651048.6,
+        "mpages_per_s": 422.67,
+        "mean_power_W": 311.54,
+        "max_temp_C": 65.66,
+        "uJ_per_head_32K": 188.692,
+        "nJ_per_page": 737.079
+      }
+    ],
+    "node-a_rtx3080ti": [
+      {
+        "variant": "F64_M3_Pure",
+        "B": 64,
+        "P": 256,
+        "iters": 19750,
+        "elapsed_s": 4.0057,
+        "heads_total": 1264000,
+        "pages_total": 323584000,
+        "heads_per_s": 315549.3,
+        "mpages_per_s": 80.78,
+        "mean_power_W": 202.3,
+        "max_temp_C": 50.94,
+        "uJ_per_head_32K": 641.101,
+        "nJ_per_page": 2504.302
+      },
+      {
+        "variant": "F32_M0_Orig",
+        "B": 64,
+        "P": 256,
+        "iters": 179650,
+        "elapsed_s": 4.0003,
+        "heads_total": 11497600,
+        "pages_total": 2943385600,
+        "heads_per_s": 2874190.3,
+        "mpages_per_s": 735.79,
+        "mean_power_W": 311.9,
+        "max_temp_C": 56.38,
+        "uJ_per_head_32K": 108.519,
+        "nJ_per_page": 423.901
+      },
+      {
+        "variant": "F32_M3_Pure",
+        "B": 64,
+        "P": 256,
+        "iters": 176050,
+        "elapsed_s": 4.0009,
+        "heads_total": 11267200,
+        "pages_total": 2884403200,
+        "heads_per_s": 2816162.0,
+        "mpages_per_s": 720.94,
+        "mean_power_W": 315.79,
+        "max_temp_C": 57.16,
+        "uJ_per_head_32K": 112.134,
+        "nJ_per_page": 438.025
+      },
+      {
+        "variant": "F32_M4d_RegMed4",
+        "B": 64,
+        "P": 256,
+        "iters": 120150,
+        "elapsed_s": 4.0016,
+        "heads_total": 7689600,
+        "pages_total": 1968537600,
+        "heads_per_s": 1921617.3,
+        "mpages_per_s": 491.93,
+        "mean_power_W": 312.67,
+        "max_temp_C": 58.75,
+        "uJ_per_head_32K": 162.71,
+        "nJ_per_page": 635.585
+      },
+      {
+        "variant": "F32_M2b_Ballot32",
+        "B": 64,
+        "P": 256,
+        "iters": 93200,
+        "elapsed_s": 4.0016,
+        "heads_total": 5964800,
+        "pages_total": 1526988800,
+        "heads_per_s": 1490622.0,
+        "mpages_per_s": 381.6,
+        "mean_power_W": 310.46,
+        "max_temp_C": 59.53,
+        "uJ_per_head_32K": 208.28,
+        "nJ_per_page": 813.592
+      },
+      {
+        "variant": "F32_M2a_Bitonic",
+        "B": 64,
+        "P": 256,
+        "iters": 107000,
+        "elapsed_s": 4.0011,
+        "heads_total": 6848000,
+        "pages_total": 1753088000,
+        "heads_per_s": 1711540.3,
+        "mpages_per_s": 438.15,
+        "mean_power_W": 313.0,
+        "max_temp_C": 59.75,
+        "uJ_per_head_32K": 182.876,
+        "nJ_per_page": 714.358
+      }
+    ]
+  },
+  "node-a_track_b_avx2_mismatches": 0,
+  "node-a_track_b_summary_B1_B16_B64_B256": [
+    {
+      "B": 1,
+      "n_pages": 256,
+      "variant": "M0_Orig",
+      "cpu1t_avx2_us": 1.38,
+      "cpu8t_avx2_us": 144.4,
+      "gpu_f64_kern_us": 9.22,
+      "gpu_f64_e2e_us": 47.87,
+      "gpu_f32_h2d_us": 33.54,
+      "gpu_f32_kern_us": 3.07,
+      "gpu_f32_e2e_us": 45.8,
+      "win_e2e_f64": "CPU_1T",
+      "win_e2e_f32": "CPU_1T",
+      "win_dev_f32": "CPU"
+    },
+    {
+      "B": 1,
+      "n_pages": 256,
+      "variant": "M3_Pure",
+      "cpu1t_avx2_us": 9.06,
+      "cpu8t_avx2_us": 95.01,
+      "gpu_f64_kern_us": 15.14,
+      "gpu_f64_e2e_us": 56.03,
+      "gpu_f32_h2d_us": 26.46,
+      "gpu_f32_kern_us": 3.07,
+      "gpu_f32_e2e_us": 38.69,
+      "win_e2e_f64": "CPU_1T",
+      "win_e2e_f32": "CPU_1T",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 1,
+      "n_pages": 256,
+      "variant": "M4d_RegMed4",
+      "cpu1t_avx2_us": 55.87,
+      "cpu8t_avx2_us": 102.81,
+      "gpu_f64_kern_us": 17.18,
+      "gpu_f64_e2e_us": 56.04,
+      "gpu_f32_h2d_us": 26.3,
+      "gpu_f32_kern_us": 4.1,
+      "gpu_f32_e2e_us": 38.68,
+      "win_e2e_f64": "CPU_1T",
+      "win_e2e_f32": "GPU_F32",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 1,
+      "n_pages": 256,
+      "variant": "M2_ExactOpt",
+      "cpu1t_avx2_us": 235.23,
+      "cpu8t_avx2_us": 126.41,
+      "gpu_f64_kern_us": 16.22,
+      "gpu_f64_e2e_us": 56.05,
+      "gpu_f32_h2d_us": 26.21,
+      "gpu_f32_kern_us": 6.14,
+      "gpu_f32_e2e_us": 39.84,
+      "win_e2e_f64": "GPU_F64",
+      "win_e2e_f32": "GPU_F32",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 16,
+      "n_pages": 4096,
+      "variant": "M0_Orig",
+      "cpu1t_avx2_us": 51.19,
+      "cpu8t_avx2_us": 104.6,
+      "gpu_f64_kern_us": 25.25,
+      "gpu_f64_e2e_us": 726.79,
+      "gpu_f32_h2d_us": 345.76,
+      "gpu_f32_kern_us": 9.31,
+      "gpu_f32_e2e_us": 370.21,
+      "win_e2e_f64": "CPU_1T",
+      "win_e2e_f32": "CPU_1T",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 16,
+      "n_pages": 4096,
+      "variant": "M3_Pure",
+      "cpu1t_avx2_us": 198.18,
+      "cpu8t_avx2_us": 115.15,
+      "gpu_f64_kern_us": 61.95,
+      "gpu_f64_e2e_us": 773.87,
+      "gpu_f32_h2d_us": 346.91,
+      "gpu_f32_kern_us": 9.82,
+      "gpu_f32_e2e_us": 370.62,
+      "win_e2e_f64": "CPU_8T",
+      "win_e2e_f32": "CPU_8T",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 16,
+      "n_pages": 4096,
+      "variant": "M4d_RegMed4",
+      "cpu1t_avx2_us": 1403.4,
+      "cpu8t_avx2_us": 327.02,
+      "gpu_f64_kern_us": 76.74,
+      "gpu_f64_e2e_us": 782.81,
+      "gpu_f32_h2d_us": 344.51,
+      "gpu_f32_kern_us": 17.95,
+      "gpu_f32_e2e_us": 378.47,
+      "win_e2e_f64": "CPU_8T",
+      "win_e2e_f32": "CPU_8T",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 16,
+      "n_pages": 4096,
+      "variant": "M2_ExactOpt",
+      "cpu1t_avx2_us": 3951.25,
+      "cpu8t_avx2_us": 766.12,
+      "gpu_f64_kern_us": 59.84,
+      "gpu_f64_e2e_us": 766.66,
+      "gpu_f32_h2d_us": 343.65,
+      "gpu_f32_kern_us": 21.12,
+      "gpu_f32_e2e_us": 378.26,
+      "win_e2e_f64": "CPU_8T",
+      "win_e2e_f32": "GPU_F32",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 64,
+      "n_pages": 16384,
+      "variant": "M0_Orig",
+      "cpu1t_avx2_us": 254.79,
+      "cpu8t_avx2_us": 128.77,
+      "gpu_f64_kern_us": 71.78,
+      "gpu_f64_e2e_us": 2844.52,
+      "gpu_f32_h2d_us": 1348.48,
+      "gpu_f32_kern_us": 28.35,
+      "gpu_f32_e2e_us": 1396.67,
+      "win_e2e_f64": "CPU_8T",
+      "win_e2e_f32": "CPU_8T",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 64,
+      "n_pages": 16384,
+      "variant": "M3_Pure",
+      "cpu1t_avx2_us": 2047.03,
+      "cpu8t_avx2_us": 450.27,
+      "gpu_f64_kern_us": 208.9,
+      "gpu_f64_e2e_us": 2975.62,
+      "gpu_f32_h2d_us": 1349.06,
+      "gpu_f32_kern_us": 31.01,
+      "gpu_f32_e2e_us": 1401.35,
+      "win_e2e_f64": "CPU_8T",
+      "win_e2e_f32": "CPU_8T",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 64,
+      "n_pages": 16384,
+      "variant": "M4d_RegMed4",
+      "cpu1t_avx2_us": 7027.62,
+      "cpu8t_avx2_us": 1257.83,
+      "gpu_f64_kern_us": 264.61,
+      "gpu_f64_e2e_us": 3016.73,
+      "gpu_f32_h2d_us": 1374.11,
+      "gpu_f32_kern_us": 39.2,
+      "gpu_f32_e2e_us": 1429.33,
+      "win_e2e_f64": "CPU_8T",
+      "win_e2e_f32": "CPU_8T",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 64,
+      "n_pages": 16384,
+      "variant": "M2_ExactOpt",
+      "cpu1t_avx2_us": 17348.56,
+      "cpu8t_avx2_us": 3106.75,
+      "gpu_f64_kern_us": 199.46,
+      "gpu_f64_e2e_us": 2958.18,
+      "gpu_f32_h2d_us": 1344.35,
+      "gpu_f32_kern_us": 47.46,
+      "gpu_f32_e2e_us": 1409.85,
+      "win_e2e_f64": "GPU_F64",
+      "win_e2e_f32": "GPU_F32",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 256,
+      "n_pages": 65536,
+      "variant": "M0_Orig",
+      "cpu1t_avx2_us": 3322.02,
+      "cpu8t_avx2_us": 987.73,
+      "gpu_f64_kern_us": 254.56,
+      "gpu_f64_e2e_us": 11267.66,
+      "gpu_f32_h2d_us": 5434.82,
+      "gpu_f32_kern_us": 87.62,
+      "gpu_f32_e2e_us": 5565.73,
+      "win_e2e_f64": "CPU_8T",
+      "win_e2e_f32": "CPU_8T",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 256,
+      "n_pages": 65536,
+      "variant": "M3_Pure",
+      "cpu1t_avx2_us": 7672.1,
+      "cpu8t_avx2_us": 2778.01,
+      "gpu_f64_kern_us": 800.64,
+      "gpu_f64_e2e_us": 11833.96,
+      "gpu_f32_h2d_us": 5384.58,
+      "gpu_f32_kern_us": 88.13,
+      "gpu_f32_e2e_us": 5512.9,
+      "win_e2e_f64": "CPU_8T",
+      "win_e2e_f32": "CPU_8T",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 256,
+      "n_pages": 65536,
+      "variant": "M4d_RegMed4",
+      "cpu1t_avx2_us": 26254.39,
+      "cpu8t_avx2_us": 5188.78,
+      "gpu_f64_kern_us": 1023.1,
+      "gpu_f64_e2e_us": 12072.5,
+      "gpu_f32_h2d_us": 5399.04,
+      "gpu_f32_kern_us": 127.07,
+      "gpu_f32_e2e_us": 5564.55,
+      "win_e2e_f64": "CPU_8T",
+      "win_e2e_f32": "CPU_8T",
+      "win_dev_f32": "GPU_DEV_F32"
+    },
+    {
+      "B": 256,
+      "n_pages": 65536,
+      "variant": "M2_ExactOpt",
+      "cpu1t_avx2_us": 68040.56,
+      "cpu8t_avx2_us": 11293.02,
+      "gpu_f64_kern_us": 763.58,
+      "gpu_f64_e2e_us": 11789.26,
+      "gpu_f32_h2d_us": 5414.56,
+      "gpu_f32_kern_us": 146.85,
+      "gpu_f32_e2e_us": 5603.71,
+      "win_e2e_f64": "CPU_8T",
+      "win_e2e_f32": "GPU_F32",
+      "win_dev_f32": "GPU_DEV_F32"
+    }
+  ]
+}

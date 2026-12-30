@@ -1,0 +1,137 @@
+{
+  "status": "ALL_PASS",
+  "target_cu_sha256": "1932eba25f7a8f9fe9b4c41d8fa8e849ae240a1a242e25cdefb82235dc25ddd6",
+  "verifier": "verify_v72_12_bounds_cpu.py",
+  "project": "Project Lantern V72.12 (Breaking the Matched Dense_GQA Barrier at 128K)",
+  "execution_mode": "single_core_cpu_exact_Fraction_and_100digit_Decimal_ZERO_GPU",
+  "governance": {
+    "real_v72_gate": "HOLD",
+    "issue_426": "PAUSED",
+    "zero_407_verified": true,
+    "zero_bare_assert": true,
+    "local_gpu_executed": false
+  },
+  "pinned_cuda_source": {
+    "path": "./external/v72_12_break_dense_gqa_2026-12-28/gpu_v72_12/lantern_v72_12_d128_gpu.cu",
+    "bytes": 508381,
+    "sha256": "1932eba25f7a8f9fe9b4c41d8fa8e849ae240a1a242e25cdefb82235dc25ddd6",
+    "kernel_count": 31
+  },
+  "frozen_v72_11_base": {
+    "path": "./external/v72_11_convergence_swarm_2026-12-28/gpu_v72_11/lantern_v72_11_d128_gpu.cu",
+    "sha256": "18db0a425d006fd9edb5305a7b14df4eeb9d53f34de2b12df4787ed05388ecf9",
+    "unmodified": true
+  },
+  "summary": {
+    "total_fixtures": 504,
+    "total_violations": 0,
+    "all_suites_pass": true,
+    "elapsed_sec": 84.352
+  },
+  "suites": [
+    {
+      "suite": "S1_super16_box_ball8_ball1_enclosure",
+      "fixtures": 128,
+      "violations": 0,
+      "poison_refused": "20/20",
+      "mean_hi_tightening_vs_metabox": 6.3659,
+      "max_hi_tightening_vs_metabox": 25.564,
+      "pass": true
+    },
+    {
+      "suite": "S2_Mlo_prune_zero_center_ogd_100digit",
+      "fixtures": 84,
+      "violations": 0,
+      "certified_at_s0": 72,
+      "super_pages_pruned": "108/168",
+      "max_true_rel_err_100digit": 0.011719,
+      "pass": true
+    },
+    {
+      "suite": "S3_fma_higham_and_deep_bg_exp_bypass",
+      "fixtures": 80,
+      "violations": 0,
+      "max_fma_err_over_higham_bound": 0.033048,
+      "pass": true
+    },
+    {
+      "suite": "S4_parsel_binary_search_tieband_and_parallel_Dbar",
+      "fixtures": 100,
+      "violations": 0,
+      "uniform_tie_exact_matches": "0/20",
+      "max_extra_pages_vs_serial_greedy": 0,
+      "pass": true
+    },
+    {
+      "suite": "S5_attack21_buried_needle_attack22_nan_page15_attack10",
+      "fixtures": 44,
+      "violations": 0,
+      "attack21_super0_pruned": "21/21",
+      "attack21_super1_unpruned": "21/21",
+      "attack22_poison_refused": "22/22",
+      "attack10_exact_y0_verified": "2^-54 / 260 (exact FP32 centroid 2^-61)",
+      "pass": true
+    },
+    {
+      "suite": "S6_source_integrity_governance_pinning",
+      "fixtures": 34,
+      "violations": 0,
+      "v72_12_cu_path": "./external/v72_12_break_dense_gqa_2026-12-28/gpu_v72_12/lantern_v72_12_d128_gpu.cu",
+      "v72_12_cu_bytes": 508381,
+      "v72_12_cu_sha256": "1932eba25f7a8f9fe9b4c41d8fa8e849ae240a1a242e25cdefb82235dc25ddd6",
+      "v72_12_kernel_count": 31,
+      "v72_12_kernels": [
+        "dense_bf16_fast_splitk_tile_kernel",
+        "dense_bf16_gqa_splitk_tile_kernel",
+        "dense_bf16_splitk_reduce_kernel",
+        "v710_s0_fused_shadow8_gqa_singlepass_kernel",
+        "v710_s0_select_and_base_gqa_kernel",
+        "v710_s1_active_pages_gqa_kernel",
+        "v710_s1_finalize_ogd_kernel",
+        "v710_tier15_fp32_rescue_finalize_kernel",
+        "v710_tier15_fp32_rescue_tile_kernel",
+        "v710_tier2_fp64_dekker_bf16_kernel",
+        "v711_s0_dp4a_shadow8_gqa_kernel",
+        "v711_tier2_splitk_reduce_kernel",
+        "v711_tier2_splitk_tile_kernel",
+        "v712_gpu_seal_super16_kernel",
+        "v712_s0_active_subtrees_gqa_kernel",
+        "v712_s0_select_and_base_gqa_kernel",
+        "v712_s1_finalize_ogd_kernel",
+        "v712_super16_prune_kernel",
+        "v712_super16_s0_gqa_kernel",
+        "v74_s0_fused_shadow8_dual_gqa_kernel",
+        "v74_s0_select_and_base_kernel",
+        "v74_s1_active_pages_fast_kernel",
+        "v74_s1_finalize_ogd_kernel",
+        "v75_tier15_fp32_rescue_finalize_kernel",
+        "v75_tier15_fp32_rescue_tile_kernel",
+        "v75_tier2_fp64_dekker_bf16_kernel",
+        "v77_gpu_seal_k_kernel",
+        "v77_gpu_seal_v_centroid_kernel",
+        "v77_iv_g8_finalize_kernel",
+        "v77_iv_gram_tile_kernel",
+        "v77_iv_sq_tile_kernel"
+      ],
+      "frozen_v72_11_unmodified": true,
+      "frozen_v72_11_sha256": "18db0a425d006fd9edb5305a7b14df4eeb9d53f34de2b12df4787ed05388ecf9",
+      "zero_407_verified": true,
+      "zero_bare_assert_verified": true,
+      "peer_review_b1_b3_r1_r5_code_verified": true,
+      "pass": true
+    },
+    {
+      "suite": "S7_peer_review_regressions_B1_B2_B3_R1_R4",
+      "fixtures": 34,
+      "violations": 0,
+      "b1_halfwarp_divergence_pass": "6/6",
+      "b2_kfast_inf_nan_witnesses_blocked": "8/8 (incl. Dbar=100,s_N[0]=5e36,zc[0]=4.95e34 +Inf-+Inf=NaN)",
+      "b3_psup_oob_early_return_pass": "3/3 (P_sup=66,128,256)",
+      "r1_gqa_rep_gt32_poison_pass": "3/3",
+      "r2_chunk_advance_s_next_mask_pass": "4/4",
+      "r3_overflow_safe_midpoint_pass": "4/4",
+      "r4_defensive_radius_checks_pass": "6/6",
+      "pass": true
+    }
+  ]
+}

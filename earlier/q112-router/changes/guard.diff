@@ -1,0 +1,13 @@
+--- a/407_w142_v72_zero_libm_certified_arithmetic_kulisch_rounded_centroid_and_hidden_geometry_engine.hpp
++++ b/407_w142_v72_zero_libm_certified_arithmetic_kulisch_rounded_centroid_and_hidden_geometry_engine.hpp
+@@ -1121,6 +1121,10 @@
+         exp_neg_q112_interval_v72(gap_q112_lo, dummy_lo, e_hi[static_cast<size_t>(t)]);
+       }
+     }
++    const U128 safe_max = U128(1) << 127;
++    const size_t row_ix = static_cast<size_t>(t);
++    if (e_lo[row_ix] > e_hi[row_ix] || e_hi[row_ix] > kOneQ112 ||
++        e_hi[row_ix] > safe_max - sum_hi) return false;
+     sum_lo += e_lo[static_cast<size_t>(t)];
+     sum_hi += e_hi[static_cast<size_t>(t)];
+   }

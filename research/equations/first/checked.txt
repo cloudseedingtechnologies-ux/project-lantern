@@ -1,0 +1,8 @@
+Split B8 upper bound 10.43%
+Same output worst case 1/101 squared 9.95%
+Continuous minimax 9.13%
+BF16 endpoint errors 9.17% 9.08%
+BF16 vectors in box 9409 at or below 10% 78
+Unique BF16 minimizer 129/256 127/256 worst squared 3481/413696
+PASS. Exact worked examples only. No performance measurement.
+Midpoint enclosure controls 2916 PASS

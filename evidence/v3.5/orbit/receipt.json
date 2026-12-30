@@ -1,0 +1,151 @@
+{
+  "H32_recorded_process_medians_ns": {
+    "Direct": 1887290313.5,
+    "Far": 2029535711.0,
+    "Near": 1727213919.5,
+    "Orbit": 1859509995.5,
+    "Relay": 1728769052.5,
+    "Split": 6928877621.0,
+    "Switch": 1870046069.5
+  },
+  "extension": {
+    "methods": {
+      "Orbit": {
+        "HOLD": 80,
+        "IMPOSSIBLE": 2,
+        "YES": 46,
+        "cold": 1121329,
+        "init": 7122,
+        "online": 882319,
+        "preparation": 231888,
+        "sign_only": 0,
+        "wrong_nearest": 0
+      },
+      "Split": {
+        "HOLD": 0,
+        "IMPOSSIBLE": 2,
+        "YES": 126,
+        "cold": 17873762,
+        "init": 0,
+        "online": 23942,
+        "preparation": 17849820,
+        "sign_only": 0,
+        "wrong_nearest": 0
+      },
+      "Switch": {
+        "HOLD": 0,
+        "IMPOSSIBLE": 2,
+        "YES": 126,
+        "cold": 14285887,
+        "init": 7122,
+        "online": 209039,
+        "preparation": 14069726,
+        "sign_only": 0,
+        "wrong_nearest": 0
+      }
+    },
+    "queries": 128,
+    "raw_inputs": 4,
+    "selected": {
+      "Orbit": 32,
+      "Split": 96
+    }
+  },
+  "fresh": {
+    "methods": {
+      "Orbit": {
+        "HOLD": 0,
+        "IMPOSSIBLE": 32,
+        "YES": 992,
+        "cold": 8706566,
+        "init": 7122,
+        "online": 6844340,
+        "preparation": 1855104,
+        "sign_only": 0,
+        "wrong_nearest": 0
+      },
+      "Split": {
+        "HOLD": 0,
+        "IMPOSSIBLE": 32,
+        "YES": 992,
+        "cold": 101158347,
+        "init": 0,
+        "online": 182607,
+        "preparation": 100975740,
+        "sign_only": 48,
+        "wrong_nearest": 74
+      },
+      "Switch": {
+        "HOLD": 0,
+        "IMPOSSIBLE": 32,
+        "YES": 992,
+        "cold": 8706566,
+        "init": 7122,
+        "online": 6844340,
+        "preparation": 1855104,
+        "sign_only": 0,
+        "wrong_nearest": 0
+      }
+    },
+    "queries": 1024,
+    "raw_inputs": 32,
+    "selected": {
+      "Orbit": 1024
+    }
+  },
+  "hashes": {
+    "json": "a007e62f6ddedecfe9c24aeaff4e5ff5aa9cbc895d4afa31fd9508a4beb0d927",
+    "pdf": "9186ffed200dc5f2bc1ca3bfed8c2c0d03525d26d1fdd13de9a9c711a83e2cde",
+    "sha": "75bf6475cd766615e95e25ee1577ff1b780ad9770b50c282c781765bde8411b3",
+    "zip": "2d2febbb001355944573781ae0222165f7b9cdf0e3d3828ef7dc260a9766c359"
+  },
+  "internal": 302,
+  "past": {
+    "methods": {
+      "Orbit": {
+        "HOLD": 28578,
+        "IMPOSSIBLE": 1766,
+        "YES": 31155,
+        "cold": 200500381,
+        "init": 7122,
+        "online": 193246759,
+        "preparation": 7246500,
+        "sign_only": 0,
+        "wrong_nearest": 0
+      },
+      "Split": {
+        "HOLD": 0,
+        "IMPOSSIBLE": 2118,
+        "YES": 59381,
+        "cold": 323628122,
+        "init": 0,
+        "online": 11225069,
+        "preparation": 312403053,
+        "sign_only": 99,
+        "wrong_nearest": 1020
+      },
+      "Switch": {
+        "HOLD": 0,
+        "IMPOSSIBLE": 2118,
+        "YES": 59381,
+        "cold": 362260623,
+        "init": 7122,
+        "online": 150599258,
+        "preparation": 211654243,
+        "sign_only": 66,
+        "wrong_nearest": 0
+      }
+    },
+    "queries": 61499,
+    "raw_inputs": 125,
+    "selected": {
+      "Orbit": 31033,
+      "Split": 30466
+    }
+  },
+  "retrospective_signed_zero": {
+    "checked_changes": 66,
+    "extra_reported_credits": 128898
+  },
+  "scope": "Archived ledger and timing arithmetic only. Truth and nearest fields supplied by Desktop. No numerical replay."
+}

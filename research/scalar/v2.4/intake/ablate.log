@@ -1,0 +1,95 @@
+
+=== PANEL: primary (384 requests) ===
+  G       : 384/384 (root=384, opens=  0, mean_cr= 1554.5, max_cr= 1621/24576, max_rel=0.016878) fails={}
+  G-Tight : 384/384 (root=384, opens=  0, mean_cr= 1555.0, max_cr= 1617/24576, max_rel=0.016878) fails={}
+  H-Stack : 384/384 (root=384, opens=  0, mean_cr= 1554.5, max_cr= 1621/24576, max_rel=0.016878) fails={}
+  H-Tight : 384/384 (root=384, opens=  0, mean_cr= 1555.0, max_cr= 1617/24576, max_rel=0.016878) fails={}
+
+=== PANEL: stress (384 requests) ===
+  G       : 375/384 (root=375, opens=  0, mean_cr= 1644.9, max_cr=11594/24576, max_rel=0.053730) fails={'structural_cap': 9}
+  G-Tight : 384/384 (root=384, opens=  0, mean_cr= 1532.9, max_cr= 1730/24576, max_rel=0.003664) fails={}
+  H-Stack : 375/384 (root=375, opens=  0, mean_cr= 1644.9, max_cr=11594/24576, max_rel=0.053730) fails={'structural_cap': 9}
+  H-Tight : 384/384 (root=384, opens=  0, mean_cr= 1532.9, max_cr= 1730/24576, max_rel=0.003664) fails={}
+
+=== PANEL: confirm (128 requests) ===
+  G       :  78/128 (root= 78, opens=  0, mean_cr= 5155.4, max_cr=11658/24576, max_rel=0.062497) fails={'structural_cap': 50}
+      signal_same     : 32/32 (root=32)
+      signal_split    : 14/32 (root=14)
+      zero_same       : 32/32 (root=32)
+      zero_split      :  0/32 (root= 0)
+  G-Tight :  78/128 (root= 78, opens=  0, mean_cr= 6640.1, max_cr=15811/24576, max_rel=0.009161) fails={'structural_cap': 50}
+      signal_same     : 32/32 (root=32)
+      signal_split    : 14/32 (root=14)
+      zero_same       : 32/32 (root=32)
+      zero_split      :  0/32 (root= 0)
+  H-Stack : 128/128 (root=128, opens=  0, mean_cr= 1378.7, max_cr= 1473/24576, max_rel=0.062497) fails={}
+      signal_same     : 32/32 (root=32)
+      signal_split    : 32/32 (root=32)
+      zero_same       : 32/32 (root=32)
+      zero_split      : 32/32 (root=32)
+  H-Tight : 128/128 (root=128, opens=  0, mean_cr= 1269.2, max_cr= 1603/24576, max_rel=0.009161) fails={}
+      signal_same     : 32/32 (root=32)
+      signal_split    : 32/32 (root=32)
+      zero_same       : 32/32 (root=32)
+      zero_split      : 32/32 (root=32)
+
+=== PANEL: prospective_256 (256 requests) ===
+  G       : 100/256 (root=100, opens= 78, mean_cr= 9194.8, max_cr=22381/24576, max_rel=0.002872) fails={'structural_cap': 117, 'gate_cap': 39}
+      adj_noncancel   : 24/64 (root=24)
+      dist_zero       :  0/64 (root= 0)
+      extreme_sig     : 12/64 (root=12)
+      knot_hit        : 64/64 (root=64)
+  G-Tight : 100/256 (root=100, opens= 72, mean_cr=11320.6, max_cr=24576/24576, max_rel=0.002872) fails={'structural_cap': 120, 'arithmetic_cap': 36}
+      adj_noncancel   : 24/64 (root=24)
+      dist_zero       :  0/64 (root= 0)
+      extreme_sig     : 12/64 (root=12)
+      knot_hit        : 64/64 (root=64)
+  H-Stack : 206/256 (root=206, opens= 32, mean_cr= 4171.4, max_cr=22093/24576, max_rel=0.016423) fails={'gate_cap': 16, 'structural_cap': 34}
+      adj_noncancel   : 30/64 (root=30)
+      dist_zero       : 64/64 (root=64)
+      extreme_sig     : 48/64 (root=48)
+      knot_hit        : 64/64 (root=64)
+  H-Tight : 222/256 (root=222, opens=  0, mean_cr= 3326.5, max_cr=16497/24576, max_rel=0.014530) fails={'structural_cap': 34}
+      adj_noncancel   : 30/64 (root=30)
+      dist_zero       : 64/64 (root=64)
+      extreme_sig     : 64/64 (root=64)
+      knot_hit        : 64/64 (root=64)
+
+=== 1,048,576-TOKEN (8,192-PAGE) STREAMING MMR SCALE TEST ===
+  [1M-token streaming scale test wall time: 3.942s (excluded from deterministic receipt)]
+{
+  "zero_1M_sep4096": {
+    "pages": 8192,
+    "tokens": 1048576,
+    "separation_pages": 4096,
+    "max_mmr_stack_depth": 13,
+    "max_mmr_scratch_bytes": 66820,
+    "root_node_bytes": 508,
+    "queries_certified_at_root": "4/4",
+    "raw_pages_opened": 0,
+    "metered_credits": [
+      999,
+      999,
+      999,
+      999
+    ]
+  },
+  "signal_1M_sep4096": {
+    "pages": 8192,
+    "tokens": 1048576,
+    "separation_pages": 4096,
+    "max_mmr_stack_depth": 13,
+    "max_mmr_scratch_bytes": 66820,
+    "root_node_bytes": 508,
+    "queries_certified_at_root": "4/4",
+    "raw_pages_opened": 0,
+    "metered_credits": [
+      1586,
+      1585,
+      1586,
+      1586
+    ]
+  }
+}
+
+Wrote replayed.json (TOTAL METERED REFEREE CHECKS: 4608, VIOLATIONS: 0!)

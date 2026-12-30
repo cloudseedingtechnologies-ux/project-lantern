@@ -1,0 +1,289 @@
+\documentclass[11pt]{article}
+\usepackage[paperwidth=7.7in,paperheight=10.45in,top=.87in,bottom=.86in,left=.72in,right=.72in,headheight=16pt,headsep=15pt,footskip=30pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,fancyhdr}
+\definecolor{teal}{HTML}{00685F}
+\definecolor{navy}{HTML}{162B3A}
+\definecolor{dim}{HTML}{496271}
+\definecolor{light}{HTML}{EAF4F2}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,pdftitle={Adaptive cancellation at a fixed verification budget},pdfauthor={Constellation Crew}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\footnotesize\bfseries\color{teal}PROJECT LANTERN\enspace / \enspace V2.6}
+\fancyhead[R]{\sffamily\footnotesize\color{dim}THEORY NOTE\enspace / \enspace 27 DEC 2026}
+\fancyfoot[L]{\sffamily\footnotesize\color{dim}CONSTELLATION CREW\enspace / \enspace Research draft\enspace / \enspace Real V72 HOLD}
+\fancyfoot[R]{\sffamily\footnotesize\bfseries\color{teal}\thepage}
+\renewcommand{\headrulewidth}{.38pt}
+\newcommand{\hd}[2]{\noindent{\color{teal}\sffamily\small\bfseries #1}\par\vspace{1pt}{\color{navy}\sffamily\fontsize{22}{24}\selectfont\bfseries #2}\par\vspace{5pt}}
+\newcommand{\sshead}[1]{\par\vspace{5pt}{\color{teal}\sffamily\large\bfseries #1}\par\nobreak}
+\newcommand{\highlight}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{light}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\smallskip}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\R}{\mathbb R}\newcommand{\F}{\mathcal F}
+\newcommand{\haty}{\widehat y}\newcommand{\hatN}{\widehat N}\newcommand{\hatD}{\widehat D}
+\newcommand{\Prob}{\mathbb P}\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\smin}{\operatorname{dist}}
+\newcommand{\bfmt}{\mathrm{BF16}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\begin{document}
+\color{navy}
+\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+\newcommand{\bs}{\bar\sigma}
+\newcommand{\bt}{\mathbf{1}}
+\newcommand{\rn}{\operatorname{RN}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Rerr}{\mathcal E}
+\newcommand{\nn}[1]{\left\|#1\right\|_2}
+\newcommand{\limc}{\frac{1}{10}}
+\newcommand{\Q}{Q}
+\newcommand{\bfq}{\mathrm{BF16}}
+\newcommand{\cmp}[3]{#1&\makebox[210pt][l]{\color{#2}\rule{#3pt}{6pt}}}
+\newcommand{\pow}{\operatorname{pow}}
+\hd{01 \quad RESULT}{Can a moving anchor earn its keep?}
+\textbf{Yes, on these signed attention problems.} At equal storage and verification limits the first adaptive design gained 83 certified answers. It also lost 344 that the single anchor had certified. That failure suggested a different way to store anchors.
+
+\highlight{On a separate, fresh set of 1,200 requests the second design certified all 908 answers that BF16 can represent within the exact tolerance. The stronger single-center baseline certified 884 at the same 12-slot limit. All 24 gains were verified and there were no losses.}
+
+\sshead{One comparison, three populations}
+The bars show the fraction of BF16-feasible cases certified at 12 slots. The denominator comes from an independent nearest-vector calculation.
+\begin{center}\small
+\begin{tabular}{@{}llr@{}}
+\toprule
+Method & Development & Certified\\\midrule
+\cmp{One center}{dim}{170.57} & 3,335 / 4,106\\
+\cmp{Indexed roots}{navy}{174.81} & 3,418 / 4,106\\
+\cmp{Composed anchors}{teal}{210} & 4,106 / 4,106\\\midrule
+& Fresh transfer &\\
+\cmp{One center}{dim}{204.45} & 884 / 908\\
+\cmp{Composed anchors}{teal}{210} & 908 / 908\\\midrule
+& Historical v2.5 &\\
+\cmp{One center}{dim}{203.88} & 333 / 343\\
+\cmp{Composed anchors}{teal}{210} & 343 / 343\\\bottomrule
+\end{tabular}
+\end{center}
+\sshead{The mechanism}
+Five tables with 64 records each encode the factors of an exponential. Picking one entry from each recovers a center for any of $64^5=2^{30}$ query cells. The small displacement is handled separately. No root search or second certificate is needed.
+
+At the 12-slot limit both the segmented single center and this construction use 7,808 bytes of policy data and one seven-corner proof. The single center catches up on the transfer set at 16 slots. The comparison measures a specified arithmetic budget. It does not establish hardware speed or a result for arbitrary attention heads.
+\newpage
+\hd{02 \quad CONTRACT}{What counts as an answer?}
+A row carries an integer exponent $-144\le j_i\le0$, a slope $0\le b_i\le6$ in integers, multiplicity $c_i\ge1$ and a 64-coordinate BF16 vector with $|v_{i,k}|\le1$. Total multiplicity is at most $65{,}536$. For $A=2^{149}$, $|T|\le A$ an integer, let
+\[
+ t=T/A,\quad w_i=c_i2^{j_i}e^{b_it},\qquad y=\frac{\sum_i w_i v_i}{\sum_i w_i}.
+\]
+The score model contains an exact $\log2$ coefficient. A physical input rounded to this model requires an additional conversion bound. For $t<0$, reverse all slopes to $6-b_i$ and use $X=e^{|t|}$. The common factor cancels.
+\highlight{\centering $\displaystyle z\in\bfq^{64},\qquad 100\norm{z-y}_2^2\le\norm y_2^2
+\quad\Longleftrightarrow\quad \norm{99y-100z}_2\le10\norm z_2.$}
+
+Equality passes and zero requires zero. The equivalence follows by expanding both squares. An accurate but uncertified proposed vector earns no delivery credit.
+
+\sshead{The same online limits}
+\begin{center}\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Logical allocation for one method & Bytes\\\midrule
+Seven mass and signed-value bins, count and status & 16,727\\
+Maximum policy image including tables and header & 8,192\\
+Common arena including the query, output and proof scratch & 24,576\\\midrule
+Total limit & \textbf{49,495}\\\bottomrule
+\end{tabular}
+\end{center}
+A front-end slot can load a 24-byte coefficient and do one 192-bit multiply with a 384-bit intermediate, a rounded rescale and an addition. A table selection with a branch also consumes a slot. All arms share a leading coefficient preload, fixed addressing and one outward radius calculation. See \texttt{COST.md} for the full contract.
+
+Every request gets one interval, one rounded candidate and exactly seven proof checks. No method sees the feasibility labels. Methods run separately and never pool answers. Python uses arbitrary precision to emulate the specified arithmetic. Generators, offline scoring, ROM construction, code size and interpreter memory are outside the online comparison.
+\newpage
+\hd{03 \quad FIXED PROOF}{Seven checks cover the interval}
+Store exact bin sums of $c_i2^{144+j_i}(1,2^{133}v_i)$. Each entry is integral, including BF16 subnormals. A method returns integers $Q\le l\le c\le h\le3Q$, with $Q=2^{160}$ and $l\le Q X\le h$. One unit on this grid is called a tick. The numerator and mass polynomials are $N(X)$ in subnormal units and $D(X)$.
+
+Round the 64 coordinates of $N(c/Q)/D(c/Q)$ directly to nearest-even BF16. Use $z$ below in units of $2^{-133}$. Put
+\[
+ \sum_{k=0}^6(A_k,B_k)w^k =
+ [Q(1+w)]^6 (N,D)\!\left(\frac{l+hw}{Q(1+w)}\right).
+\]
+Every $B_k$ is positive. As $w$ ranges from zero to infinity the target crosses the interval in the argument and remains in the convex hull of the seven ratios $A_k/B_k$. The good-target ball on page 2 is convex. Thus it suffices to require
+\[
+ \forall k\in\{0,\ldots,6\}\qquad
+ \norm{A_k}_2^2-100\norm{B_kz-A_k}_2^2\ge0 .
+\]
+This certificate can refuse a correct vector. Checking only the two endpoints would ignore the interior coefficients.
+
+\sshead{Arithmetic and independent checks}
+One coefficient is bounded by $20\cdot3^6Q^6<2^{974}$. Thus $B_k<2^{1134}$ and the coordinate magnitudes of both $A_k$ and $B_kz$ are below $2^{1267}$. Direct squared comparisons fit 2,549 unsigned bits. The second reader uses the ball identity and fits 2,557 signed bits. The common ceiling is 2,560.
+
+The dense cost includes eight $65$-by-$7$ contractions, 448 rescalings and 896 squares. The second reader regenerates the exponential bracket with directed Horner arithmetic, constructs every polynomial coefficient by multiplying linear factors and checks the same seven margins and all 64 words.
+
+A third calculation works directly from signed raw inputs. It encloses the exact nearest BF16 vector and compares the expanded squared-error polynomial with directed bounds. Componentwise nearest rounding minimizes total squared error. A failed nearest-vector test excludes every BF16 vector. No benchmark decision remained numerically unresolved.
+\newpage
+\hd{04 \quad BASELINE}{Give the single center its memory}
+The baseline retains a single cancellation center at zero. It uses 160 fractional bits and can change polynomial coefficients with the query. Its target factor is
+\[
+ \phi(x)=\int_0^1e^{rx}\,dr,\qquad
+ e^{|t|}=(1+x\phi(x))^{2^k},\qquad x=|t|/2^k .
+\]
+Allocate $n$ slots to the approximation and $k$ to squarings. With $M=2^b$ equal segments the stored coefficients consume $24Mn$ bytes. We minimize the worst certified radius over fitting powers of two and $1\le k\le11$, $n\ge2$. The plain control uses $M=1$.
+
+\sshead{Why the radius is valid}
+Interpolate the degree-48 Taylor polynomial of $\phi$ at the $n$ Chebyshev roots of each segment of width $1/m$, $m=2^kM$. The compiler obtains the exact polynomial remainder by long division. On $[0,1/2]$ the $n$th derivative divided by $n!$ is below $2/(n+1)!$ by the integral above. The monic root product has supremum $2/(4m)^n$. Thus the interpolation error in ticks is at most
+\[
+ C=\left\lceil \frac{4Q}{(n+1)!(4m)^n}\right\rceil .
+\]
+The series tail costs less than one tick. Coefficient rounding and rounded Horner evaluation together cost at most two more, since $\sum_{j\ge0} x^j\le2$. The first exponential estimate costs at most $x(C+3)+1/2$ ticks.
+
+A squaring amplifies an existing real error $e_i$ by at most $2\exp(2^ix+|e_i|)$ and adds half a tick. While all errors are below $1/1024$, a suffix of $s$ squarings amplifies by at most $3\cdot2^s$ since $e^{1+11/1024}<3$. Summing the errors gives
+\[
+ R_{\rm single}=\big\lceil 3(C+3)|t|\big\rceil+3\cdot2^k .
+\]
+The same bound dominates every partial sequence, closing induction since the compiler requires $R_{\rm max}<Q/1024$. All input shifts are exact. At 12 slots $k=2$, $n=10$, $M=32$ and the worst guaranteed precision is 111 fractional bits. The plain control guarantees 63.
+\newpage
+\hd{05 \quad PRIMARY}{What went wrong outside the table}
+The first adaptive design stores $L=\lfloor Q\log(p/q)\rfloor$ for each reduced $1\le p/q<e$ with $q\le16$. The first ten bits of $|t|$ index a byte selecting the closest log to that bin's midpoint. The table contains 138 records. Its two reads cost two slots.
+
+If $u=|t|-L/Q$ has magnitude at most $2^{-13}$, compute the first five terms of $\phi(u)$ with 64 fractional bits. The absolute factor error is at most $4\cdot2^{-64}$ by the geometric rounding sum and the tail $e^{|u|}|u|^5/6!$. The exact displacement is kept until the product. Rescale by $p/q$ and charge a radius in ticks
+\[
+ R_{\rm local}=10+\left\lceil 12Q|u|/2^{64}\right\rceil .
+\]
+This includes log flooring and both final roundings. Otherwise use the single-center routine with the slots and memory left. A direct variant spends one read on 256 inline records with $q\le8$, six terms and $|u|\le2^{-10}$.
+\begin{center}\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+Slots & Single & Direct & Indexed & Indexed gains & Indexed losses\\\midrule
+8 & 2,408 & 1,839 & 2,721 & 838 & 525\\
+12 & 3,335 & 2,910 & 3,418 & 427 & 344\\
+16 & 4,096 & 3,452 & 3,762 & 10 & 344\\
+22 & 4,106 & 4,106 & 4,106 & 0 & 0\\\bottomrule
+\end{tabular}
+\end{center}
+\sshead{Why a net gain of 83 needs context}
+At 12 slots, 274 of the 427 gains were on small rational roots and 153 came from subnormal boundary cases. All 344 losses were in the denominator 17 through 24 group. The cost of a missed lookup is real. Without the 414 specially constructed boundary requests the net effect would be a loss of 70.
+
+The primary plan and input recipe were pinned before scoring. The next construction was designed after this split was known. Its development result is exploratory. We froze the design before scoring the separate transfer set.
+\newpage
+\hd{06 \quad NEW CONSTRUCTION}{A billion centers from 320 records}
+Use five base-64 digits from the query. For $t_0=|t|$, let
+\[
+ i=\min(2^{30}-1,\lfloor2^{30}t_0\rfloor),\qquad
+ a=(i+1/2)2^{-30},\qquad u=t_0-a,\quad |u|\le d=2^{-31}.
+\]
+Writing $i$ as digits $d_1,\ldots,d_5$ in descending order gives
+\[
+ a=\sum_{j=1}^{5}a_j,\qquad
+ a_j=(d_j+\tfrac12\mathbf1_{j=5})64^{-j},\qquad
+ e^{t_0}=e^u\prod_{j=1}^{5}e^{a_j}.
+\]
+Each of the five tables contains 64 numbers $\rn_Q(e^{a_j})$, with $\rn_H$ denoting nearest-even rounding to multiples of $1/H$. The compiler proves each rounding from a rational degree-56 Taylor sum and an absolute remainder of $2/57!$. All addresses are determined from the input. The method moves the expansion point with the query. It does not estimate where a value polynomial vanishes.
+
+\sshead{Ten slots in the specified model}
+One slot forms the midpoint displacement. Four slots evaluate a quartic with $R=2^{64}$,
+\[
+ h=\rn_R(1+u/4),\quad b=\rn_Q(1/2+uh/6),\qquad
+ c=\rn_Q(1+ub),\quad z_0=\rn_Q(1+uc).
+\]
+Five further slots multiply $z_0$ by the five stored factors in order, with one rounding to grid $Q$ at each product. Only the smooth cubic correction uses 64 fractional bits. The tables and final exponent estimate use 160 fractional bits. The 128-byte header and $320\cdot24$ bytes of records total 7,808 bytes.
+
+The rescale by six uses the same fixed-point alignment as the other products. For signed integer product $w$, set $p=\lfloor w/2^{64}\rfloor$ and $b_0=\mathbf1_{w\ne2^{64}p}$. Rounding $w/(6\cdot2^{64})$ to an integer equals rounding $(2p+b_0)/12$. The sticky bit distinguishes equality at a half-integer. Separate alignment hardware could add a slot.
+
+\highlight{The 8- and 9-slot versions use digit widths $(7,7,6)$ and $(7,6,6,6)$. Both keep exactly 320 records. The 10-slot version is used unchanged under every larger budget.}
+\newpage
+\hd{07 \quad ANALYSIS}{A tighter bound on the same answer}
+Use grid units $1/Q$. The absolute error of the quartic estimate $z_0$ on page 6 is at most
+\[
+ E_0=\frac{1+d+d^2}{2}+\frac{Qd^3}{12R}+
+       \frac{Qd^5}{120(1-d)} .
+\]
+The first term accumulates three half-tick roundings. The second propagates the Q64 factor error through the cubic. The third bounds the tail of the exponential series. For the five-digit policy $E_0<1.434$ ticks.
+
+\sshead{Original bound}
+In a telescoping expansion of the product error, multiply each table error by the exact prefix and stored suffix. Their combined factor is at most $e(1+1/(2Q))^5<11/4$, since the exact table factors are at least one. The suffix alone also bounds the contribution of each rounded multiply. This proves
+\[
+ R_{18}=\left\lceil \tfrac{11}{4}(E_0+5)\right\rceil=18.
+\]
+All main comparisons used this radius. At smaller budgets the same formula uses that policy's digit count and half-cell width.
+
+\sshead{A sharper suffix bound}
+After the first multiplication the sum of remaining digit contributions is less than $1/64$. Therefore each remaining product has magnitude at most
+\[
+ \exp(1/64)(1+1/(2Q))^5
+ \le \tfrac{64}{63}(1+1/(2Q))^5<\tfrac{33}{32}.
+\]
+The table errors still use the full bound, while the five multiplication errors only pay for the suffix. Hence
+\[
+ \boxed{R_{14}=\left\lceil \tfrac{11}{4}(E_0+5/2)+\tfrac{33}{32}(5/2)\right\rceil=14.}
+\]
+\highlight{This change affects only the certified radius. All 6,479 stored requests retained exactly the same center, BF16 words and decision. A separate targeted example on page 10 changes from refusal to certified delivery.}
+\newpage
+\hd{08 \quad GUARANTEE}{How close to complete can we get?}
+\textbf{Claim.} In the specified seven-bin family, suppose $y\ne0$ and some BF16 vector has relative error at most $9.999\%$. Then the ten-slot, 14-tick method certifies its own rounded proposal under the unchanged $10\%$ test. For the 18-tick version a sufficient threshold is $9.9988\%$.
+
+\sshead{A bound for every coefficient ratio}
+Take $\delta=R_{\rm ticks}/Q$, and let $Y_c$ denote the exact output at the proposal center. In a Bernstein ratio of index $k$, the weight in bin $b$ relative to its central weight, up to a common factor, equals the expected product of $b$ draws without replacement from $k$ copies of $h/c$ and $6-k$ copies of $l/c$. This follows by expanding the binomial coefficients. Each draw belongs to $[1-\delta,1+\delta]$ since $c\ge Q$.
+
+Use a single random permutation for all prefix lengths. For $b'\ge b$ the additional factors lie between $(1-\delta)^{b'-b}$ and $(1+\delta)^{b'-b}$. Taking expectations bounds the ratio of any two bin multipliers by $(1-\delta)^{-6}$. Write the positive multipliers as $r_b$.
+
+Under normalized weights proportional to the central weights times $r_b^s$, $0\le s\le1$, the derivative of the value mean is $\operatorname{Cov}(v,\ln r_b)$. Each unit projection of $v$ is in $[-8,8]$, and the log range is at most $6\delta/(1-\delta)$. Cauchy--Schwarz bounds the derivative norm by $u=24\delta/(1-\delta)$. Thus every corner output $Y_k$ is within $u$ of $Y_c$. Convexity gives the same bound for $y$.
+
+\sshead{Pay for rounding by nearest-vector optimality}
+If a witness has relative error $\eta$, then $\norm{z-Y_c}\le\eta\norm y+u$. Thus
+\[
+ \norm{z-Y_k}\le\eta\norm y+2u,\qquad \norm{Y_k}\ge\norm y-2u.
+\]
+It suffices that $\eta+2.2u/\norm y\le0.1$. Even the looser $3.2$ multiplier checked in \texttt{sharp.py} suffices. Any successful witness for nonzero $y$ is nonzero and has norm at least $2^{-133}$, hence $\norm y\ge 2^{-133}/1.1$. Substitute to finish. Exact zeros follow the ordinary gate. This is a proof draft, independent of the sample counts.
+\newpage
+\hd{09 \quad TRANSFER}{Where the gain survived}
+Of 4,676 development cases, 4,106 admit a BF16 answer and 570 do not. Of 1,200 fresh transfer cases, 908 admit an answer and 292 do not. A separate historical check covers the 603 earlier cases. Each result below counts certified deliveries.
+\begin{center}\small
+\begin{tabular}{@{}rrrrrrr@{}}\toprule
+ &\multicolumn{2}{c}{Development}&\multicolumn{2}{c}{Fresh transfer}&\multicolumn{2}{c}{Historical}\\
+Slots & Single & Moving & Single & Moving & Single & Moving\\\midrule
+8 & 2,408 & 3,022 & 842 & 881 & 328 & 323\\
+9 & 2,569 & 3,952 & 846 & 908 & 329 & 342\\
+10 & 2,717 & 4,106 & 870 & 908 & 331 & 343\\
+12 & 3,335 & 4,106 & 884 & 908 & 333 & 343\\
+16 & 4,096 & 4,106 & 908 & 908 & 343 & 343\\
+22 & 4,106 & 4,106 & 908 & 908 & 343 & 343\\\bottomrule
+\end{tabular}
+\end{center}
+At 8 slots the moving method loses 4 development and 10 historical certificates despite gains elsewhere. At 9 slots it loses one development certificate. At 10 slots and above, the moving method delivers every feasible answer in each population. All requests were evaluated separately at each budget.
+\sshead{Fresh cases at 12 slots}
+\begin{center}\small
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Family & Requests & Single & Moving & Gain\\\midrule
+Radical roots & 240 & 157 & 168 & 11\\
+Quadratic roots & 240 & 150 & 160 & 10\\
+Larger denominators & 240 & 143 & 143 & 0\\
+Nonparallel residuals & 240 & 226 & 229 & 3\\
+Dense controls & 144 & 144 & 144 & 0\\
+BF16 edges & 96 & 64 & 64 & 0\\\bottomrule
+\end{tabular}
+\end{center}
+The transfer generator was written separately without viewing results or implementation. It shares the same research session and model assumptions. These deliberately constructed cases are neither a random sample of language-model heads nor an external replication.
+
+\highlight{Pricing each digit load separately raises the moving method to 15 slots. Giving the single center all 15 slots yields a transfer tie and a 153-case development gain for the moving method, entirely at constructed BF16 edges.}
+\newpage
+\hd{10 \quad LIMITS}{Two correct answers at the edge}
+Take $n$ copies of $-e_{64}$ at slope zero and $d$ copies of $+e_{64}$ at slope one. Here $e_{64}$ is the last unit vector. Both exponents $j$ are zero. In this example
+\[
+ y=\frac{dX-n}{dX+n}\,e_{64},\qquad z=2^{-133}e_{64}.
+\]
+At small positive $y$, the lower cutoff for this answer is
+\[
+ X_*=\frac{n(11\cdot2^{133}+10)}{d(11\cdot2^{133}-10)}.
+\]
+For $n/d<X<X_*$ even the best BF16 answer fails. A zero output has relative error one.
+
+\sshead{Recovered at the same cost}
+For $(n,d)=(33,31)$ take the exact query tick
+\begin{center}\small\ttfamily 44616017624380943706644622625123768908233975\end{center}
+The actual error is at most $9.9999935740337\%$. The 18-tick interval crosses the cutoff. Narrowing the radius to 14 ticks certifies the same output without a retry or an additional bit of state.
+
+\sshead{A genuine limit of this interval representation}
+For $(n,d)=(154,87)$ use
+\begin{center}\small\ttfamily 407510960938781792102614973228054261146878280\end{center}
+The actual error is at most $9.9999999349937\%$. Directed integer bounds prove
+\[
+ n/d<\lfloor QX\rfloor/Q<X_*< X < (\lfloor QX\rfloor+1)/Q.
+\]
+Every enclosing grid interval contains an infeasible point. No method that must certify the entire interval on this grid can return this answer. Both examples were found after scoring and excluded from all benchmark totals. See \texttt{evidence/sharp.json}.
+
+\highlight{\textbf{Decision \quad Real V72 HOLD.} Next test a signed, query-specific correction to the last tick, then measure complete cost on unseen heads. General attention, compiler behavior, GPU timing, overhead of maintaining summaries and external custody remain outside this study.}
+\end{document}

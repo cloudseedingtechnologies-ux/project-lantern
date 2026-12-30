@@ -1,0 +1,91 @@
+{
+  "line_876_kUnderflowTail": {
+    "min_norm_2m1022": 2.2250738585072014e-308,
+    "min_norm_times_1e_308": 0.0,
+    "underflows_to_exact_zero": true
+  },
+  "gap_65536_T544": {
+    "T": 544,
+    "P": 4,
+    "sink": 4,
+    "rc": 0,
+    "exact_note": "exact y0 ~ +1.5973512670136346e-21",
+    "ok": true,
+    "tiers": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "head0": {
+      "head": 0,
+      "status": 2,
+      "budget": [
+        0.0,
+        0.0,
+        0.0,
+        5.421010862427603e-20,
+        0.0
+      ],
+      "z": -0.0009208103130755065,
+      "z_hex": "-0x1.e2c511719ee16p-11",
+      "vector_sha256": "0cef7c3cbadf1f2b70bcb2195378f0d8ea90a3bbf81f895388235dd5e5d10142"
+    }
+  },
+  "gap_65536_T132": {
+    "T": 132,
+    "P": 1,
+    "sink": 4,
+    "rc": 0,
+    "exact_note": "exact y0 ~ +6.615291532331068e-21",
+    "ok": true,
+    "tiers": [
+      0,
+      0,
+      1,
+      0
+    ],
+    "head0": {
+      "head": 0,
+      "status": 2,
+      "budget": [
+        0.0,
+        0.0,
+        0.0,
+        2.168404344971041e-19,
+        0.0
+      ],
+      "z": -0.003816793893129771,
+      "z_hex": "-0x1.f44659e4a4271p-9",
+      "vector_sha256": "5446541dc721d86d023113723456d4ba2bc58247b1a462e35b97d3fc0587a3b1"
+    }
+  },
+  "underflow_752_T544": {
+    "T": 544,
+    "P": 4,
+    "sink": 4,
+    "rc": 0,
+    "exact_note": "exact y0 ~ +6.300126342168944e-294 (normal binary64!)",
+    "ok": true,
+    "tiers": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "head0": {
+      "head": 0,
+      "status": 0,
+      "budget": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "z": 0.0,
+      "z_hex": "0x0.0p+0",
+      "vector_sha256": "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+    }
+  }
+}

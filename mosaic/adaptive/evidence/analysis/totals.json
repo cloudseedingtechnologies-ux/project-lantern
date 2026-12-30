@@ -1,0 +1,227 @@
+{
+  "edge": {
+    "answers": {
+      "IMPOSSIBLE": 37,
+      "YES": 1115
+    },
+    "arms": {
+      "adaptive": {
+        "cold": 18587634,
+        "high": 0,
+        "loss": 0,
+        "low": 0,
+        "n": 1152,
+        "query": 14565993,
+        "reads": 24516304,
+        "saved": 0,
+        "tie": 1152,
+        "win": 0
+      },
+      "direct": {
+        "cold": 19140570,
+        "high": 2912,
+        "loss": 25,
+        "low": -4,
+        "n": 1152,
+        "query": 15118929,
+        "reads": 24516304,
+        "saved": 552936,
+        "tie": 0,
+        "win": 1127
+      },
+      "frozen": {
+        "cold": 18840294,
+        "high": 797,
+        "loss": 0,
+        "low": 0,
+        "n": 1152,
+        "query": 14818653,
+        "reads": 24516304,
+        "saved": 252660,
+        "tie": 79,
+        "win": 1073
+      },
+      "fused": {
+        "cold": 18824777,
+        "high": 764,
+        "loss": 142,
+        "low": -1,
+        "n": 1152,
+        "query": 14803136,
+        "reads": 24516304,
+        "saved": 237143,
+        "tie": 0,
+        "win": 1010
+      },
+      "split": {
+        "cold": 18827494,
+        "high": 2138,
+        "loss": 650,
+        "low": -31,
+        "n": 1152,
+        "query": 14805853,
+        "reads": 24516304,
+        "saved": 239860,
+        "tie": 0,
+        "win": 502
+      }
+    },
+    "batch": 1010,
+    "caps": 216,
+    "certified_gain": 502,
+    "eliminated_factors": 4260,
+    "hit": {
+      "high": 2138,
+      "loss": 0,
+      "low": 15,
+      "n": 502,
+      "saved": 248959,
+      "tie": 0,
+      "win": 502
+    },
+    "min_floor": 1,
+    "miss": {
+      "high": -3,
+      "loss": 650,
+      "low": -31,
+      "n": 650,
+      "saved": -9099,
+      "tie": 0,
+      "win": 0
+    },
+    "opposites": 12,
+    "packet_bytes": 166308,
+    "peaks": {
+      "mul": 426,
+      "v": 16757,
+      "visits": 5,
+      "width": 963
+    },
+    "proof_bytes": 158288,
+    "residuals": 18336,
+    "setup": 4021641,
+    "sizes": {
+      "columns": 63153,
+      "fixed": 131413,
+      "fixed_deflate": 57934,
+      "jsonl": 397946,
+      "jsonl_deflate": 73961,
+      "mosaic": 52303
+    },
+    "ties": 816,
+    "vanished": 798,
+    "zeros": 0
+  },
+  "new": {
+    "answers": {
+      "YES": 1152
+    },
+    "arms": {
+      "adaptive": {
+        "cold": 22175516,
+        "high": 0,
+        "loss": 0,
+        "low": 0,
+        "n": 1152,
+        "query": 17559274,
+        "reads": 29420983,
+        "saved": 0,
+        "tie": 1152,
+        "win": 0
+      },
+      "direct": {
+        "cold": 22826518,
+        "high": 2996,
+        "loss": 0,
+        "low": 0,
+        "n": 1152,
+        "query": 18210276,
+        "reads": 29423793,
+        "saved": 651002,
+        "tie": 128,
+        "win": 1024
+      },
+      "frozen": {
+        "cold": 22490697,
+        "high": 797,
+        "loss": 0,
+        "low": 0,
+        "n": 1152,
+        "query": 17874455,
+        "reads": 29420983,
+        "saved": 315181,
+        "tie": 198,
+        "win": 954
+      },
+      "fused": {
+        "cold": 22474650,
+        "high": 764,
+        "loss": 101,
+        "low": -1,
+        "n": 1152,
+        "query": 17858408,
+        "reads": 29420983,
+        "saved": 299134,
+        "tie": 128,
+        "win": 923
+      },
+      "split": {
+        "cold": 22428422,
+        "high": 2222,
+        "loss": 601,
+        "low": -31,
+        "n": 1152,
+        "query": 17812180,
+        "reads": 29423793,
+        "saved": 252906,
+        "tie": 128,
+        "win": 423
+      }
+    },
+    "batch": 923,
+    "caps": 192,
+    "certified_gain": 423,
+    "eliminated_factors": 3909,
+    "hit": {
+      "high": 2222,
+      "loss": 0,
+      "low": 27,
+      "n": 423,
+      "saved": 262123,
+      "tie": 0,
+      "win": 423
+    },
+    "min_floor": 13,
+    "miss": {
+      "high": -3,
+      "loss": 601,
+      "low": -31,
+      "n": 601,
+      "saved": -9217,
+      "tie": 0,
+      "win": 0
+    },
+    "opposites": 0,
+    "packet_bytes": 322766,
+    "peaks": {
+      "mul": 502,
+      "v": 21601,
+      "visits": 15,
+      "width": 992
+    },
+    "proof_bytes": 182244,
+    "residuals": 18448,
+    "setup": 4616242,
+    "sizes": {
+      "columns": 63449,
+      "fixed": 131413,
+      "fixed_deflate": 60857,
+      "jsonl": 398704,
+      "jsonl_deflate": 77974,
+      "mosaic": 55171
+    },
+    "ties": 0,
+    "vanished": 631,
+    "zeros": 66
+  }
+}

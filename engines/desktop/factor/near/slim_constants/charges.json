@@ -1,0 +1,89 @@
+{
+  "cache": {
+    "bytes": {
+      "all_Q250_moments": 5600,
+      "all_steps": 1328,
+      "grouped_keys": 3598,
+      "index_and_expiry": 4098,
+      "one_signed_row": 8224,
+      "retained_Q274_and_Q250": 40602,
+      "wide_slots": 1536
+    },
+    "distinct": 956,
+    "hits": 1092,
+    "peak": 303,
+    "per_row_max": [
+      102,
+      140,
+      179,
+      206,
+      240,
+      261,
+      284,
+      303,
+      302,
+      295,
+      286,
+      272,
+      249,
+      220,
+      158,
+      85
+    ],
+    "spare": 550,
+    "total": 64986
+  },
+  "setup": {
+    "all_steps": {
+      "counts": {
+        "Add": 95,
+        "BitAnd": 16,
+        "FloorDiv": 50,
+        "LShift": 50,
+        "Mult": 60,
+        "RShift": 62,
+        "wide": 283
+      },
+      "credits": 1309,
+      "max_operand_bits": [
+        335,
+        335
+      ],
+      "max_output_bits": 669
+    },
+    "direct": {
+      "counts": {
+        "Add": 16,
+        "FloorDiv": 16,
+        "Mult": 4064,
+        "RShift": 8176,
+        "wide": 8160
+      },
+      "credits": 32768,
+      "max_operand_bits": [
+        280,
+        275
+      ],
+      "max_output_bits": 554,
+      "with_steps": 34077,
+      "with_steps_and_paired_sums": 38173
+    },
+    "shared": {
+      "counts": {
+        "Add": 16,
+        "FloorDiv": 16,
+        "Mult": 1910,
+        "RShift": 3838,
+        "wide": 3852
+      },
+      "credits": 15506,
+      "max_operand_bits": [
+        280,
+        275
+      ],
+      "max_output_bits": 554,
+      "with_steps": 16815,
+      "with_steps_and_paired_sums": 20911
+    }
+  }
+}

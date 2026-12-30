@@ -1,0 +1,25 @@
+{
+  "cost": {
+    "add_headroom": 296,
+    "adds": 4226,
+    "product_headroom": 1140,
+    "products": 4018,
+    "rounding_divmods": 64
+  },
+  "image_bytes": 651,
+  "probes": {
+    "convolutions": 25,
+    "guard": 3220,
+    "packed": 49
+  },
+  "python": "3.12.14",
+  "scope": "pins, image and arithmetic only",
+  "sha256": {
+    "desktop.py": "c9057303364c7d2cefb254f23a60873502b3eeb29a472eeb84319dd3b1bb7250",
+    "geometry.py": "25ae6f047209ba224cdae8ae77bbcb73c48f3e4411ede88054ccfd4b23fd4a8a",
+    "limbs.py": "78a2175a24437381415c8d88f20fa27e4bd1e249062571c1f799b5b3acc50f73",
+    "wide.bin": "325e2362acf35fb863e34a118034660a2c423a140abe5c2fdd64fcd55ee766a0",
+    "wide.py": "71a94166a50b99affc44251abbf096d2ab7acde33a2fda35f1de02199e870c99"
+  },
+  "status": "PASS"
+}

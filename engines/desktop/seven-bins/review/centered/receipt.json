@@ -1,0 +1,88 @@
+{
+  "bounds": {
+    "highest_ratio_ppm_ceiling": {
+      "6": 158919,
+      "12": 609381
+    },
+    "odd_a_1_to_73_first_k": [
+      84,
+      92,
+      99,
+      105,
+      110,
+      114,
+      117,
+      120,
+      122,
+      124,
+      126,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      139,
+      139,
+      140,
+      141,
+      142,
+      143,
+      143,
+      144,
+      145,
+      145,
+      146,
+      147,
+      147,
+      148,
+      148,
+      149,
+      149
+    ],
+    "optional_min_divisor_extra_pairs": [
+      [
+        1,
+        81
+      ],
+      [
+        1,
+        82
+      ],
+      [
+        1,
+        83
+      ]
+    ],
+    "positive": 684,
+    "signed_plus_zero": 1369
+  },
+  "identities": 228,
+  "logical": {
+    "add_budget_remaining": 13,
+    "adds": 4509,
+    "clamp_comparisons": 336,
+    "divmods": 64,
+    "logical_bytes": 40963,
+    "product_budget_remaining": 684,
+    "products": 4474,
+    "rom_with_order_table": 1340,
+    "series_phase_bytes": 13384
+  },
+  "orders_checked": 42,
+  "pins": {
+    "post/centered.py": "085f0c4ec8e52291e01ce11514787c95c9fa97344fa4c2c327a9522c23783707",
+    "scripts/desktop.py": "c9057303364c7d2cefb254f23a60873502b3eeb29a472eeb84319dd3b1bb7250",
+    "scripts/geometry.py": "25ae6f047209ba224cdae8ae77bbcb73c48f3e4411ede88054ccfd4b23fd4a8a",
+    "scripts/limbs.py": "78a2175a24437381415c8d88f20fa27e4bd1e249062571c1f799b5b3acc50f73",
+    "scripts/series.bin": "b6eb810dae68c3a1f0e2d6a3afc500aa2a03ff6ea3969ad1f970d7bda4eac5d6",
+    "scripts/series.py": "25fb26fb57f7c69eb67262e1f7d2cdd76b8cfee37a392c16c8f817686905856f",
+    "scripts/wide.py": "71a94166a50b99affc44251abbf096d2ab7acde33a2fda35f1de02199e870c99"
+  },
+  "python": "3.12.14",
+  "scope": "source pins, exact inequalities and identities only",
+  "status": "PASS"
+}

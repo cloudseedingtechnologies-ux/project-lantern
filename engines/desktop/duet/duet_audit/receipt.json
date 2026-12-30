@@ -1,0 +1,1572 @@
+{
+  "checker": "0e53b9495d86ec4abd78e6c51522d281a97d5226d05129bfb5c74dc465042701",
+  "comparisons": 3040,
+  "control_rejections": [
+    "bad directory",
+    "bad paired bytes",
+    "bad step",
+    "boolean query",
+    "excess cap",
+    "extra session",
+    "invalid query",
+    "mismatched record",
+    "omitted session",
+    "out of range",
+    "packet 0",
+    "packet 1",
+    "packet 15871",
+    "packet 2",
+    "packet 254",
+    "packet 8191",
+    "truncated"
+  ],
+  "denials": 6080,
+  "exact_budget_repeats": 3040,
+  "fixtures": [
+    {
+      "base": 31162,
+      "core": {
+        "Choose": 1,
+        "Duet": 1,
+        "DuetLocal": 1,
+        "Parity": 1,
+        "Solo": 1
+      },
+      "details": {
+        "Choose": {
+          "mult": 12,
+          "peak": 19,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 0,
+          "walks": 0
+        },
+        "Duet": {
+          "mult": 12,
+          "peak": 19,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 0,
+          "walks": 0
+        },
+        "DuetLocal": {
+          "mult": 12,
+          "peak": 19,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 0,
+          "walks": 0
+        },
+        "Parity": {
+          "mult": 12,
+          "peak": 19,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 0,
+          "walks": 0
+        },
+        "Solo": {
+          "mult": 12,
+          "peak": 19,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 0,
+          "walks": 0
+        }
+      },
+      "generation": {},
+      "name": "zero",
+      "needed": {},
+      "negative_zero": 0,
+      "online": 288,
+      "packet": "18259633980cbbe97db9055348230c3532d26dfb33b48d2707429fc31bcead47",
+      "raw": "cc61635da46b2c9974335ea37e0b5fd660a5c8a42a89b271fa7ec2ac4b8b26f6",
+      "selected": false,
+      "shape": {
+        "A": 0,
+        "M": 0,
+        "T": 15,
+        "choice": 56,
+        "extra_radix": 0,
+        "links": 0,
+        "pair_dot": 25,
+        "prepare": 5
+      },
+      "stages": {
+        "mask": 32
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 31150,
+      "core": {
+        "Choose": 4654,
+        "Duet": 4673,
+        "DuetLocal": 5039,
+        "Parity": 4598,
+        "Solo": 4929
+      },
+      "details": {
+        "Choose": {
+          "mult": 19,
+          "peak": 497,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 3888,
+          "walks": 0
+        },
+        "Duet": {
+          "mult": 251,
+          "peak": 497,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 3888,
+          "walks": 0
+        },
+        "DuetLocal": {
+          "mult": 251,
+          "peak": 497,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 1328,
+          "walks": 0
+        },
+        "Parity": {
+          "mult": 19,
+          "peak": 497,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 3888,
+          "walks": 0
+        },
+        "Solo": {
+          "mult": 251,
+          "peak": 497,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 7776,
+          "walks": 0
+        }
+      },
+      "generation": {},
+      "name": "only-center",
+      "needed": {},
+      "negative_zero": 0,
+      "online": 2976,
+      "packet": "b239d6fc2a24fe4d0e3a95e1b856b8c80ef537fa5b2e99001405aed0f3dcd2e9",
+      "raw": "a1b34b961407feb1f8c3db91a1e7bc86339f6d3864c209002f421e97e48cfd00",
+      "selected": true,
+      "shape": {
+        "A": 0,
+        "M": 0,
+        "T": 15,
+        "choice": 56,
+        "extra_radix": 0,
+        "links": 0,
+        "pair_dot": 25,
+        "prepare": 5
+      },
+      "stages": {
+        "ordinary": 32
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 31149,
+      "core": {
+        "Choose": 4838,
+        "Duet": 4737,
+        "DuetLocal": 6654,
+        "Parity": 5214,
+        "Solo": 5057
+      },
+      "details": {
+        "Choose": {
+          "mult": 256,
+          "peak": 502,
+          "radix": 30,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "Duet": {
+          "mult": 256,
+          "peak": 502,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "DuetLocal": {
+          "mult": 277,
+          "peak": 554,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 1328,
+          "walks": 0
+        },
+        "Parity": {
+          "mult": 256,
+          "peak": 502,
+          "radix": 30,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "Solo": {
+          "mult": 256,
+          "peak": 502,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 9824,
+          "walks": 0
+        }
+      },
+      "generation": {},
+      "name": "one-side",
+      "needed": {},
+      "negative_zero": 0,
+      "online": 2976,
+      "packet": "b239d6fc2a24fe4d0e3a95e1b856b8c80ef537fa5b2e99001405aed0f3dcd2e9",
+      "raw": "c070631791b7ed25d2997b57fde34028a328818346667a3eecf441d308221040",
+      "selected": false,
+      "shape": {
+        "A": 7,
+        "M": 1,
+        "T": 15,
+        "choice": 56,
+        "extra_radix": 30,
+        "links": 0,
+        "pair_dot": 57,
+        "prepare": 45
+      },
+      "stages": {
+        "ordinary": 32
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 31166,
+      "core": {
+        "Choose": 4508,
+        "Duet": 4705,
+        "DuetLocal": 6622,
+        "Parity": 4452,
+        "Solo": 5025
+      },
+      "details": {
+        "Choose": {
+          "mult": 256,
+          "peak": 501,
+          "radix": 15,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "Duet": {
+          "mult": 256,
+          "peak": 501,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "DuetLocal": {
+          "mult": 277,
+          "peak": 554,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 1328,
+          "walks": 0
+        },
+        "Parity": {
+          "mult": 256,
+          "peak": 501,
+          "radix": 15,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "Solo": {
+          "mult": 256,
+          "peak": 501,
+          "radix": 0,
+          "steps": 0,
+          "traffic": 9824,
+          "walks": 0
+        }
+      },
+      "generation": {},
+      "name": "paired-limit",
+      "needed": {},
+      "negative_zero": 0,
+      "online": 2976,
+      "packet": "024901cfc1a744bdf5a162b7a1d5ffb677a51a46a528956f00c4aa895664d67a",
+      "raw": "623ff07c72708c5e97753ac55fccc7e6b3405069b219edf5e70f821795dceed2",
+      "selected": true,
+      "shape": {
+        "A": 7,
+        "M": 1,
+        "T": 30,
+        "choice": 56,
+        "extra_radix": 15,
+        "links": 0,
+        "pair_dot": 42,
+        "prepare": 35
+      },
+      "stages": {
+        "ordinary": 32
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 43474,
+      "core": {
+        "Choose": 26078,
+        "Duet": 22785,
+        "DuetLocal": 47885,
+        "Parity": 31674,
+        "Solo": 31233
+      },
+      "details": {
+        "Choose": {
+          "mult": 265,
+          "peak": 495,
+          "radix": 2703,
+          "steps": 0,
+          "traffic": 134960,
+          "walks": 0
+        },
+        "Duet": {
+          "mult": 265,
+          "peak": 495,
+          "radix": 768,
+          "steps": 0,
+          "traffic": 134960,
+          "walks": 0
+        },
+        "DuetLocal": {
+          "mult": 277,
+          "peak": 554,
+          "radix": 768,
+          "steps": 0,
+          "traffic": 1328,
+          "walks": 0
+        },
+        "Parity": {
+          "mult": 261,
+          "peak": 495,
+          "radix": 2703,
+          "steps": 0,
+          "traffic": 134960,
+          "walks": 0
+        },
+        "Solo": {
+          "mult": 265,
+          "peak": 495,
+          "radix": 768,
+          "steps": 0,
+          "traffic": 269920,
+          "walks": 0
+        }
+      },
+      "generation": {},
+      "name": "linked",
+      "needed": {},
+      "negative_zero": 0,
+      "online": 2976,
+      "packet": "f79d5468b94eebdca8aa19feab315265db35ab88ad39d401dce60cd262bdab51",
+      "raw": "f9c0442cde242447d2ce3498cd9d9669a0cab3777042cee2331b92e1415903d8",
+      "selected": false,
+      "shape": {
+        "A": 127,
+        "M": 128,
+        "T": 301,
+        "choice": 68,
+        "extra_radix": 1935,
+        "links": 4,
+        "pair_dot": 956,
+        "prepare": 3225
+      },
+      "stages": {
+        "ordinary": 32
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 35323,
+      "core": {
+        "Choose": 51347,
+        "Duet": 83521,
+        "DuetLocal": 108621,
+        "Parity": 50769,
+        "Solo": 91969
+      },
+      "details": {
+        "Choose": {
+          "mult": 261,
+          "peak": 497,
+          "radix": 6126,
+          "steps": 0,
+          "traffic": 134960,
+          "walks": 0
+        },
+        "Duet": {
+          "mult": 261,
+          "peak": 497,
+          "radix": 3564,
+          "steps": 0,
+          "traffic": 134960,
+          "walks": 0
+        },
+        "DuetLocal": {
+          "mult": 277,
+          "peak": 554,
+          "radix": 3564,
+          "steps": 0,
+          "traffic": 1328,
+          "walks": 0
+        },
+        "Parity": {
+          "mult": 261,
+          "peak": 497,
+          "radix": 6126,
+          "steps": 0,
+          "traffic": 134960,
+          "walks": 0
+        },
+        "Solo": {
+          "mult": 261,
+          "peak": 497,
+          "radix": 3564,
+          "steps": 0,
+          "traffic": 269920,
+          "walks": 0
+        }
+      },
+      "generation": {},
+      "name": "unsigned-pairs",
+      "needed": {},
+      "negative_zero": 0,
+      "online": 2880,
+      "packet": "e3b61440ec4d245b7f3dfccb1041eed863b9acc48aafb9ad804159ece45b449c",
+      "raw": "25ec68ae71b472e3839beab4d07c1a798ed42b8e22d03931c710cda74a03d8be",
+      "selected": true,
+      "shape": {
+        "A": 127,
+        "M": 128,
+        "T": 2231,
+        "choice": 578,
+        "extra_radix": 2562,
+        "links": 0,
+        "pair_dot": 2169,
+        "prepare": 3936
+      },
+      "stages": {
+        "ordinary": 32
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 31217,
+      "core": {
+        "Choose": 4210,
+        "Duet": 4097,
+        "DuetLocal": 4627,
+        "Parity": 4152,
+        "Solo": 4481
+      },
+      "details": {
+        "Choose": {
+          "mult": 252,
+          "peak": 479,
+          "radix": 24,
+          "steps": 0,
+          "traffic": 5936,
+          "walks": 0
+        },
+        "Duet": {
+          "mult": 252,
+          "peak": 479,
+          "radix": 9,
+          "steps": 0,
+          "traffic": 5936,
+          "walks": 0
+        },
+        "DuetLocal": {
+          "mult": 275,
+          "peak": 549,
+          "radix": 9,
+          "steps": 0,
+          "traffic": 1328,
+          "walks": 0
+        },
+        "Parity": {
+          "mult": 252,
+          "peak": 479,
+          "radix": 24,
+          "steps": 0,
+          "traffic": 5936,
+          "walks": 0
+        },
+        "Solo": {
+          "mult": 252,
+          "peak": 479,
+          "radix": 9,
+          "steps": 0,
+          "traffic": 11872,
+          "walks": 0
+        }
+      },
+      "generation": {},
+      "name": "tie-price",
+      "needed": {},
+      "negative_zero": 0,
+      "online": 1408,
+      "packet": "dc406deb31d1ff12f2efb7c30bd90cf6fd33888a2ee363d8b7068b36ace9a2e4",
+      "raw": "ad2c3df8cb08875fee0d84ed2224cc3c8f0a521da44ceeb661ae414e5ec5d07b",
+      "selected": false,
+      "shape": {
+        "A": 1,
+        "M": 2,
+        "T": 22,
+        "choice": 58,
+        "extra_radix": 15,
+        "links": 0,
+        "pair_dot": 44,
+        "prepare": 55
+      },
+      "stages": {
+        "ordinary": 32
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 31202,
+      "core": {
+        "Choose": 4886,
+        "Duet": 4769,
+        "DuetLocal": 5299,
+        "Parity": 4818,
+        "Solo": 5153
+      },
+      "details": {
+        "Choose": {
+          "mult": 253,
+          "peak": 480,
+          "radix": 54,
+          "steps": 0,
+          "traffic": 5936,
+          "walks": 0
+        },
+        "Duet": {
+          "mult": 252,
+          "peak": 480,
+          "radix": 18,
+          "steps": 0,
+          "traffic": 5936,
+          "walks": 0
+        },
+        "DuetLocal": {
+          "mult": 275,
+          "peak": 549,
+          "radix": 18,
+          "steps": 0,
+          "traffic": 1328,
+          "walks": 0
+        },
+        "Parity": {
+          "mult": 253,
+          "peak": 480,
+          "radix": 54,
+          "steps": 0,
+          "traffic": 5936,
+          "walks": 0
+        },
+        "Solo": {
+          "mult": 252,
+          "peak": 480,
+          "radix": 18,
+          "steps": 0,
+          "traffic": 11872,
+          "walks": 0
+        }
+      },
+      "generation": {},
+      "name": "prepare-reversal",
+      "needed": {},
+      "negative_zero": 0,
+      "online": 2368,
+      "packet": "d8a541ab869a57fc20da17648c61a56e81502c9544c2d93e666404ebf6296511",
+      "raw": "6d2e6c21f401f9cf58e9bf1e093c98913ab9d4429eb22af9aed1e2d38bcfcd97",
+      "selected": true,
+      "shape": {
+        "A": 1,
+        "M": 2,
+        "T": 29,
+        "choice": 68,
+        "extra_radix": 36,
+        "links": 0,
+        "pair_dot": 57,
+        "prepare": 65
+      },
+      "stages": {
+        "ordinary": 32
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 31190,
+      "core": {
+        "Choose": 4042,
+        "Duet": 4001,
+        "DuetLocal": 4336,
+        "Parity": 3986,
+        "Solo": 4321
+      },
+      "details": {
+        "Choose": {
+          "mult": 252,
+          "peak": 479,
+          "radix": 18,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "Duet": {
+          "mult": 251,
+          "peak": 479,
+          "radix": 6,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "DuetLocal": {
+          "mult": 251,
+          "peak": 479,
+          "radix": 6,
+          "steps": 0,
+          "traffic": 1328,
+          "walks": 0
+        },
+        "Parity": {
+          "mult": 252,
+          "peak": 479,
+          "radix": 18,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "Solo": {
+          "mult": 251,
+          "peak": 479,
+          "radix": 6,
+          "steps": 0,
+          "traffic": 9824,
+          "walks": 0
+        }
+      },
+      "generation": {},
+      "name": "choice-reversal",
+      "needed": {},
+      "negative_zero": 0,
+      "online": 1408,
+      "packet": "01063b5c44282e13ebc3057aa3a2c5d3ad58f72beff93f4cb8d9c753ec9f33f3",
+      "raw": "0ab0fbd0cdb1189d2c2cd22417e84b0ab8a4d5b53c9dcdfdfefabce17e040d20",
+      "selected": true,
+      "shape": {
+        "A": 0,
+        "M": 1,
+        "T": 21,
+        "choice": 56,
+        "extra_radix": 12,
+        "links": 0,
+        "pair_dot": 39,
+        "prepare": 33
+      },
+      "stages": {
+        "ordinary": 32
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 31190,
+      "core": {
+        "Choose": 3992,
+        "Duet": 4001,
+        "DuetLocal": 4336,
+        "Parity": 3936,
+        "Solo": 4321
+      },
+      "details": {
+        "Choose": {
+          "mult": 252,
+          "peak": 480,
+          "radix": 15,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "Duet": {
+          "mult": 251,
+          "peak": 480,
+          "radix": 6,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "DuetLocal": {
+          "mult": 251,
+          "peak": 480,
+          "radix": 6,
+          "steps": 0,
+          "traffic": 1328,
+          "walks": 0
+        },
+        "Parity": {
+          "mult": 252,
+          "peak": 480,
+          "radix": 15,
+          "steps": 0,
+          "traffic": 4912,
+          "walks": 0
+        },
+        "Solo": {
+          "mult": 251,
+          "peak": 480,
+          "radix": 6,
+          "steps": 0,
+          "traffic": 9824,
+          "walks": 0
+        }
+      },
+      "generation": {},
+      "name": "choice-win",
+      "needed": {},
+      "negative_zero": 0,
+      "online": 1408,
+      "packet": "07955af9785722c422cbbc60f327d78adcc89e4015c95c2ec50e173847ca17a8",
+      "raw": "b12754d3823f7c0dde56b3785e12bf3619e21a7f5dc1dba0034554a56a35f777",
+      "selected": true,
+      "shape": {
+        "A": 0,
+        "M": 1,
+        "T": 21,
+        "choice": 56,
+        "extra_radix": 9,
+        "links": 0,
+        "pair_dot": 36,
+        "prepare": 31
+      },
+      "stages": {
+        "ordinary": 32
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 43432,
+      "core": {
+        "Choose": 27966,
+        "Duet": 24673,
+        "DuetLocal": 49773,
+        "Parity": 33658,
+        "Solo": 33121
+      },
+      "details": {
+        "Choose": {
+          "mult": 264,
+          "peak": 498,
+          "radix": 2703,
+          "steps": 0,
+          "traffic": 134960,
+          "walks": 0
+        },
+        "Duet": {
+          "mult": 264,
+          "peak": 498,
+          "radix": 768,
+          "steps": 0,
+          "traffic": 134960,
+          "walks": 0
+        },
+        "DuetLocal": {
+          "mult": 277,
+          "peak": 554,
+          "radix": 768,
+          "steps": 0,
+          "traffic": 1328,
+          "walks": 0
+        },
+        "Parity": {
+          "mult": 264,
+          "peak": 498,
+          "radix": 2703,
+          "steps": 0,
+          "traffic": 134960,
+          "walks": 0
+        },
+        "Solo": {
+          "mult": 264,
+          "peak": 498,
+          "radix": 768,
+          "steps": 0,
+          "traffic": 269920,
+          "walks": 0
+        }
+      },
+      "generation": {},
+      "name": "constant-ties",
+      "needed": {},
+      "negative_zero": 0,
+      "online": 2976,
+      "packet": "9456be14642800ad6f027ecc5699afa043a50692d5ec13fa68d73e07e0660a9b",
+      "raw": "b1aa4e0ccc41050f855cefd5408630276881a46cebbbdf4d8289e09494c8f10c",
+      "selected": false,
+      "shape": {
+        "A": 127,
+        "M": 128,
+        "T": 298,
+        "choice": 68,
+        "extra_radix": 1935,
+        "links": 4,
+        "pair_dot": 956,
+        "prepare": 3225
+      },
+      "stages": {
+        "ordinary": 32
+      },
+      "ties": 128,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 31544,
+      "core": {
+        "Choose": 18727,
+        "Duet": 18084,
+        "DuetLocal": 25926,
+        "Parity": 22555,
+        "Solo": 19686
+      },
+      "details": {
+        "Choose": {
+          "mult": 340,
+          "peak": 979,
+          "radix": 498,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "Duet": {
+          "mult": 340,
+          "peak": 979,
+          "radix": 78,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "DuetLocal": {
+          "mult": 340,
+          "peak": 979,
+          "radix": 78,
+          "steps": 255,
+          "traffic": 1328,
+          "walks": 1
+        },
+        "Parity": {
+          "mult": 340,
+          "peak": 979,
+          "radix": 498,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "Solo": {
+          "mult": 340,
+          "peak": 979,
+          "radix": 78,
+          "steps": 267,
+          "traffic": 36448,
+          "walks": 2
+        }
+      },
+      "generation": {
+        "1": 256
+      },
+      "name": "small-1_1",
+      "needed": {
+        "-1": 256,
+        "1": 13
+      },
+      "negative_zero": 0,
+      "online": 2992,
+      "packet": "3305c00afa07f892fac79825a82d0e6d8613f5d6e28874b85a7ea179a9b41808",
+      "raw": "34e39f8067033861c9207d38eb3e0143300c90b4a2d4728d93a3bacefb75b8d0",
+      "selected": false,
+      "shape": {
+        "A": 35,
+        "M": 14,
+        "T": 100,
+        "choice": 92,
+        "extra_radix": 420,
+        "links": 3,
+        "pair_dot": 445,
+        "prepare": 551
+      },
+      "stages": {
+        "marked": 2,
+        "ordinary": 30
+      },
+      "ties": 0,
+      "votes": {
+        "IMPOSSIBLE": 2,
+        "YES": 30
+      }
+    },
+    {
+      "base": 31569,
+      "core": {
+        "Choose": 16877,
+        "Duet": 16410,
+        "DuetLocal": 24252,
+        "Parity": 17223,
+        "Solo": 17562
+      },
+      "details": {
+        "Choose": {
+          "mult": 340,
+          "peak": 977,
+          "radix": 252,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "Duet": {
+          "mult": 340,
+          "peak": 977,
+          "radix": 84,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "DuetLocal": {
+          "mult": 340,
+          "peak": 977,
+          "radix": 84,
+          "steps": 255,
+          "traffic": 1328,
+          "walks": 1
+        },
+        "Parity": {
+          "mult": 340,
+          "peak": 977,
+          "radix": 252,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "Solo": {
+          "mult": 340,
+          "peak": 977,
+          "radix": 84,
+          "steps": 255,
+          "traffic": 36448,
+          "walks": 1
+        }
+      },
+      "generation": {
+        "1": 256
+      },
+      "name": "one-mark-1",
+      "needed": {
+        "-1": 256
+      },
+      "negative_zero": 0,
+      "online": 1400,
+      "packet": "1b97efa8b3590faa404d4453acd898d8121ab5ecc9b6faa3002fd8bf8da7c56e",
+      "raw": "596412892935d9c70c96d8e969555de21eb7e370c4eae262f73c5d92e2be1ed3",
+      "selected": false,
+      "shape": {
+        "A": 35,
+        "M": 14,
+        "T": 81,
+        "choice": 86,
+        "extra_radix": 168,
+        "links": 0,
+        "pair_dot": 189,
+        "prepare": 381
+      },
+      "stages": {
+        "marked": 1,
+        "ordinary": 31
+      },
+      "ties": 0,
+      "votes": {
+        "IMPOSSIBLE": 2,
+        "YES": 30
+      }
+    },
+    {
+      "base": 31594,
+      "core": {
+        "Choose": 19421,
+        "Duet": 18672,
+        "DuetLocal": 27325,
+        "Parity": 23915,
+        "Solo": 20577
+      },
+      "details": {
+        "Choose": {
+          "mult": 340,
+          "peak": 980,
+          "radix": 579,
+          "steps": 255,
+          "traffic": 21296,
+          "walks": 1
+        },
+        "Duet": {
+          "mult": 340,
+          "peak": 980,
+          "radix": 93,
+          "steps": 255,
+          "traffic": 21296,
+          "walks": 1
+        },
+        "DuetLocal": {
+          "mult": 340,
+          "peak": 980,
+          "radix": 93,
+          "steps": 255,
+          "traffic": 1328,
+          "walks": 1
+        },
+        "Parity": {
+          "mult": 340,
+          "peak": 980,
+          "radix": 579,
+          "steps": 255,
+          "traffic": 21296,
+          "walks": 1
+        },
+        "Solo": {
+          "mult": 340,
+          "peak": 980,
+          "radix": 93,
+          "steps": 270,
+          "traffic": 42592,
+          "walks": 2
+        }
+      },
+      "generation": {
+        "1": 256
+      },
+      "name": "small-1_4",
+      "needed": {
+        "-1": 256,
+        "1": 16
+      },
+      "negative_zero": 0,
+      "online": 2996,
+      "packet": "97877f2973f94991888dbcb93f4053f9e3e0f9eef9fa4acdee3b44bff5223630",
+      "raw": "29bdae08d83fbe7d931abcad486aab752d9864494a7c121cf468087ce5ce383b",
+      "selected": false,
+      "shape": {
+        "A": 39,
+        "M": 17,
+        "T": 111,
+        "choice": 98,
+        "extra_radix": 486,
+        "links": 3,
+        "pair_dot": 509,
+        "prepare": 651
+      },
+      "stages": {
+        "marked": 2,
+        "ordinary": 30
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 31563,
+      "core": {
+        "Choose": 18727,
+        "Duet": 18084,
+        "DuetLocal": 25926,
+        "Parity": 22555,
+        "Solo": 19686
+      },
+      "details": {
+        "Choose": {
+          "mult": 340,
+          "peak": 979,
+          "radix": 498,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "Duet": {
+          "mult": 340,
+          "peak": 979,
+          "radix": 78,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "DuetLocal": {
+          "mult": 340,
+          "peak": 979,
+          "radix": 78,
+          "steps": 255,
+          "traffic": 1328,
+          "walks": 1
+        },
+        "Parity": {
+          "mult": 340,
+          "peak": 979,
+          "radix": 498,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "Solo": {
+          "mult": 340,
+          "peak": 979,
+          "radix": 78,
+          "steps": 267,
+          "traffic": 36448,
+          "walks": 2
+        }
+      },
+      "generation": {
+        "1": 256
+      },
+      "name": "small1_1",
+      "needed": {
+        "-1": 13,
+        "1": 256
+      },
+      "negative_zero": 0,
+      "online": 2992,
+      "packet": "32adc011116ebaba5fc8ef421c9613162b3e1b032b3a9e4e01df040ba16c20c8",
+      "raw": "a701becb85392214699981ce711d9206317c50dfe591160e43ff4311830c4926",
+      "selected": false,
+      "shape": {
+        "A": 35,
+        "M": 14,
+        "T": 100,
+        "choice": 92,
+        "extra_radix": 420,
+        "links": 3,
+        "pair_dot": 445,
+        "prepare": 551
+      },
+      "stages": {
+        "marked": 2,
+        "ordinary": 30
+      },
+      "ties": 0,
+      "votes": {
+        "IMPOSSIBLE": 2,
+        "YES": 30
+      }
+    },
+    {
+      "base": 31558,
+      "core": {
+        "Choose": 17251,
+        "Duet": 16784,
+        "DuetLocal": 24626,
+        "Parity": 17245,
+        "Solo": 17936
+      },
+      "details": {
+        "Choose": {
+          "mult": 340,
+          "peak": 977,
+          "radix": 246,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "Duet": {
+          "mult": 340,
+          "peak": 977,
+          "radix": 78,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "DuetLocal": {
+          "mult": 340,
+          "peak": 977,
+          "radix": 78,
+          "steps": 255,
+          "traffic": 1328,
+          "walks": 1
+        },
+        "Parity": {
+          "mult": 340,
+          "peak": 977,
+          "radix": 246,
+          "steps": 255,
+          "traffic": 18224,
+          "walks": 1
+        },
+        "Solo": {
+          "mult": 340,
+          "peak": 977,
+          "radix": 78,
+          "steps": 255,
+          "traffic": 36448,
+          "walks": 1
+        }
+      },
+      "generation": {
+        "1": 256
+      },
+      "name": "one-mark1",
+      "needed": {
+        "1": 256
+      },
+      "negative_zero": 0,
+      "online": 1400,
+      "packet": "bb94dc791ad00185927ba9554697a65d6217f4114528d2eca5a471400d330e15",
+      "raw": "23f5cc7e4c1914f9037c9fed7c45d36b141d5f56fba7f677fcffc8e8dd7e8e42",
+      "selected": false,
+      "shape": {
+        "A": 35,
+        "M": 14,
+        "T": 92,
+        "choice": 86,
+        "extra_radix": 168,
+        "links": 0,
+        "pair_dot": 189,
+        "prepare": 381
+      },
+      "stages": {
+        "marked": 1,
+        "ordinary": 31
+      },
+      "ties": 0,
+      "votes": {
+        "IMPOSSIBLE": 2,
+        "YES": 30
+      }
+    },
+    {
+      "base": 31593,
+      "core": {
+        "Choose": 19421,
+        "Duet": 18672,
+        "DuetLocal": 27325,
+        "Parity": 23915,
+        "Solo": 20577
+      },
+      "details": {
+        "Choose": {
+          "mult": 340,
+          "peak": 980,
+          "radix": 579,
+          "steps": 255,
+          "traffic": 21296,
+          "walks": 1
+        },
+        "Duet": {
+          "mult": 340,
+          "peak": 980,
+          "radix": 93,
+          "steps": 255,
+          "traffic": 21296,
+          "walks": 1
+        },
+        "DuetLocal": {
+          "mult": 340,
+          "peak": 980,
+          "radix": 93,
+          "steps": 255,
+          "traffic": 1328,
+          "walks": 1
+        },
+        "Parity": {
+          "mult": 340,
+          "peak": 980,
+          "radix": 579,
+          "steps": 255,
+          "traffic": 21296,
+          "walks": 1
+        },
+        "Solo": {
+          "mult": 340,
+          "peak": 980,
+          "radix": 93,
+          "steps": 270,
+          "traffic": 42592,
+          "walks": 2
+        }
+      },
+      "generation": {
+        "1": 256
+      },
+      "name": "small1_4",
+      "needed": {
+        "-1": 16,
+        "1": 256
+      },
+      "negative_zero": 0,
+      "online": 2996,
+      "packet": "2d3b7ccf1f220afdb0c72da8e2af87194c4139572e0dbf497d237ffac194817c",
+      "raw": "966c39a06745875093fe996ac0c3b2165c05a383a972997748fe4c972a9f0a10",
+      "selected": false,
+      "shape": {
+        "A": 39,
+        "M": 17,
+        "T": 111,
+        "choice": 98,
+        "extra_radix": 486,
+        "links": 3,
+        "pair_dot": 509,
+        "prepare": 651
+      },
+      "stages": {
+        "marked": 2,
+        "ordinary": 30
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 34871,
+      "core": {
+        "Choose": 59150,
+        "Duet": 53812,
+        "DuetLocal": 78912,
+        "Parity": 85256,
+        "Solo": 68704
+      },
+      "details": {
+        "Choose": {
+          "mult": 346,
+          "peak": 801,
+          "radix": 5358,
+          "steps": 255,
+          "traffic": 134960,
+          "walks": 1
+        },
+        "Duet": {
+          "mult": 346,
+          "peak": 801,
+          "radix": 1566,
+          "steps": 255,
+          "traffic": 134960,
+          "walks": 1
+        },
+        "DuetLocal": {
+          "mult": 346,
+          "peak": 801,
+          "radix": 1566,
+          "steps": 255,
+          "traffic": 1328,
+          "walks": 1
+        },
+        "Parity": {
+          "mult": 346,
+          "peak": 801,
+          "radix": 5358,
+          "steps": 255,
+          "traffic": 134960,
+          "walks": 1
+        },
+        "Solo": {
+          "mult": 346,
+          "peak": 801,
+          "radix": 1566,
+          "steps": 429,
+          "traffic": 269920,
+          "walks": 2
+        }
+      },
+      "generation": {
+        "1": 256
+      },
+      "name": "beyond-midpoint",
+      "needed": {
+        "-1": 175,
+        "1": 256
+      },
+      "negative_zero": 0,
+      "online": 2976,
+      "packet": "b74f16d3a24ded1ac133498a78f8eda5bbc8554d2f90c83727a8a75569efd6ba",
+      "raw": "4019533db3296f444954975afe58a30ddc8ce15e593f47933ca203cc2b7f412d",
+      "selected": false,
+      "shape": {
+        "A": 127,
+        "M": 128,
+        "T": 882,
+        "choice": 566,
+        "extra_radix": 3792,
+        "links": 2,
+        "pair_dot": 3431,
+        "prepare": 4772
+      },
+      "stages": {
+        "ordinary": 30,
+        "refined": 2
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    },
+    {
+      "base": 37223,
+      "core": {
+        "Choose": 46776,
+        "Duet": 42112,
+        "DuetLocal": 67212,
+        "Parity": 68994,
+        "Solo": 57004
+      },
+      "details": {
+        "Choose": {
+          "mult": 340,
+          "peak": 668,
+          "radix": 4740,
+          "steps": 255,
+          "traffic": 134960,
+          "walks": 1
+        },
+        "Duet": {
+          "mult": 340,
+          "peak": 668,
+          "radix": 1044,
+          "steps": 255,
+          "traffic": 134960,
+          "walks": 1
+        },
+        "DuetLocal": {
+          "mult": 340,
+          "peak": 668,
+          "radix": 1044,
+          "steps": 255,
+          "traffic": 1328,
+          "walks": 1
+        },
+        "Parity": {
+          "mult": 340,
+          "peak": 668,
+          "radix": 4740,
+          "steps": 255,
+          "traffic": 134960,
+          "walks": 1
+        },
+        "Solo": {
+          "mult": 340,
+          "peak": 668,
+          "radix": 1044,
+          "steps": 429,
+          "traffic": 269920,
+          "walks": 2
+        }
+      },
+      "generation": {
+        "1": 256
+      },
+      "name": "signed-zeros",
+      "needed": {
+        "-1": 175,
+        "1": 256
+      },
+      "negative_zero": 23,
+      "online": 3022,
+      "packet": "5e27362a9c1b7e877ddae95eff2f7efa2ff21a74d01141097840c74e46cfe697",
+      "raw": "7bc10dadbc32a0e5c3d5d490e29c5fdfb879daa9e2bee0f8ee5af04cd6c2fb5c",
+      "selected": false,
+      "shape": {
+        "A": 127,
+        "M": 128,
+        "T": 560,
+        "choice": 358,
+        "extra_radix": 3696,
+        "links": 3,
+        "pair_dot": 2531,
+        "prepare": 4306
+      },
+      "stages": {
+        "ordinary": 30,
+        "refined": 2
+      },
+      "ties": 0,
+      "votes": {
+        "YES": 32
+      }
+    }
+  ],
+  "independent_answers": 608,
+  "packets": 95,
+  "power_checks": {
+    "bottom": 328,
+    "powers": 4112,
+    "signed_low_addresses": 8224,
+    "sum_width": 256,
+    "top": 340
+  },
+  "public": "2c9bb376ad7f7032b96cbdeb0b073e36f20e612569fcfaea711942258f28a518",
+  "sha256": {
+    "demand6/bill.py": "d3468f3aae46acd2c8bd91b6c2503cde6c7e2e1f4ba783390134bb533181876d",
+    "demand6/branch.py": "686592416bfaddd91ec72e171e7bfa6539e3c85983c4989f4aeaf54d4751eb3d",
+    "demand6/charge_gate.py": "adb77d169b8234faecee1ed91d7c33cdc39b6101ce92c46ae1cda0c985b40b66",
+    "demand6/eager_bill.py": "8730eaf4db58adca65269fe129aaac0438911d97d53623db7e21f559df03363b",
+    "demand6/kit/arithmetic.py": "378d31ca476b9977621dfb178adc5dcefda8eae55bdc00ffc2149abbafe3eb37",
+    "demand6/kit/compact.py": "cf9b39d7ec2a4af9d8dd0d9cc0088d628529357e48a848dba5113e8fdebdb2b9",
+    "demand6/kit/kernels.py": "2bab34ec52ecfaec16ac4d91555c79a8218bf5321d76f627d7185593b4783e6a",
+    "demand6/kit/relay.py": "376c2195e68a3d88798bf30710f8e9f1384f06eae822020b2554241078a69947",
+    "demand6/kit/side.py": "e183bba07c43f2d4f77d5772ef467af1ed7061bee14585cddb988d490d5e6e54",
+    "demand6/kit/zero102.py": "5875c78cca81c966c282a0da4e1512ea8d4cdbba05bc5822024b5a12762ef9af",
+    "demand6/oracle/physical.py": "db97179be43f98bdfcdf79a17b848ebb11e76027abfc8418275d1c0f3b60b40d",
+    "duet8/duet.py": "fd0a8dc021b556fe3a6f3f6fe55c45222c4e69f38fcbc8b4f60fd986d1460c56",
+    "duet8/fees.py": "096c544290608051eaf3bc447397f06bc1aa01e8c6be3e13a52f411f3b5477af",
+    "eager6/eager.py": "8d11a7aa47faa8bd2212a94b83c634a212a239265b28b9517b3f62c7c55ff16c",
+    "fold7/fold.py": "c52a765088b440f48608cf78173f6dbb13a09d95347cd1811ab4dfe90126a538",
+    "fold7/meter.py": "54fd55b54e19e0a68c921979eb3b88bab87f07092de9e91425739161d71a5d75",
+    "fold7/pairgrid.py": "8c65ebd53bffd3261077b4fc251460916a0d037b30e2b63552b9546b2bad1105",
+    "strand7/count.py": "cb486e8481101e66629874ecb15106a53cef939a71f1d15cfbbdf10a935be1e7",
+    "strand7/reader.py": "ff210470be83507f8aac8963f72b8125afa47c19964589ab1b106d049016e9f9"
+  },
+  "status": "PASS"
+}

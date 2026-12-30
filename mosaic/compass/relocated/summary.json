@@ -1,0 +1,126 @@
+{
+  "results": {
+    "Compass": {
+      "hold": 4,
+      "impossible": 0,
+      "init": 313272,
+      "maxima": {
+        "attempts": 1,
+        "mul": 503,
+        "reads": 36060,
+        "v": 21494,
+        "visits": 15,
+        "width": 991
+      },
+      "nearest": 121,
+      "query": 2584440,
+      "query_bytes": 4582794,
+      "read": 4808074,
+      "routes": {
+        "Shore": 8
+      },
+      "setup": 595461,
+      "setup_bytes": 225280,
+      "signed": 121,
+      "total": 3493173,
+      "transition_to_Compass": {
+        "kept": 124,
+        "to_HOLD": 4
+      },
+      "yes": 124
+    },
+    "Harbor": {
+      "hold": 4,
+      "impossible": 0,
+      "init": 313272,
+      "maxima": {
+        "attempts": 1,
+        "mul": 503,
+        "reads": 36060,
+        "v": 21494,
+        "visits": 15,
+        "width": 991
+      },
+      "nearest": 121,
+      "query": 2584512,
+      "query_bytes": 4582794,
+      "read": 5154418,
+      "routes": {
+        "Shore": 8
+      },
+      "setup": 1573947,
+      "setup_bytes": 571624,
+      "signed": 121,
+      "total": 4471731,
+      "transition_to_Compass": {
+        "kept": 124,
+        "to_HOLD": 4
+      },
+      "yes": 124
+    },
+    "Ripple": {
+      "hold": 4,
+      "impossible": 0,
+      "init": 266008,
+      "maxima": {
+        "attempts": 2,
+        "mul": 503,
+        "reads": 18147,
+        "v": 23322,
+        "visits": 15,
+        "width": 992
+      },
+      "nearest": 121,
+      "query": 2562913,
+      "query_bytes": 1775605,
+      "read": 2000885,
+      "routes": {
+        "Ripple": 8
+      },
+      "setup": 595445,
+      "setup_bytes": 225280,
+      "signed": 121,
+      "total": 3424366,
+      "transition_to_Compass": {
+        "changed": 3,
+        "kept": 121,
+        "to_HOLD": 4
+      },
+      "yes": 124
+    },
+    "Shore": {
+      "hold": 4,
+      "impossible": 0,
+      "init": 313272,
+      "maxima": {
+        "attempts": 1,
+        "mul": 503,
+        "reads": 36060,
+        "v": 21494,
+        "visits": 15,
+        "width": 991
+      },
+      "nearest": 121,
+      "query": 2584440,
+      "query_bytes": 4582794,
+      "read": 4808074,
+      "routes": {
+        "Shore": 8
+      },
+      "setup": 595445,
+      "setup_bytes": 225280,
+      "signed": 121,
+      "total": 3493157,
+      "transition_to_Compass": {
+        "kept": 124,
+        "to_HOLD": 4
+      },
+      "yes": 124
+    }
+  },
+  "rows": 128,
+  "truth": {
+    "IMPOSSIBLE": 3,
+    "POSSIBLE": 125
+  }
+}

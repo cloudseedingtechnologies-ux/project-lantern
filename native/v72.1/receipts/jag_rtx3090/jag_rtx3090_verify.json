@@ -1,0 +1,12 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090", "cc": "8.6", "sms": 82,
+  "edge_14_cases_fails": 0,
+  "real_176_pages": {"violations_f64": 0, "violations_bf16": 0, "cpu_gpu_mismatch": 0,
+    "radius_debt_sum_f64": {"M0_Orig": 81985.7963582, "M1_UnwMed": 24358.9446754, "M2a_Bitonic": 24358.9446754, "M2b_Ballot32": 24358.9446754, "M3_AstraMean": 24518.6658402, "M4a_S8": 25076.9216214, "M4b_S16": 24765.7758732, "M4c_S32": 24458.7385797, "M4d_RegMed4": 24399.4330109},
+    "radius_debt_sum_bf16": {"M0_Orig": 81985.149386, "M1_UnwMed": 24402.1425565, "M2a_Bitonic": 24402.0466401, "M2b_Ballot32": 24402.0466401, "M3_AstraMean": 24559.4374749, "M4a_S8": 25118.7314768, "M4b_S16": 24807.9194784, "M4c_S32": 24501.5848265, "M4d_RegMed4": 24442.7889563}
+  },
+  "random_10000_pages": {"violations": 0, "max_M3_over_M2a": 1.20206777, "max_M2b_over_M2a": 1.00000000, "max_RegMed4_over_M2a": 1.08174449,
+    "radius_debt_sum": {"M0_Orig": 273457.913429, "M1_UnwMed": 213387.384676, "M2a_Bitonic": 212726.801364, "M2b_Ballot32": 212726.801364, "M3_AstraMean": 221350.860989, "M4a_S8": 218016.044051, "M4b_S16": 215395.429333, "M4c_S32": 213912.632435, "M4d_RegMed4": 213280.062598}
+  },
+  "hybrid_certskip_44_real_heads": {"mismatches_vs_exact_M2": 0, "stages": {"M0_cert": 0, "M3_cert": 0, "CertSkip": 44, "M2_cert": 0, "M2_fail": 0, "invalid": 0}}
+}

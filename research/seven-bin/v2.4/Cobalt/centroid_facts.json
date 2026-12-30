@@ -1,0 +1,25 @@
+{
+  "controls": {
+    "exact_zero": 1,
+    "min_BF16_last_coordinate": 1,
+    "nonfinite_refusals": 3,
+    "out_of_range": 1,
+    "random_64_coordinate_pages": 16
+  },
+  "witnesses": [
+    {
+      "exact_radius": "1/64",
+      "old_delta_v_hi": 0,
+      "page_scale_pow2": 0,
+      "repaired_minimum_upper_FP32": "3c800000",
+      "stored_center": "1"
+    },
+    {
+      "exact_radius": "1/4611686018427387904",
+      "old_delta_v_hi": 0,
+      "page_scale_pow2": -56,
+      "repaired_minimum_upper_FP32": "20800000",
+      "stored_center": "1/72057594037927936"
+    }
+  ]
+}

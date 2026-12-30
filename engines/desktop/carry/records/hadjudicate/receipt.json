@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "IMPOSSIBLE": 66,
+    "POSSIBLE": 66
+  },
+  "draw": "1ca0a3120b406996f1c2f0e7309252eba9e3a450552b823d53901e1f4178fdd1",
+  "hash": "25ca47700d60cda3f9c04e7d36b5d1cbb6c200a31dce8b90b192cc77ed797668",
+  "notes": {
+    "ballast": "all signed sums equal at every key",
+    "orbit": "identical centered counts, 432 off-axis rows cancel in each direction",
+    "prism": "three nearest words change",
+    "sieve": "52 identical projections, 32 additional exact zeros",
+    "zenith": "64 exact zeros on the axes"
+  },
+  "pairs": 66,
+  "status": "PASS"
+}

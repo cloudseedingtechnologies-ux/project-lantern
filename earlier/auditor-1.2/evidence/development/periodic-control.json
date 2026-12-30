@@ -1,0 +1,11 @@
+{
+  "code_sha256": "86cc4eb26b22a18a62a52b9e159ac005572fa6568c8179dd2ae5d03d6b046bce",
+  "source": "Initial tests/routes12.py before uniform control adjustment",
+  "test": "weight.uniform",
+  "observed": [false, true],
+  "expected": [true, true],
+  "environment": "CPython 3.12.14, Codex Cloud",
+  "reason": "A finite decimal approximation of 1/132 cannot belong to an exact singleton at 1/132.",
+  "fix": "Use the exact value at gap zero. Separately verify that its neighboring decimals enclose the rational.",
+  "scope": "Auxiliary diagnostic only. The rational reference and captured data were unchanged."
+}

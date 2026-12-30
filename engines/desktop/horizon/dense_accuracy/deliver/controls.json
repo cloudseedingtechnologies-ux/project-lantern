@@ -1,0 +1,482 @@
+{
+  "cells": 81,
+  "ledger": "940a7aeb744054723b04581eb412276167b41d9e23a3bfeb3ae8c0a5051ebc06",
+  "results": [
+    {
+      "details": {
+        "bits": 0,
+        "events": {
+          "lanes_before": 0,
+          "tail_lanes": 0,
+          "uncertain_before": 0
+        },
+        "extra": 8169,
+        "global_charge": 0,
+        "maxmul": 0,
+        "maxwidth": 266,
+        "mirror": 809269,
+        "public": 258760,
+        "raw": 522240,
+        "tail": 578,
+        "tails": 0
+      },
+      "name": "zero",
+      "packet": "291e757d464674b39c039172ed101428d0592fa13325e916e54b48a0bcb8aabe",
+      "peak": {
+        "credits": 7,
+        "mult": 0,
+        "visits": 1,
+        "width": 1
+      },
+      "raw": "68ed1ccd74f61fedd6a72ae36b3653e55f09449cb382021783948b996807758c",
+      "rejected": 0,
+      "totals": {
+        "base": 35360,
+        "compact": 544,
+        "costs": 3808,
+        "exact_zero": 2176,
+        "hold": 0,
+        "miss": 0,
+        "new_gained": 0,
+        "no": 0,
+        "old_lost": 0,
+        "old_miss": 0,
+        "old_proved": 544,
+        "proved": 544,
+        "ties": 0,
+        "yes": 544
+      }
+    },
+    {
+      "details": {
+        "bits": 0,
+        "events": {
+          "global_ties": 0,
+          "lanes_after": 1439,
+          "lanes_before": 1439,
+          "rays": 0,
+          "tail_lanes": 0,
+          "uncertain_after": 480,
+          "uncertain_before": 480
+        },
+        "extra": 107818,
+        "global_charge": 0,
+        "maxmul": 484,
+        "maxwidth": 495,
+        "mirror": 809269,
+        "public": 258760,
+        "raw": 536576,
+        "tail": 578,
+        "tails": 0
+      },
+      "name": "unit",
+      "packet": "30fc7f73b584c0a6e13bfe9729099bfdabbceb0b7e88074e75be4503c23b2cdb",
+      "peak": {
+        "credits": 129,
+        "mult": 5,
+        "visits": 1,
+        "width": 138
+      },
+      "raw": "1fa3507f348ad8ae9cead2dc13cddc0391744e994ef2152c4d9a770e113d553d",
+      "rejected": 0,
+      "totals": {
+        "base": 178976,
+        "compact": 544,
+        "costs": 66720,
+        "exact_zero": 0,
+        "hold": 0,
+        "miss": 0,
+        "new_gained": 0,
+        "no": 0,
+        "old_lost": 0,
+        "old_miss": 0,
+        "old_proved": 0,
+        "proved": 64,
+        "ties": 0,
+        "yes": 544
+      }
+    },
+    {
+      "details": {
+        "bits": 0,
+        "events": {
+          "contacts": 1088,
+          "global_sites": 512,
+          "global_ties": 2,
+          "lanes_after": 0,
+          "lanes_before": 1088,
+          "rays": 0,
+          "tail_lanes": 0,
+          "uncertain_after": 0,
+          "uncertain_before": 544
+        },
+        "extra": 85965,
+        "global_charge": 57972,
+        "maxmul": 483,
+        "maxwidth": 494,
+        "mirror": 751403,
+        "public": 256032,
+        "raw": 557056,
+        "tail": 578,
+        "tails": 0
+      },
+      "name": "tie",
+      "packet": "14008c2c7a59595e2dba509cb80cec7cb9478a460c7adc30cf5d6dbfd3ea6602",
+      "peak": {
+        "credits": 61,
+        "mult": 0,
+        "visits": 1,
+        "width": 137
+      },
+      "raw": "8ff57e26ec2545bc93dcce0ed0f1106d28b88beb1d93a06b5e9916602235102c",
+      "rejected": 0,
+      "totals": {
+        "base": 141440,
+        "compact": 544,
+        "costs": 33184,
+        "exact_zero": 544,
+        "hold": 0,
+        "miss": 0,
+        "new_gained": 0,
+        "no": 0,
+        "old_lost": 0,
+        "old_miss": 264,
+        "old_proved": 0,
+        "proved": 544,
+        "ties": 1088,
+        "yes": 544
+      }
+    },
+    {
+      "details": {
+        "bits": 0,
+        "events": {
+          "contacts": 128,
+          "global_sites": 2048,
+          "global_ties": 0,
+          "lanes_after": 0,
+          "lanes_before": 128,
+          "rays": 2,
+          "tail_lanes": 0,
+          "uncertain_after": 0,
+          "uncertain_before": 64
+        },
+        "extra": 139342,
+        "global_charge": 57972,
+        "maxmul": 483,
+        "maxwidth": 495,
+        "mirror": 2204223,
+        "public": 755446,
+        "raw": 614400,
+        "tail": 578,
+        "tails": 0
+      },
+      "name": "dense-x",
+      "packet": "f62a60fc4e7d730f23ad511107c91fbfafaf169854b5cf01d4da89e416940178",
+      "peak": {
+        "credits": 75,
+        "mult": 0,
+        "visits": 1,
+        "width": 137
+      },
+      "raw": "df8803e0c19fa268ae1e7863d9eb890d3220535a7084ba38ee4ea183bf9497f1",
+      "rejected": 0,
+      "totals": {
+        "base": 173528,
+        "compact": 544,
+        "costs": 39664,
+        "exact_zero": 64,
+        "hold": 0,
+        "miss": 0,
+        "new_gained": 0,
+        "no": 0,
+        "old_lost": 0,
+        "old_miss": 32,
+        "old_proved": 0,
+        "proved": 544,
+        "ties": 128,
+        "yes": 544
+      }
+    },
+    {
+      "details": {
+        "bits": 0,
+        "events": {
+          "contacts": 128,
+          "global_sites": 2048,
+          "global_ties": 0,
+          "lanes_after": 0,
+          "lanes_before": 128,
+          "rays": 2,
+          "tail_lanes": 0,
+          "uncertain_after": 0,
+          "uncertain_before": 64
+        },
+        "extra": 139342,
+        "global_charge": 57972,
+        "maxmul": 483,
+        "maxwidth": 495,
+        "mirror": 2204223,
+        "public": 755446,
+        "raw": 614400,
+        "tail": 578,
+        "tails": 0
+      },
+      "name": "dense-y",
+      "packet": "4b6188b21cf409628e5099865402fd1eeee6b43d13570101f98378e7af8556ff",
+      "peak": {
+        "credits": 75,
+        "mult": 0,
+        "visits": 1,
+        "width": 137
+      },
+      "raw": "8c2ffa297e63b7ca0f2726f059427398876b43eda1173f0ddb2a66a07be3abd9",
+      "rejected": 4,
+      "totals": {
+        "base": 173528,
+        "compact": 544,
+        "costs": 39664,
+        "exact_zero": 64,
+        "hold": 0,
+        "miss": 0,
+        "new_gained": 0,
+        "no": 0,
+        "old_lost": 0,
+        "old_miss": 32,
+        "old_proved": 0,
+        "proved": 544,
+        "ties": 128,
+        "yes": 544
+      }
+    },
+    {
+      "details": {
+        "bits": 268,
+        "events": {
+          "lanes_before": 0,
+          "tail_lanes": 186,
+          "uncertain_before": 0
+        },
+        "extra": 24092,
+        "global_charge": 0,
+        "maxmul": 401,
+        "maxwidth": 412,
+        "mirror": 762848,
+        "public": 256166,
+        "raw": 608256,
+        "tail": 151349,
+        "tails": 62
+      },
+      "name": "single-axis",
+      "packet": "deba769d7da3dbe104702f8090ce348987f1ca8929b4c3c17a5d9f13be0843bc",
+      "peak": {
+        "credits": 210,
+        "mult": 272,
+        "visits": 2,
+        "width": 543
+      },
+      "raw": "a4b070f902df0043952bd6e845d0dca3a4d8fc686e79960334387f24bdc63940",
+      "rejected": 0,
+      "totals": {
+        "base": 81968,
+        "carry": 62,
+        "compact": 482,
+        "costs": 26007,
+        "exact_zero": 1664,
+        "hold": 0,
+        "miss": 0,
+        "new_gained": 0,
+        "no": 0,
+        "old_lost": 0,
+        "old_miss": 0,
+        "old_proved": 350,
+        "proved": 544,
+        "ties": 0,
+        "yes": 544
+      }
+    },
+    {
+      "details": {
+        "bits": 522,
+        "events": {
+          "lanes_before": 0,
+          "tail_lanes": 96,
+          "uncertain_before": 0
+        },
+        "extra": 25515,
+        "global_charge": 0,
+        "maxmul": 401,
+        "maxwidth": 412,
+        "mirror": 833850,
+        "public": 259033,
+        "raw": 579584,
+        "tail": 95224,
+        "tails": 32
+      },
+      "name": "diagonal",
+      "packet": "60357f2e70f72668d8f3d488476f1fed8787f421ef27291dcf18b38246ac4f49",
+      "peak": {
+        "credits": 358,
+        "mult": 262,
+        "visits": 2,
+        "width": 783
+      },
+      "raw": "d6c126199644be97d1292ed828ab208681562ba032cc52c66be4dc5700bd64d3",
+      "rejected": 4,
+      "totals": {
+        "base": 82982,
+        "compact": 512,
+        "costs": 25640,
+        "exact_zero": 1648,
+        "hold": 0,
+        "miss": 0,
+        "new_gained": 0,
+        "no": 0,
+        "old_lost": 0,
+        "old_miss": 0,
+        "old_proved": 380,
+        "proved": 544,
+        "split": 32,
+        "ties": 0,
+        "yes": 544
+      }
+    },
+    {
+      "details": {
+        "bits": 0,
+        "events": {
+          "lanes_before": 0,
+          "tail_lanes": 0,
+          "uncertain_before": 0
+        },
+        "extra": 25971,
+        "global_charge": 0,
+        "maxmul": 399,
+        "maxwidth": 410,
+        "mirror": 762848,
+        "public": 255040,
+        "raw": 536576,
+        "tail": 578,
+        "tails": 0
+      },
+      "name": "small",
+      "packet": "da2941e27ceb91fea9e663a7d3b8eb81d3e70e04fe6fc6eb9e98b1f3ee8bf1e6",
+      "peak": {
+        "credits": 29,
+        "mult": 0,
+        "visits": 1,
+        "width": 55
+      },
+      "raw": "f67e82b04b90aa6424abc501ceb37604a91df80dbc2959e44166d4bdc06f8648",
+      "rejected": 0,
+      "totals": {
+        "base": 67494,
+        "compact": 544,
+        "costs": 14754,
+        "exact_zero": 1664,
+        "hold": 0,
+        "miss": 0,
+        "new_gained": 0,
+        "no": 62,
+        "old_lost": 0,
+        "old_miss": 0,
+        "old_proved": 388,
+        "proved": 482,
+        "ties": 0,
+        "yes": 482
+      }
+    },
+    {
+      "details": {
+        "bits": 522,
+        "events": {
+          "lanes_before": 0,
+          "tail_lanes": 96,
+          "uncertain_before": 0
+        },
+        "extra": 25181,
+        "global_charge": 0,
+        "maxmul": 400,
+        "maxwidth": 411,
+        "mirror": 834147,
+        "public": 259033,
+        "raw": 579584,
+        "tail": 95224,
+        "tails": 32
+      },
+      "name": "overlap",
+      "packet": "38858172c6797b9f5c0d294fd82ca5a86b87e4c72bb235c1db71bd008fa76634",
+      "peak": {
+        "credits": 671,
+        "mult": 267,
+        "visits": 2,
+        "width": 789
+      },
+      "raw": "31e7e24504da3e5e92032864c5f0f9b6a4a0f04a020a953c265ba94efdbf76a2",
+      "rejected": 0,
+      "totals": {
+        "base": 87412,
+        "compact": 512,
+        "costs": 35672,
+        "exact_zero": 1648,
+        "hold": 0,
+        "miss": 0,
+        "new_gained": 0,
+        "no": 32,
+        "old_lost": 0,
+        "old_miss": 0,
+        "old_proved": 411,
+        "proved": 512,
+        "split": 32,
+        "ties": 0,
+        "yes": 512
+      }
+    },
+    {
+      "details": {
+        "bits": 522,
+        "events": {
+          "lanes_before": 0,
+          "tail_lanes": 96,
+          "uncertain_before": 0
+        },
+        "extra": 25329,
+        "global_charge": 0,
+        "maxmul": 401,
+        "maxwidth": 412,
+        "mirror": 833553,
+        "public": 259033,
+        "raw": 579584,
+        "tail": 95224,
+        "tails": 32
+      },
+      "name": "odd-negative",
+      "packet": "c2bbba9584952b8cca5c213d4e2be0f3e1dc98c7d1e9728342907bb8c2fa1659",
+      "peak": {
+        "credits": 671,
+        "mult": 266,
+        "visits": 2,
+        "width": 788
+      },
+      "raw": "d585cfbced824416dd096133425026a11a725d73fee2b7abade8ce07712591d1",
+      "rejected": 0,
+      "totals": {
+        "base": 87479,
+        "compact": 512,
+        "costs": 35688,
+        "exact_zero": 1648,
+        "hold": 0,
+        "miss": 0,
+        "new_gained": 0,
+        "no": 32,
+        "old_lost": 0,
+        "old_miss": 0,
+        "old_proved": 430,
+        "proved": 512,
+        "split": 32,
+        "ties": 0,
+        "yes": 512
+      }
+    }
+  ]
+}

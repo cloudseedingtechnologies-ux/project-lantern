@@ -1,0 +1,265 @@
+{
+  "challenge": {
+    "poly_sha256": "7c0d7ca025af113a381b60e1b8f2f6c72247cc8217d4b3cdf345e517c462f783",
+    "runs": {
+      "hybrid": {
+        "by_structure": {
+          "ordinary": {
+            "old": 288
+          },
+          "paired_1": {
+            "direction": 1,
+            "old": 515,
+            "radius": 2,
+            "rational": 58
+          },
+          "paired_2": {
+            "old": 564,
+            "radius": 12
+          },
+          "paired_3": {
+            "old": 562,
+            "radius": 14
+          },
+          "unpartitioned": {
+            "old": 255,
+            "rational": 10,
+            "refusal": 23
+          }
+        },
+        "controls": [
+          "10 percent only",
+          "changed hex",
+          "changed id",
+          "changed old_hex",
+          "changed original",
+          "doubled center",
+          "duplicate feature",
+          "invalid integer",
+          "missing factor two",
+          "zeroed corrections"
+        ],
+        "counts": {
+          "correct_originals": 2187,
+          "distinct_queries": 2304,
+          "physical_changes": 194,
+          "physical_refusals": 46,
+          "refusals": 23,
+          "refused_accurate_original": 3,
+          "refused_inaccurate_original": 20,
+          "replacements": 97,
+          "routes": 4608,
+          "streams": 64,
+          "support_peak": 256,
+          "support_total": 16604,
+          "total_columns_with_repetition": 18584
+        },
+        "inputs": {
+          "decisions": "a233edc3adfdb233a59ee6e3874928fb970ae79a390cb88ead81fa4c3cea3cc5",
+          "states": "de1ad84d72519624b44b6ae42356865588f2f22a0a3de8daa06b4ffe36c3d6e4",
+          "witness_uncompressed": "110e6e68a37e4eca085566554aa7fbb0ad028cc80c7ac8980f849e12d4db14d0"
+        },
+        "methods": {
+          "HOLD": 23,
+          "code_mean": 26,
+          "mean": 70,
+          "old": 2184,
+          "tilt": 1
+        },
+        "paths": {
+          "direction": 1,
+          "old": 2184,
+          "radius": 28,
+          "rational": 68,
+          "refusal": 23
+        },
+        "peak_change_ppq_and_key": [
+          2442966679503,
+          [
+            "original",
+            672213,
+            128,
+            3,
+            2,
+            8
+          ]
+        ],
+        "record_digest": "a4f5ae94b6a84b5fd71174ed6ee5510739c14e0d2e027817f2e7f6619365177f"
+      }
+    },
+    "seeds_sha256": "4001baae65b257b52271f6c889face1a328ef8fa2baeee9337dace7ba62f4a89"
+  },
+  "development": {
+    "distinct_replacements": {
+      "angular_attempted_lower": 119,
+      "angular_error_higher": 113,
+      "angular_error_lower": 6,
+      "angular_terms_lower": 119,
+      "same_words": 0
+    },
+    "poly_sha256": "7c0d7ca025af113a381b60e1b8f2f6c72247cc8217d4b3cdf345e517c462f783",
+    "runs": {
+      "angular": {
+        "by_structure": {
+          "ordinary": {
+            "old": 1728
+          },
+          "paired_1": {
+            "direction": 15,
+            "old": 894,
+            "radius": 4,
+            "rational": 95
+          },
+          "paired_2": {
+            "direction": 4,
+            "old": 139,
+            "radius": 1
+          }
+        },
+        "controls": [
+          "10 percent only",
+          "changed hex",
+          "changed id",
+          "changed old_hex",
+          "changed original",
+          "doubled center",
+          "duplicate feature",
+          "invalid integer",
+          "missing factor two",
+          "zeroed corrections"
+        ],
+        "counts": {
+          "correct_originals": 2761,
+          "distinct_queries": 2880,
+          "physical_changes": 188,
+          "physical_refusals": 0,
+          "refusals": 0,
+          "refused_accurate_original": 0,
+          "refused_inaccurate_original": 0,
+          "replacements": 119,
+          "routes": 4032,
+          "streams": 56,
+          "support_peak": 159,
+          "support_total": 9480,
+          "total_columns_with_repetition": 9480
+        },
+        "inputs": {
+          "decisions": "e05d575c6f89980d0e660ab19e1c4ab06973d748edefc077b738037a8a40b40f",
+          "states": "ac72988c34a4e4b60b8af556d41f3ed5588fd8da544576c728c50c62654421d2",
+          "witness_uncompressed": "f525005d552f2714471fa188f581d0cddb2cc901fd9c87f4fa8a6519240b7e71"
+        },
+        "methods": {
+          "mean": 115,
+          "old": 2761,
+          "tilt": 4
+        },
+        "paths": {
+          "direction": 19,
+          "old": 2761,
+          "radius": 5,
+          "rational": 95
+        },
+        "peak_change_ppq_and_key": [
+          2898863629557,
+          [
+            "initial",
+            "paired",
+            256,
+            5,
+            1,
+            16
+          ]
+        ],
+        "record_digest": "02d74fdba69f16ddc2ca471fdd52fa68bbf72233e568496efadac0541d6b19cc"
+      },
+      "precision200": {
+        "by_structure": {
+          "ordinary": {
+            "old": 1728
+          },
+          "paired_1": {
+            "old": 894,
+            "radius": 114
+          },
+          "paired_2": {
+            "old": 139,
+            "radius": 5
+          }
+        },
+        "controls": [
+          "10 percent only",
+          "changed hex",
+          "changed id",
+          "changed old_hex",
+          "changed original",
+          "doubled center",
+          "duplicate feature",
+          "invalid integer",
+          "missing factor two",
+          "zeroed corrections"
+        ],
+        "counts": {
+          "correct_originals": 2761,
+          "distinct_queries": 2880,
+          "physical_changes": 188,
+          "physical_refusals": 0,
+          "refusals": 0,
+          "refused_accurate_original": 0,
+          "refused_inaccurate_original": 0,
+          "replacements": 119,
+          "routes": 4032,
+          "streams": 56,
+          "support_peak": 192,
+          "support_total": 12348,
+          "total_columns_with_repetition": 28712
+        },
+        "inputs": {
+          "decisions": "294f9327989f1eddf16df81b94f61a668dc64efbaf852655b0ca102c0bf67440",
+          "states": "06613288837149c59700f588ea201e0e206374240c6ec94e4dbbc09e66256c29",
+          "witness_uncompressed": "b0425a53ae91b8d55e15d1991419c76f459f8f445e9be693ca3bce377667ae3d"
+        },
+        "methods": {
+          "code_mean": 119,
+          "old": 2761
+        },
+        "paths": {
+          "old": 2761,
+          "radius": 119
+        },
+        "peak_change_ppq_and_key": [
+          2263192632766,
+          [
+            "original",
+            372830,
+            512,
+            0,
+            1,
+            16
+          ]
+        ],
+        "record_digest": "f3d83d9908cf70a80a2f50e510be97b7dcd08117c7acbde755df3f116c0ac3ee"
+      }
+    },
+    "seeds_sha256": "a013f5a1b2556210d117490a3a0bde39644c234ae994d9f62e9a7da0358f570c"
+  },
+  "synthetic": {
+    "checks": [
+      "Taylor tail independently rounded",
+      "a forged radius alone would accept",
+      "all 1537 exponential enclosures nest",
+      "factor two on equal mixed cross terms",
+      "heavy group prevents a false pass",
+      "missing cross term",
+      "missing second energy",
+      "nearest even endpoints",
+      "negative margin cannot be squared",
+      "nonzero constant exactly retained",
+      "off-by-one BF16 word rejected",
+      "rounding can reverse the 1/200 test",
+      "strict miss at 10 percent"
+    ],
+    "count": 13,
+    "forged_radius_first_bf16_word": "38ff",
+    "zero_example_polynomial_numerator": 8395
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "frames": 20,
+  "ledger": "60f36fd872f72fd713ee81846cc9d6869cbc28404fc874996b1baac2ff49e0ae",
+  "negative_controls": [
+    "uncertain-zero / tie split by 2^-133",
+    "uncertain-zero / last output coordinate",
+    "uncertain-zero / false weight debit",
+    "tiny-cancel / tie split by 2^-133",
+    "tiny-cancel / last output coordinate",
+    "tiny-cancel / false weight debit",
+    "tiny-cancel / missing arithmetic debit",
+    "unrecognized F5 in standard parser",
+    "F5 without scale",
+    "invalid tag",
+    "lost positive radius",
+    "mismatched fallback",
+    "missing binding"
+  ],
+  "old_grid_unchanged": 3708,
+  "profiles": {
+    "five_extra_bits": 84,
+    "four_extra_bits": 82,
+    "standard": 82
+  },
+  "real_V72": "HOLD",
+  "recovered_with_twelve_predicates": 14,
+  "source": "408f24f225dbc6e62b0ce2a80e323c75cadb3bad1b33027722047d38452b06e9",
+  "split_tie_returns_with_positive_weight_debit": 12,
+  "transitions": {
+    "excluded": 36,
+    "kept": 70,
+    "recovered_extended": 2,
+    "recovered_standard": 12
+  }
+}

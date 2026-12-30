@@ -1,0 +1,167 @@
+{
+  "by_panel": {
+    "Again": {
+      "calls": 256,
+      "credits": 51004,
+      "delivered": 158,
+      "held": 0,
+      "impossible": 98,
+      "nonnearest": 0,
+      "peak": 268
+    },
+    "Apex": {
+      "calls": 64,
+      "credits": 11129,
+      "delivered": 61,
+      "held": 0,
+      "impossible": 3,
+      "nonnearest": 0,
+      "peak": 535
+    },
+    "Higher": {
+      "calls": 64,
+      "credits": 11129,
+      "delivered": 61,
+      "held": 0,
+      "impossible": 3,
+      "nonnearest": 0,
+      "peak": 535
+    },
+    "Low": {
+      "calls": 128,
+      "credits": 23364,
+      "delivered": 80,
+      "held": 0,
+      "impossible": 48,
+      "nonnearest": 0,
+      "peak": 220
+    },
+    "Marked": {
+      "calls": 256,
+      "credits": 51122,
+      "delivered": 158,
+      "held": 0,
+      "impossible": 98,
+      "nonnearest": 0,
+      "peak": 267
+    },
+    "Witness": {
+      "calls": 128,
+      "credits": 20860,
+      "delivered": 124,
+      "held": 0,
+      "impossible": 4,
+      "nonnearest": 0,
+      "peak": 267
+    },
+    "ctrl": {
+      "calls": 608,
+      "credits": 54705,
+      "delivered": 585,
+      "held": 0,
+      "impossible": 23,
+      "nonnearest": 3,
+      "peak": 261
+    },
+    "grid": {
+      "calls": 2048,
+      "credits": 290282,
+      "delivered": 2019,
+      "held": 0,
+      "impossible": 29,
+      "nonnearest": 0,
+      "peak": 222
+    },
+    "mix": {
+      "calls": 2944,
+      "credits": 304743,
+      "delivered": 2932,
+      "held": 0,
+      "impossible": 12,
+      "nonnearest": 0,
+      "peak": 220
+    },
+    "trial": {
+      "calls": 256,
+      "credits": 37020,
+      "delivered": 233,
+      "held": 0,
+      "impossible": 23,
+      "nonnearest": 0,
+      "peak": 222
+    }
+  },
+  "common_trial_grid_events": 5888,
+  "distinct_feasible": 6178,
+  "distinct_infeasible": 318,
+  "distinct_raw_query": 6496,
+  "duplicate_histogram": {
+    "1": 6240,
+    "2": 256
+  },
+  "post_draw_trials": "Grid contains the original trial. Reserve uses the development data. The family was known on the second draw. Counts do not indicate independent samples.",
+  "precommitted_locks": [
+    "near/paired/agreement.py",
+    "near/trim/transfer.py",
+    "near/trim_s/freeze.py",
+    "near/reserve/stress.py"
+  ],
+  "recorded_method_events": 155296,
+  "recorded_requests": 6752,
+  "trial": {
+    "Astra13": {
+      "calls": 256,
+      "credits": 529741,
+      "delivered": 232,
+      "held": 24,
+      "impossible": 0,
+      "nonnearest": 28,
+      "peak": 13223
+    },
+    "HTight": {
+      "calls": 256,
+      "credits": 2080923,
+      "delivered": 140,
+      "held": 116,
+      "impossible": 0,
+      "nonnearest": 52,
+      "peak": 24576
+    },
+    "MixU": {
+      "calls": 256,
+      "credits": 307616,
+      "delivered": 233,
+      "held": 0,
+      "impossible": 23,
+      "nonnearest": 0,
+      "peak": 17661
+    },
+    "Port32": {
+      "calls": 256,
+      "credits": 36992,
+      "delivered": 233,
+      "held": 0,
+      "impossible": 23,
+      "nonnearest": 0,
+      "peak": 222
+    },
+    "Shelf32": {
+      "calls": 256,
+      "credits": 33585,
+      "delivered": 233,
+      "held": 0,
+      "impossible": 23,
+      "nonnearest": 0,
+      "peak": 205
+    },
+    "Swift": {
+      "calls": 256,
+      "credits": 926335,
+      "delivered": 233,
+      "held": 0,
+      "impossible": 23,
+      "nonnearest": 0,
+      "peak": 7415
+    }
+  }
+}

@@ -1,0 +1,97 @@
+% Project Lantern | Constellation Crew | standalone pdfLaTeX
+\documentclass{article}
+\usepackage[paperwidth=864pt,paperheight=864pt,margin=29pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,lmodern,xcolor,graphicx}
+\definecolor{paper}{HTML}{FCFBF7}
+\definecolor{ink}{HTML}{12232A}
+\definecolor{lagoon}{HTML}{006A63}
+\definecolor{soft}{HTML}{DFEFEB}
+\definecolor{rulecolor}{HTML}{A4BCB8}
+\definecolor{grey}{HTML}{40565A}
+\pagecolor{paper}\color{ink}\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\pdfinfo{/Title (Project Lantern - Vector cancellation for skipped pages) /Author (Constellation Crew)}
+\newcommand{\nn}[1]{\lVert#1\rVert}
+\newcommand{\B}{\mathcal B}
+\newcommand{\K}{\mathcal K}
+\newcommand{\I}{\mathcal I}
+\newcommand{\D}{\displaystyle}
+\newcommand{\sizeat}[1]{\fontsize{#1}{#1}\selectfont}
+\newcommand{\barrow}[2]{\hbox to \linewidth{\sffamily\bfseries\sizeat{10.2}\color{lagoon}#1\hfill\color{grey}#2}}
+\newcommand{\lineof}[2]{\hbox to\linewidth{\hfil{\sizeat{#1}#2}\hfil}}
+\newcommand{\eq}[2][15.2]{\lineof{#1}{$\D #2$}}
+\newcommand{\sep}[2]{{\color{rulecolor}\hrule height .55pt}\vskip 7.8pt\barrow{#1}{#2}}
+\newcommand{\highlight}[2]{\hbox{\begingroup\setlength{\fboxsep}{0pt}%
+ \colorbox{soft}{\vbox{\vskip 9pt\eq[#1]{#2}\vskip 9pt}}\endgroup}}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-1pt\relax{\offinterlineskip
+\barrow{P R O J E C T\ \ L A N T E R N\quad /\quad CONSTELLATION CREW}{VECTOR CANCELLATION\quad $\cdot$\quad 02\quad /\quad ONE ATTENTION HEAD}
+\vfil
+\lineof{27}{\bfseries When skipped pages pull in opposite directions}
+\vfil
+\eq[18.5]{\color{lagoon}
+10\nn{y-z}\le\nn y\quad\Longleftrightarrow\quad \nn{99y-100z}\le10\nn z}
+\vfil
+\lineof{13.8}{\itshape $y$ is the dense output. \quad $z$ is the delivered vector after rounding. \quad All norms are Euclidean.}
+\vfil\vfil
+\sep{01\quad KEEP THE SAME MASS IN BOTH SUMS}{ACTIVE SET $A\ne\varnothing$\qquad $n$ DISJOINT OMITTED PAGES}
+\vfil
+\eq{Z_J=\sum_{j\in J}e^{a_j},\qquad y_J=Z_J^{-1}\sum_{j\in J}e^{a_j}v_j,\qquad
+0\le l_b\le r_b=\frac{Z_b}{Z_A}\le u_b,\qquad
+y=\frac{y_A+\sum_b r_b y_b}{1+\sum_b r_b}}
+\vfil
+\eq{\nn{y_A-m}\le E,\qquad \nn{y_b-c_b}\le R_b,\qquad
+\kappa=10\nn z,\qquad W_b=(99c_b-100z,\,\kappa-99R_b)}
+\vfil
+\eq{C=(x,\tau)=(99m-100z,\kappa-99E)+\sum_b l_bW_b,\qquad
+V_b=(g_b,t_b)=(u_b-l_b)W_b}
+\vfil\vfil
+\sep{02\quad FROM TWO SCALAR SIGNS TO ALL VECTOR DIRECTIONS}{EXACT FOR THE INDEPENDENT INTERVAL AND BALL MODEL}
+\vfil
+\eq{\K=\{(g,t):\nn g\le t\},\qquad
+\mathsf{Safe}\ \Longleftrightarrow\ \forall\,\theta\in[0,1]^n:\ C+\sum_b\theta_bV_b\in\K}
+\vfil
+\eq[16]{\mathsf{Safe}\ \Longleftrightarrow\ 
+\max_{\nn p=1}\bigg(\langle p,x\rangle+\sum_b[\,\langle p,g_b\rangle-t_b\,]_+\bigg)\le\tau,\qquad [r]_+=\max(0,r)}
+\vfil\vfil
+\sep{03\quad AN EXACT FINITE TEST}{CHECK THE SIGN BEFORE SQUARING\quad $\cdot$\quad $\sigma_i\in\{-1,1\}$}
+\vfil
+\eq{V_0=2C+\sum_{b=1}^n V_b,\quad
+B((g,t),(h,s))=\langle g,h\rangle-ts,\quad
+c=\sum_{i=0}^n B(V_i,V_i),\quad J_{ij}=2B(V_i,V_j)}
+\vfil
+\highlight{16.5}{\mathsf{Safe}\quad\Longleftrightarrow\quad
+\tau+\sum_{b=1}^n\min(0,t_b)\ge0\quad\land\quad
+\max_{\sigma}\bigg(c+\sum_{0\le i<j\le n}J_{ij}\sigma_i\sigma_j\bigg)\le0}
+\vfil
+\eq[14.6]{\theta_b=\frac{1+\sigma_0\sigma_b}{2}
+\quad\Longrightarrow\quad \sum_{i=0}^n\sigma_iV_i=2\sigma_0\Big(C+\sum_b\theta_b V_b\Big),\qquad
+\mathsf{Safe}\quad\Longrightarrow\quad 10\nn{y-z}\le\nn y}
+\vfil\vfil
+\sep{04\quad CERTIFY WITHOUT VISITING EVERY CORNER}{IF THE UPPER BOUND IS POSITIVE, REFINE OR USE THE EXACT TEST}
+\vfil
+\eq{U=c+\sum_{i<j}|J_{ij}|,\qquad |J_{ij}|\ge\sum_{k\ne i,j}|J_{ik}|
+\quad\Longrightarrow\quad \exists\,\sigma^\star\ \text{maximizing with }\sigma^\star_i=\operatorname{sgn}(J_{ij})\sigma^\star_j\quad (J_{ij}\ne0)}
+\vfil
+\eq{J_{ij}J_{jk}J_{ki}<0\quad\Longrightarrow\quad
+\max_{\sigma}\bigg(c+\sum_{a<b}J_{ab}\sigma_a\sigma_b\bigg)
+\le U-2\min\big\{|J_{ij}|,|J_{jk}|,|J_{ki}|\big\}}
+\vfil
+\lineof{13}{\itshape Merge a dominant pair and recompute $U$. For several triangles, debit each edge only up to its remaining magnitude.}
+\vfil\vfil
+\sep{05\quad TWO OPPOSING PAGES}{EXACT VALUES\quad $m=z=(1,0)$\qquad $c_\pm=(1,\pm1)$\qquad $0\le r_\pm\le1/9$}
+\vfil
+\eq[16]{E=R_\pm=0,\qquad
+y=\Big(1,\frac{r_+-r_-}{1+r_++r_-}\Big),\qquad
+\color{lagoon}\max_{r_\pm}\frac{\nn{z-y}}{\nn y}=\frac1{\sqrt{101}}<\frac1{10}}
+\vfil
+\lineof{13.2}{Independent shares require $2(\sqrt{99}-1)/9>1$.\qquad The joint test certifies the same answer.}
+\vfil\vfil
+\sep{SYNTHETIC REPLAY\quad /\quad ORIGINAL MULTI-PAGE PANEL}{12,000 BOXES\quad $\cdot$\quad $d=1,\ldots,7$\quad $\cdot$\quad $2$--$5$ PAGES}
+\vfil
+\lineof{15.3}{\bfseries 5,528 retained\qquad \textcolor{lagoon}{+1,060 recovered}\qquad 5,412 withheld\qquad 0 false passes}
+\vfil
+\lineof{12.3}{On 768 fresh boundary cases the quick test passed 341 safe boxes. Exact refinement added 43 and excluded 384.}
+}
+\end{document}

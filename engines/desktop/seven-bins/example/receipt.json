@@ -1,0 +1,11 @@
+{
+  "all_64_strictly_nearest": true,
+  "method": "alternating Taylor 49/48, signed physical rows and squared integer comparisons",
+  "physical_rows": 468,
+  "relative_error_gap": "2^-5187 < 1/10 - eta < 2^-5186",
+  "request": "fc5864b1b3a2d5befa1b684cacecfb0c563c1fcbb0eae4440e9ba28c4479dbef",
+  "status": "PASS",
+  "terms_denominator": "49! * 2^(149*49)",
+  "tick": -130739,
+  "tokens": 53649
+}

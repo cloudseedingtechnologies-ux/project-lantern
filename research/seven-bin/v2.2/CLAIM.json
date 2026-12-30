@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "evidence-gated-claim.v1",
+  "claimId": "Lantern-v2.2-tensor-20261227",
+  "cutoffDate": "2026-12-27",
+  "resultKind": "ALGORITHM",
+  "scope": "VARIANT",
+  "novelty": "UNCERTAIN",
+  "primarySources": [
+    "private-source-omitted",
+    "https://doi.org/10.1137/22M1515045",
+    "https://doi.org/10.1109/TNNLS.2022.3181097",
+    "https://arxiv.org/abs/2512.05916"
+  ],
+  "claimText": "For one head the stated structured tensor approximations and certified residual energies imply accurate signed BF16 deliveries at exact relative tolerance 1/10 on every pass. Sufficient flat regimes, a four-token obstruction and finite reproducible checks are provided.",
+  "statement": {
+    "informal": "The statement hash covers the full LaTeX note Lantern_v2_2.tex. The tensor-train proof draft is separately identified in the inventory.",
+    "formalArtifact": null,
+    "statementHash": "1eb002453f8cb1c53c421e010c8baf68bb9fb83882877a38b8bc20ad5b97f85c",
+    "fidelityReviewed": false
+  },
+  "agency": {
+    "aiRole": "One primary author and three same-context research roles. Polynomial and interval checks, tensor train reasoning, counterexample work, design and synthetic testing. Directions were changed after observing results. No independence or novelty by consensus.",
+    "humanInputs": [
+      "project lead supplied the prior research, task and tolerance, and relayed suggestions about degree, wider logits, signs and precision."
+    ],
+    "humanRepairs": [],
+    "attemptsDisclosed": false
+  },
+  "verification": {
+    "formalKernel": false,
+    "independentKernel": false,
+    "exactChecker": true,
+    "expertReview": false,
+    "peerReview": false,
+    "independentReplay": false
+  },
+  "claimCeiling": "Proof drafts plus exact checks of specified finite witnesses. No blanket inference claim or hardware result.",
+  "unresolvedGates": [
+    "Independent review of the derivations and numerical implementation",
+    "Separate untouched tests using realistic KV traces",
+    "Hardware and finite-memory cost including all fallback",
+    "General flat inference remains open beyond the stated model and assumptions"
+  ],
+  "decision": "HOLD"
+}

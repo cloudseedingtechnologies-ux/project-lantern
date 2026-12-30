@@ -1,0 +1,64 @@
+{
+  "file_comparisons": 62,
+  "inventory": 107,
+  "lean_replay": false,
+  "machine": "x86_64",
+  "manifest_sha256": "79673ca270a3fe9431f8238befe1782473ebfd88c40f9e63e9de989edbecf355",
+  "native_executions": 0,
+  "observer_custody": "UNRESOLVED",
+  "parent_digests": 188,
+  "parent_members": 189,
+  "platform": "Linux",
+  "primary_campaign_files_found": 0,
+  "prior_checkpoint_files_equal": 60,
+  "python": "3.12.16",
+  "raw_rkv_files": 0,
+  "real_V72": "HOLD",
+  "scope": "full",
+  "steps": [
+    [
+      "synthetic",
+      45
+    ],
+    [
+      "bridge",
+      1
+    ],
+    [
+      "receipts",
+      3
+    ],
+    [
+      "integer",
+      1
+    ],
+    [
+      "historical",
+      5
+    ],
+    [
+      "serial",
+      2
+    ],
+    [
+      "independent.json",
+      1
+    ],
+    [
+      "stress.json",
+      1
+    ],
+    [
+      "linear",
+      1
+    ],
+    [
+      "comparison",
+      2
+    ]
+  ],
+  "v73_checkpoint_digests": 57,
+  "v73_digests": 96,
+  "v73_members": 97,
+  "verified": true
+}

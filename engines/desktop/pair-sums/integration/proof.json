@@ -1,0 +1,209 @@
+{
+  "contract": [
+    10,
+    200
+  ],
+  "evidence": [
+    [
+      "8a8c8febc340682e1ec21b1466f64cd1a495f8ee666649d58d9e950e697475be",
+      [],
+      []
+    ],
+    [
+      "e585686b67c2b98b46dfdf65b7b41e3279ad40e67130a077c390944e7bc13b26",
+      [
+        5117,
+        3845,
+        375,
+        193,
+        3071,
+        362,
+        137,
+        2329
+      ],
+      [
+        [
+          8,
+          [
+            38533254889,
+            -551464292873,
+            34726825774718,
+            23235100702076,
+            1830980173289,
+            6996457484618,
+            -15714115866149,
+            42596028486
+          ]
+        ]
+      ]
+    ],
+    [
+      "01c0029a4be75dedd85b5a28a1137f063611e8d9688261e2f0e5e9d9423b06e0",
+      [
+        5117,
+        3845,
+        375,
+        4611,
+        193,
+        137,
+        520,
+        5651,
+        1855,
+        1215,
+        5006,
+        413,
+        1446,
+        3304,
+        1048,
+        444,
+        4994,
+        364,
+        185
+      ],
+      [
+        [
+          19,
+          [
+            293092753033,
+            -2910510485103,
+            171789709160602,
+            -68421560417,
+            95153032396138,
+            -56308452082986,
+            -50032727884590,
+            205161453870,
+            -2414651954533,
+            2585293939945,
+            -787782931865,
+            -10031824140326,
+            -2094127974349,
+            480398426148,
+            6240536197653,
+            -33081892340058,
+            -580947564514,
+            -21565449919474,
+            32570771888102
+          ]
+        ]
+      ]
+    ]
+  ],
+  "input_sha256": "5a34b9d4372526deb1a36a9fab98ed8f963ae78edbcbadb71403f8b10d3b6f5c",
+  "outputs": [
+    {
+      "attempted": 0,
+      "code_bytes": 0,
+      "direction_attempts": 0,
+      "direction_shortcut": 0,
+      "hex": "bb8a3a49bc013b23babd3a4a3b0bbaaab9c63ad5bb56bb3dbc433a413bbdbab3b9b83b573c01bbd2bbbfbade3b19bc303ab8bc13bbbc3b143b0c3b8f3c44bc0ebbff3a9e3bee3c10bc44bbbb3aa33aefbbbabc243b9fba25bc123936ba87bb923c2f3c023bde3b28bc0aba563af0bb8f3b8dbc2a3b4a3c83bb383bb8bb6abc2f",
+      "id": "8a8c8febc340682e1ec21b1466f64cd1a495f8ee666649d58d9e950e697475be",
+      "initial": "PASS",
+      "key": [
+        "private",
+        "synthetic",
+        128,
+        0,
+        1,
+        0
+      ],
+      "method": "old",
+      "old_hex": "bb8a3a49bc013b23babd3a4a3b0bbaaab9c63ad5bb56bb3dbc433a413bbdbab3b9b83b573c01bbd2bbbfbade3b19bc303ab8bc13bbbc3b143b0c3b8f3c44bc0ebbff3a9e3bee3c10bc44bbbb3aa33aefbbbabc243b9fba25bc123936ba87bb923c2f3c023bde3b28bc0aba563af0bb8f3b8dbc2a3b4a3c83bb383bb8bb6abc2f",
+      "original": "PASS",
+      "rational_shortcut": 0,
+      "rungs": 0,
+      "seal": "931e553619c751bf7c4639cb06e6dc2a3afb00bb4ec3f4797fe2e1b336aae2ac",
+      "terms": 0
+    },
+    {
+      "attempted": 8,
+      "code_bytes": 2112,
+      "direction_attempts": 1,
+      "direction_shortcut": 1,
+      "hex": "3b99bc3fbbe83acdbbf0bc103cb13aff3b82bbabb64e3c07bc09bc073c2ebc413b9e3ba53c44bb11bc3e3b83bb69bccf3a38bb97bc913bad3b483bd93bd3bc31bc633c003bad3c8cbcd4bbb33be43b70bb6abc8c3bb73be3bb4b3af1bb0ebb673c803bf73c1b3c46bc063ad3bb94bb583c27bcc93abb3c8cbc333c393ab1bbd5",
+      "id": "e585686b67c2b98b46dfdf65b7b41e3279ad40e67130a077c390944e7bc13b26",
+      "initial": "HOLD",
+      "key": [
+        "private",
+        "synthetic",
+        128,
+        1,
+        1,
+        8
+      ],
+      "method": "mean",
+      "old_hex": "3b3dbc4fbbce399fbbf2bc193cb13aa93b84bbbb3a7f3c1cbc10bc0d3c31bc2a3bbf3bbf3c2ebad4bc453bb8bb76bcdd3ab1bb80bc8e3ba33adb3bf83bb0bc38bc523bfb3ba53c8abce1bb723bf63ba0bba8bc913ba53c01bb943a10ba64bbbd3c4e3bde3c203c56bc143afdbb7bbb733c30bcd039e83c97bc413c463acfbc03",
+      "original": "MISS",
+      "rational_shortcut": 0,
+      "rungs": 1,
+      "seal": "931e553619c751bf7c4639cb06e6dc2a3afb00bb4ec3f4797fe2e1b336aae2ac",
+      "terms": 8
+    },
+    {
+      "attempted": 19,
+      "code_bytes": 2112,
+      "direction_attempts": 3,
+      "direction_shortcut": 1,
+      "hex": "3c87bcc7bc0d3b8cbc3dbc883d293bcc3c0abc28b7fa3c82bb60bc873c66bcc63bde3bd83c863a04bc8b3bd0bc0dbd1aba8abac5bcef3c0c3bcc3bc43b8abc4dbca93c693b853cd4bd16bc083c2e3b97ba76bcb63bb83c513b893b80bb8a3b1c3cc63bf83c313c9abbe83b75bc48ba533c8abd153b023c7dbc863c773be039b1",
+      "id": "01c0029a4be75dedd85b5a28a1137f063611e8d9688261e2f0e5e9d9423b06e0",
+      "initial": "MISS",
+      "key": [
+        "private",
+        "synthetic",
+        128,
+        2,
+        1,
+        16
+      ],
+      "method": "mean",
+      "old_hex": "3c13bce1bbc0b9c1bc33bc933d263b523c15bc383b4b3ca1bbafbc8d3c71bc923c283c163c343b27bc963c53bc12bd343a7b3a2ebce63bf03a873c173a33bc6cbc863c563b6a3cc9bd2dbb0c3c483c20bbdfbcc43b4c3c7ebadfba303a14bbbd3c4e3b913c453cb2bc253ba7bc1bbb243c9ebd1fbb113cadbc9d3c903c07bbb2",
+      "original": "MISS",
+      "rational_shortcut": 0,
+      "rungs": 1,
+      "seal": "931e553619c751bf7c4639cb06e6dc2a3afb00bb4ec3f4797fe2e1b336aae2ac",
+      "terms": 19
+    }
+  ],
+  "schema": "lantern-pair-sums-1",
+  "state": {
+    "arm": "weighted4",
+    "bits": 4,
+    "entries": 64,
+    "gram_width": 2,
+    "imbalance_norm2": 2,
+    "matrix_count": 1,
+    "multiplicity": 130,
+    "nonzero_imbalances": 2,
+    "ordered_components": {
+      "D64": [
+        6748560,
+        "47848c0740cc271c6010d8b5ab9047504bb8720181c369a4c1905a4010d7ded6"
+      ],
+      "coded": [
+        2112,
+        "eff2f03286f3f7b21a6ad6d3bbb70948b3377eea6dd1e7dd0f0dcacf99eb5cd8"
+      ],
+      "control": [
+        352,
+        "8654746d5260105be170cd6e63cd1158be6897b1a04b4fd06b3c754f8a94598e"
+      ],
+      "histogram": [
+        1792,
+        "5056405a4f4e127bb6178c03734410820d583ca82c87fc1230ffae6cb1d68475"
+      ],
+      "pairs": [
+        256,
+        "56452284f9d83449ba8f0687373205e144f7eb4c27944bd475b9e422dfbbc351"
+      ],
+      "residual_matrix": [
+        4160,
+        "3f0f62c4ee0238f0abcc9dd7968b6a92601674c9bb4b37cbf58d7bbaacd23db7"
+      ]
+    },
+    "paired": true,
+    "physical_rows": 128,
+    "seal": "931e553619c751bf7c4639cb06e6dc2a3afb00bb4ec3f4797fe2e1b336aae2ac",
+    "serialized_bytes": 6757232,
+    "units": 4
+  },
+  "synthetic": true
+}

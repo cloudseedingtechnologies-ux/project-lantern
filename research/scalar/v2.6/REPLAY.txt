@@ -1,0 +1,31 @@
+1 4
+101 404
+201 804
+301 1204
+401 1604
+PASS fresh 1792 23.12979228 {'legacy': 3151764, 'shared18': 2184500, 'fixed': 1719610, 'adaptive': 1654384, 'radius': 1700061, 'reuse': 1657348, 'joint': 1592122}
+parent.zip 126 PASS
+swarm.zip 82 PASS
+PASS fresh ledgers, summaries, stream identities
+1 4
+101 404
+201 804
+301 1204
+PASS fresh 1280 15.112542818 {'legacy': 1828738, 'shared18': 1152548, 'fixed': 1152834, 'adaptive': 1102715, 'radius': 1105975, 'reuse': 1152615, 'joint': 1102496, 'screen': 1113069}
+PASS balanced ledgers, summaries, stream identities
+1 4
+101 404
+201 804
+301 1204
+401 1604
+501 1749
+601 1849
+701 1949
+801 2049
+901 2149
+1001 2468
+1101 2868
+1201 3268
+1301 3668
+PASS history 3984 40.792113407 {'legacy': 4604885, 'shared18': 2710159, 'fixed': 2464060, 'adaptive': 2310179, 'radius': 2277116, 'reuse': 2456023, 'joint': 2302142}
+PASS history ledgers, summaries, stream identities

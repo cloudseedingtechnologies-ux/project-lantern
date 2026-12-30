@@ -1,0 +1,227 @@
+{
+  "cases": {
+    "2709": {
+      "C": [
+        [
+          1
+        ],
+        74
+      ],
+      "details": {
+        "cohort": "multi",
+        "dense_margin": null,
+        "dimension": 1,
+        "exact": 1,
+        "exact_merges": 5,
+        "fast": 1,
+        "fast_merges": 0,
+        "fast_stage": "triangle2",
+        "id": 2709,
+        "leaves": 2,
+        "old": 0,
+        "oracle": 1,
+        "pages": 5,
+        "peak_mask": 20,
+        "scalar_min": 47,
+        "sha256": "1521e74b8cbb9e6149ff08ea42f5ee377f1f434b9e0cbe957cee570d4412d67a",
+        "splits": 1,
+        "square_min": 565,
+        "stars": 1
+      },
+      "pages": [
+        [
+          [
+            [
+              -1
+            ],
+            -7
+          ],
+          0
+        ],
+        [
+          [
+            [
+              -7
+            ],
+            1
+          ],
+          5
+        ],
+        [
+          [
+            [
+              11
+            ],
+            -1
+          ],
+          3
+        ],
+        [
+          [
+            [
+              -6
+            ],
+            -3
+          ],
+          4
+        ],
+        [
+          [
+            [
+              5
+            ],
+            -3
+          ],
+          4
+        ]
+      ]
+    },
+    "6308": {
+      "C": [
+        [
+          -28,
+          24
+        ],
+        111
+      ],
+      "details": {
+        "cohort": "multi",
+        "dense_margin": null,
+        "dimension": 2,
+        "exact": 1,
+        "exact_merges": 3,
+        "fast": 1,
+        "fast_merges": 2,
+        "fast_stage": "merge",
+        "id": 6308,
+        "leaves": 1,
+        "old": 0,
+        "oracle": 1,
+        "pages": 4,
+        "peak_mask": 13,
+        "scalar_min": 55,
+        "sha256": "a4c2298c3ab935c3ea7235dcb74cfee07ad8acc729a2b727700a72b8848d3fce",
+        "splits": 0,
+        "square_min": 0,
+        "stars": 0
+      },
+      "pages": [
+        [
+          [
+            [
+              -12,
+              5
+            ],
+            10
+          ],
+          1
+        ],
+        [
+          [
+            [
+              -4,
+              0
+            ],
+            18
+          ],
+          4
+        ],
+        [
+          [
+            [
+              -6,
+              -9
+            ],
+            -16
+          ],
+          0
+        ],
+        [
+          [
+            [
+              -5,
+              -1
+            ],
+            -14
+          ],
+          4
+        ]
+      ]
+    }
+  },
+  "controls": {
+    "axes_do_not_suffice": {
+      "counts": {
+        "leaves": 1,
+        "merges": 1,
+        "nodes": 2
+      },
+      "exact": false,
+      "fast": [
+        false,
+        "positive",
+        1
+      ],
+      "mask": 1,
+      "peak": 1
+    },
+    "nonzero_at_zero": {
+      "counts": {
+        "leaves": 1,
+        "merges": 1,
+        "nodes": 2
+      },
+      "exact": false,
+      "fast": [
+        false,
+        "positive",
+        1
+      ],
+      "mask": 1,
+      "peak": 1
+    },
+    "origin": {
+      "counts": {
+        "leaves": 1,
+        "nodes": 1
+      },
+      "exact": true,
+      "fast": [
+        true,
+        "absolute",
+        0
+      ],
+      "mask": 0,
+      "peak": 0
+    },
+    "scalar_sign": {
+      "counts": {
+        "negative": 1
+      },
+      "exact": false,
+      "fast": [
+        false,
+        "negative",
+        0
+      ],
+      "mask": 1,
+      "peak": null
+    },
+    "tetra": {
+      "counts": {
+        "leaves": 1,
+        "merges": 1,
+        "nodes": 3,
+        "stars": 1
+      },
+      "exact": true,
+      "fast": [
+        false,
+        "unresolved",
+        0
+      ],
+      "mask": 12,
+      "peak": 0
+    }
+  }
+}

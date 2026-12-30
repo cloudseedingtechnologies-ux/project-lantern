@@ -1,0 +1,85 @@
+{
+  "16": {
+    "bits": 1,
+    "checks": 32,
+    "flips": 8,
+    "mask": 65280,
+    "numerator": 0,
+    "pivots": 1,
+    "schur": 120,
+    "upper": 0,
+    "witness": 0
+  },
+  "32": {
+    "bits": 1,
+    "checks": 64,
+    "flips": 16,
+    "mask": 4294901760,
+    "numerator": 0,
+    "pivots": 1,
+    "schur": 496,
+    "upper": 0,
+    "witness": 0
+  },
+  "4": {
+    "bits": 1,
+    "checks": 8,
+    "flips": 2,
+    "mask": 12,
+    "numerator": 0,
+    "pivots": 1,
+    "schur": 6,
+    "upper": 0,
+    "witness": 0
+  },
+  "8": {
+    "bits": 1,
+    "checks": 16,
+    "flips": 4,
+    "mask": 240,
+    "numerator": 0,
+    "pivots": 1,
+    "schur": 28,
+    "upper": 0,
+    "witness": 0
+  },
+  "indefinite": {
+    "D": 4,
+    "p": {
+      "U": [
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "c": [
+        0,
+        0
+      ],
+      "v": [
+        -1,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "scores": [
+      -8,
+      0,
+      0,
+      0
+    ]
+  },
+  "minor_checks": 15625
+}

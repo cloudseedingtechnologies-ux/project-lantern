@@ -1,0 +1,144 @@
+{
+  "verified": "PASS",
+  "python": "3.13.5",
+  "node": "v24.22.3",
+  "pinned_files": 139,
+  "exact_tree_comparisons": {
+    "original-scores": 3,
+    "reconciled": 10,
+    "raw-evidence": 3,
+    "route-study": 3,
+    "legacy-study/evidence": 4,
+    "inputs": 13,
+    "pinned-intake": 20
+  },
+  "checks": [
+    {
+      "label": "stored-gaps",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": "reports/stored-gaps.json"
+    },
+    {
+      "label": "input-pins-and-archives",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": "reports/inputs.json"
+    },
+    {
+      "label": "zip-local-sizes",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": "reports/zip64.json"
+    },
+    {
+      "label": "example",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": "reports/example.json"
+    },
+    {
+      "label": "reject-unrelated-build",
+      "exit": 2,
+      "expected_rejection": true,
+      "verified_report": null
+    },
+    {
+      "label": "reject-unrelated-addendum",
+      "exit": 2,
+      "expected_rejection": true,
+      "verified_report": null
+    },
+    {
+      "label": "guard-rc1",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": null
+    },
+    {
+      "label": "guard-413",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": null
+    },
+    {
+      "label": "sample28",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": "pinned-intake/examples.json"
+    },
+    {
+      "label": "selftest",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": "reports/rc2-selftest.json"
+    },
+    {
+      "label": "double-rounding",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": "reports/double-rounding.json"
+    },
+    {
+      "label": "reverse-synthetic",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": "reports/rc2-stress.json"
+    },
+    {
+      "label": "watchlist",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": "reports/rc2-watch.json"
+    },
+    {
+      "label": "documented-local-zip64-rejection",
+      "exit": 1,
+      "expected_rejection": true,
+      "verified_report": null
+    },
+    {
+      "label": "rc1-readonly",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": "reports/rc1-replay.txt"
+    },
+    {
+      "label": "compare-baseline",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": "reports/frozen-compare.json"
+    },
+    {
+      "label": "identity-reconciliation",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": null
+    },
+    {
+      "label": "direct-readback",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": null
+    },
+    {
+      "label": "route-holds",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": null
+    },
+    {
+      "label": "lantern45",
+      "exit": 0,
+      "expected_rejection": false,
+      "verified_report": null
+    }
+  ],
+  "archive": "d9c810b2a6c77dc72b07253abcdba6cbeb74d2b7903c4afda1e9787dacc65095",
+  "receiver": "237425693992cf62c2f406dcdbd5ed9274adc679cab1b99ec31da0e85c2e1b47",
+  "historical_receipt": "87d233cfaabab7f31ad1d92b5f138a29bce9dfa01a6c93021973680e88423ee8",
+  "candidate_records": 0,
+  "V72": "HOLD",
+  "#426": "PAUSED",
+  "execution": "CPU readback only, no candidate or native capture, expected ZIP64 limitation documented"
+}

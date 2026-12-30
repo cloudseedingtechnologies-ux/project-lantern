@@ -1,0 +1,191 @@
+{
+  "policies": [
+    "flat/work/always/push",
+    "flat/work/always/pace",
+    "flat/work/reuse/push",
+    "flat/work/reuse/pace",
+    "flat/latest/always/push",
+    "flat/latest/always/pace",
+    "flat/latest/reuse/push",
+    "flat/latest/reuse/pace",
+    "flat/adapt/always/push",
+    "flat/adapt/always/pace",
+    "flat/adapt/reuse/push",
+    "flat/adapt/reuse/pace",
+    "uniform/work/always/push",
+    "uniform/work/always/pace",
+    "uniform/work/reuse/push",
+    "uniform/work/reuse/pace",
+    "uniform/latest/always/push",
+    "uniform/latest/always/pace",
+    "uniform/latest/reuse/push",
+    "uniform/latest/reuse/pace",
+    "uniform/adapt/always/push",
+    "uniform/adapt/always/pace",
+    "uniform/adapt/reuse/push",
+    "uniform/adapt/reuse/pace",
+    "dyad/work/always/push",
+    "dyad/work/always/pace",
+    "dyad/work/reuse/push",
+    "dyad/work/reuse/pace",
+    "dyad/latest/always/push",
+    "dyad/latest/always/pace",
+    "dyad/latest/reuse/push",
+    "dyad/latest/reuse/pace",
+    "dyad/adapt/always/push",
+    "dyad/adapt/always/pace",
+    "dyad/adapt/reuse/push",
+    "dyad/adapt/reuse/pace",
+    "any/work/always/push",
+    "any/work/always/pace",
+    "any/work/reuse/push",
+    "any/work/reuse/pace",
+    "any/latest/always/push",
+    "any/latest/always/pace",
+    "any/latest/reuse/push",
+    "any/latest/reuse/pace",
+    "any/adapt/always/push",
+    "any/adapt/always/pace",
+    "any/adapt/reuse/push",
+    "any/adapt/reuse/pace"
+  ],
+  "target_sha256": "dc2b31191b915b859ea34c38ebadf658e9824bb5303cfa9f562e7d198818f87e",
+  "threads": {
+    "fast": {
+      "all_union": {
+        "IMPOSSIBLE": 36,
+        "YES": 3036
+      },
+      "both": {
+        "IMPOSSIBLE": 16,
+        "YES": 1073
+      },
+      "ceiling": {
+        "IMPOSSIBLE": 36,
+        "YES": 3036
+      },
+      "either": {
+        "IMPOSSIBLE": 34,
+        "YES": 2548
+      },
+      "flat": {
+        "IMPOSSIBLE": 24,
+        "YES": 1567
+      },
+      "mixed": {
+        "IMPOSSIBLE": 26,
+        "YES": 2054
+      },
+      "new_over_all": {
+        "IMPOSSIBLE": 0,
+        "YES": 0
+      },
+      "push_union": {
+        "IMPOSSIBLE": 36,
+        "YES": 3036
+      }
+    },
+    "flood": {
+      "all_union": {
+        "IMPOSSIBLE": 30,
+        "YES": 2600
+      },
+      "both": {
+        "IMPOSSIBLE": 4,
+        "YES": 318
+      },
+      "ceiling": {
+        "IMPOSSIBLE": 36,
+        "YES": 3036
+      },
+      "either": {
+        "IMPOSSIBLE": 19,
+        "YES": 1609
+      },
+      "flat": {
+        "IMPOSSIBLE": 12,
+        "YES": 833
+      },
+      "mixed": {
+        "IMPOSSIBLE": 11,
+        "YES": 1094
+      },
+      "new_over_all": {
+        "IMPOSSIBLE": 6,
+        "YES": 436
+      },
+      "push_union": {
+        "IMPOSSIBLE": 30,
+        "YES": 2547
+      }
+    },
+    "hot": {
+      "all_union": {
+        "IMPOSSIBLE": 10,
+        "YES": 3062
+      },
+      "both": {
+        "IMPOSSIBLE": 7,
+        "YES": 2623
+      },
+      "ceiling": {
+        "IMPOSSIBLE": 10,
+        "YES": 3062
+      },
+      "either": {
+        "IMPOSSIBLE": 10,
+        "YES": 3055
+      },
+      "flat": {
+        "IMPOSSIBLE": 7,
+        "YES": 2651
+      },
+      "mixed": {
+        "IMPOSSIBLE": 10,
+        "YES": 3027
+      },
+      "new_over_all": {
+        "IMPOSSIBLE": 0,
+        "YES": 0
+      },
+      "push_union": {
+        "IMPOSSIBLE": 10,
+        "YES": 3062
+      }
+    },
+    "regular": {
+      "all_union": {
+        "IMPOSSIBLE": 36,
+        "YES": 3036
+      },
+      "both": {
+        "IMPOSSIBLE": 36,
+        "YES": 3036
+      },
+      "ceiling": {
+        "IMPOSSIBLE": 36,
+        "YES": 3036
+      },
+      "either": {
+        "IMPOSSIBLE": 36,
+        "YES": 3036
+      },
+      "flat": {
+        "IMPOSSIBLE": 36,
+        "YES": 3036
+      },
+      "mixed": {
+        "IMPOSSIBLE": 36,
+        "YES": 3036
+      },
+      "new_over_all": {
+        "IMPOSSIBLE": 0,
+        "YES": 0
+      },
+      "push_union": {
+        "IMPOSSIBLE": 36,
+        "YES": 3036
+      }
+    }
+  }
+}

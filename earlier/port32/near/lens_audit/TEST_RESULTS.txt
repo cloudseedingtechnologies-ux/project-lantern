@@ -1,0 +1,16 @@
+Python 3.12.14 platform linux affinity [2] nice 19
+test_all_geometries (__main__.LensAudit.test_all_geometries) ... ok
+test_all_step_lengths_decimal (__main__.LensAudit.test_all_step_lengths_decimal) ... ok
+test_extreme_products_and_internal_gaps (__main__.LensAudit.test_extreme_products_and_internal_gaps) ... ok
+test_field_endpoints (__main__.LensAudit.test_field_endpoints) ... ok
+test_full_q250_branch_and_random_data (__main__.LensAudit.test_full_q250_branch_and_random_data) ... ok
+test_masks_and_packing (__main__.LensAudit.test_masks_and_packing) ... ok
+test_new_identical_packets (__main__.LensAudit.test_new_identical_packets) ... ok
+test_previous_pair_resolves (__main__.LensAudit.test_previous_pair_resolves) ... ok
+test_raw_and_packet_rejections (__main__.LensAudit.test_raw_and_packet_rejections) ... ok
+test_rom_and_mutations (__main__.LensAudit.test_rom_and_mutations) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.274s
+
+OK

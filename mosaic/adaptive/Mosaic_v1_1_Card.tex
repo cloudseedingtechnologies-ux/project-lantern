@@ -1,0 +1,92 @@
+\documentclass[10pt]{article}
+\usepackage[paperwidth=864pt,paperheight=996pt,margin=25pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,xcolor}
+\pagestyle{empty}
+\definecolor{paper}{HTML}{FCFBF7}
+\definecolor{ink}{HTML}{161A1C}
+\definecolor{hair}{HTML}{B2B1A9}
+\pagecolor{paper}\color{ink}
+\setlength\parindent{0pt}
+\setlength\fboxsep{7pt}
+\setlength\fboxrule{.55pt}
+\newcommand{\n}[1]{\lVert #1\rVert}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\fl}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\F}{\mathbb F}
+\newcommand{\W}{\widehat W}
+\newcommand{\row}[2][16.4]{\vfil\hbox to\linewidth{\hfil{\fontsize{#1}{#1}\selectfont$\displaystyle #2$}\hfil}\vfil}
+\newcommand{\cut}{\vfil{\color{hair}\hrule height .52pt}\vfil}
+\begin{document}
+\noindent\vbox to \dimexpr\textheight-1pt\relax{\offinterlineskip
+\row[17.6]{\mathcal I=\{-128,\ldots,128\},\quad
+(k_i,v_i)\in\mathcal I^2\times\mathcal I^4,\quad 1\le i\le 2^{11},\quad
+q=(u,v)\in\Z^2,\quad 1\le\n q_1\le16}
+\row[18.6]{H_p=\sum_{i:\,k_i=p}(1,v_i),\qquad
+s_p=q^\top p,\qquad (D,N)=\sum_{p\in\mathcal I^2}e^{s_p/512}H_p,\qquad
+ y=\frac{N}{128D}}
+\row[21]{\boxed{\displaystyle
+\n{y-z}_2\le\tfrac1{10}\n y_2
+\quad\Longleftrightarrow\quad
+\n{99y-100z}_2\le10\n z_2}}
+\cut
+\row{\mathcal X=\{-128,\ldots,127\},\qquad
+p_{rx}=(x+d_r,b_r),\quad d_r\in\{0,1\},\quad b_1<\cdots<b_4,\quad b_r\in\mathcal I}
+\row{B_{rx}\in\{2\}\times\{-256,\ldots,256\}^{4},\qquad
+ C_p=H_p-\!\!\sum_{\substack{1\le r\le4,\,x\in\mathcal X\\p_{rx}=p}}\!B_{rx},\qquad
+ \mathcal P=\{p:C_p\ne0\},\quad 1\le n=\abs{\mathcal P}\le32}
+\row{\mathcal S=\{s_p:p\in\mathcal P\},\qquad
+G_s=\sum_{\substack{p\in\mathcal P\\s_p=s}} C_p,\qquad
+\mathcal S'=\{s\in\mathcal S:G_s\ne0\},\qquad t_r=ud_r+vb_r}
+\row[18]{\boxed{\displaystyle
+(D,N)=\sum_{r=1}^4e^{t_r/512}\!\sum_{x\in\mathcal X}e^{ux/512} B_{rx}
++\sum_{s\in\mathcal S'} e^{s/512}G_s}}
+\cut
+\row{\lambda=2^{408},\quad S=\lambda^2,\quad
+s=256j_s+i_s,\quad 0\le i_s<256,\quad
+\alpha_i=\fl{S e^{i/512}},\quad \beta_j=\fl{S e^{j/2}}}
+\row{\W_s=\fl{\frac{\alpha_{i_s}\beta_{j_s}}S}=\lambda h_s+\ell_s,\quad
+0\le\ell_s<\lambda,\qquad 0\le S e^{s/512}-\W_s<58\quad(\abs s\le2048)}
+\row{P_r=\sum_{j=-8}^{8}\fl{\frac{\beta_j}S\!\!
+\sum_{\substack{x\in\mathcal X\\ j_{ux}=j}}\alpha_{i_{ux}}B_{rx}},\qquad
+(\widehat D,\widehat N)=\sum_{r=1}^4\fl{\frac{\W_{t_r}P_r}S}+\sum_{s\in\mathcal S'}\W_sG_s}
+\row[17.6]{\sum_{p\in\mathcal P}\W_{s_p} C_p
+=\sum_{s\in\mathcal S'}(\lambda h_s+\ell_s)G_s
+=\lambda\sum_{s\in\mathcal S'}h_sG_s+\sum_{s\in\mathcal S'}\ell_sG_s}
+\cut
+\row{R=n-\abs{\mathcal S'},\qquad
+ J=\sum_{p\in\mathcal P}\n{C_p}_0,\qquad
+ K=\sum_{s\in\mathcal S'}\n{G_s}_0,\qquad 0\le K\le J,\quad n\le J\le5n}
+\row{\gamma_\tau(m)=
+ \begin{cases}11m&m<10,\\6m+\tau&m\ge10,\end{cases}
+ \qquad 15\le\tau\le35,\qquad
+ w_s\ge 3+17+6=26}
+\row{\Delta=
+ \left(\sum_{p\in\mathcal P} w_{s_p}+\gamma_\tau(J)\right)
+ -\left(n-1+\sum_{s\in\mathcal S'}w_s+\gamma_\tau(K)\right)
+ +\delta,\qquad \delta\ge0}
+\row[18.2]{\boxed{\Delta\ge26R+\gamma_\tau(J)-\gamma_\tau(K)-(n-1)}
+\qquad R\ge2\ \Longrightarrow\ \Delta\ge19}
+\row[16]{(n,R,J,K)=(32,1,32,32),\quad (w_0,\delta)=(26,0),\quad
+\mathcal S'=\mathcal S,\quad \abs{\{p\in\mathcal P:s_p=0\}}=2
+\quad\Longrightarrow\quad \Delta=26-31=-5}
+\cut
+\row{\n{(\widehat D,\widehat N)-S(D,N)}_\infty<2^{37},\qquad
+\widehat D>2^{821},\quad c=\frac{2^{126}\widehat N}{\widehat D},\quad
+\rho=\frac{2^{176}}{\widehat D},\quad X=2^{133}y\in\Q=\prod_{j=1}^4[c_j-\rho,c_j+\rho]}
+\row{\F=2^{-133}\!\left(\pm\!\left[\{0,\ldots,127\}\cup
+\{m2^a:m\in\{128,\ldots,255\},\ a\in\{0,\ldots,253\}\}\right]\right),\quad z\in\F^4,\quad Z=2^{133}z}
+\row[16.6]{[a]_+=\tfrac12(a+\abs a),\qquad
+\varphi_{j,\pm}(w)=\Big[\abs{99c_j-100w}\pm99\rho\Big]_+^2-100w^2}
+\row[17.5]{\boxed{\displaystyle
+\sum_{j=1}^4\varphi_{j,+}(Z_j)\le0\
+\Longleftrightarrow\
+\forall\xi\in\Q:\ 10\n{\xi-Z}_2\le\n\xi_2}
+\quad\Longrightarrow\quad 10\n{y-z}_2\le\n y_2}
+\row[16.3]{\sum_{j=1}^4\min_{w\in2^{133}\F}\varphi_{j,-}(w)>0
+\ \Longleftrightarrow\
+\forall(\xi,z')\in\Q\times\F^4:\ 10\n{\xi-2^{133}z'}_2>\n\xi_2
+\ \Longrightarrow\ \forall z'\in\F^4:\ 10\n{y-z'}_2>\n y_2}
+}\par
+\end{document}

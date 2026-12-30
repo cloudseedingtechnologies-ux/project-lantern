@@ -1,0 +1,18 @@
+{
+  "comparisons": [
+    [
+      "-O0",
+      6460,
+      "9e5950125a20ba32f2d1e53c7e531a3fa20f6f9541654dfd3c81be124db89ecf"
+    ],
+    [
+      "-O3",
+      6460,
+      "9e5950125a20ba32f2d1e53c7e531a3fa20f6f9541654dfd3c81be124db89ecf"
+    ]
+  ],
+  "matches_oracle_frames": true,
+  "native_inputs": "Q,K,V from pinned packet traces, original mode",
+  "rows": 30,
+  "variant_407": "4f6f663a9c2aab70dc3fdb02f3073317dce0f2a0c2f6a6d34b80f242a192b221"
+}

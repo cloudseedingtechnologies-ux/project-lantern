@@ -1,0 +1,16 @@
+{
+  "cost": "Compare raw decision bytes against dense ternary status+word table (264), zlib level9, fixed60 and fixed60 zlib. All envelopes carry the same 72 B incl SHA, schema, mode and stream ID. Adaptive chooses strictly shorter of predictive and fixed or fixed on ties/HOLD. Keep failures. No runtime/memory claim for numerical seal. Strict projection only.",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "registration": "Local hash ordering, no external timestamp.",
+  "seed": "one subsequent 32 byte local entropy draw, all 160 streams scored once, no exclusion or reseeding",
+  "source": {
+    "audit/word60.py": "e6831b4d9a3256631300ccc3edfcabe705cd57e819748ec2d8f7970b58f7d035",
+    "lantern/fresh.py": "6efe95af6ca45ab395a9432ef88417c83b3b6b5ffa50ee7aa67ad9cb84092e29",
+    "lantern/second.py": "7e1e1aa955b55c65f41705cc1040b4c4e88cb089574d022100b3efead5ec405e",
+    "lantern/wire.py": "73a31616426d9c63747750ba18c48d846866316d663172c17db4602bde90ae56",
+    "oracle/oracle.py": "41ff501aad680150dd0424213a3f44cc613ee00bf3266c017f80d5b0ae624c3d"
+  },
+  "study": "EE3 signed BF16 decision projection",
+  "test": "Full signed nearest vector and inclusive exact 100 times squared error <= squared norm. Match on every status and word and an independent numerical checker. HOLD separate. Do not promote unproven results.",
+  "workload": "5 x 32 cancellation, near unit, exact tie, zero and random distributions, each over 32 queries. Post-design synthetic, separated from 208 historically visible streams. No generalization."
+}
