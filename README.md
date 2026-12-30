@@ -14,7 +14,7 @@ At zero, only zero passes. A refusal leaves a decision unresolved unless a separ
 
 ## Replay data
 
-This checkout includes the source, reports and a [verified data inventory](docs/evidence-index.csv). 131 data paths from the research export are still absent. The root [SHA256SUMS](SHA256SUMS) lists every included file except the manifest itself. The data inventory lists one path per distinct binary object, including objects absent here.
+This checkout includes the source, reports and a [verified data inventory](docs/evidence-index.csv). 87 data paths from the research export are still absent. The root [SHA256SUMS](SHA256SUMS) lists every included file except the manifest itself. The data inventory lists one path per distinct binary object, including objects absent here.
 
 ## Start in a clean clone
 
