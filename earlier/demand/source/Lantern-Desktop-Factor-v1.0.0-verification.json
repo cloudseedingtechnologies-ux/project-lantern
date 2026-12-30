@@ -1,0 +1,383 @@
+{
+  "archive": {
+    "archive": "Lantern-Desktop-Factor-v1.0.0.zip",
+    "crc": "PASS",
+    "manifest_sha256": "3fe78ec3219e8fa8d441ac9a317694b915dc1a9bd3897640fd929157d76c7bc2",
+    "members": 1029,
+    "reopened_and_extracted": "PASS",
+    "sha256": "0b90facac5a01b3c6de0ee9699d0785fb0f0484f4d6549b14aa34eb9b2799b2b",
+    "size": 145611315,
+    "verified_internal_hashes": 1028
+  },
+  "artifact": "Lantern-Desktop-Factor-v1.0.0",
+  "command": "python3 -IBS replay.py --full --jobs 1 --out ../new-check",
+  "environment": "Codex Cloud, synthetic CPU, Python standard library",
+  "limit": "Inclusive 10% relative L2 on actual BF16 vectors. No deployment result. V72 HOLD, 407 quarantined, #426 paused.",
+  "replays": [
+    {
+      "artifacts": 641,
+      "commands": 180,
+      "elapsed_s": 790.379,
+      "jobs": 2,
+      "platform": "Linux",
+      "proof_sha256": "eab4271c96ad5e840c70aacfad2872665d8480d837cce07289145e3d71ce35ae",
+      "python": "3.12.14",
+      "scope": "full",
+      "status": "PASS",
+      "table_matches": 10
+    },
+    {
+      "artifacts": 38,
+      "commands": 44,
+      "elapsed_s": 209.603,
+      "jobs": 1,
+      "platform": "Linux",
+      "proof_sha256": "6c4b25663464158c55ff0dc09e62aa548c5cf82c6c048084eb0a628803d03a5c",
+      "python": "3.13.5",
+      "scope": "targeted",
+      "status": "PASS",
+      "table_matches": 10
+    }
+  ],
+  "report_sha256": "6d4153feb775dfb8823a0fe6209c1d05e2af772b80485c2f1ca91d10d1dbeafd",
+  "results": {
+    "archived_method_calls": 469216,
+    "common": 12128,
+    "continuation_sha256": "81199a2056cb1674de9c8d5dc3b02c7867b053b00d829f2a35c5ba96539d65a0",
+    "distinct_packet_conflicts": {
+      "Four": 10,
+      "Relay": 0,
+      "Seal": 9
+    },
+    "fixed": {
+      "Factor498": {
+        "attempts": 1760,
+        "calls": 1760,
+        "credits": 90469,
+        "delivered": 1360,
+        "feasible_held": 0,
+        "held": 0,
+        "impossible": 400,
+        "multiple": 0,
+        "nonnearest": 16,
+        "opens": 0,
+        "peak": 102,
+        "possible": 1360,
+        "read_bytes": 901120,
+        "sign_only": 356,
+        "visits": 1760
+      },
+      "Low102": {
+        "attempts": 1760,
+        "calls": 1760,
+        "credits": 90469,
+        "delivered": 1360,
+        "feasible_held": 0,
+        "held": 0,
+        "impossible": 400,
+        "multiple": 0,
+        "nonnearest": 9,
+        "opens": 0,
+        "peak": 102,
+        "possible": 1360,
+        "read_bytes": 901120,
+        "sign_only": 357,
+        "visits": 1760
+      },
+      "Side102": {
+        "attempts": 1760,
+        "calls": 1760,
+        "credits": 90469,
+        "delivered": 1360,
+        "feasible_held": 0,
+        "held": 0,
+        "impossible": 400,
+        "multiple": 0,
+        "nonnearest": 0,
+        "opens": 0,
+        "peak": 102,
+        "possible": 1360,
+        "read_bytes": 901120,
+        "sign_only": 358,
+        "visits": 1760
+      },
+      "Zero102": {
+        "attempts": 1760,
+        "calls": 1760,
+        "credits": 99370,
+        "delivered": 1360,
+        "feasible_held": 0,
+        "held": 0,
+        "impossible": 400,
+        "multiple": 0,
+        "nonnearest": 0,
+        "opens": 0,
+        "peak": 108,
+        "possible": 1360,
+        "read_bytes": 901120,
+        "sign_only": 0,
+        "visits": 1760
+      }
+    },
+    "independent_raw_receipt": "c279e9ce61e7446f9a3c6702e1bfd84e270ced6a4598da4044d3737656456b2f",
+    "kit": {
+      "archive": "Lantern-Factor-Reader-Kit-v1.0.0.zip",
+      "crc": "PASS",
+      "manifest_sha256": "f7d4473e61d107253ff2e00fd9c77cdddc1ba38bd5ac46efed10c7e0d41d55aa",
+      "members": 20,
+      "reopened_and_extracted": "PASS",
+      "sha256": "c881ecc519ab5d1837c8d783ac786f2fa0a2ba2111f865109074a92d8922a0fc",
+      "size": 62693,
+      "verified_internal_hashes": 19
+    },
+    "opposing_calls": {
+      "Four": 10,
+      "Seal": 18
+    },
+    "pooled": {
+      "Factor498": {
+        "attempts": 13152,
+        "calls": 13152,
+        "credits": 966237,
+        "delivered": 12355,
+        "feasible_held": 0,
+        "held": 0,
+        "impossible": 797,
+        "multiple": 0,
+        "nonnearest": 15,
+        "opens": 0,
+        "peak": 106,
+        "possible": 12355,
+        "read_bytes": 6733824,
+        "sign_only": 970,
+        "visits": 13152
+      },
+      "Low102": {
+        "attempts": 13152,
+        "calls": 13152,
+        "credits": 966237,
+        "delivered": 12355,
+        "feasible_held": 0,
+        "held": 0,
+        "impossible": 797,
+        "multiple": 0,
+        "nonnearest": 11,
+        "opens": 0,
+        "peak": 106,
+        "possible": 12355,
+        "read_bytes": 6733824,
+        "sign_only": 970,
+        "visits": 13152
+      },
+      "Side102": {
+        "attempts": 13152,
+        "calls": 13152,
+        "credits": 966237,
+        "delivered": 12355,
+        "feasible_held": 0,
+        "held": 0,
+        "impossible": 797,
+        "multiple": 0,
+        "nonnearest": 0,
+        "opens": 0,
+        "peak": 106,
+        "possible": 12355,
+        "read_bytes": 6733824,
+        "sign_only": 972,
+        "visits": 13152
+      },
+      "Zero102": {
+        "attempts": 13152,
+        "calls": 13152,
+        "credits": 1029816,
+        "delivered": 12355,
+        "feasible_held": 0,
+        "held": 0,
+        "impossible": 797,
+        "multiple": 0,
+        "nonnearest": 0,
+        "opens": 0,
+        "peak": 110,
+        "possible": 12355,
+        "read_bytes": 6733824,
+        "sign_only": 0,
+        "visits": 13152
+      }
+    },
+    "reproduced_directories": 148,
+    "scope": "Fixed separate. Trials excluded from common and pooled sums. All observations are synthetic.",
+    "separate_controls": {
+      "Fixed": 480,
+      "Four": 64,
+      "Relay": 192,
+      "Seal": 144,
+      "Side": 1024
+    },
+    "setup_separate": {
+      "peaks": {
+        "base_scratch_ceiling": 65022,
+        "extra_max_multiplier": 341,
+        "extra_max_result": 802,
+        "side": 338242,
+        "side_extra": 204672,
+        "sign_extra": 105570,
+        "zero": 403777
+      },
+      "streams": 1551,
+      "sums": {
+        "base": 156065624,
+        "double_walks": 12,
+        "marked_addresses": 722,
+        "marked_lanes": 2708,
+        "ordinary_scans": 46158,
+        "queries": 13152,
+        "side": 161417040,
+        "side_extra": 5351416,
+        "side_resolve": 48278,
+        "side_same": 3005952,
+        "side_scan": 1774362,
+        "side_walk": 522824,
+        "side_walks": 30,
+        "sign_extra": 4614734,
+        "sign_resolve": 4218,
+        "sign_scan": 1195364,
+        "sign_walk": 3415152,
+        "sign_walks": 196,
+        "zero": 166031774
+      }
+    },
+    "signed": {
+      "Again": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 1195
+      },
+      "All": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 12693
+      },
+      "Apex": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 359
+      },
+      "Fixed": {
+        "core_changed": 19,
+        "core_delta": 23,
+        "naive_wrong": 25,
+        "suffix": 8878
+      },
+      "Four": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 1378
+      },
+      "Higher": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 361
+      },
+      "Low": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 500
+      },
+      "Marked": {
+        "core_changed": 2,
+        "core_delta": 2,
+        "naive_wrong": 2,
+        "suffix": 1125
+      },
+      "Relay": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 641
+      },
+      "RelayGrid": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 6237
+      },
+      "Seal": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 614
+      },
+      "SealGrid": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 6478
+      },
+      "Side": {
+        "core_changed": 4,
+        "core_delta": 0,
+        "naive_wrong": 4,
+        "suffix": 4640
+      },
+      "Witness": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 828
+      },
+      "common": {
+        "core_changed": 2,
+        "core_delta": 2,
+        "naive_wrong": 2,
+        "suffix": 58937
+      },
+      "ctrl": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 3653
+      },
+      "grid": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 9220
+      },
+      "historical": {
+        "core_changed": 2,
+        "core_delta": 2,
+        "naive_wrong": 2,
+        "suffix": 33529
+      },
+      "mix": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 16288
+      },
+      "pooled": {
+        "core_changed": 6,
+        "core_delta": 2,
+        "naive_wrong": 6,
+        "suffix": 63577
+      },
+      "trial": {
+        "core_changed": 0,
+        "core_delta": 0,
+        "naive_wrong": 0,
+        "suffix": 1041
+      }
+    },
+    "unique": 13152,
+    "verified": true
+  },
+  "scope": "Bounded signed scalar-key study. Four internal locks with retrospective pooled comparisons. No external statistical generalization. Costs charged at sealing and at query separately.",
+  "sidecar_sha256": "250147df1cfb5f2080ec78f6f1e2605c0402b2218f6655c7d8eb7a85f479930f",
+  "verification": "PASS"
+}

@@ -1,0 +1,359 @@
+{
+  "controls": [
+    "size",
+    "tick",
+    "wrong stream",
+    "padding",
+    "zero q",
+    "bool q",
+    "q too large",
+    "budget above cap",
+    "archive padding",
+    "other archive"
+  ],
+  "samples": {
+    "above": {
+      "cap": 24576,
+      "four_sha256": "b830d1cc5bb51037c01e127812f77da996fa712db30feac2ecf0ff63d1363553",
+      "input_sha256": "cd4b8e6debe858fd3e6e53a9c7225fb16397a19d352b63d9df37cce0793dde80",
+      "matched_at_full_cap": true,
+      "q": 1,
+      "results": {
+        "Branch102": {
+          "credits": 23550,
+          "denied": null,
+          "pages": 8,
+          "route": "ordinary",
+          "stage": "refined",
+          "status": "YES",
+          "words": "bf01 bf01 bf01 bf01"
+        },
+        "Four": {
+          "credits": 24318,
+          "denied": null,
+          "pages": 4,
+          "route": "ordinary",
+          "stage": "refined",
+          "status": "YES",
+          "words": "bf01 bf01 bf01 bf01"
+        },
+        "Line102": {
+          "credits": 23550,
+          "denied": null,
+          "pages": 7,
+          "route": "ordinary",
+          "stage": "refined",
+          "status": "YES",
+          "words": "bf01 bf01 bf01 bf01"
+        }
+      },
+      "three_bits": 11625,
+      "three_sha256": "ef2b0209d06d2cd2c045fdaf55aa87f54759ce3fc0af5c74a37a9c9ecafb58b8"
+    },
+    "below": {
+      "cap": 24576,
+      "four_sha256": "b334ccd3ddf4116c18994fa2d7871ee22d0a278f551f9f419c79a8ec3525adaa",
+      "input_sha256": "71a554d404853dbb548ca55b1e37588a688d4641c78d104f84b9b016b47a26db",
+      "matched_at_full_cap": true,
+      "q": 1,
+      "results": {
+        "Branch102": {
+          "credits": 23550,
+          "denied": null,
+          "pages": 8,
+          "route": "ordinary",
+          "stage": "refined",
+          "status": "YES",
+          "words": "bf00 bf00 bf00 bf00"
+        },
+        "Four": {
+          "credits": 24318,
+          "denied": null,
+          "pages": 4,
+          "route": "ordinary",
+          "stage": "refined",
+          "status": "YES",
+          "words": "bf00 bf00 bf00 bf00"
+        },
+        "Line102": {
+          "credits": 23550,
+          "denied": null,
+          "pages": 7,
+          "route": "ordinary",
+          "stage": "refined",
+          "status": "YES",
+          "words": "bf00 bf00 bf00 bf00"
+        }
+      },
+      "three_bits": 11625,
+      "three_sha256": "f9c728344a39f0347008ac9d9e904c336b5ccbee43275e2530de77b304e0d119"
+    },
+    "joint39_0": {
+      "cap": 24576,
+      "four_sha256": "cdba737f988fa675461f477a94e585ec1bae4b393596eb490a96b587ed3ab759",
+      "input_sha256": "f38ba25fb38a8b5991078bdc1221d6949802290a75150f24a2db5e861647b443",
+      "matched_at_full_cap": true,
+      "q": 1,
+      "results": {
+        "Branch102": {
+          "credits": 23383,
+          "denied": null,
+          "pages": 8,
+          "route": "factor",
+          "stage": "marked",
+          "status": "YES",
+          "words": "0001 0000 0000 0000"
+        },
+        "Four": {
+          "credits": 24151,
+          "denied": null,
+          "pages": 4,
+          "route": "factor",
+          "stage": "marked",
+          "status": "YES",
+          "words": "0001 0000 0000 0000"
+        },
+        "Line102": {
+          "credits": 23383,
+          "denied": null,
+          "pages": 7,
+          "route": "factor",
+          "stage": "marked",
+          "status": "YES",
+          "words": "0001 0000 0000 0000"
+        }
+      },
+      "three_bits": 12086,
+      "three_sha256": "9457a3886f5409718f8fa54ad894229de5ffdb1f261a529457e630295159cf81"
+    },
+    "joint39_1": {
+      "cap": 24576,
+      "four_sha256": "51ed079447ba57ebcaf57fbc0c357eadf3ada25d2aeca71b3bac3d0ef8d680e3",
+      "input_sha256": "4091920e7708fc6fd5fb3629325d2d4a33cfd0eebfad149f62dae5036b5e929e",
+      "matched_at_full_cap": true,
+      "q": 1,
+      "results": {
+        "Branch102": {
+          "credits": 23379,
+          "denied": null,
+          "pages": 8,
+          "route": "factor",
+          "stage": "marked",
+          "status": "IMPOSSIBLE",
+          "words": ""
+        },
+        "Four": {
+          "credits": 24147,
+          "denied": null,
+          "pages": 4,
+          "route": "factor",
+          "stage": "marked",
+          "status": "IMPOSSIBLE",
+          "words": ""
+        },
+        "Line102": {
+          "credits": 23379,
+          "denied": null,
+          "pages": 7,
+          "route": "factor",
+          "stage": "marked",
+          "status": "IMPOSSIBLE",
+          "words": ""
+        }
+      },
+      "three_bits": 12086,
+      "three_sha256": "768a9362fcb099dbf69637267696329476e89d36f48254c8b2faf488512fc50a"
+    },
+    "linear30q16_0": {
+      "cap": 24576,
+      "four_sha256": "737698f115bad64a97439a486bc8af84fdba91cfcc5f96ca107bb15702b023c3",
+      "input_sha256": "6c3207970e7d96f08373b51cfc6a3385b8af70eeb0f558137daedd7b3f61c234",
+      "matched_at_full_cap": true,
+      "q": 16,
+      "results": {
+        "Branch102": {
+          "credits": 23301,
+          "denied": null,
+          "pages": 8,
+          "route": "factor",
+          "stage": "marked",
+          "status": "IMPOSSIBLE",
+          "words": ""
+        },
+        "Four": {
+          "credits": 24069,
+          "denied": null,
+          "pages": 4,
+          "route": "factor",
+          "stage": "marked",
+          "status": "IMPOSSIBLE",
+          "words": ""
+        },
+        "Line102": {
+          "credits": 23301,
+          "denied": null,
+          "pages": 7,
+          "route": "factor",
+          "stage": "marked",
+          "status": "IMPOSSIBLE",
+          "words": ""
+        }
+      },
+      "three_bits": 12157,
+      "three_sha256": "798c3830681a0c6139b556ff335be321490b67bf150d81766f7fdd7ac2da1a78"
+    },
+    "linear30q16_1": {
+      "cap": 24576,
+      "four_sha256": "a197e9506957a08c5291e4132db6db6a01ed4aa9a659d8245860fd164f540e82",
+      "input_sha256": "dd17ece90686a6a00574c2b458018d4f077b382b55f6482c027fb00c2c26c923",
+      "matched_at_full_cap": true,
+      "q": 16,
+      "results": {
+        "Branch102": {
+          "credits": 23305,
+          "denied": null,
+          "pages": 8,
+          "route": "factor",
+          "stage": "marked",
+          "status": "YES",
+          "words": "0004 0000 0000 0000"
+        },
+        "Four": {
+          "credits": 24073,
+          "denied": null,
+          "pages": 4,
+          "route": "factor",
+          "stage": "marked",
+          "status": "YES",
+          "words": "0004 0000 0000 0000"
+        },
+        "Line102": {
+          "credits": 23305,
+          "denied": null,
+          "pages": 7,
+          "route": "factor",
+          "stage": "marked",
+          "status": "YES",
+          "words": "0004 0000 0000 0000"
+        }
+      },
+      "three_bits": 12155,
+      "three_sha256": "45b8d80b5f1cb98a863b6930a32eb993f5615e5307a83df84cf7e42e2a655f4c"
+    },
+    "sign_only": {
+      "cap": 24576,
+      "four_sha256": "14706d2f81da8c49c04dc0bdfc630d5517f69712e694b133187c8776c917dd30",
+      "input_sha256": "dba2ab24f62a9d4517322861c9e8187cdeed6f335d8e5beba7df30883ab7df5b",
+      "matched_at_full_cap": true,
+      "q": 12,
+      "results": {
+        "Branch102": {
+          "credits": 3686,
+          "denied": null,
+          "pages": 5,
+          "route": "ordinary",
+          "stage": "ordinary",
+          "status": "YES",
+          "words": "bf7e 3f02 8000 3f00"
+        },
+        "Four": {
+          "credits": 4244,
+          "denied": null,
+          "pages": 3,
+          "route": "ordinary",
+          "stage": "ordinary",
+          "status": "YES",
+          "words": "bf7e 3f02 8000 3f00"
+        },
+        "Line102": {
+          "credits": 4428,
+          "denied": null,
+          "pages": 4,
+          "route": "ordinary",
+          "stage": "ordinary",
+          "status": "YES",
+          "words": "bf7e 3f02 8000 3f00"
+        }
+      },
+      "three_bits": 8697,
+      "three_sha256": "7ca8f404d92f87cf0d21a434d878a9ac6c2661548fb6a3838debd2d6fef002b8"
+    },
+    "ties": {
+      "cap": 24576,
+      "four_sha256": "18e638b393d49032fbace6d099d37d310c80e88fe5210429ec6840be452302c5",
+      "input_sha256": "70a93211b0ea891bdadb18a437e31df322ad0d62b62ef5e7239312e5e0ca914d",
+      "matched_at_full_cap": true,
+      "q": -1,
+      "results": {
+        "Branch102": {
+          "credits": 23383,
+          "denied": null,
+          "pages": 8,
+          "route": "ordinary",
+          "stage": "refined",
+          "status": "YES",
+          "words": "8000 0000 bf00 3f02"
+        },
+        "Four": {
+          "credits": 24151,
+          "denied": null,
+          "pages": 4,
+          "route": "ordinary",
+          "stage": "refined",
+          "status": "YES",
+          "words": "8000 0000 bf00 3f02"
+        },
+        "Line102": {
+          "credits": 23383,
+          "denied": null,
+          "pages": 7,
+          "route": "ordinary",
+          "stage": "refined",
+          "status": "YES",
+          "words": "8000 0000 bf00 3f02"
+        }
+      },
+      "three_bits": 12148,
+      "three_sha256": "25f467a3dfd257a8c82cf8d15a0a12f42bfee7afad6c58725ffd99ff023ae715"
+    }
+  },
+  "status": "PASS",
+  "zero": {
+    "cap": 24576,
+    "four_sha256": "a8fed7d0fdf2ec81eba17bd9be810cdaca79112c57433756f36b34e9234e57ea",
+    "input_sha256": "cc61635da46b2c9974335ea37e0b5fd660a5c8a42a89b271fa7ec2ac4b8b26f6",
+    "matched_at_full_cap": true,
+    "q": -16,
+    "results": {
+      "Branch102": {
+        "credits": 10,
+        "denied": null,
+        "pages": 1,
+        "route": "ordinary",
+        "stage": "mask",
+        "status": "YES",
+        "words": "0000 0000 0000 0000"
+      },
+      "Four": {
+        "credits": 10,
+        "denied": null,
+        "pages": 1,
+        "route": "ordinary",
+        "stage": "mask",
+        "status": "YES",
+        "words": "0000 0000 0000 0000"
+      },
+      "Line102": {
+        "credits": 10,
+        "denied": null,
+        "pages": 1,
+        "route": "ordinary",
+        "stage": "mask",
+        "status": "YES",
+        "words": "0000 0000 0000 0000"
+      }
+    },
+    "three_bits": 2148,
+    "three_sha256": "b6fd4d94a4ea8e67cf3a72fc2d59e693b2765a57dda8821b5c7619f12fb634a4"
+  }
+}

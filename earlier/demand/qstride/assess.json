@@ -1,0 +1,371 @@
+{
+  "caps": [
+    [
+      "First1",
+      "marked",
+      false
+    ],
+    [
+      "First1",
+      "marked",
+      true
+    ],
+    [
+      "First1",
+      "refined",
+      false
+    ],
+    [
+      "First1",
+      "refined",
+      true
+    ],
+    [
+      "First2",
+      "marked",
+      false
+    ],
+    [
+      "First2",
+      "marked",
+      true
+    ],
+    [
+      "First2",
+      "refined",
+      false
+    ],
+    [
+      "First2",
+      "refined",
+      true
+    ],
+    [
+      "First3",
+      "marked",
+      false
+    ],
+    [
+      "First3",
+      "marked",
+      true
+    ],
+    [
+      "First3",
+      "refined",
+      false
+    ],
+    [
+      "First3",
+      "refined",
+      true
+    ],
+    [
+      "Mixed",
+      "marked",
+      false
+    ],
+    [
+      "Mixed",
+      "marked",
+      true
+    ],
+    [
+      "Mixed",
+      "refined",
+      false
+    ],
+    [
+      "Mixed",
+      "refined",
+      true
+    ],
+    [
+      "Tail",
+      "marked",
+      false
+    ],
+    [
+      "Tail",
+      "marked",
+      true
+    ],
+    [
+      "Tail",
+      "refined",
+      false
+    ],
+    [
+      "Tail",
+      "refined",
+      true
+    ],
+    [
+      "Uniform6",
+      "marked",
+      false
+    ],
+    [
+      "Uniform6",
+      "marked",
+      true
+    ],
+    [
+      "Uniform6",
+      "refined",
+      false
+    ],
+    [
+      "Uniform6",
+      "refined",
+      true
+    ]
+  ],
+  "ledger_sha256": "e172ed59294c850be792805ace9205eeb73d0a5bfbd0534515320bfbef9feded",
+  "panels": {
+    "new": {
+      "First1": {
+        "anchor_reads": 5702,
+        "baseline_cold": 8788238,
+        "bits": 1006,
+        "calls": 2048,
+        "candidate_cold": 8455453,
+        "cold_savings": 332785,
+        "credits": 6350411,
+        "high": 84,
+        "high_old": 1421661,
+        "high_price": 1079431,
+        "mult": 503,
+        "old": 6692641,
+        "old_rom": 164672,
+        "peak": 23348,
+        "rom": 643640,
+        "saved": 342230,
+        "setup": 2094281,
+        "streams": 64
+      },
+      "First2": {
+        "anchor_reads": 8594,
+        "baseline_cold": 8788238,
+        "bits": 1006,
+        "calls": 2048,
+        "candidate_cold": 8261622,
+        "cold_savings": 526616,
+        "credits": 6147135,
+        "high": 84,
+        "high_old": 1421661,
+        "high_price": 876155,
+        "mult": 503,
+        "old": 6692641,
+        "old_rom": 164672,
+        "peak": 23348,
+        "rom": 886568,
+        "saved": 545506,
+        "setup": 2094281,
+        "streams": 64
+      },
+      "First3": {
+        "anchor_reads": 8780,
+        "baseline_cold": 8788238,
+        "bits": 1006,
+        "calls": 2048,
+        "candidate_cold": 8236357,
+        "cold_savings": 551881,
+        "credits": 6112425,
+        "high": 84,
+        "high_old": 1421661,
+        "high_price": 841445,
+        "mult": 503,
+        "old": 6692641,
+        "old_rom": 164672,
+        "peak": 23348,
+        "rom": 902192,
+        "saved": 580216,
+        "setup": 2094281,
+        "streams": 64
+      },
+      "Mixed": {
+        "anchor_reads": 8872,
+        "baseline_cold": 8788238,
+        "bits": 1006,
+        "calls": 2048,
+        "candidate_cold": 8291667,
+        "cold_savings": 496571,
+        "credits": 6047022,
+        "high": 84,
+        "high_old": 1421661,
+        "high_price": 776042,
+        "mult": 503,
+        "old": 6692641,
+        "old_rom": 164672,
+        "peak": 22677,
+        "rom": 909920,
+        "saved": 645619,
+        "setup": 2094281,
+        "streams": 64
+      },
+      "Tail": {
+        "anchor_reads": 0,
+        "baseline_cold": 8788238,
+        "bits": 1006,
+        "calls": 2048,
+        "candidate_cold": 8697690,
+        "cold_savings": 90548,
+        "credits": 6602093,
+        "high": 84,
+        "high_old": 1421661,
+        "high_price": 1331113,
+        "mult": 503,
+        "old": 6692641,
+        "old_rom": 164672,
+        "peak": 23355,
+        "rom": 164672,
+        "saved": 90548,
+        "setup": 2094281,
+        "streams": 64
+      },
+      "Uniform6": {
+        "anchor_reads": 2138,
+        "baseline_cold": 8788238,
+        "bits": 1006,
+        "calls": 2048,
+        "candidate_cold": 8527750,
+        "cold_savings": 260488,
+        "credits": 6283401,
+        "high": 84,
+        "high_old": 1421661,
+        "high_price": 1012421,
+        "mult": 503,
+        "old": 6692641,
+        "old_rom": 164672,
+        "peak": 22011,
+        "rom": 344264,
+        "saved": 409240,
+        "setup": 2094281,
+        "streams": 64
+      }
+    },
+    "prior": {
+      "First1": {
+        "anchor_reads": 130669,
+        "baseline_cold": 114190955,
+        "bits": 1006,
+        "calls": 13152,
+        "candidate_cold": 109632797,
+        "cold_savings": 4558158,
+        "credits": 59244545,
+        "high": 786,
+        "high_old": 17576693,
+        "high_price": 13009090,
+        "mult": 503,
+        "old": 63812148,
+        "old_rom": 1039824,
+        "peak": 23380,
+        "rom": 12016020,
+        "saved": 4567603,
+        "setup": 50377491,
+        "streams": 1551
+      },
+      "First2": {
+        "anchor_reads": 161651,
+        "baseline_cold": 114190955,
+        "bits": 1006,
+        "calls": 13152,
+        "candidate_cold": 108645276,
+        "cold_savings": 5545679,
+        "credits": 58247579,
+        "high": 786,
+        "high_old": 17576693,
+        "high_price": 12012124,
+        "mult": 503,
+        "old": 63812148,
+        "old_rom": 1039824,
+        "peak": 23380,
+        "rom": 14618508,
+        "saved": 5564569,
+        "setup": 50377491,
+        "streams": 1551
+      },
+      "First3": {
+        "anchor_reads": 166290,
+        "baseline_cold": 114190955,
+        "bits": 1006,
+        "calls": 13152,
+        "candidate_cold": 108492943,
+        "cold_savings": 5698012,
+        "credits": 58085801,
+        "high": 786,
+        "high_old": 17576693,
+        "high_price": 11850346,
+        "mult": 503,
+        "old": 63812148,
+        "old_rom": 1039824,
+        "peak": 23333,
+        "rom": 15008184,
+        "saved": 5726347,
+        "setup": 50377491,
+        "streams": 1551
+      },
+      "Mixed": {
+        "anchor_reads": 163656,
+        "baseline_cold": 114190955,
+        "bits": 1006,
+        "calls": 13152,
+        "candidate_cold": 108623339,
+        "cold_savings": 5567616,
+        "credits": 58095484,
+        "high": 786,
+        "high_old": 17576693,
+        "high_price": 11860029,
+        "mult": 503,
+        "old": 63812148,
+        "old_rom": 1039824,
+        "peak": 22708,
+        "rom": 14786928,
+        "saved": 5716664,
+        "setup": 50377491,
+        "streams": 1551
+      },
+      "Tail": {
+        "anchor_reads": 0,
+        "baseline_cold": 114190955,
+        "bits": 1006,
+        "calls": 13152,
+        "candidate_cold": 113890511,
+        "cold_savings": 300444,
+        "credits": 63511704,
+        "high": 786,
+        "high_old": 17576693,
+        "high_price": 17276249,
+        "mult": 503,
+        "old": 63812148,
+        "old_rom": 1039824,
+        "peak": 23388,
+        "rom": 1039824,
+        "saved": 300444,
+        "setup": 50377491,
+        "streams": 1551
+      },
+      "Uniform6": {
+        "anchor_reads": 30732,
+        "baseline_cold": 114190955,
+        "bits": 1006,
+        "calls": 13152,
+        "candidate_cold": 112809686,
+        "cold_savings": 1381269,
+        "credits": 62282127,
+        "high": 786,
+        "high_old": 17576693,
+        "high_price": 16046672,
+        "mult": 503,
+        "old": 63812148,
+        "old_rom": 1039824,
+        "peak": 22044,
+        "rom": 3621312,
+        "saved": 1530021,
+        "setup": 50377491,
+        "streams": 1551
+      }
+    }
+  }
+}

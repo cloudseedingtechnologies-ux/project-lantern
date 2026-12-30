@@ -14,7 +14,7 @@ At zero, only zero passes. A refusal leaves a decision unresolved unless a separ
 
 ## Replay data
 
-This commit includes the source, reports and a [verified data inventory](docs/evidence-index.csv). 328 data files are tracked separately from this source commit. Check this checkout with `python3 -IBS tools/verify.py --strict`. The historical and V72.15 checks work in this checkout. The reader and extended suites require the remaining data files.
+This commit includes the source, reports and a [verified data inventory](docs/evidence-index.csv). 267 data files are tracked separately from this source commit. Check this checkout with `python3 -IBS tools/verify.py --strict`. The historical and V72.15 checks work in this checkout. The reader and extended suites require the remaining data files.
 
 ## Start in a clean clone
 

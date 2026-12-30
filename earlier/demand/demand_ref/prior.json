@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "name": "refill00",
+      "original_zero": "5a82b0ec53fb8e6bd269047044d4ba44578a7a49efcc6760510f6274fbe36a17",
+      "q": 32,
+      "raw": "86c06b06d65eeb317c8620e537322dc782d61b4ffb73db36b77d9fe3327de96e",
+      "scope": "All"
+    },
+    {
+      "name": "refill01",
+      "original_zero": "00f02f3f103b7556a3a222c7282a88c0d2ad34a6109959de420f2f9712171e8a",
+      "q": 32,
+      "raw": "8f6e637e3b3981c3b9e70faddc76b43d642525092071fc0c8a4c6a30f958a0d7",
+      "scope": "All"
+    },
+    {
+      "name": "refill40",
+      "original_zero": "8906abd4623dee80bc442d798958335333afa8bdc82e25c039b1e3f7a658965e",
+      "q": 32,
+      "raw": "f8cf4f5624d2e5f0bc253ce004104d20f048529c5722e7e91257dc9c639e9e19",
+      "scope": "All"
+    },
+    {
+      "name": "refill57",
+      "original_zero": "d848fecdcf2334c66c0c097ce5281dcf042582d5ee0c5773e1f634aecb29fc5b",
+      "q": 32,
+      "raw": "5325f17a5096a1b81f0c6442c1b9f364f3db5a1db49deae2ad161e10eb66891e",
+      "scope": "All"
+    },
+    {
+      "name": "relay38",
+      "original_zero": "8e126a1286906087773369c35f3e71dbb81797a12a4d7a5330afa5c9ca467766",
+      "q": 32,
+      "raw": "12d84210acf34888ea9d187120f087d9b63b5ea9d86897ff57af36e274ce3538",
+      "scope": "RelayGrid"
+    },
+    {
+      "name": "side10",
+      "original_zero": "5e503180650681a1c17d30b337949ab97614bf457e3d1fc07a3b4fe083c1b6cc",
+      "q": 32,
+      "raw": "a170a780fdaa8ca433d5c93efd0bdd8348ae62d2d4bfdc6fa3e93fc243ebaa22",
+      "scope": "Side"
+    },
+    {
+      "name": "zero00",
+      "original_zero": "3c84232567376b9d9f2805a638bcfb2c458f3a8ba2744e0172a19465a69085e3",
+      "q": 32,
+      "raw": "cf9cd0d18858da59e049bb16bf550b4ceba8544115482ba59ef2648933a54370",
+      "scope": "Fixed"
+    }
+  ],
+  "status": "PASS"
+}

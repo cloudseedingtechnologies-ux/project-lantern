@@ -1,0 +1,107 @@
+{
+  "changed_image_rejected": true,
+  "delta": 26,
+  "denominator_increment": 1,
+  "increment": 1,
+  "name": "demand04",
+  "offset": 1176,
+  "policies": [
+    {
+      "credits": 12388,
+      "decision": "YES",
+      "image": "9dc08e7d4dbb22f3e23b2cb232256c31da883f81028fb7f7caaffb85f02f5332",
+      "policy": "Tail",
+      "rejections": 9,
+      "words": [
+        0,
+        32773,
+        5,
+        5
+      ]
+    },
+    {
+      "credits": 5463,
+      "decision": "YES",
+      "image": "9daced5b2d85302d8eab4a6bc1f1c058caaa382f131a9218ba681cdb329742a5",
+      "policy": "Uniform6",
+      "rejections": 9,
+      "words": [
+        0,
+        32773,
+        5,
+        5
+      ]
+    },
+    {
+      "credits": 12388,
+      "decision": "YES",
+      "image": "427de87808ce49ceebf85cdb0acfe0839c0ee3ff926fd05ef84d565331276839",
+      "policy": "First1",
+      "rejections": 9,
+      "words": [
+        0,
+        32773,
+        5,
+        5
+      ]
+    },
+    {
+      "credits": 3610,
+      "decision": "YES",
+      "image": "7e0531f5e34eb35b35c69c0e53bbcb3feb0df13152020eef1ee9e219521de995",
+      "policy": "First2",
+      "rejections": 9,
+      "words": [
+        0,
+        32773,
+        5,
+        5
+      ]
+    },
+    {
+      "credits": 3610,
+      "decision": "YES",
+      "image": "60087998a9d4e244d5a7d6f5bb450192437e9f224ce16258efc0719824c4950a",
+      "policy": "First3",
+      "rejections": 9,
+      "words": [
+        0,
+        32773,
+        5,
+        5
+      ]
+    },
+    {
+      "credits": 3610,
+      "decision": "YES",
+      "image": "e1715950cf8cbed15e3a094db895d381cafc95b40736ff6bd4a66b724f1dd8a9",
+      "policy": "Mixed",
+      "rejections": 9,
+      "words": [
+        0,
+        32773,
+        5,
+        5
+      ]
+    },
+    {
+      "credits": 4923,
+      "decision": "YES",
+      "image": "89b68c2e5de4c1e93ca849df525f931ddb89db6ee8604a1247ffaebb6d26d500",
+      "policy": "Common",
+      "rejections": 9,
+      "words": [
+        0,
+        32773,
+        5,
+        5
+      ]
+    }
+  ],
+  "q": 2,
+  "raw": "041c30552ed962aa70c0873793b6fd7f0b4b41662b12a00bd604b389414088c2",
+  "t": 39,
+  "unsafe_box_equal": true,
+  "unsafe_status_equal": true,
+  "unsafe_word_equal": true
+}

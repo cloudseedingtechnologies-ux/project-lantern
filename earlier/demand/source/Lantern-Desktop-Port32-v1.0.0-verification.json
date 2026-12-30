@@ -1,0 +1,211 @@
+{
+  "archive": {
+    "archive": "Lantern-Desktop-Port32-v1.0.0.zip",
+    "crc": "PASS",
+    "manifest_sha256": "6ee07e69d7f41d9f70c782722112432503bacf8350d385f0dcc47415cf348583",
+    "members": 517,
+    "reopened_and_extracted": "PASS",
+    "sha256": "cd091315201b018f2acfe3d3e651142b0d44ca297594e666925378acf73f753b",
+    "size": 81437788,
+    "verified_internal_hashes": 516
+  },
+  "artifact": "Lantern-Desktop-Port32-v1.0.0",
+  "command": "python3 -IBS replay.py --full --jobs 1 --out ../new-check",
+  "environment": "Codex Cloud, synthetic CPU, Python standard library",
+  "limit": "Inclusive 10% relative L2 on actual BF16 vectors. No deployment result. V72 HOLD, 407 quarantined, #426 paused.",
+  "replays": [
+    {
+      "artifacts": 214,
+      "commands": 79,
+      "elapsed_s": 689.464,
+      "jobs": 2,
+      "platform": "Linux",
+      "proof_sha256": "96411abb6974d1c8cf509c5aed3114a42279dd7a5cec2d1412a4018f1861161f",
+      "python": "3.12.14",
+      "scope": "full",
+      "status": "PASS"
+    },
+    {
+      "artifacts": 63,
+      "commands": 37,
+      "elapsed_s": 374.271,
+      "jobs": 1,
+      "platform": "Linux",
+      "proof_sha256": "abb52c917268c96cb0e7317e564f6ec3244ea63cf0ce0fc6f81758c5238cb873",
+      "python": "3.13.5",
+      "scope": "targeted",
+      "status": "PASS"
+    }
+  ],
+  "report_sha256": "d090357de2c9bfb8d6df3d4cd364a619d2f7b9ea16ac7e0ca394baa9f271753f",
+  "results": {
+    "by_panel": {
+      "Again": {
+        "calls": 256,
+        "credits": 51004,
+        "delivered": 158,
+        "held": 0,
+        "impossible": 98,
+        "nonnearest": 0,
+        "peak": 268
+      },
+      "Apex": {
+        "calls": 64,
+        "credits": 11129,
+        "delivered": 61,
+        "held": 0,
+        "impossible": 3,
+        "nonnearest": 0,
+        "peak": 535
+      },
+      "Higher": {
+        "calls": 64,
+        "credits": 11129,
+        "delivered": 61,
+        "held": 0,
+        "impossible": 3,
+        "nonnearest": 0,
+        "peak": 535
+      },
+      "Low": {
+        "calls": 128,
+        "credits": 23364,
+        "delivered": 80,
+        "held": 0,
+        "impossible": 48,
+        "nonnearest": 0,
+        "peak": 220
+      },
+      "Marked": {
+        "calls": 256,
+        "credits": 51122,
+        "delivered": 158,
+        "held": 0,
+        "impossible": 98,
+        "nonnearest": 0,
+        "peak": 267
+      },
+      "Witness": {
+        "calls": 128,
+        "credits": 20860,
+        "delivered": 124,
+        "held": 0,
+        "impossible": 4,
+        "nonnearest": 0,
+        "peak": 267
+      },
+      "ctrl": {
+        "calls": 608,
+        "credits": 54705,
+        "delivered": 585,
+        "held": 0,
+        "impossible": 23,
+        "nonnearest": 3,
+        "peak": 261
+      },
+      "grid": {
+        "calls": 2048,
+        "credits": 290282,
+        "delivered": 2019,
+        "held": 0,
+        "impossible": 29,
+        "nonnearest": 0,
+        "peak": 222
+      },
+      "mix": {
+        "calls": 2944,
+        "credits": 304743,
+        "delivered": 2932,
+        "held": 0,
+        "impossible": 12,
+        "nonnearest": 0,
+        "peak": 220
+      },
+      "trial": {
+        "calls": 256,
+        "credits": 37020,
+        "delivered": 233,
+        "held": 0,
+        "impossible": 23,
+        "nonnearest": 0,
+        "peak": 222
+      }
+    },
+    "common_trial_grid_events": 5888,
+    "distinct_feasible": 6178,
+    "distinct_infeasible": 318,
+    "distinct_raw_query": 6496,
+    "duplicate_histogram": {
+      "1": 6240,
+      "2": 256
+    },
+    "post_draw_trials": "Grid contains the original trial. Reserve uses the development data. The family was known on the second draw. Counts do not indicate independent samples.",
+    "precommitted_locks": [
+      "near/paired/agreement.py",
+      "near/trim/transfer.py",
+      "near/trim_s/freeze.py",
+      "near/reserve/stress.py"
+    ],
+    "recorded_method_events": 155296,
+    "recorded_requests": 6752,
+    "trial": {
+      "Astra13": {
+        "calls": 256,
+        "credits": 529741,
+        "delivered": 232,
+        "held": 24,
+        "impossible": 0,
+        "nonnearest": 28,
+        "peak": 13223
+      },
+      "HTight": {
+        "calls": 256,
+        "credits": 2080923,
+        "delivered": 140,
+        "held": 116,
+        "impossible": 0,
+        "nonnearest": 52,
+        "peak": 24576
+      },
+      "MixU": {
+        "calls": 256,
+        "credits": 307616,
+        "delivered": 233,
+        "held": 0,
+        "impossible": 23,
+        "nonnearest": 0,
+        "peak": 17661
+      },
+      "Port32": {
+        "calls": 256,
+        "credits": 36992,
+        "delivered": 233,
+        "held": 0,
+        "impossible": 23,
+        "nonnearest": 0,
+        "peak": 222
+      },
+      "Shelf32": {
+        "calls": 256,
+        "credits": 33585,
+        "delivered": 233,
+        "held": 0,
+        "impossible": 23,
+        "nonnearest": 0,
+        "peak": 205
+      },
+      "Swift": {
+        "calls": 256,
+        "credits": 926335,
+        "delivered": 233,
+        "held": 0,
+        "impossible": 23,
+        "nonnearest": 0,
+        "peak": 7415
+      }
+    }
+  },
+  "scope": "Scalar key, 32 allowed queries per stream. The 256-call challenge was frozen once. All-grid extension and paired setup are retrospective.",
+  "sidecar_sha256": "0826a029e2673684b805618069a35186bc26c6c605763e6a61e0e67deffd267c",
+  "verification": "PASS"
+}

@@ -1,0 +1,53 @@
+{
+  "packNew": {
+    "receipt": "33a59398c1912c8fb6eb2f9ff27882019dd2ce111767aa3e7dd3c62db8d6811b",
+    "summary": {
+      "calls": 2048,
+      "credits": 7676417,
+      "max_bits_four": 15843,
+      "max_bits_three": 12148,
+      "old_credits": 6692641,
+      "old_pages": 7488,
+      "pages": 4640,
+      "peak": 24153,
+      "pre_extra": 983776,
+      "setup_branch": 2094281,
+      "setup_four_extra_upper": 66402,
+      "streams": 64
+    }
+  },
+  "packOld": {
+    "receipt": "98c89ccbdccda64ef638963477a1d7817ca9651cb3e728fdf3ea40d4305bd1d2",
+    "summary": {
+      "calls": 13152,
+      "credits": 71267404,
+      "max_bits_four": 16168,
+      "max_bits_three": 12165,
+      "old_credits": 63812148,
+      "old_pages": 68880,
+      "pages": 36992,
+      "peak": 24186,
+      "pre_extra": 7455256,
+      "setup_branch": 50377491,
+      "setup_four_extra_upper": 1540478,
+      "streams": 1551
+    }
+  },
+  "packPost": {
+    "receipt": "cc4aa2dcf34a1c10bbabd5da963abae42487a27731a3c72c7a5a3aa644d15a13",
+    "summary": {
+      "calls": 16,
+      "credits": 385773,
+      "max_bits_four": 15393,
+      "max_bits_three": 12157,
+      "old_credits": 373485,
+      "old_pages": 128,
+      "pages": 64,
+      "peak": 24182,
+      "pre_extra": 12288,
+      "setup_branch": 555316,
+      "setup_four_extra_upper": 24560,
+      "streams": 16
+    }
+  }
+}

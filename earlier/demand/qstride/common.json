@@ -1,0 +1,138 @@
+{
+  "dense": 8224,
+  "dense_costs": [
+    6427,
+    6427,
+    6299,
+    6299,
+    6267,
+    6267,
+    6203,
+    6203,
+    6299,
+    6299,
+    5915,
+    5915,
+    6267,
+    6267,
+    5915,
+    5915,
+    6459,
+    6459,
+    6299,
+    6299,
+    6459,
+    6459,
+    6267,
+    6267,
+    6459,
+    6459,
+    6427,
+    6427,
+    6427,
+    6427,
+    6459,
+    6459
+  ],
+  "experiment": {
+    "caps": [
+      [
+        "Common",
+        "marked",
+        false
+      ],
+      [
+        "Common",
+        "marked",
+        true
+      ],
+      [
+        "Common",
+        "refined",
+        false
+      ],
+      [
+        "Common",
+        "refined",
+        true
+      ]
+    ],
+    "ledger_sha256": "965e0e61b7d7901d282d1091a550faf91cd8d429d71cc97943bc36433d3e4052",
+    "panels": {
+      "new": {
+        "Common": {
+          "anchor_reads": 6424,
+          "baseline_cold": 8788238,
+          "bits": 1006,
+          "calls": 2048,
+          "candidate_cold": 8474098,
+          "cold_savings": 314140,
+          "credits": 6190301,
+          "high": 84,
+          "high_old": 1421661,
+          "high_price": 919321,
+          "mult": 503,
+          "old": 6692641,
+          "old_rom": 164672,
+          "peak": 20364,
+          "rom": 749712,
+          "saved": 502340,
+          "setup": 2094281,
+          "streams": 64
+        }
+      },
+      "prior": {
+        "Common": {
+          "anchor_reads": 104443,
+          "baseline_cold": 114190955,
+          "bits": 1006,
+          "calls": 13152,
+          "candidate_cold": 111595735,
+          "cold_savings": 2595220,
+          "credits": 61028728,
+          "high": 786,
+          "high_old": 17576693,
+          "high_price": 14793273,
+          "mult": 503,
+          "old": 63812148,
+          "old_rom": 1039824,
+          "peak": 20373,
+          "rom": 10555760,
+          "saved": 2783420,
+          "setup": 50377491,
+          "streams": 1551
+        }
+      }
+    }
+  },
+  "generated_sha256": "359b05760233008a2f70c1bc552016938e672d0a254c8c681c65475c83ba72ee",
+  "hits": [
+    142,
+    146,
+    147,
+    149,
+    146,
+    158,
+    147,
+    158,
+    141,
+    146,
+    141,
+    147,
+    141,
+    142,
+    142,
+    141
+  ],
+  "layout_sha256": "8e9c1495a0d7e3688dbde5168c55ab3eb19a773af6e0ca5aa53bad2a3448e864",
+  "nonzero_corrections": 1716,
+  "peak_correction": 251717,
+  "public_bytes": 69624,
+  "setup_multiplier": 340,
+  "setup_public_loads": 161792,
+  "setup_width": 668,
+  "singletons": 8224,
+  "sparse": 160,
+  "startup": 189516,
+  "upper": 6459
+}

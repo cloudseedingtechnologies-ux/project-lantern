@@ -1,0 +1,67 @@
+{
+  "allzero": {
+    "branch": "c568b34dd8b9cf2649cd47a292164a2b2cbe158a62365d3b651de299fda60f87",
+    "centers": "ed02a4d0ed422c80b2fc2735a62258a54a6b203b332c1f76d5461e2e4c25c0cf",
+    "line": "b79e3c83ab8087b2129325510f446a7945451ff36ca50d5a3ab83badde2bac12",
+    "marked": [],
+    "prefix_bytes": [
+      40,
+      19
+    ],
+    "raw": "a54d6b44904f86c5e73dfc921f31ad2ad43f5ba73296751da397629a490bb0d6"
+  },
+  "cancellation": {
+    "branch": "a49dadfbcd92b84e11d301e0bcba9ee821f544dcc78014f297f7365e11859568",
+    "centers": "aaf14bfce37ae664d3634c08b2852063622cf96adbce565f1ab34d80cf0e0291",
+    "line": "db73c613348f5f9c2eebc8ee008ad94e031f36e6025b85d0a10ff25007a0e35e",
+    "marked": [
+      -1,
+      1
+    ],
+    "prefix_bytes": [
+      219,
+      183
+    ],
+    "raw": "a9f932b9a5be8a7d9e6357b79e5b6cf0ed621d08c66f999c4583a8d852d11088"
+  },
+  "dense": {
+    "branch": "1e5d152dffc54b3162ceb78fce8e1be514b5ecb93be9b2284924daae73621f9c",
+    "centers": "baa4b2af394662a4154b729de0744776810527263e1f76d36353d413d492dffb",
+    "line": "7dd4b0c884dece67d47f46d6e92118aecfe05e6127f6802fbfb03b8d417adf63",
+    "marked": [],
+    "prefix_bytes": [
+      4013,
+      3251
+    ],
+    "raw": "18996d6b21533b804c6878ec0eda7f2e8029b11cdf6059a4c1c972a5e0cdd98e"
+  },
+  "direct_exponent_arguments": 1913,
+  "extreme": {
+    "branch": "40591d28263c58476a7788bcf181390eec599b2d4341ad9547b5e9b9da37b049",
+    "centers": "51ea11a23c31e2de3bdca2a26a2f93662c85a3f15e068cdc9d4d70c2b0a32f68",
+    "line": "d241131011c203a3b0171e053efa33c34f605dc0e1a56c11a22afdaebf50bd0d",
+    "marked": [],
+    "prefix_bytes": [
+      40,
+      19
+    ],
+    "raw": "415dcfe91022a1f39a61e33338ade3e88be4f91949a08278c39cb91382afe648"
+  },
+  "low_floor_grid_sha256": "a135ba50f22d93f93f2b398ec4722bb9536581f9f1739912ea47f39023f669b7",
+  "malformed_rejected": 99,
+  "rational_controls": 3,
+  "signed_queries": 32,
+  "status": "PASS",
+  "step_bytes_sha256": "9dc08e7d4dbb22f3e23b2cb232256c31da883f81028fb7f7caaffb85f02f5332",
+  "ties": {
+    "branch": "609df82e6afa1b6db547847d27921dea95ce5241ee3d278283a84908a57c0f2a",
+    "centers": "0fe738a6ddc76b4dba3641f1cc95ba7c305673d756a29ca51c1dd1d213b002ba",
+    "line": "087b03e62058a5262f4d245f9eba34b6f49af58ab5740bbb2b2a879b3247ed0e",
+    "marked": [],
+    "prefix_bytes": [
+      141,
+      57
+    ],
+    "raw": "43a786586f6ff076a84be8179150d84e1049fd1a9ac8c68f745985e18d398a72"
+  }
+}
