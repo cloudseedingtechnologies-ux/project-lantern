@@ -4,9 +4,10 @@ import hashlib
 import re
 import sys
 
-def check():
-    root = Path(__file__).resolve().parents[1]
+def verify(root, *, strict=False):
     manifest = root/'SHA256SUMS'
+    if manifest.is_symlink() or not manifest.is_file():
+        raise ValueError(f'missing or unsafe manifest: {manifest}')
     seen = set()
     for n,line in enumerate(manifest.read_text('utf8').splitlines(), 1):
         m = re.fullmatch(r'([a-f0-9]{64})  (.+)',line)
@@ -24,12 +25,19 @@ def check():
         seen.add(name)
     if not seen:
         raise ValueError('empty manifest')
-    print(f'PASS {len(seen):,} snapshot digests checked')
-    if '--strict' in sys.argv:
+    if strict:
         found = {p.relative_to(root).as_posix() for p in root.rglob('*')
                  if '.git' not in p.relative_to(root).parts and (p.is_symlink() or p.is_file()) and p != manifest}
         if seen != found:
             raise ValueError(f'file list differs: {sorted(found^seen)[:10]}')
+    return len(seen)
+
+
+def check():
+    strict = '--strict' in sys.argv
+    count = verify(Path(__file__).resolve().parents[1], strict=strict)
+    print(f'PASS {count:,} snapshot digests checked')
+    if strict:
         print('PASS exact file inventory')
 
 if __name__ == '__main__':

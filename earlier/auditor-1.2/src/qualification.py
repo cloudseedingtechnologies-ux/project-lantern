@@ -15,12 +15,11 @@ import timing
 import lantern12
 import extended
 import routes12
-from study import verify as study_readback
 from audit import need, dump
 
 
 def cross_version(work):
-    # Source bytes have already been compared with the inspected nested release.
+    # Both callers check the v1.1 control source before running this suite.
     import baseline_controls
     work.mkdir()
     rows=baseline_controls.tests(work)
@@ -36,7 +35,7 @@ def cross_version(work):
     return rows
 
 
-def compatibility(root,work,current):
+def compatibility(frozen,work,current):
     """Replay the same frozen control code with v1.1 input construction only.
 
     A private namespace binds the source's example factory to the supported
@@ -44,9 +43,6 @@ def compatibility(root,work,current):
     Compare old expected fields separately from secondary observed fields.
     """
     import baseline_controls
-    file='evidence/results/controls.json'
-    _,selected=sources.unpack_checked(sources.BASELINE,(root/'inputs'/sources.BASELINE).read_bytes(),take=[file])
-    frozen=json.loads(selected[file])['integrated']
     make=FunctionType(baseline_controls.tests.__code__,
                       dict(vars(baseline_controls),example=lambda:audit.example(audit.V11)))
     work.mkdir()
@@ -85,14 +81,25 @@ def compatibility(root,work,current):
 
 
 def build(root,work):
+    """Original archive mode. Require the complete pinned input packages and logs."""
+    from study import verify as study_readback
+    info,raw=sources.inventory(root)
+    file='evidence/results/controls.json'
+    _,selected=sources.unpack_checked(sources.BASELINE,(root/'inputs'/sources.BASELINE).read_bytes(),take=[file])
+    frozen=json.loads(selected[file])['integrated']
+    readback=study_readback.validate()
+    out=run_controls(root,work,raw,readback,frozen)
+    dump(out/'sources.json',info)
+    dump(out/'arithmetic.json',readback)
+    return out
+
+
+def run_controls(root,work,raw,readback,frozen):
+    """Common qualification for verified archive inputs or public reconstruction."""
     out=work/'results'
     out.mkdir()
-    info,raw=sources.inventory(root)
-    dump(out/'sources.json',info)
     preregistered=json.loads((root/'evidence/extended-plan.json').read_bytes())
     need(all(preregistered[k]==v for k,v in extended.plan().items()),'long study sources changed')
-    readback=study_readback.validate()
-    dump(out/'arithmetic.json',readback)
     historical=archived32.evaluate(raw,root/'evidence/astra-heads-local.json')
     dump(out/'archive32.json',historical)
     ordered,order_study=check32.orders(raw)
@@ -131,7 +138,7 @@ def build(root,work):
         original_controls_new_receiver=cross_version(work/'original-controls'))
     counts={k:dict(total=len(v),matched=sum(r['pass'] is True for r in v)) for k,v in controls.items()}
     dump(out/'controls.json',controls)
-    comp=compatibility(root,work/'compat-11',controls['original_controls_new_receiver'])
+    comp=compatibility(frozen,work/'compat-11',controls['original_controls_new_receiver'])
     dump(out/'compatibility.json',comp)
     examples=work/'examples'
     examples.mkdir()

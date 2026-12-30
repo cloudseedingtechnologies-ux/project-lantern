@@ -1,10 +1,17 @@
 # Lantern Evidence Auditor v1.2.0
 
-**Codex Desktop · Codex Cloud · 27 December 2026 · offline synthetic evidence**
+**Public CPU replay · original study of 27 December 2026 · real V72 HOLD**
 
-**Real V72 remains on HOLD.** The receiver retains a provable contradiction even when the producer supplies no proof. It also detects two wrong certificates on an archived CPU router using its default arguments. Both failures survived the isolated divider change. Keep the affected fast and Tier 1B paths outside trusted certification.
+From this directory in a clean checkout, run the checks below with CPython 3.12 or 3.13. No downloads, model files, compiler or additional Python packages are needed.
 
-Open [the interactive dashboard](dashboard.html) locally to compare builds and inspect decisions. Start with [HANDOFF.md](HANDOFF.md) for the crew’s next checks. Source inputs and historical records are private.
+```sh
+sha256sum --check --strict --quiet SHA256SUMS
+python3 -IBS replay.py
+```
+
+The first command checks the local public file list. The Python command also verifies the full repository because it uses the [v1.1 results](../auditor-1.1/evidence/results/) and the [two v1.2 receipts](../132-token/results/replay/). The local file list covers this export. It is distinct from the historical distribution manifest.
+
+The receiver retains a provable contradiction even without a submitted proof. It also detects two wrong certificates on an archived CPU router using its default arguments. Both failures survived the isolated divider change. Keep the affected fast and Tier 1B paths outside trusted certification.
 
 ## What changed
 
@@ -15,43 +22,29 @@ Open [the interactive dashboard](dashboard.html) locally to compare builds and i
 | Is turning off selective fallback enough? | The fast path accepted zero with a zero ceiling for a positive answer near 4.849 × 10⁻³⁰⁶. Relative error 100%. | [One-page records](evidence/results/defaults.json) |
 | Did Astra’s direct probe reproduce? | Yes. The isolated divider change fixes the two wrong 32,769 and 32,804 constant-row results in that probe. Other failures remain. | [Direct cases](native/DIRECT.md) and [gap sweep](native/GAP.md) |
 | Which offsets changed accuracy? | 38 of 60 returns met tolerance. Of nine failing offset trials, seven changed outcome and two were already wrong. | [Exact binary32 reconstruction](ARCHIVE32.md) |
-| Does bit agreement certify accuracy? | No. In the separate Q8 study, 671,360 cases matched the prescribed bits and failed numerical tolerance. | [Study and limitations](study/README.md) |
+| Does bit agreement certify accuracy? | No. In the separate Q8 study, 671,360 cases matched the prescribed bits and failed numerical tolerance. | [Study summary](study/summary.json) |
 
 The integrated receiver reproduced **607 of 607 expected controls** on CPython 3.12.14 and 3.13.5. It also checked 4,896 reference configurations and 880 mixed chronology records. Separately, the unchanged predecessor matched its 248 controls. Expected outcomes include deliberate failures, declines and inconclusive evidence. These counts overlap. They do not estimate real-world performance.
 
-## Verify and replay
+## Inspect the results
 
-Use a fresh private directory on a Linux machine with CPython 3.12 or 3.13. The main replay needs only the standard library, including zlib. The shell snippet assumes GNU coreutils and unzip. Set `EXPECTED` to the digest received separately from the sender before running these commands next to the ZIP and checksum. Stop on any discrepancy.
+On success, expect 607/607 controls, 4,896 reference cases and 880 chronology checks. Each original 132-token failure is checked at the unchanged 10% limit. The shifted constant case has 25% error and the positive tail has 100% error. An expected failure counts as a matched control.
+
+To keep the regenerated reports, examples and receipt, use a new path outside the checkout. The command refuses to replace existing files.
 
 ```sh
-set -eu
-umask 077
-archive=Lantern-Evidence-Auditor-v1.2.0.zip
-test -n "$EXPECTED"
-printf '%s  %s\n' "$EXPECTED" "$archive" | sha256sum --check --strict -
-sha256sum --check --strict "$archive.sha256"
-unzip -tq "$archive"
 SCRATCH="$(mktemp -d)"
-unzip -q "$archive" -d "$SCRATCH"
-cd "$SCRATCH/lantern-evidence-auditor-v1.2.0"
-sha256sum --check --strict --quiet SHA256SUMS
+python3 -IBS replay.py --json --out "$SCRATCH/replay"
+python3 -IBS tests/cli12.py --out "$SCRATCH/commands"
 ```
 
-Review the source before execution. Use a supported interpreter name. The following commands write to absent paths outside the extracted release. Keep assertions enabled. Do not generate caches or extra files in the release directory. A replay checks the exact file inventory at both ends.
-
-```sh
-nice -n 15 python3 -IBS replay.py --out "$SCRATCH/short"
-nice -n 15 python3 -IBS replay.py --upstream --out "$SCRATCH/full"
-nice -n 15 python3 -IBS tests/cli12.py --out "$SCRATCH/commands" --upstream "$SCRATCH/full/upstream"
-```
-
-The two replay modes are alternatives. The first regenerates all integrated reports, six examples and the dashboard, and checks the saved C++ and long-study evidence. The second also replays the original v1.1 package and two reviewed Astra scripts in fresh scratch. To compare interpreters, repeat the second command with `python3.12` and `python3.13` and distinct destinations. The new `verification.json` files record actual interpreter versions and result-file digests. Preserve failing receipts. The command tests cover 21 invocations with the legacy example included.
-
-**Optional work** · No C++ source from the private 412 archive is needed for readback. Independently recompiling the W142 fixtures requires that original reviewed archive and a C++23 compiler with 128-bit integers. The [direct](native/DIRECT.md), [two-token](native/GAP.md) and [router](native/ROUTER.md) guides give the separate commands. The [study](study/README.md) includes its own independent C++ source, data, sample replay and multi-hour full replay. No long run starts automatically. The dashboard runs offline. Its optional automated layout test uses Playwright and Chromium.
+- `replay/results/` contains 12 reports compared byte for byte with their published versions. The run reconstructs 60 synthetic binary32 returns and checks their digest. It also verifies six regenerated example trees in `replay/examples/`.
+- `replay/verification.json` distinguishes regenerated results from the two preserved reports. The original archive provenance and long arithmetic run are historical. The replay checks 3,072 saved shards against the census and checks all 14 report hashes against both historical receipts.
+- The separate CLI test checks 20 outcomes using local examples. The optional private upstream adapter, original delivery ZIP and HTML dashboard are outside the public replay. The [historical procedure](https://github.com/cloudseedingtechnologies-ux/project-lantern/blob/62e28311591caedcfd1e9ba7b3db9f0efe53d798/earlier/auditor-1.2/README.md) describes the original packaging.
 
 ## Try the contradiction in isolation
 
-From the extracted root, with SCRATCH still set to the external directory, run
+From this directory, with SCRATCH still set to the external directory, run
 
 ```sh
 python3 -IBS lantern12.py example --case missing-conflict --out "$SCRATCH/problem"
@@ -90,6 +83,6 @@ Inspect `interrupted.json`, `candidate.json`, `fresh/` and `recovered.json`. The
 - [Receiver contract and backward compatibility](SCHEMA.md) · [Cobalt / Neon export checks](COBALT.md) · [Independent integer oracle](ORACLE.md)
 - [Ledger](LINEAGE.md) · [Chronology](LINKAGE.md) · [Clocks and counters](TIMING.md) · [Historical reconstruction](ARCHIVED.md)
 - [Source receipt and reproducibility](PROVENANCE.md) · [Summary](evidence/results/summary.json) · [Named controls](evidence/results/controls.json) · [Compatibility changes](evidence/results/compatibility.json)
-- [Latest included Astralis checkpoint](.astralis/lantern-v12/000006/CHECKPOINT.md) · [Handoff plan](HANDOFF.json)
+- [Handoff notes](HANDOFF.md) · [Public replay limits](../../docs/auditors.md)
 
 This receiver accepts a restricted synthetic profile. The archived simulator is separate. None of the replays authenticates a historical observer, qualifies a real engine or establishes throughput, model quality, hardware availability or resource fit.

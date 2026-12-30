@@ -26,6 +26,21 @@ python3 -IBS tools/check_history.py
 
 For a longer numerical check use `(cd research && python3 -IBS smoke.py --extended)`. Allow about 500 MB of temporary space. Run experimental scripts in disposable copies. Several historical drivers use their original directory layouts, regenerate receipts or require additional data.
 
+## Replay the evidence auditors
+
+From the repository root, use CPython 3.12 or 3.13 with the standard library. Both commands check the public checkout before running. Keep generated files outside the checkout.
+
+```sh
+python3 -IBS earlier/auditor-1.2/replay.py
+python3 -IBS engines/desktop/evidence-rc1/replay.py
+python3 -IBS engines/desktop/evidence-rc1/replay.py --row 28 FP64 on
+```
+
+- [v1.2](earlier/auditor-1.2/README.md) reruns 607 controls, 4,896 reference cases and 880 chronology checks. The two 132-token false acceptances must reappear.
+- [v1.3 RC1](engines/desktop/evidence-rc1/README.md) regenerates 618 synthetic inputs and checks all 3,708 request identities and format decisions. It compares archived outcomes across two public registers. Row 28 demonstrates an accurate answer with an invalid error bound.
+
+Add `--json` for a machine-readable receipt. The public checks use saved observations where native records are unavailable. They do not run the original router or require private archives. See [the test procedure](docs/auditors.md) for coverage and limits.
+
 ## Find a study
 
 | Start here | What it contains |

@@ -18,6 +18,8 @@ The [recovery record](recovery.md) covers 16 additional packages with separately
 
 ## Reproduction boundaries
 
+Start with the [public auditor procedure](auditors.md) for v1.2 and v1.3 RC1. Historical package instructions elsewhere can reference withheld inputs.
+
 The V72.15 check copies the historical verifier into temporary storage and redirects its two machine paths. It compares the complete regenerated CPU receipt as parsed JSON, and the digest of the actual CUDA file. The five JSONL inputs contain only KV group, cold-page count and Stage 1 active-page mask from the checked Mission 8 records. The CPU referee reads earlier audit declarations. It does not compile Lean or CUDA.
 
 Representative checks in the preparation environment included the reader kit replays, Mosaic comparisons, the vector replay, 21 restored numerical layouts, the v3.0 controls, v3.3 scalar study and the v3.8 Orbit check. The V68, V70 and V71 translation units compiled to objects with GCC on x86-64. No complete historical campaign, Lean kernel run, GPU qualification or end-to-end speed test is asserted.
