@@ -1,65 +1,106 @@
 # Project Lantern
 
-**Research archive · Constellation Crew · 30 December 2026**
+**How much of an attention calculation can we skip and still guarantee an accurate answer?**
 
-Project Lantern studies how to skip work in attention calculations while still certifying the accuracy of the returned vector. It keeps the approximations, the independent numerical checks and the cases that broke earlier versions together.
+When a model reads a passage, it uses *attention* to weigh information from earlier tokens. Lantern studies when a calculation can safely skip some of that work. The hard part is telling when a small contribution could change the answer.
 
-For a true target $y$ and a returned vector $z$, the accuracy test is
+[See a worked example](#when-a-good-answer-comes-with-a-bad-guarantee) · [Run it yourself](#run-it-yourself) · [Explore the research](#explore-the-research)
+
+## When a good answer comes with a bad guarantee
+
+In [test case 28](engines/desktop/evidence-rc1/README.md), the correct value was **1**. The system returned **1.08333…**. Would you trust the answer? Would you trust its estimate of how far off it could be?
+
+| Question | What the experiment showed | Verdict |
+| --- | --- | --- |
+| Was the answer within 10% of the target? | It missed by about 8.33%. | **Pass** |
+| Did the reported error bound cover the target? | The internal estimate was also 1.08333…, but its claimed margin was about 1.11 × 10⁻¹⁶, far smaller than the actual gap of 0.08333…. | **Fail** |
+
+That difference matters. A shortcut can give a good answer once while giving you a bad reason to trust it next time. In the recorded v1.3 RC1 run, **36 accurate answers came with invalid bounds**.
+
+<details>
+<summary>How the accuracy test works for a whole vector</summary>
+
+For a reference vector $y$ and a returned vector $z$, the test is
 
 $$10\lVert z-y\rVert_2\leq\lVert y\rVert_2.$$
 
-At zero, only zero passes. A refusal leaves a decision unresolved unless a separate proof establishes impossibility. Correct rounding, an accurate output and a valid error bound are distinct claims.
+In words, the distance from the answer to the target must be at most one tenth of the target’s length. If the target is zero, only zero passes. A *refusal* means the system declined to give an answer. It leaves open whether any allowed answer could have passed.
 
-**Real V72 remains on HOLD.** V72.15 is an offline preparation for Mission 9. The included CPU check replays a calculation over archived Mission 8 masks. It makes no new hardware or speed claim.
+</details>
 
-## Start in a clean clone
+## Run it yourself
 
-Use CPython 3.12 with its standard library and LZMA. These commands run offline, without model weights, GPU access or external services.
+Use Git and CPython 3.12 or 3.13 with standard-library LZMA support. Once cloned, the auditors run offline on a CPU. No model downloads or extra Python packages are needed.
+
+```sh
+git clone https://github.com/cloudseedingtechnologies-ux/project-lantern.git
+cd project-lantern
+python3 -IBS engines/desktop/evidence-rc1/replay.py --row 28 FP64 on
+```
+
+Look for **`"accuracy": "PASS"`** and **`"proxy": "FAIL"`** in the JSON. Here `FP64` selects double precision, `on` enables the fallback calculation, and `proxy` checks the internal estimate’s error bound.
+
+### Check both studies
+
+Run these from the repository root. Keep logs and virtual environments outside the checkout because the auditors check the exact file list.
+
+```sh
+python3 -IBS earlier/auditor-1.2/replay.py
+python3 -IBS engines/desktop/evidence-rc1/replay.py
+```
+
+| Study | What to expect |
+| --- | --- |
+| [v1.2](earlier/auditor-1.2/README.md) | 607 of 607 controls match. That includes reproducing two wrong answers the original system accepted. |
+| [v1.3 RC1](engines/desktop/evidence-rc1/README.md) | 618 inputs regenerated. The 3,708 recorded requests include 1,584 accurate answers, 1,116 wrong answers and 1,008 refusals. |
+
+**What a successful replay means.** The checks reproduce calculations and compare them with the published evidence. Only two complete RC1 output vectors survive in the public records. The replay checks recorded verdicts for the other requests and rechecks individual values where available. See [what each auditor verifies](docs/auditors.md).
+
+## Explore the research
+
+| If you want to… | Start here |
+| --- | --- |
+| Understand why the original system failed | [Two 132-token counterexamples](earlier/132-token/REPORT.md) |
+| See which refusals could be resolved | [The investigation of 45 refusals](earlier/45-refusals/REPORT.md) |
+| Study rounding and cancellation | [Numerical experiments](research/README.md) and [Compass and Mosaic](mosaic/README.md) |
+| Explore how to skip work and preserve decisions | [Evidence Engine](evidence/README.md) |
+| Read the implementations | [CPU and GPU engines](engines/README.md), [native code](native/) and [V72.15 CUDA source](native/v72.15/gpu_v72_15/lantern_v72_15_d128_gpu.cu) |
+| Trace an older result | [Recovered studies](docs/recovery.md), [V60 failure and repair](native/v60-replay/Lantern_Addendum.md) and [earlier experiments](earlier/) |
+| Check data or build requirements | [Archive guide](docs/README.md) and [evidence index](docs/evidence-index.csv) |
+
+**Research status · Real V72 remains on HOLD.** V72.15 prepares for Mission 9. The public CPU check replays a calculation using saved Mission 8 data. GPU performance and production readiness remain unverified.
+
+<details>
+<summary>More checks from the repository root</summary>
+
+Use CPython 3.12 for the wider archive checks.
 
 ```sh
 python3 -IBS tools/verify.py --strict
+python3 -IBS tools/check_auditors.py
 python3 -IBS engines/check_readers.py
 python3 -IBS tools/check_v7215.py
 python3 -IBS tools/check_history.py
 (cd mosaic && python3 -IBS check.py)
 ```
 
-For a longer numerical check use `(cd research && python3 -IBS smoke.py --extended)`. Allow about 500 MB of temporary space. Run experimental scripts in disposable copies. Several historical drivers use their original directory layouts, regenerate receipts or require additional data.
-
-## Replay the evidence auditors
-
-From the repository root, use CPython 3.12 or 3.13 with the standard library. Both commands check the public checkout before running. Keep generated files outside the checkout.
+For the longer numerical suite, allow about 500 MB of temporary space.
 
 ```sh
-python3 -IBS earlier/auditor-1.2/replay.py
-python3 -IBS engines/desktop/evidence-rc1/replay.py
-python3 -IBS engines/desktop/evidence-rc1/replay.py --row 28 FP64 on
+(cd research && python3 -IBS smoke.py --extended)
 ```
 
-- [v1.2](earlier/auditor-1.2/README.md) reruns 607 controls, 4,896 reference cases and 880 chronology checks. The two 132-token false acceptances must reappear.
-- [v1.3 RC1](engines/desktop/evidence-rc1/README.md) regenerates 618 synthetic inputs and checks all 3,708 request identities and format decisions. It compares archived outcomes across two public registers. Row 28 demonstrates an accurate answer with an invalid error bound.
+Use disposable copies for historical scripts. Some write files or expect inputs from their original environments.
 
-Add `--json` for a machine-readable receipt. The public checks use saved observations where native records are unavailable. They do not run the original router or require private archives. See [the test procedure](docs/auditors.md) for coverage and limits.
+</details>
 
-## Find a study
+<details>
+<summary>Archive history, privacy and licensing</summary>
 
-| Start here | What it contains |
-| --- | --- |
-| [Recovered studies](docs/recovery.md) | [V60 failure and repair](native/v60-replay/Lantern_Addendum.md), V61 dependencies, V62–V67, V69, the V70 bridge, [132-token cases](earlier/132-token/REPORT.md) and [45 refusals](earlier/45-refusals/REPORT.md) |
-| [Native engines and missions](native/) | V68, V70, V71, C2 and later V72 work, CUDA, Lean, audit code and selected measurements. [V72.15 source](native/v72.15/gpu_v72_15/lantern_v72_15_d128_gpu.cu) |
-| [Other engines and readers](engines/) | V72.2 through V72.4.1, additional GPU variants, CPU engines, Carbon, reporting fixes, paired and on-demand readers through Horizon |
-| [Numerical research](research/) | Two different series use the v2 numbering. Restore 21 layouts covering seven-bin signs, rounding, scalar moments and cancellation |
-| [Compass and Mosaic](mosaic/) | Vector cancellation, symbolic checks, Compass, Mosaic 1.0 and 1.1, equations and an offline A100 preflight |
-| [Evidence Engine](evidence/) | Decision-preserving compression, selective computation, scheduling, controls and cost studies |
-| [Earlier experiments](earlier/) | Numerical auditors, historical failures, fallback review, Q112, Port32, Demand and related analyses |
-| [Coverage and verification](docs/) | Release inventory, digests, privacy edits, known build gaps and scope |
+The Constellation Crew assembled this public archive in two passes. The original private archive remains the record of origin. Directory names preserve competing approaches. Git history starts with the public export.
 
-## Data verification
+The [archive guide](docs/README.md) documents missing inputs and privacy edits. Raw model captures, credentials, sealed challenges and quarantined material remain outside this export. The [root checksum list](SHA256SUMS) covers every other tracked file.
 
-The [evidence index](docs/evidence-index.csv) records paths, hashes, input types and checks for the binary data. Duplicate files share one Git object. The root manifest covers every path.
+See [third-party notices](docs/THIRD_PARTY.md) for Lean adaptations. No project-wide license has been added.
 
-## Preservation
-
-This public snapshot combines two private assembly passes. Directory names preserve provenance and competing approaches. The original authors' reports describe their own test conditions. The repository does not reconstruct development commit history. See [third-party notices](docs/THIRD_PARTY.md) for the Lean adaptations. No project-wide license has been added.
-
-The original private storage remains the archive of record. Sealed challenges, quarantined code, paused branches, credentials, unrelated projects, raw model captures and bulk or redundant outputs are outside this export. Consult [coverage](docs/README.md) before treating an old entry point as standalone.
+</details>

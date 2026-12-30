@@ -1,5 +1,24 @@
 # Reading this archive
 
+[Back to Project Lantern](../README.md) · [Run the public checks](auditors.md) · [Find a recovered study](recovery.md)
+
+## Which version am I looking at?
+
+The numbers belong to different parts of the project. **v1.2 and v1.3 RC1** are versions of the evidence auditor, the software that checks results. **V72** names a line of attention implementations. The [numerical studies](../research/README.md) have their own numbering. Use the directory and study name together when citing a result.
+
+## How to read a result
+
+| Term | Meaning in these studies |
+| --- | --- |
+| Fixture | A test input with a known construction. One input can appear in several requests. |
+| Request | One input evaluated with a particular number format and fallback setting. RC1 tests three formats with fallback on and off, giving six requests per input. |
+| Witness | An example showing that a value in the chosen format could meet the tolerance. The system may have returned something else. |
+| False acceptance | The system accepted an answer that missed the accuracy target. |
+| False bound | The claimed margin around an estimate failed to cover the target. The returned answer can still be accurate. |
+| HOLD | The evidence is insufficient to approve the claim. |
+
+## Verify the files
+
 The authoritative list of bytes in this snapshot is [SHA256SUMS](../SHA256SUMS). Run `python3 -IBS tools/verify.py --strict` before generating new files. It checks the exact paths and digests, excluding Git metadata and the manifest itself. The Git commit identifies the manifest. These checks detect differences from this snapshot. They do not authenticate upstream authors or prove the research.
 
 ## Public export
