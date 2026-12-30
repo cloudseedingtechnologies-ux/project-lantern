@@ -1,6 +1,6 @@
 # Third-party notices
 
-The following notices cover upstream work adapted in the Lantern releases. Each linked license applies to its respective source. This collection assigns no new license to the rest of Project Lantern.
+Project Lantern is licensed under the [Apache License, Version 2.0](../LICENSE). The following upstream projects retain their original credits and license terms. Each license copy below applies to the corresponding source.
 
 | Upstream and revision | Adaptations in this collection | License copy |
 | --- | --- | --- |

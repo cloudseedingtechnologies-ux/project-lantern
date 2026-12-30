@@ -95,12 +95,14 @@ Use disposable copies for historical scripts. Some write files or expect inputs 
 </details>
 
 <details>
-<summary>Archive history, privacy and licensing</summary>
+<summary>Archive history and privacy</summary>
 
 The Constellation Crew assembled this public archive in two passes. The original private archive remains the record of origin. Directory names preserve competing approaches. Git history starts with the public export.
 
 The [archive guide](docs/README.md) documents missing inputs and privacy edits. Raw model captures, credentials, sealed challenges and quarantined material remain outside this export. The [root checksum list](SHA256SUMS) covers every other tracked file.
 
-See [third-party notices](docs/THIRD_PARTY.md) for Lean adaptations. No project-wide license has been added.
-
 </details>
+
+## License
+
+Project Lantern is licensed under the [Apache License, Version 2.0](LICENSE). See the [third-party notices](docs/THIRD_PARTY.md) for the original credits and licenses of the adapted Lean code.
