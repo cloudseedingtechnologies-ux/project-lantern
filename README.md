@@ -12,10 +12,6 @@ At zero, only zero passes. A refusal leaves a decision unresolved unless a separ
 
 **Real V72 remains on HOLD.** V72.15 is an offline preparation for Mission 9. The included CPU check replays a calculation over archived Mission 8 masks. It makes no new hardware or speed claim.
 
-## Replay data
-
-This checkout includes the source, reports and a [verified data inventory](docs/evidence-index.csv). 87 data paths from the research export are still absent. The root [SHA256SUMS](SHA256SUMS) lists every included file except the manifest itself. The data inventory lists one path per distinct binary object, including objects absent here.
-
 ## Start in a clean clone
 
 Use CPython 3.12 with its standard library and LZMA. These commands run offline, without model weights, GPU access or external services.
@@ -42,6 +38,10 @@ For a longer numerical check use `(cd research && python3 -IBS smoke.py --extend
 | [Evidence Engine](evidence/) | Decision-preserving compression, selective computation, scheduling, controls and cost studies |
 | [Earlier experiments](earlier/) | Numerical auditors, historical failures, fallback review, Q112, Port32, Demand and related analyses |
 | [Coverage and verification](docs/) | Release inventory, digests, privacy edits, known build gaps and scope |
+
+## Data verification
+
+The [evidence index](docs/evidence-index.csv) records paths, hashes, input types and checks for the binary data. Duplicate files share one Git object. The root manifest covers every path.
 
 ## Preservation
 
