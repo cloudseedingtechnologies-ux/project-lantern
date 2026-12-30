@@ -14,7 +14,7 @@ At zero, only zero passes. A refusal leaves a decision unresolved unless a separ
 
 ## Replay data
 
-This checkout includes the source, reports and a [verified data inventory](docs/evidence-index.csv). 238 data paths from the research export are still absent. The root [SHA256SUMS](SHA256SUMS) lists every included file except the manifest itself. The data inventory lists one path per distinct binary object, including objects absent here.
+This checkout includes the source, reports and a [verified data inventory](docs/evidence-index.csv). 131 data paths from the research export are still absent. The root [SHA256SUMS](SHA256SUMS) lists every included file except the manifest itself. The data inventory lists one path per distinct binary object, including objects absent here.
 
 ## Start in a clean clone
 
@@ -28,7 +28,7 @@ python3 -IBS tools/check_history.py
 (cd mosaic && python3 -IBS check.py)
 ```
 
-**Additional replay data required.** The extended numerical suite (`cd research && python3 -IBS smoke.py --extended`) needs the complete research data. Run experimental scripts in disposable copies. Several historical drivers use their original directory layouts, regenerate receipts or require additional data.
+For a longer numerical check use `(cd research && python3 -IBS smoke.py --extended)`. Allow about 500 MB of temporary space. Run experimental scripts in disposable copies. Several historical drivers use their original directory layouts, regenerate receipts or require additional data.
 
 ## Find a study
 
