@@ -1,6 +1,8 @@
 # Evidence Engine applied to Lantern
 
-The question is whether a reader can save work or bytes while preserving the required decision. In particular, matching the rounded words can still hide a change in feasibility.
+[Project Lantern](../README.md) · [Reader implementations](../engines/README.md) · [Archive guide](../docs/README.md)
+
+Can a reader use fewer bytes and still reach the same decision? Two inputs can look identical after rounding even when only one has an answer within tolerance. These studies test what information a reader needs to tell them apart.
 
 | Releases | Focus |
 | --- | --- |
@@ -9,7 +11,9 @@ The question is whether a reader can save work or bytes while preserving the req
 | [3.4](v3.4/) to [3.7](v3.7/) | Paired reads, routing, overload and irregular workloads |
 | [3.8](v3.8/desktop/) | Orbit comparison and accompanying vector controls |
 
-From the repository root, these offline checks work with CPython 3.12 and LZMA.
+## Run three public examples
+
+Run from the **repository root** with CPython 3.12 and LZMA. The commands use files in this checkout. ZIPs and private sources mentioned in older instructions are unnecessary for these examples.
 
 ```sh
 (cd evidence/v3.0/lantern && python3 -IBS controls.py)

@@ -17,6 +17,18 @@ The numbers belong to different parts of the project. **v1.2 and v1.3 RC1** are 
 | False bound | The claimed margin around an estimate failed to cover the target. The returned answer can still be accurate. |
 | HOLD | The evidence is insufficient to approve the claim. |
 
+## When an old link leads nowhere
+
+Some release READMEs describe the files that shipped together at the time. The public archive keeps those instructions alongside the research. A link to an old PDF, log, checkpoint or ZIP can point outside this checkout. The labels `[private-source]` and `private-source-omitted` mark deliberately removed references.
+
+| What you were looking for | Where to start in this checkout |
+| --- | --- |
+| An auditor dashboard, input archive or per-run log | [Earlier experiments](../earlier/README.md) and [public auditor commands](auditors.md) |
+| A desktop reader kit or Horizon download | [Five offline readers](../engines/README.md) and [Horizon portable files](../engines/desktop/horizon/portable/) |
+| Factor references to neighboring Port32 studies | [Port audit](../earlier/port32/near/port_audit/README.md), [extra byte analysis](../earlier/port32/near/trim_s_review/EXTRA_BYTE.md) and [reserve review](../earlier/port32/near/reserve_review/README.md) |
+| A release-specific checksum list or native build | [Native guide](../native/README.md) and [recovery record](recovery.md) |
+| The original folder layout for a v2 experiment | [Restore a numerical study](../research/README.md#read-or-run-a-specific-release) |
+
 ## Verify the files
 
 The authoritative list of bytes in this snapshot is [SHA256SUMS](../SHA256SUMS). Run `python3 -IBS tools/verify.py --strict` before generating new files. It checks the exact paths and digests, excluding Git metadata and the manifest itself. The Git commit identifies the manifest. These checks detect differences from this snapshot. They do not authenticate upstream authors or prove the research.

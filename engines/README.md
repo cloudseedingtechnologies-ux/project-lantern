@@ -1,12 +1,18 @@
 # Lantern engines and numerical referees
 
-Start with the five offline readers. From the repository root, run
+[Project Lantern](../README.md) · [Native implementations](../native/README.md) · [Public auditor commands](../docs/auditors.md)
+
+## Run the five offline readers
+
+The portable examples are already in this checkout. Older instructions about unpacking a ZIP refer to the original release. Run this command from the **repository root**.
 
 ```sh
 python3 -IBS engines/check_readers.py
 ```
 
 The command checks 209 original manifest entries across four kits and compares seven outputs byte for byte, including Factor's two examples and Duet's input binding check. All passed with CPython 3.12.16. The portable readers use the standard library, including lzma. The small binary samples and compressed JSON fixtures are synthetic test inputs. No network, GPU or model weights are required.
+
+For missing reports and relocated Port32 studies, see the [archive guide](../docs/README.md#when-an-old-link-leads-nowhere).
 
 | Directory | What to open |
 | --- | --- |
