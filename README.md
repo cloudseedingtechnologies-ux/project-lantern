@@ -14,7 +14,7 @@ At zero, only zero passes. A refusal leaves a decision unresolved unless a separ
 
 ## Replay data
 
-This checkout includes the source, reports and a [verified data inventory](docs/evidence-index.csv). 267 data paths from the research export are still absent. The root [SHA256SUMS](SHA256SUMS) lists every included file except the manifest itself. The data inventory lists one path per distinct binary object, including objects absent here.
+This checkout includes the source, reports and a [verified data inventory](docs/evidence-index.csv). 238 data paths from the research export are still absent. The root [SHA256SUMS](SHA256SUMS) lists every included file except the manifest itself. The data inventory lists one path per distinct binary object, including objects absent here.
 
 ## Start in a clean clone
 
@@ -22,12 +22,13 @@ Use CPython 3.12 with its standard library and LZMA. These commands run offline,
 
 ```sh
 python3 -IBS tools/verify.py --strict
+python3 -IBS engines/check_readers.py
 python3 -IBS tools/check_v7215.py
 python3 -IBS tools/check_history.py
 (cd mosaic && python3 -IBS check.py)
 ```
 
-**Additional replay data required.** The extended numerical suite (`cd research && python3 -IBS smoke.py --extended`) needs the complete research data. The complete reader suite (`python3 -IBS engines/check_readers.py`) requires the shared Orbit and Horizon fixture. Run experimental scripts in disposable copies. Several historical drivers use their original directory layouts, regenerate receipts or require additional data.
+**Additional replay data required.** The extended numerical suite (`cd research && python3 -IBS smoke.py --extended`) needs the complete research data. Run experimental scripts in disposable copies. Several historical drivers use their original directory layouts, regenerate receipts or require additional data.
 
 ## Find a study
 
